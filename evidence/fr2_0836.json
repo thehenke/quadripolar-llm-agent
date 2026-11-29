@@ -1,0 +1,16 @@
+{
+ "query": "Bolsonaro Equador vídeo falso recepção apoiadores mito chegado país | Bolsonaro Equador vídeo falso recepção apoiadores mito é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vídeo de recepção a Bolsonaro em aeroporto foi gravado em 2017, no Brasil, e não no Equador - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE4hnwfR_3b3Hey-sydTystNB83_AJ9MK0u0TnzhYAQ4TPdEuIG9Roby8-QR_DJifHjtD6IzEVp4XPj5GJje7WXJnrBdiyDJSsJhUuZVy0sY32wiYplXacaUrO3Ti6sU4sVM9dMwJIgnY03uRxfvdbtY57JRMqZolRayxdkiLVU4WZIndUDdCi-pwJeNb-cYPEGPkMizvFcgyHDGXmZWzORte9vELT3DnLnRtFUua4fY4Vy_u_jZBaAe20V9VA8GDn4Q==",
+   "trecho": "(May 28 2021) Imagens de uma visita de Jair Bolsonaro a Natal, no Rio Grande do Norte, em 2017, circulam fora de contexto nas redes sociais. No Facebook, a gravação tem sido compartilhada em postagens que afirmam se tratar da recepção ao presidente em Quito, no Ecuado -- o que é falso."
+  },
+  {
+   "title": "Circula pelas redes sociais um vídeo que mostra o presidente Jair Bolsonaro chegando em um aeroporto rodeado por uma multidão. Segundo a legenda, o presidente estaria chegando no Equador. A informação é FALSA. O vídeo foi gravado em 2017 e mostra Jair Bolsonaro no Aeroporto Internacional de Natal, no Rio Grande do Norte. Ou seja, - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6nNBuYaBC5y--FI0yRO_hB7i1fA7HjN0qaoANFvcLS-khaa-yxwGIuLAGx6TotJyik7DeE6GrNTGymahtwOWVaHi4aw5a0uF5mHlxp3-SCuu4APn9xDP9nb0jDV3KVvRQRurY0eR6fC58odj_ExXNUCCusXeIi5OLUcaI0FIlPgO_TSJRBszgCxFCR4vqs--dMGi4VVzt5oO5IVKznbRKEZFnF8vY-fc4SETxA45u-V88gioosIEr7vRtvsOTDvB1nSdiW2rp3R4HTg==",
+   "trecho": "(June 03 2021) Circula pelas redes sociais um vídeo que mostra o presidente Jair Bolsonaro chegando em um aeroporto rodeado por uma multidão. Segundo a legenda, o presidente estaria chegando no Equador. A informação é FALSA. O vídeo foi gravado em 2017 e mostra Jair Bolsonaro no Aeroporto Internacional de Natal, no Rio Grande do Norte. Ou seja,"
+  }
+ ],
+ "busca_ok": true
+}

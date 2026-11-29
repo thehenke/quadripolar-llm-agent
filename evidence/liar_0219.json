@@ -1,0 +1,36 @@
+{
+ "query": "President Obama economic stimulus bill unemployment 8 percent Congress prediction failure | President Obama economic stimulus bill unemployment 8 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Obama Stimulus: Three Years of Failure",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMADbQfnoAEEvyl7jWCbcOzqWKVLBqK-Qq6fhVbu_IHJ_lfQ5Uu-uMH_F9ukhVZ4eOlSd2jmUwULnbKp0HW9Bt8ezaNaSctIpPBpzvDJ-BauhT8yq4cGXYqYnwwUt6jRGwbi0tonBVdo82hdlM1PQ2VKfHYaphnCTR1XgT-SKuWOnzXSwFqalPjyOC-YM=",
+   "trecho": "President Obama's Spending Policies Have Failed. ...The simple fact is that we have lost 1.15 million jobs since the Obama stimulus began, and three years on the unemployment rate has never been below 8%. The Congressional Budget Office predicted yesterday that the unemployment rate will remain above 8% until 2014."
+  },
+  {
+   "title": "The Failure of “Recovery Summer” is No Laughing Matter",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoDgPZjWsNykzPrggd0-FARhLM23SIvYtB07Bu0sTfx_FR-wHLXRF89RYpYIhZpKuuwTOrbczimFpv8QrrNDeqlO5QzB0VAWqTwFhInn5rxl8wyykz04oOLTF9rMxnTEqfYAoJzjGC-MTWx2k2ykI8KGtkkGInkyNnXs88jhSjQPadDmA==",
+   "trecho": "One year ago, the Obama administration promised the American people the summer of 2010 was “poised to be the most active Recovery Act season yet.” This was just one more assurance on top of many, including the claim that the $830 billion stimulus bill would invest in “shovel ready” projects to create millions of jobs and keep unemployment below 8 percent."
+  },
+  {
+   "title": "Will: Obama said stimulus would cap unemployment at 8 percent - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmqBozQFWUlkUkwuqMCZrvzk_tKWSLD2R28TH6fDmvYH_sa6MPLi0t86Rk8zP0aiXBPMNSNPJs7zMkxwhLztQ_G6peg8ICrm_TaAzCcPdv2f1LVTxYnhpFMtVv1M32iD1ffZHLx-pv3gdVQl22tJy9rC-jayP2nlYVv6f7heZ5YBgMq5DVPaBSnz2F7CKL9SFIbpVuyU2xBXQX4vY7EUv0KVFTGY95Cw==",
+   "trecho": "Their report projected that the stimulus plan proposed by Obama would create 3 million to 4 million jobs by the end of 2010. The report also included a chart predicting unemployment rates with and without the stimulus. Without the stimulus (the baseline), unemployment was projected to hit about 8.5 percent in 2009 and then continue rising to a peak of about 9 percent in 2010. With the stimulus, they predicted the unemployment rate would peak at just under 8 percent in 2009. As Will rightly noted, it went higher. The unemployment rate peaked around 10 percent in late 2009 and is now around 9.5 percent."
+  },
+  {
+   "title": "Fact check: Obama's stimulus promises one year later - MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1zZi9zAbVOpRlZZgWP5YOa5B2x5H-qu0xdWQfhAtVdlAPdkhDl6CbYIgeXXH69Sl9NbP3Bk-eNmeTT9kCS0eUe8PupaQPUvZizQyURd0JuRlxy_1F7Q6zhzFSD3HNTtpXu6Kvgzpf46DSAnWC_UWNMbfwuofx",
+   "trecho": "When Obama signed the stimulus law, the nation's unemployment rate was 7.7 percent. His administration had promised the program would stop the jobless rate from passing 8 percent. But weeks after the stimulus became law, that threshold was broken."
+  },
+  {
+   "title": "The Obama Stimulus: Three Years of Failure",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8S-Afkfpgp0xQeon-7wR9TIV5rSIZ-ljhZ-EJazy9l7gozzqfZIREocdXpHWd2fQtjsUL0Y6SE9x_F66NBXJ0cbCex_OqUkYfEqnOoKooBpVz1eyRrv1Qo1tjUBPBJ84N8bkcA-Pi0ZGbbC1DY-illBK9DYz6IyyDwyoscgSYi1O4ouuCfnIwt7R6g==",
+   "trecho": "The 2009 stimulus plan used Keynesian economic theory to predict unemployment would stay under 8%. The simple fact is that we have lost 1.15 million jobs since the Obama stimulus began, and three years on the unemployment rate has never been below 8%."
+  },
+  {
+   "title": "Will: Obama said stimulus would cap unemployment at 8 percent - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjj1oEkJ077UDSCJDoczdDAD-Z_11u_dwoAGxYYNBRBV6NEHkU-xJyB6JDF7B0L9Y8yfyR5dWsJjTy9fOxERrk0o2fJ19Rp4lH69mTvskJfC01Bd4NpkmwyV80SZP-WyYfkhN6jmueeGQVWZaev0_Ye10Vqz7IX-mrRzUajHkKfyeRaqEsiYwsp9_hC4KpoWoWpcLUqdf49H9YLNrFxlOVBfvTHE_S",
+   "trecho": "This is the man who said if we pass the $767 billion stimulus bill — which it turns out cost $862 billion, a $95 billion oops — we would have unemployment at 8 percent and no higher. And it went higher.” This is a claim with staying power."
+  }
+ ],
+ "busca_ok": true
+}

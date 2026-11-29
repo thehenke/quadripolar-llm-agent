@@ -1,0 +1,36 @@
+{
+ "query": "health care Mitt Romney Massachusetts Fox News Sunday governor Republican | health care Mitt Romney Massachusetts Fox News fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Mitt Romney's career highlights, from Bain Capital to governing Massachusetts | Fox News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUVlU-U8-MufTpkKV90Ef29IID_hYCKuZax8zJc-LiSKx9vmVzZBLhqLnvzrwosm6TkynquzufAgwbs2VgjCis1gSizhQtXZbPUgjuClyaJXaSO85p9U3hAMHLLZCHk8DOjj4cPgrJaXoiSMd2BarY7l26GuuEDjo30sEq75AOGymnMmsgp4Xirujv5yZMl9EgILBMHwPaa248dS8LfTKzGSLhnenK9g==",
+   "trecho": "Romney was elected governor of Massachusetts and took office in 2003, replacing the acting governor, Jane Swift. He served as governor until 2007. During his tenure, Romney led efforts to reduce the state's $3 billion deficit. A health care reform package also passed during his governorship. The legislation, which Romney signed in 2006, expanded health insurance coverage to nearly all Massachusetts residents. More commonly known as RomneyCare, it also aimed to control costs while expanding health coverage."
+  },
+  {
+   "title": "Mass. Gov. Signs Landmark Health Care Bill Into Law | Fox News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZvtnwwm4nPA4ji1uNftkukfGxoJJUh-P_ho9a_5b3SSx75mL1Qckf8GbEhA9XJobtfe_OtCJXUWx4WQ9EoE5NMfcOucNKqgYZ0D-Bz_LPrtobNmtvcJqQYWCbr7oWidV4CYaq9HW-2iAnnuSYePjHUTX0C0Ki4F4Rn1Sh-gZwI2vXM3_94xDNmTI=",
+   "trecho": "BOSTON – Gov. Mitt Romney signed into law Wednesday a landmark health care bill designed to insure nearly all Massachusetts residents and set a national standard for other states to follow. Even as he signed the bill, surrounded by state and congressional leaders at a ceremony steeped in fanfare at Boston's historic Faneuil Hall, Romney faced criticism for his decision to veto a key portion of the bill requiring all businesses that do not provide health insurance to pay a $295 annual fee."
+  },
+  {
+   "title": "Massachusetts healthcare reform model haunts Romney as he seeks presidency",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe4vFms6XlU8WEH1oatQ4O3qEw6iy0ooMXTF5Mn4WgkV0WN0EhU0_Lkf_GYUXtruBWN98OT8KmKAa8Y9iNy4_nXRsdm--WJiUylfIHbFRUcQQjkQfPVrFyAqdn2Ol9VOK_t81EcbHILqP49KCNTlZlb2Y184oudc5cS0UtK-YbAKUV5y6Rv4r6wn9sJdQSEC4J0n6FSA==",
+   "trecho": "Republican presidential hope Mitt Romney backed universal healthcare coverage as governor of Massachusetts because he thought it would be the triumph that would get him into the White House, according to those who worked with him there. \"He wanted to have a big accomplishment as governor,\" said John McDonough, professor at the Harvard school of public health who was closely involved with both the Massachusetts reforms and the Affordable Care Act (ACA) as an adviser to senator Ted Kennedy."
+  },
+  {
+   "title": "Romney's Health Care Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk-fRxTG5zT8vSGHup4nuwA0qAOHQBP060701kcyXhg0y7FZlq7lwN3bLlKDSJ1rY0hopooTGQTZhF9BOaqE9Mx8RRLsb54C0v4TTnnczPr0hF79IKdcEpTu1xwCCEXekGdqc6W9ILlaf6LjMyoTA1uvJbsn_ZHvzVqVu2",
+   "trecho": "(May 13 2011) Mitt Romney made misleading statements about the federal health care law in an effort to highlight how it differs from the overhaul he signed into law as governor of Massachusetts."
+  },
+  {
+   "title": "Romney's Health Care - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeQdkDdtpySSkUCXZNVVbwY0BRY6A6P1fYqEk5Y6eNLP47W0lVQvbHwqLmMsPI66GHY6BwwSGW2wOEefL58vUZh20DFmXPeF1YR8ECAl1v-bJrsjC256Iy8GbCWuyDs5CMZgc3INIVtD2inOTfTKgVf30QmQxEE0jhNwt-7Q==",
+   "trecho": "(March 25 2011) Mitt Romney signed the state's landmark health care law amid the political flourish of a fife and drum corps and 300 guests in Boston's Faneuil Hall. The overhaul is largely seen as a blueprint for the sweeping federal legislation that followed, making the state a political target for critics of President Obama's efforts."
+  },
+  {
+   "title": "Campaigning on Single Payer? - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHVKW4oE4O3EK83AcCDVP09Y6O0Fzzy0GlZfLTvGDzBZMyYjh3uFVwgOHxrXZAOkmkzM4Q_vlp67h3GK9JVMr16S5JX4d8ZPYpQHilV_OuppTC6DJC95ErzBna15CIfyi0Th020eqGXpgg1zhjg4A8FQ==",
+   "trecho": "(June 29 2009) On “Meet the Press” on June 28, former presidential candidate and Massachusetts Gov. Mitt Romney falsely claimed that President Obama had called for a “single-payer” health care system on the campaign trail: Romney: President Obama, when he was campaigning, said he wanted a single-payer system."
+  }
+ ],
+ "busca_ok": true
+}

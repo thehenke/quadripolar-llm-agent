@@ -1,0 +1,21 @@
+{
+ "query": "fish shellfish unsafe to eat state waters contamination advisory health warning | fish shellfish unsafe to eat state waters fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fish and Shellfish Advisories and Safe Eating Guidelines - US EPA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ3Ao3PbaE3KPsQIWpn6kFYkjk60ZSxhzLyiS6BlThTxKutoB-Me--L6HnKoh6RJtOmcKtYsFYsetEgx9JbXEQoMmMLv8xXSrzg7PnQMsB-5tKRqZmgYXwDTZKXdTCPGsgkh7hGOpWhSpx7--4YCvlVWEY4aHwfsI_a_2cMGsKLpj26joTPsUBHGGmnBJicGHNS6QS6Iuh6X13wnA35943UzVzRydOcIiu8HR8vEX_Q4HGtpvhwvhHVo43ywCqmlzn",
+   "trecho": "However, some fish and shellfish (e.g., clams, oysters) may contain chemicals or illness-causing microorganisms like bacteria and viruses that could pose health risks to people. When contaminant levels are unsafe, fish and shellfish advisories help people make informed decisions about where to fish or harvest shellfish. Advisories recommend that people limit or avoid eating certain species of fish and shellfish caught in certain places. All 50 states and some U.S. territories and tribes issue advisories to protect people from potential health risks of eating contaminated fish caught in local waters."
+  },
+  {
+   "title": "Fish Consumption Advisories - Fish & Fishing (U.S. National Park Service)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMXG95XsU1o2FJ4NJs76mlGoebJOC7uYmmjMxt2Zkwkmq768ymYSnSbWStrey4CMXz4QXfJhs99t2KO_Eutag6Enm2QaiSQNK5lZ1PcCoLUwgkmYLoLiKFb5AJDnJlqaWMCc1zwF3bQnrTZdcSN6Y5goFeM-MBBf2-7vjDqeY6W",
+   "trecho": "Fish consumption advisories are warnings for people when fish or shellfish are unsafe to eat. The fish may be contaminated with chemicals, like mercury, or they may carry viruses or bacteria from microorganisms. These advisories are issued when humans face potential health threats from eating the fish."
+  },
+  {
+   "title": "Should I Be Concerned about Eating Fish and Shellfish? | US EPA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpUgwE27kPQlFr9jRTkQmTJTW-XdQfUXcjS6gkJpgK9f2XgXj-KtI6O9tpnRuuCgXEvV7_PxslnwmhBQoQWGcLHvMFSSb5yxJrEVTiGmy9z6K1np6V39WakO6ir70mEeuxi7s14nnzMHV44LYfX2jjb89s8a0NL_on0OqYVfLSXBwGlNS2hL3YQIMDvBkURu02XA5zKpexhQ7IcUAAsKqhIhvqCs0=",
+   "trecho": "Most fish and shellfish in U.S. lakes and rivers contain detectable levels of contaminants, such as mercury and polychlorinated biphenyls (PCBs). Most people are not at risk for negative health effects from eating fish and shellfish caught in U.S. waters. However, females who are pregnant or considering getting pregnant, children, older adults, those with weakened immune systems or who eat a lot of fish are at a greater risk for adverse health effects."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,16 @@
+{
+ "query": "nova fase operação lava jato Petrobras propina US 40 milhões contrato US | nova fase operação lava jato Petrobras propina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Nova fase da Lava Jato investiga se fornecedora da Petrobras pagou US$ 40 milhões em propina por contrato de US$ 2,7 bilhões | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE6zmLZ3EfvEw9aCSFl01ShkSU9uM0ELyvEJ3r6put_XSt__fHJ0LLuvrr2EZfU5JDiQESRTWQGKzQOX2keVz6cBQyJcndENNeEyXaRKPIIOBUbpMYNd_qLgp5NBhxjKjNDKa75T8mXSwExC2VnFtzxqZTwm_ou8ceM7bO1vI90r8z19R-1e4E1qgdL4mDxIywXIds_HCujpwxqFQTEQKxgKOMVhRHXkVcYw0EEah3g5tWFl-gBFkNDOGtrdA1NwYQ-4PTBXpAFVIcaA6m4C5IdA==",
+   "trecho": "Nova fase da Lava Jato investiga se fornecedora da Petrobras pagou US$ 40 milhões em propina por contrato de US$ 2,7 bilhões. Para a construção e o posterior uso em regime de afretamento dos navios por oito anos, os contratos totalizaram o valor bilionário, segundo o Ministério Público Federal (MPF). Os crimes investigados na operação são corrupção e lavagem de dinheiro. Ainda de acordo com o MPF, a Sapura contratou o..."
+  },
+  {
+   "title": "Lava Jato investiga se fornecedora da Petrobras pagou propina por contrato de US$ 2,7 bi",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfuNxinRIwEfk6WahqI4oBS4kWcdPyQlyOIqi79yjGHAE4WodjlOywCHeDVCtSES4O45YoAYccDcVXELWuw-PCGEbe4-DkxsU-cCVN0xfets3vu9MKx6t4uoAXkXwUYYACyBo97HQ1NBZ06I0MZdktSn9SJ5YPys8h2h4zl24CUmhMgWGqANdK5xYbBTxAJTlnmQl-T8CI_X3OhzQe8lYRzFQP3E19JEdgnK6HXLm7Mqrfha4h",
+   "trecho": "A Polícia Federal deflagrou a operação Boeman, na manhã desta 4ª feira (21.set.2020), para apurar se a empresa de navegação marítima Sapura pagou US$ 40 milhões em propina por contratos de US$ 2,7 bilhões com a Petrobras. Os contratos envolviam o fornecimento de 3 navios lançadores de linha e ainda estão em vigor. A Boeman faz parte da 75ª fase da Lava Jato. Cerca de 50 agentes cumprem 25 mandados de busca e apreensão no Rio de Janeiro, São Paulo e em Sergipe. Não há ordens de prisão."
+  }
+ ],
+ "busca_ok": true
+}

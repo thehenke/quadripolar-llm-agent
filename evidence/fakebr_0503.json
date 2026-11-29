@@ -1,0 +1,26 @@
+{
+ "query": "Venezuelanos invadem Brasil comida emprego Roraima deportação governo Temer PT ditador Venezuela | Venezuelanos invadem Brasil comida emprego Roraima deportação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Venezuela: Com 40.000 venezuelanos em Roraima, Brasil acorda para sua 'crise de refugiados' | Brasil | EL PAÍS Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeCnf5Z8lx2QUXxKf4SVZN-y0Ec8e_1C7LpDyVtYPsbSNFhaeNbcZjCQesIYMXu-6QZ_u12uML7t9M3SJhunK96R4exWWO_p0E2yyCVtiYR5U43vlCwlsK_bIPb8AUInMrdmUILDOqcsjBdJya2-jPENWFJ9dCCR03Clin83D5EYARhw5L_Q==",
+   "trecho": "(February 18 2018) Diante da escalada da crise na Venezuela que leva cada vez mais venezuelanos a cruzarem as fronteiras rumo ao Brasil em busca de uma vida melhor, o Governo de Michel Temer assinou um decreto reconhecendo a \"situação de vulnerabilidade\" em Roraima. O Estado é a principal porta de entrada dos imigrantes que fogem da crise de abastecimento de alimentos, do colapso dos serviços públicos e de uma inflação de 700% no país vizinho."
+  },
+  {
+   "title": "Current time information in Brazil.",
+   "url": "https://www.google.com/search?q=time+in+Brazil",
+   "trecho": "Se você estiver com problemas para acessar a Pesquisa Google, clique aqui ou envie um feedback ."
+  },
+  {
+   "title": "Current time information in Caracaraí, BR.",
+   "url": "https://www.google.com/search?q=time+in+Caracara%C3%AD,+BR",
+   "trecho": "Se você estiver com problemas para acessar a Pesquisa Google, clique aqui ou envie um feedback ."
+  },
+  {
+   "title": "Current time information in Venezuela.",
+   "url": "https://www.google.com/search?q=time+in+Venezuela",
+   "trecho": "Se você estiver com problemas para acessar a Pesquisa Google, clique aqui ou envie um feedback ."
+  }
+ ],
+ "busca_ok": true
+}

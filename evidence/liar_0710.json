@@ -1,0 +1,36 @@
+{
+ "query": "state jobs numbers accuracy Bureau Labor Statistics employment data reporting | state jobs numbers accuracy Bureau Labor Statistics fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Federal Statistics: Stakeholders Said Jobs Report Generally Meets Their Needs, but Opportunities Exist to Improve Data Quality - Government Accountability Office (GAO)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF_WlSsocZh0hfMju_c37vmW7VxPQEWfCEyfS5hLJi1Jn8lqSniXmEpSHnBJzfPNpbQzIZQQos45jgxP0UQn3HsEE6Mnk16h57Ie1TH3X0WiyojFqplGk0W9YoHbFrsuBJb71j3Q==",
+   "trecho": "The Bureau of Labor Statistics' monthly Jobs Report provides key data about the U.S. economy. It is based on two surveys, one of individuals and one of employers. Users of the report told us its data is generally accurate and meets their needs. But the quality of this data is at risk. For example, fewer people are responding to the surveys, which can affect data accuracy. The bureau is taking steps to improve the data, but could do more. For example, it's working to add an online response option. But it may not be getting all the feedback it needs from Jobs Report users and technical experts."
+  },
+  {
+   "title": "The Reliability of U.S. Job Market Data in 2026 - HiringThing Blog",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3O_Rv7kTp9rC-jgJqMVK75BVeRw2ZwTBJYrrD_z8T8P3FfZ5e-X4HcQxOKgyaeGWd0m8aXOdE-y58gvFzqe9qp9I0SB3FsiDeTLngu3CC71opikcUgujiHolpd_XLp1JQg6WTl7Rf3FCe9H35-PGujN03ULlcRhgR_IKYSYoJGp5NDGiumCge8U5z7fWVB6tiSWZfMIHfpXg==",
+   "trecho": "In an era where hiring and workforce planning rely heavily on labor market intelligence, confidence in official job data is showing cracks. Recent government shutdowns have delayed key employment reports, while leadership instability and budget constraints at the Bureau of Labor Statistics (BLS) have raised concerns about data reliability. For employers, recruiters, and HR technology providers, this uncertainty poses real challenges."
+  },
+  {
+   "title": "What's the Issue with the BLS Jobs Data? - MacIver Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgpBgr17f63q6XkPUiB9kDgPCUT2QvKYtUdcLrHA3WAMeiPXbp-x8bLy-QmpyJ-a4zhP16v54H9-So_RftHeExWhPSGBs3VW5-ELlVFUolt4VdKOx8mchLvGZkx000fNrOKHeIwuHxiX4eOHN8MgItB7XVN6sMzpx3Qiac9XGSK0BS-EIQC02a4C3D_acJ2w==",
+   "trecho": "The jobs report and many others rely on the voluntary reporting of survey participants. For many years, the response rate has been on the decline; particularly the Current Employment Situation survey. If you look at the black line for the CES survey, it's pretty much fallen off a cliff. In the span of 5 years it's gone from a response rate of around 60% to a little more than 40%."
+  },
+  {
+   "title": "Issues: Bureau of Labor Statistics - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf1e-faCP7cphJtOnIcDPUJDz2igmTrA92UFf-Fv0eEZS6vnBl0WKzMTPCrnQbcE8dfkkzyqyK-LUX4dbycNk3SFpiqoGANS4a1cCgI_yeHraXuFcfup3pq1JoFYIHltoyZ5kX72zYIq5kikRRoMh_b5obBVtq",
+   "trecho": "Each year, the Bureau of Labor Statistics revises its monthly employment figures, which come from a survey of employers, based on more comprehensive data it obtains later from state filings. But former President Donald Trump called this year's revision a “total lie,” baselessly claiming that “the Harris/Biden administration has been caught fraudulently manipulating job statistics.”"
+  },
+  {
+   "title": "No Evidence for Trump's Claims of 'Rigged' or 'Phony' Job Numbers - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFimCrytuvkLbN0NGutfCh2xXVVJxH5tk1ZjicrzJgRH-52nZ37RNujfLo6p9BTj5RrbSjAXq93e0T8lRSd3SHq2MzSQN6f9Ap2MNjj0SyjagL6Kp4W8tlHSMkVPPN_scbZvm95fdV6sGROnomC3jHNjc7q8KHbrreeZiRj15H8vAXGDL82FhDsfH4yVmUAMGvYfgrxDRzEK9nd",
+   "trecho": "Hours after the Bureau of Labor Statistics released employment data showing slow job growth for July and prior months, President Donald Trump fired the BLS commissioner, claiming the job numbers were “phony” and that the commissioner had “faked” other job figures to help Democrats. There's no evidence the commissioner, or others at BLS, manipulated the data, and Trump hasn't provided any."
+  },
+  {
+   "title": "Donald Trump twists timeline of Bureau of Labor Statistics job data revision - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEUHWTEDn05ydlYcl7wpRi8H-euRyo5bopNL2W8MO12otZAa-nj4yt5yHuUmMphOvgajquswHNBV8XgdyL-rjPt9CYnjlDnxlMsenoTNmAE9-Vw8DpyDbUhOE2M45UshV2jv7EoIn4k5godNC2wOjghZwFuje0Pp1bQkF8ub8EkXFjH739YTFIBjnjGH9hCji5VtI0gjCGWQ==",
+   "trecho": "Trump said the job numbers “were rigged” after the Bureau of Labor Statistics revised them “down by almost 900,000 jobs” after the 2024 election. That's inaccurate. The agency's revision was part of a standard, annual review process that happened months before the election."
+  }
+ ],
+ "busca_ok": true
+}

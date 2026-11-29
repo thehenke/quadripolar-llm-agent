@@ -1,0 +1,16 @@
+{
+ "query": "Yahoo Respostas desativado terça feira modo leitura redirecionado página comunicado | Yahoo Respostas desativado terça feira modo leitura é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Yahoo Respostas será desativado em maio de 2021 - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERwW-VAlHQYFAfU9YFtEK6bycKLEKsigoEC8-HsIRbsxEaPrjkc48kgbBO1MJtMSde_MVW2W4bt0quFeKHcr8yVc8T38Y2OCAFK2cUw9109fWAtgasGjbk9BmnYQOD_D3ra-7nsS8W8ymZaTWLn7BVx0kNqDlPQGCGQDZ29aHi7lWaGUkhlhQHMUh-WLkA5BMQs9ryRyw8xYOFSylhFOcQMdREZdBg4XmtJ-7a",
+   "trecho": "Após 16 anos tirando as dúvidas mais diversas, o Yahoo Respostas será desativado no dia 4 maio de 2021, segundo um comunicado publicado no topo página do serviço na segunda-feira (5). A partir de 20 de abril, o Yahoo Respostas só estará disponível no modo leitura, sem permitir mais perguntas e respostas. \"Não haverá alterações em outras propriedades ou serviços ou em sua conta do Yahoo\", informou o comunicado."
+  },
+  {
+   "title": "Yahoo Respostas é desativado depois de 16 anos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUjx7xE7ybB8dl_Xz2_HeedOxCuciUaetj0xMtzBvBY5M3gKrjAI6jiYHtwzoTLDbfB-gwzNW29_yIFgLElO_t-eL4JGCXVXFpilKnQXbXPo43L9rL9u8xf-cOP71c7IhizNn3dZWfyRk_vm7FDxELQxcmA0hFDszmjSTbG68gR6JAfd4H7ffj2Ia27Q==",
+   "trecho": "Criado em 2005, o Yahoo Respostas foi desativado nesta 3ª feira (4.mai.2021). No site, internautas publicavam perguntas que ficavam abertas para que outros usuários pudessem responder. O Yahoo anunciou o encerramento do site no início do mês passado, afirmando que as mudanças “não afetarão sua conta ou qualquer outro serviço do Yahoo“. A plataforma estava disponível apenas no modo leitura desde 20 de abril, sem permitir mais perguntas e respostas."
+  }
+ ],
+ "busca_ok": true
+}

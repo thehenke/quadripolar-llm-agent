@@ -1,0 +1,36 @@
+{
+ "query": "Segurança Presente auditoria desvio R 49 milhões RJ rescisão contrato R 29 | Segurança Presente auditoria desvio R 49 milhões é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Auditoria aponta possível sobrepreço em contrato do Segurança Presente - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfRwxrpoNQSYEB4-XsdsCc53qlL55qaBK7uPhz5bJWSGALzCp1ml8U97CyIb7YZpSoobDCS_smWIsxfFq4bzj_mDc_0m_RzS5Cav7_rG1Toz8woUadzoRYaxWKJ6bm__ZpuxivOcJWeo7Ip3t3qbCaYYxd8_fjKHpxBoFjWoap9bItkN3584xTQ1iqBwqNzD2POgkAgzqDIn3mRl93Kk2OpRtRJr79-bARgmQyZsetnW23Th51UoLAtAIDxX0pzp7ZfVTrZhxO5Bk_lpStzZ_hXUCikysiGuTGM_VjaF5QVuN3ImDWlA==",
+   "trecho": "Segurança Presente: RJ avalia manter contrato de R$ 49 milhões após auditoria apontar indícios de sobrepreço. Relatório aponta que R$ 29,7 milhões foram pagos em menos de três meses por produtos considerados de baixa densidade técnica. Auditoria recomenda Tomada de Contas."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato de R$ 49,6 milhões do Segurança Presente, no Rio - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUu2PFrlU-SolYw2ROPI5gE3emzBovEYYQCwx33oTJUGXgh40gDvI2TgAR2ifWygQF8OABRh9tP8bMDWtLHy0xpEeULskBxZMjG2t_C2qcTAJ_ZY4e5exaw1dFIkPc1_SfgF0A46aS9JiWWYzZ6aEpyOTX6syyWIo7iOTL9wsUykxpYvPUCWgMkIDUTULW01WOklLgxr69n7Bh5lyjL3pJ8Jo-awtzA_E0JMXQxWl-wMcc8ygY8dBlzcXtndZYPoex46HT9HitU0-fsziaUw==",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro identificou indícios de sobrepreço e possível superfaturamento no contrato de R$ 49,6 milhões firmado entre a Segov (Secretaria de Estado de Governo) e a Fundação Cesgranrio para avaliar o programa Operação Segurança Presente. Segundo o relatório de auditoria, em menos de três meses de vigência, a administração estadual já havia desembolsado R$ 29,7 milhões, o equivalente a cerca de 60% do valor total."
+  },
+  {
+   "title": "Governo RJ aponta superfaturamento em contrato do Segurança Presente com a Cesgranrio - Tribuna NF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe_ylXe9YLVGcmwHOmaMfxQ8_E9HHmStdcqkbSu_AGoJSydK-XaLea6XDTTyBKefUEnPfXejPyYt7fp3aIHKxp7cLQ-L8TmepkpTMOG-TGlgnPWgej3U7basKQrzbCFGdzzyoiQOIwiNIZXdkThkqIr-I4zAjURlsoFL7acJXDU3lOql64m7byYJ37YHN2-E14I5zb_PYkqtUFIjyUuHH3zcRJeECPt5pLpxRhWUs=",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro apontou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov), da gestão de Cláudio Castro, e a Fundação Cesgranrio para avaliação externa do Programa Operação Segurança Presente. O relatório, concluído nos últimos dias, aponta que R$ 29,7 milhões — cerca de 60% do valor total — já haviam sido pagos à fundação em menos de três meses de vigência."
+  },
+  {
+   "title": "Auditoria aponta possível sobrepreço em contrato do Segurança Presente - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSFSPoNY9FtM2IpCMhpflRGXpd8oRGWRWOqEtZ3baTDTiV9T6HNWGBW9-IK6BBIu4P_nOAjbM_B0fXHWZ0uFIA3Cij780X0cIHr8pngPwIhffbtb4mtpw1NRBzv6GmkwFmV1KxQ252zURJigx1H9cr9fJXoS4hsDSWWOQiUnAyiKEIdjVn9eD0Q-FwrVY0h8BWynCGF8OW8WgdYSr6UBs-xZyAh43SaFfB-CH7nPv3pZFr0EuVlNMQnrKuVi9wsgQg7wUm39TGcPgywNUEiWPdfs9JUV45ZksCkV95cDA6Yw64gj_HAA==",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro apontou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov), da gestão de Cláudio Castro, e a Fundação Cesgranrio para avaliação externa do Programa Operação Segurança Presente. Diante dos achados, os auditores recomendaram que a secretaria avalie a manutenção do contrato."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato de quase R$ 50 milhões do Segurança Presente no Rio - Super Rádio Tupi",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF8hCBktUSgOO3VHL45iczvP4WDJL6r_Q-MbYZr6Ui1DYHDKge_zyeW72zh1UEV0QMWeW49fFHonohb_h5WNPWb5cVw3LVzxyOadirZbso1sQa_gjcggCI-aVEb9qGFrSUNdQxS9TI0NUJL9DAt-v_DJc8yaBC58BZQIL1wdVFX51f5xr8VRmALLptGa-XlQeh_AgURKwt7p4rp7A837mpMNUGHeKL9ACGQ0yai1z0U71flb3AVheObbU==",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro apontou indícios de sobrepreço e superfaturamento em um contrato de quase R$ 50 milhões firmado entre a Secretaria de Estado de Governo, da gestão de Cláudio Castro, e a Fundação Cesgranrio para a avaliação externa do programa Operação Segurança Presente."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato do Segurança Presente com Fundação Cesgranrio | Rádio Manchete Rio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjKz6Ho7_3_MuxudLY_dAG8PDRcHbkFPNPdy6IzH9rPBtn5QuEhWFy3BeMbePhvN0SJlXM0qnZSSLJdSIrTbv7tJD-8_pbuqs4E8LwFetr3uxYkj74I_Dz2OmWEpOF4Xbm91O13Oh-OFTmPcdQQnUFMyEjM04mWbUl16NLQRu2rpdhrc3FaOV5sa188W_OtVXl_sKVg6nKOnC-95pHFL_PN8Q3AHSYIKqMOyvY77Ny2iLigO3SvG6n",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro identificou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov) e a Fundação Cesgranrio. O objeto da contratação, feita sem licitação, era a avaliação externa do Programa Operação Segurança Presente."
+  }
+ ],
+ "busca_ok": true
+}

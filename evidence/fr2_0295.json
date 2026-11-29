@@ -1,0 +1,21 @@
+{
+ "query": "homem morreu ataque cardíaco Israel vacina contra covid 19 boato | homem morreu ataque cardíaco Israel vacina contra é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem morreu de ataque cardíaco em Israel por causa da vacina contra Covid-19 #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhfDZ5P34onFRHDPQ3h-_8GOGYHdOKvFzIaWWDdAeYFKpFLZY3Lkbqj3uum9lp7EVfj9nNXvb2QSx45dPH-IbrdZox50vr32nG5E6Xb2ItMtESfFSqqfh47mapyxf_r9m6yE1GmtxsbKKxXTLmtRFNXx_pkJLc-hwm-_csTVKbCP5gPxkg8qafUalwo41pMyt0cFue7AA=",
+   "trecho": "(Lançado em 30 de Dez de de de 2020) Se tem uma coisa que não sentiremos saudades de 2020, essa (com certeza!) são as fake news sobre as vacinas contra a Covid-19. Entra dia, sai dia e as informações falsas (e absurdas) sobre o imunizante seguem circulando por aí."
+  },
+  {
+   "title": "Fact Check. Homem morre de ataque cardíaco após receber vacina da Covid-19?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOgTg6zruihZBVxaIyw6C8xhmPZ-8byfft7_lxHPQLG3k3V1RmSXCefm4_zBQ7qACVnDEWqtGCifCFLWDBdw-4krmTzuc_kTDuVRQakZ4s_8POHbioqmOapRvIuyalDUNujy1k3RGFtsA8hD9rYbQsts0XoFrO64F7ixAx8sDMCpYYkX0joaPQJRqe0DZkXWJlLBe1csfWsHxT5B-pQxCY4oXxpoBL",
+   "trecho": "(Lançado em 30 de Dez de de de 2020) Título de peça jornalística está a ser partilhado como se houvesse uma relação entre a morte de um homem de 75 anos e a administração da vacina contra a Covid-19. Mas as autoridades recusam-no."
+  },
+  {
+   "title": "É falso que taxa de mortalidade aumentou em Israel após aplicação da vacina da Pfizer - Conselho Regional de Medicina do Estado do Rio Grande do Sul - CREMERS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnRmQ5F89tdageYxJN3LMETvZkEEi_Oiy_FbCrJqeCxc6_dnU637AtjGGDazn7zZb7fAGQa3qxhbFWnXZfx-cZ2uLZeltSuB_zDlNOMTabvKHO6wI-CPMqGMp1vQOKhrBPa5k8z8y0SuY4suvWwpKukfaCYCfLhHOgCCgz0U1Vv7-t7wmF9wbHIZ8lEkF9NqD90GtR_ubtxspwOCoQg4jP5tnf9HP9zLs=",
+   "trecho": "(Lançado em 05 de Mar de de 2021) *Reprodução da Agência Lupa. Circula pelas redes sociais que a taxa de mortalidade por Covid-19 aumentou em Israel depois que o país começou a vacinar a população com as doses do imunizante da Pfizer. O post reproduz o título de um conteúdo publicado no site ContraFatos e sugere que essa denúncia foi feita por pesquisadores. Por meio do ​projeto de verificação de notícias​, usuários do Facebook solicitaram que esse material fosse analisado. Confira a seguir o trabalho de verificação da Lupa: “Pesquisadores: Taxas De Mortalidade Disparam Em Israel Após Vacinação Contra COVID Da Pfizer”. Título de conteúdo publicado no Facebook que, até as 18h do dia 5 de março de 2021, tinha sido compartilhado por 93 pessoas. A informação analisada é falsa. Israel começou a campanha de vacinação no final de dezembro com o imunizante da Pfizer/BioNTech, e desde o final de janeiro, a curva de novos casos e de mortes diárias por Covid-19 vem caindo."
+  }
+ ],
+ "busca_ok": true
+}

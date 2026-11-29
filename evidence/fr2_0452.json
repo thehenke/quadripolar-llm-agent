@@ -1,0 +1,31 @@
+{
+ "query": "menino Leandro 8 anos desaparecido hoax redes sociais | menino Leandro 8 anos desaparecido hoax redes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mentira: Leandro tem 8 anos e está desaparecido no bairro São Francisco em Guarulhos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs26iWSPQJNi82p7K_fHjczVUjYXksoEuCjXJCQ6vAW36SthHYDn8GC3wzP6ynfYgApJpq4YFK5_Yli0fuOKeunYxMtPZVmQwHYCxnhmdrMYaVS7E2D0i2LEwxpT3KCP-GnRqIOwiVt5d2ajs0tjNWKLvc4rH--rjqiBexEi1NVUjbSF54fSwGfMBVqjZctkp7cMHkBwzu7GfHHmjmuxqeIQS_WeOAbGb0DIEVMr9WBmI=",
+   "trecho": "Boato – Menino desapareceu em Guarulhos. Família da criança está desesperada e pediu apoio para encontra-lo nas redes sociais."
+  },
+  {
+   "title": "Leandro desapareceu em 15 de fevereiro de 1992, quando tinha sete anos http://glo.bo/3xeftSA #g1 - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-9_dYRkbz_gBqT2HNY_GCFvXep6jRZmvNypHiaV_S4bLMVA8c8-Hwl0NlNJTmun1NWqxPAHbV4R1jLDKAdG72AeeKqCGv7LHXWz4wGYA-et_Qrqe7lRcqc7FjboxJG9wcVeOajdUYd3wGvOzYEuNlrmEijMopljICi3xzr56GoUzA7-so9W4MYDWC2_NPFbndx9iZbeA8UpCoQW80r04W6vTpRT41m5Y37ncle2-zy9eUfOWTbeI=",
+   "trecho": "Leandro desapareceu em 15 de fevereiro de 1992, quando tinha sete anos http://glo.bo/3xeftSA #g1."
+  },
+  {
+   "title": "Ossada de menino desaparecido é identificada após 30 anos no Paraná - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPA2Bm6W1o_K1x-l3q-ERyfV2dxKSdzKLucC7RYmUinXr92c8wH8TCdKOhd4actlNjFJZ7csZXjfi_fCkCejlnx1j1YYpdj2lvojVKdDOW8R_OKGzi_5aCMmYhCJu9Af4qPxNEQ1k=",
+   "trecho": "A polícia do Paraná identificou os restos mortais de Leandro Bossi, que estava desaparecido há 30 anos. Peritos compararam fragmentos de uma ossada com o material genético da mãe dele. O resultado foi compatível. Leandro desapareceu em Guaratuba, litoral do estado, em 1992, com sete anos de idade."
+  },
+  {
+   "title": "Mentira: Leandro tem 8 anos e está desaparecido no bairro São Francisco em Guarulhos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVInzMKsWLVRXzO5a81ty5Lz9a75_ra13AzRhTT0hhuLxLZZX7aFGsBWvqwb-huT06oU0_YI4-i3vhvUVf20HfXsZunDm6QC57l0Sk5wzRnSzNxzBE5jUFSk8XrGkeJe4jATbMQb9qKBoA-rElokUE73ovUzbHXtIDD5RfwhLoVryniXB7ck36aAKsjbXXrRIJhLA8egATgQvevWMyn7h6vHdZ4kovt5gZmjrgM1pk0x8=",
+   "trecho": "O boato sobre um menino chamado Leandro, de 8 anos, desaparecido em Guarulhos, é falso e circula com uma foto de uma criança que não está desaparecida. A mãe da criança na foto, Catiuscia Miranda, teve que registrar um Boletim de Ocorrência devido à confusão causada pela história. A mensagem original se alterou, e o boato se espalhou para diferentes cidades como Guarulhos, quando a criança da foto vive em Belo Horizonte e está bem."
+  },
+  {
+   "title": "7 casos falsos de desaparecimento de crianças que circulam na internet - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqJHgiS0zHhBvOIkTpy0__07Bagpqjqx4wdbiHOfbQk_9NNMsSBwLID_1y_0DnnPLsT3NuA-35fR3BwqWpAYobKjGJf9nnqNHT-irY727_dx-G-PabaY1180cEwE4Raon5jTfumUA3LvPgs7bkdvYO6iVfLs-q-kOQZpup_fAuOkp08Ei",
+   "trecho": "O caso do \"menino Leandro, de 8 anos, desaparecido\" é listado como um dos sete casos falsos de desaparecimento de crianças que circulam na internet. A história teve versões em que ele estaria desaparecido em Campo Grande e depois em Guarulhos, mas ambas são irreais."
+  }
+ ],
+ "busca_ok": true
+}

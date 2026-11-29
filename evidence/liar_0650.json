@@ -1,0 +1,31 @@
+{
+ "query": "Barack Obama health care plan 15 million Americans excluded | Barack Obama health care plan 15 million fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "ObamaCare: Two Years of Broken Promises | Committee on Education & the Workforce",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkDXNTBOq0cplm8xse6FjN-Iggll8Cul5x0AaSflBDfoxkztF5mreVmet01HlAVyjWrBbGpoIHn9lQj0L_m3-inDFDdbJMFLEphBWiJqxVxMxC-cFxhA9Gc2V7pKzUVNPz0XceIP_sFBnVL1ry_svl4wIklSq1WrHZhS5a4sQ_aiocw==",
+   "trecho": "Last week, the nonpartisan Congressional Budget Office (CBO) released a report estimating as many as 20 million Americans could lose their employer-provided health care coverage as a result of the law. The report also notes low wage workers are most likely to lose their coverage. This is yet another example of the disruptive effects of the health care law."
+  },
+  {
+   "title": "The 5 Broken Promises of Obamacare - Texas Public Policy Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIdRWnbiDDQO7q7qoSvQMCbr7_OOMUHzS3_mV_bwtK48h842yqCxo73IzBvJzkGLYX16kNve2-znKRAUnRnakjUn_XW_9hYPA1OWV7F95iEKHXx-hFqnpA1zd-IyGiKILB_rTkNpw==",
+   "trecho": "Up to 9.3 million people lost their coverage during the first open enrollment period. President Obama personally apologized for Americans losing health coverage. Politifact named “If you like your health care plan, you can keep it,” the Lie of the Year for 2013. ... Over half of the of the uninsured in 2018 were eligible for financial assistance through Medicaid or marketplace subsidies but chose not to be covered."
+  },
+  {
+   "title": "Debunking Viral Claims",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0ZUPtkrx8u0WS4yP21Zs_mpY_B5FXFHaztMvH-d8gsqaao0R_tT9YS4BubatEu2F3vSTiuuQz8AqXWvnSDqrhB8bFyurqL6bgc7GGYZUm7mJfamrRE1tDG-HHul5JQqCL39DfgTPCgswo_ZaC7G8YukbwJBgsMuUYf1FKxHGR6RdzgOU=",
+   "trecho": "But about 15 million Americans, or 5 percent of the population, currently purchase coverage on their own, according to the Kaiser Family Foundation. An insurance industry-sponsored analysis pointed out that the law — starting in 2014 — will push premiums in the individual market up for some, down for others. ... NBC News reports today that “millions of Americans are getting or are about to get cancellation letters for their health insurance” — and that the White House has known this “for at least three years.”"
+  },
+  {
+   "title": "The Obama Legacy: A Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEpSYVcJUiE9jWze9Q4aCPr0fzE7nfDHGspF1VgL887rH_bFTbsM6uDmnSpjwnA1nXe3ynnRkNx06APF6Z38Bj0YdGbo7yI2YrBXDJrfFxikyNpdFp8WmYOwioDsbUr69ikKKZQJdWG0bMZ-r7",
+   "trecho": "For years, Obama repeated his promise that “if you like your health care plan, you can keep your health care plan.” However, reality caught up with the president in 2013, when insurance companies began to cancel policies that did not meet the new requirements of the Affordable Care Act, and Obama was forced to apologize."
+  },
+  {
+   "title": "Fact-checking Obama's health care speech",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPDTRFcAPlQzJKAmRpHB7x7DPT81XiOE7Nzvqz6dnDFpHcTnSAua1bl8kvX354MkoQJvG-jKnZaDNOlmUK8xqxq7iU8Zd9N8m8Rpe2A5uGpDjuk-gSOJUgT0MZx-m9e9w_lhqmfD74U00QK49jgW3qoBU_ZfiV7y7vcRw9G0SM3A==",
+   "trecho": "OBAMA: \"Nothing in this plan will require you or your employer to change the coverage or the doctor you have.\" THE FACTS: That's correct, as far as it goes. But neither can the plan guarantee that people can keep their current coverage. ... The Congressional Budget Office analyzed the health care bill written by House Democrats and said that by 2016 some 3 million people who now have employer-based care would lose it because their employers would decide to stop offering it."
+  }
+ ],
+ "busca_ok": true
+}

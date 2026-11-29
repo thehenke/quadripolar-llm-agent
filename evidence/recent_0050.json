@@ -1,0 +1,21 @@
+{
+ "query": "Primavera começa terça chuva temporais queda temperatura Centro Sul frente fria frio | Primavera começa terça chuva temporais queda temperatura é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Primavera começa nesta terça (22) com alerta de tempestades e previsão de calor acima da média - Conexão Juquery",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYwM2s-rH5sIQx-FjIPp_XmexUjg3t4ToGT2lHNFELeeF4rLAikipBZZUeUJpPfVzUV6C3eGsT_Dyuhj_SaTtQRuS8QWoB0q_0rMJVRUYkK44B2xVcF-k-dAsuuWrDIcyQUNjDbmgtsRmABaZ_xb0vMamrP8846lg3rJvcbUK9FJ-DgAUGX6yD1iwNJSQE_tdGQJ-dlVneyKZjiFDFeNH4IloH-QSeiQTBkhRwxXMYisTuDSWn9lcSzIhN_Nlj",
+   "trecho": "A primavera começa oficialmente nesta terça-feira (22), às 21h05, trazendo um cenário de temperaturas acima da média e possibilidade de fortes chuvas para São Paulo e outras áreas do Sudeste."
+  },
+  {
+   "title": "Primavera começa nesta terça com chuva, temporais e queda de temperatura no Centro-Sul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJBfganJP6guIfaLzM2AaPxLWNrjAcxrppkvoYY_1ZfpA4AO7ZLaLwYhA0FLz4Z1y5Y210cQs4aBt8W-EKk6TGEhEM2lsK_lPxyJUUo3czY3RW1-ud3G5kdstLoZa-9Jr04QuclEml9qECARDi404u8g3EzRLDpEjFp1H8Sj_47MXNxhBZhoP8f9ZyMcQlg-pLHugCcFM-td5r6ObjnHjcDiFsqR46VPhGY_EgIq12wspz6DFHX2zG2PZ4gIBnc0pPGyvDgUrdl7O28XzV",
+   "trecho": "A primavera começa oficialmente às 21h05 desta terça-feira (22) no Hemisfério Sul e a virada da estação coincide com a passagem de uma frente fria, que deve espalhar chuva pelo Sudeste e pelo Centro-Oeste e derrubar as temperaturas no Sul."
+  },
+  {
+   "title": "Primavera começa nesta terça-feira com mudanças no clima - A TARDE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOkY8RiBTNCMV2n9iVp79C0pmbyScDDkZTmZ8YbZjJ3yjPGVFHiLnGiRVSdDYswNVE4vp_SLXXtUrm50Hf-IAn8RsHpHIHu_3TdkGT7DIx3PAjodiCDVPBvQ-4czUysmkqI2fEhryJ0VRMhQx6ivcWFCYRH6nP3cNOUJ8aTYASPh00Cc6_g9OCHil8G0VZ-aKcEUo0xmUOGA==",
+   "trecho": "A primavera começa nesta terça-feira, 22, às 21h05, no horário de Brasília, com previsão de calor mais intenso e frequente, chuvas volumosas no Sul e períodos de seca no Norte e Nordeste."
+  }
+ ],
+ "busca_ok": true
+}

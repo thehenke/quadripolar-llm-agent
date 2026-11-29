@@ -1,0 +1,21 @@
+{
+ "query": "Aécio Neves campanha presidencial PSDB 2014 Marina Silva Dilma Rousseff eleição primeiro | Aécio Neves campanha presidencial PSDB 2014 Marina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Eleição presidencial no Brasil em 2014 – Wikipédia, a enciclopédia livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK_BGDtncs5pjtokfYpLonQC5xtHMofGMM-BSeVv6nj7owjAESW5js9zb0RpYwpGI3MTuIcv-RN0WsgswpNJ4XBjtgxAsAg48a5l8E7HxFjy0-X429K5mu_ziLugu5dAfzhSJSXTodc7Pa4jAcninAL38BYX9db18N1cR4nesohNlnKn8PVFP_bQ==",
+   "trecho": "Como nenhum dos candidatos atingiu maioria absoluta dos votos, um segundo turno foi convocado, entre os ambos economistas Dilma Rousseff e Aécio Neves, do Partido da Social Democracia Brasileira (PSDB). A eleição foi marcada pela morte do candidato Eduardo Campos, do Partido Socialista Brasileiro (PSB), em um acidente aéreo no dia 13 de agosto de 2014, enquanto fazia campanha eleitoral nos estados de São Paulo e Rio de Janeiro. Cinco dias após, o PSB anunciou que Marina Silva substituiria Eduardo na disputa pela presidência."
+  },
+  {
+   "title": "Dilma e Aécio conquistam 11 capitais cada um, e Marina, 5 | Eleições 2014 no G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG79DZi7tQkB975xLNh4xx6LWXDla5OQQNbXwxiHXf0UgwxIY7FXVkDHCIGcYHp_36pSuX_PUMgHMOzEIkC9Kiu8_RQqZ8FkPB4s-RNLqjDMbEvd_HaXSVrd8rGx7a8Kt5Gub8u5qsJOY7TQXw1gpsv7vL5NsA_cGw32dqWT-3gLQG2BHCrHunU4LPOV8hCT87d_9FN7mYzvBR3GotZ9_GSMQZgq3F",
+   "trecho": "Com quase 100% das urnas apuradas, Dilma Rousseff (PT) e Aécio Neves (PSDB) conquistaram 11 capitais cada um e Marina Silva (PSB) foi vitoriosa em 5. Os dados são do Tribunal Superior Eleitoral (TSE). Dilma e Aécio disputarão o segundo turno da corrida presidencial."
+  },
+  {
+   "title": "Pronunciamento de Aécio Neves em 05/11/2014 - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKSZYcwZVF1n4hBLzzjv53aP5kOiImjpoABWoIYZFxWUcCmPqyjwGnVy4LfSIi3YoR0_6zzuMM0NC7r00wEcSRU3GcXZj-9gi7XBOlbk7CY-JGfp6OaJZClYRQRFSaTsL76uEvc-y0HeSVrRd1dj1SAH10_MNESI37D_9FN7mYzvBR3GotZ9_GSMQZgq3F",
+   "trecho": "Exª, com a Presidenta Dilma Rousseff, Eduardo Campos, Marina Silva e os demais foram protagonistas da sétima eleição direta e livre, pela qual seu avô Tancredo Neves, Ulisses Guimarães, Teotônio Vilela e tantos outros lutaram."
+  }
+ ],
+ "busca_ok": true
+}

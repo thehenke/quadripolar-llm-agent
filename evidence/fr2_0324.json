@@ -1,0 +1,36 @@
+{
+ "query": "hospital referência covid 19 capital fluminense último paciente alta unidade | hospital referência covid 19 capital fluminense último fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Hospital referência do Rio de Janeiro dá alta a último paciente com Covid - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxa8S5Q1dWuATu1EBgbqSGad4PidKlrFqKZ_QywZ9wuw1l4XSYvlgoHGVHPFJWghDYeKAkTsVLAwTwtAOwO1yUJ9MG7B5kg8E84YejX-M2_RbJydheAgJXFzEhN9BSnwZXWBwdwNknqPNTHDhNLTS_h6OY0ou3kXWyFkQOrOL6Ii0iGVJ36s1pKJKpxRpMOD7QEQI79S_xrkj81qyG_6TxnrewBv8=",
+   "trecho": "Nesta segunda-feira 15, o aposentado Adelino Gomes da Silva Filho, de 70 anos, recebeu alta do Hospital Municipal Ronaldo Gazolla (HMRG), em Acari, no Rio de Janeiro, onde estava internado com Covid-19 desde 20 de agosto. Adelino era o último paciente com a enfermidade hospitalizado na instituição, que serviu como referência no tratamento da doença durante a pandemia na capital fluminense."
+  },
+  {
+   "title": "Hospital do Rio referência em covid-19 zera internações - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj-jLifoGWQRl5Wllr9iitPgKZJDTwC-wDIxpixm5ZVUeaPAC-fMN8NIINjAZm4r0PHAR7D1B_RQvKv03d385Xr2C0JWUdkA01p4QPZ-aDJOUzDiIG15HjamIZGK-FtkpAA23hsIcxshYKdPmF9GtXTSIxJ7k3EBKO_7aGsOHjCCKEQzgi0fYnlFIbjLQ=",
+   "trecho": "Designado para ser referência do município do Rio de Janeiro no tratamento da covid-19, o Hospital Municipal Ronaldo Gazolla irá zerar o número de internações pela doença pela primeira vez desde o início da pandemia, em março do ano passado. O prefeito Eduardo Paes e o secretário de Saúde, Daniel Soranz, irão acompanhar hoje, 15, às 13h, a alta do último paciente."
+  },
+  {
+   "title": "Último paciente com Covid em hospital de referência do Rio recebe alta - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTQyz-AeG6ixWSxrK6sbUMIWw9akyBYn1EdM6lqyC-WfovtIBVbeyWveWB8b7BiZzMV6L7b0pAMvvkMbCFkzvFYU2SYZ3jRDUxbrtZSy44jZ0csTb1GDD8RmX--HM26lsamabYW1rdprSLQBUX-BD4OzjURM42KYuTj1FHSF-rK10kGpHeHPkS1aAEmiNoYbzx0ZRmW-U-bVdQBmVlUmb3Nqyu6lE=",
+   "trecho": "O último paciente internado com Covid-19 no Hospital Municipal Ronaldo Gazolla, referência para doença no Rio de Janeiro, recebeu alta na tarde desta segunda-feira (15). Adelino Gomes da Silva Filho, de 70 anos, ficou internado durante três meses na unidade devido a complicações decorrentes do coronavírus."
+  },
+  {
+   "title": "Brazilian MP was angry because new COVID-19 hospital was not operating yet | Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTWQpnHCHqYLvmTyYKZIC8mM2wBaXzevH_1KUaR5YE0JeNr1oprsAxs7MpH8cFy1CXQ0feBGQN2B8VZtftagGhh20pn13a8SrAgdGY5mypYjgJ2Y5tAV99EoeTaCr9OZZjbZLA2VRZRz-zJJtewGcgiTQysVY6HUd2FpQvXZf7pv4ex25b2GYWG9zdqOhv9h8eZtB6j6p9dkY9Y0J_vrk=",
+   "trecho": "A widely shared video claims to show Brazilian lawmaker Filippe Poubel erupt in anger as he breaks into a field hospital that had claimed to have 5000 novel coronavirus patients and finds it empty. In reality, the clip depicts the politician expressing his displeasure over a delay in opening a new COVID-19 hospital. The São Gonçalo Campaign Hospital is among seven field hospitals that the government of Rio de Janeiro set out to build to cope with spiralling coronavirus cases in the region."
+  },
+  {
+   "title": "Facebook users misrepresent viral video of Brazillian nurses in empty coronavirus ward",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLv7VA-2nyRT2WMofnPfmzTQ66LfjkwXWzuTAgYW0jyGToI97eO3VSArZwGxiJVzEi1cbh6dYlicfEa1LwCvr1qzxh2n9bf-7rWXWTyrnwPZEcKzsSgYdTq38_31iN4qmtT5uZo5c4H7CwLKXZaiSKPXMLzq3aJKzpwBb-AuwzZ5ATXPLVPdALrcL7R69z9m9YYWzWvgEaOsrkWpmoYPe2xz60ums=",
+   "trecho": "A video showing health workers singing in an empty hospital ward has been shared tens of thousands of times on Facebook alongside a claim it portrays the “truth” of the coronavirus pandemic in Brazil. The claim is misleading: the clip shows a wing of a hospital in Brazil, which was treating more than 70 patients for Covid-19 in other wards. In the city where the video was filmed, the occupancy of adult intensive care beds was 93% at the time the video was recorded."
+  },
+  {
+   "title": "Empty hospitals, fake burials and chloroquine: systemic disinformation downplays COVID-19 in Brazil | by @DFRLab - Medium",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm5mi47NZU0jKHn2xJbQOaaKB8iGgWkOaqZcTCRub8hAbT0zlSmKHtxJ4Wn93vrbzvehKsPeYna1t3CeoniY32jMuomOdX7itgdcDwqwwxYNq2ma9dZge6VhaTPEQHfQI0jj3MBo-_qYZixsrGtftYuvWEtV43S23EtzbZ8PT7qMSK8fwl_FVSSPxtHVWNv9_Q5Ce7CCyZCrLzbPrlVvXmI7DiQ_gXRoa1JHvscbYh-u_2=",
+   "trecho": "As Brazil surged to second place in confirmed COVID-19 cases worldwide, internet users in the country have been constantly bombarded with messages downplaying the pandemic. These messages misleadingly suggested that hospitals were empty and coffins were buried with no corpses inside them, as well as that chloroquine and hydroxychloroquine were proven cures to COVID-19. The allegations were false, according to Agência Lupa, as all of these hospitals had patients at the time the claims were spread."
+  }
+ ],
+ "busca_ok": true
+}

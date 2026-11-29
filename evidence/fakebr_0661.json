@@ -1,0 +1,21 @@
+{
+ "query": "Tom Catena médico Sudão 750 mil pacientes hospital Mother of Mercy conflito | Tom Catena médico Sudão 750 mil pacientes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Dr. Tom Catena's Extraordinary Example - The Arithmetic of Compassion",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvM84c1VyHDn1ujOkaz93vl9Sceguo5Fld5GuOt54tQyIq5d_fBeDfKA8mnr00q6U_gsqxKu4GbyqXqZ_ruYCv_og5VAy7B0A0w0tFdFD01cuaeB0pHXK-ksXrfLzvkZgdh-DSw34zQPlF8APFG2KgHaYiJBsclejNEN-wYOnkHdsgFIw49iSrYDq1D_1byI3C15z1Uw==",
+   "trecho": "(March 26 2019) Tom Catena is the only doctor in the remote Nuba Mountains region in Sudan, where he is responsible for the health of 750,000 people. Choosing to forgo a comfortable life in America, Tom is driven by his faith and altruism to be of service in a war-torn region."
+  },
+  {
+   "title": "Único médico em região sob fogo cruzado chega a atender 400 pacientes por dia no Sudão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGc7a1drD4nBp8pOZXKQjqsC2KYP9xhURYUsigJCQgIkG0h6dhY3Nv6BbvtrTgxEfFLD-QCSb3Pd6l2IXGMaI0hJHC4ebuUx-rvM8yEYDZPigukpTkP04KGNzfYkEcWZ7meWUKkIsDMu1X7n0dFRFvWCdIR3dpD46dKNgwU6Psl7GUz8zUg-Uijnhed1JgITDa63Fn3Bs-z3iBTLssN9DBwC4fvv2XR-q5dGQA4fYYEomp8FhA45SOnik=",
+   "trecho": "(June 03 2017) O dia ainda estava na metade e o missionário americano, único médico para uma população de 750 mil pessoas, já havia perdido quatro pacientes, dois deles crianças. ... Por acreditar que nenhuma palavra consegue traduzir o sentimento, Catena pede que imaginemos esse dia que ele descreve como comum no hospital Mother of Mercy, onde podem chegar a ser atendidos 400 pacientes em um só dia."
+  },
+  {
+   "title": "'It can be demoralising': the medic with 750000 patients in Sudan's war-torn Nuba mountains - The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuZv5fHqm4lCz4FstERb80qnkJeHTsUIvQcWbheXq-kC93oejAQizYh1C2Wi_jn-FpNNYt6h50fHlSrDiWHPuVBOevYpKWxGKXRko6J2dv1Mvnm5heBsBO32eJxpleYeV4fRPa5BHCyLmkvVoYx-gPQkRDdtrij-GupRH36diKK-YN2c5X_YljygL7yXIV_KcieYc=",
+   "trecho": "(October 23 2015) A lean 51-year-old, Catena carries out all major surgery, delivers babies and gives check-ups at the 345-bed facility, which he says serves as many as 750,000 people living in the area."
+  }
+ ],
+ "busca_ok": true
+}

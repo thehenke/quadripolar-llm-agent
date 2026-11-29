@@ -1,0 +1,36 @@
+{
+ "query": "first states U S build sewers treatment plant | first states U S build sewers treatment fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "History of water supply and sanitation - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpubnzVkjZogsDm8We3oe2NeP9YcIR6g0nQ5sdPAdvHQ9kYI6qlyFI5r_umTTKHzEtGHxle0fFflXepLu4dJ4yOe1btRPfCWyhXDQ9dUyB3juX29dEr72pem1bLHRlrJq1U3Nw5lYNKtnokPmT5pgAcUIua_18Ip1OdNLki3wD",
+   "trecho": "The first sewer systems in the United States were built in the late 1850s in Chicago and Brooklyn. In the United States, the first sewage treatment plant using chemical precipitation was built in Worcester, Massachusetts, in 1890."
+  },
+  {
+   "title": "Rhode Island was one of first states to build sewers and treatment plants - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3nLOtoLwdxBsfBFGvSpQ7Hi5lLvGxKQG7iKQUGuwGLeWf89-MfQivzZTiB0rEPoCu5OUJL3sLu5KUBLwXRjivETFMKxQZXPjz8PGt7CQ5tsBM0WpyLdhqFKnu9x_Lk_5cl7xHDH6iRNCIx_TmqotLGIrAfRDtqkmNFHicqY1p1tfHoMS_acNrymoRwgCKIc1eM-KemPkpVE6y7QdQGcXnUl_-YErCfeE0",
+   "trecho": "(November 28 2010) Rhode Island was one of first states to build sewers and treatment plants.\n... (November 28 2010) And in “Municipal Wastewater Treatment,” Andrew Stoddard says, “In 1886, the first wastewater treatment plant was constructed to protect beaches at Coney Island.” But, hot dog, Providence wasn't far behind with its treatment plant starting to hum in 1901."
+  },
+  {
+   "title": "HISTORY OF WASTEWATER TREATMENT IN THE US 1800's US population grew from 5 million to 75 million PRIMARY DEVELOPMENT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmtNnbdUAsiR83slIzg4LjEmZtRFxjrmPqKHUdvscyl6bAmz_najoERsR8iulQLViCx-i2xiBymi26S1MM7tPwVq4Y4mWNF6TR7o3ZYDV7JR1QlwftWLwgzMFaMdZKAcVC2gnuaYjvKgN1vi-CGTNy6qlnK8FqKlhwPzII30BumZTvJaAmwM50Ce3EpVVSFY4Xr9AxN4ad6PS6f4aoXXOHVVk=",
+   "trecho": "1887, first biological treatment, an intermittent sand filter, was installed in. Medford, Mass.\n... 1901: first trickling filter operated in Madison, WI.\n... 1916, first activated sludge plant, San Marcos, TX."
+  },
+  {
+   "title": "History of water supply and sanitation - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAvy234KNIZGYHIvaQsPfOK6eLw1RccKTvqS2UyzgTVGaSHy2kPm3qau3s9YzEXLhlTYhlp-P0fDhCDfZpPrsyC9grKeKC2QddZNU5v5C1mnxkreFyvHVYrDOluac12rRYhMqi8JG69vbfbCmtU1H7s-yRiuCvyF97zeQX4MWR",
+   "trecho": "The first sewer systems in the United States were built in the late 1850s in Chicago and Brooklyn. In the United States, the first sewage treatment plant using chemical precipitation was built in Worcester, Massachusetts, in 1890."
+  },
+  {
+   "title": "oldest sewer system - Historic Towns Of America",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpSn6sYs0yBDGSThSuyHVI5BnnVjcWHPVsx2JEicsPrY7K3KGRUhbFoFaTZVkEWvGzENfp6hTVPjyiLbSl5AUqJ7fx-sBVrr8PDXtefflnCUH4usRAKFKt2wqj_EDT6V42xv6I2NpeGkNl-GBZh2aymA==",
+   "trecho": "The oldest sewer system in America is in Williamsburg, Brooklyn, New York. Brooklyn introduced the idea of sewers in 1857, and Chicago not long after."
+  },
+  {
+   "title": "HISTORY OF WASTEWATER TREATMENT IN THE US 1800's US population grew from 5 million to 75 million PRIMARY DEVELOPMENT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF76ghAKL-aM30w_cefqUmfybJo5Mq3wx7QuXRxlRLFwaCy2G3Gk9Ch6ZNxHZN7wQaqya-bY-vznumWsbtyzlSX713x-iyqsBeOjvBNW6yxeb3SiWqi9xdhLx42JVMXjd6qa9uulRPIz2qhWLTOsW464qmqJTKYulFaCwy4ja7F4DZcvh4bMr5Enc0_5S4SwliqDI-7DFx7Rw0-5q8l12maaVk=",
+   "trecho": "1887, first biological treatment, an intermittent sand filter, was installed in Medford, Mass."
+  }
+ ],
+ "busca_ok": true
+}

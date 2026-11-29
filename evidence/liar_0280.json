@@ -1,0 +1,21 @@
+{
+ "query": "delays DNA evidence processing state run crime lab six months backlog | delays DNA evidence processing state run crime fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Making Sense of DNA Backlogs — Myths vs. Reality - GovInfo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFASlwRmg9f-gKItYYYffVU8XmkGy1UIP9Fjr2qMtdCMMAoj9mt9GNX0LwI5jyRxOEPo6_94QFH1vfH4aN9mRnq5L0KM9qA6FTgKdnnHDUeuZXTpZLuMzDFgNIVlVXMtDxIXqA7mdc4G9Gm9FYxx3oJoijhvU7lyUPbRykMhARQw8mmGgIAgOmEIKcZD7_Qh173g7rAKP-OeaNp",
+   "trecho": "Delays in processing convicted offender and arrestee samples may occur at several stages along the way: the analysis, the review or the uploading into CODIS. DNA backlog reduction issues are a function of supply and demand. Crime laboratories have significantly increased their capacity to work DNA cases, but they have not been able to reduce backlogs because the increase in demand is outpacing the increases in capacity. There is no industrywide agreement about what constitutes a backlog; NIJ defines a backlogged case as one that has not been tested 30 days after submission to the crime laboratory."
+  },
+  {
+   "title": "Forensics are the linchpin of crime shows. In reality, lab delays are creating nightmares for innocent people - The Independent",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjHSl8BM-SfgOcIBXhBpexOU3El1kZE2W9bMARkQA-cDGOgRfT3FFb8A7byzHipEQKT1jhzVoZeN91YN-CgnJaaUkuuAwt0iKWtLl45x5ZB7NgduI1n30dnv_zFngk9Xi_oyZ6PD7a_ZtWW4HfypKBZjNd7JYUhp3lLFHDV5vpXB93u9dD_NlR-F6JNWJqujD3G9DgR3bn",
+   "trecho": "Delays at forensic labs now cause lengthy backlogs that hinder criminal cases, leave rape kits untested for years, and, in many cases, prevent justice from being enacted at all. During the pandemic, there was an increase in domestic violence as well as sexual assault. Not only that — we're looking to reduce the historic backlog of things like sexual assault kits."
+  },
+  {
+   "title": "Making Sense of DNA Backlogs - Myths vs. Reality | National Institute of Justice",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1Id5Z0qbZY9zV9XTcE0W6350hUc9JKtTU78twK0ckAat4RsYTgdjEsDc-CG6rLxT_xgDA1WRL4Conwx2UL2URIrYOA8nDmHVbx34Sqm7alCU06VlhL8cld_Gflu9BUrUlZ_sqOrUIfrTtHSBhIMxSfU0zY8r9R0BQtyO15mHf7nnHZUVKbCedyg==",
+   "trecho": "Delays in sending evidence to forensic laboratories and further delays in analysis slow the criminal justice system. In worst-case situations, such delays can contribute to added victimization by serial offenders or imprisonment for people who have not committed a crime. The National Institute of Justice defines a backlogged case as one that has not been tested 30 days after it was submitted to the laboratory. There are two types of backlogs: (1) casework backlogs and (2) convicted offender and arrestee DNA backlogs."
+  }
+ ],
+ "busca_ok": true
+}

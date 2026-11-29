@@ -1,0 +1,21 @@
+{
+ "query": "Bolsonaro cursos Humanas EAD ensino à distância universidades federais promessa 2018 | Bolsonaro cursos Humanas EAD ensino à distância é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "'Vouchers', ensino à distância e universidade paga, os planos na mesa de Bolsonaro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBkwvZLVQADmbyY_xBaAWtJMCh8UTlnEHSoluxXWfk_l6aUeHjyWFSpRjRpkFfsO5RtsHlecDxForVlzz5QN0iDFfTNp8KDPHe7cmaMeRKerLBEnt9eoDL6CxG9GETjkXjjm9dqmkX-pZ05jrOJyXu08nUFJRl9Qmq1GoFkSrJq-PW1n5kNg==",
+   "trecho": "Enfrentando a resistência de setores da educação, o ensino a distância (EaD) é um dos pilares da proposta de Bolsonaro para o ensino superior."
+  },
+  {
+   "title": "'Vouchers', ensino à distância e universidade paga, os planos na mesa de Bolsonaro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBkwvZLVQADmbyY_xBaAWtJMCh8UTlnEHSoluxXWfk_l6aUeHjyWFSpRjRpkFfsO5RtsHlecDxForVlzz5QN0iDFfTNp8KDPHe7cmaMeRKerLBEnt9eoDL6CxG9GETjkXjjm9dqmkX-pZ05jrOJyXu08nUFJRl9Qmq1GoFkSrJq-PWn5kNg==",
+   "trecho": "Tanto ele quanto Paulo Guedes mantêm empresas que atuam no ramo de EaD."
+  },
+  {
+   "title": "Publicação distorce fala de Bolsonaro sobre EAD; vídeo de 2018 foi cortado | Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQCZpJGNssmSdC-leW6e9QzZS4Zk7QYC4OJfRFBF7BH8vrfkl5c1YgEZmOtpG-EncVpLbQSpKtFQ6mdkNdvfEcgMV5ZP51V3daW-C7DO-9E0cdbBJ9va20KHp9oMOJ7e_IAOfE3vQg",
+   "trecho": "O trecho de uma transmissão ao vivo do ex-presidente Jair Bolsonaro (PL), de 19 de outubro de 2018, foi recortado para sugerir que ele estaria defendendo a implementação do ensino à distância (EAD) e a demissão de merendeiras e professores."
+  }
+ ],
+ "busca_ok": true
+}

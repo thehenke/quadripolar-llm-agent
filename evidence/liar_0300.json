@@ -1,0 +1,21 @@
+{
+ "query": "Tim Kaine raise taxes 4 billion tax increase proposal | Tim Kaine raise taxes 4 billion tax fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Donald Trump says Tim Kaine proposed $4 billion tax increase during first week as governor - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVciessOoygl73enozzKfwoYPzTNHu8K3tb3zWIQjxSSG0Gcvkly4gKPBXQGaiGYKFYHzRfyOFoQch9WfNCPiV3feJb9PRdQUa3ur6TMGWF4LLY60qkh_9WxrH3CFjxSd2HaUx4bvTGKhNjRMCSLqjwVi0jn0ZU8K-WQmLKXyEgnCsPfxjLS6-66D13BWtM0415Js0xp5OlX4hSd9Jl5ZG6h8zzAEVPfNR",
+   "trecho": "Donald Trump claimed Tim Kaine proposed a “nearly $4 billion tax increase” during his first week as governor, which PolitiFact rated “Mostly True.” Kaine, six days after taking office in 2006, did propose a plan to raise about $1 billion a year for transportation, and the “$4 billion” figure was the projected sum over four years. The tax package included raising levies on auto insurance and vehicle purchases, and increasing car registration fees, which would have affected people with taxable incomes of $17,000 or lower if they owned a car."
+  },
+  {
+   "title": "Latest Fact-checksTim Kaine - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgyz-HPVEGlBtCiMivBfGEMzieZDk2UN62xtqDYP9lG4T0Kgbu1dC0EiqJ6skyeRUzTIBznU5HhK3-0smGn7qvyhxyLxXYTxISuDwxKPE4mtcEb3_9vJSqeMPYWeZz6i55-FyjntPQF9PuWYHDglSiWkk0k176-w==",
+   "trecho": "PolitiFact rated Mike Pence's statement that Tim Kaine “actually tried to raise taxes by about $4 billion” as “Mostly True.” This entry also notes a “True” rating for George Allen's claim that Tim Kaine, as governor, proposed tax increases on people earning “as little as $17,000.”"
+  },
+  {
+   "title": "Virginia Republicans say Tim Kaine broke campaign pledge not to raise taxes - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDFDc90Qls4bD3Y5O17gDARfFsVeIi1ZLTDPa0NK2vkr0fn6FoDPXlImd8hbkVI0ksGeyyeD0TWggDYrLmla3R7BHqazvC0ylZPWXR4g-fvDXfLBeRz1Ym5QRTjA0Z5SNjvYjQ_Fd8IbhKEt9q_vv1KoJ6jly7mDsjaMbbUV__gSNXSbcgKGfKETstPI-_Ts-pUCmblMsKEeNrXi5IfqQAaFfxpnhFSpndNPyfHPWaXcpoJAkD",
+   "trecho": "Virginia Republicans claimed that Tim Kaine broke a campaign promise not to raise taxes, which PolitiFact rated “Mostly False” (originally “Barely True”). Kaine did propose a $1 billion-a-year transportation tax increase on his seventh day in office in 2006, but there was no clear evidence he made a no-tax pledge during his 2005 campaign."
+  }
+ ],
+ "busca_ok": true
+}

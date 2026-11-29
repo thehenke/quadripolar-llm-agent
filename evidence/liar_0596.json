@@ -1,0 +1,36 @@
+{
+ "query": "five studies tax plan cut rates same revenue no middle class tax | five studies tax plan cut rates same fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Wyden-Gregg Tax Reform: More Progressive and Roughly Revenue Neutral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEcKhloO0We7vIyaGWL7RIuZtH4MXzUiYXRL-qkukcmL4v3UHAq-yoe8nF-LjcM9aGCzpsvOadTI56L6fTHoPx6NaZGgy74_ae4RHMtp3WgSI0_pIjwilorYD2xevFYbOCaSBk2hnFL7KNddBgNYlNpMibCRDBKNvbYnU2cjHpEXNqBHeh1JnTV4GKvh0OaVjgHZ3gliy8Zk9476dCcfP7YQ==",
+   "trecho": "The bipartisan tax reform proposal of senators Ron Wyden (D-OR) and Judd Gregg (R-NH) roughly breaks even (as the lawmakers intended) and makes the tax code somewhat more progressive, according to a new analysis by the Tax Policy Center. The reform plan would modestly cut taxes—and thus boost after-tax incomes-- for typical households earning $100,000 or less. Typical high-income households would face bigger tax bills."
+  },
+  {
+   "title": "NBER WORKING PAPER SERIES FROM FLAT TO FAIR? THE EFFECTS OF A PROGRESSIVE TAX REFORM Nicolas Ajzenman Guillermo Cruces Ricardo P",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-DTr-FPoXmc1yqAz7CswnZ8TdYdh7a3kRjjf1kcSMsg_tUnFd8R5JODfV7NvBr4g4mM6a8f8_Lirzyg1PgdtK61RJ4iPgaI56W5jlwZZey2o4QRQzqDTISqcl54CiJsYoKr9uhysgK2ymZDpTg-d2VHdRGBcYPPqY--zDg==",
+   "trecho": "In January 2023, the municipality implemented a progressive tax reform intended to be revenue-neutral. The properties at the bottom 37% of the value distribution received a tax cut of about 30%. Middle households, who were not directly affected by the reform, may have adjusted their compliance in response to learning about the tax cut for the poor and the tax increase for the rich."
+  },
+  {
+   "title": "Does a revenue-neutral shift from indirect to direct taxes reduce inequality? Evidence from high-income OECD countries - IDEAS/RePEc",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1HYzJLb6XHskUbwyxhfqMvXEp0nY2GKPAmS4P4QR8kHT5LFIjekS-QjerDPhG6gnc_V14sUcYl1i7GqATC7qLxZoAMqKAXJxJgNbhQPOelW2fpRsBTxbF64_jvQABUeZ5nddau3fwPBv0mPHmZdl-CkFlq8FC30Q2HX43AmAyFe-ILEJDlB3AKY==",
+   "trecho": "Our findings indicate that a revenue-neutral shift from indirect to direct taxes reduces income inequality. Changes in personal income taxes—followed by property taxes—have the most substantial effect on reducing inequality among tax instruments."
+  },
+  {
+   "title": "Debunking 6 Myths About the Tax Cuts and Jobs Act | The Heritage Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-AyKu4Gu0AcB-QcjDfYHMl8NcQDBjtpp-TxqkOGg9dqMMfVykshQ5BroEvJs0rjm__xN1D9cuwqX0XRZiJM4voVV7pItf3NGokvjbG1kiBq5LMFhiDa-2tAvvzxBZfVyhMDZg44G42TlUxNHYEJdFTmY_nsbZhtbKPyI88fvGMu0pfOqGII6UQkLdAgmMvFDSQDkhn7E=",
+   "trecho": "IRS data confirms that Americans in every income group benefited from lower effective tax rates. Average effective tax rates declined by 9.3% (about 1.4 percentage points) in 2018."
+  },
+  {
+   "title": "The Pinocchio Six: Myths, Lies, and Debunked Claims About Taxes - Ways and Means",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7AeqcQ4bEuzsYWQu3ga63cY9snaA8V_GF8MxtcoNXQ4ltjCTMb22uOOnWP7pjwIoVTzjnej7K_Ghtoy1YyxEGrf5La48vboywXNmq7uK6sbLzclGR-8A5t6jxBesIlDrVGpH7kotOjeokBC-0ijJuXPf84M1GPsdqOYLvzApo8MolSaJp2j5w2DOYToYh8t0VnN8_ffzhg0qxNgEUcMpPC8E=",
+   "trecho": "False: “83 percent of Tax Cuts and Jobs Act (TCJA) tax cuts went to top 1 percent.” The Washington Post gave this false statement “3 Pinocchios,” calling it a “zombie claim” and “galling.” Politifact agreed, calling it “misleading.”"
+  },
+  {
+   "title": "Perry's Dubious Tax Promise - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlArDKACM4fePskpMMXziLvR6SV82RPkhPNRMmRfbliz-9fPxpJkFwTfhcrmsnsFoSEqWKy1FNkcgDs3tXE_yufGYKwygENTQ9KJOHCg44BcLaoxfsqBQL8CiNgl6R4oEbkEQ4Ez4PcjprnPV2NesSYipa09Hc=",
+   "trecho": "In his speech unveiling his proposed “flat tax” overhaul of the tax system, Rick Perry promised that “taxes will be cut across all income groups in America.” But a newly released analysis of his plan by the nonpartisan Tax Policy Center concluded that many lower-income persons and families would see their taxes go up."
+  }
+ ],
+ "busca_ok": true
+}

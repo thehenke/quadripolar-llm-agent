@@ -1,0 +1,21 @@
+{
+ "query": "acordo UE Brasil exportações maior parceiro comercial Europa corrente comercial US 38 | acordo UE Brasil exportações maior parceiro comercial é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Comércio entre Brasil e UE bate recorde durante vigência do acordo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh8XjK4bgNeZTgvJ8RP7WP_s_TF58i_yI78oxWhhX7FwUg4PKP-NZ5V_HX_M_IQ50myxcjEPiaa-vIWRoQxOaMJBHe4XP4Xix-X1bEH5_2dvSsBfviAnlrolqY_xcjBGJaKb3aRpgWgwGmCUJVk9N9JXnTCslaxGHk1veGZoW2YwWCjTw3yT7EhH0R4RB723RrKZVCRLgsy8tzoXYGjaXb0-AROvJ6aHaLR2Iy18Xs0TunsY17iV_h",
+   "trecho": "Entre maio e agosto, corrente comercial bilateral alcançou US$ 38,9 bilhões; valor histórico foi impulsionado pelo crescimento das exportações brasileiras."
+  },
+  {
+   "title": "Comércio entre Brasil e UE bate recorde durante vigência do acordo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9D4oiyqmYYhdIP8wdhGp28HjV5CjsJRfaQGczsF_SBNM_VYhs_I1aii1vY3eVvg-7vtnEktI19bih-BuGJ1eyUjVg05HQ2JcIxqLDhmqKoA8N0DERoWdkpLnzSAxsOY8QJq9_MVbAksQWVdpv64nA21n2L1-uBnxsT_rPZZsHD-xWDMR68A3uU4aeNaYSyPwfiYNlwaBkEttnbPUZZ1HUgfdgs7L6L8J2NJqmsfLuJ3-ZUQjm3EoICDRiFdzzaT4gbQDCaA==",
+   "trecho": "Entre maio e agosto, corrente comercial bilateral alcançou US$ 38,9 bilhões; valor histórico foi impulsionado pelo crescimento das exportações brasileiras."
+  },
+  {
+   "title": "Acordo de Parceria Mercosul–União Europeia: impactos no comércio exterior - Macroex",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFS_gcc4Eigqw-xSlUNDMz0k-W-lMZ3iIM01PtWrrRg1RfL0kqpJwOvteG1xTQhn8cLJmbXqRlRGjVDD4v8DkexgKUacZIXJKftfxq06m0V0jmc5ZpU9oF-l2rYTmFID9Rq44pPzrTwbqEK0MHewe572DgfcKRdy_NEZSlH6R7a9uyRJi9zMXG",
+   "trecho": "A União Europeia é atualmente o segundo maior parceiro comercial do Brasil, com uma corrente de comércio de aproximadamente US$ 100 bilhões em 2025, representando cerca de 16% do comércio exterior brasileiro."
+  }
+ ],
+ "busca_ok": true
+}

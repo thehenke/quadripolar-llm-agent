@@ -1,0 +1,21 @@
+{
+ "query": "gastos campanha presidencial 2018 dados falsos imagem Meirelles Alckmin Haddad Ciro Marina | gastos campanha presidencial 2018 dados falsos imagem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Meirelles gasta R$ 54 milhões do próprio bolso e tem campanha mais cara - 09/10/2018 - Eleições - UOL Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbtcxahS6MWz7YIAodgeEc7IAr0HriBUwAvacIA8gymuZTZowbdXwBhjknZ2o2eQowBH2D9u5a0oL1asJDmYfup4wNlXANch3aU4KwtWbaCr8ZipB3Mq1J8tGu5RY8aB9g8f2c_Iu2_0RpfCRZF1OgDNCAWnaCml0rvWs6Tu2vmCql8vbJG-T2kjPe2_IuGCwtWP8edfpXK75xxXUYHTcl34ig4goczeoz5CvAZ5Rt5RcXew==",
+   "trecho": "O emedebista Henrique Meirelles concluiu sua participação na eleição com a campanha presidencial mais cara até agora, com R$ 54 milhões bancados de seu próprio bolso no pleito. Quarto colocado na eleição, com 4,8% dos votos válidos, o tucano Geraldo Alckmin está logo atrás em arrecadação, com R$ 53,6 milhões obtidos, 99% vindos de seu partido. Haddad (PT) arrecadou R$ 28,8 milhões, Ciro (PDT) R$ 22,4 milhões, e Marina (Rede) R$ 7,3 milhões."
+  },
+  {
+   "title": "Candidatos à Presidência já gastaram R$ 130,4 milhões na campanha eleitoral - Jornal Opção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDZs9vJf3kHHh9TqxTEyKW_zeNos2A1bK6PkbSyKfB-m88jAGhyiuHbRhmBbv3NiJE4snMwsFWecud7BrCEchr_UAJmeGOME3FV0wPfqBTa2j3MFw9kLVeLbZiNowR6uy8wRMttMSQFoKTPU7a0eodzaUQ1yodhf4Nu-xEWtNiUT6-8XN0e3JS5CvuRFy3myivR62--eD4skpkSp3DBhqeJrveacRXzOauno=",
+   "trecho": "Até agora, o candidato que mais gastou foi Henrique Meirelles, do MDB, que destinou R$ 45 milhões para as eleições, financiando a própria campanha. A campanha de Ciro Gomes (PDT) recebeu R$ 20,2 milhões e gastou R$ 8,4 milhões. Marina Silva (Rede) arrecadou R$ 7,2 milhões e gastou a metade desse total. A campanha de Haddad declarou despesas de R$ 450 mil com impulsionamento de conteúdo na internet."
+  },
+  {
+   "title": "Gastos de candidatos à Presidência em 2018",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN0vrOuzM4SJeir0FIG0LDOvhMAAgN3aSBw-6FUF-aHM1xQgXT69bUbVDB4hRIJrN1ZuJNrFXQE0diZa6VVX5VdNY8aQu8PDRbJs2rbarbPA6dxg0yKjB20n0xWIJRlpM",
+   "trecho": "Geraldo Alckmin (PSDB) gastou R$ 51.595.607,44, Henrique Meirelles (MDB) R$ 43.352.456,91, Fernando Haddad (PT) R$ 12.019.711,45, Ciro Gomes (PDT) R$ 8.374.634,38, e Marina Silva (Rede) R$ 4.958.030,60."
+  }
+ ],
+ "busca_ok": true
+}

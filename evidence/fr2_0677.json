@@ -1,0 +1,36 @@
+{
+ "query": "Bolsonaro veto fundo eleitoral R 2 bilhões sancionar LDO inflação parlamentar | Bolsonaro veto fundo eleitoral R 2 bilhões é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo anuncia veto ao aumento do Fundo Eleitoral - Portal da Câmara dos Deputados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB5Za1dBPQnssfqX8wm7i-Hs16Zfpu1iHx98qHSYYsht7lrlJgQYTtn-J6cRoWr1zThSfbq_EPiRYkl3OQOnZdjwSnaJ6PtYBP8_lgMIGUcsAEIPF6vcbkh_iKbqtp2Pjlyc2RzteNbVVonXFkuGoaa01vnAHpk2wQ9fGQEr-V5bDO4WQRdv80ff0_EOA2jGYHpGmnanTR2w==",
+   "trecho": "A Secretaria-Geral da Presidência da República encaminhou nesta sexta-feira (20) comunicado à imprensa anunciando que o presidente Jair Bolsonaro decidiu vetar o aumento do Fundo Eleitoral e as despesas para o ressarcimento das emissoras de rádio e de televisão pela inserção de propaganda partidária. O projeto da Lei de Diretrizes Orçamentárias (LDO) aprovado pelo Congresso poderia elevar os recursos para o financiamento da campanha eleitoral de R$ 2 bilhões para R$ 5,7 bilhões. O prazo para sanção da LDO termina nesta sexta-feira, mas a sanção e os vetos serão publicados no Diário Oficial da União apenas na segunda-feira (23)."
+  },
+  {
+   "title": "Bolsonaro veta artigo da LDO que previa fundo eleitoral de R$ 5,7 bilhões - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfUyiGQk0cywrx6YTRsdyU-dpD0imu2Sqa6hVuu2X6dBQbl3JuU8OBzBnksGBrad_C93oLRuO2ruuig1N4viILHzeQ9ynL2e2DPk6eymitzc5l9QDIvBFK1uF7rCg1yppEoboZiHA3znjRSjFgoXSGLtMRP_VvwInt1bmz6vnmcnp5gOlYFnI3Xj04fwIM8MYupYPSyIkfyr4oPlt_LbCiWOPFdyHPCd0=",
+   "trecho": "O presidente Jair Bolsonaro (sem partido) vetou a regra que pretendia ampliar em 25% o fundo eleitoral, para um montante de R$ 5,7 bilhões já com validade para as eleições do próximo ano. O prazo final de sanção da LDO (Lei de Diretrizes Orçamentárias) se encerrou nesta sexta-feira (20). A tendência é de que, na LOA (Lei Orçamentária Anual), o presidente reajuste o fundo eleitoral pela inflação do período, chegando a R$ 2,1 bilhões."
+  },
+  {
+   "title": "Bolsonaro sanciona LDO e veta trecho que previa fundo eleitoral de R$ 5,7 bilhões, diz Planalto | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGli5bU5aPc53hv-hCr1AMqJQ35RJp_pa_fMXyUsxfIPjMXnuxIwkFBWg1BejIZP74Ky_vXiEO59AmZ1VvxNBNO7RWN32GtPKnCyRoX7Vi2J2zGdv22Eoa_wQxJkzvmGc8_8eUv_DLLu1goWU6y9WRV46ZQfoBtmvqBQbNegZpQlGIOeniEWT74bpZwUX0GtL9iKS9nibrl0zvC-CYkO-Ee7-EX3Ro93LsGPg3DPq9AG633o9WG1zl0hyoxwyGKss767_BrkvxQp9WH-2xr16Q=",
+   "trecho": "Nos cálculos de técnicos da Câmara e parlamentares, essa composição elevaria o fundo para R$ 5,7 bilhões – quase o triplo dos R$ 2 bilhões empregados nas eleições de 2018 e 2020. \"Dentre os vetos, o presidente da República decidiu barrar o aumento do Fundo Eleitoral (Fundo Especial de Financiamento de Campanha) e as despesas para o ressarcimento das emissoras de rádio e de televisão pela inserção de propaganda partidária\", diz o material divulgado pelo Planalto."
+  },
+  {
+   "title": "O veto de mentirinha de Jair Bolsonaro - Revista Veja - Assine Abril",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS-XjYy5K9YBWUjcTge5BXXviRV5Z4J4-SyEVK2Hmyid6MIBuIWnmN_AbVWMZd6LEH7FG24GckqtIIjtVm1nDwU1BHOCGNNbOQ_uOu-ZuVhWz4BBTry8TZQWNyF-FuQ09Tdx6_uwSSsLNLAF6yvRIPqDKVfY8jU0pxvRjtmByRwtT3WpLl379CWsWgCALo_eqaog==",
+   "trecho": "(December 17 2021) Com explicou Maquiavel, Bolsonaro vetou o trecho da Lei de Diretrizes Orçamentárias (LDO) que destinava R$ 5,7 bilhões para o Fundo Especial de Financiamento de Campanha, conhecido como Fundo Eleitoral. Se o veto do presidente fosse mantido pelo Congresso Nacional, o valor ficaria nos mesmos R$ 2,1 bilhões da ..."
+  },
+  {
+   "title": "Veto de Bolsonaro mantém expectativa sobre valor do fundo eleitoral - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXuSBxlfdagwIWNe3B1NIOs7IP2SnoDwg1ttDK3MTw_bP_yQZtCiqoeVTp3d4vBf9Ik06mACzA9dfwxy1zdVQHmBT1AkYtHt7K3mLDI79ga0URZTRlojLYiZ49jEJbAf_k5M3wQqKiFoxl9B8Ocwb4bzF9TT-rHvviC8mQVMzU7i2bMk9nGtIaKKGvthI0-d_YWtbaDGxltIm-MKiOm_9K1NKj6SY3XGKbGfidqTkOsOvYETRO0v6MvU0=",
+   "trecho": "(August 21 2_0_1_) Enquanto não for aprovado o Orçamento Geral da União, o que geralmente só ocorre em dezembro, os brasileiros vão acompanhar com grande expectativa as negociações em torno da fatia dos impostos que vai bancar a maior parte das campanhas eleitorais de 2022. Afinal, nada menos que R$ 5,7 bilhões foram destinados às despesas de partidos e candidatos no Projeto de Lei de Diretrizes Orçamentárias (PLDO), uma espécie de prévia da peça orçamentária federal, aprovado pelo Congresso recentemente. Esse dinheiro foi reservado ao Fundo Especial de Financiamento de Campanhas (FEFC), o Fundo Eleitoral — ou, simplesmente, Fundão. O valor acabou inteiramente rejeitado pelo presidente da República, Jair Bolsonaro por meio de um dos mais de 40 dispositivos vetados na Lei de Diretrizes Orçamentárias (LDO), que define regras para a elaboração do Orçamento de 2022: a Lei 14.194, de 2021, foi publicada no Diário Oficial da União desta segunda-feira (23), mas noite de sexta (20), o Palácio do Planalto já havia distribuído nota oficial anunciando o corte. De acordo com o Ministério da Economia, o governo precisaria reduzir despesas primárias e emendas de bancadas estaduais para conseguir alocar o valor para o fundo especial. Segundo o Poder Executivo, isso “teria impacto negativo sobre a continuidade de investimentos plurianuais” — inclusive nos gastos previstos para o combate à covid-19. O presidente Bolsonaro chegou a cogitar a possibilidade de veto parcial desse trecho do projeto (valor do fundo eleitoral), com o estabelecimento de um meio termo entre os quase R$ 6 bilhões aprovados pelo Congresso e os R$ 2,03 bilhões destinados ao Fundão em 2020, mas o veto parcial, nesse caso, é legalmente impossível. O montante alternativo era situado entre R$ 3 bilhões e R$ 4 bilhões, assunto que volta agora à seara parlamentar. A mera correção pelo Índice Nacional de Preços ao Consumidor (INPC) projetado para 2021 e 2022 elevaria a verba para R$ 2,2 bilhões."
+  },
+  {
+   "title": "Após indicar veto, Bolsonaro sanciona fundo eleitoral de R$ 2 bilhões | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_uhSfgQeZR2zTOsDP5dxcZTZ1HOIHPwTtkua3CpV60dpj2n-DAa8mdILpWLg0MRAVxUcQ1D5YTjAFVy-e03FfW7-rpS-f4cb83mXIcbBWkLFLc4oWfzH76c33cNbtphnVk24dDQXDU4wfV1V-Jw02xZchHLbSV6KdtmuPid5URcwBFu6DPwMfuaQlGMeNeChdCh3kwCRT5_fujRGUFKMrCInATEEeyi0SNANTaTQmI2kNN6q7",
+   "trecho": "(January 18 2020) Previsão de recursos para o fundo está no Orçamento de 2020, que, segundo o Planalto, foi sancionado pelo presidente integralmente. Bolsonaro chegou a indicar veto ao fundo."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Datafolha urna número candidato presidente TSE voto nome Lula Flávio Bolsonaro | Datafolha urna número candidato presidente TSE voto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha: Lula tem 40% e Flávio Bolsonaro, 36% em 1º turno; rivais empatam em 2º turno",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHudK8ZfX3Ec1fNMBUquMaYheNKeEvGaY9IyKCfETUzg1Q8ThJ_MLiKFIHzBRuhaWl4QAEevoI4yFBvFKRJorU_TwF1f7_20vaCrkIAJGUd7zLfZLnZ_79hEnSyYx1mnlM_NQWjVLVSJp_U6FWkQOj84HvsFxbofErnCpWwbMJ6SI1rPw9AB4hY_Wo7Sb-KzBCRcvvROapT9MaheUtuoJ3jZDFDFJBYmpbQm57-R7lONGtAquAdT3hhoyw1KczRubk=",
+   "trecho": "(September 24 2026) Ainda assim, os números do Datafolha desencorajam a crença numa vitória agora se o pleito fosse hoje —nenhum dos rivais à frente chega perto dos 50% mais um voto necessários para matar o jogo. Na pesquisa espontânea, aquela em que não é apresentado o disco com o nome dos candidatos, há estabilidade: Lula tem 36% e Flávio, 27 ..."
+  },
+  {
+   "title": "Datafolha: Lula vai a 40%; Flávio Bolsonaro fica em 36% | Blog do Esmael",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYCpuxqBwW-RCq3ZiSoAvHEQSZeTEdlmvdXR_BK5QQDbV93JENa-hhGmYHqpCpGjdr7SX5jzYqnyraO3DR0sCOTBHNtMAa1DjTS2PR5OeXL0V7KZ2zMUIuhyb45d-c1vgMGC-osO3dmb2_ii01xWgO8b-_EdS5Wy4TTp8JxuSLsps=",
+   "trecho": "(September 24 2026) O presidente Luiz Inácio Lula da Silva (PT) aparece com 40% das intenções de voto no primeiro turno, enquanto Flávio Bolsonaro (PL) registra 36%, segundo pesquisa Datafolha divulgada nesta quinta-feira, 24 de setembro. A diferença numérica é de quatro pontos percentuais, exatamente no limite da margem de erro de dois pontos para mais ou para menos. A rodada foi feita com 2.002 eleitores de 16 anos ou mais nos dias 22 e 23 de setembro, encomendada pela TV Globo e pela Folha de S.Paulo. O nível de confiança é de 95%, e o levantamento está registrado no Tribunal Superior Eleitoral (TSE) sob o número BR-00304/2026."
+  },
+  {
+   "title": "Datafolha divulga pesquisa para presidente; veja os números - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Ta7120tg4PTQ7R14NUoKinBSR4VS8RNNgkAofqq-XO3bhVUQsiY6jL1fRRUDtTIjxj4qqONqsVu8EQ_8CoZix_1fiCx6A3AuthbHGXtNc5YS9KfGtjD8K7criTXKjfPzFDv4p4kzOK2kl1-phwb8bUrUyV1P72JZ-Llcz0P0lPtrrFajALryKLMPwAyr72KFcoOPuLC-sOedQOw1CCBzTlWanNG6",
+   "trecho": "(September 24 2026) Record cancela debate presidencial após Lula e Flávio confirmarem ausência no encontro. Record cancela debate presidencial após desistência de Lula e Flávio. Segundo turno para Presidente da República. O Datafolha simulou cinco cenários de segundo turno, todos com a presença de Lula. Lula x Flávio Bolsonaro. Lula (PT): 47%; Flávio Bolsonaro (PL): 45%; Branco/Nulo/Nenhum: 7%; Indecisos: 1%."
+  },
+  {
+   "title": "Datafolha: 23% não sabem número do candidato a presidente",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL2IFrc_wBFwstxQsbT4p16LTmb-uUccuYzcN40OzjET4kdBJc4TI1yHcjpaAnT4FXoTqOoNzsakipPuQ4AMu2p3xIFRkBQfsmlw_KNWKrnglZWfpgIdWRgoihnPLhYDMqXCNeNfOc8MyloodhVmoU04ubjBZScoubgI0kwtNfIdRYoiBf4qXb1osNjkYs6UMK_wZobg==",
+   "trecho": "Quase um quarto dos eleitores brasileiros, 23%, não sabe o número de urna do candidato em quem pretende votar para presidente. Outros 73% responderam corretamente, e 3% informaram um número errado. Entre os eleitores de Lula, 87% conhecem o número do candidato, ante 79% dos apoiadores de Flávio Bolsonaro. Os índices de desconhecimento são de 12% e 19%, respectivamente. A falta de informação chega a 64% entre os eleitores de Ronaldo Caiado, 61% entre os de Augusto Cury e 39% entre os de Renan Santos. O Datafolha ouviu 2.002 pessoas."
+  },
+  {
+   "title": "Datafolha: 23% não sabem o número da urna do candidato a presidente em quem pretendem votar.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6eBVw_UADaMbalPDc-g1TYP_Ut22ghKNLwQlwcOMHgpGpLmJtxn-1nZovO9ARER7SpeAMde_XhycqbfOPu3lz8hzWXt3RWJzQ6iQeiAgpMqj3M5QrGyT6hqTAwokcrng499vYJnPTKpkWYHdYaJLztDSVNFDhvaOXITwzOKCYfVLm6nF4bri9Tj8W6-txrWmDiUVSZGmfcEEYFE80erh5zgDfkvIApZaY406NNY8DfSAf_nfW2ygfqw==",
+   "trecho": "Pesquisa Datafolha divulgada nesta quinta-feira (24) indica que 23% dos eleitores brasileiros não sabem qual é o número de urna do candidato em quem pretendem votar para a Presidência da República. Outros 73% responderam corretamente e 3% citaram o número errado do candidato que pretendem votar. Questionados sobre \"qual número você vai digitar na urna eletrônica para confirmar seu voto para presidente\", os eleitores responderam: Menções corretas: 73% Não sabe o número do candidato: 23% Menções incorretas: 3% O Datafolha ouviu 2.002 pessoas de 16 anos ou mais entre os dias 22 e 23 de setembro. A margem de erro é de 2 pontos percentuais, para mais ou para menos, e o nível de confiança é de 95%. O número de registro no TSE é BR-00304/2026."
+  },
+  {
+   "title": "Últimas checagens — Fato ou Boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjVU4NmeX_tyGBBGYyVbTAP4uLqod_KyZSdL745JNaCdCaTX8sAGRmypISjp68aycLOZz83Yata54kYPL4VXq_r_TAP3R3-8d4MStBR6ylAB3udnBcFuTI7P5pVbLV4lOOMXPzsT9wAHZFKuIY7pvgZ_nEXZkY",
+   "trecho": "Inteligência artificial não pode mudar o voto do eleitor na urna. Urna eletrônica não tem internet, wi-fi, chip de celular ou antena, e programas contam com etapas de fiscalização e auditoria. 14.09.2026. Urna eletrônica não libera “candidatos secretos” com sequência de teclas. Postagem nas redes espalha desinformação ao sugerir que seria possível desbloquear opções inexistentes de voto. 08.09.2026. É falso que eleitores de candidato à Presidência devem ficar em casa nas Eleições 2026. Justiça Eleitoral recomenda o comparecimento às urnas, independentemente da preferência política. 02.09.2026. É falso que ministros do TSE receberam cópias diferentes do código-fonte das urnas. Códigos abertos para fiscalização são os mesmos que originam programas e sistemas utilizados nas Eleições 2026; ministros não têm cópia da codificação. 01.09.2026. Urna eletrônica não foi invadida por hackers durante Teste Público de Segurança do TSE. Dos 35 planos executados, apenas quatro apresentaram achados; nenhum comprometeu a integridade, o sigilo do voto ou o resultado das eleições. 28.08.2026."
+  }
+ ],
+ "busca_ok": true
+}

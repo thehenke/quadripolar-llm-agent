@@ -1,0 +1,21 @@
+{
+ "query": "governo subvenção diesel R 2 12 30 dias prorrogação ministro MP | governo subvenção diesel R 2 12 30 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo deve prorrogar subsídio de R$ 2,12 ao diesel por mais 30 dias. Sapicuá",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCU2qTCwvtH0v_qBWM7W2fxDcMILfedbvI8fsEfHHkVrIGmB_bdYDyPsNaoJTviJXsz55Sh2P66GbGRLHOxAGK5b1kgLz1eacq5PgX7rKU1AgdM7Lc5bbQ77IKiecZAtr2AenFpRBFG-ahHh7yZlh6LfvmJOVQQU23VAWWRgltaCa_pijoNxje_d-WzrzbbcfGiupCkvW89Hs=",
+   "trecho": "O subsídio de R$ 2,12 por litro do diesel deve ser prorrogado por mais 30 dias. O ministro do Planejamento e Orçamento (MPO), Bruno Moretti, afirmou, nesta quinta-feira (24), que a tendência é manter essa subvenção para garantir a estabilidade nos preços."
+  },
+  {
+   "title": "Governo prorroga subvenção ao diesel em R$ 2,12 por litro por 30 dias. CNN Brasil.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDVbw0xLcRWK-zQ7n-GOFHYTBnXBAvi1Q-bMfHlnKCRK0txUrVZ45RVTGUw02psRTaA425WzP16ujU86co0rlV8vUen5-YKbY9DrYM9_Xo94CgxptXuHRZ8Pn_4hqyfzvgqzXi00knQjCD8O3GlneRxG8IgHvg59xIQj2iZyUVuON9ciWiitmptfLMyL3aTP5Kc68PuuK5ss55I2lydyknH8k=",
+   "trecho": "A subvenção econômica ao óleo diesel A, de uso rodoviário, estava prevista no âmbito das MP (Medidas Provisórias) 1.363 e 1.391, com validade até este sábado, 26. Em nota divulgada na manhã deste sábado, o Ministério da Fazenda afirmou que a portaria assegura a continuidade da subvenção para o diesel."
+  },
+  {
+   "title": "Governo prorroga subvenção ao diesel por mais 30 dias para conter preço.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPl1dgAk6uDPEO0sypRMgV4fJcUyN5eF49iSF0f_i88NhUDlXKvBGGzsSn7_S11hrCHNxHqFoABuRnr_1TwhluLefszDydpTtlxNEviwgm1o8GZV9_uoVDIK9JeLGzjQ4sPdV4PFrvgScgHD6aDCRuZcJjNMqVv2KIJAI20EML0TIj_KGGl0PFyiBH7ea65qkVHdGgt9zSIDRS8SSaUf185HMA",
+   "trecho": "O Ministério da Fazenda oficializou a prorrogação da subvenção econômica ao óleo diesel por mais 30 dias. De acordo com a portaria assinada pelo ministro da pasta, Dario Durigan, o valor do subsídio permanece fixado em R$ 2,12 por litro."
+  }
+ ],
+ "busca_ok": true
+}

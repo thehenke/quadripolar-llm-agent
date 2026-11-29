@@ -1,0 +1,21 @@
+{
+ "query": "WhatsApp recurso conversa vídeo Messenger salas videoconferências Facebook integração iOS Android | WhatsApp recurso conversa vídeo Messenger salas videoconferências é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "WhatsApp recebe função para acessar recurso de conversa em vídeo no Messenger - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSZjU6IWGpDskSlVGOk_l9mqIxkqVw-DyT0eXwTomrCGu4MDqoEndxANsKELMSpJV7rWFq7Dfyxxn6j5PBd_2i3wRxwurHtsVZOJxc9AcND4ix5lE-BCUp1P-MmDdrY9b0V7smsP432uVLkCMv6z49oTrJ4HptoD0OxsBk4v-98U8lXX8foBw4tvUPojoMVbXsXjGJmLdJI4GozAqeM7y5cu7xcCVyaXM9Yy8-BGTtAXYF6SwAeiJ5QDbOHEwxSKWtWj4VO1G-YIqy",
+   "trecho": "Uma nova atualização do WhatsApp permite aos usuários acessar o recurso Salas, que cria videoconferências no Facebook Messenger acessíveis por link. O recurso é um dos primeiros a integrar diferentes plataformas da família de aplicativos do Facebook. A atualização já está disponível para iPhone (sistema iOS) e para Android."
+  },
+  {
+   "title": "Messenger: como usar o Whatsapp para criar salas de videoconferência - Canaltech",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSePBQi4upWsncnFBsjTGgnbttCkMP2rmiGgcym7u0-ld2GZ57ZBBnaiKYdm4dfGatoFdfVFC3ePQZr8M9DB1z-tmhhoY-uO87QGbFyyyZM4zUJmcmJ4qv3g1h7aUbwKHp08f5AZ_Tt8DBs5wv5NBbWxPecOHJLsqP1iov7u-oMLC-9yqv8_4Ks0W5JzU=",
+   "trecho": "O Messenger (Android | iOS), aplicativo de mensagens do Facebook, possui a opção \"Salas\", que comporta até 50 pessoas na mesma chamada. Para maior praticidade, essa função também foi incorporada ao WhatsApp (Android | iOS), possibilitando a criação de chamadas em vídeo integrando os dois apps."
+  },
+  {
+   "title": "With the latest WhatsApp beta (early preview) update integrating Facebook Messenger's Rooms conference calling feature",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCdA0etDwRTmgLrB080ujtlG_ADdulJs76zwsEGz6p71K7woK-pbx5rxIyyPWh2yDHJZztMpYuQgUAURLGrhl4dgVaLmc5lXgimbhz_MQ1vUn3968YcYfFFfXIcTrp1KlD_o1A171J1qkE0aLbZRtYgXEFQ2INc0waRFc63dAUw2y6dAYMMMu",
+   "trecho": "WhatsApp may soon be able to host video calls for up to 50 people, using a shortcut to Facebook's Messenger Rooms platform. WABeta Info reported that, the feature was being tested on WhatsApp Web for browsers, with plans to implement it on iOS devices next. The shortcut would direct users to Facebook Messenger, where they can then create a Room. The feature will also be available on iOS and Android."
+  }
+ ],
+ "busca_ok": true
+}

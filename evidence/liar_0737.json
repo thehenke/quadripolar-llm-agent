@@ -1,0 +1,36 @@
+{
+ "query": "Congressional Budget Office unemployment 9 percent 2013 economic forecast | Congressional Budget Office unemployment 9 percent 2013 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Analysis of CBO's Budget and Economic Projections February 5, 2013",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJZ9Hsg7IwK-Rr1G_xwtAmTukLZ1zGeA88CgL3S87Q55jz5ycobFxg3cMXl6w0p7Jb48dp7B12iBRTI2IVuUvE7N0fsBx81Q2qpAm3_IB7zNcFFOck3yyHHTIYfc0FyKwabVqvPORKrEu26St5Udl4NFNX3NZEmbxQnrrbAdco1dHiXI86S-5QUTY=",
+   "trecho": "(February 05,2 213) As a result of the American Taxpayer Relief Act (ATRA), lawmakers avoided more than half of the economic effects of the fiscal cliff and, thus, likely avoided an economic recession. CBO now expects real GDP to grow by 1.4 percent in calendar year 2013, compared to a 0.3 percent decline in output under the August projections. Likewise, estimates of the unemployment rate are better in the near-term, with a 7.9 percent unemployment rate in 2013 compared to 8.8 percent in their August projections."
+  },
+  {
+   "title": "Economic Growth Is Likely to Be Slow in 2013 and Pick Up in Later Years",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXrs6Nzuy2R3AV_79iEX4BMtAxDN52GidCHaqVzfPIcjg5T0zGJ0AjHU2Fum2cdrVxvn0h1cz8a-xraIfjJROVMDE96Mp9_XyuGZ0h9Eny-0X0VOetHS6sJOoTUTxklr4=",
+   "trecho": "(February 07,2 213) What Is the Economic Outlook for the Next Two Years? CBO expects that, under current laws governing taxes and spending, economic activity will expand slowly in 2013 but will increase more rapidly in 2014. As measured by the change from the fourth quarter of the previous year, real (inflation-adjusted) gross domestic product (GDP) is projected to increase by 1.4 percent this year and by 3.4 percent next year. With economic growth subdued until 2014, CBO forecasts that the unemployment rate will remain high—above 7½ percent through next year."
+  },
+  {
+   "title": "The Budget and Economic Outlook: Fiscal Years 2013 to 2023",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRLUqhvl38QfAFL8ZVZV3sFWj4Rork54cHpu2MYK5mmGGGAjeQk05qsvkUw0Qe3vy7acs3JUOymgFM6m443H0l0zaMQtrFpTm493IHUZD8-04g7cx14sg_IMEqVbH4Mqg=",
+   "trecho": "(February 05,2 213) The Economic Outlook for 2013 ... That subdued economic growth will limit businesses' need to hire additional workers, thereby causing the unemployment rate to stay near 8 percent this year, CBO projects. The rate of inflation and interest rates are projected to remain low."
+  },
+  {
+   "title": "Economic Effects of Policies Contributing to Fiscal Tightening in 2013 - Congressional Budget Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuo_-lBOA-R4pbZcAu9Xp__82LPEneoV55454MSc_KplN6N5_MV7kNlOVWyTuwYWS54lxYWqw6-KzqjYq4A6mBNRoIyl9YO467zONYNy4EJmu2L2_tQJlUfWv9zLDk9SX0f9ixe-hwJvauWNp_POkalaB4uc_zgwsp5pG7TaUp_VJIUTRuiZ56IMv2aouoJBcbZrRq",
+   "trecho": "According to the Congressional Budget Office's (CBO's) projections, if all of that fiscal tightening occurs, real (inflation-adjusted) gross domestic product (GDP) will drop by 0.5 percent in 2013... That contraction of the economy will cause employment to decline and the unemployment rate to rise to 9.1 percent in the fourth quarter of 2013."
+  },
+  {
+   "title": "Economic Effects of Policies Contributing to Fiscal Tightening in 2013",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM7TVAG2-XSW10IJPe3suoGtjwoxuYB2o98G9CmlWUuo8hIWd_Dgp6F8zX97TqbhJ_pa00k4cM8B13eByiDnqP6BMebo_OnrlW_OtxfBlOal4Emn9KmWX_oGfcx-ZRP_Y=",
+   "trecho": "Significant tax increases and spending cuts are slated to take effect in January 2013, sharply reducing the federal budget deficit and causing, by CBO's estimates, a decline in economic output and an increase in unemployment... That contraction of the economy will cause employment to decline and the unemployment rate to rise to 9.1 percent in the fourth quarter of 2013."
+  },
+  {
+   "title": "CBO: Economic Effects of Policies Contributing to Fiscal Tightening in 2013",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgaD8MFfkJ8mIfZOiLUVqMsRiZ0jeWtZhqw_m7NdD-ifIY74CczpGCwhOv6TmVFwFt23XWI2CXa0KIwcC8kvayGsUpata-6ygQYAPpxBIPSUHQpbXy2lTc0dKmj7lJXuDp86sxnCEjohTOkoH7eVTQjgxXUaHEIeoxeBpNe18YbHbVgbZCfkKiSgkU7SfI-ZEUS9k1_kwXsZi7Zs-HqEkAtsLBlDX3taGdq6_saPYuSBH1WmiR",
+   "trecho": "According to CBO's projections, if all of that fiscal tightening occurs, real (inflation-adjusted) gross domestic product (GDP) will drop by 0.5 percent in 2013... That contraction of the economy will cause employment to decline and the unemployment rate to rise to 9.1 percent in the fourth quarter of 2013."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "food stamps children majority recipients nutrition assistance program | food stamps children majority recipients nutrition assistance fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Nearly a Third of Children Who Receive SNAP Participate in Two or More Additional Programs - U.S. Census Bureau",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEILmMRCWdRQLaCzzbZBoiF3xw-7myRyzgYSZ_1ytgoLGplDcxR1iD2JAEL8008bnyZA_un_S3lgkrR3qhVAgf2sHIWaA0dSt8SuSMNHUvYt1DwYnc0PoGZc9Ud80Nd1p86y4EpHujJu0g4Nezen4_kf9KPQ-oocy86c3zuhhixyuC27-l5h8Z7YKXjgBDScf1Mxvo851t4UoMZ7TJRM7rp5npZciUil5OCLBkheLExQ5vj7Dq54EVYPvb06Wo=",
+   "trecho": "About 92% of children who received Supplemental Nutrition Assistance Program (SNAP) benefits in 2017 received at least one other form of assistance and nearly a third received benefits from two or more additional programs. An estimated 14.6 million (or one in five) U.S. children participated in SNAP — formerly known as food stamps — in 2017, according to recently released U.S. Census Bureau estimates using data from the 2018 Survey of Income and Program Participation (SIPP)."
+  },
+  {
+   "title": "Children accounted for about 39 percent of SNAP participants in fiscal year 2024",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaDknxm558ZkNHQBWlPgVDsUkxy-LinFpytXW7oG0wKLciVAcGczchgk9HoJhQlnHiukXZ9zwvZBe7Z0oZWtjxg_UsuSOcERx5-KT989bmUaL4Fs9JvdFIYbn7EM-CbLluHV_wIRNAgbvyEPaYO-OwBOUNpE0=",
+   "trecho": "In fiscal year 2024, children accounted for about 39 percent of all Supplemental Nutrition Assistance Program (SNAP) participants, similar to fiscal year 2023. Children younger than 5 made up about 11 percent of participants in fiscal year 2024, while school-age children made up about 28 percent."
+  },
+  {
+   "title": "Chart: Who Receives SNAP Benefits? - Statista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1Fksufp_M8LHaz4hLIkiNuXad0ADZiZxB7lmTxMzZ52-Vt-Jxk1O5QtaJFF8_fiGF2oP4a1zXnCrpsvCVZAz9yDQ4kzowv-8ycKVOOIUemaUgfRiM8dKg87_nV0QfpFNFg9weVqxE4ABvGRKxQnFsIT3Zb13z-rWRElGtyL3MpWyTG3qF",
+   "trecho": "Almost 4 in 10 SNAP recipients in the fiscal year of 2023 were children, data from the USDA shows, as families, especially single-adult families, struggle with finances more often. Additionally, around 2 in 10 recipients were over the age of 60, and 1 in 10 was a child or non-elderly adult with a disability."
+  },
+  {
+   "title": "Debunking myths about food stamps – National Consumers League",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiTjeM0sq07xuqYoPmvk-hlV9AcCOCKaSVIMe9boh59NrpObD8ZfzAQy5pnDZu3CsfQvYZjLg5sjUhaM6oJalQKS8Q29AKuf3tO3aE2e1uzk9LZxMwSQKrjMyMnBaXQpyXyc7tCnxO9Ls2t_UwX4g=",
+   "trecho": "(June 21 2013) The Supplemental Nutritional Assistance Program (SNAP), formerly known as food stamps, is a federal aid program administered by the USDA that is up for renewal in the massive Farm Bill. Despite serving nearly one in seven Americans, SNAP is widely misunderstood, with countless myths mischaracterizing the program. ... Reality 1: SNAP primarily provides assistance to the working poor. According to research by the Center on Budget and Policy Priorities, four out of five SNAP beneficiaries are either working—many of which are in the military— or individuals who cannot be expected to work, such as children, the elderly or the disabled."
+  },
+  {
+   "title": "chicagosfoodbank.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcGUWptCI3bf_y062LfewU2rxu5illSeyTEF6iMnb8oDOZo7k0WbdYdRNcJp6KH-ZfRcEHaZpw3OYVlukcSZs-2mkIKEYCS6eKEc2OcWvJzDMIsm2hUcbQSg9yFRG_6KTVomsmDeuGjyVSgsZ57mZQhTmA9dLLCbTp9zrhhlS8nkRZ3moj3SG0=",
+   "trecho": "FACT: Most people on SNAP who can work, do work.   55% of SNAP households with children have earned income (and nearly 28% of all SNAP households have earned income)   79% of SNAP households include a child, an older adult, or a non-elderly person with a disability – meaning most participants are not expected to work.   Only 12% of SNAP households include a non-working adult with no children and no disabling condition (a population sometimes referred to as Able-Bodied Adults Without Dependents, or ABAWDs)"
+  },
+  {
+   "title": "reddit.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4hSWAca4m4SCkVLNccZOHEkaManfTdXUJ9PjSLKqBP_xpU12_Dp3A3lhuMBfeyfvH4tHemHH3b_1q3YiPR42i1eTJp4jMgLIDYd4hDie76T6Hg4LCphTLlPSvoZnZZr3fQmmzkqgIasNu64mhJXYCEJAYCSEwdIgDzhplptNDrBOnUxTAczplaDIWulw5-eg=",
+   "trecho": "(November 24 2025) This is a common myth and stereotype that's promoted by people who want to portray people on SNAP as if they are jobless moochers when this claim has no basis in reality. Over half working age people on food stamps do work, 74% people on SNAP worked at some point, 89% households with children and a non disabled adult work. As for people on SNAP who don't work 2/3rds are children, seniors, and disabled adults. “There's widespread fraud in SNAP”. Fraud for SNAP is extremely low at only 1%, most people on SNAP are eligible for it at 98%. The widespread fraud claim is exaggerated to justify adding restrictive changes to the program."
+  }
+ ],
+ "busca_ok": true
+}

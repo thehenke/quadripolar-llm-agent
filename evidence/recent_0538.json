@@ -1,0 +1,36 @@
+{
+ "query": "navio em chamas Grécia resgate tripulantes Guarda Costeira convés transporte veículos ilha | navio em chamas Grécia resgate tripulantes Guarda é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Navio em chamas na Grécia: todos a bordo são resgatados - Portal BNT Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKtWdjvzNxSvDeAd9XBLEJUYjspGUnj0qAYMmvNRXC_pVmnkpDYOeiHUCOTOLXGCAFGlkKU2lmvFhgo2NHA5Fcrlb3LurZMBh4kj1MUppvz9HJ7z2RrEe55LV9iJMQJiYPck9S2mg_erLqXK-pMCqhjDo562tPz3CPXqVAUUMVcFE6SaZ_Xa1Ztg==",
+   "trecho": "Um incêndio de grandes proporções atingiu uma embarcação de transporte de veículos nas proximidades da ilha de Mykonos, na Grécia, nesta sexta-feira (25). Segundo a Guarda Costeira grega, todas as 29 pessoas a bordo foram resgatadas em segurança. O navio, identificado como Blue Carrier 2, operava para a Attica Ferries e transportava veículos para a ilha. As chamas tiveram início no convés do navio, conforme informou a Guarda Costeira. A operação de resgate mobilizou pelo menos cinco embarcações da Guarda Costeira e duas lanchas de combate a incêndio."
+  },
+  {
+   "title": "Uma embarcação de transporte de veículos foi tomada por um incêndio nas proximidades da popular ilha turística de Mykonos nesta sexta-feira (25), na Gré | g1 - O Portal de Notícias da globo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg-dXzkged_MrC7liuWBoILBdIhU0h5HsnpqGzCAKRd-SNFxHoPL36bymJ5o4sYzJhIq_vYS197b_O_o1Q3SfmJ6jFNE0N1z-LH0EXb3yxQrU6wyig9oXXF4ptbwVVnLWXhRgqsoPfkopDQuJaH-QLVcP99xJ7UlFP8BnwtJb-tx6XWO5sMLpp87KXCERmmnkddP7GIA_b1CkjKVdRVce5ErfIXTdKSWlJWan2tjME3qPDIjhtfTAD2vDZli0V1ty_7-bwcpyRJ-R-2kurFV_4LO49T5tpg6wflQ==",
+   "trecho": "Uma embarcação de transporte de veículos foi tomada por um incêndio nas proximidades da popular ilha turística de Mykonos nesta sexta-feira (25), na Grécia. Segundo a Guarda Costeira, as chamas se iniciaram no convés do navio, que transportava veículos para a ilha. As autoridades gregas disseram que todas as 29 pessoas a bordo foram resgatadas em segurança. A embarcação foi identificada como a Blue Carrier 2. A empresa que opera o navio, a Attica Ferries, confirmou o incêndio. Pelo menos cinco embarcações da Guarda Costeira e duas lanchas de combate a incêndio auxiliaram na operação de resgate dos 28 tripulantes e do passageiro que estavam a bordo."
+  },
+  {
+   "title": "VÍDEO mostra navio em chamas na Grécia; todos a bordo foram resgatados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd16yTksn5LNnQtgwtQ2sX5F-jCdZJCPyWY8TAGm4eO1U0V48iA7e7omTikUl4V1OnjG38EUVmJjLLtvEgZezDDZ0MMKOqUOL5kz-AwDUcSdg5ujOhm7riq7IGn7sh1WCgz_SUDhGIRSv8qvJDe5QQHr2o_Mu9YOf-aKGLMrMmxmtdjz_r4g_mnlUBktbENNO_ZFgpLlhiQnFeL9FzNB_N246jRHyIlAyNue7BViU=",
+   "trecho": "VÍDEO mostra navio em chamas na Grécia; todos a bordo foram resgatados. Uma embarcação de transporte de veículos foi tomada por um incêndio nas proximidades da popular ilha turística de Mykonos nesta sexta-feira (25), na Grécia. Segundo a Guarda Costeira, as chamas se iniciaram no convés do navio, que transportava veículos para a ilha. As autoridades gregas disseram que todas as 29 pessoas a bordo foram resgatadas em segurança. A embarcação foi identificada como a Blue Carrier 2. Pelo menos cinco embarcações da Guarda Costeira e duas lanchas de combate a incêndio auxiliaram na operação de resgate dos 28 tripulantes e do passageiro que estavam a bordo."
+  },
+  {
+   "title": "Navio em chamas na Grécia: todos a bordo são resgatados — BnT Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV0xDcXn1ki3qU2VFvtb5_rbFgwj1LR29YhGVV6YpOgaksLD7VzepersFCBEWJiePkEIn44KJnwOOfuSMOcLvmnfsFtR_BjIe0awXB5UybFm5ARnR2dllXYfQE6_lFrmK4j0vGOZBn9I8BfVfHFin8bljD3JFpJTptGwk_UVR_NvNUtK4tg1CRxA==",
+   "trecho": "Um incêndio de grandes proporções atingiu uma embarcação de transporte de veículos nas proximidades da ilha de Mykonos, na Grécia, nesta sexta-feira (25). Segundo a Guarda Costeira grega, todas as 29 pessoas a bordo foram resgatadas em segurança. O navio, identificado como Blue Carrier 2, operava para a Attica Ferries e transportava veículos para a ilha. As chamas tiveram início no ..."
+  },
+  {
+   "title": "VÍDEO mostra navio em chamas na Grécia; todos a bordo foram resgatados. G1.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmGvJPGvPYCZjcMZQAdC8H2jMykVfzaNKOEmn138oNW3oukuJuUthTows4UzEj29Cl8xJZX5epQ_FsaQRHgsZVu2lQtGvW002mgMjf3dqyWRtIMhIEULRc6hRnTOzjfH9DdOkxM5Uk1eGKQU1w71PCC9iSfHUp-fSLy1UaQT3Uaywsrz_U1A4NdoWIC_R4XljW9RH3h_gItqTPIwVLXyaNuV4KOWNIFfEFfgrdobGdhc0aMAE=",
+   "trecho": "Pelo menos cinco embarcações da Guarda Costeira e duas lanchas de combate a incêndio auxiliaram na operação de resgate dos 28 tripulantes e do passageiro que estavam a bordo, acrescentou a Guarda Costeira."
+  },
+  {
+   "title": "Incêndio atinge navio-cargueiro na Grécia; 29 pessoas foram resgatadas #shorts - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT5IhSZNpu8jcovTxX14f8HTBvxBt4caJ4t7mZ6pc-IPQPrX3uPLalmEvE8mqsUMnDRxd-pQhMD6pu6ugKVQ7VdOf8LacPQXDLQd8QLNYC6teG4RQ-2ZzWVGEYArzLZUi8TFAsjw==",
+   "trecho": "Um incêndio atingiu, nesta sexta-feira (25), o ferry Blue Carrier 2, que navegava ao norte da ilha de Mykonos, na Grécia. As chamas se espalharam pela embarcação e provocaram uma intensa coluna de fumaça. Segundo a operadora Attica Group, o fogo começou por volta das 8h57 no horário local. Todas as 29 pessoas a bordo — 28 tripulantes e um motorista de caminhão — foram evacuadas em segurança."
+  }
+ ],
+ "busca_ok": true
+}

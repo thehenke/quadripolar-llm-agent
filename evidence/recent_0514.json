@@ -1,0 +1,36 @@
+{
+ "query": "Datafolha SP Flávio Bolsonaro Lula Cury Caiado Renan Zema pesquisa eleitoral margem | Datafolha SP Flávio Bolsonaro Lula Cury Caiado é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha: Flávio Bolsonaro atrai mais eleitores de Zema, Renan, Caiado e Cury em 2º turno contra Lula",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZA4IuzbvzkKa46eg5urQuHV1mX1F34nO4l1YB3hpVhRsQ6CgBsfKIRvX9kuryYNcjHmr-hV9cFNi8J8GBSFoMWyfsLZqvlM3kdt_aejVm0y17ezPhb-b2Qwkaq3gz0SauT6ry-5MoRF-vd_t1CFUd852_Lsxr3bGmNO4yq0g-UTSaYXoj5DzDUOco2GLRvASPng69vH_X2KG9iANN2X2tomKXK84XHAGyFFFMPswYjQDjIz2w44wT1WW_l47PnajVofjuQeKDAwupfPquC_uHJg==",
+   "trecho": "(September 23 2026) Isso confirma a vantagem do bolsonarista, independentemente da margem. Os números derivam de duas pesquisas feitas pelo Datafolha, entre os dias 8 e 10 de setembro e 15 e 17 de setembro de 2026, com um total de 4.003 entrevistas presenciais com eleitores de 16 anos ou mais de todas as regiões do país."
+  },
+  {
+   "title": "Datafolha: Flávio lidera cenários de 1º e 2º turnos em SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdjwPP16WwRmO0FpwdamzFBE1Z9QrDJq10BJka7exFKA6ynl9TcQOrTSoWhDaTo-Dct_Lum4NXbob6AUSVlIQKHs1JQd4R_sXuT8FmNXItdN4XKdi4kiRIaYbs6_qXH0UiD0z_slWY0Ak-kKYfMzZy8rFcSYVTiDTFPWvVchHlik5FTQYAU26kWt2moy45szEkAC0PAVU0eN8f",
+   "trecho": "(September 26 2026) Pesquisa Datafolha divulgada na noite desta sexta-feira (25) mostra que o senador Flávio Bolsonaro (PL) lidera os cenários de primeiro e segundo turnos em São Paulo contra o presidente Luiz Inácio Lula da Silva (PT)."
+  },
+  {
+   "title": "Pesquisa Datafolha divulgada nesta quarta-feira (23) mostra que Flávio Bolsonaro (PL) concentra 43% das intenções de voto em um eventual segundo turno contra Lula (PT) entre os eleitores que apoiam Romeu Zema (Novo), Renan Santos (Missão), Ronaldo Caiado (PSD) e Augusto Cury (Avante) no primeiro turno.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7yHFKUFRzIaQwlxFNa2zF2-OTEspaBfYaBZZ5nD1muy9xOYcs15lfdnergyVGl7yO2YAttpPXq2vHVJPiTPWbmo2CHJGVsmhar4dh7nLiu30SJIl_NyruOp8YmFDp06VOBsuuibbHRgPaGDGtsd9a32yub2JO4SfQg2VQqlmcHyd20jq0SoOO2WuyH4kGLSmoczRus2xihaU8HKEWETDhgi5KGY02WwG1L-0mjt_Og25NszOBJQthxoyYDg==",
+   "trecho": "(September 23 2026) Pesquisa Datafolha divulgada nesta quarta-feira (23) mostra que Flávio Bolsonaro (PL) concentra 43% das intenções de voto em um eventual segundo turno contra Lula (PT) entre os eleitores que apoiam Romeu Zema (Novo), Renan Santos (Missão), Ronaldo Caiado (PSD) e Augusto Cury (Avante) no primeiro turno."
+  },
+  {
+   "title": "Datafolha: Caiado vai de 42% a 44% e Lula mantém 46% em cenário de 2º turno",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGakf4IUyE04Lh0V64jxlaeG0yp4Xixk0tShzbMMufrmCMJFucWX1-Ea55K8fvAdv3vCHri8Rl98svyA0acX6OpcZej7CwysPu4o2hIn2-t2LXUvNxtyuKmSwmOR_L6pGMTIDsIbjUR9P9RmegIWun1M9XtUgAJJHM7sel73RZm4JpYN2nGbLbSnSRz0zjy52A670Idg46naBWhJXwKDZQ7ilWrBCmGgPqUEVHbrHaJIUXFoKbpHs7lfA==",
+   "trecho": "(September 24 2026) Pesquisa Datafolha divulgada nesta quinta-feira, 24, mostra Lula (PT) com 47% das intenções de voto e Flávio Bolsonaro (PL) com 45% em uma eventual disputa de segundo turno pela Presidência da República. ... (September 24 2026) Augusto Cury tem 5%, Ronaldo Caiado, 4%, e Renan Santos, 3%. Romeu Zema e Samara Martins (UP) aparecem com 1% cada. Os demais candidatos registram menos de 1%. Brancos e nulos somam 5%, enquanto 2% estão indecisos."
+  },
+  {
+   "title": "Datafolha, 1º turno: Lula, 40%; Flávio Bolsonaro, 36%; Cury, 5%; Caiado, 4% - Blog do Finfa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmE4_lmpYU9PFhsgq9Mdk_hJViNiMjSITO5jfdneHYbQACJwVROIgGuGbG2ox6_WgwgtbgL-trvVTF6R5VvheADvf4ZIo6WhklQSuf37CyAhwg-PvHGmck7-Bqqn3q_mG5XdGrn5Qz3WeNrVPbGyopE8GU8VTEJA3KHVrGOT-uoUEM-EMZ-b6Zl6I0PXS8cCCfoBE1tEQBi8M0f8vGGHjauw7au75xBJKiBSA9NijE",
+   "trecho": "(September 24 2026) Datafolha, 1º turno: Lula, 40%; Flávio Bolsonaro, 36%; Cury, 5%; Caiado, 4%; Renan, 3%; Zema, 1% ... Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra que Lula (PT) tem 40% das intenções de voto no 1º turno da eleição presidencial, e Flávio Bolsonaro (PL) aparece com 36%."
+  },
+  {
+   "title": "Datafolha, 1º turno: Lula, 40%; Flávio Bolsonaro, 36%; Cury, 5%; Caiado, 4%; Renan, 3%; Zema, 1% | Blog do Alberto Alves",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSgD4pqQBy4VCiUf5lM2YAh5DtMol3kZdUkoefSjdQRyUSO29laiN6TUU6pyQsehj9YE0nqVnLLuYtdK9HyrWepJg2vOQn-n4hjeYBxMAd_Kob9L37f8W1QceDo1y1qjRUvHgPoWdnRQ8z5Q7xgB-bAzRzGj7HbUkWVErA-Givob4xUacxq-Z-a_eMWXvRTKJA3KHVrGOT-uoUEM-EMZ-b6Zl6I0PXS8cCCfoBE1tEQBi8M0f8vGGHjauw7au75xBJKiBSA9NijE",
+   "trecho": "(September 24 2026) Datafolha, 1º turno: Lula, 40%; Flávio Bolsonaro, 36%; Cury, 5%; Caiado, 4%; Renan, 3%; Zema, 1%. Por. Alberto Alves. -. 24 de setembro de 2026. Publicidade. Publicidade. Foto: reprodução/G1 Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra que Lula (PT) tem 40% das intenções de voto no 1º turno da eleição presidencial, e Flávio Bolsonaro (PL) aparece com 36%, no limite da margem de erro, que é de dois pontos para mais ou para menos."
+  }
+ ],
+ "busca_ok": true
+}

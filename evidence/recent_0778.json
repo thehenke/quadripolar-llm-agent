@@ -1,0 +1,26 @@
+{
+ "query": "Dois terços candidatos Câmara declaram pretos pardos considerados brancos estudo Instituto Dara | Dois terços candidatos Câmara declaram pretos pardos fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyr-t0YlchwG4Vaq21GrNqMv6qtv1ASBHwPnAt-4uGvuDZvzjtskTv-DR36nk_qutlPFb9VUjjKkbC2sQY1WFkVGd1NDRjo0Bug4ShSsXH606zF1O0nZAHjf_dQ5rcatqH1jDkpIXmOg34tErBmMkf7lk12VS2HRzh4hOw2z8vhjT_jWC_7SETNJxRmLU4f-256vRDmtX5v6y9zIZ6cs0f2C1rXXdgil38JfHLJnu1cqvpEsOraStSRhgGdtIYiTysrewIp34xh28dO4EhUQ==",
+   "trecho": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo. Levantamento do Instituto Dara diz que 1.331 postulantes a deputado federal têm divergências na declaração racial; Objetivo do trabalho é detectar possíveis casos de fraude na distribuição de recursos de campanha em 2026."
+  },
+  {
+   "title": "Um terço dos candidatos que disputam a Câmara dos Deputados se diz preto, mas é visto como branco - Rádio Pampa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmRrTpSDR3qzCi1_waG0WeShVD0pdCNDVLx21sC7zz-fuXoPLARO41mF8IUuMXHzBs3fSlAVx0qssTA4flyn-4gST63aN9gL0yujqzMvV8G6MsvXyz0oWUsuMcWnNpUwEnzNOJiCLb1VrzsL4vODB_NfG66XMf_gC2bsevCXpnAoaG-0YJMqptSTl0_DIXMzfawqXZO5bZPZPCXSGUcOfiPdFtWjVuHAd6oSdrAgFU_c0xwzgc65xi-A==",
+   "trecho": "O levantamento, realizado pelo Instituto Dara (Dados e Análises do Racismo e Antirracismo), ligado à Uerj (Universidade Estadual do Rio de Janeiro), considera os votos obtidos em 2022 e as candidaturas ao Congresso Nacional neste ano. A pesquisa cruzou a autodeclaração dos 7.610 candidatos à Câmara com a classificação racial atribuída por cinco pesquisadores especializados. O resultado aponta que mais de um terço dos candidatos (1.331) que se autodeclaram pretos ou pardos são considerados brancos pelos especialistas."
+  },
+  {
+   "title": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAkgT8Bzq80fAGTh24jHNEOvCuMctnBLF27RssHdP-UvBVrMVeg3IYouETyBCKSyH-THANwKE4zZg99syQb2HOjCjDlPYWHkPkvuoV4YBuegiwY-ihGr7wIyXLbBWsNYyJX2rEVN-BN8fTerPxlEzUSfHU50vg1hsQnbedSkOqyWbtEl6ZmtK31cirPWRVwn4QbBMnOq_BNywMEOq2zlmbwGwfyIWDl2xoO6_KcRvMOl3PVRaGY0JGmMAKk-78tdRNPfE3DxAHAjsS_GkuVFcdKnZ-zq_3A==",
+   "trecho": "Os deputados federais Silvye Alves (União-GO), Elmar Nascimento (União-BA) e Domingos Neto (PSD-CE), que concorrem à reeleição, estão no topo de um ranking que elenca candidatos à Câmara que se autodeclaram negros ou pardos, mas são considerados brancos por especialistas em estudos raciais. O levantamento, feito pelo Instituto Dara (Dados e Análises do Racismo e Antirracismo), ligado à Uerj (Universidade Estadual do Rio de Janeiro)"
+  },
+  {
+   "title": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI54K3iVBCSUNHqUMeNM1JECtd-pkjkXeMfYx8262gr6ryrcmxymXUw1uwI71CstbAMmWQdofjKqjfoM21E7DB0Vckveoo-RyvD_L7tw0r0q-uJCSd58GuEL-ew1kZpVvfZAiMKS-DGagZ2kG2r0x9Uhl555uBS6YPTE50tFvgRW0qR1MTZsWiIeJA_ziGEw-3Wi1LZMUFkySQHAfnz_BmkvL9Mp6Txa-PXI4_jOJv6c9ek-rQz5yFy8lXPrsWkcjqBLr2HxARpOHixhLnkFY=",
+   "trecho": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo. Levantamento do Instituto Dara diz que 1.331 postulantes a deputado federal têm divergências na declaração racial; Objetivo do trabalho é detectar possíveis casos de fraude na distribuição de recursos de campanha em 2026."
+  }
+ ],
+ "busca_ok": true
+}

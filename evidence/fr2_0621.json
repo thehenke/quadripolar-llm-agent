@@ -1,0 +1,21 @@
+{
+ "query": "incluir repasses governadores CPI Pandemia crise Manaus governo federal Randolfe Rodrigues Eduardo | incluir repasses governadores CPI Pandemia crise Manaus é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mais da metade do Senado apoia incluir governadores na CPI da Covid-19 | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsjhJwRPi57sKKtTzfdQJZMUptJNiyj3VpQwpE_sll8l2fu9FCob8bDLar8t6_7BgPgtcR8E0BRGacSdBKF6mQ4ZGvZ1CKuK6WPNwreqZ60dPSy6Dio7XDBUqrUmD7uYobp7JNxOfedeaGEjgeAjKo25_fAZ6lYsCSA8QE88O9CZu3vd1nl2rSNxRsiwmbZQThihdD9pT9256tCQ==",
+   "trecho": "O senador Eduardo Girão está coletando assinaturas para uma CPI que investigue a atuação de governantes na pandemia, incluindo governadores e prefeitos, não apenas o governo federal. Ele já havia conseguido 43 assinaturas, da maioria dos senadores, que defendem uma CPI ampla e justa, pois foram mais de 700 bilhões de reais repassados a estados e municípios. O presidente do Senado, Rodrigo Pacheco, deve ler o requerimento para abertura da CPI, e a dúvida é se o documento ampliará as investigações ou manterá o foco apenas no governo federal, como no requerimento inicial de Randolfe Rodrigues."
+  },
+  {
+   "title": "Senado abre CPI da COVID para investigar governo e repasses aos estados - Politica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqjOhgXtwn8aFjqxVvRT6YBg0UjvXsGw-yqMQtr7AFBXGtzqbTjxoMi8kqkh1zjyav7A3wI5j3TpZBtYORLWMiUD4b2EqDUn1qrEf65Iqz8V2bi9irnHAoPFh6ZaGVboIP6UZB4tBXwJGLUed4L8SQgE7ubBGdutXGIVCrtndlWkvAQn7ICOdH34wIHA5YTrCi0p-h1FX7HpTioRzBM41eNFBqucICuOzHhi7lRVs4NSrfVIpbDgPXGAh1jawE8po5_9H7WgJVu5XW8Eqi3FkDxDgEI0c9h4g==",
+   "trecho": "O presidente do Senado Federal, Rodrigo Pacheco, leu o requerimento para abertura da Comissão Parlamentar de Inquérito (CPI) da COVID-19, formalmente instalando-a. Foram juntados dois requerimentos: o de Randolfe Rodrigues, que investigará ações e omissões do governo federal e o agravamento da crise sanitária no Amazonas, e o de Eduardo Girão, que investigará a aplicação de recursos federais por estados e municípios. A CPI focará na fiscalização dos recursos da União, pois o regimento interno do Senado não permite a ampliação das investigações para fatos relacionados diretamente a estados, exceto os repasses de recursos federais."
+  },
+  {
+   "title": "Senado abre CPI da covid e para investirar omissão do governo - O Especialista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjLRjYlNgGjHr-MrA-XoBFg7f3AdHJuAcWGHRAACrf3ubNKZBDWBdq6C2mt8a84DnRiNzU1VCIbI1O7pN_oLXnah844wGVIe6sQ6QheWY5-foimIJTFUozYT5KwnS0mW36YJZsnQVajKNHWJEeu2wQdxQV7FPLsZoEN50erqoBi7ZLWFpgubOX5fc4G0X9BRsR4ZOGAtg==",
+   "trecho": "O presidente do Senado, Rodrigo Pacheco, leu o requerimento para a abertura da CPI da Covid, que apura a omissão do governo federal na pandemia. Pacheco decidiu ampliar o escopo das investigações para incluir Estados e municípios, após consultar a Secretaria-Geral da Mesa do Senado, que apontou a proibição, dentro do regimento interno da Casa, para o Congresso analisar casos envolvendo Estados. A decisão permitiu que fatos conexos com governos estaduais e prefeituras que tenham recebido verbas federais sejam apurados. O requerimento inicial de Randolfe Rodrigues pedia a apuração apenas das ações e omissões do governo federal, enquanto Eduardo Girão apresentou um adendo para incluir a investigação sobre como Estados e municípios aplicaram recursos no combate à pandemia."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "TCU investiga regras MEC Inep vagas cursos Medicina Senado aprovou investigação | TCU investiga regras MEC Inep vagas cursos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TCU vai investigar regras do MEC e do Inep para cursos de Medicina | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9p4lKPN77ACZWRPAc03YkOuszVmcS-F7VqjpXOtcVBjwmAMqPH1S7aRXiZUhSLlw5pqEq4iupyVA4Qqkn_hR_QebfuD7um3lEinWaF10JPQ_qVOd89VibA_Ty_DV_cM1kxYE84_Wiz1Lt2tODvM3M13utf3Q52ge6_lqMjN8h1Ia0_d0Qi6iBBHsvj8mOzCw9FPBI_s3dtmHPNcp8c7mB2gByMA==",
+   "trecho": "Investigação foi feita a pedido do Senado e aprovada pelo Tribunal. Decisão ocorre em meio à queda de braço com universidades que tiveram desempenho ruim no Enamed, foram punidas e. ... TCU vai investigar regras do MEC e do Inep para novas vagas e cursos de Medicina."
+  },
+  {
+   "title": "TCU vai fiscalizar vagas de medicina após reprovação de 107 cursos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWoPBbbdnnWkHOxF_RTqcc8lsEyShYfhspPjhVnfhqIK7lEyFq_OrYCdUCzkwzlTgBK6FIJKSFEyDWN9iZnZuntncMqINCbDqUlT7J1q1FFUw8ee8GVCzCHoiotmv_GkqjDYKcmlFskV0WJ80TXm_uxoWmBU3p15Fn1EmS1z1A2vQrkz898W1DS7eODb1hVKED21mcJzjIRI-wEKgMDZz0-vZL4KYKc-BJMR4-pxCQjXHqJXg4qte74FqCZAQuOfxWg5Di8FOuBxkjrpFlLg4LQcdMDg==",
+   "trecho": "O Tribunal de Contas da União (TCU) iniciará uma auditoria, a pedido do Senado Federal, para apurar os critérios adotados pelo Ministério da Educação (MEC) e pelo Inep na autorização de novos cursos e na expansão de vagas de medicina no país, conforme informações do portal do TCU. A fiscalização ocorre após os resultados do Enamed, a primeira avaliação nacional da formação médica, que apontou que 107 dos 351 cursos avaliados obtiveram notas 1 ou 2, patamares considerados insatisfatórios que representam cerca de 30% do total examinado."
+  },
+  {
+   "title": "TCU vai investigar regras do MEC e Inep para cursos de Medicina",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrYe88aSGyNFAKpQsPki5qFTEU43fBuqkIa9IjPUOWivSmyM-kUwpGRpiWNovsew0jk2viMHFEunvrqf75dDJ3CLglEvy5YpGLWiLgMgah1roS8V3pCjvH7OUxdgqy83V8TlW82xYLHS63CoBWr7-wocOVKIAmkFwziPSmLXaw9vy-fQ4FMGtAFbFYTPDH__N_0OYOBp5DD1LXQ6n6JwsHpoYKbUkYN7Q==",
+   "trecho": "O Tribunal de Contas da União (TCU) autorizou a realização de uma auditoria nos processos de abertura de novos cursos de Medicina e de ampliação de vagas em graduações já existentes. A fiscalização será realizada no Ministério da Educação (MEC) e no Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep). A decisão foi tomada pelo Plenário do TCU em 19 de agosto, por unanimidade, após uma solicitação do Senado Federal."
+  },
+  {
+   "title": "TCU vai investigar regras do MEC e do Inep para novas vagas e cursos de Medicina - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ_WYQOTZ2jpPN7r22eKTeCv_87CUfBPCzggOA_oPqkZxdrxXp0U0JnpbnXLkkR9Tp3EaFIaIJn5rHX1sm3P1K0zdSr68DSTPQHU5Z80E-lA0Ro_-TJESbqylFNQD0r1NNUtI4BbHUxbtPZw7UXhNCwE0qJCwYn5qM9Rj8c3pAVZNxrdfDz885LE-6AWpmMnHVYOb9kX5xDP2tNztwI2qLgpLWYzA==",
+   "trecho": "Investigação foi feita a pedido do Senado e aprovada pelo Tribunal. Decisão ocorre em meio à queda de braço com universidades que tiveram desempenho ruim no Enamed, foram punidas e."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "health insurance job Medicare Medicaid VA plan coverage change | health insurance job Medicare Medicaid VA plan fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "VA Health Care And Other Insurance | Veterans Affairs",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOH7W8JPcBc4Qap5ZLqJ0955ph1x_TO7koihsLvmudtKzd2B2-ErDLLVYGPCgc4ZuwF94bPAhY6p_7viYc6vyRLOPOGZJ-gyEowRNG5P7BnCzZ_z1ECBtaILA39ur047F-Z1zip_2BKIqS0_Yrw01vDLVg78t52Kd6D0U=",
+   "trecho": "If you have other forms of health care coverage (like a private insurance plan, Medicare, Medicaid, or TRICARE), you can use VA health care benefits along with these plans. We encourage you to sign up for Medicare as soon as you can for these reasons: Having Medicare means you're covered if you need to go to a non-VA hospital or doctor—so you have more options to choose from. Funding for VA health care could change in the future. We encourage you to sign up for every health care benefit that you're eligible for so you have options if you need them. If you delay signing up for Medicare Part B (coverage for doctors and outpatient services) and then need to sign up later because you lose your VA health care benefits or need more choice in care options, you'll pay a penalty."
+  },
+  {
+   "title": "What if I lose job-based health insurance? - Virginia's Insurance Marketplace Help",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlqayREK4tBi7d7QhfkImF___DZ7015qNJAQKjvoRpv8-lAUWWNVWmYF3zh-zLatpnY7OupTys6UqyeXuM712qAK5jghJQxcYgKhYHfzvgHM9uqmjSJKG-r8PXm8Du33taMk1XYE-pPZJ0kUSfGtJED8UQvMyxrZkz0T7QhWoU7a8YSMZZ-yUYC2OtzMuqg4ydmHUEJR983hGUkrfBtUHffrnIcUhAZPuSGJc=",
+   "trecho": "If you lose your job-based health insurance, know that there are several options available to help ensure that you and your family stay covered. You may enroll in coverage through Virginia's Insurance Marketplace during Open Enrollment or, if you qualify, through a Special Enrollment Period. You may be able to keep your job-based health plan through COBRA continuation coverage. You and your family may also qualify for free or low-cost coverage through Medicaid (Medical Assistance) or the Family Access to Medical Insurance Security Plan (FAMIS)."
+  },
+  {
+   "title": "If you qualify for or get both Medicare and Medicaid - Virginia Managed Care",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ewfxidxT55GOxPtasH9686JLJHsj6I3XFNrx4VLAWbwvaX9ieQ7InShVsbXrpMt19oJR1r-aSQ9mWYA9tHfwBo9PwR4O7064878vhiBs5QWkQoaA_ibWB6DMm__6VLjcpGhtfCOaSLuC5jZcPRgSF-Q3HLtppkXZ40XqbaomlcfQmTYj34mLSc7Sp5k5NFwhnGgrLuk=",
+   "trecho": "If you qualify for both Medicare and Medicaid, you are dually eligible. Medicare is health coverage for people ages 65 or older and those of any age who were found disabled under Social Security rules. Medicaid is health coverage for individuals and families who meet income limits and other rules based on financial need. People who qualify for both are usually older or disabled adults whose income is low. For their Medicare coverage, many dual eligibles choose a D-SNP. The D-SNPs have healthcare coordinators who coordinate Medicare and Medicaid coverage."
+  },
+  {
+   "title": "Spot Health Insurance Scams - FTC Consumer Advice",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOl3qXbiuoxUOnKyXF2T__98sfO-G3zfHXG1G7V8X5I5qZPHnUdhCeV_2Gsr2cRhWn6XtV4tTzCZdHfTfFiT4fH5nNfMHhAZmWjS6pQWbrlF0DB8s-pw_0nPaP-n9YeBZYAaZEVaCFTUdmu2mSggcaPieF_arPCeA=",
+   "trecho": "Dishy companies and scammers know this and use it to their advantage. Instead of getting the health insurance coverage you and your family need, you could end up with a so-called “health plan” that covers few if any medical expenses. And it could leave you on the hook for major medical bills. Five Signs of a Health Insurance Scam; What To Do Before You Sign Up for Health Insurance; Medicare Scams; Medical Discount Plans and Scams; Report Scams. Five Signs of a Health Insurance Sca."
+  },
+  {
+   "title": "The Truth about Fraud Against Medicaid - Georgetown CCF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs7wMug-7gJJQKIBZ7oCeju6QYPSD6YPg8z96E9BYtakXVbtFyTwjE_rq-3JotfNKVlCdLukOUeiym3N2nuSFY7fzDnZ6bV6B4NahvcuUxVR57ODO4YnBKcECazeFN_0Z5KoKYrFgC72_7Vd0liogkyUyNszAFeDgEvFYDaJ5nq7Yzt4ZvVu7Z",
+   "trecho": "There is fraud against Medicaid, as there is against Medicare and private health insurers. Health care fraud is intentionally submitting false information in order to receive payment; for example, billing for services not furnished. Defrauding Medicaid (or Medicare or private health insurance) is despicable, but it happens. There are bad actors out there, and if given the chance, they will steal as much as they can. When they do, they divert funds intended for patient care, harming beneficiaries who need services, honest providers that actually serve beneficiaries, and state and federal taxpayers."
+  },
+  {
+   "title": "Scott demands answers from Labor Department on \"fake job\" health plans - Insurance News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG6tU1INacfk94AZ6tCBMZ81aBynFaC4aA5-utJSu8RdXBzNOJLwwyZAVp9JjHT3fK9zTMJ1_8izVctYQX13yeCMbkibFF-pBcPq2E3Zr4HbDlvRb8gJ-dlm7KPz_BO-Bzz8KbopmbUMYwZovlnPRDjgm_ZtTP-pEXsGxqYxbvJrZ3-y02YAduuFLpax42M9v0ISeyfAxty2Gf4wt5UhBnuC0bWAE=",
+   "trecho": "Today, House Committee on Education and Workforce Ranking Member Robert C. \"Bobby\" Scott (VA-03) sent a letter to Acting Secretary of Labor Keith Sonderling and Assistant Secretary Daniel Aronowitz demanding answers about reported settlement negotiations with companies selling junk health plans that use sham employment or partnership relationships to circumvent federal consumer protections and state oversight. The reported negotiations come amid growing concerns about so-called health plans tied to fictious jobs or downloading an app, which can evade many Affordable Care Act protections and state insurance oversight by misclassifying consumers as employees or business partners."
+  }
+ ],
+ "busca_ok": true
+}

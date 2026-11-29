@@ -1,0 +1,21 @@
+{
+ "query": "Republicans White House House Senate 1928 control political majority | Republicans White House House Senate 1928 control fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Republicans Last Controlled U.S. Government in 1928 and Depression Followed?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC3UMa1KXQwHk3lJQDWUvHB2QzP5ZcWK6e0qPz9hcFSVb0A0pW38FFD3PSm0gNM4rSMO1zFVdtSNW0dlVuQ6-MitljROwqfVPyHLdBMGeRqB9NOA4C0-rR--RsfK5upB7TLStkWXVkIs7-gZynsNsr4gpnTe6C",
+   "trecho": "First of all, Republican control of the White House and both houses of Congress didn't begin or end in 1928 — the GOP held sway over the executive and legislative branches for all of the decade from 1921-30. Second, that period was not the last such instance of one-party control favoring the GOP."
+  },
+  {
+   "title": "1928 United States elections - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw7D5IORRqzqhcewsossP0MQJGdRLHnbqAQI7Npj22F4o2OIcP2ZXRzMsA4mn9IGtPpjaFZzrCfKjomXkM-nsAkosOIslO3Y37DnLVNuAx1yGEOSMziVHn9EQ4aE6up_zHK2S249iTrjjdZJcA6SiSyN9vkdc=",
+   "trecho": "In the last election before the start of the Great Depression, the Republican Party retained control of the presidency and bolstered their majority in both chambers of Congress. ... The Republicans gained thirty-two seats in the House of Representatives, furthering a majority over the Democrats. The Republicans also increased a majority in the Senate, gaining eight seats."
+  },
+  {
+   "title": "U.S. Elections of 1928 | History | Research Starters - EBSCO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTf1El1MCSbOZJ9meYoRQaHSLRTQaVg_nhCEC8t_qS7_CXxA99bq4YMxt5BJc518adYKs1g2Mixn56YSlMMBLaxeSNTP-ZCDEuT-GNHScE1rSRXqSEQKjbdP0V_Xv05ESvS7_8lfUNefwjl9yQEiN7bw-jVkf1GlnWu9WGQ==",
+   "trecho": "The U.S. Elections of 1928 were pivotal in shaping the political landscape of the era, culminating in a significant victory for the Republican Party under Herbert Hoover. ... Riding on Hoover's coattails, the Republicans strengthened their majority in both houses of Congress. The GOP picked up seven new seats in the Senate, while the Democrats failed to unseat even one Republican incumbent. Even more decisively, the Republicans gained thirty-two seats in the House of Representatives."
+  }
+ ],
+ "busca_ok": true
+}

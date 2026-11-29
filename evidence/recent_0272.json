@@ -1,0 +1,31 @@
+{
+ "query": "IA campo batalha EUA China casos uso autônomo invasões sistemas inteligência artificial | IA campo batalha EUA China casos uso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "IA como campo de batalha entre EUA e China - Correio do Povo Penedo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbt-IGKH_9BL4L_lbIrlXSRGlFD8gwmK82Kn5wau12G7Ktt45CwmyUzaH-RoQ8VrpqWN-vb5b7KRJsweox5x34HAIkSKVk1On-HGIugOhWM1UJePP5idwl37lsuADEVv393CIBXMEFF8IvtiDgX59sEUbboTCJiu2t53D621ngfJ8BOxSJjvIyQbAHxRut6kh62C25e80FbBuN",
+   "trecho": "A disputa pela inteligência artificial. Casos de uso autônomo e invasões a sistemas reacendem debate sobre os limites da inteligência artificial e a disputa entre EUA e China. Os limites da ..."
+  },
+  {
+   "title": "EUA e China ensaiam canal de crise para IA, mas disputa tecnológica segue acelerada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGih1TRynVsZHJzgWhIgJ4e1-BCgTvKXN3dvMO76s-NBGmXjCL7YFOnSisTGvcxjc2kzSWLZa7fyRu-ddB353jia_7301EuSNrgP-aYCHRAGugaEDd3lcmETBhM21xztO7v4h5E63y1Q9ZYLnh36Ijt5LBhtwP76oND3l33ClPtPlFWOIR_C5xDpFSEMb-eArrBfOGHX2rTGz8WoGFkPnHcdof-BZ13vT_TIb95Q-LEIAAnAw==",
+   "trecho": "A militarização ultrapassa o campo de batalha. A importância estratégica da IA não decorre apenas da possibilidade de incorporá-la a armas autônomas. Sua influência estende-se ao processamento de inteligência, reconhecimento de imagens, planejamento de missões, guerra eletrônica, defesa aérea, logística, manutenção preditiva, comunicações, análise de dados e operações cibernéticas."
+  },
+  {
+   "title": "Inteligência Artificial no Campo de Batalha: A Disputa EUA-China e os Desafios Éticos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUQRss3KtrseUI1rb_d-3UurkauYNRhRFFjLICulJWPNvyXvyKX1Z7rLofb8kB5yEyi8MsVI655qCXlYENG99hzV0CGbGQKbDIXLFYHSGgTc-9W57vzNeryD42gfc9ukZYsg9YZWSfrCbtBPkJoQmzF4UK6LMyBDiHmulPncSEBr5BT9zO6p86WNLvuBCEwkdbrQ4lJFeL8VtDOsBF-tPTofHCF4G_vRWg8MOuBgrB6Zk=",
+   "trecho": "A China, por exemplo, utiliza IA para integrar big data em sistemas de comando e controle, enquanto os EUA lideram em pesquisa e desenvolvimento, investindo cerca de 874 milhões de dólares em IA apenas no orçamento de defesa de 2020."
+  },
+  {
+   "title": "Relatório militar \"inteiramente falso\" gerado por IA \"quase desencadeou uma guerra\" entre os EUA e a China - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXiXAGdqoDWhozToaBpxQP5w6_slv14gWLt05IeM6T1bn04-r6hHed_tW6iwgjkQR_Dv0oilrp_DcJ7jVYFiWF6k3UDsFzPDt4DaktB7QXNOLd-jrNtbZX_YDhQZyPcuXUCbMQgp1QgmbsIWv4oI14CxqIh6PsgryBrjVK3NsLmrPuKyvYJeItxJQ1HWmm4Kz7BCYzBJdZ6y5ilgwKjwMIOGg9Nsn1YuMf1G3GXPJmfmqg0TdeNunAqbvzZhOVgbON0MRt",
+   "trecho": "Na primavera de 2026, um analista usou um chatbot para compilar informações militares. O resultado foi um relatório falso que levou os EUA a mobilizar forças para intercetar um navio chinês."
+  },
+  {
+   "title": "Erro de IA quase causou guerra entre EUA e China | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAfEFPbyeNYFjLgckYxHrO2OFn-2aSWVDkawQCJsGItaT_CQRchZOlE1i6q5PpdOOmqTRnM4_OLck9OPsPPckODhEAmRvpcWyvqJ30-vnX6g5YZexRKrsf7N5C1Fj3dWXN2azevwSOZ8Icdb9lH0u3fyzPvBLOFsH7ELB-DUlWBdjDDBWkwnRRKCP-MDa-gPXO7bu4XO4=",
+   "trecho": "Segundo a CNN, relatório de inteligência feito com IA quase levou as Forças Armadas dos Estados Unidos a interceptar um navio chinês no Oriente Médio."
+  }
+ ],
+ "busca_ok": true
+}

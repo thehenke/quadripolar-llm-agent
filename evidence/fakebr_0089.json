@@ -1,0 +1,21 @@
+{
+ "query": "Ministério Público condenar partidos corrupção Petrobras Lava Jato PT PMDB MPF recuperação | Ministério Público condenar partidos corrupção Petrobras Lava é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lava Jato vai à Justiça contra PP por devolução de R$ 2 bilhões à Petrobras - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8G6RF7cLQ3ZQA2XtYEe3oVTYuPrTlA8xLrko0KbCD6ja8tNSvA0mJRxFjtv69HBKJpJ3yhlqoxjsM91seiNQ7rFTCMIz2MNqbz8aeMzL8UcaeZevmm2zCVIfWSj3XAje4QGFwjKm0eYczrxY9ntPEC0TtNVPRyblQrNLwognNMW2-JnN7BRUYkeosajh4sMy3CVWpkspZuFPVQ6Q4AsESd0OhPIl0I5_iv1nB-0YOOcPMcqboGfcNRA==",
+   "trecho": "Pela primeira vez na Lava Jato, o Ministério Público entrou com uma ação contra um partido. Os procuradores querem que o Partido Progressista (PP), dez políticos do partido e um assessor devolvam aos cofres públicos mais de R$ 2 bilhões que foram desviados da Petrobras. O Ministério Público Federal acusa o Partido Progressista e parte de seus integrantes de se beneficiarem do esquema de fraudes em contratos da Petrobras, investigado pela Lava Jato."
+  },
+  {
+   "title": "A Petrobrás nas teias da corrupção: mecanismos discursivos da mídia brasileira na cobertura da Operação Lava Jato | Revista de Contabilidade e Organizações",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBwjnI6tg5SScDe_hLuITUr-yA7DONEdAdP6g4zT_WP1djOY6_EZcrNeB66fi8r-SQWDPpd9c8xzo8PEPe0gnyq8uoQknntlnCUu3FJzUN-sSV-Lrgl4DNQT8hAhIQ9VxjPNfU8QQe_43CZOjEnt5_",
+   "trecho": "Em março de 2014, os principais jornais do país noticiaram que estava em curso uma investigação sobre um esquema de corrupção envolvendo a Petrobrás. Desde então, os meios de comunicação vêm publicando matérias sobre a chamada Operação Lava Jato como sendo um dos maiores escândalos de corrupção do país que envolve a estatal, grandes empreiteiras e partidos políticos."
+  },
+  {
+   "title": "Justiça Federal anula denúncia da Operação Lava Jato que apurava esquema de corrupção e lavagem de dinheiro na Petrobras | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoRoLQ2e44c1E-Ft2v6xHbWDPjY1sPo_vj6oepF6GF8Z9n5-RXMh4-fUKpEMpvs2yebCuUclwFtPYak2at2yW-3UJIfsNM7wAZB1dEB6pWcKd5uoqp_JCJuXdZwWBqF6PSmVOMRvY5LAESEorcFM50mam714CUMUkiD6r0-fIvwfBxMF_Ccdr5uxiOPck85vRTfQTbXpYeZJnBBMJP4uN4Wl-iKg==",
+   "trecho": "A Justiça Federal do Paraná, por meio da 13ª Vara Federal de Curitiba, anulou a denúncia e determinou o trancamento da ação penal que apurava supostos crimes de corrupção e lavagem de dinheiro relacionados à Operação Lava Jato. A decisão foi proferida pelo juiz federal substituto Guilherme Roman Borges na segunda-feira (20). O Ministério Público Federal (MPF) pode recorrer da decisão."
+  }
+ ],
+ "busca_ok": true
+}

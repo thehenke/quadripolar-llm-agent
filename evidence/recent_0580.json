@@ -1,0 +1,11 @@
+{
+ "query": "onda de calor 5 dias áreas afetadas Centro Oeste Sudeste Sul temperaturas | onda de calor 5 dias áreas afetadas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Onda de calor: desinformação se espalha com previsões apocalípticas e negacionistas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdq-RSYA0vWU6ejVd2F9M3DCL2Y9AU1u0KobyBHbp9DRrqRJT9EBas3XV6XBVtBQB7WqGt3HDpVKecy-G88VfWHTruHZqKOwY7ut4r8zQRIHovaHd_6FkIkDl5aSieRhUjmHlJ1HxSsxsa5AP2hjybnmYag3GOGCSocTr69fAfvdZjDtagwnSzz9ynkjGZRsljLbm4A8kHvT4YzI3Sj34F4cYOT3SSrg==",
+   "trecho": "Com o aumento das ondas de calor, a desinformação se espalha, muitas vezes com previsões apocalípticas que geram pânico ou com previsões que desmentem a crise climática e normalizam efeitos climáticos extremos. Uma pesquisa recente do Reuters ... Nos últimos dias, em meio à onda de calor que atinge diversas regiões do Brasil e até o recorde de janeiro como já o mês mais quente de 2025, informações falsas na internet afirmavam que a sensação térmica poderia ultrapassar os 70 ºC em cidades como Porto Alegre e Rio de Janeiro, de acordo com agências de checagem. Embora a sensação térmica em meio à onda de calor esteja alta e seja possível chegar a 70ºC, dessa vez não deve acontecer. Postagens que espalharam a estimativa alcançaram ao menos 10 milhões de visualizações no X (ex-Twitter) e 28 mil curtidas no Instagram até a manhã de quinta-feira (13), mas o cálculo está errado. Houve um erro na interpretação das ferramentas utilizadas pelos meteorologistas para o cálculo da sensação térmica."
+  }
+ ],
+ "busca_ok": true
+}

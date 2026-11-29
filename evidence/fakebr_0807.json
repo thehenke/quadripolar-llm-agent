@@ -1,0 +1,16 @@
+{
+ "query": "virus Lava Jato governo doente Eunício Oliveira José Serra Eliseu Padilha delação | virus Lava Jato governo doente Eunício Oliveira é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A lista de Fachin | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDt3M64HHiggBx9ufrcfMJ7w9J0FkphO0rj5sQ2-YDd7JYI3kfkAa52W5LQf4QdXstRz8cR_KkGhdwu4GfYffHZhKyR2tVt0ZQUGnOI3eQq_4DcbjvzQsZuJnu-PCTcP8GusGpDfFmQziV0uQLiPhJHUTj_oXnWV566WiOh7PuswRuFyAXs0aiHXRI",
+   "trecho": "O ministro Edson Fachin, relator da Operação Lava Jato no Supremo Tribunal Federal, autorizou a Procuradoria Geral da República (PGR) a investigar 8 ministros, 3 governadores, 24 senadores e 39 deputados. Os pedidos se baseiam na chamada lista de Janot, feita com base em delações de ex-executivos da Odebrecht. Veja os nomes: Eliseu Padilha (PMDB), ministro da Casa Civil. Marcelo Odebrecht revela repasse de R$ 10 milhões ao PMDB em 2014. Carregando. Marcelo Odebrecht revela repasse de R$ 10 milhões ao PMDB em 2014. Qual a suspeita: Segundo delação de Marcelo Odebrecht, Padilha cobrava propinas para irrigar campanhas eleitorais do PMDB envolvendo concessão de aeroportos."
+  },
+  {
+   "title": "Fachin manda investigar 8 ministros, 24 senadores, 39 deputados e 3 governadores | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcBfhVt8gfY-_i9zuR0WLIHY2KAmC4wrVvKHOoZolX-MuEhxQkVLPV76NAA4_2nXA-MBfvU4sXEqDGp-vXOTqXMP6NwN0gokRgkbPEwnCF0Fmgm1aJG4b-1ezI7tk9gwnh-HuQwx-Y3Cx7VvH1V-IDBS9JWwp519j6ikaY9mlC6eJzRSNvQECOvvlepo0rGKghLCGP1XghcGkQaxUXeFGBc4u2bL36lsbt618_4btNU5nmfLtzjHy1kXTYwPEgI2eiXr8ASLYrFc3oStGDOyLmefHsnniuSX5F8JqBZS9qfg==",
+   "trecho": "Eliseu Padilha (PMDB-RS), ministro da Casa Civil. Qual a suspeita: Segundo delação de Marcelo Odebrecht, Padilha cobrava propinas para irrigar campanhas eleitorais do PMDB envolvendo concessão de aeroportos. O que ele diz: A assessoria do ministro informa que ele não vai se pronunciar. Gilberto Kassab (PSD), ministro da Ciência e Tecnologia. Qual a suspeita: Segundo depoimentos de Benedicto Barbosa ... MINISTROS (8) * Eliseu Padilha (PMDB), da Casa Civil. * Moreira Franco (PMDB), da Secretaria Geral da Presidência. * Helder Barbalho (PMDB), da Integração Nacional. SENADORES (24) * Romero Jucá Filho (PMDB-RR) * Renan Calheiros (PMDB-AL) * Edison Lobão (PMDB-MA) * Kátia Abreu (PMDB-TO) * Eunício Oliveira (PMDB-CE) * Eduardo Braga (PMDB-AM) * Valdir Raupp (PMDB-RO) Aloysio Nunes Ferreira (PSDB), das Relações Exteriores. Bruno Araújo (PSDB), das Cidades."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Bolsa Família R 250 2023 Lula PT SBT Brasil auxílio emergencial redes | Bolsa Família R 250 2023 Lula PT é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lula lança novo Bolsa Família, veja regras e quem tem direito - SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3D7oz2v2B5e68wf7kwlstgi3-IHWfm1YDemMSAUUlj0xqsFEv1Ws83zxKRrYF2gRZu3OSpnrW7koM8UYuuP4uZNTv2TFqvotqXiOjUxlzjHe8x24jotzKxE7U8X4gVv4JrCuDBgDtAtjV5Yairvk2q-JZ_KgP4PDRdmIXwM7UV7eGxLdYHXJzdWI5o6i74qKA5eTm01qbjfGAzw0GDaMIO1g3nvFqQS8=",
+   "trecho": "O presidente Luiz Inácio Lula da Silva (PT) lançou, nesta 5ª feira, 2 de março, de 2023, o novo Bolsa Família. A cerimônia, bastante concorrida, ocorreu no Palácio do Planalto, com a presença de ministros, autoridades e políticos. De acordo com o governo federal, as famílias beneficiárias receberão um valor mínimo de R$ 600 e serão criados dois benefícios complementares, pensados para atender de forma mais adequada o tamanho e as características de cada família."
+  },
+  {
+   "title": "Lula lança novo Bolsa Família e pede fiscalização contra fraudes - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIj18J__xBYx4JZoAMm1FudlLTwlMdkLkpUR3pqMkFvzwmfpOecKe4RHRdGmrjczjaQbjUe3udB0uq3FA-18E7ENgKqE-xYT9rZwORVZOWQhZdcSd82YdS2HVTQCyKDSv9E-kwNqMBMtqfSZlxe7BDu2gypCvzT0c9x1Ca3Clsn_fz8XQ2Rc_bSUkUrNI0qm5eIYMyvIstcQFM9bWpZaLtLMWsmDwRI6mLSQgomMxV8PewjsY-6WBY3pGJ5MpSxZXZ7QhP9TruyHrNUKhnUW9WqtfUWnLEjg=",
+   "trecho": "O presidente Luiz Inácio Lula da Silva (PT) assinou nesta quinta-feira (2 de março de 2023) a medida provisória que institui o novo Bolsa Família durante cerimônia no Palácio do Planalto e pediu fiscalização contra fraudes no Cadastro Único. Segundo o governo, os valores do programa são: pelo menos R$ 600 por família; R$ 150 adicionais para cada criança de até 6 anos; R$ 50 adicionais para crianças com mais de 7 anos e jovens com menos de 18; R$ 50 adicionais para gestantes."
+  },
+  {
+   "title": "Novo Bolsa Família prevê pagamento médio de R$ 250 - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgHDt_bRzpLYd8Z-4kE6eZN8ub93tVlBSbvcbkgxlRmw_P6fQixvv-igS9L_BmBgJyZFiXSreBcXvkvYD4A_fxrQ3nzW9E6zgquk96rP77Ijgp7cQBY59sEBjUjQMsW40nzwomfolLtAposTbgwsqePfJ5dJho1nq0MYYjRoWyRiykvrkuJg=",
+   "trecho": "A reformulação do programa Bolsa Família - que recebeu o nome provisório de Renda Cidadã - prevê um benefício médio em torno de R$ 250 e um custo total de R$ 51,51 bilhões para 2022, segundo dados mais recentes do Ministério da Cidadania obtidos pelo Estadão."
+  }
+ ],
+ "busca_ok": true
+}

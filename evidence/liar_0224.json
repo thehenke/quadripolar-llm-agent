@@ -1,0 +1,36 @@
+{
+ "query": "Americans means tested government benefits welfare outnumber full time workers | Americans means tested government benefits welfare outnumber fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "New Report Shows More Americans Dependent on Welfare Checks, at the Expense of Work",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7lkX_nxS367vGsqf3WI_IYUuOeACo9xVn4B352s_tec0c-zVjVZJBqie3eBhKizV4DSnJ3DPxOOHJxVtdozdJJY6FXXyGo1yaUhmbBVkH1weTqv7t9itQF4cpZa-O3lM4w3313Sh0p1fQ-z2XGafsh2iKLkmRp3J6SCS5uUwaEO--8E_BnX6G7dI1boFvZd8wDZY4UgiKfeirEtFzAk9mpaPwo53CO5LVl-5XUhTbu0bOgpQU10P2",
+   "trecho": "WASHINGTON, D.C. – Buying Americans out of poverty is undermining incentives to work, with families living in poverty relying more on taxpayer-funded welfare checks than income from work, according to a newly released report from the Congressional Budget Office (CBO). Costing well over $1 trillion, America's social safety net encompasses more than 80 federal programs, and is discouraging beneficiaries from seeking income from work. The report, which was requested by Ways and Means Committee Chairman Jason Smith (MO-08), shows low-income families are becoming increasingly dependent on government transfers."
+  },
+  {
+   "title": "Federal Social Safety Net Programs: Millions of Workers, Including Many Employed by Large Employers, Continue to Rely on Medicaid and SNAP [Reissued with revisions on Aug. 24, 2026] - Government Accountability Office (GAO)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY3ensf3mP-i_O1GjtsI9D2MCBKmLmvWR2PLK_SnTTRohF1a1puE9ReaQoH5o4Btbpz36P9630xZio-TrLMjtQdCFO0_5BfY9X5Gc8LFbvli6ri12gQJC53Q8fU_dKJYFypllh8Q==",
+   "trecho": "Millions of American adults earn so little that they rely on federal programs to make ends meet, such as Medicaid and the Supplemental Nutrition Assistance Program. To learn more about the working adults who used these programs in 2024, we analyzed employment data from 11 states and Census data. We found: About two-thirds worked full time; Most worked for private sector employers; Workers were largely in transportation, restaurants and food prep, and retail sales jobs; Some employers in selected states had thousands of beneficiaries on their payrolls."
+  },
+  {
+   "title": "Federal Social Safety Net Programs: Millions of Full-Time Workers Rely on Federal Health Care and Food Assistance Programs - Government Accountability Office (GAO)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF5zSpAqznIUZ3jAf4jWxmA0ADmvQtann1NgFo59afK43e5An4Q5Qr98HwiEAYJQHUVVqu2JPpkgYTwsFa_MMQF3lpGT2f07CMVZqM3-n6coEGB-4nfh_FQnNmr9d6iCT-",
+   "trecho": "The 12 million wage-earning adults (ages 19 to 64) enrolled in Medicaid—a joint federal-state program that finances health care for low-income individuals—and the 9 million wage-earning adults in households receiving food assistance from the federal Supplemental Nutrition Assistance Program (SNAP) shared a range of common labor characteristics. For example, approximately 70 percent of adult wage earners in both programs worked full-time hours (i.e., 35 hours or more) on a weekly basis and about one-half of them worked full-time hours annually (see figure)."
+  },
+  {
+   "title": "From Mothers' Pensions to Welfare Queens, Debunking Myths about Welfare",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3Ft5QGvx-CBhd897bDc9_fYLZRfpTfHHfZcbu4ZL2EmmnvtxWM_3s9ZGu28kIPRtqt3y_1kmcGB76KBCrmLnr5519aAp2Lum_6Vdjxyr4B4kuZboYOxJkl6sY-qZioaFNZlVqhMNe4_Znebk5IlL0CU1J8kJV6sC8pjX7gLkKJG_6RUL1gUvNp2q9dJRkE_zF0q6RTWNGbmx6dHK6RmCXABhFOrm8EnL9hw==",
+   "trecho": "MYTH: Most Americans won't use the welfare system. FACT: About two-thirds of all Americans will use welfare for at least six months, sometime between the ages of 20 to 65. ... Approximately 21% of all Americans are enrolled in a welfare program."
+  },
+  {
+   "title": "Misperceptions About Poverty in Our Country Complicate Effective Policymaking",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPwQ9Z3LJJ2vvDbRFnhW_rPQoBZQX9R6SAW0ucqzPttRD4vpYWlgkDxDWFK_QejLaUW_RCXmuQZ7GbEX_flKjRQNNOLxJ_k-K62GtR75P9HcXkx_wSmYZC-T8N0U_YnEapM2VsFhsS8a1BcTD24jT8NzwAPEELYc1Q3WO6VC5NBXkeeQDklpTixkjBInfX5efwqYri8QNymYl",
+   "trecho": "Joy Moses discusses the facts—and counters the myths—about public benefits programs that largely serve the middle class and those living in poverty."
+  },
+  {
+   "title": "Most Americans believe welfare fraud is common, but experts say it isn't",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRPLk3xpaMv5b8JE03EKZdevBKFcwNMzLFxjOp31WbFoJfHfbztaaEYCYtt1ZzN2TMOc_Jn6Kxk7dvMSo1riZ_XeOvB5zr2xR_V--DOmE1znpklot1lkVmtze3CZOfLTPm7mgvQyPUZZkSwXFr1AHACEvOaDl4CTVvAGrA0Djf",
+   "trecho": "Welfare or benefits fraud, the act of misrepresenting information in order to access government benefits, isn't actually that common, but people trust benefit recipients (or applicants) less than they do the administrators of six government entitlement programs, according to people surveyed by YouGov."
+  }
+ ],
+ "busca_ok": true
+}

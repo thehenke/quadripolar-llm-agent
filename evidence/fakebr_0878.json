@@ -1,0 +1,21 @@
+{
+ "query": "Henrique Alves PF prisão propina Arena das Dunas Copa 2014 PMDB ex | Henrique Alves PF prisão propina Arena das é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ex-ministro de Dilma e Temer, Henrique Alves é preso pela PF - Revista Veja - Assine Abril",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_w8JGZY0ERPFZnvHuRwRbOMToK-3lPLvyyDR-0Eycfo6CC9O-1Y9R161_RXbuparRypcqVBr9p7F6X7NDcchO9k9CUTJX1Aaa29K8vOVIkt7Ls_wKqTEo0aRcIRgSwvBhULOAlmSPnDu0KGhWqR2sRlZ9BDxGKA5627T01qaQhzUhCj8AhZOW6DpKsgbINQ==",
+   "trecho": "(June 06 2017) Também ex-presidente da Câmara, ele é suspeito de envolvimento em desvios de R$ 77 milhões nas obras da Arena das Dunas, estádio da Copa do Mundo em Natal."
+  },
+  {
+   "title": "PF prende o ex-ministro e ex-presidente da Câmara Henrique Eduardo Alves",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbSMq8UFSrhCHY3rpxKJw615caiYJAff_oJt5KsIEWUFtwqpzIDqtx2QPgfqMeoadZ8sDjsW06tfjTcnzYx4TmXRAj8e6NpxpKgPiIjkY95qzpTRUIfDZwu0_A9JVFrMUXbWTiS8NiVp18XeInDxfVH0dUPGaWIUTI3zRveE0DiMs--J_znLBrBnj1HPpYfw9SyEL_59_0Z33plmtU2-hzD9enUAHcYZ5I8RSk5JIa7DLa_So=",
+   "trecho": "(June 06 2017) Em novo desdobramento da Operação Lava Jato, a Polícia Federal prendeu na manhã desta terça-feira (6) o ex-presidente da Câmara e ex-ministro do Turismo Henrique Eduardo Alves. ... Eles são acusados de corrupção ativa e passiva e lavagem de dinheiro na construção da Arena das Dunas, estádio construído para a Copa de Mundo de 2014 em Natal."
+  },
+  {
+   "title": "PF prende ex-ministro Henrique Alves em operação que investiga propina em estádio da Copa - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk6eVjPJkylFMNQgacibUPT2_w9XyVIm2Qh3vn9Eu1QWkKK6OfrMnmyCbJjxG8WZ312FZL0z-EXyGfBjxJH4Mg53ABqy1T_ywUOuwWfeZRbos4UV05Yjr-AEfVgNgEx-8U7o_CG0CvmN0jPSx5zLZFbY5S2iZSYXgZgSDFbY0YrFfq_GnFNhxLOn7d57UEsmg__dVp501PU5XsBwqrniGyUG3lycF1WeDC0y1WIuuL-I93DttsacAiAe6sUw=",
+   "trecho": "(June 06 2017) SÃO PAULO – A Polícia Federal cumpre na manhã desta terça-feira (6) mandados da Operação Manus, um desdobramento da Lava Jato que investiga corrupção ativa e passiva e lavagem de dinheiro na construção da Arena das Dunas, em Natal/RN. O sobrepreço identificado na obra chega a R$ 77 milhões."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Barack Obama first president modern history 3 percent growth record economy | Barack Obama first president modern history 3 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Roskam says Obama admin the first to never top 3% in annual GDP growth - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuwynpRZQr01xjqIK1q19z54Dju83Dr7jiCXthIuaBes4SXF0j4C9sMK4f7TR-sJV_y5jROS3idV178wnOQpWKM7mZLZ7tzSzyl5HZN1b8lgPvpSa0iosRiBZILR7v7PUXHnN2vtfTyvhN9bQeusyivFe6UUZ897ZZXG7y3cgoKcC7Xzi9xaLRwVHBGgRRMlfO",
+   "trecho": "U.S. Rep. Peter Roskam, R-Ill., claimed that the Obama administration was the first to never have a whole year of 3 percent growth. While annual GDP growth figures between 2009 and 2016 support this claim, economic growth did surpass 3 percent during two periods of Obama's presidency when looking at quarterly data."
+  },
+  {
+   "title": "Obama's Legacy on the Economy Is Anything But a Mess - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9zGNLYLBXrBqhnu_oe__9otuEpL1Gsu2QlZdM6R1RY9qEzrXYdLoDLIWD0wuIziOhABs-i6VlOdNFcqFvm0oAEcYgJw4y6eI2OcKs_hrbqn0m5KZfvrciWNCVO8K6ZcecMNAj-CmEGlScA1oDHFeIDguAJKkVHoYUUev0EtP49VAG-CtVQLY=",
+   "trecho": "Economic growth accelerated over time during Obama's presidency, with his second-term economic growth per person being higher than several previous presidents. However, overall growth during his two terms was moderate, averaging 1.3 percent annually in his first term and 2.2 percent in his second."
+  },
+  {
+   "title": "Fact check/Was economic growth sluggish during the Obama presidency? - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf1zVxKCR6S3zRcQwysDSL8P5Osx62wbHrxnB3moaFKBuDgzNyloedR_BiDZDBg8YjL9vWSWPLItf_ZlNVeMrSd9tjHdyt3JwkUBE63XIrehzAO5Nxm5K-Mst5zI_5OIB0OyLFX1iaVLa00TWF-gyB-vTL0zA1R0Wl53JmMMmZrdhGCqlpkzyymc97RYPIXhgf8hu9EQ==",
+   "trecho": "During the economic expansion under President Obama (June 2009 through 2016), the GDP grew by an average of 2.1 percent annually, which was the lowest rate among expansion periods since 1949. This led to characterizations of the growth as 'sluggish'."
+  }
+ ],
+ "busca_ok": true
+}

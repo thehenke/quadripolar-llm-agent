@@ -1,0 +1,21 @@
+{
+ "query": "queda aeronave militar Filipinas 45 mortos Jolo Sulu acidente aéreo desaparecidos | queda aeronave militar Filipinas 45 mortos Jolo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Philippine military plane crashes, 45 dead, 49 rescued | PBS News Weekend",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpL3g3Lg7Q7ZC7bLP6x0kT9dBJQuPUtYzapjQL0ArobuHyVAnwlArLM41AlB6WsxZfcVh6Qqr2ji2bBWjQYRKb4Xk7wTsPh8N-3UAMwVxe_e8vXGcCY3DNqt1BwZJGSJ094mzUI8Sd6DRoDwsBonO9Co4GDh07eh27l61aeHmgkiLwxcd59SQbhCdQwzKPmbBnVQ==",
+   "trecho": "(July 04 2021) MANILA, Philippines — An air C -130 aircraft carrying combat troops assigned to fight Muslim militants crashed and exploded while landing in the south Sunday, killing at least 42 army soldiers on board and three civilians on the ground in one of the worst disasters in the air force's history. At least 49 other soldiers were rescued with injuries and survived the fiery noontime crash into a coconut grove outside the Jolo airport in Sulu province, including some who managed to jump off the aircraft before it exploded and was gutted by fire, military officials said."
+  },
+  {
+   "title": "Avião das Filipinas cai e deixa 45 mortos; cinco pessoas estão desaparecidas - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzDS8-rJXx6jKq_rbE4PGTJrfzmTA0up1Vx05hvdFuXJe8_NHjtkJuyC6YhhZ8GlbTES5al_Z2D8d42X4QKAkwwB6ZL2EKTch1OxTgA_O62s58k4QEhpEezS9n1YL18GBjds0ofQhZji_QLccvqP9krtvBLyzUdn0bF1Yc6ppXY4ybeiclvpvlWvs6GOuqngqRcXYMai9Ug-eRdwaw",
+   "trecho": "(July 04 2021) Um avião militar com 96 pessoas a bordo caiu nas Filipinas neste domingo (4), segundo as Forças Armadas do país. De acordo com a Reuters, 45 pessoas — entre pessoas que estavam na aeronave e em terra — morreram neste que é o pior desastre aéreo militar no país em quase 30 anos. Entre as 96 pessoas a bordo, estavam três pilotos e cinco tripulantes, de acordo com o ministro da defesa das Filipinas. Cinco pessoas ainda estão desaparecidas."
+  },
+  {
+   "title": "45 dead, 49 rescued after military plane crashes in the Philippines - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb9gIAK4t5UCl26DFAnZ-D5Qg-evbCEA9oK0orp1MmtDcEFEAsuf89G6Kx1goySfP6yJ4BpyketahXTEFj8vZCL3wIqgNKCbdyCLNEoC2_OU7nBFkv1x0XfXp5V7c5A2HIyY7MEqa9sforZOsLgTsR-IdNb1rHMQJNsFGGVJWxI6Ada7lL6KcmszGWCrvIpUeFQUVNYbFLlaj5EBppK0l8rNBlNZGCQkG9X58=",
+   "trecho": "(July 04 2021) MANILA — A Philippine air force C-130 aircraft carrying combat troops crashed in a southern province while landing Sunday, killing at least 42 army soldiers on board and three civilians on the ground, while at least 49 were rescued from the burning wreckage, officials said. Some soldiers were seen jumping off the aircraft before it crashed and exploded around noon in the periphery of the Jolo airport in Sulu province, military officials said."
+  }
+ ],
+ "busca_ok": true
+}

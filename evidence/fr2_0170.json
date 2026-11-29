@@ -1,0 +1,21 @@
+{
+ "query": "deputado Fausto Junior CPI governador Wilson Lima senador Aziz processo indenizatório Amazonas | deputado Fausto Junior CPI governador Wilson Lima é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Deputado do Amazonas é criticado na CPI da Pandemia por não indiciar o governador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlqocItXhureLHDFJGTlSSSw6-MtrAxL564OYyjKrxtFdWsPQLNze3OS4Z1fx_UU8174wGO8FDACSlPoJYSl2zH0Q6knmpVMlLjUGepqPDrFyOjs4Yh8oSQcOG5lEgS5GKR0auHayPV58mURJXiLSAcbBC6AU2sqPpP6-Ooq_q9_4aEeNiIqr-Yh8e5NICOq_C-AdVROC8e6Ck9OXvfvhPknIEZbRZrHUmqgbAVraRxYMzQAm-uymhhoXe8xOpZcmK",
+   "trecho": "Senadores da CPI da Pandemia questionaram ao deputado Fausto Junior (MDB-AM), relator da CPI estadual que investigou irregularidades na Saúde do Amazonas, por que não se pediu o indiciamento do governador Wilson Lima (PSC). O depoente disse que a pandemia \"foi o estopim de uma bomba-relógio criada por uma mistura de corrupção com incompetência\"."
+  },
+  {
+   "title": "Deputado do Amazonas é criticado na CPI da Pandemia por não indiciar o governador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmWNN_7PpEcO1HJdm0LwfPSBV8Weq5CP5bvchWNDUgqMn119Asd7MRJMoYhIccpDyEoByaeC3Ipw1YxIWovT_Xy8PtnOV2FEyVybTRgFaoeANJooayTRwjnJx4f83g2BDN0FIO8MM=",
+   "trecho": "Senadores da CPI da Pandemia questionaram ao deputado Fausto Junior (MDB-AM), relator da CPI estadual que investigou irregularidades na Saúde do Amazonas, por que não se pediu o indiciamento do governador Wilson Lima (PSC). O depoente disse que a pandemia foi o estopim de uma bomba-relógio criada por uma mistura de corrupção com incompetência. Publicado na internet em 29/06/2021."
+  },
+  {
+   "title": "CPI da Pandemia critica deputado do Amazonas por não indiciar governador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaXC91Lsx_4bNUIcPit11t4btoBrEYIEIq9s-EwU4bja4FjGNDLBbS6IVFlmW0m9O_AJ_U0XmM3fnbifPT-GG11KyUz_semc_N13oX1N53u7WHppBhH4etnAnidDdHChcHJuR8CdlenjTmGVZzskq12SvH1pvwk_thEzd8mcbJJ858g_12g7jCTeSNZ_mAnNcVdouvMlXPBeQsquTaeAT7M1JNzsK9zIQsTNPHbIE17jtYNi3jpKMvelmms",
+   "trecho": "O deputado estadual Fausto Junior (MDB-AM) foi duramente questionado pelos senadores da CPI da Pandemia, em uma reunião com vários momentos tensos nesta terça-feira (29). Convocado a depor sobre a CPI da Assembleia Legislativa que investigou a corrupção na saúde amazonense, ele foi criticado por não indiciar o governador do estado, Wilson Lima."
+  }
+ ],
+ "busca_ok": true
+}

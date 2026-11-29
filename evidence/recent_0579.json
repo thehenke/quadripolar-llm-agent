@@ -1,0 +1,21 @@
+{
+ "query": "Quaest JHC 43 Renan Filho 41 Alagoas eleições empate margem erro | Quaest JHC 43 Renan Filho 41 Alagoas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quaest: JHC tem 43% e Renan Filho 41% na disputa pelo Governo de Alagoas. Todo Segundo.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa_BkAqzVb0bzzQOjnTlDMRRoYfdIP5VKM_t_REwWc_zCO60xhjufZ3TCcOBQMRbu0o5g93PL4bVDQhFyaXoS7nvPBcyCWFNXi4Jdz9Uw7652L61buVLM1ndoV5j6zENOgS7sK3kSAYJ7x28-TI37HhBNsXEpvhO48-nUog2S-CveszHKTo5LOn5CnTIwDidcJwBy0pGoHoCZ2hI3DsmMTg8BuFtT9tOaJc8w3WVx0fA0ZPQEjofljt5hNW0xCgU1kT8R_5w==",
+   "trecho": "(September 26 2026) A disputa pelo Governo de Alagoas segue acirrada a pouco mais de uma semana do primeiro turno. Pesquisa Quaest divulgada nesta sexta-feira (25) mostra JHC (PSDB) com 43% das intenções de voto, contra 41% de Renan Filho (MDB) no cenário estimulado. O levantamento foi encomendado pela TV Asa Branca, afiiada a Rede Globo no estado. Como a margem de erro é de três pontos percentuais para mais ou para menos, os dois candidatos estão tecnicamente empatados."
+  },
+  {
+   "title": "Quaest: JHC tem 43% das intenções de votos em Alagoas; Renan Filho soma 41%",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLBTnuzey-eCIbGcNPXMtBvZXmulZjG_dn1EMT2cKT7vT-MgznfnLEZ2aamdHPHaESHbeJvJcpaDvvvBiRb-G_StwXULNDt5e6txgWSabmZ7Is8F-P8Vc7QniERoO2wpKFwi6NoCQi5G2uOIA2RFgeVAS2vAJ_ruGA29JSWqFzFLM2xzWjBlohhi33SZ7yDwOX38tug3Iu0t7dyQLy51W2WyqQO8CYNfiQfLoSpQKTy4vZsHLebnI=",
+   "trecho": "(September 25 2026) Instituto realizou 804 entrevistas entre os dias 21 e 24 de setembro; margem de erro é de três pontos percentuais."
+  },
+  {
+   "title": "Pesquisa Quaest: JHC tem 43% e Renan Filho 41% em Alagoas - Portal do Holanda",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjqNERBtMb36VUsxymDup0yAPuPjnqd0c53ZfvkEJSYH3GWbB71TfUlJyyri6nHUTi6sl4ZT5FJFPNxAFiryDNn8y-1RSup31RUN_Y45DECVLxyB2ekizYn7jB2_z7dpAzq1YJSPIVtWskhibyB-VD7nqpMjdy9X47-o_eoJBEJv1UvcAK7l_ErZkbdi66c-MSnav9S9isUMvycIK34mp3ph5jXsEs1SDQCKs1RQ==",
+   "trecho": "(September 25 2026) Pesquisa Quaest divulgada nesta sexta-feira, 25, mostra virada numérica de João Henrique Caldas (PSDB) contra o senador Renan Filho (MDB). O tucano aparece com 43% das intenções de voto, ante 41% do emedebista na disputa pelo governo de Alagoas. A margem de erro é de três pontos porcentuais para mais ou para menos. Brancos, nulos e indecisos somados são 16% do total."
+  }
+ ],
+ "busca_ok": true
+}

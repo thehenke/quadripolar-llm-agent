@@ -1,0 +1,21 @@
+{
+ "query": "Hino Nacional cantado errado pré campanha Lula boato redes sociais crítica política | Hino Nacional cantado errado pré campanha Lula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Hino Nacional foi cantado errado durante lançamento da pré-campanha de Lula #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoeZF-2vq75l0PFvksjutKdgn2ukjy_jYE0ODS5q9E9pDeYImkfu49DR-kiYbRO5buTY3xWc0ID1dI3J5C-UoynWeUIMm2qw8x1OtBv7JNuSRGty8ihOK8ZiELY39cM3rsxS15tna4j0V3gw3OstF5eRnJN6jlabYgUd7XeToy6z75469yxTISTjpMOkOHyEuZnTafj2iu76gABnHCCzVH8Cvi84UUIRV3",
+   "trecho": "Boato – Vídeo mostra mulher cantando o Hino Nacional do Brasil errado durante abertura do lançamento da pré-campanha de Lula. A informação viralizou nas redes sociais, em especial, no Twitter e no Facebook e virou piada entre os haters do ex-presidente Lula. Apesar disso, a história não é verdadeira. A explicação fica por conta da origem do vídeo."
+  },
+  {
+   "title": "A neutral language anthem is a strategic mistake by Boulos' campaign, says Tales Faria",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8kbaZ3fMPbEcFUcgzG5qj7cNBj83Q5T0sGJEyKp6iFwv3Ez-dmAoIj-DRJS0JUxlS0SluaZQwH7AEWb9m50wnDrPQGaTECnWS2OywpnNHHBoW1zt-Zl2BsUYM9jEPNFbhJkS32cU=",
+   "trecho": "O deputado federal Guilherme Boulos (PSOL-SP), candidato à Prefeitura de São Paulo, apagou o vídeo em que aparecia com o presidente da República, Luiz Inácio Lula da Silva (PT), cantando o Hino Nacional. Em um comício do psolista no último sábado (24), a intérprete cantou em linguagem neutra: \"Verás que es filhes teus não fogem à luta\", em vez de \"os filhos\", conforme a versão tradicional."
+  },
+  {
+   "title": "Hino Nacional em ato de Boulos com Lula é adaptado para linguagem neutra - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoL8-5Em2gAtuchEnajF-1FlJd0NzIXysb7Pu0OrusNCKY1YZN4LkNdj64InE8m0fAQsvscHfkTHvnRxaWXeUaBjxDKBPuEzj9diLb5u8Olr3875G9vPR5CKCSsfymS1R9_zXUFPs=",
+   "trecho": "O candidato à Prefeitura de São Paulo, Guilherme Boulos (Psol), realizou um comissão ao lado de Lula (PT) no sul da cidade. Em determinado momento, os presentes no local começaram a cantar o hino nacional, que foi adaptado para a linguagem neutra: o verso “dos filhos deste solo és mãe gentil” virou “des filhes deste solo”."
+  }
+ ],
+ "busca_ok": true
+}

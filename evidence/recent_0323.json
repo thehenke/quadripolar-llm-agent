@@ -1,0 +1,21 @@
+{
+ "query": "IBM computação quântica estável temperatura ambiente resfriamento criogênico avanço técnico | IBM computação quântica estável temperatura ambiente resfriamento é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O que é computação quântica? ... IBM.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGBjRU3mgOXzlXGpaApX6AdqQredQ8Rc5cOqvhLsJHcXAz238Mt488EtPmyNfBAzpWXCLmGqka8SXnkiHICKB1ACVy9pVJCsAkEB9zYovYdAQDEDWst8POJf7dLgH0hmo79cWs8vlcF3bvrnNVj7hysPn0",
+   "trecho": "Os sistemas modernos de hardware quântico usam temperaturas ultrafrias para manter os instrumentos estáveis. Componentes eletrônicos adicionais, em temperatura ambiente, controlam o sistema e processam os dados quânticos. Juntos, esses elementos formam um conjunto com o tamanho aproximado de um carro médio."
+  },
+  {
+   "title": "IBM revela plano para construir em larga escala o primeiro computador do mundo tolerante a falhas no novo IBM Quantum Data Center.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF27dPoQGnnBKqb7h-8h_9BiU4esjxeIenBE2MI9EPxGojicSP5m2F1KvJS5bTwD_FbBghn_SnQUM3M46cv4jt8-LIE1KawDv-AgcukZtpyEKVJnPTh2062BiEzJwIDoyfPLeOXuBvCwOnF_ZH0L5deVLCqBhuJHeblGIVKi3QhRoOC2We1PRa9AP-6Mqa3HS5pikbD9pS2_xcLyJoPjR6Lz0Ti4j0BBhQETE_GQKY2inzj4C-du7BtaX60tocVEBGVfDWCiXQISbED_cDqjrL4z9OGMBnvAMK8Di9LHnScr-KphkWF1QTK",
+   "trecho": "YORKTOWN HEIGHTS, NY – 10 de junho de 2025 – A IBM revelou seu plano para construir o primeiro computador quântico do mundo em larga escala e tolerante a falhas, preparando o cenário para a computação quântica prática e escalável."
+  },
+  {
+   "title": "IBM: Uma década de computação quântica na nuvem.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoVC9LjM7TAccymfJoNcyx8D45XGXfFdTTC_-G3d00ryVHUKG9ajyIfQfDU0jNo-LBlZ0rAI1iMd9CL645Jotihci3-ztuoEMuT5mkEJkruuZ8XFqYL-Ukqc66HkMIs9lNIqYWQYY_-afCKDtahy39zbtK4cXvvfWX9qgh57JoQlIgHFSDoSHI1d7GV5rgfTuHTjn0",
+   "trecho": "O hardware quântico avançou ainda mais rápido do que o previsto no anúncio original do primeiro processador quântico da IBM acessível pela nuvem, que previa dispositivos de 100 qubits para 2026. Atualmente, todos os computadores quânticos da IBM contam com mais de 100 qubits."
+  }
+ ],
+ "busca_ok": true
+}

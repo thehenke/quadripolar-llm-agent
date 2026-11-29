@@ -1,0 +1,36 @@
+{
+ "query": "ciberataques WannaCry 10 mandamentos segurança digital atualização software backup não abrir anexos | ciberataques WannaCry 10 mandamentos segurança digital atualização é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ciberataques: Como não virar uma vítima? Siga '10 mandamentos' - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzN40V_q888qHvT7BtStnKsMlc3mTgoTc0ZEK4A008Vh1vXWykD4mV3FuaqrdxcqwU42BZUbwdLc602kk9-NqzruZT_vLEG_LLDeAiTIRGiiFY2aYgihopDi0leptasEtarmSgDFmAzBTpTCuY93I_D1CrOjZEEjB2YazeBI63ZCkzBJTnEpv5hp5m8sUN9jXTdYEnApq-4G2AurR2ex4F3B-v",
+   "trecho": "(May 12, 2017) O G1 reuniu as dez orientações principais para ficar livre de ciberataque. Veja os \"10 mandamentos\" de segurança abaixo: 1 - Atualizarás o Windows. ... 2 - Não abrirás anexo em vão. ... O backup não serve apenas para proteger desses vírus, mas também de diversos outros problemas, inclusive falhas no hardware de armazenamento."
+  },
+  {
+   "title": "Como prevenir ransomware | Prevenção e segurança - Cloudflare",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOPSZzNeUm7fYamZTkqbLaNrrlK96p6HBHaAEAU55BoMY7teL9UKBb8dUhyTv9APJNFmvZHgVmWnWfIIAxpFZWWTAUKgz9Go3yn48AMWbdFyf8y4N55r0s82d0-Xzrbt13cN_u71KUGUbKfcoS2iiaJ8r0pxJ0eLUhA5lt7M58O8GKIeJwejbrcAK6xxyPiLtWPys=",
+   "trecho": "Como evitar ataques de ransomware. Fazer backup de dados, atualizar regularmente o software e usar uma abordagem de segurança Zero Trust são, todas elas, formas de ..."
+  },
+  {
+   "title": "O que foi o ataque de ransomware WannaCry? - Cloudflare",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHKnqNs_glh0iq7THCnLvsCN1WtC582qQy-AoxpdEtZ1M7jONuWdlxm-yHIm8xCJ1aG9XvDK83tPpjAIQiQAHxT4KFr7X7J3QzkS1ky0AaUq2mwhyjFnp4sNV9iLp7yZWKtUiD95mF83KD5ID_8gTXMStbW0D13WQ_EijC8aN0OgkOru0NWTnf-ywIMhY=",
+   "trecho": "O ataque de ransomware WannaCry ocorreu em 12 de maio de 2017, e afetou mais de 200 mil computadores. O WannaCry usou uma vulnerabilidade ao worm não corrigida nas redes de todo o mundo."
+  },
+  {
+   "title": "Be wary of fake WannaCry fixes - CSO Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6tRU_xU1buO10KL7JZDKXkk0ebHOzHiU4xAs2h9cXBFd-Z5-4ihPRLDGZFntPvWEebBxI4r5c28E4Zv7MPTLRjE5DRXR93ksoMOVsyQ5apvBQhyW7q5QY9MERwaUI9Eh9tj3YkFnQqu0hcLeGNnroTgaKAkWDPOr11fEFQoyIOcDbRq7N52U=",
+   "trecho": "When the WannaCry malware hit, users scrambled for fixes. But some solutions were just malware in disguise. Security experts recommend that companies stick with their existing security vendors and established update processes, and be careful about downloading fixes that they come across on the Internet. Legitimate vendors aren't going to send out alerts via viral social media posts, and patches usually don't require a download, but are typically provided through the vendor's update software, like Microsoft's Windows Update service. Fake fixes, apps, and even attempts to sell patches were observed, with some even targeting mobile devices despite WannaCry only affecting Windows."
+  },
+  {
+   "title": "Fake apps on Google Play Store posing as WannaCry ransomware protection | IBTimes UK",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErVq0Z34--fJFeksAVIOXI5keCSl5D0nrd7e0G7cXO07tLGfsaEQau3FGOKRdTKt3OhhHvZ02P5EmTSkGbcAIbh4HX5mTAkxvlWEjg5gim7PJStW7-_epnDY5obQYLK5jvGJ4wDIwq6dDIL_47ut2rmH6yw8I6GKZYs_KNltkGWefDcC07rsgzDoV8ou4oKSfItjmADlbCPEWGTg2r3w=",
+   "trecho": "The official Google Play Store was overrun with fake software posing as 'protectors' and 'scanners' for the WannaCry strain of ransomware. Security experts warned that these apps offered fake features and tricked users into downloading ad-loaded applications, as WannaCry only targets Windows OS and does not infect Android-based smartphones or tablets. Cybercriminals often exploit trending topics to distribute malicious payloads, and users are advised to be aware of such fake solutions."
+  },
+  {
+   "title": "O que foi o ataque de ransomware WannaCry? - Cloudflare",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg0TsJU4ITfw1GRrUJ6Sf0qmuwJInfBWTIYJfyHpqzmHDtKCl6xlw8f4Jko1o6RNy68bpGMUQ-hjjd7sLh9PGMkUjIzuXRILLMVjXgwNThnT_ttthCefu_Ea09B8Sez-YaCwD5oPM3fTeES95Kj2Ex_gvzZjieSwx0JXgKj-5j8EuhGZmMa0bOm1pRjs=",
+   "trecho": "The WannaCry ransomware attack occurred on May 12, 2017, affecting over 200,000 computers in more than 150 countries. It exploited an unpatched worm vulnerability, spreading rapidly. Notable victims included FedEx, Honda, Nissan, and the UK's National Health Service. A security researcher temporarily neutralized the malware by discovering a 'kill switch,' though many affected computers remained encrypted until victims paid a ransom or could reverse the encryption. WannaCry spread using the 'EternalBlue' vulnerability, developed by the US National Security Agency."
+  }
+ ],
+ "busca_ok": true
+}

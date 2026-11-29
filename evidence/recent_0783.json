@@ -1,0 +1,36 @@
+{
+ "query": "Brasil alunos pobres leitura nível mínimo Pisa 2025 diferença renda educacional | Brasil alunos pobres leitura nível mínimo Pisa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "67% dos alunos mais pobres não atingem nível mínimo de leitura; entre os mais ricos, 26% estão nesse patamar.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1Lh3HpDkboELN3j3oTKzfWSFAVMYh2EHTnEBex600lyg85ZFjQ78kVklh7DCIsNeoRpqlofYpCBRfnqhAcuFlr6BtxkplbEZ679qIJu5tOh_2Uix3DyoupcZDzC0eM5scRIi7i0KfLqg_I4427Fo6zDqiV9WU2xrpCK5zqYKLSlJSUikjxnfWWzGBX_TQ1seNz2q5f_dDVwGu6cxb-FoVd4UFZfsYXzoZGuFEbNveWCr7ebNpYsUsggh3qG_ON4OOt-OZqw==",
+   "trecho": "O Brasil é o país com a maior diferença no nível de leitura entre alunos de maior e menor nível socioeconômico na América Latina e no Caribe. Isso é o que aponta uma análise do Instituto de Evidência Educativa, a partir de dados do Programa de Avaliação Internacional de Estudantes (Pisa) de 2025. O levantamento mostrou que 67% dos alunos mais pobres no país não atingem o nível mínimo de leitura. Entre os mais ricos, 26% estão nesse patamar."
+  },
+  {
+   "title": "Avaliação de estudantes (Pisa 2025): Brasil se mantém estagnado, mas existe solução – Jornal da USP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuFtg_lLq9K8rxnouPQhQ4bcgWvm_VJobuqDOMZjMEr1TPCQc3ARR12LmSL_N3KtMtllfh2t7nPU3oJ_EwV-zwmeeExcaAZrWr9I1mM9s1ZcYqGoathbqnecxU4V2S_wAmvFDqs40ZIz6bWFA6v8i_5Oo1MzPKNgBpCvgaeKNhU-mzCDSXoM5scRIi7i0KfLqg_I4427Fo6zDqiV9WU2xrpCK5zqYKLSlJSUikjxnfWWzGBX_TQ1seNz2q5f_dDVwGu6cxb-FoVd4UFZfsYXzoZGuFEbNveWCr7ebNpYsUsggh3qG_ON4OOt-OZqw==",
+   "trecho": "No começo de setembro, foi publicada uma nova edição do Programa Internacional de Avaliação de Estudantes (Pisa 2025). O Pisa é uma forma de avaliação do nível de proficiência dos estudantes, ou seja, seu objetivo é entender como estão as habilidades dos alunos em diferentes áreas, como ciências e literatura. O professor defende ainda que o Pisa apresenta uma “forte correlação”, entre três aspectos: desenvolvimento econômico, industrialização e proficiência."
+  },
+  {
+   "title": "O Brasil que precisa ensinar a compreender - 25/09/2026 - Papo de Responsa - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgF7BnV38Olw_cva6LGkdlL7tA4DVhgn-K7AMlwoDSt-T3tTVAOxXip5p0J_z-pqSVqVXzGu0hXZGZi1g0VUJ6delreVdzSrOqk-3hhx9-2uQokfbXQhkdfyjsJTdXaOdWH4qO5uZjmqH1hha8QYKf_0owzXDET-3PagBe0kzSh4nrfRcYQ4pfvNmBQOQGJbAgqpWNO4Sp0kpRssPgzziklQhrCSW3FjSzKA==",
+   "trecho": "O Pisa 2025 mostrou que o estudante brasileiro alcançou 408 pontos em leitura, contra 461 pontos na média dos países da OCDE (Organização para a Cooperação e Desenvolvimento Econômico). Mais grave do que a diferença é aquilo que está por trás dela: somente 49% dos jovens de 15 anos atingem ao menos o nível dois de proficiência em leitura, considerado um patamar básico."
+  },
+  {
+   "title": "Pisa 2025: 67% dos alunos mais pobres no Brasil não atingem nível mínimo de leitura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5rx6vc6NWrzlxi3bi9eWqRx8vTFlYcGEY8SPpO4gMfGCDVcaixgbwiuw7a9DkH_viXGaxelJDcdfVqoBnAnw6ZYp58EJBZxUuuPuL92wJD0Paw61HEy3BFG-RaYC4KE4dbmcRTvXatpdQHw7Fs049jm2gu0M0DF95D6lSV1JwpupmNlJEhD3O7fJybFBFsqlGBotdM5zTlWbV3YbFAXO2yC5ShR40g3qUW_-JbO6AxubdylT3mwU=",
+   "trecho": "67% dos estudantes brasileiros entre os 25% mais pobres ficaram abaixo do nível mínimo de proficiência em leitura no Pisa 2025. Entre os 25% mais ricos, 26% não alcançaram esse patamar, uma diferença de 41 pontos percentuais. Brasil teve 408 pontos em leitura e ficou na 52ª posição entre 89 países, segundo os resultados da avaliação."
+  },
+  {
+   "title": "No Brasil, 67% dos alunos mais pobres não alcançam nível mínimo de leitura - Metro1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYbBLDfklLs1HU6j7SPJsN98HEz6L3KFIk6KGvVYfg3YbxMmSChfjHwo2QCjl6eub97W4AFTmLPlwAv4pH54qEvREVkZn8B6nFc5k4rfb824f-GsC1d1_vD74q-wx79YC_qtClTXi8MorLdV6-lVKNMWiJ5CWy_Kb3OOiPi1nU18b1wQ34qrnLpB-K_mukSEyak8-rJtSyM95kS85whQJLAidll0VIbiPbiCdEoieMu4GT8oBbeV7qkCgBVj0=",
+   "trecho": "A conclusão é de uma análise feita pelo Instituto de Evidência Educativa com base nos dados do Programa Internacional de Avaliação de Estudantes (Pisa) de 2025. De acordo com o levantamento, 67% dos estudantes brasileiros de menor nível socioeconômico não alcançam o nível mínimo de proficiência em leitura."
+  },
+  {
+   "title": "Pisa 2025: 67% dos alunos mais pobres no Brasil não atingem nível mínimo de leitura; entre os mais ricos, são 26% - Jornal Gazeta de Varginha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5Zq6w0RBSa7s3-TsMie_dge1K6VBTwXr2GhPmqB-DVY2t-6NPoM1leljauAYe6Mndi8TwfHAiXz4LYJy9YmLcHIpKmtsbawc-mpz-o_p1pwCROpdbIa7KNr2BSsQJ5YzhGO2H3TS4y-fCaoQWZGhRiFBweN5tPnyHEJzob_sTPHQcazrpYQFF0XHZ33dmfD4miz83uwrsCaZuqHiO8iciLItuomx1gs6qCh8ntwCGrimMGaCyllefPCMxBmWqOHkccccZk-Sv7lDh10fDPvw7s5WyYQ==",
+   "trecho": "O Brasil apresenta a maior diferença de desempenho em leitura entre estudantes de diferentes condições socioeconômicas na América Latina e no Caribe, segundo uma análise do Instituto de Evidência Educativa baseada nos resultados do Pisa 2025. Entre os estudantes brasileiros de menor nível socioeconômico, 67% não alcançaram o nível mínimo de proficiência em leitura."
+  }
+ ],
+ "busca_ok": true
+}

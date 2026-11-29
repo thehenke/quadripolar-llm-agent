@@ -1,0 +1,21 @@
+{
+ "query": "Câmara Marechal Floriano absolve prefeito Lidiney Gobbi arquiva denúncias fraudes licitações | Câmara Marechal Floriano absolve prefeito Lidiney Gobbi é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Prefeito de Marechal Floriano tem mandato cassado pela Câmara - Século Diário",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZLnI5rQPE93vhgLoKFLj2ooL0MF-hH3tkgph1PzWyfMNjJKPvbqSa5M5YxbmwiDRhgpc1cb_sI0dBmENxz2RCWyR6PiVd-nlDC4hS58eAY2lKsANbDfP_Tful12IRLjeDBK3cRw4yXo9ZHRpXxav0fOPIHLUYORpJvBLGtqN-8O5y__AlFXmLJpKRc7Sn7ETDALF9Q4eXZvmsxEH9CxrlDM=",
+   "trecho": "Prefeito de Marechal Floriano tem mandato cassado pela Câmara. ... Prefeito de Marechal Floriano tem mandato cassado pela Câmara - Século Diário."
+  },
+  {
+   "title": "Prefeito de Marechal Floriano é cassado por unanimidade dos vereadores",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUWlx0ea9qSNM3A451Zai3PhURpebaDSD6g4ZxL66iemYJE-26spJWPIbWDvUcZhPAsB81NZ_uE5O2nJd7adOKROkeG5ifbVea608Y49p4ipPQLMjUI15JOEbTBvtVPubnpAp4kSPQOY9G3eYCTQWkv5tScS_2DVaUePmzodny402IKoqkt146ZThj502tn_I0kg3GoZ_sne6Sko_5l2EIWEe4tJZCyRs=",
+   "trecho": "A Câmara Municipal de Marechal Floriano cassou, nesta sexta-feira (25), o mandato do prefeito Antônio Lidiney Gobbi. A decisão foi tomada durante uma sessão extraordinária de julgamento realizada no Plenário “Pedro Schunk”, que teve início às 8h e terminou por volta de 13h30. Os 11 vereadores presentes votaram pela procedência das três infrações político-administrativas analisadas no processo. Em todas as votações, foram registrados 11 votos favoráveis e nenhum contrário."
+  },
+  {
+   "title": "Prefeito de Marechal Floriano tem mandato cassado após denúncia sobre licitações",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZx48CgDo5_jmTbiP6BsqLXIjUIs0YK7I1UWVe88zF0K6c4bdJeEFwTv5ajbFZfhEraxDvOsAanB8sFRrHrFu2c9qB8ezRphBxjXOy15QH44ytnb8ZdyBeUEMXR2LTjivxGrbQWCuyKtpCghva27EsGExoLTjD2JHzK2Ifi7_lJmBFDVnLCgUmDgd7ZDToTX1Le_MoiBHiQVmMVZWU9W4qiKrQh15jG9ckcaF3kagf8JlAPWdV",
+   "trecho": "A Câmara de Marechal Floriano cassou, nesta sexta-feira (25), o mandato do prefeito Antônio Lidiney Gobbi (PP). O decreto tem efeito imediato e o vice-prefeito Paulo Lovatti Júnior (PL) irá assumir o cargo ainda nesta sexta, segundo a Casa."
+  }
+ ],
+ "busca_ok": true
+}

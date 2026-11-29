@@ -1,0 +1,36 @@
+{
+ "query": "Lula condenado Lava Jato triplex corrupção lavagem dinheiro Sérgio Moro OAS prisão | Lula condenado Lava Jato triplex corrupção lavagem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lula é condenado a 9 anos e 6 meses de prisão por corrupção e lavagem de dinheiro - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYdDI58yR4hB38_oZKFl8HIHiMYqr2S2qq8zvwG1kOtJTWo_RyBzuZPyXWU5n2UXJ__Pa-m5kTIhTReerv2pOUnZFzpRpIVANDbRFF9omv9mJUk9LlnqSqksrVwky0Fx22Prk6ab9TIlF40wyYgZAXNP-vHxNf59G-hjpioLJi1jJ2qyUMm04o3EwkEzJFwm4mypeZDzW3",
+   "trecho": "O juiz Sérgio Moro, responsável pelos processos da Operação Lava Jato na primeira instância, condenou o ex-presidente Luiz Inácio Lula da Silva (PT) a 9 anos e 6 meses de prisão pelos crimes de corrupção passiva e de lavagem de dinheiro. A acusação é pela ocultação da propriedade de uma cobertura triplex em Guarujá, no litoral paulista, recebida como propina da empreiteira OAS, em troca de favores na Petrobras."
+  },
+  {
+   "title": "Lula é condenado em segunda instância e Moro determina prisão do ex-presidente - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYlr0iqJB-vt2QJsw4bPMOhcEU7r3BrS9jgF7WkZQYeHmSWtDSPcK1vToKK-QEeE-2SM8ouuhazfpjio7JffXPHcwAz2GuXUp5dh8Mhsjhn269FnvaNGuI4OG1mzz1I3OEIQS5VeGHriJYlsS0Ut26wykQRbhsBERPH-CnE1u0pL25iSD3OfKNL49svwoE8MqOAVJQ_w==",
+   "trecho": "O ex-presidente Luiz Inácio Lula da Silva foi condenado em segunda instância no caso do triplex em Guarujá (SP) no dia 24 de janeiro de 2018. Na ocasião, a 8ª Turma do Tribunal Regional Federal da 4ª Região (TRF-4) aumentou a pena para 12 anos e 1 mês de prisão – pelos crimes de corrupção e lavagem de dinheiro - com início em regime fechado. Em julho de 2017, Lula havia sido condenado pelo juiz da Lava Jato na primeira instância, Sérgio Moro. Nesta quinta-feira (5), após receber um ofício do TRF-4, Moro determinou a prisão de Lula."
+  },
+  {
+   "title": "Lula é condenado a 9 anos e 6 meses de prisão por corrupção e lavagem de dinheiro - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1NBjTMDV2DgdPB2KVMAb_8wW-NJMASijY8PkelY5nX5g6WeER-0RS120b5GQBnya4W4gQAxz4kovjblqdb52CuCo4bDw7G1z3eZeszoWFQsrie2q_Ysx7h3Sqwu965BIQq7S1OQY5tarjJm1BOuHpBuc1nVdKlExJgOFWKOo=",
+   "trecho": "O ex-presidente Luiz Inácio Lula da Silva foi condenado a 9 anos e meio de prisão pelos crimes de corrupção passiva e lavagem de dinheiro. A sentença é do juiz Federal Sérgio Moro, da 13ª Vara Federal de Curitiba, e foi proferida nesta quarta-feira, 12. É a primeira condenação do ex-presidente no âmbito da Lava Jato."
+  },
+  {
+   "title": "Lula e o triplex: entenda as ilegalidades do processo que condenou o ex-presidente",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCMKWGaaVVuBoMfLOsQpUeUhMaeB45dTxlPWRzPgBM5LE8iFC_eFsbN9MXN1usdO_aZOO8uGWu_WHmE6ZORm3_YCQdb_rpgCjWqx5oDgAL3vPeUf2KstzwK089hFyB0IIPmVTJUwCGqSAJJCBMhMuJ4ApIzKB330mPSe9xsaLd2YVctlrGYOuKZyZ-TMIOkBvL0lttTvXApS7AJsBgiB5w",
+   "trecho": "Além da falta de provas, o processo de Lula julgado por Moro sofreu diversas violações; saiba algumas delas. ... No audio source provided. Para entender melhor o que esteve jogo no julgamento em segunda instância do ex-presidente Luiz Inácio Lula da Silva, dentro da Operação Lava Jato, o Brasil de Fato ouviu a Frente Brasil de Juristas pela Democracia e também os advogados de defesa do ex-presidente, que apontaram pelo menos seis ilegalidades encontradas no processo julgado por Moro. ... Em março de 2016, policiais tentaram levar Lula à força a Curitiba (PR) para depor."
+  },
+  {
+   "title": "O triplex de Lula: o que a acusação não provou",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLZUgcPaS7G3T-Ah8ttW4s8Huy-lXOrk9EvapJL2XFj4fwXgFtcTsv1l1E2eH7YqJfdS7rjMllJDoWoHdM28KTUdX55UVE6FWtnzocEy3OCC3u1q_P4r2Ncw96jf6IdCL5jVhZCDazSNbKgfGnkejDVeuFwS6gGr-ot2TLRziCFAfh7Xwiu_ZuH8IOGzfvWIY",
+   "trecho": "Lula não foi julgado pelo Porto de Mariel, nem pelo sítio de Atibaia, nem por empréstimos do BNDES. Você pode pensar o que quiser sobre Lula, não votar nele, fazer campanha contra, mas a questão da justiça ou não da sua prisão gira exclusivamente em torno do triplex de Guarujá. A acusação: a) Lula recebeu, em 2009, o triplex (corrupção passiva), que foi mantido, no entanto, no nome da OAS para ocultar patrimônio (lavagem de dinheiro); b) Lula teria ajudado, como presidente da República, a OAS em três contratos com a Petrobrás (ato de ofício ou omissão de ato de ofício). Por se tratar, assim, de um caso ligado à Lava Jato, deveria ser julgado em Curitiba. O crime pelo qual Lula foi condenado se caracteriza desta forma: receber algum valor ou bem em troca de praticar ou deixar de praticar ato para beneficiar a empresa que deu a propina. Sobre o item “a”, não há provas diretas nos autos, nem testemunhais nem documentais. Em 2009, o triplex não estava sequer construído. A propriedade (em papel passado) nunca foi de Lula ou Marisa Letícia. A acusação, então, aponta que a posse (usufruto) foi de Lula. Ou seja, ele não era legalmente o proprietário, mas o era de fato. Lula nunca dormiu uma noite no imóvel, nem ninguém da sua família. Visitou duas vezes o triplex, o que não pode caracterizar posse. Desfeita a hipótese da posse, a acusação partiu para a tese de que o apartamento foi “atribuído” a Lula, conceito não previsto no Código Penal. Este fato é comprovado pelos chamados indícios. Quais são estes indícios: a) um documento rasurado onde o número 141 é sobreposto ao número 174. Marisa era dona de uma cota no edifício Solaris no valor de R$209.119,73 e havia um imóvel reservado para ela (o 141), mas ela poderia usar o dinheiro para comprar qualquer unidade disponível, pagando a diferença. O documento rasurado, segundo a acusação, significaria tentativa de ocultar o negócio. b) tabelas apreendidas na OAS indicam que o imóvel estava “reservado”. c) o ..."
+  },
+  {
+   "title": "ARQUIVAMENTO DO TRIPLEX: \"NÃO HÁ PROVA NENHUMA CONTRA LULA\" DIZ PROFESSOR DA PUC/SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0O4J3YQZaRduq_9X38K5G1rYAHBiGTiKnZ9NRghH6MZhEzmmWbJhKlTgKR5MEvg8htLVuE-z6KWF7e_r69_RxpUPeOcWVMFN4I_epc7b2trxCs5U1vOCxpKrpXm9zr-xibv5nB2WGneJhUQnvbsAoJCshcCdyufgfyWplwFmPRskIOpGdmCuVQYlkGYShStvyWMLjOUn5QdjeXS4FwdRKqF2Pkb3gPs0fpkQE",
+   "trecho": "e naturalmente esse caso ser anulado ser arquivado eh é mais uma vitória do presidente Lula uma vitória que vai se somar a todas as outras porque o STF já disse o Moro não só era incompetente para julgar os processos. como foi parcial aliás o Moro é R eu confesso ele tem dado entrevistas agora eh nessa eh nova velha carreira de político porque ele vem fazendo. político política mesmo com a toga nunca fez outra coisa e fez baixa política né e agora ele disse: \"Ah eu comandava. Lava-Jato\" bom juiz não comanda operação do Ministério. Público então isso que a gente já sabia ele vai inclusive. pessoalmente se entregando mas o triplex foi um ícone. né dessa dessa perseguição que o presidente Lula. sofreu e que vai cair como todos os outros processos porque não é que haviam poucas provas não há prova. nenhuma o que houve contra o Lula foi uma."
+  }
+ ],
+ "busca_ok": true
+}

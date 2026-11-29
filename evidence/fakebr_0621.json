@@ -1,0 +1,21 @@
+{
+ "query": "Coreia do Norte homens bomba Kim Jong un espancar Trump punhos nucleares | Coreia do Norte homens bomba Kim Jong é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Seoul denies rumor on NK leader's suicide-bomb death - The Korea Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEjGHjnYQu0VPH4_94sYWbeBZx0-7VNr1dLl2wImxm2qmGN2GKI5_0cZSCDJCf6KhDSTYnPLXNReWz_kx2fxuSrsdMd7WGSFH8zVfQ24cs1Qgy9EK8BD1x11AqzPRA7_xhv-SXDywQ7iyXwO45d_h_DHsbYvg4rRpO5NiA6Adj5iX20SbqJseSC9swZ8T6gFE4VP6XDw8EJExbBVyhFQ==",
+   "trecho": "The Defense Ministry denied a rumor Friday that a suicide bomber has killed North Korean leader Kim Jong-un. A foreign Internet site spread the rumor. “As far as we know, that is not true,” a ministry spokesman said during a press briefing. “The intelligence authorities believe the rumor has low credibility.”"
+  },
+  {
+   "title": "Kim Jong-un Killed? No, but Worry Still - Beyond Parallel - CSIS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpfm7y1R9GoX0WPDKefFY2BpkAJM45SlKxcDlnZO3B17Tvn3EBfUZuXt9j_0jbNF3L4qm3Y4JxpEH6p3z4q752bT75BIlxROvtBju7yMNYr7LQwjoq4WjDUiBzcRvASTbBcO2FHOja_vyOhDmnGZ6egXy7XtYESPceRsVk",
+   "trecho": "A fake report about the assassination of North Korean leader Kim Jong-un by a female suicide bomber from a secret Pyongyang brothel set the Twittersphere on fire late June 16 and early June 17. The South Korean Ministry of National Defense denied the veracity of the report during an official press briefing on June 17, 2016, but not before the news temporarily impacted the South Korean stock market and money exchange market."
+  },
+  {
+   "title": "What We Can Learn from the Misinformation Incident about Kim Jong-un's Death - ALADAA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFSm6it2WwMa2GC2rc565iYqVUh2mnpkg1q6IAZ8D-t6x0YmMhqCecY2OqUGP3yDz6ror4LGbLCZinbN3Uu95wYAGVQrkUwIFpshl2RYihGMbo11pitCmnRO8xm_fI51zF_oqYyoI2B8DLT9YGahORJ_YsPsfEJbQzgFhJ4_rJDJTYBV783cypi0d3xdtcXPJyzBkj2clRp5xSC5VeEMYVAPrcMDSP",
+   "trecho": "This was not the first-time person reported to have died in North Korea has been found to be alive. In a relatively recent case, western news media reported the rumor that Kim Jong-un had killed his aunt, Kim Kyong-hui, after killing his uncle Jang Song-thaek."
+  }
+ ],
+ "busca_ok": true
+}

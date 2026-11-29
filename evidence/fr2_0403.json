@@ -1,0 +1,36 @@
+{
+ "query": "maskirovka desinformação russa guerra Ucrânia fact checkers conteúdo falso estratégia militar | maskirovka desinformação russa guerra Ucrânia fact checkers é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fact vs. Fiction: Russian Disinformation on Ukraine - United States Department of State",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFSXd-rJPuCgNL8pHWVh53Jr1EYXd_iYNhjFC1IVUTF0RAG7ZD9sT3x13vU9Ylw-I151xyehWcgmuucXaXiOdLFr0bVw43AeCCvtp-yKw-K0May3dvHtHF3QyuoTlJ0XIwm6rz9zMD-F2ECtifYLOU6BBZBZny8sU0ym6-4qtenYhs1S6ZIZPk",
+   "trecho": "(January 20 2022) The Department of State, working with the U.S. interagency, is aware of several Russian military and intelligence entities that are engaged in information confrontation targeting Ukraine. These activities include the spread of disinformation and propaganda attempting to paint Ukraine and Ukrainian government officials as the aggressor in the Russia-Ukraine relationship."
+  },
+  {
+   "title": "Disinformation and propaganda - Canada.ca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj6JeDzsSrN7qc8-kikd3s1j4BAy2q_8VFavE5M_VCQE69Dzc66Aa-zZPHYOO0lEGLtngxjHFNg-fnL_agz8nzhgC5uNrsscT_oFLNJCEEgiUWn-9QfpHc46FPqmjaBbwQZv1kKtJZP_aBua2ko-XZDoiLSa_OwVlziKp45I3ca6za6LsaQo5kWyJNZQyQioJjKXkpT3tE0Eah5TiO4faj1f8EQa3dza_K2U56KtW3YXwZShY9kIzd-7fPH8gt4Avak4kugOklEIINzudKL7FhkLsNofh_CkoBg7iEc1h6",
+   "trecho": "(August 25 2026) The Kremlin has long spread disinformation and propaganda to achieve its objectives. It continues to disseminate lies to justify its unprovoked, unjustifiable invasion of Ukraine. Below, you will find a sample of the many lies by the Russian regime about its invasion of Ukraine, along with the truth. This information is based on Government of Canada intelligence."
+  },
+  {
+   "title": "Russia and Disinformation: Maskirovka.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXNm0fyKRSIMivdRm6dscGMgIYHIqmA_BlnYS3javERngr3X2yXc-BUAqT1iahki5vtj8V--Va_j05-axQwUhyqPThFf63ItUgG0xkS0dXB_FWdWdWOmbkpXeD1MnnixydvPOB0wY6D8yiTIqCro3sXxDFoMKopxDqyNCN_JNuEB1rNiH7XORPfzPWK-HRgbGbCZ",
+   "trecho": "(March 18 2019) Russia and Disinformation: Maskirovka."
+  },
+  {
+   "title": "In the Ukraine Conflict, Fake Fact-Checks Are Being Used to Spread Disinformation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTl3k2Eu6NBQjeHRPwvolv7uMZLrvD8oqALOMTWdAdY6AXLfOsNQZtpSYBrsUT4ShfkNR-Lp0tjtK3719Zo4udgHJ_i7D3nvPcgDMl9Iqa8aKWiR2ha4xaSOygijY8GrSVf7cReaCoyc6hMHifvc2bDwzsCXMAG2JfBZ-nykmiiZyk4LKjj0Tv3LdmVQTMOSs5Hqe8jynGxzOLhyQ8QRZqyT4-Ij2RkOQ_15X2VP0=",
+   "trecho": "(March 08 2022) Social media posts debunking purported Ukrainian disinformation are themselves fake. That doesn't stop them from being featured on Russian state TV."
+  },
+  {
+   "title": "Countering disinformation with facts - Russian invasion of Ukraine - Global Affairs Canada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSdvL5muCsFCYo7uV6dh7fBKYz7HX9g-iUqemKaPYMG4FibMuTz6wt9Axdzzv05UH7QQjzFNiExTWb7HesJdFxLxnAwl2C2X-h3f9_EHHxFPCWdiekwRc2t0S4EQP-mUlHansedKxFNJn-QoR9QBUeSePO97rxFm1EDHdheC5iHoSylqWF6jhPYNbTrD_zrbvGO6-7TDAP0dUCVEU59r-aVcT0s94YeA9LIGghSiEI_mCLVJJXIjxNRTHIuW9uk7KJ1DDJlQksbggxtR-tAu8n9pZSrkkRIx8eBSZMOikTEQ==",
+   "trecho": "(August 25 2026) The Kremlin has long spread disinformation and propaganda to achieve its objectives. It continues to disseminate lies to justify its illegal, unprovoked, unjustifiable invasion of Ukraine. Below, you will find a sample of the many lies by the Russian regime about its invasion of Ukraine, along with the truth. This information is based on Government of Canada intelligence."
+  },
+  {
+   "title": "Correcting misinformation about the Russia-Ukraine War reduces false beliefs but does not change views about the War - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvRUa5ix6UsNHi4pwpBAEUMkF_IsBnNie50pY9aLR7ATs5xaMoO0JGURhniN-gEgsWrT8NSQbMjOIUyPmgwQamTfjXQItC9aIxPZhLXYApcdsPAXspR-dbuArag-2uASjXuZZ4hGyB2DOs8c08",
+   "trecho": "(September 23 2024) We report results from simultaneous experiments conducted in late 2022 in Belarus, Estonia, Kazakhstan, Russia and Ukraine. The experiments focus on fact-checking misinformation supportive of Russia in the Russia-Ukraine War. Meta-analysis makes clear that fact-checking misinformation reduces belief in pro-Kremlin false claims."
+  }
+ ],
+ "busca_ok": true
+}

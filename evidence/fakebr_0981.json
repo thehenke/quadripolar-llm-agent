@@ -1,0 +1,26 @@
+{
+ "query": "Coreia do Norte míssil desfile Dia do Sol maquetes papelão análise alemã | Coreia do Norte míssil desfile Dia do é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Analysts Say North Korea Faked New Missiles - VOA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn842MKPqVSC4toIR0i7CcBmdypRW3w1oe-CnQURGqVNsKMD8okdJv5yqITwaB8gnqU7camGezw_4cBGrfc5opzZ1Wmza7gAaSVJ_-wHHtKHEW7dPRiSM5XulzeqlDVE3BrpZhEnVXB7YxL528wurYd1FrBk5BDLJK39f9Q7IalGJuZ45YHxir7thD_i-jLrgl2GYXB2w=",
+   "trecho": "German analysts write that six intercontinental ballistic missiles carried on mobile launchers in April 15 parade were all bad mock-ups. ... Two German analysts say ballistic missiles unveiled in a North Korean military parade earlier this month were clumsy fakes. In a paper titled, \"A Dog And Pony Show,\" Markus Schiller and Robert Schmucker of Germany's Schmucker Technologie wrote that the six intercontinental ballistic missiles carried on mobile launchers in the April 15 parade were all bad mock-ups."
+  },
+  {
+   "title": "Analysts: North Korea's ominous missiles showcased at military parade not very good fakes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2NQAQ-WLK6aCrdhIcZ51_U7g_ng2naQLP2u3Lhuafq0OdaNNg60jikQOLeBKNoobLsxts6K1TA1Bh2jJKntYpfsiqEDE49rV9GDV1NtnKGKAH42UumhAAgCryRTaQQpeyVZhEnVXB7YxL528wurYd1FrBk5BDLJK39f9Q7IalGJuZ45YHxir7thD_i-jLrgl2GYXB2w=",
+   "trecho": "Analysts who have studied photos of a half-dozen ominous new North Korean missiles showcased recently at a lavish military parade say they were fakes, and not very convincing ones, casting further doubt on the country's claims of military prowess. ... \"There is no doubt that these missiles were mock-ups,\" Markus Schiller and Robert Schmucker, of Germany's Schmucker Technologie, wrote in a paper posted recently on the website Armscontrolwonk.com that listed those discrepancies."
+  },
+  {
+   "title": "German experts dismiss N. Korean missiles at parade as mock-ups - The Korea Herald",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYX111zslwgzH3jRhv-lB_M8k64XQshmB-0tZ7iIh4-estt0ZzAs-pCb54rQgJh3FsYz4MChFmu2rX1m_qYpnVx5llgY8-6eNBb_5z774xnn2C5_4bc6H5dBdj-Jct-aT4ibkzWfJd",
+   "trecho": "The new intercontinental ballistic missiles displayed in a military parade in North Korea were mock-ups and the presentation was \"a nice dog and pony show,\""
+  },
+  {
+   "title": "Vídeo engana ao mostrar desfile militar na Coreia do Norte como preparativo de Israel para a guerra - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Mnic0WjlVmwo8l8o5wzAnv1MPQfJi3-MloSLjUh-RlBqSHzmCyDoRt5WM2Vz03rDxSWu_I7YexPKGM8Vf7vKbikX0iGgSCJ-Fxs3aMHgS8t-8c_GcEmoGKtfbZcHsrl9w2_yiKkvWXFd_TmD9q9DCrWMjBQt1-g5qBghZ4m74n7NYL5v9kDIa2rZw0713UagVFvSE4sMMmBd9lL7urA=",
+   "trecho": "O Estadão Verifica checou e concluiu que: é falso. Na verdade, são cenas de uma parada militar realizada na Coreia do Norte em outubro de 2020. O áudio acrescentado ao vídeo não tem relação com as imagens: é um trecho do programa Balanço Geral, da TV Record, sobre o ataque do Hamas em Israel que matou mais de 1,2 mil pessoas em outubro de 2023."
+  }
+ ],
+ "busca_ok": true
+}

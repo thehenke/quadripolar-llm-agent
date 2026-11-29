@@ -1,0 +1,16 @@
+{
+ "query": "Lula condenação TRF 4 corrupção passiva lavagem dinheiro prisão inelegibilidade eleições 2022 | Lula condenação TRF 4 corrupção passiva lavagem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Julgamento no TRF4: Lula está inelegível? Entenda a situação do petista - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF912rEMSyyTGiVBMFPkmR67iBx70uuCjW_uLqp0Ds_wO25L4_C0xUdaaFljx3DORtvazC3eHdL0tDVM__qkbPj8S1Km1orZtRjOByhOiawvbMQg07z5XrHtH4I9OnH47bghLLDHaWybIH7wV50nPrsZCPcCGyJcvT9p553ltZiR38Dd5F1v4zwrGytuATP_1l1",
+   "trecho": "Este é o caso de Lula, condenado pelos desembargadores da Oitava Turma do TRF4 a doze anos e um mês de prisão por corrupção e lavagem de dinheiro no caso do tríplex no Guarujá (SP). Mas há uma brecha. É a mesma Lei da Ficha Limpa que oferece uma saída para garantir, pelo menos temporariamente, sua candidatura. Um dos artigos da norma federal prevê a suspensão da inelegibilidade pela corte em que a defesa do ex-presidente recorrer contra a decisão do TRF4."
+  },
+  {
+   "title": "Operação Lava Jato: TRF4 confirma condenação do ex-presidente Luiz Inácio Lula da Silva",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx4UAVG8Z1ChNSky5U0-izH3wOzWfpqhu_glQNvxvNY17Rlju3CAlhoZW3XpVYShJIkXmYUocY6EO6KUXPZfxglX6iOWqnSjC05PhPoe8tAJvvbYp-EKTS4WmBEhGoxEynasshSNbhgECW4RofXHj_FXpPRIs93bELSNQBEy_O1UgAuPrQrRCcXp3mEYmaEVc=",
+   "trecho": "A 8ª Turma do Tribunal Regional Federal da 4ª Região (TRF4) confirmou hoje (24/1), por unanimidade, a condenação do ex-presidente Luiz Inácio Lula da Silva pelos crimes de corrupção passiva e lavagem de dinheiro, passando a pena de nove anos e seis meses para 12 anos e um mês de reclusão em regime fechado e pagamento de 280 dias-multa (com valor unitário de cinco salários mínimos)."
+  }
+ ],
+ "busca_ok": true
+}

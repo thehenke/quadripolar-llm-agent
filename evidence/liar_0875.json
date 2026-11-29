@@ -1,0 +1,21 @@
+{
+ "query": "Fox viewers misinformed media consistently polls | Fox viewers misinformed media consistently polls fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fox's misinformation effect - Salon.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG28tFmMUB2OuSMxUyESwliZXuKhrDasJfX-biICCYlk1j3DXCiIVzycrUp0Gbv6PLJDgeRRDiwQPWx0sO_kjzPLbA8GZBDFt_RESbLwUZXaauYL7of4tE-EkLCBpmkiafLtR4TVRboN9ZF0VZFY7p_HgifB7VA",
+   "trecho": "In June of last year, Jon Stewart went on air with Fox News' Chris Wallace and started a major media controversy over the channel's misinforming of its viewers. “Who are the most consistently misinformed media viewers?” Stewart asked Wallace. “The most consistently misinformed? Fox, Fox viewers, consistently, every poll.” Stewart’' statement wa factually accurate, as we'll see. The next day, however, the fact-checking site PolitiFact weighed in and rated it “false.”In claiming to check Stewart's “facts,” PolitiFact ironically committed a serious error—and later, doubly ironically, failed to correct it. How's that for the power of fact checking? There probably is a small group of media consumers out there somewhere in the world who are more misinformed, overall, than Fox News viewers. But if you only consider mainstream U.S. television news outlets with major audiences (e.g., numbering in the millions), it really is true that Fox viewers are the most misled based on all the available evidence—especially in areas of political controversy."
+  },
+  {
+   "title": "Study: Fox Viewers More Likely to Have Factual Opinions If They Switch Networks | Truthout",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWI2ulM_NUidI5zXgmfLB5PekOdaZAexrSYQNAcgyroiBLyvbcNRQhzeKVW2klytxFEVr_b_WwnDwnT5VbGzBSk9A6qttwjfy7W-uFHkrC1QQhD7_FSVZhIVR-nZTFV31oM35GsI-9T6AZre50c7zyCxPByFr_UBFyvXJQo2Ukkj7wTHnR8ehdjviZQ7WKmifATqtDP5Vphifo30yutSHfsln5qTTX4A==",
+   "trecho": "Other past examinations have showcased how Fox News pushes disinformation onto its viewers. A study published last year, for instance, compared knowledge of scientific facts and societal issues among viewers of several networks, ultimately finding that there was a decreased level of knowledge among Fox viewers versus other media. A study published a decade ago also found evidence that Fox News was misinforming its viewers. Those who watched the network as their primary source for news coverage were less informed on political issues than individuals who consumed little or no news at all, according to the study's findings."
+  },
+  {
+   "title": "Fox News Lies Debunked: Viewers Know Less Than If They Watched No News At All",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkz6Mp22cbSsIhudttGHgR6b7IzTPPkoQHLyM4_suXz6fQSd7LL1cK_1VjNPSvjQLgPMZT5y_OXwDybFD0ktZ7NtGyH78JkL9r1_9AVAnXdCtyDeI9EPEYv4KMHiDdLKSFGwe9g==",
+   "trecho": "President Biden recently revived a debate over Fox News by comparing it to other legitimate news outlets. In this special report, Ari Melber shows the “equivalence” push by some politicians is dangerous by delving into research showing Fox often misleads and misinforms its viewers on critical issues, like the pandemic, climate change, the 2020 election and the Jan. 6 insurrection."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "São Paulo zonas eleitorais resultado idêntico 56 de 58 fraude eleitoral primeiro | São Paulo zonas eleitorais resultado idêntico 56 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que 56 das 58 zonas eleitorais de São Paulo registraram resultado idêntico e que isso comprova fraude no 1º turno | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgrF8m_Om5Vwx_-ZJFg5At6H1xPxuNp-LYSqfEzANZze6IDxTBE2SQFDdXGzq8b-sPGb5hgTOAJF6msJSGMMPdHzuWY4SVHQ0LaQL0hbdCC2qW7y5YTsGXs5uV8gSSgI0JZPfO6BPo1WbIe45qHy70zoSEZnUzqrbyW-TmVBfO9MQzzT9Bu-_b-nIFBL-pOw-tYOMQNVVujCtRkrmyXeBcrBO6_OqyUhmaxS4kHRojKX1-aA-k-gB7tniCv8VEuaeHuCL4EiGJJVP1Oqd4kFa-hm67nZEUyCMxbdJobhO2iD_tdaOGjfJD34iDd_4R0g==",
+   "trecho": "Circula nas redes sociais que 56 das 58 zonas eleitorais da cidade de São Paulo tiveram resultado idêntico no primeiro turno, e que isso prova que o pleito foi manipulado. É #FAKE. — Foto: G1 2 de 3 — Foto: G1. — Foto: G1. Basta abrir o mapa dos resultados por zona eleitoral publicado pelo G1 para conferir as diferenças entre os percentuais de Bruno Covas (PSDB), Guilherme Boulos (PSOL), Márcio França (PSB), Celso Russomanno (Republicanos) e Arthur do Val (Patriota), para ficar apenas nos candidatos citados nas mensagens com conteúdo falso. Uma das legendas diz: “A prova da fraude em São Paulo”."
+  },
+  {
+   "title": "É falso que 20 zonas eleitorais de São Paulo tenham registrado votação 'igual' no primeiro turno - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwry3thsC6VPCecxus0nORNJGl7mHFpexXTF4XULfInzUCKEx_XYybQ393XwBBRuO7Zg2tBFI4SQl2sGKv5ggDe4YV_8HKvVypXhB1mHFl3zxG6F73tXzXFyyf0fpDdchW5uIr43HfRz-bJgv-uoNtbHHLySUqOmCQKb6uHhzsBF3MvNzrobOom8j9RtIz3FOrXfTYym027xnZttxqXB1oDTV9aWcMe42UEaMJ-8fSFnwJoP-y2BAlKj39RK-TG5riYiGUk4qA",
+   "trecho": "Em vídeo que viralizou no Facebook, homem lê resultados de apuração na capital, mas não mostra que o porcentual de votos e a colocação dos candidatos a prefeito variou em cada região."
+  },
+  {
+   "title": "Senado Verifica: confira boatos desmentidos pelo TSE sobre as eleições",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy0ZpPJp0SmOMjfVW8UU0H0iF0kvIIGah1PBR5EEsk_fRhBCKD29jd9Fbz1l2nJib8rOQ0Ci5UZhIzgKMseGa6IcJCukcc8dYX14UmHNlEvVViFLCZZmNav9ouiPI-2mjCDWsusFyJ8jOBxPiJknsFWv1TGqGwRJJh4vBHlokiZNO8Wjw54Ocgj211J8T0iWz6dtFs4ke-NYnb9XiLQafO2mLQMEjgOpo5fbZZRZZvR3EJvgw",
+   "trecho": "Fato ou fake? O Senado Verifica desmente informações falsas sobre as eleições que circulam nas redes sociais. Um dos boatos mais recorrentes é sobre o voto nulo ou em branco."
+  }
+ ],
+ "busca_ok": true
+}

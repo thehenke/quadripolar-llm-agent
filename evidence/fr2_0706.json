@@ -1,0 +1,31 @@
+{
+ "query": "oms miocardite recém nascidos enterovírus Reino Unido vacina covid doenças cardíacas | oms miocardite recém nascidos enterovírus Reino Unido é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que OMS tenha relacionado doenças cardíacas em bebês a vacina contra a covid",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZOGdKDd0gFUIfoUaGGWTo5N8j2YtvG56um8NtuM8e9gn5jmZ2rC5ZVp5bSS0C-Yz9Uqb1kSntom1T7zAkKjT3ALEzCElX1PkgKp-ZLfgRuXxkUMSsAgsTi-jT_0AnM0RaAbcKE0hZyBhflONMVfQiiPq4VIVs3TBxlS1A32D0_HBxI4mD99YN5yMkJDQFMHQQbjnlM7E_sw==",
+   "trecho": "Publicação em site distorce informações da Organização Mundial da Saúde sobre casos de miocardite em recém-nascidos causados pelo enterovírus no Reino Unido. Ao Comprova, a OPAS afirmou que, de fato, a OMS foi notificada pelo governo do Reino Unido sobre o aumento de casos de miocardite grave em recém-nascidos, mas sem nenhuma relação com vacinas ou gestantes. Os casos são associados à infecção por enterovírus no País de Gales, entre junho de 2022 e abril de 2023."
+  },
+  {
+   "title": "OMS reafirma benefícios de vacinas de mRNA para COVID-19 mesmo após raros efeitos colaterais | As Nações Unidas no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo6nY7ufhgmGeTtlb2Phx_SE94NLxZDHUME-Dlq-fEzTledLfAG-HSSyDMuB3sNBYoFcBZFaGhdmLs3_oo5PGh_lneyiX1QtrEAewUAj3aLKr6aW7IboDaLhJ2zALjHsusTr2NOE1so3dEw232xWVDoPI38cm2HybBcHPTzpY6nT8ZorR9YQE3UP1yAkJvSLfbQLp7WvvfUiH-mQFCMQAai3OE-7W8dypuQrsb5ntUbQaVvt0I1eaPzVCWyq5V-rdl6ngz2",
+   "trecho": "Após receber relatos de casos de inflamação cardíaca devido a miocardite e pericardite após a vacinação com injeções contra COVID-19 da Pfizer e da Moderna, especialistas da Organização Mundial da Saúde (OMS) disseram que os benefícios das vacinas ainda superam os riscos na redução de hospitalizações e mortes devido à infecção. Embora raros, os casos relatados ocorreram com mais frequência em homens mais jovens e após a segunda dose da vacina."
+  },
+  {
+   "title": "Qual o risco da vacina contra a Covid-19 causar miocardite no meu filho?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8iRUdyRdq6E6Bp0aBX9E7uQBdLvHRffGAlb6zU4u2Bcttg_qO6dgGN83fiKGXAQy-cIFoBE5DGkVBo_UDNvpX3b_s3r58gsGE3b8LZt1Qcnv2Z1ssYuwaaNn3BxCKgxZo9C17XuNMr2J-vqe6Y3EEy6CuagBvX76NRB-orXfPjFJH5m4CXLFHld4ly-CwvFfnKTmpz-WLP0MjkQ==",
+   "trecho": "A miocardite (inflamação do músculo do coração) é um evento muito raro e mais frequente em crianças e adolescentes que contraíram a covid-19 do que como reação adversa da vacina. Portanto, a maior preocupação da miocardite não está relacionada com a vacinação, mas com os casos em que as crianças têm formas graves da covid-19."
+  },
+  {
+   "title": "É falso que OMS tenha relacionado doenças cardíacas em bebês a vacina contra a covid - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvpSxwQPkhF3U5wzz7BP8HKNMPJ8RzaCTSlzx1etYQhWuzOy92qm5c_NRul4GOtvJkr83pP5-RfuHViBe_lJqQFdN0Eg5hfUlB82ND57WleukSvwxJ-bVAJwsjWnVva5TnAxVOOJzIqmnZovefCBIWyCuf1dCSiTNl1ul0GUTmRpHsomOxnUFRLNlrtmO2snQOsPcG0Q-WFY4=",
+   "trecho": "Publicação em site distorce informações da Organização Mundial da Saúde sobre casos de miocardite em recém-nascidos causados pelo enterovírus no Reino Unido. ... É falso que OMS tenha relacionado doenças cardíacas em bebês a vacina contra a covid."
+  },
+  {
+   "title": "Miocardite Enteroviral Neonatal: desafios diagnósticos e implicações clínicas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEttijJG3tCXCv2nAYXommjJRnGflrp_DNhsNtUalgrgqZ3qNt9nCHhlHfqOEVljT1Vc5wsd_CTGKx7Ndperu-hhNY-28mXkg4l-_Ih4ccBEXulQw5G4MCKOl-oBp8Sh20KeDjoMV-irpp9iwmfsKyRXrTi_pwl6qqsy-Sq5Zmy",
+   "trecho": "Palavras-chave: miocardite; miocardite viral; enterovírus; infecções por enterovírus; recém- nascido. ... Neonatal enterovirus infection is generally asymptomatic and self-limited, but in rare cases it may progress to myocarditis, a severe inflammatory condition characterized by rapid clinical deterioration and high lethality."
+  }
+ ],
+ "busca_ok": true
+}

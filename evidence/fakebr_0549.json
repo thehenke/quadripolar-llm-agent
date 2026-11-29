@@ -1,0 +1,21 @@
+{
+ "query": "CCJ Senado aprova endurecimento regras saidão presos tempo cumprimento pena | CCJ Senado aprova endurecimento regras saidão presos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "CCJ do Senado aprova projeto que endurece regras da saída temporária de presos - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWnqzPnXXGJOFZzhDdAuCveztn8YNX4Am9_as3PrKfF6Une4T3VBZB07zDJMx_cT42JEbgSGKoxNzlvTgQMmYQJjdBSpf6Cns_vHyAB4wSTU8InsCQWC8OtCBa3MsMzwjS15BaLVdz6H6NDg8dstRv-cjOVtUxO4sjXZhBWyg1GQTbyvty9Pns8ViLWdzUjd3nx1IJ0oscItjqPEkpvlVZxz2jr_w7hBPnRV92sWUIooG3xOdSg8osGqA2ZpxtRnyAkQ==",
+   "trecho": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (6) um projeto de lei que torna mais rígidos os critérios para concessão da saída temporária de presos. O projeto – que modifica a lei de execução penal – ainda terá que ser votado pelo plenário do Senado. O texto aumenta o tempo de cumprimento mínimo da pena para que o condenado reincidente tenha direito à concessão do benefício."
+  },
+  {
+   "title": "Senado aprova restrição a 'saidões' de presos; texto volta para a Câmara",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUGDvpKYXVzqE2vzTTxkREY9t4_6Em9xmvB5v_1mQL0v6U-q_jVHHwgw01hIAKRDbwbPZcnw7Q1Wq1Pd2rSCogogRttV0ThfN6lgcvU8Wu85ao0VI38cQeEThC8yBIDSZrbj_Jnl6-uQ0Wfnm9HY7BzLTXRjFWxGjB-IWa2vZ5XZ-PDYrgY-SlmSaXQwasl8G0JMc7IYg4ecUkjmfnBsWxgFlHtyl8Y4kHctsAd9JQYJ6cVf0M6dvslUhNJuc=",
+   "trecho": "O Senado aprovou nesta terça-feira (20) o projeto de lei (PL) 2.253/2022 que restringe o benefício da saída temporária para presos condenados. O projeto, relatado pelo senador Flávio Bolsonaro (PL-RJ), previa a revogação total do benefício, mas foi alterado para permitir as saídas de presos que estudam. Na prática, o texto extingue a liberação temporária de presos em datas comemorativas e feriados, que tem sido chamada popularmente de “saidão”."
+  },
+  {
+   "title": "Edição da Manhã: Saída temporária de presos deverá ser proibida e veto sobre fake news é mantido - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8JFqFFydxquesjb7zP6zXh5843Z-IMidu_XRBwJvsSBV0my0nCRhj20wCC5xOHV9Px5le_Wn-blDn99Q3UTTnOxIOw-B00YLgafvc5UjR75fBcuDdP1PAOw590r7GMgb6B_aKYc=",
+   "trecho": "Na terça (28), o Congresso derrubou o veto do presidente Lula que permitia a saída temporária de presos para visitar familiares. E foi mantido veto do ex-presidente Jair Bolsonaro a dispositivo da Lei de Segurança Nacional que criminalizava a divulgação de notícias falsas."
+  }
+ ],
+ "busca_ok": true
+}

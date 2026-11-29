@@ -1,0 +1,36 @@
+{
+ "query": "médico engana eficácia vacina novo remédio Pfizer checagem coalizão d | médico engana eficácia vacina novo remédio Pfizer é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Médico engana ao relacionar eficácia da vacina a novo remédio da Pfizer - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHypyifDhlCKXxzTBuu4s-sL9v4bEDgEOrrI_-8Bup4Ej53cQ3asGaumNALaUVN1fsl-RiIjwpWIe8kPOJQFJBJr_EmCU3Nxe89r07Ap75BlNXCxaO1XJ-eelbtlNx5ZJvgmYnesHNd_OyOO-vtegvRFPVmjNB7peZcWqDm33Ki1UxQ8WFVn9FUpYL2G9R-NYEvr2neIo7lFRwBvfgYk1eH24sbqCSbS3rZQa28gAhM",
+   "trecho": "(November 12 2011) Relação feita por profissional entre o imunizante e o medicamento não se sustenta, já que o primeiro atua na prevenção e o outro no tratamento; além disso, o desenvolvimento do fármaco nada tem a ver com a vacina."
+  },
+  {
+   "title": "Médico americano engana ao dizer que vacinas 'enlouquecem' sistema imunológico e agravam covid-19 - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-vsaa3K0O8SL3HBXf7lwRXWO9tJwE7cmQDt9yimvGjGY2fyNdNPZ0kKSyesfhvIxkwbXLMhbTmhTeYgVPiNlgr7FtuiunoA37axbgR3u9Oe1otLiPr3tP2nCEzPdIHtjvgQ7BMfooputqepJJZN6HB-FGY9N7eYdlFK9Ffd4ib53Mw8eFve6cO7FOPu9qIK1FGmAdgRQ=",
+   "trecho": "(August 19 2021) Não há evidências de que imunizantes estejam associados a fenômeno de exacerbação da doença; também não é verdade que máscaras sejam ineficazes."
+  },
+  {
+   "title": "Pfizer Lawsuit and Debunked Study Undermine COVID-19 Vaccine Recommendations — The Monitor | KFF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNvXCesWOHYHNk5DAfS_PpCNyxu3GT9BmbNRD1ZvkxpVBsNnNTsnNn-lU8LmCiBO4_MDGb8DvQuPqPWLO-3J0IlYclhl6rVDlomkkbqeDMNGW-GVkefcrQ_Y0tc-quFRP5Kw68Jsm6LpWepWANGxtDh0k=",
+   "trecho": "(July 25 2024) In this Monitor, we explore how ongoing misinformation about the safety and efficacy of COVID-19 vaccines may affect the acceptance of new vaccine recommendations. First, we examine the false and misleading claims underlying the Kansas Attorney General's lawsuit against Pfizer. We also discuss the CDC's most recent vaccine."
+  },
+  {
+   "title": "Ex-executivo da Pfizer espalha fake news sobre vacinas",
+   "url": "https://ictq.com.br/noticias/2600-ex-executivo-da-pfizer-espalha-fake-news-sobre-vacinas",
+   "trecho": "404 Página não encontrada A Página que você está procurando não existe ou um outro erro ocorreu Voltar, ou ICTQ para escolher uma nova direção.\n\nA Página que você está procurando não existe ou um outro erro ocorreu Voltar, ou ICTQ para escolher uma nova direção.\n\nMercado Farmacêutico 360º Opinião Indústria Farmacêutica Varejo Farmacêutico Guia de Carreira Pesquisa\n\nContatos WhatsApp : (11) 97216-0740 E-mail : faleconosco@ictq.com.br HORÁRIOS DE ATENDIMENTO Segunda a quinta-feira: das 08h às 17h Sexta-feira: das 08h às 16h (exceto feriados) Quero me matricular: CLIQUE AQUI\n\nWhatsApp : (11) 97216-0740 E-mail : faleconosco@ictq.com.br\n\nSegunda a quinta-feira: das 08h às 17h Sexta-feira: das 08h às 16h (exceto feriados)\n\nEndereço Unidade Sede - Goiás Rua Engenheiro Portela nº588 - 5º andar - Centro - Anápolis/GO CEP: 75.023-085 Consulte aqui o cadastro da instituição no Sistema e-MEC\n\nRua Engenheiro Portela nº588 - 5º andar - Centro - Anápolis/GO"
+  },
+  {
+   "title": "Boato - Ex-vice-presidente da Pfizer, Michael Yeadon, afirma que vacinas a -80ºC transferem material genético a células humanas.",
+   "url": "https://www.boatos.org/saude/ex-vice-presidente-pfizer-michael-yeadon-vacinas-transferem-material-genetico.html",
+   "trecho": "Boato - Ex-vice-presidente da Pfizer, Michael Yeadon, afirma que vacinas a -80ºC transferem material genético a células humanas."
+  },
+  {
+   "title": "Médico espalha tese infundada de que vacinados são perigosos e devem ser isolados - 03/12/2021 - Equilíbrio e Saúde - Folha",
+   "url": "https://www.uol.com.br/vivabem/noticias/redacao/2021/12/03/medico-espalha-tese-infundada-de-que-vacinados-sao-perigosos-e-devem-ser-isolados.htm",
+   "trecho": "É falso que as pessoas vacinadas contra a Covid-19 devem ser colocadas em quarentena porque seriam \"perigosas\" e enfrentam mais \"problemas\" do que aquelas que não receberam os imunizantes. Estudos científicos comprovam que a vacinação reduz o risco de infecção, hospitalização e morte."
+  }
+ ],
+ "busca_ok": true
+}

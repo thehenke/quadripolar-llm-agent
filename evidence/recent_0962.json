@@ -1,0 +1,36 @@
+{
+ "query": "Itália limita 30 alunos sem fluência italiano sala burca proibida escolas cursos | Itália limita 30 alunos sem fluência italiano é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Itália muda regras para alunos estrangeiros nas escolas e proíbe burca e niqab, enquanto pais também passam a ter novas obrigações.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKDVraUDrFj4yqrnxYIAnfL0CoO1EcgfOwbWkvg4CrwiTosfvXuWmqXkxErQj3Q_Re0hwmi_qkL46S_9Cra1HJq5Awcs0aJwls8qzqbCqQelIv1x50y2Kr7ClC2dXu_NAhXgdq4YAJ5ghyNWgIYWP2lnN3yGO5QWdxhn63elLEd4WDmqhiLsJNsoPDTPy7EsI=",
+   "trecho": "Novo decreto estabelece limite de 30% para determinados alunos estrangeiros por turma, proíbe burca e niqab e prevê cursos de italiano para pais."
+  },
+  {
+   "title": "Itália aprova limite de alunos estrangeiros por sala e veta burca e niqab nas escolas - Bahia Notícias.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCVL8eFcBoVL1v_O2O-tQPcSjPMZUegeZJ3-VGH2Xelh04njidvuzKoniIRIScoacMgxWh3VCk8qovdoiRRvzsjnqzimEu8M-ZysPoO5y5xaUwbBZFnksqe6STttxaPOqNbYQJiEmXffKYNBOizEkF-8qbMbsZHZRwpfGO1VNthEhHHF7AmqZ5oeQz--nsvWngE_5t4tF29DSTDZiucO08aCp_oK9eQtNJBcEprwOHw-yIvJyIL-kglg8KbFyC-l5E=",
+   "trecho": "O governo italiano aprovou um conjunto de medidas que fixa restrições para a presença de estudantes sem cidadania e com baixo domínio da língua em uma mesma sala de aula. O texto traz ainda a proibição ao uso de vestimentas como a burca e o niqab no ambiente escolar."
+  },
+  {
+   "title": "Itália limita a 30% número de alunos sem fluência em italiano por sala e proíbe burcas em escolas : r/brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-KFYYjXQZGaC6781lQph0UR2n3LOyGdXCA5kwYrZNoReqSwBAZexdR97y5Zkj9ZCzB6uB5HyCB_BBqYSEtrMsWSaZUd2lzRRzJt9bhjfLgPc7wmD-8g0WJgy04VkVTmtXf7THhhCRFR31wU8mEc67Td2Nr14Qcub4ScX8GR0xWJgv4WboZVeH1GWjPTrlsEy332NcjN1mpcSIfgNbRT3fqC3y2G06VzfZWHB9=",
+   "trecho": "Decreto também prevê cursos obrigatórios de italiano para alguns pais de estudantes estrangeiros e multas em caso de descumprimento."
+  },
+  {
+   "title": "Itália limita em 30% número de alunos sem fluência e proíbe véus que cobrem rosto em salas de aula - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOD_V8DxrervoaNdxm6rE2ApWjg_PHYU8fCfSeeJVZmTpoLBx6K48dR4-5lCp-bZBdqfYd6il0k_F7Btqu9T4Op4ww7h_xHkbumEUoim6_-zewYYqCmIyzSpetY5CweU0pFVzjS02X0EcNH4gjNng8eDHCESrLz0xSnJ5wp8mex6JG5LpC9sFyYW2CpAnlCsev8hz2Sdx6JODFfuDb3XYjOQXBG5icSJL77eIn1l0wnCPumioZnGcob0pb1CdNivD93xC5wOn8jBiN",
+   "trecho": "(September 25 2026) O governo da primeira-ministra Giorgia Meloni aprovou nesta quinta-feira, 25, um decreto que limita a presença de alunos estrangeiros com pouca proficiência em italiano nas salas de aula e proíbe o uso de véus islâmicos que cobrem o rosto em escolas do país. Pela proposta, estudantes que não dominam o idioma poderão representar, no máximo, 30% dos alunos de cada turma."
+  },
+  {
+   "title": "Italy limits non-Italian speaking students to 30% per classroom and bans burqas in schools",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXwP4dXVKeY8KsaM1kRe7PMKXXPvZCaYXjDcq4Lg8X3lSaErhVE06mnG1WObvhamZOjX-9rhfo2hKPaVDUH644ZWAbcWBDjAD0QVEHxuYZKRbkDD6EbqoxGKEJJ0b6nEqiV9Q1luI=",
+   "trecho": "(September 25 2026) Itália limita a 30% número de alunos sem fluência em italiano por sala e proíbe burcas em escolas."
+  },
+  {
+   "title": "Itália limita a 30% número de alunos sem fluência em italiano por sala e proíbe burcas em escolas : r/brasil - Reddit",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH60Wyy2CP4zuMFzdTFHQyanTaN5ShXLjCDu9bFZ1_BjMv5waM7pFFi6VKGSJinYWtxkznWeUnBYfU1Sy1hr_xsIujpJLYlmtAQDK1Rvxu6WwWXn9FlDIxockAy-YLrOAJyCwyELcmuIG4qPD22qqBxRgincA6-n_jdO9dE6PgtUkGbB7PbFoQ6MDJobrNtlmcVXMj_ypDWENQ-omHY7aXVbHH-vrE-blWVJ6nS",
+   "trecho": "(September 25 2026) Faz sentido ter limite pro número de alunos por turma pra quem não tem fluência no idioma. Eu já dei aula pra um aluno que não tinha fluência em português e realmente é um desafio, muda bastante a dinâmica da sala de aula."
+  }
+ ],
+ "busca_ok": true
+}

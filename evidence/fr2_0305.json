@@ -1,0 +1,21 @@
+{
+ "query": "ômomicron superou delta Rio Janeiro dezembro sequenciamento genético SES vigilância genômica variantes | ômomicron superou delta Rio Janeiro dezembro sequenciamento é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ômicron já corresponde a 17,6% das amostras sequenciadas no Brasil em dezembro | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFpHb9y3oiN8mc5kFFmQfijVIkl_LZLFs-ZcPrOZU_ka2-kWBpyk574GIAWi2-5eDcdqQRhxz-IsSI0Qni1XxTTvTQu8v2tc3zvNj51DVpqIj1oXscNjlhWIXHoncxA_mx5jZIKcn5ltV4CgR_c2qOHDlgfcmzVLyek5OXBUZ-uRQxS7q3EkFWHrY4_s6gb7frbfu8Yry0APey2Dgn0Hv96rvpN0Zqo7HeMA==",
+   "trecho": "Dados da Rede de Vigilância Genômica da Fundação Oswaldo Cruz (Genomahcov/Fiocruz) mostram que a variante Ômicron da Covid-19 foi encontrada em 17,6% das amostras sequenciadas no Brasil em dezembro de 2021. Das 1.119 amostras analisadas, 197 eram da nova cepa. Em novembro, a Ômicron correspondia a 0,1% do total. A variante Delta, que surgiu em outubro de 2020, ainda é a responsável pela maioria dos casos da doença no Brasil, representando 82,3% dos sequenciamentos."
+  },
+  {
+   "title": "Genomic Surveillance of SARS-CoV-2 Variants at a Reference Cancer Hospital in Rio de Janeiro, Brazil - SciELO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDH0jEHhA4-bSw031hjTpgat2TO1ZgNMZagr2vuIqdkJGhx6M6mz0sWjXwhlfzkherV4-W2Qur5prRN9IkwMOhWyh_QiJYlwJZUCZX2dKLA9NPYF8tSPII8ywzMa0yNnxRIRUa00bGto_uHBnanlIOOy4Pu3GBrRio9KP2qJUg_5WRU2kGGhRm86YjprB_fz7u3w==",
+   "trecho": "At the end of 2021, the Omicron variant was detected in South Africa and spread rapidly across the world, becoming the most prevalent in several countries, including Brazil 7. Over time, subvariants of Omicron emerged such as BA. 1, BA. 2, BA. 3, BA. 4, BA. ... In the beginning of 2022, the Omicron variant became dominant, more specifically the sublineage BA. 1. The month of January 2022 was the richest in sequences, 64 in total, all classified as of BA. 1 lineage."
+  },
+  {
+   "title": "Covid-19: Ômicron representa 99% das variantes em fevereiro, diz Fiocruz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUPNzG6DBzYZlNBbgogXir3gKG0JstgsLyxmllcWJaobnEAAPd49udT6Nh0jAou59XrggmAkRytu18pxbl4ctQFb1wG6hCM5oiXdle2D22VIjE-byJx82oQkj97wmhWhNmJKpl08PGUk6tzIsZLkSXy-leu_GmE0lnaVs9rE53fkiYgwDqhFKfAuVJm7j-dy0Pkfmgg0r_hg==",
+   "trecho": "A variante Ômicron correspondeu a mais de 99,7% dos genomas sequenciados pela Rede Genômica Fiocruz em fevereiro, contra 95,9% em janeiro e 39,4% em dezembro. A atualização dos resultados da vigilância sobre as linhagens e variantes do vírus Sars-CoV-2 no Brasil foi divulgada hoje (11) pela Fundação Oswaldo Cruz (Fiocruz), com dados referentes ao período de 11 de fevereiro a 3 de março de 2022."
+  }
+ ],
+ "busca_ok": true
+}

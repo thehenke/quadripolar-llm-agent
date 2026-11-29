@@ -1,0 +1,21 @@
+{
+ "query": "Sérgio Machado delata Aécio Neves R 1 milhão ilegal campanha 2000 Câmara | Sérgio Machado delata Aécio Neves R 1 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pedido de investigação contra Aécio Neves prescreve e é arquivado no STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlBexgOtEzKRaSZsgiq_YKT9qLf5QAEOkhbjjv1jzjd5HB5r0Kst9R3GQM3kpcz92wJN6MvzXwWARYSh8c23ERifY8CULk0UbWGrIYPl6QBbroBSjqun-fAJWLCnMgRYg2c-z50XtRm1oCMKc8U8HklgYx-QhCwwKQIX8HJyR6a0EKN-e22rNJbr4aLIPHUutNd5C9sWLwJEgl1QxViOKmSDtyAlJmn_YpoJ0ADxnrqxRqB39FmWOElJI6ZWzH6nfJVE6Y4hmQw-f5JA==",
+   "trecho": "Em sua delação premiada, Sérgio Machado relatou ter havido um esquema de corrupção quando ele ainda era líder do PSDB no Senado, em 1998, para eleger o hoje presidente da sigla Aécio Neves à presidência da Câmara em 2000 e estruturar uma ampla base de apoio para o governo Fernando Henrique Cardoso no Congresso. O próprio Aécio, de acordo com Machado, teria recebido na época R$ 1 milhão em dinheiro vivo."
+  },
+  {
+   "title": "Aécio recebeu R$ 1 milhão e passou propina a 50 políticos para se eleger na Câmara, diz Machado - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlOpC6R7tdePdAkDLbssOaBX9owQW88NCjjbWxDMu7LZsQkAY8nPvHFCa8B7m6Mi-i8juQaR02yAdbmBgW8lmCNwOvVs00EM2nut-OcSO6mkfIDlk6EsnCe8V1QyppY2qx6CS3Ev_7ZsI84jLyLE3o3J1ZsetpOQOsB19F0ZHBSgwgHu1qkmdN2OUZYlw8SxQj84rYNuLqIDamzW_8uNjX54Qgj06OckyYo0tQOFuqBroIga-j_vB-o78fta6Nig==",
+   "trecho": "Em delação premiada, o ex-presidente da Transpetro Sérgio Machado afirmou que houve um grande esquema de corrupção para bancar a eleição do hoje senador Aécio Neves (PSDB-MG) para a presidência da Câmara dos Deputados em 2001, além de estruturar uma ampla base de apoio ao governo Fernando Henrique Cardoso no Congresso. Segundo Machado, o próprio Aécio teria recebido R$ 1 milhão em dinheiro vivo."
+  },
+  {
+   "title": "Aécio repassou propinas em troca de apoio na Câmara, diz Machado - 15/06/2016 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuQ-6gz0dBnfl2Zylvfn4g2b8zfCki9jqSFkFbIUO5ZC7xjafbE3mlVOFlfv_0axLvmhrfFWtiVmifmLx7aFFQdqBhoSfbKYHCrVtPbvJ43DOasm_FkvSVNxyRNv7377jxQ9mlagV65igmFj_BWZUQu-7XdxQh74sCECBVVghg6hL85kRlsYeKezN0fDncsBKxEFjJ6RRMewkvLge45njL2a-CJpzRZs6dU6qjcPVeBhPZV0u0ckItXGGn",
+   "trecho": "O ex-presidente da Transpetro Sérgio Machado relatou, em sua delação premiada na Operação Lava Jato, que participou da captação de recursos ilícitos para bancar a eleição do hoje senador Aécio Neves (PSDB-MG) à presidência da Câmara dos Deputados, no ano de 2001. ... Segundo ele, Aécio recebia os valores \"através de um amigo de Brasília que o ajudava nessa logística\", mas não informou o nome da pessoa."
+  }
+ ],
+ "busca_ok": true
+}

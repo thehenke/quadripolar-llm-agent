@@ -1,0 +1,21 @@
+{
+ "query": "Holanda prolonga restrições covid 19 20 de abril toque de recolquer Mark | Holanda prolonga restrições covid 19 20 de é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Holanda prolonga hasta 20 de abril las restricciones anticovid - Tribuna de la Bahia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0c1ARb7AGkdSSeg91Md9wfk9HpxLhXGXqxXrsMpRwIb2aP_PUM9bDvFbqeSQPzB_yGeuhJzy8UHcrCsUz9oqp9UQrGL7klqiEtidqoS5ehUmQYHePFNXjVw-FFiT6qkzRf6eiMtg3kGUaVnSSCIJV_iGBtSaGBWy14j-_ZujtIf1D6dQz5cXch_EPGYO4oFSE4gFUItZwZEJWpjTT2A==",
+   "trecho": "Holanda prolongará hasta el 20 de abril las restricciones en vigor para luchar contra la pandemia del covid-19, que se agrava, aunque reducirá en una hora la duración del toque de queda, anunció el martes el primer ministro, Mark Rutte."
+  },
+  {
+   "title": "COVID-19 – Netherlands in lockdown again",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkFwdRc0G9-RRHjWqlT5qDIETUJH3VYrXPA_HI9Ao41wrzwf38WsAFOeuZ1D98QaPQtnd16oCCZvqyIBxeTSFtW6FeK3fUnaAMr1Jy3zLyzXu48ohklRYhIwV-dH2JqoLVpyJPwsVv4aAXgt4qfeG9_Ae2iYD_8N54GEqmUK1IxN5qnoiEe_7GDJ-yyGpXmIihPPZxlzRhO1kfMP-KjtBGoFf2NT8tUzQrC3nJhmA3lt9Y",
+   "trecho": "A Dutch court has just ruled that the current night-time curfew is legally unenforceable and must be lifted immediately."
+  },
+  {
+   "title": "COVID-19 pandemic in the Netherlands - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6lnpXpybhNFzd4dIz-gn-_5gTMArYoKdaK7cYpNBgSPWP-rKQkPnCtMeCS0F9euzUKe33MlKgZ0Q9ExDV-c_4aYh4jxh1qDhTc-4D7XyA4pc6b7WEC_tIvN26scFUb1OZD84G5t9tnxkIU6gY0dKQLxre1wvWk8ucwXw",
+   "trecho": "On 23 January 2021, as the government imposed a nationwide 9:00 p.m. curfew in a context of emergence of the British variant, the worst riots in 40 years broke out across the country."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "MR Miles viajante internacional 312 países Colômbia febre amarela vacina agente viagens | MR Miles viajante internacional 312 países Colômbia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "COLÔMBIA - SPMV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqYKMjIpr-DDO6O5luA_IQltD6IYKeGNIIYiw5XUfSrpM6vFynNlKMHn5l5VrORpKOrkeUADpDYUHxvKGIQHEQjqfY9-aDyLkPAEPwzoAPqMlVhg59_Qgdq5at0n6mX1FFdW4vsbJqwJQI8Rgq8ZQhDjKATVF53lMNazyP_T1XE7hbHXw=",
+   "trecho": "O Certificado internacional de vacinação para a Febre Amarela não obrigatório, apenas será necessário para viajantes com idade superior a um ano, provenientes ou em trânsito no aeroporto de uma zona de risco de transmissão de Febre Amarela."
+  },
+  {
+   "title": "Viajante: vacine-se contra febre amarela (ou emita o seu certificado de isenção)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5kvEPFHwfFF2EBzOd1jSMX8njwCgrMQPRzhCumUuli4XBMX2_B6DssL7l-M4CaZaKzB-TbHD3CPE73IxHbvFGyRdilWVZ7NhRPvEPJSPbrDC_pWabPzB825lKRnXcG3iwAkE4w5kwWt_Und_E3yq53rqL11k=",
+   "trecho": "Para uma viagem principalmente urbana na Colômbia, a vacina contra febre amarela não é exigida. O site oficial de turismo da Colômbia informa que, para roteiros como Bogotá, Medellín e Cartagena, nenhuma vacina é obrigatória. Mas o cuidado continua para quem vai a áreas tropicais, de selva, parques naturais ou regiões de difícil acesso. Nesses casos, pode ser solicitado comprovar vacinação contra febre amarela."
+  },
+  {
+   "title": "Preciso de um Certificado Internacional de Vacinação contra a Febre Amarela para viajar para outro país? - Centro de ayuda avianca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5y3FhFW_-2chEPT_Tv3qI7KrwVg4eNV2LRDjTF_biCJV9Q99Ai81G1rrzTT5t3bog_OswctUlXvfUVsGrG77buwJgTifJfHkEgSCxfCh22oBt00tTVwC3X_39lg4PFJ028bzOhLhn63A0VgUf9Rt706LK64g8uFi-CIYiPXr_SNVs8nektRS4rsUzvz1by28_0S9SqPKR0rANVwo0ZhNahXXxecPsuITJTNXHw1Wof7jAv7DFT5EHZ6vjV1ZA2kkJ_2vEhT4d-smchQuZ12TRLc5TKLhBkgtxc2SXf7xxvoHxKXehAUTtnnRZJ9E=",
+   "trecho": "Alguns países exigem que os viajantes apresentem o Certificado Internacional de Vacinação contra a Febre Amarela como requisito de entrada. Por isso, é fundamental verificar essa informação conforme o seu destino ou país de conexão, além de estadias em áreas endêmicas ou de risco, sempre consultando os canais oficiais das autoridades de saúde, consulados ou embaixadas. Lembre-se de que, salvo exceções determinadas pelas autoridades de cada país, a vacina deve ser aplicada com pelo menos 10 dias de antecedência ao início da viagem."
+  }
+ ],
+ "busca_ok": true
+}

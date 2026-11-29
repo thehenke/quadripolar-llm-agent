@@ -1,0 +1,36 @@
+{
+ "query": "Brasil 2022 apagão dados covid 97 mortes média móvel Ministério Saúde consórcio | Brasil 2022 apagão dados covid 97 mortes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil registra 97 mortes por Covid; média móvel volta a ficar em estabilidade - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Q8c5yTNMPbR1UnsYa40S8TqinK3oy6cKuey4xIgKOPBhKd49VZp53VEmqY4qRcaNBwbUJtUeI1nk2-SQVfKJLDDJ8DJwhEab1fz8cA3az2jXHkDhpwwOpeYcb6fqH7rLeO-X1bgRnhE4yGxJUWHtex0RW94oP3VyDr3ivWy9MVwGtcspz8oYgxSkTiUxvaMDzbUXnSU0VKIErwno3GgXFgAgaG0ccn_nS0rALkF2KBpFnpYACE6hX6hQ3icXyMElTSMij0bLJA==",
+   "trecho": "(November 21 2021) País contabiliza 612.722 óbitos e 22.015.036 casos de coronavírus desde o início da pandemia, segundo balanço do consórcio de veículos de imprensa com dados das secretarias de Saúde. Foram em média 196 vítimas por dia na última semana."
+  },
+  {
+   "title": "Apagão de dados do Ministério da Saúde deixa monitoramento da pandemia à deriva",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE0BK_q8Iv5bY5O9XT5bBEV4yFxJAXsKGP45pBqlXzWg9TDsrnMWT_8cXzSBjtHdpT9lNfgG9F2yMCuFi5hpuhf7LQusYEIeTmFM_wCCLEBhTxCa0d5V5dh0am6S1kc1IhETshvlWJV80PLl9M_1nSYfDuurRYXk80er9ERRPCZSv_4T19BnF1YapqzsD81JFQ9eAIxCw9yeHe2AnfpZhUsB_H-EEL_C5uhMlOAg==",
+   "trecho": "(January 07 2022) Apagão de dados do Ministério da Saúde deixa monitoramento da pandemia à deriva. Indicadores como os números de casos e de óbitos, dados de hospitalização e o percentual da população vacinada ajudam a compor cenário epidemiológico da Covid-19 no país. Lucas Rocha e Rudá Moreira, da CNN, em São Paulo e em Brasília 07/01/22 às 04:30 | Atualizado 07/01/22 às 15:30."
+  },
+  {
+   "title": "Brasil bate novo recorde na média móvel de mortes por Covid-19 em 2022 - TV Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF79RZe2ZfHGb2qVOIduS_xESMN6FLaD8Z78bIGtt8F2yec08vcvGs-pJrFzmnEQGsb1YXdjzde9x83RKtWnJoOxKAYZyJGsT5w8mR1XMY27ypxC6RPVx1eBSQdbhrkgVb-7l9ykKTVCoO7p0rx_MJ9O-uhVnTql3Lx6Ux8d-3ZN8MueRsOVceYdJPx9eOqsDT2oKFX2qhKiNZi51wA89_UOCZsFSmujBS2",
+   "trecho": "(February 07 2022) O Brasil registrou 428 mortes por Covid-19 nas últimas 24 horas, totalizando 632.621 óbitos desde o início da pandemia. Os dados são do Conselho Nacional de Secretários de Saúde (Conass). Todos os estados enviaram os dados nesta segunda-feira (7). Com as informações de hoje, a média móvel de mortes dos últimos sete dias subiu para 783. Mais uma vez, o Brasil registra a maior média em 2022."
+  },
+  {
+   "title": "Apagão de dados do Ministério da Saúde deixa monitoramento da pandemia à deriva",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7a4wkW0l2f54_fXCxlRi4X72NfwO-0x0i6txoiGUmL_K-hmcQB8suEHnCi0-2b1G0XnLDuI_7BcO9FbA_hgyevbisnWjpJTvchr72WAh0EOJWQzGN9TzoNGeFSHVTTMG0AJJzf9hi9B5MqfylfpxgEYIfwYDTJnJn8xLGVEEHeV1gwVAUuGsXzeTO3AufFPY_6Y34I5rHvT7JpkFECSoWkou8Rtp9rJi0AfjJam4=",
+   "trecho": "(January 07 2022) O acompanhamento do cenário epidemiológico da pandemia de Covid-19 é essencial para a definição, por parte de gestores e de autoridades de saúde, de estratégias de controle e redução de danos pela doença. Indicadores como os números de casos e de óbitos, dados de hospitalização e de atendimento por sintomas respiratórios e o percentual da população vacinada ..."
+  },
+  {
+   "title": "Clipping – É #FAKE que dados de cartórios provem que não houve 100 mil mortes por Covid-19 no Brasil - SINDIREGIS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrIqwNV5PioJOOFcbXzd4LqlMRTqeBwWi5D8bStj89gShFGOW9vrL1D1EOxJzWlIWbVUU6T4pmtTHkaUtX9fs4-83oMB_KX4DaaaHXg48hV5kcGiaE_U4m2fsPXjczFK45s_DoFDJQoLBfr23-dKS2GnLkIdaR2KevHhKqAgYgk_SfPQL4eq-OaW-vEIE5e1QlIa5c6PqAeUSrala4VbMQy7VDR2cCHWxBCHkfDbofOrYZlg2W-8A=",
+   "trecho": "Isso significa que, se a diferença de mortes foi de 65 mil em algum momento, uma nova consulta no futuro pode indicar outra diferença. ... Comparação sem os dados de agosto Há um outro detalhe no texto falso: o número citado na mensagem desconsidera as mortes ocorridas em agosto. A marca de 100 mil mortes foi atingida apenas no dia 8 deste mês, segundo os dados das secretarias estaduais da Saúde compilados pelo consórcio de veículos de imprensa. Só nesses oito dias, foram registradas 7,9 mil mortes. ... Mensagem tenta defender a tese enganosa de que números das secretarias de Saúde são inflados, na comparação com os números dos cartórios. Mas o texto não leva em conta que os registros dos cartórios têm atraso e subnotificação e que houve menos mortes por outras causas. ... Mensagem tenta defender a tese enganosa de que números das secretarias de Saúde são inflados, na comparação com os números dos cartórios. Mas o texto não leva em conta que os registros dos cartórios têm atraso e subnotificação e que houve menos mortes por outras causas. Circula pelas redes sociais uma mensagem que diz: “Não existe a menor condição de ter morrido 100 mil pessoas no Brasil pela Covid-19. A menos que tenham encontrado a cura para as demais doenças”. A afirmação é #FAKE. Com base no Portal da Transparência dos cartórios, a mensagem lista, mês a mês, o total de mortes registradas pelos cartórios no Brasil de fevereiro a julho de 2019 e de 2020. Ao final, soma os números e diz que, de fevereiro a julho de 2020, houve 65.885 óbitos a mais que no mesmo período de 2019. Esse número, portanto, não seria suficiente para se chegar à cifra de mais de 100 mil mortes que consta das estatísticas oficiais divulgadas pelas secretarias da Saúde e pelo Ministério da Saúde. A mensagem mostra dados reais dos cartórios. Mas a conclusão é falsa porque 1- não leva em conta a defasagem e a subnotificação de dados dos cartórios; 2- omite e 3- distorce informações relevantes."
+  },
+  {
+   "title": "Clipping – É #FAKE que dados de cartórios provem que não houve 100 mil mortes por Covid-19 no Brasil - SINDIREGIS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrIqwNV5PioJOOFcbXzd4LqlMRTqeBwWi5D8bStj89gShFGOW9vrL1D1EOxJzWlIWbVUU6T4pmtTHkaUtX9fs4-83oMB_KX4DaaaHXg48hV5kcGiaE_U4m2fsPXjczFK45s_DoFDJQoLBfr23-dKS2GnLkIdaR2KevHhKqAgYgk_SfPQL4eq-OaW-vEIE5e1QlIa5c6PqAeUSrala4VbMQy7VDR2cCHWxBCHkfDbofOrYZlg2W-8A=",
+   "trecho": "A mensagem não leva em conta que os cartórios ainda não contaram todas as mortes ocorridas em 2020 e talvez nem consigam contá-las – o registro de uma morte no sistema leva dias e muitas vezes nem é feito; Omite que o próprio portal dos cartórios registra quase 90 mil mortes por Covid até julho; E distorce a comparação ao não levar em conta que as 100 mil mortes só foram atingidas em agosto ..."
+  }
+ ],
+ "busca_ok": true
+}

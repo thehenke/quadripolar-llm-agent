@@ -1,0 +1,21 @@
+{
+ "query": "sobreviventes rohingya Mianmar massacre limpeza étnica estupro tortura exército birmanês | sobreviventes rohingya Mianmar massacre limpeza étnica estupro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Em Mianmar, povo Rohingya é vítima de assassinatos cometidos pelas próprias forças de segurança | As Nações Unidas no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh_ulaw-mwjAN_gQvoCkLkTSMbZs8j_VDCo-vldXVtP3gWru-49pcIP-W9wiZk1ndbOnDSImBHYm0jpc3xJ2JU5Zjjrqqz7LlNrzI5zY6wGcDyGhAjmqilXiJ3quVdqcsqqXa209flsq0VR3RPFEPVVL4NS2WnWStFChfBKVPJecQxwketPwzCgLncgq40_WcGs2G5iDItbKKEl5GjpahhJFlnp97OLJXrOt8M90IwOchG1oy_FdT9H1NSwpnWPOlBRwHEEIo=",
+   "trecho": "Estupros coletivos, homicídios de jovens e até mesmo de bebês, fuzilamentos, esfaqueamentos, incêndios em residências onde os moradores são propositalmente mantidas presos, sem chance de conseguirem escapar. Esses são alguns dos crimes que vitimam milhares de membros do povo Rohingya, em Mianmar. As atrocidades, algumas delas cometidas pelas próprias forças de segurança, foram denunciadas mais uma vez nesta semana (27) pela relatoria especial de direitos humanos da ONU para o país."
+  },
+  {
+   "title": "Tribunal da ONU analisa acusação contra Mianmar sobre possível genocídio do povo rohingya | As Nações Unidas no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFix_9-Q9Hkeh_zDt6yr0o5aA8LPHWnqAJnzzAHyeKzdzfZGdlb3EpyOHYSSDRzJxKEtK9xYXrYW2z_AClvgX8-VJmN0rXfpPkG1z5xGiH1SA6bcoWqv2HrXRd5lIwzOmgft-mrsIfnZkwmL5ELQJs7wnas00IfhaUgenUHMmGLygfKwrMnF6g6qwFji9fet3Z1T53IGJxHsAH52NUs3ZKohZJ3a85MRzKR6JW8uLCxQ5GQ_buC6HKYQX7mM0xipXIih-BsLLTAaVqkaw==",
+   "trecho": "O caso foi levado ao principal órgão judicial da ONU pela Gâmbia, em nome da Organização para a Cooperação Islâmica, e refere-se ao ano de 2017, quando uma onda de violência forçou mais de 700 mil pessoas de minoria rohingya a abandonar o país."
+  },
+  {
+   "title": "ARTIGO: os rohingya são vítima de limpeza étnica; o mundo está falhando",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYFqhVD7KRzcEXVMEOVBKVuSLh3Q_XroNrZKIrM-N-RhCV7a1lXf4hixxkWNaednZGeHMAhyszwRA9mOQqe7sU5M0UDbnm3vwnNidZg6kTINF0Y9HBdY_Es3D0KlRhAvUZSuU17ITdjpti4mPzZ9AFVxtOtfRwc4xQzdtDeLAN3uk73jPiuay_RlRsoOgB_wCOBRfhxcy87BSfE8R6OgoVczu0CjWU1v354fUagaGsYXy7DDLv_w==",
+   "trecho": "Crianças pequenas mortas na frente dos pais. Meninas e mulheres vítimas de estupro coletivo enquanto seus familiares eram torturados e assassinados. Vilarejos queimados. Nada poderia ter me preparado para os relatos assustadores que ouvi na semana passada em Bangladesh de refugiados rohingya que fugiram de assassinatos e da violência generalizada no estado de Rakhine, em Mianmar."
+  }
+ ],
+ "busca_ok": true
+}

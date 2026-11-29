@@ -1,0 +1,21 @@
+{
+ "query": "Chris Christie tolls train bus rides college tuition tax cut millionaires",
+ "sources": [
+  {
+   "title": "Democratic ad targets Chris Christie on hikes for tolls, public transportation and tuition, as well as the millionaire's tax - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMITJ3QBhjnkH5Qmpto-_rV7qiWPZjc5ZFBjdJqWI0uqLsbmEEBA9u121aCzX96UnA3Td_xsEa-jy-MhxlHOcmRIvTKzXWFN9ZdHdB5ixKyEYgzHuinxp0hXyL3W59TXW2ApfOF3uAlE5TIfJCUKePCrhDR9_pPTq0K0C7r_i64VGNS3x3qiFCAS6_FWfoUF_xkPfsuIGUrcz7TtTFv-_KWKly7SE0xK-vagg=",
+   "trecho": "Under Republican Governor Chris Christie, tolls cost more. Train and bus rides cost more. College tuition goes up. But Christie protected a tax cut for millionaires."
+  },
+  {
+   "title": "Ahead of NJ Transit Budget Hearing, Activists Flyer 35+ Bus & Train Stops Driving Calls to Legislators to Support Millionaires Tax - Insider NJ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNZjM4981Hb7H7VbgM0_jAiIEywXdmCWupD0r9Mf5vN_TGfdAg8JRGyufDUIpzv_eIhXZdANeJ3AlcrqcaKyZP2uxPTNvxz74S5Brv5nYJtCtkjPhODAJEi3gUtZE5f1OR-vTjTaGCae8OtR_4k9uxGAT8i7XKi4ug-_ij6uhmIGHXJ04w2KLbpWOMzEUj_HshdpZljhO9lLhT5fFA7gdOhOVNIHSUam1Rc3iI-CwWfNbIC05p8QhL_lkYxS6j2FtpEX6NMUDbnt8kZBOaiBP4xY-G1EKhPDcg1g=",
+   "trecho": "Former Gov. Chris Christie cut state aid to NJ TRANSIT by more than 90 percent, while at the same time cutting taxes for people making $400,000 per year and pledging $11 billion in tax cuts to profitable and politically connected corporations through the Economic Development Authority. Those cuts led to a staggering 36% fare increase as well as declining service."
+  },
+  {
+   "title": "Christie cut taxes but mostly vetoed tax increases in New Jersey | Urban Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGps8tQ-QygaftLa8tEkX5Lzk7zg19QD_9zt8r0O6CNO8qD4H9T5WIEuJ7wPOi9NTpQ_XeCsQk8aHPllde0Er5ccJ33Qf8OfCS-AEcj5ZaIhtdzA6MVl0Gv6z4yjoWvGzMDBPS__IrYVtiYdFkJg609DGICXfR5TB4j7EGpE5PxyLGOLWwtenBBwd_i4eRcYF7S4uJQLQyOtQ=",
+   "trecho": "In particular, Christie used his veto pen five times (in 2010, 2011, 2012, 2014, and 2015) to nix a so-called “millionaire's tax”—a hike from 8.97 percent to 10.75 percent on income above $1 million."
+  }
+ ],
+ "busca_ok": true
+}

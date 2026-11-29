@@ -1,0 +1,36 @@
+{
+ "query": "national debt grew 15 billion weekend government spending fiscal year | national debt grew 15 billion weekend government fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Deficit Tracker - Bipartisan Policy Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGv7pLozwVTHEC40iimEsK6W78MpgJMwNPIaH7nJanBeaJ6bt2Uf1NouurZXW-7tp9ALeYOvmnrDHPTOXA5R1gZ1URFFrFh-7vuqfnXzY_n8TU__8qOvFwO7sH1aveo7Ylj2LHNBAmT2Sa_f2TkI=",
+   "trecho": "Outlays for the first seven months of FY2026 were $154 billion (3%) higher than the same period in FY2025, after adjusting for timing shifts. Notable trends include: Outlays for Social Security, Medicare, and Medicaid payments increased by $136 billion (6%), reflecting higher average Social Security benefits, increased Medicare enrollment, and rising costs per Medicaid enrollee."
+  },
+  {
+   "title": "The U.S. Government's Worsening Fiscal Picture: News Article - Independent Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvhiEPPFMoaMbHCS1EUfHVjpMhcYuer7-1Yh0Y3V77mWcPs1yDjw421B0NuoxwOngSO4ki2iSuojsdPWwKhgBc8lEH1PFbFNgCNofY8gV1SgUSMexnKmspOKTkPk3eOr1Xo5cMve6v_MQCiFR3tb9nw8MskRGu2JeX5O9r8M3Y9lhundb8QszCi9PniMbPrzxUojLjUGB0",
+   "trecho": "Costs related to paying interest on the debt were up $117 billion, or 14%, in the first 10 months of fiscal year 2026 compared with the same period a year ago. The rise was attributed to higher long-term interest rates, as well as the larger national debt. Combined, those two things increased the government's spending by $242 billion above what might otherwise have been in the current fiscal year."
+  },
+  {
+   "title": "The Federal Government's Debt Is Growing Faster Than the Economy. What Does that Mean for You?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-BoKgTfdkWjZlXtefRSAiha1dXwn_h7YR80EthGM-0AL7e4aZpVb7iil55P7ps2CmjheLj9Q5b5Uw8fJ59ndbuMGohVCVaYUPBwAC4yLDzPdKnWwrqkR58Qm8e2TjFoMVM8w7HBLwSu4hjaKCEl596M_p5hGScgwGXCTyCZDRt_2kmJ5mkEffymGBrufgTSyerw3hPPaQ0-RO0A==",
+   "trecho": "In April, the federal government's debt held by the public reached $31.3 trillion, roughly equal to the size of the U.S. economy. While this has marked an unwelcome new milestone, growing federal debt is a longstanding, escalating issue that will have lasting consequences if not addressed."
+  },
+  {
+   "title": "Sen. Mark Warner estimates national debt grew $15 billion over weekend - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgHPNf1XAdLu_ZwdJ9Rk1uXWqYje5NoBFryDRjCxMeUTiJD_t-4jcbsm-uEGUmQ3Wp05G4H58pdc9HRv85esIKSB07rL6UDHLQLsP-GvOCgK-T1LAbfSssYHPVAdTFIT0DTTv6UjjlT8VGCk_Ba9gt6BLZbdGoq8Qea68zyDzpWs4wCbIMg8TMQHnxGaOBHA4xwmanpSTn6Zs2lvbZ4ZVtScKWe-CVfwI=",
+   "trecho": "In December 2010, Senator Mark Warner claimed the national debt increased by an estimated $15 billion over a weekend. PolitiFact investigated this claim, noting that while the actual increase from Friday to Monday was about $1.3 billion, an average daily increase calculation could support an estimated $15 billion over three days. However, Treasury officials stated that debt accumulation is random and not linear, making short-term averages unreliable indicators."
+  },
+  {
+   "title": "national debt Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIOBmK4dpluEKoKcnvEoKGYMNiyqUHy_gSRW3RssSuNFJLpWPxfrWoNSETxr6TAX3TN2XtY9YtLzKawTxOCjJB4BBWnswaPhX2kJeVMI0nHFHjaMvM0pN9kHSPS6JerLKpllH6BjYMCZU=",
+   "trecho": "FactCheck.org addresses various claims related to the national debt, including debunking a viral claim that the U.S. Treasury declared the government insolvent. They explain that while the government's liabilities outweigh assets, it can levy taxes, unlike an insolvent business. The site also covers updates on presidential economic numbers and challenges to official debt figures."
+  },
+  {
+   "title": "The Federal Government's Debt Is Growing Faster Than the Economy. What Does that Mean for You?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOZI1KysLQ3kx0zw6fVXVu65BQZun2vwB4R7Tg4BRKysEQJr7ua1lShehUBinrwt1yi7HymZ4Kcveaw9MsdjUdM2frK9zpWLadaabVq1a5VYZTAVpO8YZmeaNBVUNXIkS2399YYqVFBBHc-D32wZQQuTGm1P9pSCdRKSp-vMdlhG_Cx_f4O2J0d6zxjqyI9TK3u4NmhUgjOtkjyg==",
+   "trecho": "The U.S. Government Accountability Office (GAO) WatchBlog discusses the federal government's debt growing faster than the economy. It highlights that the debt reached $31.3 trillion in April, roughly equal to the U.S. economy's size. The blog attributes this to persistent budget deficits, where tax revenues haven't kept pace with spending, particularly on Social Security and Medicare, and increasing interest payments on accumulated debt."
+  }
+ ],
+ "busca_ok": true
+}

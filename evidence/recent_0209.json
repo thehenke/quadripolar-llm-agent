@@ -1,0 +1,21 @@
+{
+ "query": "governo federal terras raras Minas Gerais empresa Donald Trump filho Poços de | governo federal terras raras Minas Gerais empresa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Filho de Trump financia empresa que quer terras raras no sul de Minas Gerais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOzWkiYk3lBT57y1YTOah-XuCzOSya37ajZ7uK2t26FIySkH2TF1YArtPDR62TCRCJ7bxKNvYQJ3BYyysmnFa3GDGJTlRD9ZDuyz3-4yKKq00OmvqTd-K8uqbM0rHGeMm2oPWq1nJtz59Rkowgr-W3QEStYlsOR0TB5PVjvF4OMXbOktSV5f3farn-i6qHsx8uqWJ_BxmMRmeUjmIIzv9eDOHnRDCx",
+   "trecho": "As terras raras do sul de Minas Gerais podem integrar uma cadeia industrial que termina em uma fábrica de ímãs nos Estados Unidos financiada por um fundo do qual Donald Trump Jr., filho do presidente americano, é sócio. A conexão envolve o Projeto Caldeira, da mineradora australiana Meteoric Resources, nos municípios de Andradas, Caldas e Poços de Caldas."
+  },
+  {
+   "title": "Terras raras brasileiras estão no radar da Defesa dos EUA - Agência Pública",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnEzP2m2ncpiMv6OlgZ0YWDXvLPBYKL5o9W9kG6JtZb4RgqH0-iZbCzAnbQJxOM33SGyd-FpaAmTlJQ-mKcwNkcCXHTuLxaoFaZBHK1ge8x498Nq7QIjvgJQG1BOjYUPjaewC0QAaIm589_fR4nQ6ut3pFryvxsrGyeTouQZV8rZPjMoCirDJ8uIUqIu1i8tt-2w==",
+   "trecho": "Garantir a oferta deles se tornou uma prioridade do governo Donald Trump, que vem investindo diretamente em mineradoras para extrair e processar terras raras fora da China. ... Trata-se da Meteoric, empresa australiana que está desenvolvendo um projeto para explorar 425 hectares de um depósito de terras raras em Caldas e Poços de Caldas, em Minas Gerais."
+  },
+  {
+   "title": "Fundo de Trump Jr. mira terras raras do sul de Minas Gerais - TV Sim Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXtq4vT-BiDZYEPQ8VloKeVqFXC6U4Bs6-zGLjA9GIo4qDGAF43MePNrdnZEDVo_RECFlJtqU3H3uZkIfeqvhmm9iuiy13-HTNncxI7QBX9qZq7za3rGmiQRxALG6O76hwIHhPhJoqMEe8n6py3Qax8Ny0HJWLqBqJeMgNFIRFN2Ht-1vHxhYEB6QGv11wkeLrIUwyt7pUucBkviNXfR1sh2GMXWizdqpPNDFURO1Oy3ZmuA==",
+   "trecho": "Um fundo do qual Donald Trump Jr. é sócio, a 1789 Capital, financia uma fábrica de ímãs nos Estados Unidos que negocia terras raras do Projeto Caldeira, no sul de Minas Gerais. A mineradora Meteoric Resources vai fornecer 3.000 toneladas anuais a partir de 2027. Segundo apuração da Folha de S.Paulo, a Meteoric já enviou amostras à canadense Ucore Rare Metals, que vai processar o material numa fábrica no estado americano da Louisiana. A mineradora atua em Andradas, Caldas e Poços de Caldas (MG)."
+  }
+ ],
+ "busca_ok": true
+}

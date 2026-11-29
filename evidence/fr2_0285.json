@@ -1,0 +1,21 @@
+{
+ "query": "prevent senior processos ANS cpi covid 19 kit covid reclamações clientes saúde | prevent senior processos ANS cpi covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Prevent Senior passou a ser investigada pela ANS após CPI, afirma Rebello",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ1H3hiVIG9WO210cfYOX_7xM1dAcEqemgln28QjANUO3F6nFgTLQuAZ4DL-PaklhobTSEsoJI7e3ffq5RKNn5BYGKB1EAm0iB3Z7XU67SgeGKmNhJi1wSyLhbpladzqBF_LQG6XWKFDphLXKyK1Xj8JWS85pyCWGBqQcv1nF3dO0kA_5dXeKziJ6KX8WK1RG2d8EkjRHjfQdxS6EZ_dyVTAwl1zuqMH8l1eZKt2M5rkxgf6P9QkU=",
+   "trecho": "Em depoimento à CPI da Pandemia nesta quarta (6), o presidente da Agência Nacional de Saúde Suplementar (ANS), Paulo Rebello, afirmou que a agência teve conhecimento das acusações contra a Prevent Senior pela CPI da Pandemia . Rebello informou ainda que a operadora está sendo investigada pela agência: \"Há pontos sensíveis e indícios de falhas operacionais\", disse aos senadores."
+  },
+  {
+   "title": "Na CPI da Pandemia, ex-paciente acusa Prevent Senior de fraude - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO5jtDMYo-P8eyuvpi8d00JQg57_xIOZ9_CxQZjrx7Df6SFgmYdjR65EnT9flfCeKgYQ8t2Jn3XMfttROM-taeDncgwlvk0vSb3qYgzxdhD_7bQTLPDJkaMUOkm5scRAi-5E_TgMMmPpuouSgFPxbBripFRegE0lSVhvCF7_uHb928FPd427_M2IgBaEz00IoJFvqF0ElHjL4RGBh8NNYvLlc41tio7qddNs-5",
+   "trecho": "Tadeu Frederico Andrade, ex-paciente da operadora de saúde Prevent Senior, ficou 120 dias internado por causa da covid-19. A empresa, conforme ele disse à CPI da Pandemia no depoimento de quinta-feira (7), mentiu em um documento ao afirmar que a família havia consentido desligar os aparelhos que o mantinham vivo."
+  },
+  {
+   "title": "CPI aprova requerimentos para investigar denúncias de irregularidades na Prevent Senior",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe4CJYikCMlvYLxcrDeMahGbbt4CdtMjZqmUrgFOlALj2RoX0d9exjoFoPDhuvOyecFWCfLD2IHoBhuK4VYAEzXjQZhLRqFWZrUzol94xfm_46uMb26DaRwXozzZsBgNXmT2Jrk_GYMc4goROdaF4tIazCJjs9DZnWuOPw7F-cJZgsNI5caQyVm5-h1XAR4dGTmv5U8u70qDLFo1HXNIleyMf-0Ufm_MZLyAyFX7HgIpI39NJ6we2S2fi00XfueDpOLtzwSD-NYRc77-Q=",
+   "trecho": "A CPI da Pandemia aprovou na última quinta-feira (30) quatro requerimentos para aprofundar as investigações sobre a Prevent Senior. O plano de saúde foi acusado de irregularidades durante o atendimento de pacientes diagnosticados com covid-19. Os requerimentos preveem o depoimento de médicos e clientes da operadora, além de um representante da agência que tem função de fiscalizar a atuação da empresa."
+  }
+ ],
+ "busca_ok": true
+}

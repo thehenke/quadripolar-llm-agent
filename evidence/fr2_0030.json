@@ -1,0 +1,36 @@
+{
+ "query": "senador Luiz Carlos Heinze assume vaga Ciro Nogueira CPI da Covid PP | senador Luiz Carlos Heinze assume vaga Ciro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Senador Luiz Carlos Heinze assume vaga de Ciro Nogueira na CPI da Covid",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpJUbkxOQ9Nh-rzuvnFW4PTdiKCPAvUDA-rkIKVEt23ZBZ2yTKVgtSt8SYUz3KhZsTDsSCyIfpEC0evH3b03td4sqI5VnhqkyF1UYPv1Wwxf72QxrDv03LxrAJsZhYt3gSfA8gX_sygdBFOOr2xzVc8-8_AK3z23WgyiJs0LA7dqlxdDtjO1biy9t2Zt4u9k3AE7ccvCJbysKW1oJKcjKyFyWSy0dfzNXPw6brN4dtqAlJn9Dl6CpVw6EKuDS4Md915VLtKLOAOg==",
+   "trecho": "O senador Luiz Carlos Heinze (PP-RS) assumiu a vaga de titular da CPI da Covid no lugar de Ciro Nogueira (PP-PI), que ficará fora do País nesta semana. Os dois são aliados do presidente Jair Bolsonaro e integram a tropa de choque do governo federal, que tem minoria na comissão e é o principal alvo da investigação até o momento. Ciro Nogueira, que ficou como suplente do colegiado, pediu licença dos trabalhos no Senado para viajar aos Estados Unidos."
+  },
+  {
+   "title": "Com Ciro Nogueira na Casa Civil, Heinze assume cadeira na CPI como titular",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRzD7DmDTpVgJtDn9npLVwWjX_8xm--dF9ivLzJTfWpCgN3D77oSnCkt_dsJD0n0LjGj6LWICZWK8yOeH1HqTw5mEDRQ04bR43ITI2VeUHY5IhJg8o9_cviEcBpI0CIneKTFo7-zeedh575gsOHwvDr2WQoiCzSLcyAhL9JKPZJ44JIymp8r6IEESg-6ishoIUPBtzy358WUoYlA50-x4DrKkMcVGJYrYZgadqNVZNNwhoO3AG3lVeqk7OHIChfRG1cjQY",
+   "trecho": "O senador Luis Carlos Heinze (PP-RS) assumirá a cadeira de titular da Comissão Parlamentar de Inquérito (CPI) da Covid-19 com a ida de Ciro Nogueira (PP-PI) para a Casa Civil. A indicação de Ciro como ministro da pasta tem sido falada nesta quarta-feira (21). Um parlamentar do PP disse à reportagem, na condição de anonimato, que o convite foi feito pelo presidente Jair Bolsonaro na última sexta-feira (16), e já foi aceito por Ciro, que antecipará a volta a Brasília para a próxima segunda-feira (26)."
+  },
+  {
+   "title": "Veja a nova composição da CPI da Pandemia após a saída de Ciro Nogueira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfX5Ynzb9eCj3mZDYiIPzksb3DhqB8GPr5crz6wAqLl8-L4DsJaLz8ueUR3i8EY2pCj8bgqxGj4OFTzojik-jg_vc56rjeR9Yt8WwQy26X7-gupwTrOZqodofiw8yPIfItPiEiZzcB2Y3AihULVr4KltPG5YMp9dPpMUNrNw6jg_ZNaxbVMR2DtN963gssitnkRO5_FsfnUcdxbIcM3JIESuTCX2kfbwZ56s5jv3ea1tteX_U1",
+   "trecho": "Com a nomeação de Ciro Nogueira para o comando da Casa Civil, a CPI da Pandemia tem agora uma nova composição. A vaga do senador foi preenchida por Luis Carlos Heinze (PP-RS) que era suplente na comissão, e quem passa a ser suplente é o senador Flávio Bolsonaro (Patriota-RJ)."
+  },
+  {
+   "title": "Heinze pede investigação isenta e ampla do sistema eleitoral brasileiro - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHolGxq2LsdmN_lmw9i55qhXKhOFY1YodRKj4xKqW2jAo47XTl0byHuhhk9u4QRhSlANSEuV6fGbFKCXD6r1-UZ1GZDjsBGXJCDb0bcZ8D0phKZS8Q59BNRq7-P5migBT1hP6WaVJmXDlZS3LBbaw50nHXLOdkFVcopOFquAYVo7S7htA4ynsLyQrOXBkb2hzbfzwHX5xn8jsomhvE6D-3Cl0shmeX5nDOiw4fLsgFR63W14t21KIiYB3VUlA==",
+   "trecho": "O senador Luís Carlos Heinze (PP-RS) pediu às instituições do País que investiguem de forma isenta e ampla o sistema eleitoral brasileiro, “não por Bolsonaro ou Lula”, mas porque o Brasil precisa fortalecer a sua relação com a democracia."
+  },
+  {
+   "title": "Alessandro acusa Heinze de informações falsas na CPI e aciona Conselho de Ética",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkEMd_wM0adZiy-aA1jlm6BwCzpgKatHGz2peXtaKx5QgNV7M_21H046nhktsz7VgZCRIIcilZCrbvQNVzrvVPPxwrga-FY5N0AXL2W9KjCVMgbMUNytpY8RQ3DAIWtBUw8CB51vmcTq49J97a1sRTAWYtBAUtv3x_xubt9GKsSRqKlKH3QfKFBhPoCQQPiEjOG-l2tmBs8z_1uI4jYw2IFqcaXMEX8Wgi55XOTsCIpUaJdDWu5KxmvgXNKVhXXiHvC1tq",
+   "trecho": "O senador Alessandro Vieira (Cidadania-SE) informou na terça-feira (8), durante reunião da CPI da Pandemia, que entrou com uma representação no Conselho de Ética contra o senador Luis Carlos Heinze (PP-RS) por disseminação de informações falsas nas reuniões da comissão. Heinze, por sua vez, disse ter confiança nos dados que apresenta."
+  },
+  {
+   "title": "Luis Carlos Heinze fala sobre projeto de lei sobre fake News – 2/5/23 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFHuRXP9J_dINGi9CwkCA0hQ828sAaS9cJSS543zuw-BCK4pKKJQrvvhp7lWQTsdvOAgNXxHGpmWSajnS__zLBLZbuUf9xo-lm0fmUP7IPwAlxXFcjO6EyQfDmqF8Fj4RzB0e3hIc=",
+   "trecho": "O senador Luis Carlos Heinze (PP-RS) acredita que projeto da fake News será rejeitado no Senado. Para Heinze a proposta é um abuso e acredita que as leis de comunicação precisam ter independência no seu trabalho Nossas páginas: TV Senado (https://www12.senado.leg.br/tv#​​​) Senado Federal (https://www12.senado.leg.br/hpsenado​​) Nossas redes sociais: Instagram (https://instagram.com/tvsenado) Facebook (https://facebook.com/tvsenado) Twitter (https://twitter.com/tvsenado) Inscreva-se no nosso canal do YouTube: (http://www.youtube.com/channel/UCLgti7NuK0RuW9wty-fxPjQ?sub_confirmation=1) #TVSenado #SenadoFederal #Senado2023."
+  }
+ ],
+ "busca_ok": true
+}

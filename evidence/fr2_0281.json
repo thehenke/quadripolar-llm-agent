@@ -1,0 +1,21 @@
+{
+ "query": "governo SP e mail falso sorteio vacinação Covid 19 redes sociais | governo SP e mail falso sorteio vacinação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE e-mail atribuído ao governo de SP que promete sorteio para vacinação contra a Covid | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2QJV-9-2l1U7HIiAI2aDAnokwR5zJrNVSUnrh4Z3nxsEzECCfeHY8GQ0qo0w349dzjZX0cEe67_H-4hvjdVwO6vM8hb4c2SskmKBM6SgzKfJqFzJiEmHTvl0qIkVfEK3fdtCDgSgd9WGSbLFo7D73ZyuEqfH7YW-T9eVh_BeaBf9zfrGFNFoX-9VhD39nx0oUQQbEtCtgKzdyeyG06a8AF6XFK61U8T5xMdTLRSpRVemMVxsOOrxlkAoYx6K0e3vzxp-ckvaEf-b0vNLMtvLNEwAk9hSJmYm0wZoJQ==",
+   "trecho": "Mensagem sugere link que não deve ser clicado, sob risco de perda de dados e golpe. Governo estadual diz que se trata de 'fake news' e esclarece que não realiza ou encaminha e-mails como esse."
+  },
+  {
+   "title": "É #FAKE mensagem atribuída à Secretaria da Saúde de SP com formulário de controle e boleto para vacinação contra Covid-19 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIR9ZYRQeyB1hLTGWOnPrXVlXLDUaHbNY5p5_aseD7ajsNtTJ-RqV0F1DV2hPsXjn5txjLfWI9DSj_oRV5MDc0eS2GfgwC8kEb-_w-s7EL9Wuhni1-PFFNuMjQoQDWM8LGY-VruLqKzY8gElqrg-bk5B-bVqP6qloLvxJ4dAIOHDmc1DrZt8tjMVozOX2Hc820pTz5XcexbDKxApyHeEj57mlsS2xjnTC82tntjwSR-2Aga6IHMuDJWqvftYNsTmh7oKKy7vazr2YDNKcrPsS8w93VKwUKRKD75tJxZphPJWDR1oVwFka00CNg23IxuI6dD0E6iQ67A0fqoQ==",
+   "trecho": "A Secretaria de Estado da Saúde de SP afirma que não envia e-mails com esse tipo de conteúdo. Além disso, as doses estão disponíveis gratuitamente na rede pública de saúde para as pessoas que integram os públicos-alvo da campanha."
+  },
+  {
+   "title": "Fake news sobre vacinação a partir dos 18 anos está em circulação em grupos de mensagem | Notícias - Prefeitura de Jundiaí",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhAf6on1JwMBwut1flRiNsHqivK7xgT3dkQLPd9TJ09VXccTjPGMCLfqPpt1n_TNorEWInCZ6psWWo4gjVxdJsnJKGd9Zcv3qu6ASTwbKthcWVCjmodoroLJ3N2W1KOWtIMQazfi7wmMIpUqV46h1PzoRUKFwKXMPbcswyiKZG0nzmpjs45CzCLOYJXnOCHqRDTBjDYawdqYm0wZoJQ==",
+   "trecho": "Está em circulação nesta quarta-feira (7), mensagem com conteúdo falso sobre o encaminhamento de vacinas e ampliação da destinação das doses contra a COVID-19 a partir de cadastros realizados no site VacinaJá, do Governo do Estado."
+  }
+ ],
+ "busca_ok": true
+}

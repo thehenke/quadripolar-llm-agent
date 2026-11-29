@@ -1,0 +1,21 @@
+{
+ "query": "Saudi Arabia started al Qaida historical admission terrorism origin",
+ "sources": [
+  {
+   "title": "Al-Qaeda | History, Meaning, Terrorist Attacks, & Facts - Britannica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5futKXl_T10K_vl4JpQP_oyWKg0JFQ-lJeNcuOppgBRfrqIH9ouK7Cu_AfVfrf1hTZZLuz3hpJJzc5pJO51ULgz9oqb3sn-FlcgFkQgesDYiBSGp53AboiKEVra6cV_6RaEEh",
+   "trecho": "Al-Qaeda began as a logistical network to support Muslims fighting against the Soviet Union during the Afghan War, founded by Osama bin Laden in the late 1980s."
+  },
+  {
+   "title": "Alleged Saudi role in the September 11 attacks - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0BDzOCGZuJwijiT7OEaJ5WSjn4XwvNtLhhGa_t3xaSmIDRY2_O3Olu0ZNpQ-rI4nlrnuyweDphstzSjmZPE_BTbI7xSsWtTv9DO_9gC4bJlviAgGP_N0QzG1ZMDrcH1wDCZbqSPYwfnLyRF5a_fCLr4JPaPxDE_pDqQlad3fz9bsJ31Xs5Lw=",
+   "trecho": "Before 2001, Al-Qaeda was largely financed by donations from private donors in the Middle East, particularly Saudi Arabia, which the 9/11 Commission found to be a \"highly fertile ground for fundraising.\" The 9/11 Commission Report identified Saudi Arabia as the primary funding location for Al-Qaeda, although it found no evidence that the Saudi government as an institution or senior officials funded Al-Qaeda for the attacks. Osama bin Laden, Al-Qaeda's leader, was a Saudi national, and 15 of the 19 hijackers in the September 11, 2001 attacks were Saudi citizens."
+  },
+  {
+   "title": "Al-QAIDA | Security Council - the United Nations",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJWeqbsndfROYNAQpf49lcj9O47gJRywRN0JODTSi69_JTJrgnO_GWIYKiK3IA2EaH6u8mdFSuVw2lPdi3gu4Dlq0FxSh9H0TMceGIbIFssPNNbw3LP9FoC6CaLwDhUGWl9cq0L7oxpoPykD_kHLt2K0F1wAKbArPzAAqLxcEb8e0O-ecs7nILAP2T41jjt7mPijQHHbtxOWFaCtg=",
+   "trecho": "Al-Qaeda is an international terrorist network that originated from Makhtab al-Khidamat, an organization created by Osama bin Laden's mentor, Sheikh Abdullah Azzam, to fund fighters in Afghanistan."
+  }
+ ],
+ "busca_ok": true
+}

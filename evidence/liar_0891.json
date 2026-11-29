@@ -1,0 +1,26 @@
+{
+ "query": "medical report Mitt Romney Barack Obama same standard comparison | medical report Mitt Romney Barack Obama same fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Comparing the medical histories of Clinton, Trump, Romney and Obama - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKSHDTvuV0os3MjTquttrQV3fr6mN771jmH6_zTGBZQAirIw2wkpkZOJbKreQGE8mvgTkhjeOhEL52K7EC4TiU8fXtIel8wGXAsvdDzhvv41XSfTwAZEUxm1mUJpMx0sME86YoHSuoc1PRRrxXPb0N52OfFxmW_WwrIdDwOyBul6UuL7_KfCteJafgPEtxMvpEqwlSfhV3Ya_AynNHgvBF09TSKx5Vc2XNd-Bw",
+   "trecho": "In 2016, Hillary Clinton stated that her medical report met the same standard as Mitt Romney and Barack Obama when they ran for president. However, PolitiFact noted that there is no official \"standard\" for the type of medical information that should be released by presidential candidates, though Clinton's disclosures were considered to be on the same level as Obama and Romney in previous elections."
+  },
+  {
+   "title": "Fact check: Romney repeats erroneous claims on healthcare - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEpqeoHmFrcWZXA4qHdRVyk2IbJrlk5L2lp6yR3VWw5vsDV6gdF4IDpeSdZaVJ9MCv2MAfbAfqAL8adxIKObgJRh3_0iHm-UYg-77HnL_5EwdzOKcJmlSyWC_HIULCXBLz7dyDSV5S9a31tq9XuAHRYf_3OKMfMnpUNX6s-6PPZWC-O9Jkp-Yo78jE0SPlls6Nx38OyWx3uyJ8eeXkZ2yRNksxISc=",
+   "trecho": "Mitt Romney repeated a number of erroneous claims during Wednesday's debate about President Obama's healthcare law, including that it relies on a board that will decide “what kind of treatment” patients can get. This is a myth advanced repeatedly by critics of the Affordable Care Act and debunked consistently by independent fact-checkers."
+  },
+  {
+   "title": "English – Page 530 - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWkT5PsSTj6juT9lzdzxfXer4xr9uhH-sSQB-AKCLYyP28rHrLHvHsmWSmeOgxx5J2gQQPa8bXUrgfdSBd70CXaI6valA8GhdIMvL9CnL3I6czcIeiZkgfxCYJ5SayqyCFifx5SueS5QwwJLpDxZBYt6ouLsdYk6W5l1sJaYj0zN_X6Ahv5h5Q=",
+   "trecho": "With the U.S. Supreme Court upholding the constitutionality of the Affordable Care Act on June 28, voters are guaranteed to continue hearing the same old false claims about the law from politicians. And President Barack Obama and presumptive GOP presidential nominee Mitt Romney wasted little time …"
+  },
+  {
+   "title": "Romney, Obama Uphold Health Care Falsehoods - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmR8YusmQZuydYI1oCx3Ktm5oSfHelN37_8_l04CgZ9Sssa2wGn_PyQV_qmXPIWz7NgLeferXCyFHXvRbg8eBzQsG-3ml-YLpPLdIVrE0VVf0C8V7zOX5atk9fH1wU5fdBzlAdRfyO_bafU8_g3FPJNd6meI8E8VCDzC7Gy4KZUwmX6GoylOxr",
+   "trecho": "Romney claimed the law “puts the federal government between you and your doctor.” The law would set minimum benefits packages, but medical services will not be government-run, nor does the law allow for rationing of care."
+  }
+ ],
+ "busca_ok": true
+}

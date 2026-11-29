@@ -1,0 +1,36 @@
+{
+ "query": "Eleven states complete legislative sessions three months five biennially | Eleven states complete legislative sessions three months fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Legislative Session Length - National Conference of State Legislatures",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ-qY1PYJYZ5DfSnhQe-SQj4F8xvIRqxopMvBGw3wlWmYnrtwUelpdPbnx2wNyHjqDN6uFTr91mZ0g3DtvouWT1IAppXArmmeJgAJGd9ivifqMok2K7tjNYEhrslNvabqq2idv_5HY2xt54L0WlozTiO6X-BMZzDK1l3WK",
+   "trecho": "Currently, only 11 states do not place a limit on the length of regular session. In the remaining 39, the limits are set by constitution, statute, chamber rule or indirect method."
+  },
+  {
+   "title": "State Legislative Schedules - Climate XChange",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2wuL0-_7QGSthqrQSzZ0gl8aPYqQ7DnJ4Hlw1F70NQtGJ-vBUp2r9LEj-5T80a3YeawCxKLBG9TvQuQlNtLYN8UFWFWAiB7hcFSuqsPkQq15eHP9SbIvmMn1WocGHI4vFKhgzeX9b9JnZbepClePDxNeX",
+   "trecho": "Maryland's legislative session is three months long, running from the second Wednesday in January (this year: 01/09) to April (this year: 04/08)."
+  },
+  {
+   "title": "Why 46 States Meet Annually: The Modernization of State Legislatures (is North Dakota Next?) | MultiState",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkAr2-ypbN4i8pJynt3YOstHKzwU4YxFomJuZM-e0OLk4rbEsOnyHRv4rD4RfwXE05gk0ZpMUDESmLdFridm29wY8vYjJ_si5Nv-wbFVhy5U624u35ruhNPYqGWDo_udz9KwD0xZRfel2vXIM22-zyhxmNd9VEEgQR8_qlFwV-ilQGYarxRxOR8PTFCobxt3JnxBgLk4rVmWsAgbljMBJyHdFYGHSD-IArVW9mxOLfn5iaVCvaGKTEA6k4BkoTrpY=",
+   "trecho": "Currently, 46 states hold annual legislative sessions while only 4 states (Montana, Nevada, North Dakota, and Texas) meet biennially in odd-numbered years, meaning all 50 state legislatures are in session in 2025."
+  },
+  {
+   "title": "Legislative Session Length - National Conference of State Legislatures",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJIBKO-BJ1aX-7-vXf2M2Eccq5G-TgTJyIae2yNViqECHJbgU5tQB_Wsksi4I3cp9QV-lIddbmksXJW9iksJoLTQ-Akv4_C6TBtgna6GhBXeYj01oRYczArUnez0B6ZoTrNiU5xXTQiphYdna0sMzo_lR6Q4OUgZP4OYlc",
+   "trecho": "Currently, only 11 states do not place a limit on the length of regular session. In the remaining 39, the limits are set by constitution, statute, chamber rule or indirect method."
+  },
+  {
+   "title": "State Legislative Schedules - Climate XChange",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETDfo23a6iQU2a8TjKDsAgjRp3lVTMfvKifuIkzW-ovQKPjiuM2SfQq0AaguEfpjWcFud97UThlozEX19mcWxDhoISHR9LFp3PuC8K57w7d0j3Fq6no49sVmzMj8Nr-aQvonOglg3BMzcAHArj33PVAPU9",
+   "trecho": "Maryland's legislative session is three months long, running from the second Wednesday in January (this year: 01/09) to April (this year: 04/08). The legislative session is the same length each year and bills do not carry over between sessions."
+  },
+  {
+   "title": "State legislative session updates: sessions ending - Ballotpedia News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVKHEMUn1xrdHhjCk_5hD3OvKpEUoSPovBnU1Kh7w67YXgJsSj_umg3C_jG8JcmVUjgGczZQ-51mAjBuFwSHzCWwIF11VxLdrZighX4WSy3CDoYbYDPM1RYib0hd7q6YaHhcO0qfPgCXI8HgKinvj31SpECB79PrOtJDFoyIaX1wAOJ2WfhCm6S73yVeUybJGjA0lFaw==",
+   "trecho": "According to Multistate, as of July 2, nine states are still in legislative session, with two in special session. Massachusetts's session is expected to end on July 31. California and North Carolina's sessions will end on Aug. 31. Pennsylvania's session will end on Nov. 30. Three states, Michigan, New Jersey, and Ohio, have sessions that end on Dec. 31."
+  }
+ ],
+ "busca_ok": true
+}

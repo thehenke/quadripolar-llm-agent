@@ -1,0 +1,21 @@
+{
+ "query": "ONU aprova correção distorções dimensões continentes mapa múndi projeção Mercator proporções continentes | ONU aprova correção distorções dimensões continentes mapa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O novo mapa da ONU é realmente sem distorções? - GeoOne",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-nDyrukyWi82weR5zwzKetXOgu9TgeIYpt-5m1k0teqjqtwNOGA2luP6sGz-q0NldHa7guIxKB_Kz30Z_qV89JAZvqtib5SWkFAX7LPk4g4VDVnkaKFoCL8e_RuM-sOvEApC8PkyLBSEJGzfS5GmyaTLrNdrHpML3VsLtWwic",
+   "trecho": "O que a ONU realmente decidiu? Em 4 de setembro de 2026, a Assembleia Geral das Nações Unidas aprovou uma resolução denominada “Correct the Map: Rebalancing Global Cartographic Representation and Promoting Equitable Representation of the World's Regions, Particularly Africa”."
+  },
+  {
+   "title": "ONU aprova mudança do mapa-múndi para corrigir distorções que fazem continentes parecerem menores - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXNwyvCalqQtVe55aMnatmKNvhFgmSkvIJLUs6eaGoI6BYcxJkGpfL__B6uh_QCjQFQwRWIz33kzvuDXB_0kezCxwZC4iLRnWmFrm_uAUD7oiL-AYYM3975yEtrm8XM5C1cAF3_CI=",
+   "trecho": "a ONU aprovou uma mudança no mapa munde para corrigir distorções que fazem alguns continentes parecerem menores a mudança foi aprovada nesta sexta-feira por 164 votos a favor depois das nações africanas. pedirem a ONU a correção de um erro. histórico seis estados membros se abstiveram e apenas os Estados Unidos votaram contra a proposta."
+  },
+  {
+   "title": "O que muda no mapa-múndi após ONU aprovar correção de distorções - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWV7nIlROOs9sa2pIl7VXmrfSHkMQM1R98mZb077u7ZnWIJY3OQKFwIV7-Kne07qEgCc3cY7pjZcvpItN9TDcVsmi6PlAMXE1mmcQKlB-V24FQT8fUaxMomoSfc2lhoUlDWgnKgZDuIefnAROhyXdt9jNkg4HhwrhJXoiH8FlahE_yN-r4AYo7L9ASYapeq8xGeu7ZFk1Io1xBJLaSvUqpjVMO9jMTj6BUDjoUlQcvkKZdlNguqYC_3VARJbOrCjyxLMPrkcw5geyU4ei1r7mIa4M=",
+   "trecho": "Entenda o que muda no mapa-múndi após ONU aprovar correção de distorções nas dimensões dos continentes. Projeção de Mercator, criada no século 16 para facilitar a navegação, faz regiões próximas aos polos parecerem maiores. Nova proposta incentiva o uso de mapas que representem melhor as proporções entre os continentes."
+  }
+ ],
+ "busca_ok": true
+}

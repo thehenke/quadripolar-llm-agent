@@ -1,0 +1,36 @@
+{
+ "query": "ex senador clésio de andrade dono ibope lava jato mensalão tucano | ex senador clésio de andrade dono ibope é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ex-senador Clésio Andrade é condenado no mensalão tucano em MG - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUJiF-fedLjoaTmOzL88BCWl00MJ6r6qjxM9B-LiL4GmJIiAQQvrhY5MrncjleMnKRDJjtPspUUrvcZXyZEW-Kd5REZ4zfl0BCDsugqd3WkyslguDVTQRRhMmTGZoq-wYQ_SS3C9Kbenhe2ckl1yhXPDL-870A5-AcUl3HlMYCPHgN0vVosrlXs3r-nybXmUL8JPSSQxCPU7J7k6pA0VEG8kWMzFOm_ExyJjVun",
+   "trecho": "O ex-senador de Minas Gerais Clésio Andrade foi condenado no mensalão tucano pelo crime de lavagem de dinheiro a cinco anos, sete meses e 15 dias de reclusão e 80 dias-multa. A sentença foi proferida na última sexta-feira (11) pela juíza Lucimeire Rocha, da 9ª vara criminal de Belo Horizonte. Andrade foi acusado de peculato e lavagem de dinheiro por ter, supostamente, tentado ocultar recursos recebidos do empresário Marcos Valério, sócio da agência de publicidade SMP&B. Segundo a denúncia, foram desviados R$ 3,5 milhões, a título de patrocínio para os cofres da campanha."
+  },
+  {
+   "title": "Ex-senador do MDB é condenado no mensalão mineiro - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaC1g6RjO3wS3lkEwql3Shkk1AXIQ3q5OTIGvi0t5qBtjrgMbIHkyNNr-UOfb9y6t9500uW8jhHIK9teIOFIU_OrSf7aTWLb8lr5BOdQ4dSGwzJ6QDO0M-iwTQrJuZMwTO8sqxj5ON9dlDDtKH7nSlQPHcv_8DcleXZNGR1QN0O-XPiC9TpX2B61PGOhLd13Y=",
+   "trecho": "Candidato a vice-governador na chapa de Eduardo Azeredo em 1998, Clésio Andrade foi sentenciado a cinco anos e sete meses de prisão em regime semiaberto."
+  },
+  {
+   "title": "Ex-senador Clésio Andrade é condenado por lavagem de dinheiro no mensalão tucano em MG - 14/05/2018 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG16qc_DulJQthbcUnGiK37eBHu3jWDuuDXqQGurKj9Yc3S_m7SgaQOL2-XJO0U-qPKGSgZuJPGuHPeGOUyYHE5DWoSTX6nk5_PMIRFV3RJGybuK9Ac2rxt3lvOBboocb4zmI1jNFRckYqjOtiP6qOQGIALva0EPnqTjURE6i7vqtCYTuGGtTDrohUDxElTIMGRfXZeMUtW9P3vRPmU7q0cBJzojP7O9DgQyMRuHNZOgltpwilidme9kRienel6uJsxiNVU",
+   "trecho": "O ex-senador Clésio Andrade (MDB) foi condenado a 5 anos, 7 meses e 15 dias de reclusão por participar do esquema de desvios de R$ 3,5 milhões em estatais mineiras, em 1998. Chamado de mensalão tucano, o esquema serviu para financiar a fracassada campanha à reeleição para o governo de Minas Gerais de Eduardo Azeredo (PSDB), tendo como operador o publicitário Marcos Valério. Andrade à época era candidato a vice-governador na chapa de Azeredo. Em sentença proferida na sexta-feira (11), a juíza Lucimeire Rocha, da 9ª Vara Criminal de Belo Horizonte, disse que o ex-senador praticou lavagem de dinheiro por meio de empresas de Marcos Valério. O ex-senador é o atual presidente da Confederação Nacional do Transporte (CNT) e do Sest/Senat. Em nota, Andrade diz que recebeu “com espanto e indignação a sentença” e que vai recorrer para provar sua inocência."
+  },
+  {
+   "title": "globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjCQ1bt6XXLPGMe12FjjTFMznBBTwLt1VPgbrT51c-WpwEd-NtHC145DeCKuggnXvqW0Aw0IVRtWli8zESWLGsJ7BeEWu0FQQAKU-oC63Xrnsml2FzfWB76waGitUMXTdTxeQab6GqVR77kfuLPogQVLiF5KyUhH0hybjoU9g0W7EbVMrfTh3s_lU5_0EitVyKi23BFKrA1L3ErnWOOaqdI--5KP1XE9ju5NnP",
+   "trecho": "Não foi encontrada nenhuma informação que confirme ou desminta o boato de que o ex-senador Clésio de Andrade seja dono do IBOPE. As buscas realizadas retornaram resultados sobre sua biografia, carreira política, atuação como empresário no setor de transportes e envolvimento em processos judiciais, como o mensalão tucano. No entanto, nenhuma das fontes consultadas faz menção a qualquer ligação entre Clésio de Andrade e o IBOPE, nem aborda a existência de tal boato ou sua checagem."
+  },
+  {
+   "title": "globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_bmn6Typ_OPznPh5Pj2ysykKVA2qy3UUDnYTfe1y-LECpbSBFQaWF5gQf5MWh0q6oB9IrTIPErILfJrBfHGsWF-KloE70Nm8vne7TmQnkKk-HZp8ui5oemz4ITjO3ajvnTrFWC36f5Lb603n9MKMVXnsky-Hpr8dGe1cqCT5Uo3yOpu9P-gay49zEYD3iaRL2Km_t2t0Jr-sWJ4ZQ4LfGTSB0ESECubD28aRE",
+   "trecho": "Não foi encontrada nenhuma informação que confirme ou desminta o boato de que o ex-senador Clésio de Andrade seja dono do IBOPE. As buscas realizadas retornaram resultados sobre sua biografia, carreira política, atuação como empresário no setor de transportes e envolvimento em processos judiciais, como o mensalão tucano. No entanto, nenhuma das fontes consultadas faz menção a qualquer ligação entre Clésio de Andrade e o IBOPE, nem aborda a existência de tal boato ou sua checagem."
+  },
+  {
+   "title": "globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6DLFpDLWaLAk4M6eOQfi5QrKK65stRgQ2NXNTk-whcENXYX4pdnJAq41k3nzg_EeefIEEg7CpkARC47r0kpFPZkvdYpVDtfGgHz_EPUuKm6NEOiqHF0XwCSLecvfGLmc9g2GBEc0vryr5IHur_d0HRV9WvsPWwig0o7vYMclG_62HjTfA_tMGAuoj_sNyUHlDt7oNk12mMEdOYmJ-H3sjBgMnkSMaryDHC4zq",
+   "trecho": "Não foi encontrada nenhuma informação que confirme ou desminta o boato de que o ex-senador Clésio de Andrade seja dono do IBOPE. As buscas realizadas retornaram resultados sobre sua biografia, carreira política, atuação como empresário no setor de transportes e envolvimento em processos judiciais, como o mensalão tucano. No entanto, nenhuma das fontes consultadas faz menção a qualquer ligação entre Clésio de Andrade e o IBOPE, nem aborda a existência de tal boato ou sua checagem."
+  }
+ ],
+ "busca_ok": true
+}

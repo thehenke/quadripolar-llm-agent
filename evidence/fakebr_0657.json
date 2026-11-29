@@ -1,0 +1,21 @@
+{
+ "query": "Dilma governo cumpriu fiscalizações barragem Samarco mineração Bento Munhoz | Dilma governo cumpriu fiscalizações barragem Samarco mineração é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Dilma diz que governo federal pode pagar conta da tragédia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxs5FM_fJ-9HaprxyjcZhxaGu58u8czt2AVLt_9eQ5ymd0Oy6U0ewLvmBj8pQUJQm3qrCEiWFYFsZcXgv2u486Z3uhwWG3jXVtYZ-_VbnVSXh5mgsc_-qjCC_dYbMZ9yxbH3vUyz-xcXcBexpS-lA6pua3YY1-Kt4gGM6WMNfuWBXHBPr9x53Gyt0H4QOd4JGKRQnqDns_zdcYyzdWCkMy19pn",
+   "trecho": "(November 11 2015) ... fiscalização para que novos desastres como este não ocorram. \"Nós temos de avaliar não só a questão da remediações, mas também o caráter preventivo, se a legislação que está posta é suficiente ou não para fazermos esses. Minas Gerais tem sido objeto de acidentes nos últimos anos de barragens. E com o detalhe importante que esse acidente não está associado a chuvas\", concluiu."
+  },
+  {
+   "title": "Dilma anuncia multa de R$ 250 milhões à Samarco por desastre em Mariana",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAAj8EWjbpYeciiETfe_d4aYBxeghfxWtj92GqVzZW5Y3mEKlafqV-QLyj1kjgFUXAWsL-pPHnU9hA-l0IumVx8D-dBto588APKEz3KEPyq7-RdGwnjcBNOenerz2az9Bd3gfP1ZbDwaYJZjlW4UG-FbnRuuPYM8ObHFSCwbzaVXRlOoeJjJFxBwqQvebCJg8KSml_7ei1VS66bxD-DFql9mgMh7O-gK_ij25nUta6LV_IUKVFChnFPkEyUQ==",
+   "trecho": "(November 12 2015) (Reuters) – A presidente Dilma Rousseff responsabilizou nesta quinta-feira a mineradora Samarco pelo desastre provocado com o rompimento de duas barragens operadas pela empresa em Mariana (MG) e anunciou uma multa “preliminar” de 250 milhões de reais à companhia."
+  },
+  {
+   "title": "Dilma anuncia multa de 250 milhões à Samarco por desastre em Mariana",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhx757wDrDmdAJUGozqg73md5vfL0glnDC4PZvsOsVHJsqj0jCJeF3HSp9W4l4plxpXLnRUTLfbULzreD7fne_9IkdSpQ0rMGSWYeRxO8eHUI8bbTQLolE31aD-McIuQRSpi2n8oMHXeeylB3SeoZuaRYrBzbw_moS8DVQ7IZYa7Rr5B0cxw==",
+   "trecho": "(November 12 2015) Após sete dias do rompimento das duas barragens da Samarco que devastou a região de Marina, em Minas Gerais, a presidenta Dilma Rousseff sobrevoou de helicóptero nesta quinta-feira as áreas afetadas e foi até Governador Valadares, cidade a mais de 300 km da tragédia que também enfrenta as consequências do tsunami de lama. Durante a visita, a presidenta anunciou que o Ibama aplicará uma multa de 250 milhões de reais à mineradora Samarco, controlada pela Vale e pela australiana BHP."
+  }
+ ],
+ "busca_ok": true
+}

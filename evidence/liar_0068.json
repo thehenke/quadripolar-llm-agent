@@ -1,0 +1,36 @@
+{
+ "query": "state level tax expenditures public safety health care education combined spending comparison | state level tax expenditures public safety health fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "What do state and local governments spend money on?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2kF7tSTa0G-pOkfuCU8blgSA-7k6rxNBCziSfjD2XPld8kSs8UROFZTbtFL5H3Ie2bqVJLjNLpCstq8ChjfiryqWrT__OSh2pNX0tQpTW_2TnFdXGuNG0hc9Vj4vQb4z9r2m4LwppIR91OQGHOPpUx2_3-JR2vhojwSi7rv_rKmPci8tPqu0tZLb1-oUTI9SPNTacgJfkgJYTMGzbagjRvtFDCbdBlKxxFkRe0f68QrSxTu3ijpZ5U9nSkIrHz7K85pMn-f-sMp6opIfLhocuWS6CmhWZSg==",
+   "trecho": "State and local governments spend most of their resources on education and health care programs. In 2021, about one-third of state and local spending went toward combined elementary and secondary education (21 percent) and higher education (8 percent). ... Another 23 percent of expenditures went toward public welfare in 2021. Census counts spending on means-tested programs, such as Medicaid, Temporary Assistance for Needy Families, and Supplemental Security Income as public welfare expenditures. ... Spending on health and hospitals was another 10 percent of state and local direct expenditures."
+  },
+  {
+   "title": "State and local taxes and spending",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErwcT5LIKcJd593fhPGpVKov7yrSHLRfOZzEyZyHEEyjqlzwniTG2ngruHj_2Tbgck9BPE19qlhzDxq-NP5XXN_7hF_7-cTHQlnZzwyYO47Tkm_ajblhtwesFSo8CmTysUBtXpIf5Uy-g==",
+   "trecho": "State and local governments spend about $2.3 trillion a year. Over half of it goes to education and to health care for low-income families. State and local governments collect about $1.8 trillion in taxes. On top of that, they get another $583 billion in grants from the federal government. These federal funds go toward health care, housing assistance, transportation, and other programs."
+  },
+  {
+   "title": "State Expenditure Report - NASACT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqHTB8qYprhUK7JFeoPYpCV6VJmNrWPTfbhM8KqKoQPjPuoc0rMsP__0rwWzpv7HoD362segYLdZVRcv0XAcbGpnq-pTU_renBsHda7hskAF4O48EzTmCdyR2a8LMZPtgP3KFF2V1Ha2yAjyTMer-pKKd9uHPC8cg1sGWOM6cGwjGSKwY2NJ2HueoL-qVkwkGfm__K0pFw25ntkjwC4KjRl3rnqCHPiU=",
+   "trecho": "In fiscal year 2024, total state spending (state and federal funds combined) continued to stabilize following pandemic-related increases. Total state spending increased 6.2 percent in FY 2024, growing moderately for a third consecutive year, following record growth in 2021. While states' own funds (general funds and other state funds combined) continued to grow strongly in FY. 2024, federal funds to states have leveled off following rapid growth. The recent slowdown is largely due to states having ... infrastructure, education, and public safety."
+  },
+  {
+   "title": "Debunking the Myths of So-Called Tax Expenditures",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3UysvZRyqiFZbJrlkJKMc8wT9jxQvubJR6UJ88k0y8mj3AgGOwlOOoGzEtrQj3D_j8F-5BCvw3krNN_C7zWtwQ8KQkKm9a90TvQP_zkviunKzzDtfJQpackwh_f-IWSbMffq706vR-Z7x0pB1DHV4dPRgEsVsezeZpBFcyOWkP7cwTI8PRR2Bqi7y_g-lTKYzPmykT94lHHr8kBfxlZch",
+   "trecho": "(July 12 2011) Some in Washington have claimed that eliminating tax expenditures is the same as getting rid of wasteful spending or closing unwanted loopholes. The reality is somewhat different ... (July 12 2011) When tax hike proponents say we are giving businesses and individuals all this money in tax expenditures, they are incorrectly assuming that the government has that money to give in the first place, when in fact it does not."
+  },
+  {
+   "title": "McCarthy Misleads on State and Local Revenue - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKvJQ-QRvD5IARlhIi_JWNJVsZeZlf-A2BnwkYvm2Kynbn9ML_FkkMcu0vfCRTjMUgPQR-ekIC1ihyqcXn65PhEnzWm9Su4b_M-ivSx24F2uqwJAcNSDKwc3__Y85gy3HfQCH5fKKg-Dbdws0HI_W5qw==",
+   "trecho": "(February 09 2021) House Republican Leader Kevin McCarthy misleadingly argues that federal aid to state and local governments is unnecessary because state and local tax receipts were “the highest… in American history” in the third quarter."
+  },
+  {
+   "title": "Fact-Checkers Are Wrong: Democrats Do Want to Give Health Benefits to Illegal Immigrants",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEVovcVWm59LFAh8Ij2TvYn06Uon7xrBrivz99uOme8gPxnSt0-gj4i1QcjpHMA44UxKjKYuDWXCytcoCR93IAMLmOeCaleqy4zpicIUONw1Z4aOd1rG9uB2xf95HgiHltKpzDnuRCcfMu88YQNxgQLJp0pOPeyPN2zmEegMmLgyCdeK24EQaFU4HNBJwUH19YS1GUU0qhZGLvc6uovB-6Rw==",
+   "trecho": "(October 13 2025) In trying to win the public relations battle over the shutdown, Republicans have argued that the Democrats' budget would grant health benefits to illegal immigrants. “That's false,” NPR says. “This is false,” according to the Associated Press. “False,” declares Snopes. The fact-checkers are wrong. The Republican claim is not amenable to a true-or-false “fact check” because it rests on a defensible opinion of who counts as an illegal immigrant."
+  }
+ ],
+ "busca_ok": true
+}

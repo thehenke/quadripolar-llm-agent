@@ -1,0 +1,11 @@
+{
+ "query": "estadão Suzane Von Richtofen candidatura vereadora PT falsa noticia | estadão Suzane Von Richtofen candidatura vereadora PT é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que 'Estadão' tenha noticiado candidatura de Suzane Von Richtofen",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfNiMtWZadTNITnfHI5pH7KposE0ZeZdDWvbYuJiqfhHAcTHQBlUBRO-deBdVB2LuZnUDDm6OsSTPq1FrHj0XOEkp3IFts9K3PWj2xNh2mYfVf-t2K9BlEo2N8arvJSv7M5QQFGi1vizcz547WdWwtdGhZAQwjmkvJkH2UCuBXXWvbjANhKWT4Idx42YCp",
+   "trecho": "Jornal nunca publicou que detenta disputaria cargo de vereadora pelo PT; boato falso circula nas redes desde 2018."
+  }
+ ],
+ "busca_ok": true
+}

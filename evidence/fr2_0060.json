@@ -1,0 +1,36 @@
+{
+ "query": "Lollapalooza Chicago vacina Covid 19 teste negativo festival Grant Park 2021 | Lollapalooza Chicago vacina Covid 19 teste negativo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "LOLLAPALOOZA returns to Grant park July 29–August 1 - City of Chicago",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcLNKyyujOvuVQlpvHkZ0Gcu0bEwsxhZPFLcskqd6IUYyhpTP1L_Gu62QVGsi2L6YMTyTS5zJWRc6eDdw8p2PnS2mphNzjKpooQuc-Y5xFo-QE6E-OarOUCFK17NXVnNq1Li6UpkXold5kBmVAXw6egK3gkxlD6QGH1g_mpnlb0zPqGXZ3PcnnU-pYDhOmCgOk77TlDnnL4dCrR460zS_FVoWU2GhhV7T16Pqpf0H2CqSbcbdCrDqlqvCqKnypWg==",
+   "trecho": "(July 27 2021) In accordance with City of Chicago requirements, full COVID-19 vaccination, or negative COVID-19 test results will be required to attend Lollapalooza 2021. For patrons who are not fully vaccinated, a negative COVID-19 test result must be obtained within 72 hours of attending each day of Lollapalooza."
+  },
+  {
+   "title": "Lollapalooza Returning, Vaccination or Negative COVID Test Required to Attend",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGn9vXB3Qs3x_ajmuVz5IxfNx9qJtbIJ3g0lKis1PV4eso3OTEGo0EaR6CM0kAM8qWPcHnQyWy52A1fUHCYWs8CEMkMARYmrtnh1cZspJCXM2Ye9CZ_7HRt13uFTKtxMK02b-RAR9NdQPbLCpGswczbvmWnNMwqmm_tWjekJTcxMkLSSCpvcx_jPIVQAIk0QtOEWHNetJV7ZlTHqqj8l0PZz6-BiHw",
+   "trecho": "(May 18 2021) Lollapalooza announced they will be returning this summer to Grant Park in Chicago, but those wishing to attend will need to be vaccinated or must test negative for COVID-19."
+  },
+  {
+   "title": "Coronavirus: Lollapalooza requiring proof of vaccination, negative COVID-19 tests - WSOC TV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG77fs7U34bDo3g7ywrPAeKPwu5ml75dPx_U942ywjy68IotUI227lJWR8BpjnQkaSP6sBby3kANRTUgv-OFhJu4RK3Mou4tgJF5UvW4LGBQKZEnptrER5UedXV14JwSzGXC6hv_Kn_PHT8CFLqd_d8rBT-l0fjiFEpvZmgqgUzH-iAadF5efiBhshIE4z35f5A9nwKR6WcslZg_a4Q-ykz7SOoiMODgyY_4LBRzlrgGkESkvzJ6oRh43KvDKYG624YOR8KlOXhKQ==",
+   "trecho": "(July 29 2021) CHICAGO — Throngs of people have already descended upon Chicago's Grant Park for Lollapalooza, but strict admission guidelines to the four-day music festival require either proof of vaccination for COVID-19 or a negative test for the viral infection within the past three days."
+  },
+  {
+   "title": "Lollapalooza dos EUA abre os portões para público vacinado ou testado; FOTOS - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOMmIsi7BD-Mmam5r8Vn9JdWjetG2mXvV_aQ6uG7JTw7G3UumXhl4uRhhvznEdUDpd9UO_BCfrPTUrbSO4xYu1fkL2VQXlW7YekEUOzYlYMPqjdptFL6z5Np4nWCYIm0arFF4P595L0FLy6cuos38NvDjq7f7uTd4m6RzIEBenjmBO0SGgkU_UrN1QkcW4EQny-y2X71nbxBIprDhNPpBBXZIY6_9fDohQu0Jqqun4TFcCK2a7GYu0typByfotXsNWOrxm",
+   "trecho": "Pouco antes da abertura dos portões, o festival reforçou que a entrada só seria liberada mediante comprovação de vacinação ou teste negativo para Covid-19. \"Não esqueça de trazer uma cópia impressa de seu cartão de vacinação ou teste negativo de Covid-19. Estamos ansiosos para vermos todos vocês\", escreveu a produção do evento nas redes sociais."
+  },
+  {
+   "title": "Lollapalooza has shown \"no evidence\" of being a COVID superspreader event, Chicago health official says - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqLy-jixkzyOfKrnenQm4rtQcNWgcssOoD3ii-1yfidGtcEyzQZmo4Et5tBGASJ-Da9BjiCxrQ32c_XGL3d0o8y71DFHbCoAs-JjuUkv6YxHb2tRY_9P9S0zUbFibxh230mhna_Zq936YVQiuQKmZ7K2hmzH8fBCYceJdMhMVkQrK7GUKBxY8L-2wOg19jYr3mNEjOq01xtnleYA4q3zw=",
+   "trecho": "An estimated 385,000 crowd at the annual Lollapalooza music festival this year did not play a substantial role in spreading COVID-19, Chicago's public health commissioner Allison Arwady said Thursday — two weeks after the first day of the event."
+  },
+  {
+   "title": "Lollapalooza requires COVID vaccine card or negative test | wqad.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1oMOj1A4hcos40NY4QW0Qm4VrI2d7GjLUxNeFTIY0hjYDyKE7cV_G-w8JtJkgCuJI9n0TnzS6E9JMuZQok3H3IUvmHqWFq2PVnzaaqRSTsD55-SacDKn5dBvE8DIqNyqx7x23_Zl0z5jq6rm0izgd_JxnHuF-_KBC_chzwTpY2aJqdA0ShqIpEkTFCY10evKqYyKb5AHroRKy9mdm5WQzBtyztti7fC9vE4UCA7ufDY3mSFO7mU-ml_BJmWLgKXaMj3ELrjagSg0Cvw==",
+   "trecho": "To gain entry, Lollapalooza attendees will have to present their vaccination cards or a printed copy of a negative COVID-19 test that is no more than 72 hours old."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Secretaria da Justiça São Paulo condenação Levy Fidelix discriminação homofóbica multa R | Secretaria da Justiça São Paulo condenação Levy é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Levy Fidelix é condenado em R$ 25 mil por declarações homofóbicas - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOgFbgcCRr-o_s585_mJjMfZRmISNqtGbhe2vAgtpIMuxzSLX1rw-Zk8YTvYWqvpSYgyxZY6S3cWjR5Y3VOUjWrTzJlv1vWqtMpuK4Hx9JNEimE5FaZ6TOgv2Bpqdl58DJH9e3C_rlwuzjSJ7eSPRDVdjVkSkUYQTbz4DEUiPWfSSBIO6xwjzP50rpdl0x55GMRx3fFc1uxuuZn642roc32mPG58OMSJglw-XQIidzGQHxQmGt9g==",
+   "trecho": "A Secretaria da Justiça e da Defesa da Cidadania de São Paulo manteve a condenação do presidente do PRTB por declarações sobre órgão excretor e gays."
+  },
+  {
+   "title": "Levy Fidelix é multado em R$ 25.700 por fala sobre gays e aparelho excretor - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESPH830ornkWkqjecsMDNfuSEtwRrfFuJOmbKuN_uoQt_7nUOT3f4HmrXc2TQtFqfqeLgCVRv5U15loEitB_IyIjaixKQSe_uQohfvUm3nn2naJz9LkkzNnFUlx0KgbrrhT8yrAnWBtSsDV1ItQ7S-KaIed2n8ndl23mkWfaI2OaY8Mch2VeVZ5OYxXZ-QI_t-Tx8NsrVqzNBcid88PzvbppWgWkPGM6l8zbIxbdg2rVwIbdZ2P4ey0R_oOohI9SfyM_qxPCprRGjG9hZsfhU==",
+   "trecho": "A Secretaria da Justiça e da Defesa da Cidadania de SP manteve a condenação aplicada a Levy Fidelix (PRTB) pela Comissão Especial de Discriminação Homofóbica. Ele terá que pagar multa de R$ 25.700, segundo a decisão assinada pelo titular da pasta, Márcio Elias Rosa."
+  },
+  {
+   "title": "Justiça condena Levy Fidelix a pagar R$ 1 milhão por declaração contra gays - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9tEW1PCR2C5_24do_9WQX2iGe9GgnayCpfk9akEl9WYevb5FFIRs0vc1tDPBtlagnQHLOHh70OLgExlqTlt88JJtPyT6uWZ2pWvav94h7Imb7QxpLEkXILsXTuBsYaIT5osR6rCOf_ckEIcBJkM8ZzX1vTkk2Sk54nAj0Jt-1WKfWbrO4xYcTtZk6GuEcq2_FvAR0antH1FyXtTMqvnQ1u23OdNbGqwzORoOZQfYE-5vqh4wUvdaJzLIga8xCRVx0Jih8YSxyhYY==",
+   "trecho": "A ação foi aberta pela Defensoria Pública de São Paulo. Cabe recurso da decisão. Publicidade. Fidelix associou a homossexualidade à pedofilia e afirmou que gays precisam de atendimento psicológico \"bem longe daqui\"."
+  }
+ ],
+ "busca_ok": true
+}

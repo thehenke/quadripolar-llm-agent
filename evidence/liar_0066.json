@@ -1,0 +1,21 @@
+{
+ "query": "Texas last mental health expenditures state ranking healthcare funding | Texas last mental health expenditures state ranking fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Making Sense of the Reports - Meadows Mental Health Policy Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG56OE2nNVY72LyoF5MXlURh2DMpXBnot-Kt1hDOhcOtO6-vzI9eG6UAEQcMuAzq1tk5ZYFBpgPfXW42yPg70b38r56WcpcmKX2EkXKOZdJsDBwcb2Old4IVb7kV_HREmrIKjdkCiDaccq3SboEZZlOONIhlZJkYkOz3muxQZ7grG6oZYsy",
+   "trecho": "In 2015, the Substance Abuse and Mental Health Services Administration (SAMHSA) analyzed state funding for behavioral health services. The resulting report is the one most often misused historically and is the source for the much quoted “Texas ranks 49th” claim. This claim is based on the report's calculation that Texas behavioral health expenditures totaled $51.26 per person in 2015, putting Texas 49th out of all states, the District of Columbia, and Puerto Rico. However, as the caveats stated in this report warned, this calculation did not include Medicaid spending on behavioral health, conservatively estimated at $1.5 billion for 2015. When Medicaid spending is included, per capita expenditures increase to $107.16, moving Texas' ranking to 33rd. The SAMHSA calculation also failed to include behavioral health payments from the Delivery System Reform Improvement Program (DSRIP), which totaled $535.6 million that year. When DSRIP payments are included, per capita expenditures increase to $127.12, and Texas moves to 27th in the rankings."
+  },
+  {
+   "title": "Making Sense of the Reports - Meadows Mental Health Policy Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjG38te0MgdXTPsEaENSkRSQq9sog5mUxq7VU3ndliWtJbZKBgBOIJstdCwtSYXryy1bygGEcMVYpSY0zAxnAlmWUuUBf2TMLunHeHWkboREQFvcxt0UGfaRhkv5nG43nGF2n_jiulDFjsq7hbUqk5FWWvGs2lO8393Qa-0FuGRWGlCIJvg5FX40w5GZHCid9COg-puavj-yw2",
+   "trecho": "The 2015 SAMHSA report is the one most often misused and is the source for the much quoted “Texas ranks 49th” claim. This claim is based on the report's calculation that Texas behavioral health expenditures totaled $51.26 per person in 2015, putting Texas 49th out of all states, the District of Columbia, and Puerto Rico. However, as the caveats stated in this report warned, this calculation did not include Medicaid spending on behavioral health, conservatively estimated by the Meadows Mental Health Policy Institute (Meadows Institute) at $1.5 billion for 2015. When Medicaid spending is included, per capita expenditures increase to $107.16, moving Texas' ranking to 33rd. The SAMHSA calculation also failed to include behavioral health payments from the Delivery System Reform Improvement Program (DSRIP), which totaled $535.6 million that year. When DSRIP payments are included, per capita expenditures increase to $127.12, and Texas moves to 27th in the rankings."
+  },
+  {
+   "title": "Access to Mental Health Care Ranks Last in Texas - Heritage Counseling & Consulting",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfogr2X3jC020rWIDcv4Ojms7WA9BDdvBebZJ9t-ISZRLQWPIijQFYJFcFNdeiD3Q0R-6FEnRvkgkCldL0-S_O3PkGO1VV_zUWz8OjgyJ1QkknKPIWv-1hcJraSnczuGnYhy4QURMKMGZ_Zzj44a-jmkiIWIa5HIWuRVOb09pm_tXK1GZz24o=",
+   "trecho": "Mental Health America (MHA), the nation's leading community-based nonprofit committed to focusing on the needs of those living with mental health disorders, has released a 2023 report of The State of Mental Health in America. Measuring community health needs and care access using national survey data, gathered through 2020, allowed MHA to rank states, showing which were most effective at tackling mental health issues. Unfortunately, Texas ranked 46th overall, indicating a high prevalence of mental illness with a low rate of access to care compared to other states. Texas ranked last in access to care rankings, indicating how much mental health care access exists within a state. The access measure includes access to treatment, insurance, quality and cost of insurance, special education services, and mental health workforce availability."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "michael jackson está vivo fã afirma tv record análise | michael jackson está vivo fã afirma tv é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Michael Jackson está vivo e aparece em programa de TV! - E-farsas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9mf6EPR0iErMLEf3hXtuURLay0cx58mI5uUmlhL9go9BzKfO4ZWvpDhrxQw_AmIL5kJgd4boiI9jCpjaXaKCsGaaQYOxzzCywrAvu3Qa0QEYql1mPF4pZnnDRLbZxFkkoqcCqADJ4D3RTx0y_S5BTjUJdq1HxFWcQ9pruJ3KtujA0FlzHyPZaJje_tvff",
+   "trecho": "Será verdade que o astro da música pop Michael Jackson apareceu vivo em um vídeo de um programa de TV na Rede Record? Ele não morreu? Depois que um fã exibiu alguns vídeos que mostram o cantor Michael Jackson vivo no programa Balanço Geral, na TV Record de São Paulo, muita gente ficou curiosa para saber se os flagras mostrados seriam reais ou falsos. Será que o astro da música pop, falecido em 2009, na verdade teria forjado a própria morte?"
+  },
+  {
+   "title": "Michael Jackson está vivo? Fã mostra evidências e diz que troca e-mails com o astro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwDJjH1CDS_lcvxorQzzqDBIZiueGA3Q7JniBqv_52MHkT9HMhiRXZfQGDIicnSnrYaf3oBkNTEACnPPq_ZvY7N4V220JiGBAwgAufx1pMXxUIYum3139oAVq8cFK2OXksGTL3guI=",
+   "trecho": "Depois da revelação feita em reportagem exibida no Balanço Geral SP, vídeo que bateu recorde de acessos na internet, o Domingo Show investiga e mostra novos detalhes e possíveis evidências de que Michael Jackson teria forjado a própria morte. Acompanhe as revelações que prometem gerar mais polêmica no mundo da música."
+  },
+  {
+   "title": "Vídeo de Michael Jackson \"vivo\" é falso! - E-farsas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEveKbSGzwmofdBuvVldw3O4uWVYp5d4IJ4_ZWpsBpUE4LWzCfcYDc1fiZiuj0Fw_X9W-S601KEPPa9zhWyNd5FrRXugbbgd9lveQIIG-UI7Sv_kJUxpGAKHv70GFoWsx2Yi8nzafO3J6SjEJwyAzpGOhm4bEZjKJmAjGQcr70=",
+   "trecho": "Rede de TV alemã afirma que foi ela quem criou o vídeo de Michael Jackson saindo vivo de um furgão! A rede de TV RTL afirmou ser a criadora do vídeo que mostrava o cantor Michael Jackson vivo alguns dias depois de sua morte! Video mostrando o cantor Michael Jackson saindo andando, dias depois de sua morte!"
+  }
+ ],
+ "busca_ok": true
+}

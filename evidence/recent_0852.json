@@ -1,0 +1,36 @@
+{
+ "query": "TCU Enel São Paulo renovação contrato indícios inviabilização plano pós concessão 60 | TCU Enel São Paulo renovação contrato indícios é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TCU vê indícios que podem inviabilizar renovação da Enel em SP e cobra plano pós-concessão - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbuK4CkLOvv6e1iTshmaKvXrVGwHchNws7OGh0T7i3dRSzTDpOp-6SClUC5YYEOdG3zgy1EAchayzpMOehXqydF5dV7vWc8jN3n85-aZrU9osJIS3iT4Wb2g5Vqcl2jcKdesCbMr_lYeYio9ZRkEUlyvHJacHlw3zzNWxjOZYapOgFFbZqV1X0Bfe1FwbDj6GsgQD5i2BCAJvbpEXJerhp4LMwpBOydOqinb0ALhMqgBOoacIi9NBxcdlnQj4IL5SyMhosGaWjiUDCiRc=",
+   "trecho": "Ministro dá 60 dias para governo federal apresentar medidas para o fim do atual contrato da distribuidora · Tribunal avalia que Aneel, agência reguladora do setor, toma medidas necessárias, mas com demora."
+  },
+  {
+   "title": "TCU cobra plano e pede análise em caso de eventual caducidade de contrato da Enel SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPI918sKuK6HJGBa2mlmzaRxCiA-SQLfVq6nXH0W55Bu05dNTtWM2cFEhlsm_qBdbMNSNidhSBygejKYN7HGbok1W0usyRX8mbQyS95V_0-QHnFZVHhHQs0dhW8RJY42H49IQHE1B-4amV1Uv9ZJA4Kc3E-dCmQR31lrThYSCRa-dOGTqMeGUZd21dc7SLWHMsZp7FlA_Nc_aAVohhfuy7ZW0J7Uj3uosUSo-a_oDH",
+   "trecho": "O Tribunal de Contas da União (TCU) determinou nesta quarta-feira (23/9) que o Ministério de Minas e Energia (MME) e a Agência Nacional de Energia Elétrica (Aneel) apresentem, em até 60 dias, um cronograma detalhado das ações previstas para garantir a continuidade do fornecimento de energia em São Paulo após o fim do atual contrato de concessão da Enel SP, previsto para 2028."
+  },
+  {
+   "title": "TCU vê indícios que podem inviabilizar renovação da Enel em SP e cobra plano pós-concessão - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6zWMm746naJz0ya8LnU_Hwu2ofZajFLyWpgifG_7YqcQOgEAEazp0ateO0AZ01GPnLrrbVfocBJ8vfp6zcf7bEb_0L6vAhD6L4LB7lA8fGFvOv4du0ElzoegqZaE-ad_RrKke4vEX0vhR6iet4Ri1pHJPwwYzihGeZX6oUhHW7od4W5qR8putC5XhHyMnmH-WP9v3MKpUcredNp3fyDVDoVp7CmW8MyUZmvki0e2VteyjPXisUNqp-Onmti0UDAmg-NoS-xQirNj4rPiEOA2pFCAz50mXmOukuARqBJ9glA==",
+   "trecho": "TCU vê indícios que podem inviabilizar renovação da Enel em SP e cobra plano pós-concessão."
+  },
+  {
+   "title": "TCU abre processo que pode suspender renovação de contrato da Enel em São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsrP-sgFEx6YyvsyJm8J2vRrwEwol-Lx9VP0fTD9K62k4DFPMv6u2qzjlrhBi-uHo01Uuh6gPsjqjl9q5c3jdQ_P-AvdzdtdgJUych6FHXKjBGi0jqZJFrJI4fSeL1UpKZPGnRiE6qhvPzn0ijwmovq1gLJkXhr6FuTT4ql0OeUOmOr77p0KbnPkuIOKaMH7SrbfjpWamFKyy3ToRu4PoIObhesy-YCMJINjlFMwGm7XEp5TzscAovRO8lhjR1rG7M",
+   "trecho": "TCU abre processo que pode suspender renovação de contrato da Enel em São Paulo. Procedimento foi aberto após representação do Ministério Público após apagão em SP."
+  },
+  {
+   "title": "Ministério Público do TCU tenta impedir renovação de contrato da Enel.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeRebSjQHqciaWo4mueBgisdsRphmXQGM_uTEqC0zoJC3FyAI-NOiVOHyiQG-h6UN0DMoJgNfy55b5p4LaJXl2V5sAteQnLnOVChqJcEqYnZ1KRis2ar3j-gp5-s5Q5fOT5Z4qVy5aEMOq690PBo_UomAOa3z-kmnDvHA=",
+   "trecho": "Ministério Público do TCU tenta impedir renovação de contrato da Enel. Para o órgão, “falhas graves” na prestação do serviço de distribuição de energia em São Paulo evidenciam violação da Constituição."
+  },
+  {
+   "title": "TCU vê indícios que podem inviabilizar renovação da Enel em SP e cobra plano pós-concessão.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFKHf4QDfMHUCkz2klpAP1O7Rh47OPXoD6_b7gDPq4cixIS8QeBKY4UALMrPR4E-AE25FnWU8ES_L0Smtzh5QtoiLBTCBDLXTjgoad8xGCJrAdB2YzEWe7UHvmchpeICXdA_bWHAFvx36R9isyw2feiVu4ezQ7pNinzr6ZhWiQvvM_hAuSk0_5enqcLz18K9kqjjSNlGaLbUIFSapJK6rMtuP1uR8N6W4hj7ZAFBBbCFTlCwoQ75cYGNyqskKbz4rLLrWryvxvNpypUra5mQ2CvMzBph6dnTv7KIet4Ym08A==",
+   "trecho": "TCU vê indícios que podem inviabilizar renovação da Enel em SP e cobra plano pós-concessão. Ministro dá 60 dias para governo federal apresentar..."
+  }
+ ],
+ "busca_ok": true
+}

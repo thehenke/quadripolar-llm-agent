@@ -1,0 +1,36 @@
+{
+ "query": "Quaest Senado MT Mauro Mendes Janaína Riva Pedro Taques Zé Medeiros Fávaro | Quaest Senado MT Mauro Mendes Janaína Riva é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mauro Mendes e Janaina Riva se consolidam na liderança ao Senado; Taques empata com Medeiros - Olhar Direto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFybLUDz5ytvvhN3Qe_-UqT-Frgpd3HwZ-F6xMkT1ZRsevjnMPo3d5UEoOzsVsphkk5uiWmdWfO0ySIKvYvRunc0qt6enJWMWljuUJcQgxjZps4HDGwWcls9MVsPgGfikrlmoXaiXOzIcK5nnNd7N8iMpWCbWhF1bb01O8Xeic9OX3gXKK0C22P8KFZYdFQvyckcdRsjD0e8sVIAplSky6jinJsZrG3VzEA7ilOhQ==",
+   "trecho": "O ex-governador Mauro Mendes (União) aparece na liderança da disputa pelas duas vagas de Mato Grosso ao Senado, com 27% das intenções de voto, segundo pesquisa Quaest divulgada nesta sexta-feira (25). Janaina Riva (MDB) aparece em seguida, com 19%, enquanto Pedro Taques (PSB) e Zé Medeiros (PL) têm 9% cada. Carlos Fávaro (PSD) soma 8%."
+  },
+  {
+   "title": "Quaest: Mauro com 27% e Janaina com 19% na disputa ao Senado em MT. HiperNotícias - Você bem informado.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH8sSK2hcp2vxMDfYKPl00jgVVKucPmyIVekcyh1CZOYCF79P1IQjs2yTBxvfK-qh6eV7i51e-6yinJqHi6FvnQFWz_4OL-9_bI9_yJfcAv1ByEsS_XFDet0N8Wuz98PwM43YPCKGMMgxrQmg00XF4-mvuW8SRu3gfC9yItdA2tXOTOsvXLwGMWT9uCcTGRzp1Yz-DLsz8NNyBG-sJB_9B",
+   "trecho": "O ex-governador Mauro Mendes (União) aparece com 27% das intenções de voto na disputa pelas duas vagas ao Senado por Mato Grosso, segundo a segunda pesquisa Quaest divulgada nesta sexta-feira (25). Janaína Riva (MDB) registra 19%, seguida por Zé Medeiros (PL) e Pedro Taques (PSB), com 9% cada, e Carlos Fávaro (PSD), com 8%."
+  },
+  {
+   "title": "Pesquisa Quaest mostra Mauro com 27% e Janaina com 19% para o Senado. Cáceres Notícias.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiBk4YJlGHi3VR7BmtaaKsS2W2GIAX2-xt7LsJH1_rKfYfM1vKUd5H8eHeMtFZM71YZhreiIJxo8BX7Jv1T12x-9lwquhxZ6Pn0T9mpYNClFQuoP5D9SDn19xY6lRyDdao674Bj3VVY1cpsscgc5AebyEVLCVvHK-K4-tCVfXR1Tk6Y4R_PpWvt78zFKbR_gkd8Vk9v_sjWmi8HWxqbAvBTLqJM8WvTFZEEuqu06QX",
+   "trecho": "O ex-governador Mauro Mendes (União Brasil) aparece com o maior percentual de intenções de voto na disputa pelo Senado em Mato Grosso, com 27%, segundo a segunda rodada da pesquisa Quaest, divulgada nesta sexta-feira (25). Na modalidade de votos consolidados, a deputada estadual Janaina Riva (MDB) aparece com 19%. Na sequência estão o deputado federal José Medeiros (PL) e o ex-senador e ex-governador Pedro Taques (PSB), ambos com 9%, e o senador Carlos Fávaro (PSD), com 8%."
+  },
+  {
+   "title": "Quaest: Mauro Mendes tem 27% das intenções de voto ao Senado, e Janaína Riva 19% - O Livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyHjshNQN59FVR8IOCvG6GUiKxf5x1pBpiyOYsHPQcJTFx6jQi2D3bXPmVMyOIYJhKTMrAQimgwprk0gpy-9PjE_9nZBsu8E5DRRp9T-FmOGZASxovNhsEs7goLEHBl6lGNQZhAX4F3WhRHsp0wdzZCKL1e-riWvbRE5Abgi5bssYm0HUNZPqy02ZYwgBnZncPOWcGUYiari-VyFgMsQ==",
+   "trecho": "O ex-governador de Mauro Mendes (União Brasil) lidera a corrida ao Senado em Mato Grosso. Ele aparece como a primeira opção na intenção de voto de 27% dos eleitores, conforme pesquisa Quaest. A deputada estadual Janaína Riva (MDB) está em segundo lugar com 19%."
+  },
+  {
+   "title": "Mauro Mendes tem 27% e Janaína Riva 19% na corrida ao Senado em MT - Folha do Estado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN6OV1f5tdup9331rs3UdzMIKNmEQbUPeV92Fcdm0JJNdUO-QHng6XWBdRQkZH3w1xk2Cm9osyotIu8E7Jen_HEmpUI6GtSXejl5gM91K3GWK9T72Hkqmph2KI9_r3d2pxEDJ-Wz1r_7wnw_549oIHWmp91GE3y4My6w0F6i1KJZwL63q2itBQ-0vVWvcgu_scgQsz1fwuc3Or4rUs8o6yYOR4IpbOKEsZbOybbbdj",
+   "trecho": "A disputa pelas duas vagas de Mato Grosso no Senado aparece liderada por Mauro Mendes (União), que soma 27% das intenções de voto, segundo pesquisa Quaest divulgada nesta sexta-feira (25). Janaína Riva (MDB) aparece na sequência, com 19%."
+  },
+  {
+   "title": "Mauro Mendes e Janaina Riva se consolidam na liderança ao Senado; Taques empata com Medeiros - Olhar Direto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFteZqCXyQ_ekHBzzPP431GhoZvQnz27ZM9CD5MdNdLZKzkZijoC184ga3goZFRiMZFWdPHZrr9L53_L2JNHZzzNKgZk7D3WYEwU60fKJYpCCigCyd_AeisK3ogv3iVQOJO_2xAa3kZpQJOb8B8eVei6yeuVN7JMWBDHfpPahkB5XSn5zJUkj56jKNny51FLULwC6Cf55krGQUFWapLo4zY1gnulNmkO1TKoP34ZAQ=",
+   "trecho": "O ex-governador Mauro Mendes (União) aparece na liderança da disputa pelas duas vagas de Mato Grosso ao Senado, com 27% das intenções de voto, segundo pesquisa Quaest divulgada nesta sexta-feira (25). Janaina Riva (MDB) aparece em seguida, com 19%."
+  }
+ ],
+ "busca_ok": true
+}

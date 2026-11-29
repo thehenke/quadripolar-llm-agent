@@ -1,0 +1,36 @@
+{
+ "query": "PT de Minas representação contra procurador Justiça frase morre logo peste Marisa | PT de Minas representação contra procurador Justiça é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PT de Minas entra com representação contra procurador de Justiça por frase 'morre logo, peste!', sobre Marisa Letícia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiR3HNI2lTgI1gne-eGV60-0SrZ3Y_zO5eJaLmBAiUaGAIjSZncxUtKciQLICE72esSaCaHS7IdnFIQZY8E1WY9RbvgBBiuQKn4c9Tr-ujgNP0vAXMSgNxyBgKzJaT71YBwrzasFHKl0zulNLA3GPVEn4ykxH-HVbSr7WXUz3Cx0K0m1lgR2yPn6r9G4_2IhjJx-PBadRBOcirGJbTRLTR02k3oLy7tit29aYpV_0M7wNaDr7g5Ap5lfirtTTFmr4AroAfA796Np8Ijo3e3xnTX43tvltbGTafzTMqs88=",
+   "trecho": "Rômulo foi procurado pelo G1, mas não foi encontrado. Ele está no Ministério Público de Minas Gerais desde 1989. Marisa Letícia. Dona Marisa Letícia, esposa do ..."
+  },
+  {
+   "title": "Procurador de Justiça de Minas é investigado por frase 'morre logo, peste!', sobre Marisa Letícia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1IHlz-fYcSGxtG9c21N59VmGbzHwb-8oXamhd__AMKAGUlqZNDCD3unovnuv6Iugq3oK7HD21LQ70r5z-prVCzsRI-bAKxbX5-Vvfi146p2yphrjfg2r-GuCp89mT55AXVtKUiBZkDRPhoDNTcwf9T49kOlZ0TgE201c1UdSYzIBF5DRBczekZXZnijFoS1notCsoJfvUF3EUPocCZYLUeEW11wCa1LuN_ZH1-v1NReO6K56syza5RCglZA=",
+   "trecho": "Em agosto, Rômulo Paiva Filho 'sugeriu' dar um banho de gasolina em Dilma Rousseff e tacar fogo. A ex-primeira-dama morreu nesta sexta-feira (3).\n...\n(February 03 2017)   \n \n  * Belo Horizonte.  \n  * Dona Marisa.  \n  * Lula.  \n...\n(February 03 2017)   \n \n  * Paraíba · g1.  \n  * Esporte.   Flamengo · ge.  \n  * Globoplay · gshow.  \n...\n(February 03 2017) O óbito foi constatado às 18h57 desta sexta-feira, segundo boletim médico.\n...\n(February 03 2017) Em agosto, Rômulo Paiva Filho 'sugeriu' dar um banho de gasolina em Dilma Rousseff e tacar fogo."
+  },
+  {
+   "title": "CNMP investiga procurador que desejou morte de Marisa - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi9q4sGp_eEjN1Q5wCiZxH816_LUst7JKHOGmBREwYB_0kMEu02ozBswZt9WI8tzFIpezycnpfldEl5K6SPp_0mpsMF294dUwsM_HdqAijVqH2Dvn3ny7EciEQ4WkH39s9fuacAYEydhhcZWjjAN7eN0GfRtqDSobQVtFkLT4BeAIrXSIoLF7FhdxMErAM",
+   "trecho": "Procurador de Justiça Rômulo Paiva Filho, do MP-MG, postou no Facebook “Morre logo, peste!\""
+  },
+  {
+   "title": "PT de Minas entra com representação contra procurador de Justiça por frase 'morre logo, peste!', sobre Marisa Letícia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmQ-r5t2TtbRFkqwCT7xYJVwkB6D0Xcpkajn66aX2TW7vBDXkhYvqAQAiNvCa_upFLJnq4DO-hvdVFrB6JcIOUeMOZaoriP0tEezf98QMG4zyj8jhE-UYzcfBg6M8gNGtriV0YfF1Ju976kZbG6EqUOCMtqvXFkp70hpt8U82PEwlFJlvBP6T8WONek1tl7f_Rb1ZbyvLsso1u5fzJ4R9h5wETHqqInTtTotbnUWPd4MIfQUE8PdiO5FaB3YSg-dolMRMSbfTIVXnDgAvfyVT9jYIaDMS4vbrhBU3j6GM=",
+   "trecho": "(February 09 2017) O diretório estadual do PT de Minas Gerais protocolou no Ministério Público de Minas Gerais (MP) uma representação contra o procurador de Justiça, Rômulo Paiva Filho, que publicou uma foto da ex-primeira-dama Marisa Letícia em uma rede social e escreveu a frase, “Morre logo, peste! Quero abrir logo o meu champagne!”."
+  },
+  {
+   "title": "Jacson Campomizzi, procurador de Justiça de MG, repudia ação do MP paulista contra Lula",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbFC7tzGCFbyvD4zz36aBMEGFZ1nvddp_04CBsMZyJtoluORs-yI4m7ktsKBmJSqoQciJ-ECfw2TngNlZ5l_1d5z7SNVTTRTulmf8t562y13aUcAp213JGJQs1_5IL5EwAso4G4A==",
+   "trecho": "(March 14 2016) Vim pessoalmente apoiar a democracia e repudiar qualquer tipo de golpe. Não represento formalmente minha instituição, que é o Ministério Público, e muito menos esse Ministério Público de São Paulo, que é parcial, a serviço de uma gente antidemocrática, favorável ao golpe e partidária”, disse o procurador em audiência pública realizada na Assembleia Legislativa de MG no último dia 11/03."
+  },
+  {
+   "title": "PJe-CNJ - Processo eletrônico | Portal TJMG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKFPRCG2Bza5N2QzsI9O_-RAYnJW9NJeJ_nLt6MxgQIRXrysMr0udtlqLlmIJuh0kVM5q4JWnuv34s_FRdL6_3JlmtNbeEYdujQCpmBOVwDQvPFUEJcw==",
+   "trecho": "O Tribunal de Justiça do Estado de Minas Gerais é um órgão brasileiro do poder judiciário do estado de Minas Gerais, com sede na capital estadual e jurisdição em todo o território estadual."
+  }
+ ],
+ "busca_ok": true
+}

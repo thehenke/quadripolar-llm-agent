@@ -1,0 +1,36 @@
+{
+ "query": "NRA households support gun background checks legislation majority | NRA households support gun background checks legislation fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Most Gun Owners Support Stricter Laws—Even NRA Members - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0UZPrqDL4ocI4ND9-37acenkI1Pfd88tvOgr_p-U4U9w1WO3KxfPQ4w5BIHArGmCUUaJn9ouuws2o45qH4i9H3mVd-Ldsa6VFjSBs5nzt3I4IGtwoAxQk6q64AdugDuFUbIo9KH3ATnuh",
+   "trecho": "(March 13 2018) Most Americans in a new poll support stricter gun regulations, with even a majority of National Rifle Association in the survey backing stiffer background checks. ... Sixty-nine percent of NRA members expressed support for comprehensive background checks."
+  },
+  {
+   "title": "New: Fox News Poll Shows Voters Oppose NRA, Overwhelmingly Back Background Checks and Red Flag Legislation | Moms Demand Action",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY_ENC2fyurZQy8fM1daH1o15944ju80NGhZS5Bb4HKxeAgTFe8iW8MdGRLrlpCegQmua40RucI6Tayq_sd8HPFUkoOe2JDxNe-0xe1KNhf5M5uyUjU3kbvz4uvlR1FWoPY4ZJoA5EZoFghBkSD1UO0Gyxswy4PckXwrXamBoQe1sKFZLDLDxbZGXK5giYqG8ir3VbZ-3jIQxs6MHeu0mofSRWJ5ulCRG2oMsKF7e8A2CR1RTL8qt_dpCB_Dts1IUuRBo7HOAXjQ==",
+   "trecho": "(August 15 2019) Background checks on all gun sales are favored by 92 percent of Democrats, 89 percent of Republicans, and 93 percent of gun-owning households. ... 56 percent of gun-owning households have a positive view of the NRA, down from 67 percent the year before."
+  },
+  {
+   "title": "RELEASE: Gun Owners Overwhelmingly Support Background Checks, See NRA as Out of Touch, New Poll Finds - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGazo0A-O5z2_0VLJRU7XxTrJxlmF93FnoZSoB_zZTu5ThM5x1k_C-FFwsMU2aSGcZxheC7m5GVPyH_iNufrN__bvTpLa7oDhCGFz78BcT42jux4rmEU613RyL-sdzwjzJzxMKn_I8P3CPh1tGjCb1M8738G0_ydMwi8OIHX_N-yjb9i9PJl6sMFZUuh7tjfVd-Ldsa6VFjSBs5nzt3I4IGtwoAxQk6q64AdugDuFUbIo9KH3ATnuh",
+   "trecho": "(November 17 2015) Additionally, 72 percent of NRA members support them. A 2012 Frank Luntz survey of gun owners found that 82 percent were in favor of background checks, including 74 percent of gun owners. Despite well-funded efforts by the NRA and associated groups, support among both gun owners and NRA members remains high."
+  },
+  {
+   "title": "NRA Chief's Bogus Background Check Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOGiY8C9dE38hDk3Xx4cHN3QwKH5-evVO9tBzx912KO0e-1CDfgaCEod3XGgAEy7YQlgHW97b-jaU2N03mnmlnyO7cZIFFE0YXG9L1dhOlzvEPXqSeUK_KjH813t07ALjQ3OcjWnRILOM5dA_duW-EXZvQAOmsUIUe4AieV1A-kTauL-wnCA==",
+   "trecho": "In a speech to conservatives, National Rifle Association CEO Wayne LaPierre distorted the facts when talking about the federal system for conducting background checks on prospective gun buyers."
+  },
+  {
+   "title": "Background Checks Myths, Debunked - Giffords Law Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyDyoEya0BX8soWJ2brfQB2RZ4YzcKvFljAhI3v-UQqpvCmVHymrLzd4zeNxHy6rHrRR2WLJ7IWWHAbxo6NECQsfuHnQnCygVy81ShZL1h21s_aS8x5voFbV0KoX4r56rFMzMpi207ak68xo1MhfwiE3SjruGF3aYz3g==",
+   "trecho": "FACT: Americans of all political persuasions support background checks on all gun sales. A recent poll found that 93% of Americans—including the majority of Democrats, Republicans, and gun owners—support requiring background checks on all gun sales. Strong support for background checks laws has also been measured among NRA members."
+  },
+  {
+   "title": "Fact-checking Trump, NRA claims on gun background checks - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtyM1ITXlmmWt0PZ9LjBy7BjrYedXgyAkl8BbZzqPRA8vy_0S68Xs3SH_GpVvpkQe8xMEhC25n-e4WFNrfaOnSV-V075p_o7Jm1sqIeUfAxopz81s5SnEmorSUZAOwmYXQm40bxZVkxY9jG7S_uLrnTWK2V-OCbX94ICTGJ8CV_LFNxGs3odhv7-kj_Wi2trgACZm7mgjQV3AqOaxMYAZs5_4-mnxdNOyBsrePtepo5Ken",
+   "trecho": "Sifting through the gun rhetoric since the mass shooting in a Florida high school Feb. 14, we noticed politicians and groups on all sides of the debate often turn to the same topic: background checks."
+  }
+ ],
+ "busca_ok": true
+}

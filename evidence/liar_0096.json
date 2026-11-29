@@ -1,0 +1,20 @@
+{
+ "query": "Says signs federal stimulus act projects cost 20 40 million dollars",
+ "sources": [
+  {
+   "title": "Rep. Jim Renacci says signs for stimulus projects cost $20 million to $40 million - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9r5tBmmYs8f0Pd_X4IaE1T5AQkaAbFJUkXDayk113w4b7sGMzDW5Eit4JkIwqx6bZr7zMtvZxlcWBLV9FoCiiIXrDxh7FxSzljlEFcBfzl7bNczYAz4DVz72fpQAbzFFVjnEU0A13UzXBKtvj0WIEQN76nKr_l5u0P88r6GextOxb9SmKngUfF2tu6b_FToVkYiZJTilT2VG6nmeg7RME7GhiBfpf",
+   "trecho": "Rep. Jim Renacci says signs for stimulus projects cost $20 million to $40 million."
+  },
+  {
+   "title": "Stimulus Package | Road Signs - Republican Outrage - Mediaite",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrvyZnePvbIHAyulSJCG7VgYgtfwoKY-j4QdDIdTltqNztR3ONzOPO_YDCTKjxcEG9xxm5HCinTlj4OyGkTy9RqD1rEq1dL0waNapp4JdO_H2rwf28bdsB-ue59X--JHTE4RLEUAeLJrzqZKW29FiO4rZDRMiNLOK0F3n76bIjjURetZR_4aS51rony1L_-wBu8At02f3OHWETGm1-C8fG_qZ9mburivEKcW8=",
+   "trecho": "Congressman Aaron Schock of Illinois is one of them, claiming that around $20 million in taxpayer's money has been spent “on a bunch of signs to tell them how we are spending their taxpayer money.”"
+  },
+  {
+   "title": "Lawmakers Seek To Ban Stimulus Project Signs - Columbus - 10TV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA4dzOwJXeCSfHn9aky-gVCbVL8UM8grjcfVK7-bIpccIo3-HYZI2vB0W_FUvi0hmhMobCJKX06mtTMDCYAJ4J7vsMIpefkbDIjKY5ZNhWAGv5ETFNvh180SnNI3upvrsGVcFdy3XRA1isTYdzqXOrsl0WvvBgOWXSMSqXFca_uG3iGvispc-Ub8bF4SFDw7XvuaiBiyEyGzvS1-it7w4OUluzNmoKOWdcXFsOU-U=",
+   "trecho": "While some estimated the signs across Ohio cost taxpayers about $1 million, ODOT insisted it was less, but could not give an exact figure, Hirsch reported."
+  }
+ ]
+}

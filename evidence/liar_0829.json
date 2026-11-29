@@ -1,0 +1,16 @@
+{
+ "query": "Cuba child mortality rate lower life expectancy higher than US | Cuba child mortality rate lower life expectancy fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Tom Harkin says Cuba has lower child mortality, longer life expectancy than U.S.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQm8-1N1gqBmFQY9CGfqZTPG3QB5SoJrzdg5EV3WSROhu332xxU5ZwpSsjd6jP4ZPQxqmbWTOXYXrO1EpZirX6aFuRaQDuZTWB8OHPLpMNNpcKw3-VofEDbELLLQK3UDkKMnoe6KdK2dKdkfYbAUuEgUUTrAPAmUH1tBk7b8p6yImAWUA_Jx-GcOvvXnjI5XRf-XcOlMRQm9cAY07bZjaa2L7eKVlg6g==",
+   "trecho": "(January 31 2014) According to the CIA Factbook, Cuba infant mortality rate is indeed lower — an estimated 4.76 deaths per 1,000 live births in 2013, compared to 5.90 for the United States. And more precisely given the phrase Harkin chose, Cuba also has a better child mortality rate — that is, the likelihood of death under 5 years of age. According to the World Health Organization, Cuba had 6 deaths under age 5 per 1,000 live births between 2005 and 2010, compared to 8 deaths for the United States. So on child mortality, Harkin had his numbers right. ... The data for life expectancy appears to be mixed."
+  },
+  {
+   "title": "The Cuban Health Paradox: A Cautionary Tale",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBmBQQA2T9M1QFrwpV4R8YPYxFt73bM-9MneYdnvqeE4K6G22wn0PIuh4_mDCZBKwfGBh81XRbnBdLKSljNlsg_eT43TQUh0iai1k8gNprGmo9j69Ya47dOEZ3fMn4zZuvcLcGgltXu7Zxz7ZqoNFU_eTT",
+   "trecho": "(June 08 2018) Cuban life expectancies of 79.5 years and infant mortality rates of 4.3 per 1000 live births (2015) compare well with rich nations like the USA (78.7 years and 5.7 per 1, 000 live births) yet its per capita income of 7602.3$ make it one of the poorest economies in the hemisphere (World Development Indicators DataBank, 2017). How is Cuba healthy while poor? Most attribute the fact to Cuba's zero monetary cost health care system."
+  }
+ ],
+ "busca_ok": true
+}

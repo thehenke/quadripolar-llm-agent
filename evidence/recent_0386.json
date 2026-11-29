@@ -1,0 +1,21 @@
+{
+ "query": "Xi cancela viagem aos EUA encontro Trump Pequim relação instável | Xi cancela viagem aos EUA encontro Trump é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Trump adia viagem à China após Xi negar apoio para reabrir Hormuz - UOL Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu6-SnOsAGy7-HaQJpZLfdViTWD3xCOzNTrFXNQ5LA7ZIk5ISh6UIwzd5fmymztyH8rYK_ZWNZwOecYj52Lk_JcBnAR8wNhkAlb4DkbGsDDwLUxPbb3RYrGb5_Hv-Viu_cVlZwj8fu8iw_pwNWNBev5sUiS9url-iZ7-12Np6Gy-demx4IIdcJKoGIIuJI3o9NXFNgEVFfrAw8KPnTonLPFLWn7by8sN3vhhwgtXZ5a5r2MSQa5jREFQLfQrTrMtq_l2EEw8vhbsDMNyw=",
+   "trecho": "A Casa Branca disse hoje que a China concordou em adiar a visita do presidente dos EUA, Donald Trump, após Pequim se recusar a ajudar no desbloqueio do Estreito de Hormuz, importante rota marítima bloqueada pelo Irã no contexto da guerra no Oriente Médio."
+  },
+  {
+   "title": "Trump e Xi se despedem com poucos resultados, mas com novos encontros previstos - SWI swissinfo.ch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQupNhPqYcst3WnQsz3KtOvha1cS2VUQI1HI8GV6AK80AJro4r7w-S9Jg5duAUuovNDoKAHgDMVvsi3kRpQIN-0d6XuQgOdsDMXaoEAkEnMZDMkpU1wrz2DytZdnLuoRkjH8dniHe2dV-U858Yc9SVlWsKU_M4asLVo6PgXG3PzlZ9UdiCmwbsibe3XyzXnghjdPw1IqYIG-Junm0iQy_YvelgjqwNvhtQ1JSfEmmueHBd",
+   "trecho": "Foi muito positivo para ambos os países”, disse Trump aos jornalistas para resumir o encontro. A última vez que Xi visitou Washington como chefe de Estado foi em 2015. Este foi o terceiro encontro bilateral entre os dois. O mandatário chinês respondeu expressando seu desejo de se encontrar novamente com Trump em eventos diplomáticos futuros, o que foi confirmado pelo anfitrião posteriormente."
+  },
+  {
+   "title": "Xi Jinping pede a Trump relação “sem conflito” e cobra cautela sobre Taiwan - Times Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5JcUs2gSh3bf85Rjbb7Du7ftUxU_7dD_Pk4wEcybMvd13N901oUnyWQKIwYBebPsXEM28C89WR0doKXsxvmCChFGgXCN_w686tG8DxUMcqSXT5AAFMCrhGHuQpQADq96qX6DrnoyDERA5a_eLJrIWXjrVRvym4H4orPBugPXeIgqTpn47y-Z0fn8juP8-eGP8",
+   "trecho": "O presidente da China, Xi Jinping, defendeu nesta quinta-feira (24) uma relação “sem conflito nem confronto” com os Estados Unidos, durante uma visita de Estado marcada por uma recepção de gala organizada pelo presidente americano, Donald Trump, na Casa Branca."
+  }
+ ],
+ "busca_ok": true
+}

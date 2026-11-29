@@ -1,0 +1,16 @@
+{
+ "query": "Anac piloto manobra arriscada Maranhão praia Caju Nova Iorque processo administrativo apura | Anac piloto manobra arriscada Maranhão praia Caju é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Anac apura caso de piloto que realizou manobra arriscada no Maranhão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHb4IXDM7hQYyYHNCAqGs6JHvVQwofXjlt1XojvrwDEVcTaHceCCB8lgSIY0SaqdIguUqKsvaw4sDrNtkXVHBSI7GiC48F-6opU6QYoH0hVAHflogDnJYkBSF0NhjhKFP613hKcMmvB1A7utKJEdClM9f0T6vgbPNH1nigLZA--k2keaxLtXlFy2ZC8_wIN0TcjU3fRzSA0axyveP3nPEh154ARhJxmqg=",
+   "trecho": "A Agência Nacional de Aviação Civil (Anac) informou ter instaurado “processo administrativo para apurar os fatos” após um piloto realizar manobras arriscadas na praia do Caju, no município de Nova Iorque, Maranhão. O piloto, conhecido como Cabeludo, foi detido pela Polícia Militar."
+  },
+  {
+   "title": "Piloto de avião é preso por fazer acrobacias próximo a banhistas no MA; VÍDEO | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHIFIkoq2Lm8UKBc-GvW2qNmlZiWR0_EmHBqA7T8GOvJisu3IHzHGj236p9SOkU2cmz4aQ7F4ErfLVtrbNxvKDHm078x7liOc6RAPb6lKC-7GFG1O7K9lPrkEpEnRV_mu3WgGbvhSxVV-rRtC0HeUojNwfWrY44SuUaFIAitvoiLBh5MER9X97XBKec-hQv97PxkkJrw9fl348lRIPPeXGCI-Fp7YTPCjxHkfnOv3KVntn74RxBl-srTQ3GqvZbpq3EG6P4zhrGw=",
+   "trecho": "Um piloto de avião foi preso em 11 de abril de 2021 por fazer acrobacias próximo a banhistas na praia do Caju, na cidade de Nova Iorque, Maranhão. A Agência Nacional de Aviação Civil (ANAC) será comunicada para apurar o descumprimento das normas da aviação civil."
+  }
+ ],
+ "busca_ok": true
+}

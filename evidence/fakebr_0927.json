@@ -1,0 +1,21 @@
+{
+ "query": "Casal Campinas bebê gênero neutro nome Mica criação sem sexo pai mãe | Casal Campinas bebê gênero neutro nome Mica é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bebê passa a ter duas mães no registro civil após decisão da Justiça em SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTszl7XJ9K1q9H8qZ5jMUcFFeSe96fyP3xA8dTt-4a6W6MVtUs8bf-7zaOfoI6-y3o1dqS-tgn_nqG2vSCBw-v-knXdHcT7rKP8-a7EAMuMoEymY_kCZCIRLuSMLM0Sap7Kr5smtF3yl6UuZdoyPLmfiMKttX5gk8VyEMmBLd08NocuvddzIlaJI8wjEQ1mZCAiM04ewa3KmoYHXLVhe5_LIhBwQ2jcdtFBHs=",
+   "trecho": "(June 23 2026) A Justiça de São Paulo autorizou o registro civil de um bebê com o nome de duas mães após um caso de inseminação caseira realizado em Campinas, interior do estado. A decisão reconhece a dupla maternidade desde o nascimento e garante que ambas passem a constar oficialmente como responsáveis legais pela criança, consolidando um entendimento cada vez mais presente no Judiciário brasileiro sobre famílias formadas a partir de diferentes arranjos afetivos."
+  },
+  {
+   "title": "'Criança não tem preconceito', diz casal de transgêneros que gerou filho - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwpPbLVo1NxEDerIp-WHGKxqXfOhb7yTBqG_LZ0m906LEE1ESMX71rZ6RiP1cy3YISanV6dm3ISKXlMPfBrjvrqWhxSPGg8hK9_-c9eIS83sRW8pCQpnb-vEtWvHYyDzdoEWiakL8ZO62_WSbVILmiUR0Zni1Jg7VYZiiqL-fGIGsBpIi_olW00NAQ2Y-WsoPG72HfWKadnAETt5W1AUOTMNCCRLQ9LOdchkgpEsfsDsUDJLmc_6RKEuqzq1sSl8=",
+   "trecho": "(July 14 2015) 'Criança não tem preconceito', diz casal de transgêneros que gerou filho. ... O nascimento do pequeno Gregório na última terça-feira (7), em Porto Alegre, não seria nada incomum para um jovem casal na idade deles não fosse um detalhe: a mãe nasceu menino e o pai, menina. Helena e Anderson são transgêneros. O pai, que nasceu com o nome de Andressa e assumiu sua identidade masculina aos 15 anos, foi quem engravidou. A mãe, que prefere não revelar o nome de registro, também mudou de gênero aos 19 anos e é biologicamente o pai do bebê."
+  },
+  {
+   "title": "Conheça a “família” em que a mãe é o pai, o pai a mãe, e o filho de 4 anos é criado sem gênero definido - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9YUnfG7kJRwahEWUcj1e7ysw-8-30C4nBL0QYs8tOyPhqiXZY8qKFF78a_xSWmsiV-V_PPnNARwH82iuk8Z7rZooTB3gk98hdCL-aGT9Ok8Hqb-5hqOjVbW4Mire7ZuclDT-2xClyZaD6f3Vy5mSMFiDmtjYSfVKnllAFwCDq45-uBN1VkKCoZm_rC7M0vgEFRfa_6ez92jz2CuT_ihdAPXiP5bZrzxbBxar4YhneaHZaXVUvIE6Dib4DbtqiAW34MQr19uSCtTKKNZt-xFdHBn8UKK42aw=",
+   "trecho": "(August 14 2017) Conheça a primeira “família” (e bota aspas nisso!) britânica de “gênero fluido”. Louise e Nikki Draven estão criando seu filho de quatro anos de idade, Star Cloud (?!?), de modo a “ele” não se sentir obrigado a ser um menino. A “mãe” de Star Cloud (caramba, dói o dedo toda hora que tenho de escrever esse “nome”) é Louise, que nasceu homem mas fez tratamento hormonal para se transformar completamente numa “mulher” (não, caros leitores, não há alteração artificial capaz de mudar a biologia, por mais que os “progressistas” digam o contrário). Já o “pai” é o “pansexual” Nikki, que nasceu mulher mas se veste de vez em quando como homem, quando dá na telha. Nikki, de 30 anos, diz com orgulho: “Nenhum de nós fica preso ao gênero com que nascemos”."
+  }
+ ],
+ "busca_ok": true
+}

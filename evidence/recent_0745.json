@@ -1,0 +1,36 @@
+{
+ "query": "Suspeito tentar estuprar menino Guarujá SP solto fiança Secretaria Segurança | Suspeito tentar estuprar menino Guarujá SP solto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Suspeito de tentar estuprar menino em Guarujá (SP) morre após sofrer queimaduras - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLIg5ETlKCMbs_iBco80SrWlgqgmYZ5foaT70smWB3YmrkmSaFWg0IVrWulYFJJYMIpninzGjl18dBo9-_pTi4b6wfO3LABK0VuNSFxWclg0kAGCjg09M-PCTYmxhAqXIpcYNh3uuehMS_l0gwLScHQaTnJVVjcQMd32h9UZ4Lk6BgRH_ehbmIRx0wwLlNSWE3HCUSxef3jliUPJjD2CTTVfh6b-hatWZOSeQYYxntyGPIQmcxE9jsFLvfzmyvPF4=",
+   "trecho": "Secretaria de Segurança disse que homem estava ferido quando foi preso · Ele passou mal três dias após a detenção e ficou internado em hospital por uma semana."
+  },
+  {
+   "title": "Homem é preso em flagrante por tentativa de estupro em praia de SP - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc9XHoAXsW8uDlqO_O1j0-oO-Hm7iwipP-nylEPzb8CLm86PI_U5j1WN7TNx6k45Q_5iqoUkgom_mqnRuDrpRGB9WEyz8IL6yr5NrGUJRgHd1OpKNQGyljn4Kaxkk7m0F7FQz0xhYpACGAAXrVRfCrQ5KwSwykKVSDx96nu3TpFXQKj78p8qx4-WdFCIM_8Vjxzu9NUiLS3EhS6td6mkGl27KV0jh7jsPMxjQL8e-3",
+   "trecho": "Suspeito foi flagrado com criança embaixo de deck na Praia da Enseada, em Guarujá (SP); ação foi filmada por homem que estava no local."
+  },
+  {
+   "title": "Homem é preso sob suspeita de tentar estuprar menino em praia de Guarujá (SP) - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFfL8bSzWBwY40MvgNg_N_c3SkyjbC7tlRVlVLl5rkUD5UMdZieLhz_PrqkjFUHuS5ScbO876ibaniHWvJftZ-ZWta0TKttF5LihT4srpuFjhh_qOzuPYj1UUdIq0XUaXyWXyse8tMXRO5iINDy8416R9Q2MNXchOKpxOZjbxqV6FGhTfzUwf5P2nTALAbcXH_KQTqvTPR52kkSsj1m5BvFjg_FpJMGfdGvS1tiv8AjIDjZXAR9TZhicSDW2c=",
+   "trecho": "Testemunha estranhou maneira como investigado abordou criança, filmou e mostrou vídeo a policiais militares · Polícia Civil aponta indícios de autoria e prova da materialidade do crime."
+  },
+  {
+   "title": "Suspeito de tentar estuprar menino em Guarujá (SP) morre após sofrer queimaduras - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9mg468Fj9a4W8544a3lidOiKAXb70ISrGArCGJNYGad8Sqq37TYgt-V_8tn7SVE-AwOQ56Y9cJVZKxtEYTdF5MEHHaYFI6h8F7TdM0FnIVaLtq02kZyqEcxqiOyrtkn5qQkZU8HjNJOgBt1FsrH7GHxibyd7i4WHkO5um1lZu1_xU_y5W-lGEYvfrt-ZINTmwzU6J_m58_akG58FcKN2ctUARUfj6LCAG0SttoHFwpbI6-HQ1jI7ZS_bYEKFKit0=",
+   "trecho": "Secretaria de Segurança disse que homem estava ferido quando foi preso · Ele passou mal três dias após a detenção e ficou internado em hospital por uma semana."
+  },
+  {
+   "title": "Homem é preso sob suspeita de tentar estuprar menino em praia de Guarujá (SP) - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbcnuYbsSsTl9WORGvDDZCGYGzVuYw1Lc-_M6rJXj0f2hAdgk1ZAlK9g2GWLKAXe7nQ4JvPs6kzuHwOY-TW2Wa3txucVKBR33zn14ll0JtTz-gI1525bQi2NQgTHCVtV7duafWWXS5xvD1TgFSvIZdpS_6ynTJXAkqw115Hmb7xLghZ89WYaEf8SnzqoUEQWTMMNwRrBQZCSmrdrX_twnfab_uzqTEPUPsFu0cDW8Derq9aJVfJ7LT4y_vzoI=",
+   "trecho": "Testemunha estranhou maneira como investigado abordou criança, filmou e mostrou vídeo a policiais militares · Polícia Civil aponta indícios de autoria e prova da materialidade do crime."
+  },
+  {
+   "title": "Homem que tentou estuprar meninas tinha 'ar de deboche' ao ser levado para delegacia, diz mãe | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDccoPtb2bHWwYk-6jXfTa3ZZLCxNdOsWnALINVmy2uqvkJXFdNjXKGwMYdDM6TwZ65iDIZkDI-JqTT5zQNfScDO2ySoUjO_wyjMW6RHWandc9sF5EZm4giztu5wdS9paKcdiWgS4hMaOyMd3jgpfeO2Pa4TePYtuE-jAnbuR5hzHkXHoRueqUdO4oE3iETkeFyjbFVzBYjR8LEPv8y96EAmKb4AsELo6OvvvUjber2ejcKryR8fIbotQa_hBfFaCSpAaNMs3y8_syPFq0D34GPRBeubE=",
+   "trecho": "Eduardo Pereira Neves, de 48 anos, abordou duas meninas, de 9 e 11 anos, e ofereceu balas para elas. As menores foram levadas para a casa dele em Guarujá (SP). Suspeito foi preso por tentar estuprar as crianças e ainda esfaquear a mais velha no braço."
+  }
+ ],
+ "busca_ok": true
+}

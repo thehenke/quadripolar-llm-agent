@@ -1,0 +1,11 @@
+{
+ "query": "U S Sen Kay Bailey Hutchison voted nine times raise national debt | U S Sen Kay Bailey Hutchison voted fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "U.S. Sen. Kay Bailey Hutchison “has voted nine separate times to raise the national debt ceiling.” - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiJ7Q6CkNKfPGSvj7QpuYqc7Ti9wVkdktImM7zm1_KYPC9nxWLWD86Mt0XTcqeMyeae8X81nU6KtzdCRaunMBEfAxFySelCLJjP697J2avCLCBtdDrhT8l7Yy3wFzbZhSi7L8cjHKz0x0gTcuxqnfZJzETPUwFmqnFvXzBEzEfNXRhy19WxVMnXJxO0r80LGBGGq0LJEh8b8i9y6870R5M-i-WbxndLjg==",
+   "trecho": "U.S. Sen. Kay Bailey Hutchison “has voted nine separate times to raise the national debt- ceiling. Gov Rick Perry casts his leading Republican challenger, U.S. Sen. Kay Bailey Hutchison, as a fiscally irresponsible lawmaker who'd bring a free-spending approach to state government. Amplifying that theme, Perry's campaign said Nov. 30: “Hutchison has voted nine separate times to raise the national debt ceiling.” We wondered if that was so. Perry's camp compiled votes — undisputed by Hutchison — showing that since joining the Senate in 1993, Hutchison has voted nine times to raise the ceiling. But she's also voted five times against raising the ceiling."
+  }
+ ],
+ "busca_ok": true
+}

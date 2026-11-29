@@ -1,0 +1,21 @@
+{
+ "query": "Filho Ciro Gomes baleado tentativa assalto Praia Iracema Fortaleza PM ferido tiro | Filho Ciro Gomes baleado tentativa assalto Praia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Filho do ex-ministro Ciro Gomes é baleado em tentativa de assalto - notícias em Ceará - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN74AOcPbXxPIzZykv1q6bU5f8Cj0ZsluL2FO-r5LfLk5y0-_F3O7MJmnFep45zD89z2walNqkYVj6_ol2HMLpRuKsFtXCs9TL5ANVqGGBbUtWr1MUJ1Nw6x_ecIgBV86MBSFPWLPVh9tYRWMl4-oyDhywBcHn9D6ZNqJhyqyOlvZ_6ySviWqnfXF8-MoxlRtR-FSS-l2imiGhY2S-7PyMqWPOZzQTqvLGsJwK",
+   "trecho": "Caso aconteceu no Bairro Praia de Iracema, em Fortaleza. Ciro Saboya Ferreira Gomes foi ferido na perna mas está fora de perigo."
+  },
+  {
+   "title": "Filho de Ciro Gomes é baleado em tentativa de assalto em Fortaleza - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_D1twGmuIKJpoCOCWLnUN5Sz9JUle0a7YRWjo1X19z_WnHPyXmJjP_GNF_UdCtImCenS0PeKsblILiDf4EzbMriJbXhX7m9LBZlApEvLSpy7p4HrPtkPczwAT8PEAj2L-QJ8pV8o9TWilhT2hDwvpJa6Fp-U0Khx_v9RZ4-Cp00BnjMygIRyg035aHDwGYqpsEVDfK6yS1fuypJYry4i_9GLnj-5IPcLvzN6bENp6UZZeJ_vklvJPP5bZ53sv5w0ikBXsNKY=",
+   "trecho": "Um dos filhos de Ciro Gomes (PDT), ex-governador do Ceará e ex-ministro do governo Lula, foi baleado na noite deste sábado próximo à Praia de Iracema, em Fortaleza (CE)."
+  },
+  {
+   "title": "Filho do ex-ministro Ciro Gomes sofre tentativa de assalto - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHIM-fRtLAP4O74a-kBCQxYc-4s3a63C63h7hZ0rdhpxLRbOda4QoWfG7ePloRLGok6H7SKheE9WGosFQN9OZkmRoVRps8sKA5FHHihKhZwZ-iJsEc6KCOXy4SP0yWluhlfr0vvxz27TKhKJYsbt5m3_S8p5yvT9DCnUrwgMukG0wmSANJ5g-qsa5-fQ96yCeCyQ1TKh0h_g==",
+   "trecho": "Atualizada às 16h50 O filho mais velho do ex-ministro Ciro Gomes (PDT), Ciro Saboya Ferreira Gomes, de 30 anos, passou por uma cirurgia para retirada da bala após ser alvejado numa tentativa de assalto, na Praia de Iracema, em Fortaleza."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "segurança redes sociais candidatos governo RJ meio ambiente transporte FGV | segurança redes sociais candidatos governo RJ meio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Segurança domina redes dos candidatos ao governo do RJ, diz FGV - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFyqsJlutBEEtLVWdJHFGiyQmW0BWi0sDK6lhMOEqGT65znoKc2Th5M7touyjNEpYRN3dcysmj1YUvjL3IU_RTeR_sL-RK2u_Ou-0HsZFtuoVmqYqnl_j6Jp604KGKSFUtkh1EakTvlphJIf0ReR9U0IBHi7YnztPB-XxECFqKN_X7ehn4BeKGjO5zQ49195dizhkOpjsmef1WZp-0xZdZeGqn176L_6gGTU91KkckiboyBfDvijalmC-M17VOfFIwbDBXLRZWiM8UAQsaU3sSWSdgDjGMbpiMaeSHxjnyYdNC3FsGTolCwdQYEQp3matnKT5U42my",
+   "trecho": "A segurança pública foi o assunto que mais apareceu e que mais gerou reação nas redes sociais dos candidatos ao governo do Rio no primeiro mês de campanha, entre 16 de agosto e 16 de setembro. Na outra ponta, meio ambiente e mobilidade praticamente não entraram no debate digital. Os dados são de um levantamento da Escola de Comunicação da FGV feito a pedido do g1. O estudo analisou 34 perfis oficiais de nove candidatos no Instagram, Facebook, X, TikTok e YouTube."
+  },
+  {
+   "title": "Segurança domina redes dos candidatos ao governo do RJ, diz FGV | Rio de Janeiro - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNespsjEiwXN6ngCbN_gVIA1HrhozL9863p4HPa3QdLp3vQJ5VGqKEyklj9ZbemTwyl-wgBDifmztoNz1xawz1hic8cxopXsXviAdoVj5pLx9UqWb465zDa4j_VBTXcDkJDSfbBklounLRaxVRaCo8l7h3gz6sMzjBbWtn88Zhy8a_X8VTA-G44Sjo2yEAQTXJnfGRm9lnsvZtf3rNPhm-mmdHsKwgHZKFvIRyudOR0ThV6Oha",
+   "trecho": "Levantamento da Escola de Comunicação da FGV, feito a pedido do g1, mostra também baixa presença de mobilidade e concentração de menções à capital. Economia e saúde tiveram mais interações do que a proporção de posts."
+  },
+  {
+   "title": "FGV analisa perfis nas redes para mapear o que mobiliza o público - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3xovoqK1aNh6w9fx6x5akVUoZ3Fmi378MYbpwSf4bYCBk799W-nQAbSqo1aTbZ_0Zi29JNLuAosxU9RKTBZVQgQeWJyn2or9OjBda8CHkcdaCGEt9w1fbiuC31EpcLGSxwrtgloxA8w2U0bshvKcCShKf06xM-iFliI4r3WlC9kE_g06VlpGR5YikVQyNj3D1rU0rri8DF2ZliBr-BrC5rjhUHpHnDLot7szVpaierFh4o8lbUI6bL5A5oIkgfYT8lBPgpiuIn_WoV9CfjLQAB9bMVmbr__hpjNDWzl0hKSQo_0Ncsirs_3obEVV8d4P6nxYqYo5j94BRxsCg=",
+   "trecho": "FGV analisa 655 páginas de Instagram para mapear o que mobiliza o público no RJ em ano eleitoral; veja as preocupações. Nos próximos dias, o g1 vai mostrar com detalhes como se dá o debate digital em cada uma das 5 regiões do ... Os nove temas foram: segurança, educação, meio ambiente, saúde, mobilidade e transporte, cultura e lazer, habitação, infraestrutura urbana e economia."
+  },
+  {
+   "title": "PF deflagra operação contra grupo que espalhava fake news sobre candidatos no RJ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK_Ls6ARENS8baffV-geBXOJbSfGE3Rqw3O31uZ1X5FQ7ctEnEaQxb7wDCkfh86Iwp51XsahI9OMzItKESmaV4rbaUuGrUSja_1bH_wyRmleYvB3d6GeS8PRThK6Tm-OBwZLHHW6HYeRTywXxRBccY0wE1GwyObHoBUAamGTXSBmPAGnTwdhjeve2Th2WpMLU-2792J4ZUhc9x2z2AzSf_QrhB3fQstK277y7M1xkZ0cH4Lu10CIc=",
+   "trecho": "A Polícia Federal deflagrou uma operação contra um grupo voltado para a propagação de informações e notícias falsas sobre determinados candidatos em campanhas eleitorais para o cargo de prefeito em cidades do estado do Rio de Janeiro. A organização criminosa se concentrava no município de São João de Meriti (RJ), mas o esquema foi exportado para ao menos outras 10 cidades do estado. Foram cumpridos quatro mandados de prisão preventiva e 15 de busca e apreensão, além do bloqueio judicial de bens dos investigados no valor total de R$ 1 milhão para cada um."
+  },
+  {
+   "title": "Flávio Bolsonaro aciona Procuradoria Eleitoral e denuncia rede de fake news durante campanha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_vAYN2m7hXVxVrp_mHDI8M7uZ24fb5FqIhf6iEw0cUCz_EzVdaNPxWfAfltvaGvIrovWYBjf4RBJKVUJUxgGFQ9KLG9FtHkGAbkZpTWXZfSn8wCZFSQ-gA3DP2OFUkXW4o0UkwS9aLXtHFSAWOiNWk8xu3boq9gwdQR0_GcdCBzTxUBf2rw_D31xW-Siu7uOuzhuSK0ZlJgUhSILHoCAJtI0WSlB-2GT-UFZmMF21a43ROERIEDqIFpVrNj1o",
+   "trecho": "A defesa do candidato Flávio Bolsonaro (PL) pediu a abertura de inquérito para apurar uma ação coordenada de desinformação e responsabilizar perfis que divulgaram conteúdo considerado falso. A equipe jurídica afirma ter identificado uma rede organizada para ampliar o alcance do conteúdo, com o objetivo de influenciar o eleitorado às vésperas do primeiro turno. Pelo menos 29 perfis teriam participado da divulgação das mensagens."
+  },
+  {
+   "title": "Mendonça manda tirar do ar posts sobre Flávio rebaixar Aparecida",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKHWfR3JhVbfRlMiTLMt2G75-qEnSWyGoFgt8uBRgHHrohsEFoTYqIGXwR1Digzc6gJklXO7uFKc0lJLtE1z1dB9VKUvcvfnPKyJNwJY0g6qgQhA6Hyc5ZSaeZMtWZAi4GgLkmNOar5RtAwiYEMLSOejv7uGTQILO8t21TGJJ2_XfLTmRzXfobxNHiAn_pDixyCs9QiiOyMGwP4l1ROtvh-0C4aRP1maAoz69kSDI6HNM3KVfJjkv5-_ehmKGsTMw_",
+   "trecho": "O ministro do Supremo Tribunal Federal (STF) André Mendonça determinou a remoção de mais de mil publicações nas redes sociais que reproduziam a notícia falsa de que Flávio Bolsonaro (PL-RJ) teria como plano retirar o título de Nossa Senhora Aparecida de padroeira do Brasil, se eleito. A decisão foi tomada como integrante do Tribunal Superior Eleitoral (TSE)."
+  }
+ ],
+ "busca_ok": true
+}

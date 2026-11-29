@@ -1,0 +1,36 @@
+{
+ "query": "eleições 2026 primeiro turno 4 outubro segundo turno 25 outubro debate presidenciáveis | eleições 2026 primeiro turno 4 outubro segundo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Eleições 2026: primeiro turno em 4 de outubro e segundo turno em 25 de outubro (onde houver), com votação das 8h às 17h no horário de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoIK11ZhskBrA_YWx8oFjKgdRfqo8ZnF5wbZ1JVjv0O-wrk5n2n_ToHYS9comTfFUHM6Co21nq-uIFy7oZbL-bHLAfG72Su9TGHNQA-wP9W5CggShFB-66RxPcWOl17SVSk58YUH9Cn_lKa0gUJPVEVdeYDDftyUcxun8iWuKVu79CkBKPjaoaq6dqeB3RfQa2qeqCU5W4wi8jICCWI_GqPusp34ivoYrhCQ8D1qMzgDmEUKi-8qVF_g==",
+   "trecho": "As Eleições 2026 serão em 4 de outubro, e o segundo turno, onde houver, está previsto para 25 de outubro."
+  },
+  {
+   "title": "Eleições 2026: confira as principais datas do calendário eleitoral — Tribunal Superior Eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJo59R-JCQWJx_dIADZXdXrdxSnsJKiGuJq9DB6MCGB-v3PFXo5NDtalrumI8wBzRJ1Bcid36j36kwTLZZOEXdx4jcyrMmKUskU1fb0Dw4HwGvV37oBziVIAzJNmwajp2eWWurO9ZNSqqkB3hBxE4w6RbrkE6K8llhMjJ3u7vCympnrqGdp7EK1jGYMDPQbnmNPOyqBZngnkX0hfGT3tNsQvUjnTwzuLHFWQizvBwP-6n66Q==",
+   "trecho": "As Eleições de 2026 ocorrerão no dia 4 de outubro de 2026 (1º turno), oportunidade em que serão eleitos os cargos de presidente da República, governadores, senadores e deputados federais, estaduais e distritais. Nos casos em que houver necessidade de 2º turno, a votação ocorrerá no dia 25 de outubro de 2026."
+  },
+  {
+   "title": "Eleição presidencial no Brasil em 2026 – Wikipédia, a enciclopédia livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwuXCkGDC3mmZ-zMvvevbchDb6E4-zDuFJYMi6F_ZTn6TM1npvoTqVIpzZy1PO45JJYsFb2m-g5GzN2B7a4-OPGvLB5ONuJl7PkTxeElP62rb3zxGX3B8_bXkVIlL17ZL2YilhfWpu3Ko5ifA2o78JNEx7_xfuOOvs59m8pT5iQ8iopF1QREdTBA==",
+   "trecho": "A eleição presidencial no Brasil em 2026 será realizada em 4 de outubro para eleger o Presidente e o Vice-presidente da República, e faz parte das eleições gerais desse ano no país. Conforme as regras eleitorais vigentes, caso nenhum candidato obtenha maioria dos votos válidos no primeiro turno, será realizado um segundo turno no domingo dia 25 de outubro."
+  },
+  {
+   "title": "Eleições 2026: confira as principais datas do calendário eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQpf_eNch3cYevF4fUtkWvoi4BNFCizy5EwBRlK1PVBDPH2G2kK2S-D6CCCgN7Vby5siex-olHm1c5LbDzkwG-QYA7aNv_QuPSJ6eKhJDPDrc3AgDeRUSJ7JwWxYkfaQEDhfq6OLSUIigc1ARNVUTY2sUaQUKc5xPJzZqc9wUbCZ3uKC3W-WS2nDUfgHqorGYn9ueIKkQm7czBuoRbLNyT0SEdscgUmnjFxcFWCiBavxB0",
+   "trecho": "As Eleições de 2026 ocorrerão no dia 4 de outubro de 2026 (1º turno), oportunidade em que serão eleitos os cargos de presidente da República, governadores, senadores e deputados federais, estaduais e distritais. Nos casos em que houver necessidade de 2º turno, a votação ocorrerá no dia 25 de outubro de 2026."
+  },
+  {
+   "title": "Quando é o dia das eleições presidenciais de 2026? - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyhuZPyNt5Vud1MO8SrNZkRKs6Ctcw0z6G4lSj68yDOsTWLIL1GGdBIgtix7o71olWUYIrtgwza_Wv_zxzJ0vrKzeEDswbX1wmIu9DjJX7EiAF5ybMcLOpneqIjSvXlNPmO_fWqy4cOEoCFdnURiVk582xIJFywX60_m4FDRxM9fhsX2tOaIb7V1YxNRqwht3uDeZx",
+   "trecho": "A data do primeiro turno das eleições de 2026 no Brasil será no dia 4 de outubro de 2026, o primeiro domingo do mês. Os eleitores poderão votar para deputado federal, deputado estadual, senador (primeira vaga), senador (segunda vaga), governador e presidente da República."
+  },
+  {
+   "title": "Confira datas e prazos do calendário eleitoral de 2026 - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWHi-9yK7W78LIA_mLe57xMZBB_WaWQSVV__BOyd0c2-HLk8PqLK0tVOQbc4f3BEh6vFcGtlYRW6v9NXe0q6YCxIYsYGhOWaKITkxdJA5vEJDdul8MG5H-pS-CwIdCgnkOpC_VSpTyuW9MyqLKhkzyq1XKQwoeTMt3uF5fPoaIXapNegDMB1PabijM5lBpe3bUoPIwuoaMkEbenmGODioyCmtNds8OJecLg==",
+   "trecho": "O primeiro turno das eleições está marcado para 4 de outubro, com eventual segundo turno em 25 de outubro. Confira abaixo datas e prazos do período eleitoral."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "segurança redes sociais candidatos governo RJ TRE meio ambiente transporte mobilidade concentração | segurança redes sociais candidatos governo RJ TRE é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Segurança domina redes dos candidatos ao governo do RJ; meio ambiente e transporte têm pouco espaço, aponta FGV - globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTw7BK6zKLDXrBodNeeuyLHBXeiEFOcTUlvivc003swH3r5C6CP_-OaF43abGocdvM83zoyJn-BHVKEmdR89Gz7SqvFn4CA1zHjQBEz0u6yY74t6Ecr_2m5KYtnADOuOPgERbOjyGVV638mRu4d-dWdkTWEmV95zYKEfODs9Qv0rKgcW4XUwKp2YhXeR7QeJ9cJlJDbKJ6gmU7PGxs7KyjfTjYMpdWVYsEpxvwSuT3u-J_zCDhA_196RyhooYXF5S3sd9E_e17yGgqdMs-VlTtVtlOOABAQGwnlfMr3XwdY-UWYDhrtg6ktzxx4Vkqua9Hia-FZDU=",
+   "trecho": "Levantamento da Escola de Comunicação da FGV, feito a pedido do g1, mostra também baixa presença de mobilidade e concentração de menções à capital fluminense. Segurança domina redes dos candidatos ao governo do RJ, diz FGV."
+  },
+  {
+   "title": "Vídeo: Segurança domina redes dos candidatos ao governo do RJ, diz FGV | Rio de Janeiro | G1 - globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEuWBgBn8mtGauhSHEmfq12mlB8O7LwqfbkMKexU1f89WWwbFvc-ZAfFZjnPLGzmhvY-6APROKL2ZZzkD1txMzLqnDehXvfmH87EdaAFfyg0IFr7fE0lCo2DQliLZSojY9Y-Ebmoh_0t6waqVZST6-dXzu5jBCHYp5zfTxyy02-P3Vrs9izETd7qgjqr2dMEiECgWxiIH_7YD9aRdoBMxMZfHvUrWwr2Vcc-G9iX-kqU_YjkQ=",
+   "trecho": "Levantamento da Escola de Comunicação da FGV, feito a pedido do g1, mostra também baixa presença de mobilidade e concentração de menções à capital. Economia e saúde tiveram mais interações do que a proporção de posts."
+  },
+  {
+   "title": "Mobilidade urbana e transporte no RJ: o que propõem os candidatos ao governo - semove.org.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2gyun1rXz9D-G9356_OwUyFHbpufDj5LgOgFxR8byP2WgntfqKrDX7MHu9bSchHP_qdb93zmalzF9fOuEP1D2-W6aT__JtjLBNUpYFWzXtEUFtLPIpcU_GJu6-OvrtNKY3lXTazKqTAxenRdG0yses4bCLg7R2ZH8o8tg9_6mmfGxkUdxZ0xxXygDKpqkcfNsgmPh4nHkzRjiCx72ed7mI9pOhAEoeVNSu0wgzl-1adakS9ccKqTqLKjZoqYWaVd7",
+   "trecho": "A mobilidade urbana e o sistema de transportes do Estado do Rio de Janeiro se tornaram temas centrais no debate eleitoral para a escolha do próximo governador. Os candidatos ao Palácio Guanabara neste próximo pleito apresentam propostas que variam entre a expansão de linhas de alta capacidade, estatização de serviços e a implementação de novos modelos de integração tarifária."
+  },
+  {
+   "title": "Segurança domina redes dos candidatos ao governo do RJ, diz FGV - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhe5hT7AI1J2vaX4Pa2ok0A6RddAmbczVspzIp4rmei-rELLvKg7tbBzx2fFpCW4G_tNbpS_afGQ5kIpb9AWa7iEWPYXSwxt73wT1agQBB1Zw24HQMRbJEr89PAa1ass3x7P_V9ZWvMqWV5afNkbNy_qKj2H24MExgjJOzkpZcKfco7JBxKk2IkRxW5ePg9_oFl3uf62kKwDaeQkLEzlweli2Jpnfb77Ke5YOmrdWkUDxSaaLdqTIK600dVBCF2cBvSiKZ1MJ_Q4Su4dtIlXzzWOt2PosIpunyKSLazSCfFG3V89crKXOHciYzL1g1rpPFXyp2dug=",
+   "trecho": "(September 26 2026) A segurança pública foi o assunto que mais apareceu e que mais gerou reação nas redes sociais dos candidatos ao governo do Rio no primeiro mês de campanha, entre 16 de agosto e 16 de setembro. Na outra ponta, meio ambiente e mobilidade praticamente não entraram no debate digital. Os dados são de um levantamento da Escola de Comunicação da FGV feito a pedido do g1. O estudo analisou 34 perfis oficiais de nove candidatos no Instagram, Facebook, X, TikTok e YouTube."
+  },
+  {
+   "title": "Eleições: veja como identificar fake news e evitar a desinformação - Notícias ao Minuto Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQRRXM26u5CnDQYMhtxUqE49Q4PEAj-JDmf2R_Tis4CnsHZKsoIHNYywAUsy2LhXlqLiQLVwW2ablzFTJhdp2WeL4aTfMdtcepat5KyiD48I85JWPmx2-FWFk6g4rZnJe0Nyi6GA1NPCxgzBnIAUT_fY9RFAnA057nsDqji_0hQqquXs4A2anwPtAHU7NYfPMtuOlQjmLTdIYfr4EpwBgl1rqG7DNil3WJHl0gE7w=",
+   "trecho": "(September 26 2026) Durante o período eleitoral cresce significativamente a circulação de informações nas redes sociais, aplicativos de mensagens e plataformas digitais com o intuito de convencer potenciais eleitores a votarem ou não em determinado candidato. Entre notícias verdadeiras, também surgem conteúdos manipulados, vídeos editados, imagens fora de contexto e boatos que podem confundir os eleitores."
+  },
+  {
+   "title": "TSE and fact-checking agencies combat election disinformation - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMn7AoKIo-4YaB-eIs5j2d80QYuODUf4DwEn62WSpnzwZyFlNknJ4hXHM3paOlymdOnhzHQXLUJtLkhOgNmKOWBjuV7_tqnLdPH2ENFr8KTtmhDTV0yszdPu6k5y5w_w60Ge-0",
+   "trecho": "(September 21 2026) ELEIÇÕES 2026| 🛡️✓ A menos de duas semanas para o primeiro turno, um dos principais desafios é o combate à desinformação. Uma iniciativa do Tribunal Superior Eleitoral (TSE), em parceria com agências de checagem, trabalha para desmentir boatos que circulam pelas redes sociais e garantir que o eleitor tenha acesso a informações verificadas antes de votar."
+  }
+ ],
+ "busca_ok": true
+}

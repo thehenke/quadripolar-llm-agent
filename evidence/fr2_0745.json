@@ -1,0 +1,11 @@
+{
+ "query": "Geraldo Alckmin atingido café 2012 Campinas candidato vice Lula chuva ovos Jundiaí | Geraldo Alckmin atingido café 2012 Campinas candidato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Poder - Alckmin é atingido por café em evento de campanha - 15/10/2012 - Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRG1S36J_DDyazdpMIgBnsv01tYdHXHmdmrOWEp4JbPHfL-4zwpcDZvGf2d1YLiWrQFzinMWkTiQ_tUuGYifmX2hWarnb24JbI_R9Ywhz7RIf_OH_mvXW6S4GH2Ad93e28ZzxIaBqj07GM0yyXta-NsoBqPzgjXa5O5Wky5HL624m9M06sc2tVRclWEt_Ke6jZ_2lMYsXgUSCH50Ff043J",
+   "trecho": "(October 15 2012) DE CAMPINAS - O governador de São Paulo, Geraldo Alckmin (PSDB), fez duras críticas ao PT durante um evento de campanha em Campinas (SP), na manhã deste domingo (14). Alckmin disse que o partido da presidente Dilma Rousseff \"não gosta de saúde\" e que a crise generalizada no setor \"tem nome: é o PT\". O ataque veio durante uma caminhada junto ao candidato à Prefeitura de Campinas apoiado pelo tucano, Jonas Donizette (PSB). O socialista disputará o segundo turno com o petista Marcio Pochmann. Alckmin também disse que os adversários estão \"desesperados\" e afirmou que Campinas não terá cobrança de pedágio em área urbana. Durante o evento, Alckmin e Donizette foram atingidos por café lançado por uma mulher que acompanhava a militância."
+  }
+ ],
+ "busca_ok": true
+}

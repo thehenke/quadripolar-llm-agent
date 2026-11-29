@@ -1,0 +1,21 @@
+{
+ "query": "MP Bolsonaro compra vacina sem licitação Anvisa pandemia imunizantes aquisição emergencial | MP Bolsonaro compra vacina sem licitação Anvisa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Em MP, Bolsonaro libera compra de vacina sem licitação e antes de aval da Anvisa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdFPa4Ddlvu1UQ23PgiiNNRQbt_wOrBlN_xeORjZzmic4Piwn38o97UHyrK1Q2EZzCtb49kgRRNgUYyf31eKlVu0xQmIdjig4SKOsEKtUHN4aDvmXX0F98tn5ONMCQKs15HxUKhIDlue6YM41D8SEtu-tUg7mIigHIgB_56F9PqEmhIpUBxVm6w6Q9aYeAg7nY9RUvNT5yXmYIU24iMyfSpxzlqSg2UJfxQpYf40Db4YoBQ-Kb",
+   "trecho": "O presidente Jair Bolsonaro (sem partido) editou uma MP (Medida Provisória) que estabelece um processo simplificado para a compra de vacina contra a Covid-19 e de insumos necessários para a imunização da população. A medida permite que o poder público celebre contratos sem licitação para aquisição de imunizantes e insumos, inclusive antes do registro sanitário conferido pela Anvisa (Agência Nacional de Vigilância Sanitária)."
+  },
+  {
+   "title": "MP libera compra de vacinas sem aprovação pela Anvisa e sem licitação - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE126oxMvvyO7K7txqj7ZcW5QNAqic5pSp4r0u_6F9t9_LAAQ2cdNMtmF4y04J9EWhtBN6PBV_vy9azITZEMNWbcYRT12i4u05FZ71gQIfchMa93St0l5YQ9qyqsn89sh7ctodZteP2S9mT1Ol2DVqlYF5Ns8p5uF1YHnVWcli1wATGy9kG2PrPS3mRY2VUUGU2ejie-W_kNaMc7pTKHP_lPmc7AIScz7guXMSJrqnIYX9XzIb3dNf8IQ==",
+   "trecho": "O presidente da República, Jair Bolsonaro, editou medida provisória que flexibiliza regras para facilitar a aquisição de vacinas e insumos. A MP 1.026/2021 vai possibilitar a compra em fase de desenvolvimento e antes do registro sanitário ou de autorização de uso emergencial pela Agência Nacional de Vigilância Sanitária (Anvisa). A ideia do governo é dinamizar o processo de aquisição de vacinas."
+  },
+  {
+   "title": "MP que flexibiliza regras para compra de vacina contra covid-19 agora é lei",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFumduBBi2IFkoEfK0LysRGLRsUDF5hjbC1HCTIW9xw0RdGvplwNNLQfCsu1wbBJ4tOzMhCdqE-dMvJtz8zWjEFoS69mPs-s_QjFYhQJ1ML4-0JwoCgY46M7NZDcUwT35hr2ahzSjvl4eizNH6umygMf4I6IYLw1SZOgo_1T2ovYytZBXbvV2nmH78eyUKdi6NDsaVKUCUkxrhGUP9Wm-Lm7nQEbNmONrhqdv3bBWZkODW5-dSD7yuNp4FtxLehAww_",
+   "trecho": "O presidente Jair Bolsonaro sancionou, nesta quarta-feira (10), uma lei que facilita a compra de vacinas contra a covid-19. O texto dispensa licitação e estabelece regras mais flexíveis para a autorização de uso e a aquisição de insumos e serviços necessários à imunização contra a doença. A Lei 14.124, de 2021, foi publicada em edição extra do Diário Oficial da União (DOU) do mesmo dia."
+  }
+ ],
+ "busca_ok": true
+}

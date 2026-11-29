@@ -1,0 +1,36 @@
+{
+ "query": "Câmara dos EUA rejeita projeto data centers custos energia reguladores infraestrutura | Câmara dos EUA rejeita projeto data centers é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Câmara dos EUA aprova lei para proteger consumidores de custos de energia de data centers - Investing.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH7oHVABSnkegQhFCg4h5wSyXMxgZycsrj-85ybzYAWidHZblLkJtIUJKDXGhxhHbz7yiTOGY--URKUb2WPA7bYAYEbg6LjCmp98LvelDN5ZpopwFakukuqcGzsY97xj4dUX2_i_InSeJMXKAMn0Vg4yMTZ_bq-0mGoAcytsrTATIj046R1JpTSC0goN5Z__Lm2TsS0wJWA8rXLiBviDiSP1IhbFRLro3o6Z6tFbKYn0OCGJzZPflpA-2G7EQCa7-CxRcOHYd6tA==",
+   "trecho": "A Câmara dos Representantes dos Estados Unidos aprovou na quarta-feira uma legislação destinada a proteger os consumidores residenciais de eletricidade de aumentos de custos associados à expansão dos data centers. A câmara votou 417 a 3 a favor da Lei de Proteção ao Consumidor de Energia (Ratepayer Protection Act). O projeto exige que os reguladores estaduais de serviços públicos avaliem se grandes consumidores de eletricidade, incluindo data centers, devem arcar com a infraestrutura adicional de energia necessária para suas operações."
+  },
+  {
+   "title": "Câmara dos EUA aprova projeto sobre custos de energia de data centers - globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ6p33Nfn_1wMALNg0lorw4AuPObPZyyuaiMCYzHfz3Y2pSRU6fR9KCUesyxkJiX2yOkbDgKrcAGmCDx0vjVBMXfuSahJxwTuj_REzPGRCiLyz4eOnk2HpdWTTsCxMv4h80ziRpO4OPxfqB0kVBAZDLpgKmGYLDh12Fh4kBNmcHVaD7D9x4ulpQHYpZD2faGuhlmrXPEm6VrrF98C-pGF3aIvjRTq73A3qwIZMt_pPr8S5dUPoX2aK1NbOw==",
+   "trecho": "Proposta prevê que reguladores avaliem se data centers devem arcar com custos da infraestrutura de energia para atendê-los. Eleitores americanos demonstram preocupação com aumento dos custos de eletricidade."
+  },
+  {
+   "title": "House approves bill to make AI data centers pay for energy needs - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbETzFomwo13YgV--_4Ag59ik45jRbRnOgBkBk_gfGupZOIpx8YvvajaxZ9NOSsshxNY0H8fq9jdD4HuzF1o7sJunY7_iuSjB8FTMTiPRXQfbaKUf0kT-Ufaxyv1adygbVRVhHHKA=",
+   "trecho": "The House approved a bill 417-3 this week which aims to have artificial intelligence data centers pay for their substantial energy needs. ABC News' Jay O'Brien breaks down the Ratepayer Protection Act — and who voted against it."
+  },
+  {
+   "title": "Câmara dos EUA aprova projeto para que data centers de IA arquem com custos de energia - RAC.com.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMk7ova3mobBHKbflD1VLRxQ3hYQLWGjnCokf1ZpTMUZwkGMRRXD6QgT1lpANuSUpIR1fW4SJJR6Rtvy_gyXuXBpMF3reWlfzoZ4ue6FXgTBxTzy00Fcns7tzfuZne4xeJ-QNAdILyg0Ql80QEK5QjVhX4A6r4L1o2NAZRaHGWWQaA0DAS-OLEcY08QpF54JY_Lk58Kb7n-NguyUqRCe5_3haT4_G5UeTIOdmSZdHRNOKEZb8rP3w3O3eH4WlP92R4RQ==",
+   "trecho": "A Câmara dos Representantes dos Estados Unidos aprovou na quarta-feira, 16, por ampla maioria, um projeto que busca fazer com que data centers de inteligência artificial (IA) arquem com os custos elevados de energia associados à sua operação, em uma tentativa de responder a uma preocupação crescente do eleitorado antes das eleições de meio de mandato. A proposta passou por 417 votos a 3, no que era esperado ser o último dia de trabalhos em Washington antes do pleito."
+  },
+  {
+   "title": "Protestos contra data centers crescem nos EUA e viram tema eleitoral - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzWBPuSUQnYmRmx8EzIL60BXiFop-ltqJ5n47PA_zS6-KotEz6qDgv2ob0KUH64A04TPfwkuTeyxznEX2gExoRWSWc_0O9ZnHIClCgnE_893FPsnZ1Zt7HrRwl7U2mraYiUuwRzE-2Lx36QUdUFXQa7Slj6RwG_08jnfN6rVUOuO3aBV1nDu6hAReH_-T-NX920R_PVd51PNWF9Da1mLSY_9foFGkJKtL07Jem",
+   "trecho": "A luta em Defiance faz parte de uma reação política mais ampla em Ohio — e em todo o país — onde a crescente preocupação pública com a IA e a infraestrutura de computação em nuvem transformou a construção de centros de dados, antes uma história de sucesso econômico, em uma questão controversa nas eleições de meio de mandato. Cerca de 71% dos habitantes de Ohio agora apoiariam uma proibição temporária da construção de novos data centers, de acordo com uma pesquisa de 31 de agosto da Bowling Green State University."
+  },
+  {
+   "title": "Data centers: alguns estados dos EUA já pensam em proibir a construção de novos - Convergência Digital",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQj1nfFvDM9aeIbqQCMWEoqpen5JdLday5KRtttckUC5v3yBdLG7D3RHCN_JYuaCtVV1YLTz9WOck27OgH8kAnycOlg3SQ0m2ROCpi-ohofqXZ9V_Op2ZaTV3SZ58o2bFRmDU785LxygGEZAtYa8V-mFAltWeSiqULdkb50xH1C2gZ4zJfqpCnwxJ_Yu5H3Q9oT2pceY33uc5Rf0rdgY769FM=",
+   "trecho": "Os data centers – que têm recebido investimentos bilionários das gigantes de tecnologia – não são bem-vindos em alguns estados dos Estados Unidos. Já há quem esteja criando lei para suspender temporariamente a criação desses espaços com a justificativa de desrespeito ao meio-ambiente; ao custo de energia e ao consumo exagerado de água. O caso mais avançado é o do Maine, que pode ser o primeiro estado americano a proibir a construção de novos data centers."
+  }
+ ],
+ "busca_ok": true
+}

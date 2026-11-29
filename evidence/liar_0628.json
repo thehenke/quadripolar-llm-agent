@@ -1,0 +1,21 @@
+{
+ "query": "federal inmates noncitizens percentage immigration detention U S justice statistics",
+ "sources": [
+  {
+   "title": "Federal Prisoner Statistics Collected Under the First Step Act, 2025",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCbLaEvUsnQ9YPwYdhAGnvvO5YMGQ2bCS3DqafMH7f2H4EctwSel9iTAj9CTVLCsIP0xLQGRO-qirMxRhouX3lfAss4nUFkoXt30Svl7Rs2J6hTP-sbf4lfLmb7cNOeX3k-nFfq6lA3rdCf_FvM33UhV6b1Cpa_OAzkKrVIhFrbpxnIYJ3dhgVzLQB5WcjfrjmWbXGS06b8gWjyt941C6Q1GX7",
+   "trecho": "The number of non-U.S. citizens in federal prison at yearend 2024 was 21,948, down from 2023 (22,817) and 2022 (24,078)."
+  },
+  {
+   "title": "Noncitizens in the U.S.: Public Information on Federal Incarcerations - GAO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEem_8ryTsUWnAU3BDIQltYhXF845kuYS1xtkvYjFAlDCnn-gaU6d6GzUCNaUbrfeZgJLHh9Cc8pbsqV6F84lf1ivMtyTUWB8F1BnPWZs96S3EpNNPEYk0Dqdpdvyuz8L2TYxXGNg==",
+   "trecho": "According to Bureau of Justice Statistics (BJS) reports about incarcerations in the U.S., the number of noncitizens incarcerated by BOP decreased approximately 33 percent from year-end 2017 (36,000 noncitizens) compared to the number incarcerated at year-end 2022 (24,000 noncitizens) (see figure below)."
+  },
+  {
+   "title": "Departments of Justice and Homeland Security Release Data on Incarcerated Aliens",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2UYDubWWz0tiXOL3z1kk7SR13hKB5qG5vP9IRjjP_vpd2Uul7CH1Lu9IJV_qrG4G1dzDDmPut7sAr5GffsVmYnDEZp_Lso6OMO9IpXhmlIP6DyOY1_HU8ZsgqIvycEfZ5yfHKAgFbn4aor5gzvBuZvyJ1tAq2ksRjMuqpACnnC1JrqXLw92Tujb3O1J6wEwpKcXVzCWtt2aRlM0MJEr4lJdQ8umpWMYgpjPLqHg==",
+   "trecho": "At the end of FY 2019, a total of 51,074 known or suspected aliens were in Department of Justice custody, with 27,494 known or suspected aliens in BOP facilities and 23,580 known or suspected aliens in USMS facilities."
+  }
+ ],
+ "busca_ok": true
+}

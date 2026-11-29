@@ -1,0 +1,36 @@
+{
+ "query": "Público alvo vacina ACWY meningite jovens 11 12 anos desmentido WhatsApp Ministério | Público alvo vacina ACWY meningite jovens 11 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vacina contra a meningite ACWY é para adolescentes de 11 e 12 anos - CGN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGyqBF_mqqh3uX_ZWKGMm0mHg7XJa_h3cdjYC4r_OtY5pPEED4YiUJddvw3ae5mOnrzUPHqF7rYcceVYBnhpL7k9jI2YDHmimHg4vPZVKTnyEK1nvRQgeu0kurk6OU3RF7mLz_2f7HUS2rMmsR9SO7ooCup9uw__1FKU-vsQZ-G1lhC4RgYKhL-FO7US8ZsI6DXNljrR7NCFm2oGUSkNM=",
+   "trecho": "Circula pelas redes sociais uma FAKE NEWS sobre a vacina meningocócica ACWY fornecida no sistema público."
+  },
+  {
+   "title": "Prefeitura - É INCORRETA a mensagem que circula nas redes sociais afirmando que a vacina contra Meningite ACWY é indicada para adolescentes de 11 a 14 anos. A INFORMAÇÃO CORRETA é que ela é indicada para adolescentes de 11 e 12 anos. Cuidado com as mensagens falsas. Em caso de dúvida pesquise sempre as informações de órgãos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsycqAM6G-xnrv3xwVxd5aqXywkRcjWNEsPJDv2FuDnDuNQcyVy6RCQWK13X46lQM8dDjKFqT8H-SD9UUs5Kbfvxh3gQd9I8VJtAOgO6AL7x9XdpllSaknb0Z1Dl8fGmZIvQtqBjK9m0Sw4qhQwrHH8rkA25f_jX6VaCS2asmwz3i_lBcSgOvn11yIpetEOuf8N-pDHt7sXfdRa1o_-Xya0mF4gP87_SvEf_dFTnejfsLjLQcCJubTYj0g8YCCVEGeoJ1Cmc1M0qQ-NDBsZLDwBbYTqKPSBARv5hX68NEKADTTHGg=",
+   "trecho": "É INCORRETA a mensagem que circula nas redes sociais afirmando que a vacina contra Meningite ACWY é indicada para adolescentes de 11 a 14 anos. A INFORMAÇÃO CORRETA é que ela é indicada para adolescentes de 11 e 12 anos."
+  },
+  {
+   "title": "Post feed - Pfizer PRO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXyvhlUlbC3RpboTkrOiKhD1aO0iBbnbmijdI5c1rbLRKIJnr2o13qjEzxF6UpYHTK2yCnGqNU7PLo1qrD8Fv1W1DlD5PO0AiL_yy4YoPvRcqQzZp36HAdV5OPf1jvG6OJIrktHU4IROjIXZA24KzvkVbxfMxqyW6SynOCyhwT1015g==",
+   "trecho": "A vacina MenACWY é gratuita no SUS, para adolescentes de 11 e 12 anos."
+  },
+  {
+   "title": "Vacina Meningocócica ACWY: o que é e quando tomar - Alta Diagnósticos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfIeiIzv2TI7DIsHq_-1TAhuf-BaQtDSYZdmyMQ_vr0wcANoyqLxqt4fGo4kGvvhu6HSAzaaQG8qxaLxuLbtoXUTYCneDm9hh7hYxWGXl_AflklJTWIND9h6uDk5ccozb1c54HprPRE3ZGN3p1b-4hijStqjdBRXWPjA==",
+   "trecho": "Na rede pública, a vacina meningocócica ACWY é indicada para os adolescentes de 11 a 14 anos e para pacientes do grupo de risco que tomam imunobiológico que leva a deficiência de complemento."
+  },
+  {
+   "title": "Vacina ACWY, contra meningite, está sendo aplicada em jovens de 11 a 14 anos em todo Brasil #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZugkJklQ3lo8lUURdfUQiFZxnQQHMfu0cQsIkb31lRmQSHaR5RdHrL2VqL2WyoVpxfITOK2xprTgZmiw0UeVgivO_Dc15ZUvfNixCOI3ryBy7BKnWwomnrLQN-Qu5VaFstDux2GWEEx9KRhbQXVy6PEkAqCXwm8jkNtwmLV51TrhzQGBtlWlTUkxVP4BA6JMG3iasveKR8l-l",
+   "trecho": "Boato – Governo federal está aplicando vacina ACWY, contra meningite, em adolescentes entre 11 e 14 anos de todo o Brasil. Entretanto, a história não passa de balela."
+  },
+  {
+   "title": "Vacina ACWY: para que serve e quem deve tomar? - Nav Dasa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6ulnx0FjTpN7NUChfSGYVzA1HDZgRSUS3YdAOH1jEDHHJ9C59P9I4LY6ZURjsjwNunT9kzcRgAj-KPdppW0ffqT39rsWk-Yh__VJSs0KjiZqEuKcljX7WTau2Y30wzOTCKw==",
+   "trecho": "No SUS, a ACWY é ofertada aos adolescentes entre 11 e 14 anos como dose única."
+  }
+ ],
+ "busca_ok": true
+}

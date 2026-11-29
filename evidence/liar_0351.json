@@ -1,0 +1,21 @@
+{
+ "query": "U S Cuba agreement no commitment political parties democracy transition | U S Cuba agreement no commitment political fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Marco Rubio says talks with Cuba produced no commitment to democratic reforms",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdjiLo2edwTbCKO2vJTCTaK5Qi0yn2JUfqj8a-IExFoqPs9_HqVSYWSvb8Iyle9iv_h-6L_Dbwu6w3EgLR5Dscf6BUNVqC_D7UMYq1JPQAVUyFrsBnwYyJZBO_88gEBhqA8JrM1TC1enS0A5I_xzS8v-z-WObbHljzR6dM_Iya6zKp0FDErgKRnJZYeeMbyc-7fms1jR7Hyc6kPxoCZZla8rAFWHuGOr0=",
+   "trecho": "(December 18 2014) In the U.S. agreement with the Cuban government, \"no commitment was made to allowing the establishment of political parties or to even begin the semblance of a transition to a democracy.\""
+  },
+  {
+   "title": "Support for a Democratic Transition in Cuba - state.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBVSq4jQB-qt2gJFqtGaqGaFogIwqyVnSt1JmYxQuaHEKs48PsaAllO8Swj-WYBFtqVO8SnlzOCI1LIbVY5qwKsO_EH-P97kf7HEYvTqzKI4iYRhNCcPN576KY2Me-IJLVAGjKQSWY4L72U3a42A==",
+   "trecho": "Once Cuba has a transition government -- that is, a government committed to the establishment of a fully democratic, pluralistic society -- the United States will be prepared to begin normalizing relations and provide assistance to support Cuba's transition."
+  },
+  {
+   "title": "Path toward change | October 25th Miami, FL - Cuba Pasos de Cambio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeVQgI22a7IX_l8_FvyALgnBx9PAq5hIwdMg12S6jjry1ie3S-AukCtpNwYve7LnLJNbzOiRvtBdvnvQs2DNErasRMbSIFWkGBcD-713Hbnb9fCkRts1WLT1NPeKsY6qo=",
+   "trecho": "Any form of engagement with the Cuban regime must be conditioned on measurable steps toward a democratic transition and the recognition of basic human rights. This includes, but is not limited to: the unconditional and definitive release of all political prisoners, cessation of repression, and guarantees for enabling the Cuban people's sovereign self-determination to choose a new political system that allows free, fair, multi-party elections."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Flávio Rocha PRB candidatura centro eleições Geraldo Alckmin Tucanos eleitores Lula alianças | Flávio Rocha PRB candidatura centro eleições Geraldo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Flávio Rocha, da Riachuelo, se filia ao PRB para disputar Presidência - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsBwANQv9ExMT3-fuNGEX_a0xLNYl2YM18NuhYNzy6ctyBT4-YKNxXMA-uHogTLCVZaZtWAl-7HadcpLOTWGVG7m5FzmwrS_uyezAUfU5gkqgZ5jfPTY9ePoq_0xddWgF29XsXsJGotjKKlq6odu4yyvNvd0_cwTiFlbOgilo_inw6ZUJYYm3fS54oNBFA3PSDKFA-MxnuYbYJ3Nkw",
+   "trecho": "Com a anunciada candidatura de Rocha, aumentam o número de pretensos postulantes ao Planalto que orbitam no campo do centro para a direita: além dele e Temer, o presidente da Câmara dos Deputados, Rodrigo Maia (DEM), o governador de São Paulo, Geraldo Alckmin (PSDB), e o deputado Jair Bolsonaro (PSL). [March 27 2018]"
+  },
+  {
+   "title": "Alckmin que seria um ótimo vice meu, diz Flávio Rocha - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_iThYKIAmicUF3-huITZ5-3hAlcpYQZlDUjH5ogoHt1GIN2yDh2Ji0MgD-oh3Al1HqLJ5gqwDshXErWCGQVV9khGz7DNOTjI2ft2jb68zzNQu0kRKtIzClRMyB9_JiF9H7B4QH25Qm_czvQrIaVwIKMXqQcG-G1PWT5jibWuq0RNlFZMBiOOgca61g83uBFAkwg==",
+   "trecho": "O empresário Flávio Rocha, pré-candidato à Presidência pelo PRB, rechaçou nessa quinta-feira, 31, a possibilidade de ser vice na chapa de Geraldo Alckmin (PSDB), mas afirmou que o ex-governador seria um ótimo vice na sua chapa. [May 31 2018]"
+  },
+  {
+   "title": "Pré-candidato do PRB, Flávio Rocha defende união do centro no 1º turno - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBtfaGqqs2z1uJfcC_74fNf38z2CT0-TX0oxEKf9Y_JGOE3lF5IfkaivftxHE4W8R85Z-9sVNpQr9egz3HJOjXteZr055YSxIXrwfhQ_4gqnlWI1z2TkLM1ZndDEMckfS27FAdMLkeHaXcf7dXviUM36qu0yMbSPTrSklf1tLfphOpiDLAy2jFnNRwuHhgFKSNhVRWvFfVM8r69mncr-FuKFgi",
+   "trecho": "O pré-candidato à Presidência pelo PRB, Flávio Rocha, disse nesta segunda-feira, 4, acreditar ser possível unificar o centro político ainda no primeiro turno das eleições deste ano. [June 04 2018]"
+  }
+ ],
+ "busca_ok": true
+}

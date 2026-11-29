@@ -1,0 +1,21 @@
+{
+ "query": "algodão baiano praga destrói 80 safra produção mercado Bahia sexto lugar produtores | algodão baiano praga destrói 80 safra produção é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Algodão no Brasil: Como o cultivo se mudou para o Cerrado e a Bahia - BASF – Agriculture",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN_B_SY9vb-EwF5Pq9IDS8PCHxLgXnEDM3t-k67ynHTZK9EFG4dbvnB6poxA1LgYGmGI_44n5cDAs9qwjwVM0sliZ09NbUVwCn8GBZBZgJXVwty-4I5G5gfP_wwz08wV5AvRyNKLsOnjJHqeuYbkZseW-nu-75ZlgyLPcIrjfb_sJn19LsV1pAAR7eqaxsxDtLd",
+   "trecho": "Nos anos 1980, a cotonicultura nacional quase foi dizimada pelos ataques do bicudo-do-algodoeiro (Anthonomus grandis). A praga infestou e arrasou culturas inteiras na Região Nordeste, deixando os produtores sem fôlego financeiro e com dificuldade para conseguir novas operações de crédito. ... A área ocupada pela cultura passou de 4,13 milhões de hectares em 1980/81 para 657,5 mil hectares em 1996/97, uma redução de 80% em pouco mais de 15 anos. Diante daquele cenário, muitos produtores, em especial de São Paulo e Paraná, rumaram para o Centro-Oeste, sobretudo em direção a Mato Grosso, hoje o maior produtor de algodão. ... Foi nessa toada que o algodão ganhou força no oeste da Bahia, levando o estado à segunda ..."
+  },
+  {
+   "title": "Enquanto Brasil encolhe, Bahia tem safra recorde e quer tecer o próprio algodão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmVY0bIU_weDr7P-DWlpJzdPeLf-yXGFJkKzGA4raRbeMeTMsTSyw93oVcuCSHvP3pn9c0ixJR_Tk889POz4XkTd9XqNq7c7-jNRZ-Gjjg6lIpuFYanjhRkovdr512q5-5zg1wq1o7baBvmYEYN66xekY2HKhICvKAUa5y2pF6D4kk44AJ6XhAvspEJQY4cu_Rz4pa7y_vG8ZBw9Ysrgoz7h2zzEHrxeaVALWwjh4OAfigMLW2pB2-Ob4Y00BZ3rxG_-Fk",
+   "trecho": "O desempenho consolida a Bahia como o segundo maior produtor de algodão do País, atrás apenas do Mato Grosso. ... Bahia colherá 852,7 mil toneladas de algodão na safra 2025/2026, volume 16% superior ao anterior. Estado amplia participação para 22% da produção brasileira, consolidando posição como segundo maior produtor nacional. ... Pluma baiana se destaca internacionalmente pela qualidade superior de coloração e brilho no mercado."
+  },
+  {
+   "title": "BAHIA CAMINHA PARA A MAIOR SAFRA DE ALGODÃO DA HISTÓRIA A colheita do algodão já avança em ritmo acelerado nas lavouras de sequeiro do Oeste da Bahia, e os primeiros resulta | Portal Bahia Agrícola",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjsRVXCfljD9BL-olxoUtIxhLxUVM7d6eYJYoiYVNYNsM_qZ8W74Pv4wBdFoNuOxPEUz7RdnACtUlK4dZB5gJfnDnBSrUboldoGwO_8XJN2UpXd7DVTtbgV-Nvx_EcnJlqUsZKqLLvJNxCXG1OhV08e1coRdZe60ELckfn6r6WhyH-aIbX4kz0MoOTGj76CaozVRKzy4RMNHt3lOuMWk_qaYojUJ5uWAKS73lWWVMsjqtzU6WXDA03glBpC_ZpFetGQk-bdH4TuJBCKqXX0QvKrUx3CC8W71BL69KVy0MIXw==",
+   "trecho": "A maior uniformidade das áreas e o bom desempenho produtivo reforçam a expectativa de uma safra histórica no estado. ... Segundo estimativa da Associação Baiana dos Produtores de Algodão (Abapa), a produtividade média pode chegar a 360 arrobas por hectare, desempenho que deve manter a Bahia como o estado mais produtivo do país no cultivo da fibra. A projeção é de uma produção de 925 mil toneladas de pluma, volume cerca de 10% superior ao registrado na safra passada. Após o beneficiamento nas algodoeiras, parte da fibra baiana segue para importantes mercados internacionais, como China, Bangladesh, Vietnã e Egito."
+  }
+ ],
+ "busca_ok": true
+}

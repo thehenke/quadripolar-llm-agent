@@ -1,0 +1,21 @@
+{
+ "query": "gado fazenda Lulinha Sul Pará boato desinformação propriedade rural | gado fazenda Lulinha Sul Pará boato desinformação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Estão tirando gado da fazenda do Lulinha no Sul do Pará #boato - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEElv2xXHgDJbHK8s5VhEq4F8qriE_2IkJ-3CiuqaVskSFGvzqhqYre2AgEaD6sxzWPhnAL_VwQD4w4IQvOA2eLJ_rnw1_6BrmGdv7pMFvm0qsHSexq_DQdmgb0IqWVYCMn2iEmkWgJEiP1UGjz3qVGjz3qVGuaoIx4P3Gvurn9D-8mpjcWOebySaaFuNpyElt-lR9yGelw==",
+   "trecho": "Boato – Lulinha retira gado de fazenda no Sul do Pará, antes da Polícia Federal fazer cumprir mandado de busca e apreensão. Confira a versão 2021 do desmentido aqui. A história da vez conta que para fugir da Polícia Federal, Lulinha está transferindo o gado das fazendas no Sul do Pará para as fazendas da JBS. Apesar de a mensagem ter ganhado adeptos nas redes sociais, ela é falsa. As fazendas, mencionada na história, na verdade pertence ao banqueiro Daniel Dantas."
+  },
+  {
+   "title": "Boato falso diz que 'Lulinha' comprou a 'maior fazenda do mundo' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo7M-4C2MWW1nE41ZIpt98AdZnKKAsxbzncz8cmQtQ9SlojlnSWLsR378nK_5dXHipx7DVDrYVte6OHCMwQtCFHWUV20ZlEpu9fYjHxpHvoQtKXLkvEH4sc9F2S5uhlJDx0LYGk4zOjtRY-5AyqWTeXHntyGyZRIxY8BdvOP7IRUdSaFJh44BjWXvoZ533joq5M2UOnJRL-b_7g-10-IcDbau3",
+   "trecho": "Um boato falso e antigo envolvendo um dos filhos do ex-presidente Lula, Fábio Luís Lula da Silva, o \"Lulinha\", ainda circula pelas redes sociais mesmo após ser desmentido seguidas vezes desde 2008. A mensagem afirma que o filho do petista comprou \"a maior fazenda do mundo\", além de ser dono de várias outras no interior de São Paulo e no Pará. De acordo com a peça de desinformação, \"Lulinha\" teria adquirido fazendas de diferentes tamanhos da Agro Santa Bárbara, de Daniel Dantas."
+  },
+  {
+   "title": "Vídeos atribuídos a “fazenda do filho do Lula” circulam desde 2017 e 2019 na internet",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS00SggeuV4sZVlfcyRqs8Om8aFQq0b21-P-lyUYjEj3OwNojZSTsj-GkNE80bzxpeJpYFH8po9KFFBenj9Bx0Lltyf-Z2cy0lMT-tVLCaqbx3aoMrDkSQDU7NWC01o1IYsH4MBA==",
+   "trecho": "Uma combinação de dois vídeos que supostamente mostra 40 mil bois em uma fazenda que pertenceria ao filho do ex-presidente Lula, conhecido como “Lulinha”, foi visualizada mais de 1,3 milhão de vezes em redes sociais desde, ao menos, janeiro de 2020. Mas, antes de circular com essa atribuição no Brasil, a gravação de um grande grupo de animais havia sido publicada por um usuário turco que falava sobre criação de ovelhas em 2019. Já a sequência de uma fila de caminhões circula nas redes desde 2017."
+  }
+ ],
+ "busca_ok": true
+}

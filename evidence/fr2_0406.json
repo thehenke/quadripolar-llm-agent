@@ -1,0 +1,36 @@
+{
+ "query": "vacinação massa mortalidade covid médico Sorocaba SP passaporte sanitário Pfizer riscos | vacinação massa mortalidade covid médico Sorocaba SP é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pfizer-BioNTech COVID-19 Vaccine for 5 - 11 Years of Age - FDA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuY7S0WFZP5wwPxuBCJJKO6qqbH9idPN2jdglqBOX1WMXrdJEn1KSAn8666DhdH_LQaKaC2J_4ixPUc_pyqfn9nUnBe7R3ASWbcG9OaK14mKefccxKm_0_GXNhm9eZX5P5VUhm",
+   "trecho": "Milhões de indivíduos de 12 anos ou mais receberam a vacina Pfizer-BioNTech COVID-19 nos EUA desde 11 de dezembro de 2020. Esta Ficha Informativa sobre a Vacina contém informações para ajudá-lo a compreender os riscos e benefícios da Vacina Pfizer-BioNTech COVID-19, que seu filho pode receber porque atualmente há uma pandemia de COVID-19."
+  },
+  {
+   "title": "Posicionamento sobre Segurança Cardiovascular das Vacinas contra COVID-19 - 2022 - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYriLs89wpBFESasDXGszQ0Hw5GolxpyUVpEnsnFrT0JcZQUUh1jtQoL9E90D2jOFObN6Ss4o2vFKYsXbqsXwG1o3Q1ZWT6JwWIs6PPki5w_k8V6UlPv-8G1kcFBiDXhOaoc6yKv4qQSluNRo=",
+   "trecho": "Entre os 3 482 295 indivíduos vacinados com BNT162b2 (Pfizer), 48 desenvolveram miocardite ou miopericardite nos primeiros 28 dias após a vacina. A incidência absoluta foi de 1,4 por 100,000 vacinados. O risco de miocardite não foi significativamente diferente entre vacinados e não vacinados na análise primária de 28 dias."
+  },
+  {
+   "title": "Anvisa alerta sobre risco de miocardite e pericardite pós-vacinação - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZtG_NWi5u_Np2ffY6EEgoKPrrYCxrqVbRPPytTxZlnt4XCFtlG06W-HG8jC-TMFA1Dt9TNMNbyGRmyqxFe0FqC2qBKLLg0iNOJ6O4Fj9xNfDmiH8NDVGbA2Yos9-PEIeBRptwdhj6xFo3k2WwlDSCceOYy0CnYyXqhxaPosoqKFd-7LXmg-2joW0ttSE6CJ-1H3HXL-9crrUPqoRyd8IvLJmjuaFWCpx7__vuOsZ4OCO2PwRjJTXp7LL37EE=",
+   "trecho": "A Agência esclarece que o risco de ocorrência desses eventos adversos é baixo, mas recomenda aos profissionais de saúde que fiquem atentos e perguntem às pessoas que apresentarem sintomas se elas foram vacinadas, especialmente com a vacina da Pfizer. Portanto, a Anvisa orienta aos vacinados com o imunizante da Pfizer que procurem atendimento médico imediato se tiverem sintomas como dor no peito, falta de ar e palpitações."
+  },
+  {
+   "title": "É enganoso que vacinação ampliou a taxa de mortalidade por covid | Hospital Sírio-Libanês",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElYQbLFQ9pa_htQNbGsRhZWS0B6yv655VY7bKP96v-TdcjAkL5YgHPAkv9UeiJVhbvIgll3TCHZUPMqjoZ28aoood_P1sClSFfl1LGfOeboDm6yCRdqTBxNEncfEGhslIG2gsVKfAwATaPyTvWpgYxq11Z2hD7RtxyiNrWXqnNRGP1QYEKL1_V5Q3gbH4VRNtw-SvmZxY-HQ7K2CriYOA3QckGSPCX",
+   "trecho": "É enganoso conteúdo de vídeo publicado em redes bolsonaristas no Telegram, segundo o qual um médico afirma que as vacinas desenvolvidas pela Pfizer contra o coronavírus são nocivas para a população por falta de eficácia ou segurança. O Comprova também entrou em contato com a Câmara Municipal de Sorocaba (SP), cuja página do Facebook ainda mantém disponível o vídeo de Loiola, mas até a publicação desta reportagem não recebeu retorno. O infectologista e médico no Hospital Sírio-Libanês ..."
+  },
+  {
+   "title": "Supostos efeitos colaterais e desinformação levam sorocabanos a optar por não se vacinar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNs_wPD_8ZytktGJ9KQPp-mPuqqs73LcqkJSfTiDX-d0eGa9g_4bFtSf4AXYlF2wOhAIGB_bl9wR9wkfUksWt6HGwXEaDELQa7UmglouL5yEH6qKfky_KNVQYa5hKzlgrxqOjt-UlkGtskuCRyqwdn5LVhxI8HJUcHqHO7iahaichONHP60uzirhrjdBNXs1p9VmGP8HeAahJh4tvSMCxvQwqWYNfKAWLuPe9Ufyi_An0Vyx7XN0GI2-itlJKAukQ-mE_twrDTsysbqIX50PlYb3EHlWMwGP-i9Pxm",
+   "trecho": "A reportagem conversou com duas mulheres contrárias à vacinação contra a Covid-19. Para esclarecer dúvidas sobre a imunização, o Cruzeiro do Sul ouviu a infectologista Marina Campelo Jabur, coordenadora do Serviço de Controle de Infecção Hospitalar da Unimed Sorocaba. A especialista reforça, primeiramente, a eficácia e a segurança das vacinas contra a Covid-19."
+  },
+  {
+   "title": "Médico promove alegações falsas sobre morte de crianças e eficácia da vacina contra a covid-19 no Brasil - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG58_M71BSFQmkV3bM9HB7ipqJl0yG3ZiIF47SuqcVt2_-x0CAhQ6TTmJynDiPI_0vL_6XIej_vYQ3f0sMuZQg0QVQEqKp959xQ_InTUfuIyDhASNUYqSMG1AYCjWuaMZ0OGLyLB-Gk",
+   "trecho": "Médico promove alegações falsas sobre morte de crianças e eficácia da vacina contra a covid-19 no Brasil | Checamos. Mas, ao contrário do que afirma o médico no vídeo em que critica a decisão do tribunal, crianças saudáveis morreram em decorrência da covid-19 no Brasil e estudos comprovam a eficácia das vacinas de RNA mensageiro (mRNA) contra a doença."
+  }
+ ],
+ "busca_ok": true
+}

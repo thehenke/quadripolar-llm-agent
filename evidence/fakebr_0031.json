@@ -1,0 +1,36 @@
+{
+ "query": "Odebrecht Alexandrino Alencar Instituto Lula imóvel retribuição Lula Marcelo Odebrecht R 12 | Odebrecht Alexandrino Alencar Instituto Lula imóvel retribuição é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ex-executivo da Odebrecht diz que imóvel para Instituto Lula era 'retribuição' ao ex-presidente | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeupYKkMqusFAu-OzNfNZq5BDJFzA2Y5cfffsTxMIftT_NK-LYrMhD0I9Qbju__aeaiUGvSh0c4CIqdZbpZ5TCsrgc3uU-gy6IqcJaVRgerIgMG1NrLIfed7kF8UjIPZLTAzOcisyxTPZmFnSFKh7DIYCcmGe25RKfGUc50PA2pYlq2qyzd0JVXuRsuPwCfUjczeN6RFa3mVOf_2w647fjdP2Xcqw-6SQky8HulHFP0DQUXEJXEC6L4sY3vyvk9qWjEZt8MMw=",
+   "trecho": "O ex-executivo da Odebrecht Alexandrino Alencar disse, em depoimento ao juiz federal Sérgio Moro, nesta segunda-feira (5), que Marcelo Odebrecht lhe disponibilizou R$ 12 milhões para a compra de um imóvel para sediar o Instituto Lula, como retribuição ao ex-presidente."
+  },
+  {
+   "title": "Odebrecht pagou imóvel para Instituto Lula, dizem delatores - 21/12/2016 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2iku2LLOPMCvRUioUN7vtxg1bFPAvvGsG471yidhNnDCttWa0O26c40y9PmCGhIX6_vWrAhQ0CRUjs5jc6buQLKAuuSZpPUZDeTt2nGmIQ4iYcX8HnY30QwbMYB8u50XpHLAhl6-H4rhmSB67tyVS4d0x3OeZMF752_sV8k3GD6iT3DlbhR86-ZrtWE51XHvn2qruRw_XVN8MA1hgF8z4V2qjo8VkluTqZ1ICQ5ef",
+   "trecho": "Três delatores da Odebrecht prestaram depoimentos na semana passada que confirmam que a empresa comprou, em 2010, um imóvel em São Paulo que seria destinado à construção de uma nova sede do Instituto Lula. As declarações foram feitas por Marcelo Odebrecht, ex-presidente do grupo; Alexandrino Alencar, ex-diretor de relações institucionais; e Paulo Melo, ex-diretor-superintendente da Odebrecht Realizações Imobiliárias."
+  },
+  {
+   "title": "Delatores da Odebrecht afirmam que empresa comprou imóvel para o Instituto Lula, diz Jornal - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5vEFQiFktK-kAD42_mCSlWCXrmmafsxdGOjWFHrBEngSttfhf_HZW9us9GT4Ye35V90AaXTJ8zrBqUsGQ1wHX38PBBq-aFn3cPul25BBER_4-dl420yeJI1YVBpIMbAz2-HnjDuptqQ2eBVgDnC3jQwSQQ220aM2psuqhobfEDf-U2EUCnbIMHOKstAxyMpWgVAK7em8HLKbCEWUSykKTh0tTFSxZLQq-BS6Cu-QsD5vsYVSSVb_23K7gbeSqdWq1VzQuf_nQ",
+   "trecho": "Pelo menos três dos depoimentos em acordos de delação premiada da empreiteira Odebrecht confirmaram que a empresa comprou, em 2010, imóvel em São Paulo que seria destinado à construção de uma nova sede do Instituto Lula. De acordo com o jornal Folha de S. Paulo, Marcelo Odebrecht, ex-presidente do grupo; Alexandrino Alencar, ex-diretor de relações institucionais; e Paulo Melo, ex-diretor-superintendente da Odebrecht Realizações Imobiliárias, teriam relatado os fatos."
+  },
+  {
+   "title": "Ex-executivo da Odebrecht diz que imóvel para Instituto Lula era 'retribuição' ao ex-presidente | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvXq6WtyCBcs_5lzQ13QpQBwf795PAJXbvnR7o80GZJHaj7AkCP7tgS9VSv5WzQ_S-FRntDUeQjtPkDn4pdUaNKjlGwSLfkBUgzlUnunkq83E1esKBISxNIlXBwWpKr1rmaiEXOZNXkzAmik-Wkx4IRQ9F12gpchjY6-Vq8xi7fWNgZ9VhwTJ8i69uUJ2TrmZNMo5WQoik2GsywBeDerkqzmYVulXyVLR9KDx4BQP1AtPWCNccLc3Mvop1_e_qaZZ7PfUIOpA=",
+   "trecho": "O ex-executivo da Odebrecht Alexandrino Alencar disse, em depoimento ao juiz federal Sérgio Moro, nesta segunda-feira (5), que Marcelo Odebrecht lhe disponibilizou R$ 12 milhões para a compra de um imóvel para sediar o Instituto Lula, como retribuição ao ex-presidente."
+  },
+  {
+   "title": "Odebrecht pagou imóvel para Instituto Lula, dizem delatores - 21/12/2016 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZPgJLruRJ3Gig8TidPmOOmoWsCFAc3sAg8644XDm8Wxn_xui44z4YEq0aPQQ1AGlTpkR1yozE0tEm-YJ7pnXX1romoVjxMf5-fJUUV7G8-Wnj4gTrUVMs9OmYaNHBu8jJ7WmO50Pbzg5z6DVGYcGBaIyzH_3-tzZtVtRuvLdyJfVHmfP_jggzNeK9fwqZHLcDLnL-mfmJnHYWLXKJBQ_lB6pvcQh5B82wvzzqjCn",
+   "trecho": "Três delatores da Odebrecht prestaram depoimentos na semana passada que confirmam que a empresa comprou, em 2010, um imóvel em São Paulo que seria destinado à construção de uma nova sede do Instituto Lula."
+  },
+  {
+   "title": "Delatores da Odebrecht afirmam que empresa comprou imóvel para o Instituto Lula, diz Jornal - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU5A7yzmYEWpifX7HSntXAifmgl-2sDXqJKVwChcobRT1Nd35PStc0ILmjJM9g_vYRpHjmsMGl9f6HgOfPgLVZMREOFE5JcegZwrC7aYwv776wLasreZl2Vul-b5kQYpv25jHry6MZ-KVgSqN_uhIg5QBgRoY2AXsxgIgjnvcrwZTXDYlWUFwl9_l8-fwexFdZ-zLZILi3cZsJYe8u6-L6H05cNjZHO8omtCDVjWQWMs7bE4sh0pQIr-Yxbm47MO2EPZ3FDHRu",
+   "trecho": "Pelo menos três dos depoimentos em acordos de delação premiada da empreiteira Odebrecht confirmaram que a empresa comprou, em 2010, imóvel em São Paulo que seria destinado à construção de uma nova sede do Instituto Lula."
+  }
+ ],
+ "busca_ok": true
+}

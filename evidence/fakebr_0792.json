@@ -1,0 +1,21 @@
+{
+ "query": "Velloso recusa convite Temer Ministério da Justiça STF nota pessoal família interesses | Velloso recusa convite Temer Ministério da Justiça é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Carlos Velloso recusa convite de Temer para assumir o Ministério da Justiça",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXJ0jWjAW14ZTlRL_sWeiIeY1Z6s4mtTA7scGo6EkfEN5C1wd9UiBPmJ5Rxjylv6R7dRLTzMZOz6JYsgOdZxqkInLT4YiV6CHO_8_YwBJISyX1yvONGkJ5cZg8BuFXQ09eXNUkdidmyWQkfIkiAFBkRD-7dM5EFjVknc6XqeU3bWa7uZGeFcFiXly7kpFlCXEtEmAzf4S4JsJ-oRyv2njuDN9oeFsOV7OuaAvlm66SrtlAiyB_kZz3m3k=",
+   "trecho": "O ex-ministro do Supremo Tribunal Federal (STF) Carlos Velloso recusou, nesta sexta-feira (17), o convite feito pelo presidente Michel Temer para assumir o Ministério da Justiça. Entre os motivos para não aceitar o cargo estariam os contratos de exclusividade que Velloso tem com clientes em seu escritório de advocacia, e a pressão da própria família, contrária ao convite."
+  },
+  {
+   "title": "Carlos Velloso recusa convite para assumir o Ministério da Justiça - Diário do Poder",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAUOB_fpRIayXCtHBqFqx90hZHF2LRY-LHGQmD4KVHSZ2wSvtJb4BGWmX6_Nnh-4IjyHVzQfN-hiLGxIZOeVfTuG5G2nPgzzXrackCvV4BVABfB8d91CL6VZLDyqHVqX4Agnsf76GmQDjR_qgr2l7yHs0pWwhPwWFzGaIv2rCPTnoCCU8YXjmsKiE4KGeXP9YlKK5XyIkyAGr6xgJjUQI773cSCGc5zsI=",
+   "trecho": "O ex-presidente do Supremo Tribunal Federal (STF) Carlos Velloso recusou o convite do presidente Michel Temer para assumir o Ministérios da Justiça. Velloso alegou que a recusa se dá devido a compromissos que tem em seu escritório de advocacia, onde possui contratos de dedicação exclusiva."
+  },
+  {
+   "title": "Carlos Velloso recusa convite de Temer para assumir Ministério da Justiça - Jornal Opção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSmx6c1nTQIhBNJM4f2usS2TpEXzl1x1yCLinX28b5glnm0hAhWawIeXGXLk38y-7WHZyqPLgiHQVInPrHmZ2bnz80OzLM1gqHghNDnZo-8Es9C_Q56T-bs0aYrS0_fwE1VjuFZGmZdx2nY0jmrZrx8vRhPuSnI0MvLC0C6YhTNtiP4WjM3vqRerBLHKvFBvWrmorzfrU5bUl_pd-wdm12Q7AF6h4opy-M1TDO7NHb55DO2cudoxqJkgNLIA=",
+   "trecho": "O ex-ministro do Supremo Tribunal Federal (STF) Carlos Mário Velloso recusou o convite do presidente Michel Temer (PMDB) para assumir o Ministério da Justiça. De acordo com a Folha, Velloso apontou dois ..."
+  }
+ ],
+ "busca_ok": true
+}

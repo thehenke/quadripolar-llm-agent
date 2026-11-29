@@ -1,0 +1,21 @@
+{
+ "query": "health care reform three dollars health care spending 800 billion non health | health care reform three dollars health care fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "America spent $3.5 trillion on health care in 2017, totaling 17.9 percent of the country's GDP. Health spending accounts for more than one-quarter of all federal spending and is expected to double over the next decade. Without policies in place to control the growth of health care spending, there is a risk that a large amount of the economy's future growth will be absorbed by an excessively costly health systems, without appreciable gains in actual health. Joseph Antos, senior fellow at AEI, and the late Alice M. Rivlin offer a new vision for health reform that builds on the existing health care system.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8YZNwIAwLdoCOwUaglrzDjZuIXPxpEf4MeNxYB8axzyqRUWiKekhirVfw4trq5VtKq2paxOHdZa_aPd_pNXEWmMzC9xoqu93RqtbdWd3bYVdeULEoVDTDJyxnvLrYXBQbWoyX0pnRdu-Rh226WO8eNlDSmX",
+   "trecho": "America spent $3.5 trillion on health care in 2017, totaling 17.9 percent of the country's GDP. Health spending accounts for more than one-quarter of all federal spending and is expected to double over the next decade. Without policies in place to control the growth of health care spending, there is a risk that a large amount of the economy's future growth will be absorbed by an excessively costly health systems, without appreciable gains in actual health. Joseph Antos, senior fellow at AEI, and the late Alice M. Rivlin offer a new vision for health reform that builds on the existing health care system."
+  },
+  {
+   "title": "Making Health Care Affordable Again: Healing a Broken System",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcWpi2xdJ9YzkJhCUWpsbGXNLM7bBqH_v2SLmiSQEvskSBiLAdb1kmLBOGhbHSw6-2zThOyu43y3INzWLyM2NCqE_0DLhz88BtNj0xFa-iDVzTMIENwZgA6yqiOFih_LpoPTD8eX41WHf2GnDCeRDPJEh__QcIppQwaq",
+   "trecho": "At the center of political gridlock over healthcare reform is the continued impasse over the expiration of enhanced Affordable Care Act (aka Obamacare) tax credits that were first passed during the pandemic and extended under the Inflation Reduction Act. ACA credits don't come cheap. Taxpayers currently contribute about $100 billion annually to subsidize Obamacare insurance health exchanges (including $35 billion for the enhanced tax credits), and that number will rise to about $140 billion in 2034. Given the $38 trillion national debt, Republicans are right to worry about this cost and overall federal healthcare spending."
+  },
+  {
+   "title": "President Obama on Health Care Reform",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtJc998R--tqogD3kfDyHxNOQSLxj7rfT0kkQy1g4982eQd1ZyFh5fZ7LIZGZNmFUMUrbbsDzBkCubbZ0oPBSzgcPwbKPqYl-yRD8Et5kbHWcOPP7Wg0_bQEi5pdPDwxNufPrSoVQ==",
+   "trecho": "this includes over $300 billion. that we will save through changes like reducing Medicare overpayments to private insurers. and rooting out waste in Medicare. and Medicaid. however any honest accounting must prepare for the fact that healthc care reform will require additional costs in the short term in order to reduce spending in the long term. so today I'm announcing an additional 313 billion in savings that will rein in unnecessary spending. and increase efficiency. and the quality of care savings that will ensure that we have nearly $950 billion dollars set aside to offset the costs of healthc care reform over the next 10. years these savings will come from common sense changes for example if more Americans are insured. we can cut payments that help hospitals treat patients without health insurance. if the drug makers pay their fair. share we can cut government spending on prescription drugs."
+  }
+ ],
+ "busca_ok": true
+}

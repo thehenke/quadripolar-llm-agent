@@ -1,0 +1,21 @@
+{
+ "query": "Point Pleasant Beach private ownership Jenkinsons businesses beach operations | Point Pleasant Beach private ownership Jenkinsons businesses fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Point Pleasant Beach mayor says borough's beaches are privately owned - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErCnDY8eKG24ruPjdQOa2jGGdf_Cu4M7wqM8g2XUQG0JQarqqeVchjHYJNfT9Al0oyLUS2uKWpTavjuvzDvTzobciAw3-5MGWw_WusdUQ3I7fOwyphu0ci3gpW3_iUlWc9vQfxjbc6oAbcQmWwaOhbPNWoI4ri04nN81en42aprnwT67n3tIQ1I92MQf_zeVe7TaJOlkPPRvci7VZxTTREbaIF0-UqGB12bzeoaQ==",
+   "trecho": "More than 42 acres of beach are privately owned and operated in Point Pleasant Beach, with the borough owning only the 1.03-acre Maryland Avenue Beach. Most of the borough's beaches are owned by Jenkinson's, Martell's, Risdens Beach Inc., the Elizabeth Carter Association and a number of private homeowners. Jenkinson's owns, operates, insures, and staffs one of the largest beaches."
+  },
+  {
+   "title": "NJ - Jenkinson's Closes All Access to Point Pleasant Beaches, Potentially Leading to DEP Battle - American Shoreline Podcast Network",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHzkLu1V_6Fa6rYcD6s2DzrtDkCw2T661KzOWtFR8NIjzwaJluw8LqnkPPQ4vWdtZb7D37pZhI9KT2OPuHTeM1rHuZz9HpcDvJFd59BSZvjnpOaNRJxQmC_-kNqTsJwgiaoq_pB_USwCPvhNg3dzC0XBmDGrKVtOkcpA6erMBu8GlEf0gaPGniygNZev-dvAIjoJ8y9s8EqXQpuDiJUZr67UF80aQtQ6CvWj5g6lB0z_uzWGogfK0C3X7okDs=",
+   "trecho": "Jenkinson's, a private company, owns the beach itself up to the high water mark and effectively all of the beach access points in Point Pleasant Beach. The mayor stated that Jenkinson's is a private company that owns the majority of beaches and beach access points, and the only beach the town owns is Maryland Avenue."
+  },
+  {
+   "title": "Beaches Must Be Freed From Chains (Quite Literally) In Point Pleasant, NJ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEIUMXdMktTMDa_mZFd5Ih4BQ6CJlsFhAEoQZU0v3FsQlL2Cw1oIQOj1jfdo_0QZn-ikXGXPaOtuNCOstKWrd9xjAFvS3NxALCme3Gs_MpE4-IxUSWVCDYr9-wso64yGUeA4frB9kRYRpQnIk2-XlYyEAX3IwlNJdPKf8HbhYNFkSMvFHE_ENbIF2SprUh04l-ewbSzT8j1WEQXAZa",
+   "trecho": "Jenkinson's Boardwalk owns the majority of the beaches in Point Pleasant, with the borough only owning and operating the Maryland Avenue beach. The Department of Environmental Protection (DEP) declared Jenkinson's closure of its beaches unlawful and a violation of its permits for beach ownership and operation."
+  }
+ ],
+ "busca_ok": true
+}

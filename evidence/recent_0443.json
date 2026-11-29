@@ -1,0 +1,21 @@
+{
+ "query": "TST julgamento greve Caixa contas benefícios impasse empregados negociações | TST julgamento greve Caixa contas benefícios impasse é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TST julga greve da Caixa na terça; contas seguem em aberto - SpaceMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8RPBRfhzWDt45g3qExZ5thnSASbtyNe9_E-VfKBVM_CCECj9cr8BKxxJX4rgrlR1fQvzoEqEVKktMxDo3THKGkYh7BTblNSz11PNUrV9zdmU9QOocpcrw4ShSj7w7yM-95VDIZbSUyIwawQOyZo3NJAgq530QLZWuvxslh1vzTT0b-wi8ARDLldifVL68G1o=",
+   "trecho": "O Tribunal Superior do Trabalho (TST) levará o impasse da greve da Caixa Econômica Federal a julgamento na terça-feira 29, com início previsto para 14h30, segundo o g1. A decisão do tribunal foi tomada depois que uma mediação conduzida por ele mesmo terminou sem consenso entre o banco e os trabalhadores. A paralisação nacional dos empregados começou em 10 de setembro. Sem acordo na negociação, a Caixa acionou o dissídio coletivo, mecanismo usado quando as partes não fecham entendimento."
+  },
+  {
+   "title": "TST: 60% dos empregados da Caixa devem permanecer em atividade - Folha PE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuvEVpNbTcudPq-whhDFhhyY84v1rmalnjWt9-u7uRZ6xNJcZuh3s-IDXHMOQ_T2BCqAhL2WgE9-pnw1iWXyF6TnfFwFfR3UpUILr0gSfzJGGmD1JcfDWSbcHNsI9_qfn8g_V5TNtPn3S5pTjoMR4kHShcVvLOoyOc0mt4TaG3Z8bkUtTtsa4zUDe3uIUUFRyFEPWXfTvOTGKeAZlTIm_MU_IMtpeH",
+   "trecho": "Decisão liminar do ministro do Tribunal Superior do Trabalho (TST), Mauricio Godinho Delgado, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante greve decretada no dia 10 de setembro."
+  },
+  {
+   "title": "Greve da Caixa: ministro do TST determina manutenção de 60% dos empregados em atividade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv6iQQV2aRAvVcqJJ6KrD8sI8mCHq6PvrbZxO31E5tPv0yRRyn1nLffTZcE0gYIlqJPbMz5gd53k2HsV9J7ljJegEXrDMduOFLKjc_Sm51LOimpEynmhI-QqUFC9DSi8YKW-DL_36FBP9jSiT8KgwKsuHCjSLwjOAOnE3rMDRQZatpaGUVwT8zYLsh1qSOfJti4XlwELVLtw1LX_HQDtbqG6XJbGrKrLMG-MK1",
+   "trecho": "O ministro Mauricio Godinho Delgado, do Tribunal Superior do Trabalho, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, por agência, de forma presencial ou remota, sob pena de multa diária de R$ 100 mil para a entidade sindical que descumprir a ordem, válida a partir da divulgação ou intimação desta decisão."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Arizona immigration law police stop undocumented person suspicion | Arizona immigration law police stop undocumented person fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Arizona immigration law allows police to question 'anyone' who's 'reasonably suspicious' of being illegal - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIb2FaSmSE21T8L2pAbZaoW-3NuxfFiu5_aL2HsNadvqCgqllNiFORuVXqP5J3PqosKygPxwOc8jrwJanHPM1DJld7ZOnf3clc0VStBqQbCz3x2BKxAGiBMak6J1nm9P62L3wgYh4hQWQ9x3jST1Y4Ub83Ftgcmdx6Ov_tfBlt9L2H66_GWMFO8ScxWg9msYNTxZ2SiRSV0Upq8VVNIPp7_OoWBLjMTTwbzHUpYr_= ",
+   "trecho": "(April 28 2010) ... standard law enforcement officers would need to use before questioning individuals about their immigration status. This topic came up on the April 26 edition of the MSNBC program Hardball, ... “No, he cannot. That would be — that would just simply be racial profiling, and that would not be permitted under the law. Now,... Gutierrez' statement — that the law “says that any police officer can stop anyone who appears to them to be reasonably suspicious of being an undocumented person” — is fairly accurate, but not entirely. While the law does appear to provide significant latitude for law enforcement officers in Arizona to question people about their immigration status — on a pretext as basic as a broken taillight — the law also says the grounds cannot be based on race or ethnicity alone."
+  },
+  {
+   "title": "Your Rights Under Arizona Immigration Law in 2026 | Blog",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBtk2GWxwethIvEb7Kcy1pcXTZQp0ohcl1TmVoi3tZKps-_4wdlUACBwtiWsT39kk4GfdFx7dD087mOoEjsUcV4elCqgsuFyvC5QUp6graOFdpqnODl1g19LobbC8b48IJU2kJGZL2vnAHT2_TgtQQoEfTa8Fvu2X-Dcs=",
+   "trecho": "(March 02 2026) Can Arizona police arrest me solely for being undocumented? No, Arizona police cannot arrest you solely for being undocumented. The U.S. Supreme Court struck down provisions of SB 1070 that would have allowed state officers to make arrests based on undocumented status alone. While an officer can inquire about your status during a lawful stop if there is reasonable suspicion of unlawful presence, any arrest for immigration violations must ultimately be carried out by federal immigration authorities like ICE, not local police. ... Yes, parts of Arizona's SB 1070 are still in effect as of 2026. Specifically, the provision allowing law enforcement officers to inquire about an individual's immigration status during a lawful stop, detention, or arrest if there is reasonable suspicion of unlawful presence remains valid."
+  },
+  {
+   "title": "Center for Immigration Studies on the New Arizona Immigration Law, SB1070",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQTZvtn0KyeAl0WySOTFLfubfe_7Ihul1h8HmDiiM3-GcnM-FFauUDlZx4S_2LZCRlO4Xb8LA-u04RpScic7BkiMfiJwBeu7NTsswaUwB_beYlmHWjjaCxZC_mqB6255uokxPs57cNkfAM8E8qa_DLlEDpOJXM4xkqX1h0gf22eVYIH7doiEUH",
+   "trecho": "The law only allows police to ask about immigration status in the normal course of “lawful contact” with a person, such as a traffic stop or if they have committed a crime. ... Before asking a person about immigration status, law enforcement officials are required by the law to have “reasonable suspicion” that a person is an illegal immigrant. ... The law specifically states that police, “may not solely consider race, color or national origin” when implementing SB 1070."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Itália 232 mortes crianças covid 19 governo italiano óbitos menores 30 anos | Itália 232 mortes crianças covid 19 governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Italia llora 232 niños Fallecidos por Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs61XGApBvit0GZrKBEA_xPL6xibCkVxH3unaFiVIQtzE283upf1HCcA53-GguhLWAP6nBZhDIEHVwkzWcKztW6WUgWFnKahd5LD_EzxrVo9fRBnNKxbyHu2ocKFnZySblDKNI8Tsyy782Y7jURHZiferR-yLWMN0NyEGhQG7mGL4ByWLW66fmnsp62RvEAgtAsO_51tOWYaNJ3wmA2PfmJsCEXddg1xfflz4aU-5Kkp6YHysH5pHPcMhlAYVHopkM1OlNFrAVJQu61LSHVoPGrFFkGFIM9g",
+   "trecho": "Publicaciones compartidas miles de veces en redes sociales desde el 24 de marzo afirman que, en Italia, uno de los países más golpeados por la pandemia del nuevo coronavirus, 232 niños han perdido la vida a causa del COVID-19. Pero no es cierto. Desde que se diagnosticó el primer caso en ese país el 30 de enero, se han registrado dos decesos de menores que tenían patologías previas, y la edad promedio de los fallecidos es de 79 años."
+  },
+  {
+   "title": "É falso que Itália tenha registrado 232 mortes de crianças pela covid-19 - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH01o1Ls2CzVdpl0qqf526e1_DGzQ5WWCwc-wS0WP5eMdhmWwHtu4_JMcRBiFvRc1tJbC2a3R_tKbZ-QQNAQUna573WxYFaM6p-VRga1n5FCidgVUc2MYmfZjU41hly86qL63-HZQryJlPhivtvtz7VztVfS9ntBzZK4n-RKRvTcwcJPTSVsPS26kdJ4IBgVODxe-_1mha4NJRzIC0b8BTZn7j_Skn6xtvsWVynZ5s3lw==",
+   "trecho": "São falsas as postagens segundo as quais a Itália registrou as mortes de 232 crianças na atual epidemia de covid-19, a doença provocada pelo novo coronavírus. Até o dia 24 de março, o governo italiano ainda não havia registrado óbitos de pessoas com menos de 30 anos."
+  },
+  {
+   "title": "Fact Check. Das 793 mortes num dia em Itália 232 eram crianças? - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoXUy3S1y4n57cmwg-Fji7v7tAPYUZKsE35kJecR6OOBwLMthKkk0ZsIFtDsbEk88Pw9-LYTQQ4iL-5uhqHUYnpR_IoTtDhSvQkCxenzq9Udx3aYqj00_tbYJ3i7B4og2PpqCfMfV_5gN3OPhkAyCn1ugiIjFEhZ9lubwzXta0FkPAGwWk65-y-M4YIT9VBKxLNvtWmY58gj_7",
+   "trecho": "Uma publicação que anda a circular nas redes sociais afirma que a 22 de março morreram 793 pessoas em Itália, devido à Covid-19, e que 232 eram crianças. É falso. Segundo um relatório nacional publicado na segunda-feira com os dados até às 16 horas desse dia, havia no país 318 casos de infeção com a Covid-19, dos 0 aos 9 anos e nenhuma morte. Dos 9 aos 19 anos eram 386 os infetados e também nenhum morto registado. A faixa etária mais baixa onde ocorreram 12 mortes (9 homens e 3 mulheres) é a dos 30 aos 39 anos — num total de 5.019 mortes à data— e todos tinham já outras doenças associadas."
+  }
+ ],
+ "busca_ok": true
+}

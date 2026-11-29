@@ -1,0 +1,36 @@
+{
+ "query": "Ford do Brasil recall Ranger 2 0 2027 falha freios 40 acidentes | Ford do Brasil recall Ranger 2 0 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ford do Brasil faz recall da Ranger 2.0 modelo 2027 por possível falha em freios - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVPB1qlP9IisAHuMJKif6tHX1xYA2nG4U7jKSDlq4eXlHxJ8qC6s-NP8k4stx0SXW4Ku_Q98gYGWofsM7BU1PPEfieInIypvhShzQ5-XzNtGG3FVLkjz0GyvhW5Jzl2QtV3sk_BgEGSHSp7d0KBOAg3JY8IdZ7NfMiX4gYAJkVtto6yckit0sGZQ==",
+   "trecho": "(September 24 2026) O defeito provoca a redução da capacidade de frenagem do automóvel, aumentando a distância necessária para que a picape pare completamente. A situação, segundo comunicado da Ford, eleva o risco de acidentes com possíveis danos físicos e até lesões fatais aos ocupantes e ..."
+  },
+  {
+   "title": "Ford faz recall da Ranger 2.0 2027 por falha no sistema de freios A Ford convocou proprietários da Ranger 2.0, modelo 2027, para recall devido a uma possível falha no conjunto do tubo de saída do cilindro mestre do freio. Segundo a marca, um problema no processo de fabricação pode provocar vazamento de fluido de freio. Nessa situação - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0nEMJ-212rjWVoCvG0jQA53FkxF0wtNaZud6mdTZ63fpCLFinwp_3oV_wS3jNCaSAHlOus-ex3Zu1NJxS7XknX2l5sYuP6b7pBvwvPozBDQ-Ed4JVzVY2yv7idO_4sze5aN_7ysDBRzqwV1cee3U7OoJoi73lJJ3h6ybEEJ49Mxcbj6DH6zj6ITlyVlInbg_V8m2549OGops2W_oO6CMnapM70VOAFOrnjGjvS9RKLxjNAh4oSgEO9JzcyVnty2VG4KZewRMbAiaFGUA==",
+   "trecho": "(September 25 2026) Segundo a marca, um problema no processo de fabricação pode provocar vazamento de fluido de freio. Nessa situação, a luz indicadora do nível do fluido pode acender no painel e o motorista poderá perceber maior esforço para acionar o pedal.\n... acidentes. O reparo consiste na inspeção e, se necessário, substituição do conjunto do tubo de saída do cilindro mestre do freio. O atendimento já está disponível e o tempo médio estimado é de uma hora. Os proprietários podem consultar as informações pelo aplicativo Ford, pelo telefone 0800 703 3673 ou em uma concessionária da marca. Confira no Autos Segredos os chassis envolvidos e as datas de fabricação das unidades convocadas. Foto | Ford/Divulgação #Ford #Ranger #Ranger2027 #Recall #AutosSegredos ..."
+  },
+  {
+   "title": "ATENÇÃO, DONO DE FORD RANGER 2.0 2027! A Ford convocou RECALL para unidades da Ranger 2.0 modelo 2027 por possibilidade de vazamento de fluido de freio no tubo de saída do cilin | Antoninho Pickups",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFurLcADCjDp4eFetK_pxhzbsanO2N6KLxzDk6yoD-oYx9Egh6c44J1J5idzfWBtYSxa_jneBiJ5SNCMr9S8r2QUWyN-e4I-OsGCGu-xUjEbw9jFKxSO52QGQuSn7gChw5YaqlTALw3n6OWJP851JQbK5_pnmC2kS1nrYcMz_wXu0kcE0fjZgcstC98s-mxxPnz_gL0kUL7V9TO7fWZE_Mh4ZgznQQRWzOLjqJMz4vI9IutUnqxwdV-DSf50wBVcLOcBnQJHpW8_w-OFp7hWVxy4WEWTYhI8SG",
+   "trecho": "(September 24 2026) 🚨 ATENÇÃO, DONO DE FORD RANGER 2.0 2027! A Ford convocou RECALL para unidades da Ranger 2.0 modelo 2027 por possibilidade de vazamento de fluido de freio no tubo de saída do cilindro mestre. ⚠️ Se você tem uma Ranger 2.0 2027, não deixe para depois: consulte o número do chassi e confirme se sua picape está envolvida na campanha. 📲 Compartilhe este vídeo e marque aquele amigo que tem uma Ranger nova! #FordRanger #Ranger2027 #RecallFord #PicapesDiesel #antoninhopickups."
+  },
+  {
+   "title": "Ford do Brasil faz recall da Ranger 2.0 modelo 2027 por possível falha em freios - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX6iF24hzM3HKPX3OJJUEZyh99TV6ZnPnlAlb84OwHv4omhvn0MBT7mXlt63ArprZs_L6c2LSXgolhUCA8T-GFoameCMlXJN3b4bcmlm5DKORAYnL3sAjkvuwfEXrp0Sq4EMO15uASS7CwGiS5FkchInY_SSkx4R_3uRe3U8GBmpBmcu1nsZn-",
+   "trecho": "(September 24 2026) Defeito de fabricação pode requerer mais esforço no pedal de freio e aumentar distância para parada do veículo. Reparo gratuito leva cerca de uma hora."
+  },
+  {
+   "title": "Ford do Brasil faz recall da Ranger 2.0 modelo 2027 por possível falha em freios",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjXxTANP6-UqpHtkYRPybd3AMBfoZxyEy3HX1P7C9vbFQJ02L-wynG6FdIZo6FhbKwDM7RzWDa00Lv8dSrHYLqbtis2X_qP5dZVhXKDm4hGe6GfdQs6rc2EkN9FL6UPiaQFqQn219-H3TN63T2X-tS0lcjDLMsi-llC8ZgGtpUXUg782T5otFcGcENDGh7KBM2VDvcxBoS-a8J9iu9Dx3kh8BW-Es=",
+   "trecho": "(September 24 2026) Ford Ranger Black Divulgação / Ford A Ford anunciou nesta quinta-feira (24) mais um recall da Ranger. O chamado envolve os modelos 2027 com motor 2.0 turbodiesel. Segundo a marca, pode haver uma falha de fabricação no conjunto do tubo de saída do cilindro mestre do freio, que pode apresentar vazamento do fluido."
+  },
+  {
+   "title": "Ford anuncia recall da Ranger por falha no sistema de freios - Estradas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb6Uqp5yEmjl0ZNcl-gfgGXD7glVB7HR3vMeCqlusiqtJ0ALXjai_y6fqT5QHK5ZX1uQBABe-VMAo_xQenuSUQ3ZgvXnoKwBziWP5U1BB8s1d2GwDRBOLZP6CjwG6lkNviOObTim4wr0CKn9XF1KRHspJJCAj_khAFz8--j6GNxrL6tiRk5JkT1uaqn7VRiQ==",
+   "trecho": "(September 24 2026) Problema de fabricação pode provocar vazamento do fluido de freio, reduzir a capacidade de frenagem da picape e aumentar o risco de colisões. Proprietários de veículos envolvidos deverão procurar a montadora para realizar o reparo gratuito."
+  }
+ ],
+ "busca_ok": true
+}

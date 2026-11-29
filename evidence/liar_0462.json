@@ -1,0 +1,21 @@
+{
+ "query": "arrests panhandling 400 suspects 78 repeat offenses city enforcement | arrests panhandling 400 suspects 78 repeat offenses fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Dozens arrested a year after Jacksonville anti-panhandling ordinance enacted - Action News Jax",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzkz9sYuT3Gir_vV9Nea0zcqFmidE5FWBge-JTSjvueipx5cHDRX8dgFU3F4qw5SnexRzANHjDhd4cSr3TTKO9X9jA0iZXOAQjYDqQ6U7T-z9ucWVRsJncdyrnF7iRbkblNt0FB32MOw0c-VAV-PoJtE1FaTi7Nq6ijJJdaZTI4wkSvQwVq1r6JHw3VDP_xVnnOCYbs84j05yDphCgm1k-ej_M7zpmFlqfWgxsKVfstYfJX4OvA26AX5BMrEjFNwij0yE-FlQQ9Dpw",
+   "trecho": "Police made what appears to be more than 702 verbal warnings, gave 24 citations, and made at least 78 misdemeanor arrests and ten felony arrests connected to a panhandling violation."
+  },
+  {
+   "title": "More than 60 arrests made since Jacksonville's anti-panhandling law started last year",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKGv_SCfdDvadMl6gTythdY9WXjuJUYcbQUcXNq1WiFD3TgGNKqA_Vw7Jh9ZHmUe0BbYhDi01UPwnk_VqKs3vfSUXmwhLCNYHUHeCHX1yl8XkzIZJStYTNlIAfoK2Ecd80IG0q4kLqptH2n99olkQENVERkqyQO5dc6wzsV3YedTz9Inst2T-VnVzal2anEagsYKKOehR6M5Unxp3KNIWuUXKBN-3MI6ejZVqh47651j31osb3461rKlqsEuM9mFfSYw==",
+   "trecho": "Since the law went into effect full effect in March and the grace period ended, 69 people have been arrested on misdemeanor charges and 670 warnings have been issued. JSO has also issued 36 citations."
+  },
+  {
+   "title": "More than 60 arrests made under anti-panhandling law - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGACEPEVUmPIRj3JqO6Sb0fQfhoebLAu0BBFBimuIoCbt6k0ni0iCPQW5vxoRw1nX9O2-6GpykDtgRnsPMsq59CCa8xv1gD2MFyh3iYyqJOSZnA6Q9K4hUcKAyoBN9ocHQ7LahmXA==",
+   "trecho": "Hundreds of people have been cited and dozens have been arrested as Jacksonville police enforce the city's panhandling law."
+  }
+ ],
+ "busca_ok": true
+}

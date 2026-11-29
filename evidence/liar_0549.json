@@ -1,0 +1,21 @@
+{
+ "query": "tax cuts middle class small businesses Republican caucus passed 25 | tax cuts middle class small businesses Republican fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "What's in the 2025 Republican Tax Law - Bipartisan Policy Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGjsU_99qMz47K3-GNI2WWHGbCyEt5ML0T95YRW1HhNf5OkT8XgDRGN14HGyxBuX6yGYaEhYsXl9cXb0jukNX4A3MsIRRQQQh9vU3Ym7heSMx37cZO8gCBB0xW82F85W6h2fCaaGm9yLlUlXEduK4x2iLHyLMJ0GMLOAS-83P__UoPRRGcLQKKfJ4=",
+   "trecho": "The 2025 Republican Tax Law, signed into law on July 4, 2025, includes provisions for small businesses such as increasing the Section 179 expensing allowance to a maximum of $2.5 million in 2025, costing $25 billion from FY2025-2034. It also permanently extends the 20% deduction for pass-through business income from the TCJA and lower individual income tax rates, which would result in lower tax bills for a subset of low- and middle-income taxpayers."
+  },
+  {
+   "title": "Working Families Tax Cuts | The United States Senate Committee on Finance",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2PLHQjbhL4ZTkWHSSeDPv7d-4LpeWYeallqire591CzdYMVaXYbhQqQrKw6_DA7PJ0X5rjuofU6KkQwwYtx_sAM3miOj_ckoWHTZIrP-7fgzP5UKCRGyRq8wj9lfs3lFw2IlQ7n5Q4AM=",
+   "trecho": "The Senate Finance Committee's legislation aims to prevent a more-than $4 trillion tax hike and make the 2017 Trump tax cuts permanent, providing additional tax relief to working families and seniors. It includes permanent lower tax rates, an increased and enhanced child tax credit, an increased standard deduction, and a permanent small business deduction to spur job creation."
+  },
+  {
+   "title": "One year ago, Republicans passed the Working Families Tax Cuts to promote the American Dream. It helped put more money into people's pockets. 97% of Americans received a tax cut this year. Every Democrat voted against it. Every Democrat voted to raise taxes by $4 trillion. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0JdiqdRpvXW5K86G6MXHEJocudlCqWMs8-TfsKXvKueb8D08kVEMUA10ECh35Y_9XOHOFdI26voa2-BosGQBPS07Lj4UPfl3Ko1Zni5ZL33ZyR1Uy9qObZslYcM_Zh7AlHzQXM7HwkenEMOsZyqc_I-9vI6PS5w4cNcRO7oh56KpasSDcV4Sp9ttUunDjJgSVghevxppMD8QoBUTtQZvn-2o07G0H63Um4CLBC958RqW3yoSN6RrIaAHFxrkiXAEkJaYgH3z3qhpx",
+   "trecho": "Republicans passed the Working Families Tax Cuts in July 2025, which they claim resulted in 97% of Americans receiving a tax cut, including middle-class families who saw their tax bills slashed. The legislation also benefited small businesses by allowing them to deduct 20% of their business income and 100% of capital investments in the year they are made."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Livr rede social acesso bêbados bafômetro teste autenticação usuário | Livr rede social acesso bêbados bafômetro teste é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Empresa de segurança na web cria 'bafômetro' para redes sociais - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV2943U-04LGcQzdYmlCxxdupwj2XgVqp9--LB99-vwndwCmQ-77zsDCzI3ynOCj4QBNzs8JxcUtnwLplnnsy7V2T8hbgH8rza6jOb2ypssgoelq0uAPsJZTWm7Eczcve1h9By4vBhR1pNtO3R5z55ezE87tQy3E_A-oXYgEg5IK3qvpAGN_IREyrp2OvHZ92yz-xL7qbWiik-sPhxgSK-SVE91Zyx5bR4SxcvwA==",
+   "trecho": "Uma empresa de segurança na web criou uma espécie de “bafômetro” digital para redes sociais, chamado “Social Media Sobriety Test”. O programa impede que usuários embriagados publiquem mensagens no Facebook ou Twitter, por exemplo, exigindo testes de reflexos e perguntas antes de permitir a publicação."
+  },
+  {
+   "title": "Learn how the breathalyzer test works. - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHld_1fSdmzy8eDktH6o2YgXgbCFqfg0NNsZFtbLNRj-Sfkj9WFxJl3UjBpkxy3n4uar2ENBoAzFYyGYOBxfolyMMEIODyPy6VbnbfRcnyU7ZuPjszHwhdsdoBHP8Gg9_Sd6fgHG_c=",
+   "trecho": "Este vídeo explica como funciona o teste do bafômetro, incluindo o processo de triagem e a medição da quantidade de álcool no sopro."
+  },
+  {
+   "title": "AlcoTrack: Bafômetro Virtual – Apps no Google Play",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFifZmkS9NmgpzazukciN9oGds0TgCBx8jKH77mke-mI-0BsD7a-U_Ql1k_mONONmEBXKSKxQQsBR0bV75Of7ZrfXtfeionKAkqfcBLbPZu2MC87eewJvdmNXekE7dCndcRLCzKEW9EregNoCHPONzqSqoCPeNeio_JUWdgGAcii93cBU2wq0dWO34=",
+   "trecho": "AlcoTrack é um aplicativo que funciona como um bafômetro virtual e rastreador de consumo de álcool, permitindo ao usuário registrar bebidas e estimar seu nível de álcool no sangue."
+  },
+  {
+   "title": "Livr rede social acesso bêbados bafômetro teste é falso boato checagem desmentido - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdsGkh00BQMvUtER1iGWjBIZ2Qxjay05lJ9A-qrpDXHQgof02JUiTZ5xuxdPljANTCsLBqnlyTRt7ZqmQtHwqv0FkDVr707UaF7r7z7M9jVq-Fa5vY_a0VGRco_wXFHhLtdYSTZg4=",
+   "trecho": "Você já ouviu falar nisso! Mas será mesmo que é verdade? Se você tem essa dúvida ou essa curiosidade, esse vídeo foi feito para você! Acompanha agora mesmo e nunca mais você terá essa dúvida."
+  },
+  {
+   "title": "Boato – Em áudio, delegado afirma que lançaram a nova lei do bafômetro e agora motoristas vão direto para a prisão por beber e dirigir.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXIW4olk5omCjffUM6EYw8fT1OlWV1aTijuDQaLhLwoP2e567yiFeUU7OVGQZYTqnJ_o2m4qxmFpDEETrvr8IQNTDHkKkKysvaVV0x2NXIrzWzYnUI0249Cbvi20ixOhL4hMOk1WOqhZb0rt2AsmK9_2GqyLKKa6MZKKNeG-mQ9khwq7iLj6MTydTDmiDpTTvapQ==",
+   "trecho": "Boato – Em áudio, delegado afirma que lançaram a nova lei do bafômetro e agora motoristas vão direto para a prisão por beber e dirigir. É fato: álcool e direção não combinam. Uma pesquisa recente feita pelo Detran do Rio Grande do Sul e o Instituto Geral de Perícias (IGP) mostrou que pouco mais de 40% das mortes no trânsito no Estado associaram bebida e direção."
+  },
+  {
+   "title": "Boato – A Lei Seca será revogada. Autoridades concluíram que dirigir bêbado é mais seguro do que passar o volante às mulheres.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5QUMqnZOoLY_cOzhtZ9883vhTQvbrtd2L-uIOvN_TRG9CQnumL1MYYHsNJHkkGyayST4dQFtdTWSPS3vHHAHcjJ_Ug9yKH_ktLhUfPPxtva12ryCT4cDOGjG8IUD5AH4fKdwCZS_1tcaf5TvsJhg=",
+   "trecho": "Boato – A Lei Seca será revogada. Autoridades concluíram que dirigir bêbado é mais seguro do que passar o volante às mulheres. Se tem uma coisa que os brasileiros gostam de reclamar é de multas no trânsito. Basta alguém tomar “uma canetada” que logo aparecem argumentos falando da “indústria das multas”."
+  }
+ ],
+ "busca_ok": true
+}

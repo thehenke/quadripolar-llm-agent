@@ -1,0 +1,36 @@
+{
+ "query": "Datafolha Lula lidera SP RJ DF Flávio Bolsonaro Santa Catarina pesquisa eleitoral | Datafolha Lula lidera SP RJ DF Flávio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha: Flávio Bolsonaro lidera em SP e RJ, Lula fica à frente em PE, e MG tem empate",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC3T18dKOFeKxYPd2_jOtUtgbRd8vxPsubc4kOQN3q1TMUCtClr3ZZZTC4vpMqVPSJ8KeIZmwJ42mAMJY71QQPKABnbbqVjG-0SoyZec-D76D76SRfDv7h9TJLL2DCrRD4LMDwlZJurzqabjVy-cjrxXhdxL-7G0yQl4k-jgMKUh0MHhL4FZU-dJuoatCH3pnsvuiXyx9rVl0FB6Hl38APPTVpuGA073qREl1On7VNNKnAbL3O2oCkZYUAncYlkscSIlvs=",
+   "trecho": "O presidente Lula (PT) e o senador Flávio Bolsonaro (PL) travam uma disputa acirrada em Minas Gerais, onde estão empatados, segundo dados da mais recente pesquisa Datafolha divulgados nesta sexta-feira (25). Nos estados de São Paulo e Rio de Janeiro, há liderança do senador, assim como no Distrito Federal; em Pernambuco, há uma vantagem folgada do petista."
+  },
+  {
+   "title": "Datafolha: como está a disputa entre Lula e Flávio em SP, MG, RJ, DF e PE - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEidP6xVFzUL12MCPWgtfi8t4uPprrsdPSu0B0_KxOMTEdkMesRf4lyw80RYHl0hbbGI8S2V2JABk0v3Pm-GmpEOIHOiBvLcYfqTnWkPJTUlIQhpE-Xsml0u_nIF52TNQ1AfeaMsoITXBX3_jDguAX098QuzYEsxBelAPYZMf3u6px-azyUmvpoXOgrihUiuWIAJwfpsuF8MWiyJfHxMBLPNWE=",
+   "trecho": "Os candidatos aparecem tecnicamente empatados em Minas Gerais, Rio de Janeiro e no Distrito Federal. Em São Paulo o senador aparece na frente com 38% das intenções de voto em primeiro turno, contra 33% de Lula."
+  },
+  {
+   "title": "Datafolha: Lula at 46% vs. 44% for Flávio in the 2nd round | #JornaldoSBTNews - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVx6mb1Wp3m4RHuYZTOejeW9qsLz3HPZRN4jSAT_kJb2zfUrx4GJRtuqmyBNxtLpBrNXkmA93tA6tBQZvMCq0FhIFKS8JdL09syZeIMtOSqLRatSdMyJsYAN6lxZxFCndX5bKrYwG=",
+   "trecho": "Pesquisa Datafolha divulgada nesta sexta-feira (11) mostra o presidente Luiz Inácio Lula da Silva (PT) com 46% das intenções de voto no segundo turno, contra 44% do senador Flávio Bolsonaro (PL)."
+  },
+  {
+   "title": "É falsa suposta pesquisa Datafolha que mostra Lula com 52,9% das intenções de voto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcH0UdsqqC8C9FBCJOBRu2lDCUH55Vu8rluxGfSfue9B1tOPys4DUMajdTnhGKfGZTsjePadRcl4J0xpIYDR4qT3zW4KyPLhZFCdtipg5uvas3Xqh3qOQKYQh3C3edYwNAIhUJzS7G",
+   "trecho": "É falsa suposta pesquisa Datafolha que mostra Lula com 52,9% das intenções de voto | Checamos."
+  },
+  {
+   "title": "É fake que pesquisa mostre Lula com 72,9% e Flávio Bolsonaro com 27,1% | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBmPl9-owAh7gwDjflUXIfV8NFKaWT78DzHtDHqmm8EiMMFEBj66w3_ILNevOUAgrbyXFOp_XB9-FQIdrarnilghdQk1QdLTIVO7RQnvjmfgYgnb7uI8wu5g_4PUEnZvfYtPASPMAuS1yxTsQDHA2JqOkoba54RkWNz_J0Xl4cnA==",
+   "trecho": "É fake que pesquisa mostre Lula com 72,9% e Flávio Bolsonaro com 27,1% | G1 - Globo"
+  },
+  {
+   "title": "Pesquisa Datafolha mostra a distância entre Lula e Flávio nos três maiores colégios eleitorais do país - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEitcyyn-RW-dp_br2BMfo_zijHUMWtt47u28XzOUSoKON8p1fLt4hSzjBXiNB3kBykptunxqEIVaYrkfSJ_EODTHDFgyo3xVnr4ZBDmu5H0WzzCiBQUgdvcC0w_chuLoFZniqlmTv7syjNM7zua6Wi-se6dJGa3iqZ3h3VqoZ0z2z2yYFzkIr_U2LaK7zu21jAhe1ngssQj2aSlof1mKXzY0HtGwpmAnCjkZ8u50JGWJNtoiq_dJBDEPjBWuP_9DA3Bl3QYiqlfw==",
+   "trecho": "Pesquisa Datafolha mostra a distância entre Lula e Flávio nos três maiores colégios eleitorais do país - Revista Veja"
+  }
+ ],
+ "busca_ok": true
+}

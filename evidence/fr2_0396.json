@@ -1,0 +1,36 @@
+{
+ "query": "prédio desaba sobrado casas BH bebê homem mortos rua Gonçalo de Souza | prédio desaba sobrado casas BH bebê homem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Prédios desabam em BH; bebê de 1 ano e 8 meses e homem morrem | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPVLuIkeJ-WXUsE2WN1m1HgW8Kvk4O97Lf-w1FOgyWcqQmGu2hjsT9UbXScyGfNjQCT2oLIYprOrd6FHI8gYt1gURN-7LvGHq3GfaPPHVP3lb-wf1VCWcayg3exrRKlNn2rUaFQyCqzremiHhQ-Cw00CstMV0btsidHAdmRXc8eo_tFupHub2kw41uaKHK-RRL57nqlSyzQfyYdMt8GGqAaUmSLwKc1nQ0jnROwwtwFBeJ8GK0KBfOFOpUxGtBUQTCkuj3QF25lNXdrHFcXL7CiQOQYy4=",
+   "trecho": "Um bebê de 1 ano e 8 meses e um homem de 35 anos morreram no desabamento de dois prédios na Rua Gonçalo de Souza Barros, no bairro Jaqueline, Região Norte de Belo Horizonte, na madrugada desta terça-feira (7)."
+  },
+  {
+   "title": "Prédio que desabou em BH era irregular e não tinha projeto aprovado - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFllNK75rDpiJ15m7ueeJueqODQFeKya6Y64AGGBMFZa9qZ5NhwUXkScpStibFs7Vf_fuddpiDjpfS4Dg9N-jcMcBGD3Pi1Uy_-A6BVhBnRkbPKxrOD5iUcFY2rHjWXCEFchY82WZM0Wwo4dIQURaSmBIr5pweC-OgCoYc24F0e2rtGjzYIpkX2kW8r8-N0aMFlEgIE2M8hdrBy99xYnQroimmXgui3sbPmoHy4SbqQHoRAQlFQBeY7OpwM_Vu4n6i7_hQyLA0TdQ9HA6M54hS4=",
+   "trecho": "O prédio em construção que desabou na Rua Gonçalo de Souza Barros, número 103, no bairro Jaqueline, Região Norte de Belo Horizonte, na madrugada desta terça-feira (7/12), que causou a morte de um bebê de um ano e oito meses e um homem de 35 anos, não tinha projeto aprovado, segundo a Prefeitura de Belo Horizonte."
+  },
+  {
+   "title": "Bebê e homem morrem após casas desabarem no bairro Jaqueline - Hoje em Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0fOTdMeSTCoxr4QZptU2mRJ0t6LEib2uRhgAoF2qE0Jf9_OGRNw1ZT5yxTFFvWw7q8edoUVFd2Q4F_223zS0-clRCwqWEyKkTkXWN59h4UjN5lfC48N1tAPCbh97b3LjlleyE1siNJ32apwZSNOYfJjhQh7juklhmiN7G2xsxC84EXBwAgXHFfUb9Gilcn1zjTyu3Mf3QXAR75Q65Lb8jF15R",
+   "trecho": "Um homem, de 35 anos, e um bebê, de um ano e oito meses, morreram após o desabamento de duas casas na rua Gonçalo de Souza Barros, bairro Jaqueline, na região Norte de Belo Horizonte, na madrugada desta terça-feira (7)."
+  },
+  {
+   "title": "Prédio desaba em BH e deixa criança e homem mortos - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHV2Q4QHd7gZ3SnoDDI5_A7XCFMwtNq2OorwZ5L95id1lIZi7oy6YlOz4RxRJySpzsf--EpXgYGjut_F1CUmNzXtjEAbuP2Zmrx_FT9O5AsoQCE9mmZ_5pvgzBRbjP8IeIONwdwMg=",
+   "trecho": "Um prédio de quatro andares desabou no início da madrugada de hoje em Belo Horizonte e atingiu um sobrado de três andares e algumas casas vizinhas. Uma criança de 1 ano e oito meses e um homem de 35 anos morreram. No UOL News, o tenente do Corpo de Bombeiros Filipe Rocha falou sobre o caso. #UOLNews ------------------------- Bem-vindo ao Canal UOL! Acompanhe a programação ao vivo e todos os conteúdos com as principais notícias do dia, opinião de colunistas e entrevistas exclusivas sobre os temas mais importantes do momento. ** INSCREVA-SE NO CANAL E ATIVE AS NOTIFICAÇÕES: http://bit.ly/2xolCQ2."
+  },
+  {
+   "title": "Dois prédios desabam em Belo Horizonte; três pessoas ficam feridas | Minas Gerais | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVG7mLDxKJ4TGSyC7iUZaHxZPL1_fy6jhrNr6vAnQBBxCkRuIlO_4SfeJRpV20e6azMgPChtJ1vxkLJoZa6N64k6ZCR1bJlzoLi-YDb6eco7PlhU4HjqPHMPbPDYXjWXc3XeTGIJZR-mtwKtj_3nrRh1KZagRqH0-ulaZeamjI5gEYCUr6jtqK146A_CjbNmzn0_K1VA7SfUxJJKoJP4FJqRFqbcfOBznhtsm3g-qzXopxVedVGWzyv7r1dUZxHtjPGJ9J-HIC9NHG55Pn5FOtHcrVmO0=",
+   "trecho": "Dois prédios desabaram na madrugada desta terça-feira (7) na Rua Gonçalo de Souza Barros, no bairro Jaqueline, na Região Norte de Belo Horizonte. A queda dos edifícios também atingiu outras duas residências, que estavam vazias. Três pessoas ficaram feridas. Segundo os bombeiros, não chovia no momento do desabamento. A Prefeitura de Belo Horizonte informou, no início da tarde, que o imóvel que desabou \"é irregular, ou seja ... Causas do acidente A causa do acidente ainda não foi confirmada, mas a hipótese inicial é de problema estrutural, conforme o tenente. De acordo com a Defesa Civil de Belo Horizonte, o imóvel que registrou os desabamentos é particular e sem registros de ocorrências, vistorias ou riscos estruturais no sistema. Segundo o subsecretário de Proteção e Defesa Civil, Waldir Figueiredo Vieira, \"não há nenhuma indicação de possibilidade de envolvimento da chuva como causa desse desastre\"."
+  },
+  {
+   "title": "Jovem Pan News - Prédio desaba em Belo Horizonte e deixa mortos, feridos e soterrados. Um prédio de quatro andares desabou por volta de 1h30 desta quinta-feira (05) no bairro Jardim Vitória, na região Nordeste de Belo Horizonte. Segundo o Corpo de Bombeiros Militar de Minas Gerais, cerca de 30 pessoas estavam no local no momento do acidente, incluindo moradores de um lar de idosos que funcionava no primeiro andar do edifício. Uma pessoa foi encontrada sem vida, nove conseguiram sair sozinhas com ajuda de moradores e da Guarda Municipal, e seis foram resgatadas com ferimentos, entre elas uma criança. Pelo menos 14 pessoas ficaram soterradas. Confira ao vivo: https://youtube. com/live/P4N7R6sGDVw #JornalDaManhã · 24 · 1 · 3. Profile photo of Marconi. Marconi Da Silva Santos. Triste notícia, cadê os órgãos fiscalizadores. Principalmente num lar de idosos , os administradores tem que ser punidos.!!! 7mo. Last viewed on: Sep 22, ... | Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDQMsYztAcSICd9p38bxT4oHIBq-rkfckVVHjUdfQWny7BzAyuc_PE6LSzFiViSqTyRIB4r5pGIyOkcLJv2D_5C52CQ-FvOKiLOSaq2Kj-BBeex5PrpXvoxXjynmBZ-P-WbxedvuDA-w1D2OI_kraMKlDvajYdHItJqjQ3lDYZgs791FpWP3815Dg-k0KIhmCeJptCIHstyuK6b7zPtnSyhSxHhIL5dtkFNn4JiGKh5CvKwMA9A3ktLnQF1lFdlsZ23VN8=",
+   "trecho": "Um prédio de quatro andares desabou por volta de 1h30 desta quinta-feira (05) no bairro Jardim Vitória, na região Nordeste de Belo Horizonte. Segundo o Corpo de Bombeiros Militar de Minas Gerais, cerca de 30 pessoas estavam no local no momento do acidente, incluindo moradores de um lar de idosos que funcionava no primeiro andar do edifício. Uma pessoa foi encontrada sem vida, nove conseguiram sair sozinhas com ajuda de moradores e da Guarda Municipal, e seis foram resgatadas com ferimentos, entre elas uma criança. Pelo menos 14 pessoas ficaram soterradas."
+  }
+ ],
+ "busca_ok": true
+}

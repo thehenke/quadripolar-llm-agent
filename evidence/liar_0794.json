@@ -1,0 +1,21 @@
+{
+ "query": "Social Security Medicare Medicaid mandatory spending programs budget debt interest | Social Security Medicare Medicaid mandatory spending programs fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fast Facts about Mandatory Spending - The Debt Dispatch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESL7DVe37B8JnRGSzGvTGzOaUwdil4I7RAKOdenjbMgT6wsg25MmrQ4pJl81syquNZIshv_60db28qrCaC4xNPYchfxnqg34kyFn-9hJx_kmIDWhdz4asJsfc4n-4L31wqGyK0W0oRZtoZb9MJJJOJ8gF6bS-uK5b1tRKS8YU9Rg1M",
+   "trecho": "Mandatory spending refers to federal programs that are funded outside of annual appropriations, including Social Security, Medicare, and food stamps (SNAP). Mandatory spending also includes interest spending on the federal debt. Mandatory spending is typically ongoing and determined by statutory formula, meaning it continues from year to year, unless Congress changes the underlying law."
+  },
+  {
+   "title": "Mandatory Spending Options | Congressional Budget Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG99LIJniU6S5znWm5TgE4CL5TUBgb8MJV7HqwkCbOEMnb7Xxnwjs1LfCh4XyMIaLsBOq2uAk4LYYH26gT_hEzD-x0KFxq3D3glhrKuWyFzadVi4BtbwErN0O7SIQgu5-WWbX63orEwM4okWH5AAHH-DQ==",
+   "trecho": "Mandatory spending—which totaled about $2.0 trillion in 2013, or about 60 percent of federal outlays, CBO estimates—consists of all spending (other than interest on federal debt) that is not subject to annual appropriations. The largest mandatory programs are Social Security and Medicare."
+  },
+  {
+   "title": "A Growing Share of Federal Spending Escapes Regular Congressional Review",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmlaV_h1Z7Y9VqkP_N5mozqJzusYG_ycNkQ8BQFUTKJA7S4g2izATBXZOZ6TUV1jZDAkQD8U4FKVLiIZZ8PHQG30bgHaih1z1KP-bfqipbAgIsnaDCvG_ldi2BlMo6YvQtCoH6Gr_3Pv4COQjdlmhptzLZuvoGw0_eo6dorG2FNdTHw-CRhyHtTdqqBnC-_TZ2JCc4lrPdg6O0Uvu2NHh9RDJJHcYrMymkyc=",
+   "trecho": "The largest mandatory spending programs are Social Security, major health care programs including Medicare and Medicaid, and retirement and health care programs for veterans and government workers. Mandatory spending comprises approximately 60% of total federal spending, and interest on the debt (a nonnegotiable expenditure and often treated as mandatory) represents another 15% of spending."
+  }
+ ],
+ "busca_ok": true
+}

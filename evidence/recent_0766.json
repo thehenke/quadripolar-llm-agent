@@ -1,0 +1,36 @@
+{
+ "query": "Câmara dos EUA aprova projeto data centers custos energia reguladores infraestrutura eleitores | Câmara dos EUA aprova projeto data centers é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Câmara dos EUA aprova projeto que aborda impacto de data centers nos custos de energia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj-cBKBbkJrp_hhMTmF3DZ9QYEIn6ZT9ptYvmMabHQw0JGBzfKkhDIq69HuNLeCflMZKECl8tkRw4eNjCyShvKzzAbOsUIYrzMCiRguyw176xQq9ElJJp9vYPvdvOafGWCS-JwtPybxx_0dMyPNSVaJSW2fP1vOJjIcBNyzoK53h_hcjrHnrv6UdJCGqyM0BCskurdH9a6FXmb28EhPUfBMj9z_Kbdnfqyt_TQOUjQxslCJVJxwvQ7raH8bmN5Dyu1Uv862zxc3NrvQA==",
+   "trecho": "Proposta prevê que reguladores avaliem se data centers devem arcar com custos da infraestrutura de energia para atendê-los. Eleitores americanos demonstram preocupação com aumento dos custos de eletricidade."
+  },
+  {
+   "title": "Câmara dos EUA aprova lei para proteger consumidores dos custos de data centers",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbWN428lE-clOqkTil42kLkB1i-6W8qt15Lv2_f_AIB2byqFNvPopptItolfybibclZQAQgAgWD3-hNmEw2cHTkz0TOmYprSIluRWJeJYJKAvrZiC2-5wngxSDX59iqhOOIziPq3avks2TWj7dz7G6kUxtZoxho3YEe3dHzVHEa71OV-zDXR_BiAboxhP08VnmW65YFthfCWTGr71GhK5CwuEvryqDT3Ctn3UG_V_Mdfdw289ycjJVwJ39y0nZ4fhMlEf0kVtJRw==",
+   "trecho": "A Câmara dos Representantes dos Estados Unidos aprovou na quarta-feira uma legislação destinada a proteger os consumidores residenciais de eletricidade de aumentos de custos associados à expansão dos data centers. A câmara votou 417 a 3 a favor da Lei de Proteção ao Consumidor de Energia (Ratepayer Protection Act). O projeto exige que os reguladores estaduais de serviços públicos avaliem se grandes consumidores de eletricidade, incluindo data centers, devem arcar com a infraestrutura adicional de energia necessária para suas operações."
+  },
+  {
+   "title": "Como os data centers se tornaram uma questão política nos EUA - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7asKO1dNMlSN9EbJDr8NAXcDipC2HTetZ-0b9fV7mCLHUvHGn1NLoLYAufadzKeIjqIu91Q7GitluoOjyW5s7KQmMwohopt4TkpwUK-PMe2HaESgVSKMcGZQMX8A604N3MGuZdiC1oT_e2Nsy33jN_mv2zshQfuZhxmZ8SBrMG9tMw8C1l3aCUSmVBpUsP3oUuZTvO065kvJp7LLCQLtkU0Q=",
+   "trecho": "Em julho, a Lei de Proteção ao Consumidor de Energia Elétrica (Ratepayer Protection Act), criada para limitar o impacto dos data centers sobre os preços da eletricidade, foi aprovada sem dificuldades na fase de comissões da Câmara dos Deputados dos EUA. Pesquisas recentes apontam que eleitores norte-americanos são contrários à construção de centros de dados locais e os enxergam como prejudiciais para o país."
+  },
+  {
+   "title": "Câmara dos EUA aprova projeto para repassar a data centers o custo total de energia - acessa.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8W7sX4yHIY_8LI9qFCzVRna_wigUpHModG9eoZgtXaB6NTbNP_eFFVYZjUqk65Y_Ew2il-XgE5IB8oGDWEjO5Csq1PbDy3P2oO0ZNCtpWsjg_1TFttpkN_xOhedgU73qIjBFeP07KnD9QuqxrtKeFWn5AXwiepB6OQa9YVdayUYN322kYvkbcdFWBBtY3Fsb6eaNtK1c4J_Y2O9P3RpKpSnQ7-whPSdKXcZ-nnjIrTR6-RX9N4BeS9mqoeTxzp9aphBI=",
+   "trecho": "(September 23 2026) A Câmara dos Representantes dos Estados Unidos aprovou na quarta-feira, 16, por ampla maioria, um projeto que busca fazer com que data centers de inteligência artificial (IA) arquem com os custos elevados de energia associados à sua operação, em uma tentativa de responder a uma preocupação crescente do eleitorado antes das eleições de meio de mandato. A proposta passou por 417 votos a 3, no que era esperado ser o último dia de trabalhos em Washington antes do pleito. O texto determina que reguladores estaduais de serviços públicos considerem um padrão para que concessionárias cobrem dos data centers o custo integral da nova geração de energia e das melhorias de transmissão necessárias para atendê-los."
+  },
+  {
+   "title": "Câmara dos EUA aprova projeto para repassar a data centers o custo total de energia - globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgvt2DUexQeC2puR3PgARNRDOKmxye52m4cJWwLOcCGuNUPzbW3Qggt-QEuO3k2bR9uXRBZpptAyj7dngeF3BVjoRoLCeDECS4JS9AagT0c7cvS81rnS6llRyfxqvThjkMUeYUCF6R88ZwLv9f_7XOfOoOq9FiGx4SEN9GN5sNS2RrL0kpWbFLCeN34-6ZVdrPwblJlf2k3Z381auWu4mCG9aZeHKXVAWe15uzKkf3trvXIrs4MW3o5VNxRbYbWb_eHLG5LvlsCV7Zxw==",
+   "trecho": "(September 16 2026) A Câmara dos Deputados dos Estados Unidos aprovou nesta quarta-feira (16) um projeto de lei para proteger as famílias dos aumentos nos custos de energia elétrica causados pela expansão de data centers. O texto prevê que reguladores estaduais avaliem se grandes consumidores de energia, como data centers, devem arcar com custos de criar a infraestrutura de energia para atendê-los. A proposta batizada de Lei de Proteção ao Consumidor de Energia foi aprovada por 417 votos a 3."
+  },
+  {
+   "title": "Câmara dos Deputados dos EUA aprova projeto de lei sobre data centers - bntonline.com.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqVW8l5qkC3sin8IXBFtQnU-knRDQl6RWzomIQVzADOxGMgZEW1_71vd3vCz057OKW0cdJSo0BeBw6zIejZlat0egn6rSEnPs9vm8JzVqkz1fR0TSLlUrvI7HOEwn7dDW0cVBQjmu26GQE1Ocj7UwqIzEW4-4SFidenSkuXO1eKgv0eUxpbaQBGK6RPONnw55TgQfTDsGtqaRU",
+   "trecho": "(September 17 2026) A Câmara dos Deputados dos EUA aprovou o primeiro projeto de lei que trata do impacto econômico do crescimento acelerado dos data centers. A votação reflete a complexa dinâmica política em torno do setor, com preocupações sobre custos de energia e apoio público limitado."
+  }
+ ],
+ "busca_ok": true
+}

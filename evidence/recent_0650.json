@@ -1,0 +1,21 @@
+{
+ "query": "São Paulo alerta vermelho onda calor 30 C cinco estados previsão meteorológica | São Paulo alerta vermelho onda calor 30 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "São Paulo e mais cinco estados têm alerta vermelho para onda de calor a partir de sábado (26)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiIYVwz6QffxJZUcm4EGO7pwcSRpSlaQxP-UqEOhKTOk9e49SoRdtYCQys6l-dkDECqXPz0KSPd6IkI1HbSVBFHkt-XE_Qk-IB_SR6a_ikwWy6YHk7IPiitei12cab9Vr5F8bWDvLJK9Hc3tv01gpCB-ZkW7ytmTPACtiJFtxwv8_WOAFgNZiO1Cm3rSdBO_NBMistxmFk8c3kfnzhI0MvopQuOAddzCiIoOOHYuWptfQZCuGCYa47i2TMHGMEb7gxKs9E7wBf5auAbS8M",
+   "trecho": "São Paulo e mais cinco estados têm alerta vermelho para onda de calor a partir de sábado (26). Previsão indica que temperatura deve superar os 30°C até a próxima quarta-feira (30) em São Paulo. Em Mato Grosso e Mato Grosso do Sul, os termômetros devem indicar marcas superiores a 40°C."
+  },
+  {
+   "title": "Previsão do tempo: Veja regiões que serão afetadas por forte onda de calor nos próximos dias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOLp6u3VBqUkPg_OOzH6KftMQHoYMc4JFYHwGs-KhoAx9bLsQgaC9GqSawR6_-lS_caXiMn-b6sysw3u5KO4pJTxpifbOIHduLZV4fvT_cMMOaxmcVRBXSO2SP8lUsRHbV7SKM3jGj_9glim1sqaytdvAFiY_DeraZp5GwF1I94OiS1FEbSeNfxcDlPfUL2jyp3Ht3FrugZbH2W9NOZ0fZKsVKBsGLsg4JAVVIkqSp3kJW-f8O76Oy-fMXL6SlVQ==",
+   "trecho": "Alerta vermelho do Inmet mostra que São Paulo, Rio de Janeiro, Paraná, Mato Grosso e Mato Grosso do Sul serão os estados mais afetados. Todos os outros estados afetados devem registrar temperaturas acima dos 30ºC, e a onda deve durar até a quarta-feira seguinte, 30, de acordo com o instituto."
+  },
+  {
+   "title": "Onda de calor: SP tem tarde quente e perto dos 30°C; veja previsão - UOL Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-M93HvZIqau14s52taispeJK3xqKZTP2FMo_sFel4zz9MhuPky2BaCfGmIJ_2TZskMs0auTVtUzMNIoiI30SScdgEsT9EHE50pTwrVp1u3JLQ3Pd75sUjxfHM9-Edo61ssaN09r8lvkB7qPeE--M8jajOSJg13Ol4VzomtPk0jugakbNrbH7S2KldCt2YBT9d7WY3a7Bnjcc3QTOi29SiZsoaN222YX_Jle3Apxy3VbPwASwNvQLGDwW46VkF5kna5jVh",
+   "trecho": "Em meio a um alerta vermelho para onda de calor que afeta São Paulo e outros sete estados, a capital paulista começou a tarde deste sábado (26) com o tempo seco e temperaturas próximas a 30ºC, segundo o CGE (Centro de Gerenciamento de Emergências) da Prefeitura. Alerta vermelho, de \"grande perigo\", atinge oito estados e vai até quarta-feira (30). Aviso abrange áreas de SP, RJ, MG, PR, SC, MS, MT e GO."
+  }
+ ],
+ "busca_ok": true
+}

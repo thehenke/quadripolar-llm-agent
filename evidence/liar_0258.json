@@ -1,0 +1,21 @@
+{
+ "query": "Florida violent crime rate 1990s violent crime every three minutes citizens safety | Florida violent crime rate 1990s violent crime fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Charlie Crist says Florida was No. 1 in violent crime in the 1990s - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-5OhZ18DAqqiPXOmYp6oJ5XBY8ytu8aTksxM8CFVgOmRVaxrFe5R9Fbk0bd_2u6WgP496v4QWRRwb2tEnFv2vmTWU5HGdv1CI8qgT6cimw2wwu0qnyA0IdVmgMzjae9f3emRvybEyuK_CHmLs99SSqCRjb_LlpMCUvAI-nFFzqLr3wg-oxUdS-kqdsQVVAgVUgfZTXBce0vS-a-lPvxFBCt1C15dSXB4=",
+   "trecho": "Crist said, “in the mid 1990s, in our state, we were No. 1 in violent crime in America. … The only concern I had was for the citizens of Florida, who were subjected to a violent crime every three minutes and 45 seconds.” Crist is correct on both factual claims. Florida led the nation in the rate of violent crimes per 100,000 population in the mid 1990s. And Florida did see a violent crime committed every three minutes and 45 seconds. In fact, for many years in the 1990s, a violent crime was committed even more often."
+  },
+  {
+   "title": "Florida Has Ranked Among the Most Dangerous States in the Country for Decades",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6PtwPJCWzznWGlEYqlnd0wuk5zsegt81SAuWj85bCUBJlS9N8nPq2lGSg73zi3HTsMOzoLA0v_p5-z88-GWLzR28QYCj1S2NptLb3z-tmRccMpwRZREnQc_p2WcJPuTw8x0nVs532P-_YluV5U52unSEnRcn9LvF7KKqRQUPx7AbS_EfVhUU_oRJ8QoY1iYQrlNXUpqK3lVzi3okdyqMuYnHp0qHJxbAOaz_1PyLdhgfT6BtG0t5h",
+   "trecho": "Nearly every year between 1995 and 2020, the violent crime rate in Florida exceeded the national rate, often by a wide margin — and from 1995 through 2008, Florida's violent crime rate ranked in the top five among the 50 states. Still, like the U.S. as a whole, Florida is much safer now than it was in the 1990s."
+  },
+  {
+   "title": "Florida Crime Statistics | Criminal Defense Attorneys in Pinellas County - Goldman Wetzel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvacY2ftCreJ_soxoXnEzl4FHHVl8HAYl-IVeb89_S7Z7baZMjbT4eztkjXAVfYGLfMYQOai6rhsw7ZvOyM7Y26RxCAvJOpmW85LzM-AluYqnOdWUzpTzAxBINY4agOEkQx5j9V6ACLl9k4cEwy3OR-g==",
+   "trecho": "As for the violent crime rate, Florida ranked in the Top 10 states with the highest violent crime rate from 1960 to 2014. In fact, it ranked #1 for most violent crimes for 12 of the 13 years between 1985 and 1997, except for being ranked #2 in 1989."
+  }
+ ],
+ "busca_ok": true
+}

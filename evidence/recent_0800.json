@@ -1,0 +1,36 @@
+{
+ "query": "Homem invade pista aeroporto Guarulhos Airbus bate invasor decolagem voo cancelado pista | Homem invade pista aeroporto Guarulhos Airbus bate é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem invade pista de Guarulhos durante decolagem de Airbus - THMais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHwWborslKRit_faBHzsUmQZSj66UJXrz80xXMkCnSOam1k366ftGr4_VRcZIibXsV9ianHHt79ceM27jfZNlPgjXUbkWX5nBsQ4cTw7VEjg-CN98le1tqCq0vLQLPjRRYHKXH6JlYw1YgadfNE_5WJsfFmf_oDvowm17v4_KIxhHXu_UUvoyH",
+   "trecho": "Um homem invadiu a pista do Aeroporto Internacional de Guarulhos, na Grande São Paulo, na tarde desta sexta-feira (25), enquanto um Airbus A320neo da LATAM realizava uma decolagem. A ocorrência provocou a interrupção temporária das operações e mobilizou equipes de segurança dentro do terminal."
+  },
+  {
+   "title": "Invasão na pista do Aeroporto de Guarulhos suspende voos e mobiliza segurança",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHETPcFhG5pCsGFUSYA-szE8oFjsV9Gz3atSl_eoVMsO4D3-B8I88Jco0buvHr9f1HtQ0ojfudBcv61av-aIsiEn78sV9VnVxG-JZzr0TH7ZT41qaRzAehgrCsKBZ3VvBuhcxjJmRXhboZThmrOnlOfSgSwglBoCv62mvRCFcNWV183OvKxhSY=",
+   "trecho": "Uma situação de segurança inusitada e preocupante mobilizou as equipes do Aeroporto Internacional de Guarulhos (GRU), um dos maiores e mais movimentados do Brasil, na tarde da última sexta-feira (25). O incidente resultou na suspensão temporária de voos, gerando atrasos e transtornos para milhares de passageiros que utilizam o terminal diariamente."
+  },
+  {
+   "title": "Homem invade pista do Aeroporto de Guarulhos e mobiliza segurança - NC News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE9-GBiRwlwYSmCuwY3jy9WHN-0HaLkQEYCaKV_cQdE4eL25Je06NtfMRBNR0c9l-LnuzxZKwsTz5ZexMEOis0qd-MsRDIWXqMuwQ1KR73bDX-Fiu__jmfeABjci66yXUUQhOor5BPk6rXrvED3Bsn9e7oYFPgFQG-BuUY3aJDbvsDQXrsjkaf0BLWxllbFOpEzD9VolBOiG6eONjUrw==",
+   "trecho": "Um homem invadiu uma das pistas do Aeroporto Internacional de São Paulo, em Guarulhos, na tarde desta sexta-feira (25), e mobilizou equipes de segurança do maior terminal aéreo do país. Segundo informações especializadas em aviação, o homem chegou à cabeceira 28R da pista 10L/28R. Naquele momento, um Airbus A320neo da Latam realizava a decolagem do voo LA3568, com destino a Porto Velho. A aeronave deixou o solo ainda no primeiro trecho da pista e passou a uma distância considerável do invasor. Não há registro de contato entre o homem e qualquer aeronave durante o episódio."
+  },
+  {
+   "title": "Homem invade pista de Guarulhos durante decolagem de Airbus",
+   "url": "https://thmais.com.br/noticia/homem-invade-pista-de-guarulhos-durante-decolagem-de-airbus",
+   "trecho": "A invasão ocorreu por volta das 14h20, quando o homem conseguiu ultrapassar as barreiras de proteção do aeroporto e chegou à região da cabeceira 28R. Naquele momento, a pista estava em uso para operações de aeronaves. Enquanto isso, um Airbus A320neo ..."
+  },
+  {
+   "title": "Homem invade pista do Aeroporto de Guarulhos e é detido pela PF.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKoTVLmFhaGL3suJV3wP0c_iH51_LiJAn6yqRDrmYEav_J5PfsToYcYl1Lgc-jhKhLg6aZtf9Eju2MDRjK3EJlU4tWclQa56iN6YpvqBKku-qTkuVHUZscNgwF2d-HHcHDRxIR75yVjUhLxiqBlhrV6YI0uFcaEsWLlGv6LjzDnZyl8g2RrOLlOMy9eDUgmICzOkkJDoA",
+   "trecho": "Um homem invadiu a pista de decolagem do aeroporto de Guarulhos na tarde de hoje.O que aconteceuUma pessoa não identificada estava transitando em uma das pistas do maior aeroporto da América Latina. O episódio foi registrado por câmeras na tarde de hoj."
+  },
+  {
+   "title": "Homem invade a pista do Aeroporto de Guarulhos e atrapalha aviões.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeHA97rHO0LCtC2CRFImXSQjLM5Drp3UFmW-ucSCeZNkF2EzYHQnNK9b6drJT9vFuHjQjM5hz-Y-a3fT-VXmtYWL_cWXbLnvErPdp9ewM4trRw-joPQkZvanKaMqhiPRneYDFxIRhXbpgv60WpX4Yh1X8LMv7MNB9NcirEULVciS9IIYIn6d4ofc1cbEqLM3sVew8o3yEfhQPQ9od8wxqaMaASFCDLBmLL-epXSg==",
+   "trecho": "Vídeo mostra o momento em que uma pessoa é contida com a ajuda de viaturas no local; não há informações sobre a motivação da invasão."
+  }
+ ],
+ "busca_ok": true
+}

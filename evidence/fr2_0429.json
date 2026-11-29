@@ -1,0 +1,36 @@
+{
+ "query": "Pequim Xangai não têm casos coronavírus China arma biológica boato | Pequim Xangai não têm casos coronavírus China é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE mensagem que diz que Pequim e Xangai não tiveram casos de coronavírus - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLE42SVb7eh2u-Mjetue1s3B_Az5l99JtSl8dFCH6NG10k1CWAgkPUVwK7vcN5f2TR8q0PXog5wehucP9q-1XjOmHXHiG7ejGYScAHkUcG2p8QCpnlWpx0J0pYTZI0056tUR0r4-sFmiZ6SogjeYICAoZTXCboUytLdutlKbzIItsT5jLMJAP6qP0KelZYR8EEg7Wja0C-e4zVuT0ynUsAewvnpaAvRlQz4Rk-jTaTOXHbvB24QoOuvJTYX09Sn_QdnGg=",
+   "trecho": "Circula pelas redes sociais uma mensagem que diz que não houve casos de coronavírus em Pequim e em Xangai. E que isso é a prova de que a China criou o vírus em laboratório para espalhá-lo ao resto do mundo. É #FAKE. — Foto: G1 2 de 4 — Foto: G1. — Foto: G1. A Organização Mundial de Saúde mostra em seu levantamento que houve 580 casos confirmados em Beijing (Pequim) e 516 casos em Shanghai (Xangai). O baixo número de casos se deveu a uma medida extrema de isolamento social tomada pelo país."
+  },
+  {
+   "title": "Pequim e Xangai não têm casos de coronavírus porque China criou uma arma biológica #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7O2BfKwMortWPRS5TpOd6Kc2Du0RU_bY49tTzcp61m2xHT0RKMSdTThkTdFvgP8Q_NXiQXC204Q57C_NtEtLLQoEBkNI-S-XYzXX8HHn5jKUf4aFayPSnEHO3u1qEEg7CiWuPJXlibEG6UpyXkSlCqb4U5N_Os7nu6Gm0ilaGgGtoCtdX0yDjtPz_9rhIQY-b8V7-T5xEJ9tQ0dQ0u_Q=",
+   "trecho": "Boato – Acharam a prova de que o coronavírus é uma arma biológica criada pela China: as cidades de Pequim e Xangai ficam ao lado de Wuhan, e Não têm casos da Covid-19. No meio dessa crise do novo coronavírus, o que não têm faltado na internet são informações falsas relacionadas a teorias da conspiração."
+  },
+  {
+   "title": "É falsa a corrente que diz que Xangai e Pequim não tiveram casos de coronavírus - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSIbyY4NkEr1M5-Y05dM2IcBH9iLvxYsJiJZbdDHpT0P2iXve97f6C8a97ZfvSc_EVhuqwPz6_4HZKWfG4KOMGmkxo2YLZZKk0i250SRrEUqVglq1vzbQZFw_PCxrGd6Jot22GmMr9Z4n2Z8P4JaBGfxs6n7fz0x2LumNyiQnQY1A95EOu41F792PsqgekeGVxYoIAuadyApAXALjHI7fHoOf8Q4FioBYrNDHnLIPDaJVOMiNAheM=",
+   "trecho": "O conteúdo falso também diz que o vírus é uma \"arma biológica\" criada pela China para destruir o mundo e sugere que o país asiático \"talvez também tenha remédios que não está compartilhando\". No entanto, segundo pesquisa científica publicada na revista médica Nature Medicine, o vírus não foi criado em laboratório."
+  },
+  {
+   "title": "False claim: Beijing and Shanghai are untouched by COVID-19 - AFP Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP8u9ZV7zCblEcYaLhSckTUXl6GFUybGgEjUDo_DQO0prwNm91MGo87tNRWM5Nrgg6FJ4P_kc26Z08VwoDyno-u7x-8SwA71-D4Kv_LMTVeI2AsMhvJfK5p13KVadJRtmCV2LvEPChjiAOjZcEbLNBFgkHnk9Qcbxv6vyowrNwX2E-OvIDfF3u4Ro4",
+   "trecho": "(April 13 2020) A claim that the novel coronavirus was never detected in the major Chinese cities of Beijing and Shanghai has been shared repeatedly on Facebook, Twitter and Instagram. The claim is false; both Beijing and Shanghai, China's two most populous cities, have reported confirmed COVID-19 cases and deaths since January 2020."
+  },
+  {
+   "title": "É #FAKE mensagem que diz que Pequim e Xangai não tiveram casos de coronavírus - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZx8gfI2bTlXTwHvm_cYQ2VPQRLRdfmYtYmJoqO0QbS3ONhFF33aVxASFbCIMF_Ch8s9rlFXydY4pJntx9W_bXWzJx_iZfe9-lyLqLevx_LTZ0Mf2Gh_USbpLNKapAHmtnNvlse6mz9TX0p6-OFxqxipsQJVhSUOPNs8H4tdyJC0Jz_H2Y_N11Rr74KSqOVRWnRD0WAcUPwJTWwbCjNSLHJSmiu72ITVfRXoFWUD--m_RlWKHqDnirCOlT5HTGJCX2dQ==",
+   "trecho": "(April 02 2020) Mensagem diz que principais centros chineses não foram afetados para validar tese conspiratória de que a China criou um vírus para obter vantagens. Estudo mostra que vírus não foi criado em laboratório."
+  },
+  {
+   "title": "É falsa a corrente que diz que Xangai e Pequim não tiveram casos de coronavírus - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTQuoSCyTuX8a4qMSh8zhSKIBXIr72v_R7pWLJ40pn3MGakeKI4WfI0_yaHhOtA1dGJ3y0T48erHzvQkdBBKo4BJC6q13eqkwVNZEWa9wbkXMlYtKD0q_oYav2KheibkkhpME5zpqe6yY3NpN4A7JDmlFK9Yd_eNQAlhoJmJJG_qFIVKKCCdIkSvuYFLB2huhOdagLousbl3GbjKCsZcS-r2j5jrfEHAhFfNJiyaHpOVwWv_fH8A==",
+   "trecho": "(April 03 2020) Esta checagem foi produzida pela coalizão do Comprova. Leia mais aqui. Uma corrente que circula nas redes sociais afirmando que o novo coronavírus não chegou às grandes cidades chinesas, apresenta uma série de dados falsos para tentar comprovar que o vírus é um \"atentado terrorista\" produzido pela China para \"criar pânico no mundo\"."
+  }
+ ],
+ "busca_ok": true
+}

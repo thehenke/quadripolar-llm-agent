@@ -1,0 +1,21 @@
+{
+ "query": "CPI Bolsonaro tratamento precoce auxílio emergencial 800 dólares governadores prefeitos Renan Calheiros | CPI Bolsonaro tratamento precoce auxílio emergencial 800 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bolsonaro chama CPI de 'vexame' e insiste em críticas a governadores e prefeitos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu0JRHBvfFmRBPJPsPPlwQzJkasrVz_DnGVYM0Mxechzj5Urz6mNrRFn1ESQSgpAt7V1xCWKSNrJYsI7e9gzSw7uN7YKC7Rkv_EzNTLTEmgDT1RzMZT5UwHdlN7dAlN5RM-8oy3tYMuTShsQN1jsHcQo0Z3dPmfsKtG3hGa6FIVLDMLMkk54DYhMgfYRR-k8K7BO2oboXX-DQVIYpzQ9D6Nhbv-moG-DKZz7R1A9JPmw==",
+   "trecho": "Em sua primeira semana de trabalho, os depoimentos prestados à CPI tiveram como foco o \"tratamento precoce\", defendido por Jair Bolsonaro. Aos senadores, os ex-ministros Luiz Henrique Mandetta e Nelson Teich relataram a pressão do chefe do Executivo para que o Ministério da Saúde defendesse o tratamento. Já o atual titular da pasta, Marcelo Queiroga, evitou se comprometer com a defesa pública que o presidente faz da cloroquina. O chefe do Executivo ainda ameaçou usar a máquina do governo federal para investigar o governador de Alagoas, Renan Filho (MDB), filho do senador Renan Calheiros (MDB-AL), relator da CPI da Covid, que tem se mostrado forte crítico ao Planalto."
+  },
+  {
+   "title": "Na defensiva - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR2wXicq8DE4I8zJIiTF9G68XkS_wBjUgQUpzDkH1SF3cxXeSMEJz0NwadwuFx_DodxO6jN3YMPOLJTdpSetNsBd8Y1_mDmeIKAf7AKRH0ufcOppZsyiltg0SWXX3Ay0TROHca1cKkg-8Y6pmOBb6wC2GH7fzVVe16wneLrpJAVbmMfNGhWKEWpbKmtXDpRtwFA8VxFQpvsQ8=",
+   "trecho": "O plano envolve até a tentativa de interlocução com pessoas próximas ao senador Renan Calheiros (MDBAL), indicado como relator da comissão. Nos últimos dias, o governo procurou uma aproximação com o ex-presidente José Sarney, que conversa semanalmente com Renan. O presidente Bolsonaro também ligou para Renan Filho, governador de Alagoas e primogênito do senador. Para integrantes da CPI no Senado, a operação montada no Palácio do Planalto já era esperada e o objetivo será tentar desviar os assuntos para as acusações de corrupção. No início de janeiro deste ano, uma equipe do Ministério da Saúde visitou unidades de saúde no Amazonas para “difundir” o tratamento precoce no Estado. Documentos colhidos pelo MPF também mostram que em meio à crise no sistema de saúde local, o governo enviou 120 mil comprimidos de cloroquina ao Amazonas."
+  },
+  {
+   "title": "Verba federal ajuda a pagar custeio e 13º nos Estados - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyN0NOk-A5LJhokrnVX0OdyKHnx7Dzpp5cNldGf1KztuDTnMOtqbdmNrrDerjOSSeLF3xSVOsXkRwrkbPsNyJxAnzqB6rYGPVrEX99qA0X0abeLKDExhDalmFAHYK7C_h9FDPFqAvlR18578oGHL03zD3vTzOPODnU8730LZnLFlqY5FeFHMmgyh00kuDJXngk8IOJXTECfHA=",
+   "trecho": "O presidente Jair Bolsonaro usou o fato de os Estados aplicarem recursos federais para pagar salários e outras despesas como argumento para pressionar pela inclusão de governadores e prefeitos no alvo da CPI aberta no Senado. A ofensiva foi bem-sucedida. Agora, porém, Bolsonaro poderá ter de explicar a veracidade dos valores dos repasses que costuma publicar nas redes sociais, se isentando da responsabilidade pelo colapso do sistema de saúde nos Estados. Essa será uma das linhas de ação da CPI, que deve ter como relator o senador Renan Calheiros (MDB-AL), crítico do governo no enfrentamento da doença."
+  }
+ ],
+ "busca_ok": true
+}

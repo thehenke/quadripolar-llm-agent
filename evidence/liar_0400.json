@@ -1,0 +1,36 @@
+{
+ "query": "Medicare rate cuts seniors doctor hospital prevention services | Medicare rate cuts seniors doctor hospital prevention fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Medicare cuts to physicians threaten patient access and physicians&rsquo; stability",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTeZXnzBPI6Gm-Thek3swjj1RMLhMBl99aJI_jpc1RzOIeBlzs-qz4UFGb0d4pZLWZSAKnu4_ciBI3D6A_AO6YwpIDPAFWiZ_Y5yToTNsFUJzBn942RuYWldjC6UA50vVzVtpb8hfJxBu1F1idB_sQS2jIlhZsdA4ebc78gkZh57mYp9drpkepP1GIsIIQ1PftAKc-ldj5jULpV4-bl0xWhiG9PKSSuQ6I0XlmT8g=",
+   "trecho": "CMS has announced this slash in Medicare rates for physician services despite the other fields in our health care delivery system receiving upward payment adjustments. It just doesn't make any sense. Not only do doctors deserve to be paid fairly for the cost of the care they provide; patients deserve the consistency and predictability of reliable health care services. For that to be possible, we must work to ensure that all physician practices are able to operate in a financially sustainable manner."
+  },
+  {
+   "title": "CMS Modernizes Payment Accuracy and Significantly Cuts Spending Waste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrT1Ou0h3pyPhwWa3sQJsTfiBOPFum8EOorMjoYNODWoBuArCRztvGROcjd_VCQkdglwK_aLcMdehqK2PRKS2pW_yrSlWzizx-9XqTXwEVOSnsXUTvudTHoNoIUh4Rsge0cY-SYE03-ePLA1bsGQiJO18dTE2SZSk38eZ22GWMKUUggdLaUo-AB9Md3m4vr_Ee6gEh-nLut_S_7Iq9uhqpR1hVSr7bIg==",
+   "trecho": "“The actions we are taking will improve seniors' access to high-quality, preventive care that will help them to live longer, healthier lives.” Modernizing Payment Accuracy. In the CY 2026 Physician Fee Schedule (PFS) final rule, CMS is finalizing a modest -2.5% efficiency adjustment to select services to better recognize that some services are likely to become more efficient over time, as compared to time-based services like office visits or behavioral health therapy."
+  },
+  {
+   "title": "Cutting Medicare Hospital Prices Leads to a Spillover Reduction in Hospital Discharges for the Nonelderly - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRYkKN1A5BjtZUwzrSDaWDhJw6PvT1u8WzTHPyAZjR0SPYotOUnzod8YgGGowQduNYQBfWZnSGGv0wnK-KTEb9sEiFm6WITMVgU5He_h6ibaxSazr3QNBU3oK_lnGyeyaceu7Xw7Tg6E9Edg==",
+   "trecho": "Congress has on several occasions cut the prices paid to medical providers to rein in the growth in spending on Medicare, the federal health care program for the elderly and disabled. However, there is little consensus on the effects of such price cuts. Some argue that medical providers respond to price cuts by increasing volume or raising private prices (“cost shifting”), thereby negating Medicare savings and increasing private costs (House Budget Committee 2012, p. 48)."
+  },
+  {
+   "title": "More News | Fix Medicare Now",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO_Zq8Qln5-okJQdAUUNmT1yTvw8B9AmGBDsXF1RNhjW7-iu72L39rrBln0p-iVA28sJ5H47DDCs8wgCa-j660CJCRNn6jVzD0Y7wnlVI6hxjrqmk6ckgJS3I=",
+   "trecho": "The Trump administration has released Medicare's proposed physician payment rule for 2027. Buried in the hundreds of pages of technical regulations is a familiar outcome --- another cut in what physicians will be paid to care for seniors. Under the proposal, Medicare's basic payment rate would fall by as much as 1.7%."
+  },
+  {
+   "title": "Feds propose some Medicare reimbursement cuts. Oklahoma doctors say it will endanger patients. | News From The States",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUtbQvxoj0NGz5g_pT8tx3NbpWmcOxeZyyWvGUgO1IE1h_1pXxYwsuvpRd0_gZuIms0M9GDF3iSbOsMQcl75euaFsChFvX112lDUEEJaKd6dSbn9TgBC7pGhREfQJR6XUy5NQwowbU34gHfQ1eCDSdfe9jWaxNkkej2QEoHW6vPIEZY77g8sk_tpWj3PAeD4VVSf9gv00QVWB_igDRo3i9eGzX_5SsKbA1CzqKuhcYvCiti-OL38IY",
+   "trecho": "(September 11 2026) The Centers for Medicare and Medicaid Services (CMS) is proposing a significant rule change that would mean physicians receive half as much in reimbursement from Medicare for services provided on the same day as an office visit."
+  },
+  {
+   "title": "The hidden Medicare cut quietly killing private practice - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN49RRvDb6_-eEpA1hEKDsb_uTCFYYDbqHAl7iRAWA98IGn4n-OXJlEpjvaSJjmuPU8sjl6Or1sYn4oiHVsQHbyyDkHJiYohiOYYn4dogDmYD_K0BaADSsKLKjAlK-cP2g0URMqwU=",
+   "trecho": "(June 23 2026) i decided to share this for two reasons most paroially for all of us as practicing physicians this was a somewhat unexpected really unprecedented you know cut in physician reimbursement aimed mainly at physicians practicing on on the inpatient setting."
+  }
+ ],
+ "busca_ok": true
+}

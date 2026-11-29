@@ -1,0 +1,21 @@
+{
+ "query": "Ohio school kids subsidized lunch eligibility record 4 out 10 | Ohio school kids subsidized lunch eligibility record fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Data for Free and Reduced Price Meal Eligibility - Ohio Department of Education",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpUIku7nFLCT7TPtAKFATHi4_DCAFg5Ddvpm2htyXrp0tKxNzZWVzBR_j8rArN8o_oMs6du92DM89PI1Thq7o3liXuaw1K3E-F1stg10zRBOqyq5SISiJ1W-Ho4tNUZkoQs0uhFywdK8a_Ir2XTCSbGHGg_ra2B23Vzwi6vY6QPW5Ec76MS0SWNTc2DuEWQxTEk4lB9d_hSgoyfehWzxWcloPcbKaZCGkaGVhial04UqGHSjfC0FUFx7Pis_SqBZgpW0L86lJ_1Fjxhk3Mk5IcWqd_IETU-1dpzMW7pQ==",
+   "trecho": "(February 13 2026) In October of each year, Traditional and Provision 2 NSLP sponsors report the current enrollment (the highest daily number of students with access to meals served) and the number of students eligible for free and reduced price school meal benefits on their October claims for reimbursement. The October data is published on this page on or before Feb. 15 of that school year."
+  },
+  {
+   "title": "Data for Free and Reduced Price Meal Eligibility 2025-2026 - Ohio Department of Education",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0XbOnFjgo83ynwrL85dg1POQ0jAO7C8ZudBHk2tRkpssjqiYutvO7_WVzrGyfxLLMpLvZa611f57yn0X6i4UO3kCUrZQy8ble7lRy9pvq7HDkpyCllQOzhH0mjgA1VDvHWyMrnhytpJlaRynq_Y2ZFeTvM9begZ0iTFLKSsDRWtM160rzMQVImhVDv_gcHc8BEiJZ_kOEyHL21A_iMZs7_3DPqxis-5NAi5a2nYAKNnniTedo8unFP2M88ENzKE40PwsmsNo5DqqwMqREOhg4w3c2HTFiGJ2JCEA3KpjEFMLIzeoy1smuyk581qPT8rIJEQH3qfuL-I0Zovo-85Juc-yvC1VnwD69nXCyMNKrznD2B8isWwrupHdvsshEOqBjPeP2NygOU1AAnnwktoMwfmhelUFKu2BsaQ9gar3pJLtY",
+   "trecho": "Each year, sponsors of the National School Lunch Program (NSLP) report the enrollment and the number of students eligible for free and reduced price school meal benefits on their October claim for reimbursement. Applications and claims for reimbursement are reported to the Ohio. Department of Education & Workforce, Office of Nutrition via the Claims Reimbursement and. Reporting System (CRRS)."
+  },
+  {
+   "title": "Ohio Free & Reduced Lunch Income Limits 2026-27 - DaycareCalc",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5XlxhsK_M6Cf88vGflYrwEl9EmJR0K8aobRR7aTUJ-i4ior-lsY17f-AOTug24km_N7cn6K0J3iIUzmv4pHok21zG2bSLBE8Cj7WDaOAPZZSXi_DEByOxdxrABzP7944Bx-v8FKRwZHVhI9DLkAQ=",
+   "trecho": "The Community Eligibility Provision (CEP) lets high-need schools provide free meals to all students — no income check, no application. Schools qualify when 40%+ of students are directly certified (SNAP, TANF, etc.). Even if Ohio doesn't have statewide universal meals, your child's specific school may participate in CEP. Ask the school office: \"Is this school a CEP school?\""
+  }
+ ],
+ "busca_ok": true
+}

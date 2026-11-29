@@ -1,0 +1,26 @@
+{
+ "query": "Texas created 33 percent net new jobs nationwide 10 years | Texas created 33 percent net new jobs fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rick Perry says Texas accounted for 33 percent of nation's net job gains over the past decade - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHKLlLeZHyf2m1SjMOI5hiYYVFR_xm85h4iQR5aGS_ozomvqOp2ZjxYjASQj3pAVoCdgsrWbbI69Y273Ps0qqRgWq3wWX9gasO33MUT4cAfIa8iQAQ7TTUwsT9N8rURMyc9_MX8qKXJp-TGDZrqMR6jVjzIXkRrSo4AvkEUWpEiw7t4E6rMNemqqq4kfNP2VNCFt0NpedMcR1qvrgbhM1qJdTXcMjt",
+   "trecho": "(May 09 2013) In a May 9, 2013, advertisement, Gov. Rick Perry offered President Barack Obama a “handy checklist” about job creation to take back to Washington, D.C.. The ad, which Perry's campaign placed in the Austin American-Statesmen, said: “Over the last 10 years, Texas created 33 percent of the net new jobs nationwide.” That conclusion is supported by comparing state-by-state job gain estimates and a separate calculation of net job gains nationally, both by the federal government."
+  },
+  {
+   "title": "Rick Perry says Texas accounted for 33 percent of nation's net job gains over the past decade - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD6m_xDYDss3gKMPa0mm0oUqAgjVc24lujIU5VUW1_eSfoBGwyI70M9_cWs5Uvq-LN_2LrbrQf699i2dfAtY84jG-1AtR8e8R-TibuznOpNNcFxeP8shj2OwVXmsWUbDxWLRi9r8jVBFf34sCjykummHOezDbi56gX5QzTBjxbzBl8fwHBd9kLOrUScf_wZuL3ykCg7bbLZ4bc0b-NA25Bw2pc4c1EPw==",
+   "trecho": "(May 09 2013) Perry said: “Over the last 10 years, Texas created 33 percent of the net new jobs nationwide.” That conclusion is supported by comparing state-by-state job gain estimates and a separate calculation of net job gains nationally, both by the federal government. ... (May 09 2013) Regardless, she said, “Texas has been a very powerful job creator; during the period, the state created 1.75 million net jobs – and that was equal to one-third of the net jobs created nationwide,” which is slightly different from saying the state accounted for 33 percent of national net jobs gained. ... (May 09 2013) To our inquiry, a regional economist for the bureau, Cheryl Abbot, confirmed the net job gain figures provided by Havens. According to a spreadsheet she emailed our way, Texas topped 42 states with net job gains in the period, considerably outdistancing the No. 2 jobs-gainer, New York, which had a net gain of 458,000 jobs. ... (May 09 2013) We also tried a different way of gauging the degree that Texas job gains fit the national picture by adding up each state's net job gains as estimated by the bureau. This delivered a slightly higher total for national jobs gained, 5.5 million. Dividing the 1.75 million net jobs gained in Texas into the higher total leaves Texas accounting for 32 percent of the nation's net jobs gained."
+  },
+  {
+   "title": "A Tale of Two Jobs Numbers - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTHa52-rHtboUh4NNDrK1lpJilu4ntzy-rwNyKtTWxnJ3ZYWw27ryK9pr3g5XuYMoGyF56yAIAokbC1fFWuZ27aTNjangcGSEhmrSZ2pPmkqT4YfMcXfn4Wr-F0LS2xiUra9PVB8SgHjf73eEf0MAcDUtt6LldzS0=",
+   "trecho": "(January 20 2015) Perry also accurately claimed, again using the nonfarm payroll data for both Texas and the nation, that “since I became governor, with your help, we have created almost one-third of all the nation's new jobs.” Texas had created 30 percent of the nation's job growth from December 2000, when Perry took office, through November 2014, the most recent month for which state figures are available."
+  },
+  {
+   "title": "On the Records: Fact Checking Perry on Texas Economy Claims",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCLLKXW8ZDcWWSg93ZSJ7AP9M5jT3L4UeOZEcnAcmJZeJ4wLFDTM8rMZVNoA4UAc1Np2mHctW-OUos0QETNvvTVfPe18BmP6AXHnSuBIzZ9AfYH9bQp3ecnNiPINkoOwei1yT5qELLT6zy466VbgYzrncBy5Dy1MzhMdJFgz4Zynaf5p7XMjsSniRcqzXhqBsV8KAi",
+   "trecho": "(September 30 2011) Claim: 38 percent of the nation's new net jobs were created in Texas in the past two years. ... (September 30 2011) According to the federal employment data, during that period the U.S. had a net increase of 939,000 jobs. Since 387,900 of those jobs were in Texas, the Lone Star State actually contributed 41 percent of national job creation."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "Portland Childrens Levy administrative expenses less than 5 percent | Portland Childrens Levy administrative expenses less than fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Are administrative costs capped at 5 percent for the Portland Children's Levy? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoWzP59V5MQXzyfsvn8Q9yO12MNSJiQ4loYIreQ0SgNthb4dd33AbZbdLgXlgndOrcfLeQaxEgKG5SZZazvKQ3znnunetl6d3Au3iITtjMo4KPPYTqPL9I00qwaX2fcKQH_G2P0pbgSA--cjW4NaRQ5jDj8BuZ1eTKIFRt8K02AAZ9tRWCGb_71QCLDCcjA5zbXe68QnAOLWs3t3oVufvMWnhKvZbKtNAT",
+   "trecho": "We wanted to know if the figure is accurate, and if so, what that means. We noticed that the campaign pitching a Portland arts tax this fall also stated that administrative costs would be capped at 5 percent, after startup costs. So clearly it's trendy number. (Jessica Jarratt Miller, executive director of the Creative Advocacy Network, said in an email that they borrowed the figure from the Portland Children's Levy.) WecheckedtheannualauditsofthePortlandChildren'sLevyandconfirmedthatlevyadministratorshaveconsistentlymetthestandardofkeepingcostsatorbelow5percent. For a sense of the dollars, the latest progress report shows that in 2010-11, the fund brought in $12.9 million, bringing the total available to $19.1 million. Of that, $560,000 was spent on administration. That's 4.3 percent of $12.9 million. Now, we should point out that the administrative cap doesn't work on an annual basis, according to the levy. If fund administrators don't use up the entire 5 percent in one year, they can the following year."
+  },
+  {
+   "title": "Portland Children's Levy Measure 26-240 Official Title",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKTIXPZiZ2h9V_mezC2fWiELgdwUJ5vsAb-a6cf1qkXqDZHXuyj5nAfumPSpR7f2ooxOVP6Ux5UzzatGhjWS1hWKdrsklr9q9LQW2aX-XLuoKqKr_p2jByjPJIf1nR6ujcjGcdEM8-E1Yqd3s3pnmzlB0QyQG_3VOEwgX_YM59VYIGlZ8p_Ve4yd96",
+   "trecho": "Annual administrative costs have, without exception, been less than 5 percent of tax revenues. Staff is rigorous in overseeing procedures, and transparency is assured through annual independent audits, public meetings, and the oversight of a citizen committee. ... These have found that internal controls over expenses are in place and that administration expenses are consistently less than 5 percent of tax revenues, as required by the levy."
+  },
+  {
+   "title": "Portland Children's Levy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY-PPWmMxfKVH3vT-Q9P4jC_0HYn_DxTiSbIOWWojYXA2uuX9s_eUQCYBZkAC5B9DgXZ4sDW_vvhV73zRoGoriqKPyPMSVaN5PzppwhNNvjQbfIwmHH0R2krxLgPFWOl_M8iWJtydo1K79_c3scHUeEwRxZRiapwR7zpjQGZt_S_M0tkTMGQEyzpuobBsok5yXpX76KrR97QRM_TQRWHErJdw-IlNnbB-1",
+   "trecho": "The Children's Levy is budgeting $25.0 million for program expenditures in FY 2021-22 and plans to spend up to $1.1 million to administer the fund in FY 2021-22. This amount is below the 5% cap on administrative expenses associated with the fund per the ballot measure."
+  },
+  {
+   "title": "Are administrative costs capped at 5 percent for the Portland Children's Levy? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2nFg9UzJ_MmSfHMUAAPiyw3hGnh-tX-LEjW0di9wrGWe3T_da1vtkAu66hUX_hEULh-Jg22kWrvsJyM7Kollt9av7c5sON-TeyVI-SFBG7vAumhJ7o3KzCaSbRC-AmJowi2DQsriQbHa7GipZD5kuWaJMpdOtn4FhaNnZ1w5B8a5-5hhgE3MRCBD33awx4PlRm74T_sYfXKqHX8aQ_XyoHejEafu6Bpo=",
+   "trecho": "(December 19 2012) Lannom explained that voters authorized his office to spend up to 5 percent of revenue to collect the money. The Regional Arts and Culture Council has a separate 3 percent cap on coordination costs. PolitiFact Oregon can't judge what is the proper amount for administrative costs, but we can say that Saltzman is accurate when he says the Portland Children's Levy holds its “administrative expenses to less than 5 percent.” The statement is True. ... (December 19 2025) Online Hoaxes · Coronavirus · Health Care · Immigration · Extremism · Taxes · Marijuana · Environment · Crime · Guns · Foreign Policy · LGBTQ+ · Well Informed. People. Donald Trump · JD Vance · Mitch McConnell · Mike Johnson · Joe Biden. Media. PunditFact · Tucker Carlson · Sean Hannity · Rachel Maddow · Bloggers · PolitiFact Videos. Truth-o-Meter. True · Mostly True · Half True · Mostly False · Pants on fire."
+  }
+ ],
+ "busca_ok": true
+}

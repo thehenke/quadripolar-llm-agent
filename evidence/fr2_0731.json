@@ -1,0 +1,21 @@
+{
+ "query": "Furacão Ida Nova York Queens família morta subsolo inundação apartamento subsolo tempestade | Furacão Ida Nova York Queens família morta é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "EUA: Furacão Ida deixa quase 50 mortos de Nova Orleans a Nova York - PCdoB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS6l8_VF0VcjRZtag8IV793rxIVKSAG0X0Fu99EalydlpuQXJF-2PqDX172-WFypCNRuBMdTeRoelmh0Ncqkoc8P6MdRjrKRkhl42A-sK7HeUO3eMaMvqvQYoZrD8XzsMA2rmOyOige2urs9V-Kwnd6xSNaR7T6wMJHuPmHkhFd8j75qs4pvyUuOnaOTyL3eMaMvqvQYoZrD8XzsMA2rmOyOige2urs9V-Kwnd6xSNaR7T6wHuPmHkhFd8j75qs4pvyUuOnaOTyL3A==",
+   "trecho": "A passagem do furacão Ida e uma chuva de proporções históricas deixaram um rastro de destruição de Nova Orleans a Nova York, com quase 50 mortos... Só na cidade que Blasio dirige, 11 pessoas – entre elas, quatro mulheres e uma criança de dois anos – morreram afogadas dentro de apartamentos em porões..."
+  },
+  {
+   "title": "Maioria dos mortos por furacão Ida em NY vivia em porões reformados, diz polícia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENNkskI93KP9Qz0Kua-c8LXVJY_-Bf4XBGYoupLeyz1CGDu_yFuufUKdLqwIMQAVI9lX0SdoH1DKdE952U0cTUBo4J0ImPDeyfZISzceaXZyik_E7g6NmBre6mHDdVO7RcorNxzCiMrhfrgFO1kRQC2XVz-RrsgQawLSQn6e4_t0ES8NmOirs55Wu05FM8pfQ_SDZH0vHaUW_FS1nls2AEPNr077rzYQfvnDDtW5gOGpKo747oA==",
+   "trecho": "A maioria das casas onde os moradores foram encontrados mortos na cidade de Nova York depois que o furacão Ida atingiu a região foram reformados ilegalmente em porões... As vítimas incluem um menino de 2 anos que foi encontrado morto com seus pais em sua casa improvisada, disseram as autoridades."
+  },
+  {
+   "title": "Furacão Ida: tempestades paralisam metrô de Nova York e deixam mortos - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXE2EEkCzhhtwlO6bQafRgA7oXeDws4xUUzlvPGL6cVxO9jzS7KKZ6JJ_iFoXuIgytdj-QRPiBJcSufQD-e2Jagyrv4KNlnE78hRqEzCLpIQQHs0Eg4qBOqyXkd5ALKMf1ChjFouTVcw2um2Z5KsNuLBhxDtTe61qwzXUOv4k8CIMi6_k068XLCa5-qa9fs-Wbv0Ov3QWhMKaT5v1SlnkhN5Sn3qANwwgP7jun3A==",
+   "trecho": "As fortes chuvas, consequência do furacão Ida, que atingem os estados de Nova York e Nova Jersey (Estados Unidos), deixaram ao menos nove pessoas mortas."
+  }
+ ],
+ "busca_ok": true
+}

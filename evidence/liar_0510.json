@@ -1,0 +1,21 @@
+{
+ "query": "Ferguson Missouri three black officers 50 white officers 67 percent African American | Ferguson Missouri three black officers 50 white fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ferguson, Mo., has 50 white police officers, three black officers, NBC's Mitchell claims - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwiwhchxRLSU0VIvxdqGSs3ysLx8VyBuoeHKVGns2OW3iOypCmPZES1WMRSzMwO82R35stnnuz2OQGkZ_27BzKh1X5dMgsz6FXLjApd3EYAKG8A48onfyeKNEJTT5dlh2XFnQmcf6V0HhQaPhTmhQlPQXZ3RYgdCZIJt62JQg67xUqWoxZGSBKItXcRghaVWn6zD369E5HOWdQQpL-DbLuJYZYaWPFND-ESUPX",
+   "trecho": "(August 17 2014) Mitchell said Ferguson has “three black officers and 50 white officers with a town that is 67 percent African-American.” ... Mitchell's statistic about Ferguson's black population checks out through the city's QuickFacts profile from the U.S. Census Bureau. As of 2010, 67.4 percent of the city's 21,000 residents are black, and 29.3 percent are white. Ferguson Police Chief Thomas Jackson, who is white, said the police department has 53 officers, three of whom are black, according to the Los Angeles Times and the Associated Press. He also said that the other 50 officers are white, according to newspaper reports."
+  },
+  {
+   "title": "Ferguson - History and Social Justice - Tougaloo College",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwCCr_X5GIbK3nt8GKfEiTQlFFAq0siBs1LiDSXyjSWwAnx53S2S-sQ4pP2qdDuAprowd19mwpj8XQn9SDIa_C41AIC_C98V3eRWLB5GrH-_1CVUAmI9QUMVE1UXp7Xq-qWE40gZGqx81j3XavWWOr",
+   "trecho": "(August 17 2014) In 2014, the police force had just 3 blacks out of 50 officers. Considering that it just makes sense to send black officers to the site of black disturbances and white officers to white disturbances, such a ratio is not competent."
+  },
+  {
+   "title": "Officials: US report finds racial bias in Ferguson police - AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaCX_MFmFovItUmaqaW6kJaJiaTn_qj3qxCNf80kvhM16MQbbSDYo8R9emsALu8wi6ua5NEvYdkTb1eK03-ZP2x0UcYguVlPcIqLmRLYDeyEohMH8JURbYkRz0sTYPxeCs90VNSSk80NSVKHDSK7v9yDh6BQZBbZ97FtmvXjpH2HSWkRvGqHpY4iM78fj7TPa7PPj4",
+   "trecho": "(March 03 2015) Overall, African-Americans make up 67 percent of the population of Ferguson, about 10 miles north of downtown St. Louis. The police department has been criticized as racially imbalanced and not reflective of the community's demographic makeup. At the time of the shooting, just three of 53 officers were black, though the mayor has said he's trying to create a more diverse police force."
+  }
+ ],
+ "busca_ok": true
+}

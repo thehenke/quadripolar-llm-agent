@@ -1,0 +1,21 @@
+{
+ "query": "Partido Militar barrar centrão Casa Civil Luiz Eduardo Ramos Bolsonaro Ciro Nogueira | Partido Militar barrar centrão Casa Civil Luiz é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bolsonaro põe Centrão na Casa Civil e recria Trabalho - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEJoAoYKShCPlrolql1lDSHDR2INPS0oqFNwkG-QMjJt5AKVuRlsv0HRoGyDXZh5etOliJzpbtFwyxcmaGDizgykdnO6Y1--cxSTmE0mxintDq_eRpfzJLmmskgOcx-o2VBVIz2no4GeZCqTVCqWczGPy_FFAzoILE27fie3r85mRoArCaOvhJ8NwINUziez7sjmrzM_qzOQ==",
+   "trecho": "O presidente Jair Bolsonaro fará uma reforma ministerial para fortalecer sua base no Congresso, com a entrada do senador Ciro Nogueira (PI) na Casa Civil. O general Luiz Eduardo Ramos, atual chefe da Casa Civil, será deslocado para a Secretaria-Geral da Presidência. A mudança visa trazer o Centrão para o núcleo do governo."
+  },
+  {
+   "title": "Ciro Nogueira aceita ida para a Casa Civil e Bolsonaro volta às origens com a velha política",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLYHIuq6W2-gC7iBYECtHtlZ08jA8fmFj4UGBTfI0GeCPz75-BMBTnJJG_wFf9cSAQ7lXdeIcOjoqScdNBqMMnsDQuD43WFU3-7luZZ2tIZ29P23bVXePVLVh6-py-YNELJzikatkUmfeUtQtCPM9eg45IMcW73iib6nvzjZV-Bcya3xDJ7hYWgJv3Cq00OWI_Vbjr6jDFuf0YzVbA1eEetqIidDJfi1GVjAFgsiEs4rCWSnEwjRUL7qes1xiBlCN06IGvpg2rA==",
+   "trecho": "O senador Ciro Nogueira (PP-PI) confirmou ter aceitado o convite de Jair Bolsonaro para comandar a Casa Civil, substituindo o general Luiz Eduardo Ramos. Esta mudança representa uma perda de espaço dos militares no entorno do presidente e uma importante sinalização de Bolsonaro para o Legislativo, com Nogueira tendo a missão de moderar o discurso do presidente e aproximá-lo dos caciques do Legislativo."
+  },
+  {
+   "title": "Sob desconfiança dos militares, Ciro Nogueira é quarta tentativa de Bolsonaro para Casa Civil - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo6t5wIt-Qi13Jq3VzDa-Gfj6o1rI0MYPP0ZgqMI3Sl72AsH_i5lZ1oJRFfiGxm52kp3kFvtOofy_CL_zbwogK2lpqQs4Kx0jcc9Qpdi-gli7JH-FPu6hZs4yIqXeuQVvxMzt3KnO-NVzno1oIUMXO5R8c75a3VjmlpvGnGYaNALFIykKT5ttOb4zTeEYZ4HAZAbMfQpdQRw9mMULvoHVfFu8Ftp_YVdI9bg==",
+   "trecho": "Ciro Nogueira (PI), presidente do Progressistas, assumiu a Casa Civil, levando o Centrão para o núcleo do governo e substituindo o general Luiz Eduardo Ramos, que foi deslocado para a Secretaria-Geral da Presidência. A nomeação ocorre sob a desconfiança da ala militar do governo, que tem perdido poder."
+  }
+ ],
+ "busca_ok": true
+}

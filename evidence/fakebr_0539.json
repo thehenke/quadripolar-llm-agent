@@ -1,0 +1,21 @@
+{
+ "query": "MTC 300 míssil de cruzeiro Exército Brasil 300 km precisão 50 metros | MTC 300 míssil de cruzeiro Exército Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Exército realiza teste bem-sucedido de lançamento do Míssil Tático de Cruzeiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4PZYHm0SC-zc99E2MGXQCe_fKPzuf7FY9VgSbaw4NdIHFRY4kXDl5edXDHvYwTSJgKB7UEAtamqc99lVYJT2kytnEFNv-cPgfWui71rHnoGY94aS35idh0IZkcvp_O9l7f2XFT9ulG6_qhp73qyp5pypQeeE7zcCHJncxwDB4tc4yp4CAf62ZU-rIU1oY_AUtPLTycotgXRYVg68eU5Mvcgkl36gsuw7cBtDV38I=",
+   "trecho": "O Exército Brasileiro testou o Míssil Tático de Cruzeiro (MTC), que é desenvolvido nacionalmente e faz parte do Programa Estratégico ASTROS-FOGOS. O teste, realizado no Rio de Janeiro, focou em melhorias no lançamento. O MTC pode atingir alvos a 300 km e tem alta precisão. Esse projeto fortalece a capacidade militar do Brasil e sua autonomia."
+  },
+  {
+   "title": "Exército e Avibrás retomam teste de míssil que pode atingir alvos a 300 km - Hora do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2qDUA7PMA8P8CCntF2baP7x01lJOj_eFgRxdzNWJSKN7StTwt0MZfWhD2SFompIhIzeKMRGmNrYPd7A3GFowXCj4UWSSJTkQX65LbSFTrQzF0VKep2emhdNn8b9j-COl9v-40_aS-ynLTRxLTPoGk--5bKam_-0QZx1GAkw_1CldHgJOsl0NNS_CvvX_mGVGS1VUbWc4t5iZoyAU7tkoC",
+   "trecho": "A Avibrás e o Exército Brasileiro celebraram o sucesso dos testes de tiro do Míssil Tático de Cruzeiro (MTC), realizados ultima na última quarta-feira (26), no Centro de Avaliações do Exército na Restinga da Marambaia (RJ). O ensaio de tiro ocorreu após mais de 4 anos de interrupção do projeto, que integra o portfólio de munições inteligentes do Sistema de Artilharia ASTROS."
+  },
+  {
+   "title": "MTC-300: Avibras e Exército Avançam na Certificação do Míssil de Cruzeiro Brasileiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpEegb5ZAVy05wf59Mbx1SOi3i7w6KV8TsD6EzXmHiK1kEfEmWKPKPkVCjk_bGoKamShMNEK5XabiIMr_aZ7R9q4eq0A2POLT-B4N2Ts1keAoPerKpBV7rxE-Z3FmW9dwZcq90gbI=",
+   "trecho": "O Exército Brasileiro e a Avibras Aeroco realizaram um novo teste de tiro do MTC-300, míssil tático de cruzeiro nacional integrado ao sistema Astros."
+  }
+ ],
+ "busca_ok": true
+}

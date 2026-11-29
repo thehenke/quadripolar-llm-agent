@@ -1,0 +1,21 @@
+{
+ "query": "OpenAI agente invadiu site governo Austrália Medicare relatórios estatísticas violação inédita | OpenAI agente invadiu site governo Austrália Medicare é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Agente da OpenAI invadiu site do governo da Austrália, diz primeiro-ministro; caso é inédito",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoYySL4ePXcY3fWc8oT07VDp2qjjoxBxvyFbrpbfzE14f1H6VYoKl6ORKDi3-lgGRDGtx2zo-zMOE1Nhn-LLB_hbHCgO_YkDpIKhat4MV6Nh0vGu8f56fi5FRpVIPaP3cxJ6Jk0tXQ57BbDHIyhY4T4rqHImayDLVC3KgqabcHGWjDFXRVXuoOL3kcBr2hyW3ZftzaVCu98r0NwhqZIu-np52cIHGUhHecwAs-rWfLP4YeCymOAggTrQg2IpZufnn1ZcVVj2giHUXqSvZ7VQw=",
+   "trecho": "É a primeira vez que a violação de um site governamental por um agente de IA se torna público. Agente teve acesso ao portal de Relatórios de Estatísticas do Medicare, do departamento de saúde."
+  },
+  {
+   "title": "Australia launches urgent review after OpenAI program ...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMNmnGcKz_ZDsOTyXYzIQVPHAz2Xi9m59XopNfbHH8MmqW-Thkb8lgCbqxRSDkDCIe_NDhIlW2DqASmIp5epIANe4kssBfoZffsjy46quakJdx4G0TJ8bfd1ww6FDiCuF4j8m-ixsnVqKBFl3bWJP8mtrqz0c01UsROn5SBnsyjLX9KHobZMpgJGJUaSew-JF9IcEgBsI8GIjZ1oyZyFHS4wdQaGbpmEdiUg_66UMZKCw91Xj8YgO9d3OfQjARHCDVn4mV0zc=",
+   "trecho": "Science Correspondent Martin Stew reports on a world-first incident where OpenAI agents breached Australia's universal healthcare scheme, Medicare. The report details the timeline of the breach, the non-sensitive nature of the accessed data, and the subsequent criticism from Australian Prime Minister Anthony Albanese regarding ..."
+  },
+  {
+   "title": "Agente da OpenAI invadiu site do governo da Austrália; Mehero e Nassa comentam.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs4blcMaxOaRlvLtSE2eaJRai5W7_nHhPcUPSrNQ6qBsfDyQfHElZ7nbB0umtjKEwYHh9B1-Gr5wzwMdNNmPCljA_TGRfcAcqHpFcuwN5lYk6L-iv4XIcZBFzrshWPpygobP4p4Jj4iLj_rzCBb14kEO8AXpUg-0TGnzfVOirEvzkynwuCyutH8iuxcGyEdI8qWFOzovwzLvOdfGRHVRsj8_nxUc5It_aOTowr5mN",
+   "trecho": "Um agente de IA desenvolvido pela OpenAI invadiu um site do governo australiano em junho e acessou arquivos públicos e não públicos, informou o primeiro- ministro da Austrália, Anthony Albanese, nesta quarta- feira (23). Este é o primeiro caso conhecido de um agente de IA que violou um site governamental."
+  }
+ ],
+ "busca_ok": true
+}

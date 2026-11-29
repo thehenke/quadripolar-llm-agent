@@ -1,0 +1,21 @@
+{
+ "query": "SP PR MG violência política contra mulher TSE processos autuados 2026 casos | SP PR MG violência política contra mulher é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SP, PR e MG têm maior número de casos de violência política contra a mulher | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcFpynohGBr88Qa2BceqjEMOgBk28C69_RoZYgUNbx6yUsg_e1sJwk2546lcgaqjLZbpvqeSv785S4AF3wKTMXTgutFmskYdlxBVcXlKTdx7QCgWG1TEoS7rKcYfaJArWfYC5p1bfb8LgHRhH4iV4TUTUO5I27ZCLjweKc9GzKjh4Ts3lqBz2R_3XLrzTHdTArtEW_mxNrTw3KN1fiat-HwwQhqw5N21BESN0=",
+   "trecho": "O total de processos registrados neste ano já supera o registrado no mesmo período de 2024. Como mostrou a CNN, entre janeiro e agosto de 2026 foram autuados 149 processos, ante 31 nos primeiros oito meses da eleição anterior — uma alta de 380%."
+  },
+  {
+   "title": "Violência nas redes busca deslegitimar mulheres na política - Último Segundo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFOoCi-tfdiwNt2-3g677ooPiZjV3oZMCSO4AXh_JrMqEJ0kIP0TZ07J27hSL-tGYh6qM4Wo4w2KG5CB5203nzvqKe4ybZCNlycVEHKZvEanfZaWLxp4710Suo-McxNbzo3PAd1CdwhSu5mnjeJsvX4y7v8IJRBzztvah9wJYk4ryuMgeHKfqH6b98-rhz0T9cCU71gJkixIY-Q7943qbBer0ZiWBmz3dkGlxKKJeMcug=",
+   "trecho": "Neste ano, por exemplo, circulou um vídeo falso que dizia que Janja tinha sido citada no escândalo do Banco Master. A alegação foi desmentida pela Polícia Federal (PF)."
+  },
+  {
+   "title": "VIOLÊNCIA POLÍTICA DE GÊNERO E FAKE NEWS - Dialnet",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBUZKR7VJ50UEguxBYMaBHwfE4f_mqoKi4pfFBqcwuDZ9QbDpT1_1c8l_11NzKMzHZzuE8HHGMplaJxiA3NnrZ7kZ57NCOLn9jKOucIast13DAU98GjXZZl_lyDfTWTsrwNs4C0TTA0xiZFC5kkcQkJ9sZ",
+   "trecho": "br/fato-ou-boato/), para checagem de notícias e conteúdo, bem como disponibilizou um canal de denuncia para violência política de gênero · (https://www.tse.jus.br/eleitor/denuncias/canal-de-denuncias-para- violencia-politica-de-genero)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "vulcão Taal Filipinas erupção fumaça satélite aeroportos fechados voos afetados Luzon | vulcão Taal Filipinas erupção fumaça satélite aeroportos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Erupção de vulcão nas Filipinas fecha aeroporto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHFRJWW7vyQzGpqZFi4b-N-l0UWOUm6v3_Zb8yKDqMPjsAZFizEgZ4hZNifcHfjOzkgRKGY3EdPW48wY1cW1qvAMabsJGbJRVwZMMwUoaSLY4Cs6aA19Y1SOyqjq6-zXDIowudvhoO_N_KvkrlSdbSq0-Chn3hCqk2g8f6wph7x9CrfiLbh3BQzREm8IindELkPyI=",
+   "trecho": "Atividade vulcânica expele grande quantidade de fumaça, que atinge até Guam e região. O Vulcão Taal, localizado nas proximidades de Manila, capital das Filipinas, entrou em atividade na tarde de domingo (12). Segundo o Instituto de Vulcanologia e Sismologia das Filipinas, o vulcão expeliu uma imensa quantidade de vapor d'água, que atingiu a altitude de 15.000 metros. Devido às cinzas vulcânicas, as operações do Aeroporto Internacional de Manila foram canceladas. No total, 246 voos com previsão de decolagem ou aterrissagem no aeroporto foram cancelados."
+  },
+  {
+   "title": "Vulcão ativo nas Filipinas expele lava e autoridades ordenam retirada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHisFJQnMTT6E2Rui_WAW7FDx9MCcicsQwlfiyzSgOKFjkgkZVnfMC6xv5kdO2Mn1UvmzRAaGZGfTTMrQGsH4_7ifaTsw-mxu_25mm8EU7XblOl5DsSEWkopmH8C7uP2-LUWKHkFzavuLy7VAb4WFNA8k4JFtOe4VR3X5v3lfTnAsuY62LEpXNoTWy1Qfl-OgN9RF3ySoOrm7yzK8ebMeqYLlDmGL4uaInbUgd8Zq9sUzM=",
+   "trecho": "O vulcão Taal, no sul da capital das Filipinas, começou a expelir lava e uma gigantesca coluna de cinzas e fumaça nesta segunda-feira (13). Há registro de atrasos no aeroporto internacional de Ninoy Aquino, onde cerca de 240 voos foram cancelados."
+  },
+  {
+   "title": "Filipinas: vulcão entra em erupção e 8 mil pessoas saem de casa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpo9Bo2S6jyZqPxWbCk6kRZ2fgBhueJJ0xAQtbtZFp5ctI9Ff37_F90TNGWqPl15GUzOAqysb-JE_cAroYJuLOirlXyt8bwqkNFIhP5ja6hGBMUpy5kr29uVjmBOvKZlfEN7kIp90S2cfvGG1FowsBIBmi5NndHExf5r2oVHFO-PWFYqpiXOV2nOS1FYIpPqu3daBIEjlgyRk=",
+   "trecho": "O aeroporto internacional da região permanece fechado, sem previsão de abertura. O vulcão Taal fica a cerca de 60 quilômetros ao sul de Manila e apesar do risco, é uma região que atrai milhares de turistas todos os anos. O Instituto Filipino de Vulcanologia e Sismologia (Phivolcs) disse que a erupção gerou uma densa nuvem de cinzas e fumaça. Todos os voos internacionais e domésticos de partida e chegada foram suspensos no domingo à noite no aeroporto internacional de Manila, “devido às cinzas vulcânicas nas proximidades do aeroporto e rotas”."
+  }
+ ],
+ "busca_ok": true
+}

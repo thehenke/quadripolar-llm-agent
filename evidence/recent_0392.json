@@ -1,0 +1,21 @@
+{
+ "query": "São Paulo nevoeiro temperaturas 30 C CGE nebulosidade sol nuvens | São Paulo nevoeiro temperaturas 30 C CGE fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "SP amanhece com nevoeiro e temperatura pode chegar a 30°C - Deixa Eu Te Falar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbB1U3SwOesD4sryWbmvdkut8ASJsCEaPbkL8WgSBquk_yMJBTTTecxbIIKESgnK6XWEhJBQMBgDjaUq8ooNwC3C-OzVo235KfV0pSPh7_wBs_T52lDFt3Jx7PDuqNYiQLkLdoQBfD1_O57MMHz8UOpXK2mfT8h0vcONs13J_bRKkBRA1Oe6BSCA8Y2Q-jJsP2asorAQ==",
+   "trecho": "(September 26 2026) A cidade de São Paulo amanheceu com forte nevoeiro neste sábado (26) em várias regiões. O Centro de Gerenciamento de Emergências Climáticas (CGE) prevê início do dia com muita nebulosidade, mas com retorno do sol entre nuvens ao longo das horas, favorecendo a alta das temperaturas. Os termômetros devem variar entre 16°C e 30°C, com umidade relativa do ar atingindo valores próximos a 45%."
+  },
+  {
+   "title": "#SãoPaulo - O sábado (26) amanheceu sob forte nevoeiro em várias regiões da cidade de São Paulo. Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), | g1 - O Portal de Notícias da globo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGai6yWfnQLC-AbXqa1g0Vis52yaG1StfOLTvLv4r2eYDA_O_23ciKw-B6y0UjQxLcjmSPkl9tAXqBUQFc9i-7Q6KxiBcPYfUJdbnuxaBVhHV7nmEYBZNEkfmGjyZcfH9v4MhPj2joeVf0L-HYkjmkqq5WeilDvlw_BqVpInvrzcCv9F3URYpY5lG12M7mpV-l-Ln_mqOqJ6scU-cmGH26y73800lVaQBhb8vWT0QnH1DFHoA3nts_mGy1WmVJYEhxrtkJuSdhdGNCIq7QtVoCxxIgXA==",
+   "trecho": "(September 26 2026) Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), o dia deve começar com muita nebulosidade, mas o sol retorna entre nuvens no decorrer do dia e favorece a elevação das temperaturas. Os termômetros devem variar entre mínimas de 16°C e máximas que podem chegar aos 30°C, com índices de umidade atingindo valores próximos aos 45%."
+  },
+  {
+   "title": "#SãoPaulo - O sábado (26) amanheceu sob forte nevoeiro em várias regiões da cidade de São Paulo. Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), o dia deve começar com muita nebulosidade, mas o sol retorna entre nuvens no decorrer do dia e favorece a elevação das temperaturas. Os termômetros devem variar entre - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlBusuMb4k3Sup-koCkHaJz0iB8jp8cQusPVpVb3NjJlL7a9jQE1UFNjjuagnrjiOm2NjdUVRprl8ozKYwKeU2RPRlO7U93Rl4yiOT6mbFlUslR-so9GmUFfK4Y4MoA8OJdxIzkEakqKLxB_ZLyU0voWBeDRSdBknSWAHb3Dhlj7-u6vfcBNsp6YpaDyAIOPi8WpYlRmG05hr0f1a7dXBLe6hwL-DtwUpEmTAd-Hm9UbmqFJHZG6pwlLAClW2frHf-4A3OoAkWnv6IhVJDo5lbQJn3",
+   "trecho": "(September 26 2026) #SãoPaulo - O sábado (26) amanheceu sob forte nevoeiro em várias regiões da cidade de São Paulo. Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), o dia deve começar com muita nebulosidade, mas o sol retorna entre nuvens no decorrer do dia e favorece a elevação das temperaturas. Os termômetros devem variar entre mínimas de 16°C e máximas que podem chegar aos 30°C, com índices de umidade atingindo valores próximos aos 45%."
+  }
+ ],
+ "busca_ok": true
+}

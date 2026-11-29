@@ -1,0 +1,21 @@
+{
+ "query": "Abrace ONG DF top 100 Época câncer assistência social pacientes hospital criança | Abrace ONG DF top 100 Época câncer é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Única ONG do DF no 'top 100' da Época, Abrace ajuda mais de mil pacientes com câncer; leia entrevista | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELOkyR0EaciBBUwINLnEDeE6_kwngCBQJDAGl_yzHNm8bvV6qhMrR1vDmobQ2rXYZL1s6tw3xFuqVGX4_PaahfiA9ukQCCXyCIEqy0qhIJa9pIBhEdNv9WpDWnz5wcku6aR7anoPwhJ0OJbl5QtNqFcgXk1c__6KvXO-S9b8ybfcwybxeL7NcJ7XBZAagpBfnkOTrcycKEUfNROYdvPp2mF7zNv9rA8r4h-X1L6B-UW1mMdtrpI1iV4U6ESRCLFW8RsVxdxKsBoWMZEDCYBXL0Ww==",
+   "trecho": "Com 31 anos de funcionamento e cerca de mil famílias assistidas simultaneamente, a única ONG do Distrito Federal a entrar para a lista das 100 melhores do Brasil, divulgada pela revista Época e pelo instituto Doar, não recebe dinheiro público."
+  },
+  {
+   "title": "Study reveals that one in four Brazilians does not know that cancer can be prevented",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE19KDX17m6jwIsSv19CwjRDodLQVlJyKZo4dbfbnivqQhHgcy3UorlQI024K2yVMBFpqzEILtOQIFptK_XiKBWbJathlurTySE-MPdi5F-UHN4qqSuEA4KePzSqFrExMa4jwDq94o=",
+   "trecho": "Um levantamento estatístico divulgado sobre a percepção da saúde pública no Brasil aponta que 25% da população, o equivalente a um em cada quatro cidadãos — desconhece o fato de que o câncer é uma patologia que pode ser desenvolvida ou evitada a partir de fatores preventivos."
+  },
+  {
+   "title": "Nearly 70% of Brazilians are unaware of exam that can identify bowel cancer #g1 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeXs987DdEzUH4zBMXp-kV21EK6wcSOVHd0JijMSMrXkNt_Kz6kHz1MTrczbooHviobRmxaCFudDt8m3nNhOUb6XwBPFiS8H3tYGVhTyHQrEi8JZ4szllL-mG4yWzhCWCaqQheTgQ=",
+   "trecho": "Uma pesquisa inédita revela que quase 70% dos brasileiros desconhecem um exame capaz de identificar o câncer colorretal, também conhecido como câncer de intestino - o segundo mais comum no país."
+  }
+ ],
+ "busca_ok": true
+}

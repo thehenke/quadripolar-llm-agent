@@ -1,0 +1,21 @@
+{
+ "query": "Voo Varig 820 piloto interior SP pouso histórico tragédia Itália aeroporto Fiumicino | Voo Varig 820 piloto interior SP pouso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Voo Varig 820: conheça história de piloto brasileiro que pousou avião | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxj9jVdH-q8GcHe_37XCjUHXB86VQbZUiXbbiZqjjgrg4eDJv_GeSdtpb1WN7V1Khok3JZb17NQl9STWw8sWdjsp2YKhgsJDu6QycK52cAhQS5SN1-9Bw3mrgxVS3FDRVYzNXkqUPw43Y7CHXVAz_voMqGKbo0lws7MFD3YZliuTmWf0y1zfpHWz1rfzqgv69XL5nsfmEvrk7WWHRhu2OGK3PVmgy-YLIltltCW93ZyOj4-anOFLC4E1F-ob9nN3S27G4Asl_BHjMAiVo_AF4aTVml6WNY09YMfsituPnX3Z4mSN_wqMM=",
+   "trecho": "Voo Varig 820: conheça o piloto do interior de SP que fez pouso histórico em tragédia na França. Antônio Fuzimoto, de Presidente Prudente (SP), evitou que aeronave caísse sobre Paris após incêndio em banheiro; manobra em lavoura salvou vidas e transformou regras de segurança aérea no mundo."
+  },
+  {
+   "title": "Varig Flight 820: The fire that changed the world of aviation | EP. 1423 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAroBQkoegwX_GIpam1XqbxfGpxcpoggmIQa8Hw210QXfHg2eJkQqS9xAWVQXvVB33XvgcQz9Bz6Hsrc0bTt71JGquSx51cVo0GMQj1VjQUwS7db-YL8RikHA0rQkmi0uHXT3ZFg==",
+   "trecho": "Em 11 de julho de 1973, o voo 820 da Varig, operado por um Boeing 707, se aproximava de Paris quando um incêndio invisível começou a se espalhar pela cabine. O que parecia um voo normal rapidamente se transformou em uma das maiores tragédias da aviação mundial."
+  },
+  {
+   "title": "Varig Flight 820 - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvXrFaaXaTL_fwHy46SlThuR_ryllQkMw5Ozd2A5-C9Bw6-MmGuNfMViJ1993sEzPVrwyZUWCWJ2uAZ-fawfqhs9cPq2lrEWB7njNVe9LyPfbGT38cEDY6vXBKlX_ZhMy67ifDqVbNfg==",
+   "trecho": "Varig Flight 820 was a scheduled flight of the Brazilian airline Varig that departed from Galeão International Airport in Rio de Janeiro, Brazil, on 11 July 1973, for Orly Airport, in Paris, France. The Boeing 707, registration PP-VJZ, made an emergency landing in onion fields about 5 km (2.7 nmi) from Orly Airport, due to smoke in the cabin from a lavatory fire. The fire caused 123 deaths; there were only 11 survivors (ten crew members and one passenger). Relief Captain Antonio Fuzimoto was the pilot who handled the controls and landed the plane in the field."
+  }
+ ],
+ "busca_ok": true
+}

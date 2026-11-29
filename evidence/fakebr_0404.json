@@ -1,0 +1,11 @@
+{
+ "query": "STF rejeita queixa Fábio Lula contra Domingos Sávio calúnia difamação imunidade parlamentar | STF rejeita queixa Fábio Lula contra Domingos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF rejeita queixa de filho de Lula contra deputado do PSDB por calúnia, difamação e injúria | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5BOxA9pWIiok_I8olvkVHtrziEwzyYDkb-CQPW47RSAR9_Sy2_UGZ_S-60WhvWHk_eenvmYH6lkjpF2mu9fyFlVdSXrXlOrAvPM9xEe5lOQR5ro7qVeiT43VJFUnkA9MdOCy1688zzInSmLNcquocMmo7C0mqAb_uo-ti-ImDIsVrywXS82CfAP6lktvgSV4ZengDWtV8dzE_hkkOsDfEyTAurg3hJwZYLUIwCsZr0jaWadlu0tvPyEoaEMN8",
+   "trecho": "Em entrevista, Domingos Sávio disse que Fábio Luis ficou rico 'do dia para a noite'. Ministros entenderam que fala está protegida por imunidade parlamentar."
+  }
+ ],
+ "busca_ok": true
+}

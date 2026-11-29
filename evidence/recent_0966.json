@@ -1,0 +1,21 @@
+{
+ "query": "Anthropic IA armas biológicas cientistas banidos ocultação finalidade estudos laboratório | Anthropic IA armas biológicas cientistas banidos ocultação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Armas biológicas – A Anthropic afirmou que bloqueou, ao longo deste ano, diversas tentativas de cientistas de empregar sua tecnologia em pesquisas que poderiam contribuir para o desenvolvimento de armas biológicas.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlEXKaEfQpo4YcIfYyvqBrAa1TbAOPMFmyT9bxG_tA5bTYdZx9GisM3Cx9wXPJCw5FInn25YQoM4lpyB5kvx6g2fegi46dGcC1ODzNCasjg9XDOHuw5SjyaLbrIxzb8lQL3hmWLb7O2IR9kJx8bumXz-S74fax672MOJR8jwIvQMY1",
+   "trecho": "A Anthropic afirmou que bloqueou, ao longo deste ano, diversas tentativas de cientistas de empregar sua tecnologia em pesquisas que poderiam contribuir para o desenvolvimento de armas biológicas. O relato ocorre em um momento de aumento das preocupações de especialistas sobre os riscos que sistemas de inteligência artificial podem representar para a segurança pública. A startup descreveu cinco episódios nos quais usuários “contornaram controles” e adotaram outras estratégias para “ocultar” a finalidade de suas pesquisas, numa tentativa de driblar as salvaguardas da empresa."
+  },
+  {
+   "title": "Empresa de IA detectou tentativas de desviar modelos para pesquisa de vírus e toxinas, driblando salvaguardas internas.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvz-TuatpXR9M-qDHzVvEyDyM9vB0BxUJskWAO5rmLAZvgSd0d_tTmBvln_MBflMAaIW02ZHEO4GernG0YP1FM7cZ3xfpvoy2IY2erMzW009CyU0aR2BZNSN7zWYsFtZDdzEz4KDk8bIMZy0RoTBYH3GkQkQqDZDlY9g0oCs1a1dfSWwK-pOIy-NOXpQFcS8i3D9tIoD4fVKoSeWb8rTDBwgf18bL0BoAh-j7rJlNPJvnKnzQSFGJ0bcv5bLB1wcHAXQATM1mEJedAYL8e5d970dsIJqU1Tx3yfE0Nod7aHwjTeCsLQNlYLllgkxdQr7mshWb7DOqB",
+   "trecho": "Empresa de IA detectou tentativas de desviar modelos para pesquisa de vírus e toxinas, driblando salvaguardas internas. ... A Anthropic acrescentou que grupos baseados no norte do Iêmen usaram Claude para desenvolver software de orientação para sistemas de mísseis."
+  },
+  {
+   "title": "Armas biológicas - O relato ocorre em um momento de aumento das preocupações de especialistas sobre os riscos que sistemas de IA.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG_yOFIQQQqmSTZC29M7reOxZTnS2nKZxB2RU-WFfbXd4lhzO15ouFjjfHkmK7FblFuz8zqS6zVyE4OgT178aJYs4GEeek547DLRHdsAtmyOMQBujs9fBG_vqgq7I1Fip7pEVUU6mkV8IAwO0Bd6mcH2SiqhvqnZrauaeL9vgI_yg6udmZ",
+   "trecho": "Armas biológicas - O relato ocorre em um momento de aumento das preocupações de especialistas sobre os riscos que sistemas de IA."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Quaest Riedel 51 lidera pesquisa governo MS 804 eleitores margem erro 3 | Quaest Riedel 51 lidera pesquisa governo MS é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quaest: Eduardo Riedel tem 51% e, Fábio Trad, 12%, na disputa pelo Mato Grosso do Sul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi-ej9y9rMKph5XUbNI4b9oXIvaVVqI58ZwJK9GGLjUKVnPZsSvg6x7crJURGvNEPjvCU12CFX2uw3ee6-omn89x-w3c6T6ogD_icfbcdoTXA9d1iw_gOI7CyDoLSqqOxb9mylVXv8nSeq9UbQZZncdrnluwfdrZ78Ul11MVY_NLBSGU4qakK8a8_awi9bodJDc1SIRPmvHva6W3ryTa7-oz7bqTPrnn9opU39Kge5aI1PVyTQdwYE",
+   "trecho": "Quaest divulgada nesta sexta-feira, 25, mostra que o governador Eduardo Riedel (PP) tem 51% das intenções de voto na disputa ao governo de Mato Grosso do Sul, enquanto o ex-deputado Fábio Trad (PT) figura com 12%."
+  },
+  {
+   "title": "Quaest aponta Riedel com 51% das intenções de voto em MS e 73% de aprovação",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiFsLZMGBRRPjVgprh575LDQtyEIDDtsaUBv_6C1vgJhC__OrXmSztO6CuUb7R2_rNu4MBIJf9KTF6VJrwfskh5BPv6VIs0TjHSGkavr8PArdX2lAwGhGrJkCMvOnp9O00qAzEWXyxCzAAikh5CyxXvzqYAudJhq3GrQ5CpUks12NAzK4IgqROBjPub1yrP4xSy8JsKLxQ75Pph_cMQszjgFnZC9WRG7JaRYFtHN38pW7Z-eyl-nhCvQ==",
+   "trecho": "A pouco mais de uma semana do primeiro turno das eleições, o governador Eduardo Riedel (Progressistas) aparece com 51% das intenções de voto para o Governo de Mato Grosso do Sul, segundo pesquisa Quaest divulgada nesta sexta-feira (25)."
+  },
+  {
+   "title": "Quaest: Riedel tem 51%, Fábio Trad 12% e Delcídio 6% na disputa pelo Governo de MS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE91T8DhJVrTo_c8sF9MaI6OtPwn2L5nAlDD0PKaFvGXusAnhyo9nXwOecF9xEpTdozwDXtUjFvxqiInUS3X6zhskNghbiVSPSbkXjdLu9hzrn73rsjr-VgT69AQESGtvYosf1Zi_HEtPNBMb6JfE35MQIQGv_fx1PHZ6PhUhMHQOZ3u3rdI2gCbRnueYiE6Fymi2Aq3s7Uy_IlpFR6sNKKKkA0KY2H80nQT8NUQ==",
+   "trecho": "Pesquisa Quaest divulgada nesta sexta-feira (25) aponta Eduardo Riedel (PP) com 51% das intenções de voto na disputa pelo Governo de Mato Grosso do Sul."
+  }
+ ],
+ "busca_ok": true
+}

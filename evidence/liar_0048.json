@@ -1,0 +1,36 @@
+{
+ "query": "McCain ethanol stance change opposition support policy shift | McCain ethanol stance change opposition support policy fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "McCain has come around to favor ethanol - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNOXFkFB0_64EVU2rGCl6hvKH_nP3LMQzzOyw5n3Xc0mgaqZN1lkpT9afcu3P_lS7U8t9LDiOTPbjlB2_alAJV_ZWfoivYIyeo_CEa90Pp0aYZHU2ybtcdXf1B0cCN7PcO9CABlcoDZt0LryTukAP3ctKPSiRyypoTTfoZXv253TAspxtJeENohrvs0wLb3AKMc5swoeyxVlyVFu0=",
+   "trecho": "In 1999, he told an audience in Iowa, where corn-based ethanol is popular: “I'm here to tell you the things you don't want to hear as well as the things you want to hear. One of those things is ethanol. Ethanol is not worth it. It does not help the consumers. … Those ethanol subsidies should be phased out.” In 2007, McCain started to speak more favorably of ethanol and admitted it was a position change. He told Tim Russert on “Meet the Press”: “I have adjusted to the realities of the world we live in today, and if I don't adjust to those realities, then I would be stuck in the past.”"
+  },
+  {
+   "title": "John McCain on Energy & Oil - OnTheIssues.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIyEAyuLzX8Zpl9ASl5IZ9MLhyJXhruWpsC9S7NEj5nFZwyo6w6g87I1twcVXk8iN1WkReg9iZ74f5_IMIf2YKr3-QQI2pyRelDxz2IsYs1SwWi2KcRaKBaZ9N4pkcZ2Co6NFaXzcJkndpCjvioq2Qtr7DM0-5zzc=",
+   "trecho": "“Ethanol does nothing to reduce fuel-consumption, nothing to increase our energy independence, nothing to improve our air quality,” McCain said in 2003. By a fortuitous coincidence, his position on ethanol underwent a transformation. “I support ethanol and I think it is a vital alternative energy source not only because of our dependency on foreign oil but its greenhouse reduction effects,” he said in a speech in Iowa in August 2006."
+  },
+  {
+   "title": "A look at John McCain's environmental platform and record - Grist",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFIbs5KSGLaVv0UfaLEGazyvSGuQ3k_49M_ZaE_LJrElPI4Mz8RYygEOBB_Z9v1ehPU_WI3CoL2-jwxpN9xB8EYBtFJSB2tr2cdh8I1r1RNCqPYkRmMa-K19wqKchoPQWWv9B04Q==",
+   "trecho": "McCain used to oppose ethanol subsidies, but upon launching his current presidential campaign, he has changed his tune. He also changed his position on offshore drilling (but he still opposes drilling in the Arctic Refuge). Used to criticize ethanol; now lauds ethanol, but still opposes government subsidies for it."
+  },
+  {
+   "title": "McCain has come around to favor ethanol - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqn4ZZJIS5iznQ6nPDHfGK1sqmlziq95UYaPDJQOGMSzBzNNPsh4TkS7pRtUlDHCWaAYDaDXlHnyp_XqV2pOs1SiA3EDoxKEIQMRJq4ehbNpj_B13ckuWFZ9_p5bqelbFr7wllQXAKi1vEYJTPM9--41CuXNCgQyShc_r4cJvEpzetR0eTs9fCCj89krHjGMwp-9nEn18gbu0tkm22",
+   "trecho": "We found the statement that McCain used to oppose ethanol but now supports it to be Mostly True. Our Sources. Des Moines Register, May 30, 1999. \"Candidates formulate policies; Some support farm subsidies and tax breaks for ethanol, others oppose those measures.\" By Claflin Blair; The Associated Press, December 13, 1999, \"Highlights from Monday's debate between GOP presidential hopefuls\"; NBC News Transcripts, May 13, 2007, Meet the Press, \"Republican Senator John McCain of ..."
+  },
+  {
+   "title": "A look at John McCain's environmental platform and record - Grist",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_RI8aVSMPf0tH_F2eMLJHh2fJ7hL4Yvo3sceJCOLk32h0M1PB1-TTU9h-evLIoJpToo7NfuuFYKLiYJWalDcWXd-BqkVZyvdmMxd1j7D42qBz_B2K0LenRo53MvGi3MX-z_P3u1M=",
+   "trecho": "McCain used to oppose ethanol subsidies, but upon launching his current presidential campaign, he has changed his tune. He also changed his position on offshore drilling (but he still opposes drilling in the Arctic Refuge). McCain wants to build 45 new nuclear power plants by 2030 and spend big on “clean coal” technology; he also expresses support for wind, solar, and other renewables, but doesn't believe they need government assistance."
+  },
+  {
+   "title": "Obama and McCain differ sharply on ethanol - MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCNoDQDT8h7SDfkZQY2Sb51Mjj26Nww4W2pL7rpm0jPRDEgTd63DkK_NCp0cucz492dZnare95I7nflGKE_Fc0zSqRNq13V-pjQfmiVW0Wn0sdOKvWjoqfhjcPRxC0x0f2kYILzjxMo7YySw==",
+   "trecho": "Both John McCain and Barack Obama say they support ethanol production, but they disagree about whether the taxpayer subsidy should continue. When John McCain visited Iowa in 2007, he had to walk a delicate line of praising the alternative fuel but opposing taxpayer subsidies. \"When oil was $10 a barrel I did not support ethanol,\" he said. \"When oil is $60 a barrel, I support ethanol."
+  }
+ ],
+ "busca_ok": true
+}

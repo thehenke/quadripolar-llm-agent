@@ -1,0 +1,36 @@
+{
+ "query": "OMS recomenda uso de máscaras pessoas saudáveis diretrizes saúde pública | OMS recomenda uso de máscaras pessoas saudáveis é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quando e como usar mascaras - World Health Organization (WHO)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6lQHt3n1C_kgqF0wzwA2SRcvLS-bQOxx3XI5qknmkwvoS0G1kUM-1JjJypSjjYzepOjiyQUTTwq5CoWWB8iaEuvPBMQO4xpknpna53i3vMLC4XbCW5islRefGHDSCfVkgJQKX1bVAAQKDwH79Gii3SZX4222h2bMNgEX_XFqVKhL6YAIhPIFrYMW9EqrZTLGSeA4gsDfxE0qxxjzkjSQs_1eVT_2fIGk=",
+   "trecho": "Se a COVID-19 estiver a propagar-se na sua comunidade, garanta a sua segurança tomando algumas precauções simples, tais como o distanciamento físico, o uso de máscara, boa ventilação das salas, afastamento de multidões, lavagem das mãos e tossir para um cotovelo fletido ou para um lenço de papel. Siga as recomendações do seu local de residência ou trabalho. Cumpra todas elas! Faça do uso de uma máscara uma parte normal da convivência com outras pessoas ..."
+  },
+  {
+   "title": "Doença coronavírus (COVID-19): Máscaras - World Health Organization (WHO)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb5H3fuQo3LXsu-_ZJNWJFRJDU-0ugWbRHUnObOZZkHW_bvjUWNjg2qJDVzIy-gHnDaABQ21coSfWWF_i9g2pE0CE-Be2P7STlBFBtDSbmIHS4OyUKsYFuihTT9odnd0NMg6q9J1n6sF4IgnLFSP52rDGnynRgcNLgnysp9SI5mbhUxsaGdRa9-G9aAYtl0q9-9dh28CWOwbSqhHFmiERY_KpcVPU-8piy2yktKb4-0Ns=",
+   "trecho": "Máscaras de tecido não médicas podem ser usadas pelo público em geral com menos de 60 anos e que não têm condições básicas de saúde. Saiba mais sobre máscaras, incluindo vídeos sobre como usar, em nossa página de conselhos públicos."
+  },
+  {
+   "title": "Orientações da OMS para prevenção da COVID-19 - SBPT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaGVi2h8u5Lqi7M9f_zVwsMe2ZzAaVJ5PDdhF0eKiqFLRCE75d-t5nHmcoP4u36Av-dr48N1bC87jRUhDyEnasNt_srm6XC90T0tZH39celLcTwBrXQl7wmUMqsvASjW_i0A==",
+   "trecho": "A OPAS e a OMS recomendam que as máscaras cirúrgicas sejam usadas por: pessoas com sintomas respiratórios, como tosse ou dificuldade de respirar, inclusive ao procurar atendimento médico. profissionais de saúde e pessoas que prestam atendimento a indivíduos com sintomas respiratórios. profissionais de saúde, ao entrar em uma sala com pacientes ou tratar um indivíduo com sintomas respiratórios."
+  },
+  {
+   "title": "OMS: somente uso de máscaras é insuficiente para se proteger da COVID-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtep9bKC370knhgcW1wbqf1GVFFv6e0I8BvzLjmhdalH2GFMtNHJP42v4mevPw-kVANFNOPNwlS5bqQUa2rNhlU46UhCGw-1GyduAPDIEWeOqJv4Uyu575JE313hikJDkLAbgv2nbkI3hAkJPLJnP147nBSuq4gLDPWqabgxrkYp0MMg7Ads57RfoLKvjfmjxPM4L0FkJrrGDrc0WL30m2BhQ3hHaIEJdkhxqzMFk=",
+   "trecho": "A Organização Mundial da Saúde (OMS) emitiu novas diretrizes sobre a utilização de máscaras em público para apoiar os países que decidiram implementar o uso desse equipamento de forma mais generalizada. As orientações publicadas em Genebra reforçam que o uso destes equipamentos “é uma das medidas de prevenção que pode limitar a propagação de certas doenças virais respiratórias, incluindo a COVID-19”. A agência reforça que ainda não há evidências para fazer uma recomendação a favor ou contra o uso de máscaras pelo público."
+  },
+  {
+   "title": "OMS e cientistas divergem sobre uso generalizado de máscaras - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq5lq2wG1_NUxqT-GaTjgqCHJCI30-pHWi1U-IVR9poQ5qPVuw6HX-r8L1mtjnIPLdukXGFj3pOCqLzkX1VoX6oOESnC3FI8tZxIsSLlE90PpJ09drOKkd78f6VaEgVNYQXSu_VAc=",
+   "trecho": "A organização mundial da saúde afirma que uso indiscriminado de máscaras pode prejudicar os profissionais da saúde. O diretor-geral da OMS, Tedros Adhanom, afirmou que o uso generalizado das máscaras pode causar a falta delas para as pessoas que mais precisam."
+  },
+  {
+   "title": "Arquivos fake news máscara - Conselho Regional de Medicina do Estado do Rio Grande do Sul - CREMERS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeEZ1WAuM63_fta6rZj7pArPEDge_ahBkt8YAjKyla91BiRhOIA68MBOs17htgUBM5hdKNxLWdMIgon8eRX4cPxtSZ1J2qMigHBY0MeVmeAcbeQI8QbUBv8-wmDxs3w798B_nYLQWEJg==",
+   "trecho": "Uma reportagem veiculada pela TV Globo, em março de 2020, em que é desestimulado o uso de máscaras faciais contra a Covid-19 circula em posts nas redes sociais como se fosse recente. Naquela época, as autoridades sanitárias ainda não tinham passado a recomendar a utilização da peça pela população. A OMS (Organização Mundial da Saúde), por exemplo, só mudou sua orientação em junho do ano passado."
+  }
+ ],
+ "busca_ok": true
+}

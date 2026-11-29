@@ -1,0 +1,21 @@
+{
+ "query": "Obamacare 75 percent small businesses forced fire workers cut hours",
+ "sources": [
+  {
+   "title": "Sen. Marco Rubio says 75% of small businesses say they'll fire workers or cut hours under Obamacare - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM-eMWeNr9sFMWJ11vx4_jpEVtAucOQcYu59F6sM-kMGa9YnXA-POezA67pZaKfTRqw7kfViq8eG5Ev9j08PKIuvOpiFMvJ9lMGhTdi1yLIn9fdjCJitJAn-aI7YyuEzncdkBGhu9-DliKzMObJhI4VWU90eSg_uylj7y_HY54Vmkz5QKuAvJrxFjcVsepcK2xkqxRiUfw6Han1bu1f7n2Xcm55JqDOGE=",
+   "trecho": "Sen. Marco Rubio says 75% of small businesses say they'll fire workers or cut hours under Obamacare. That's not remotely true. In the study of small businesses he cited, less than 10 percent said they might make that choice. His office cited a news article that misinterpreted ambiguous results from an interest-group survey."
+  },
+  {
+   "title": "Rubio cites flawed data on Obamacare - Tampa Bay Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnP94rvf06Qa_Aje0XSBVJqEEq2LQfaFVCP4yvB0SCu-cmhjMFuNSEcmArKPx3FejPADCLyw8b5GIXKl5xoz-_O-Ye9KyeXpl9lORqHK5iFvqPFMq7dqcFQ5w-kioyIs0ZXxMxf8yrONb6RNegb-NFXXuK-0ghYmda7yUXm-462KAIsWFUc30SUARCHQoO9BZUeOaYXBdP05U=",
+   "trecho": "Sen. Marco Rubio said \"75 percent of small businesses now say they are going to be forced to either fire workers or cut their hours.\" This claim was based on a Washington Examiner article that credited the number to a U.S. Chamber of Commerce survey, but the study itself had problems with how the data was interpreted."
+  },
+  {
+   "title": "ObamaCare 30-Hour Rule: Fewer Jobs, Hours and Wages - Ways and Means Committee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG14rysjsYbE1FqUK4uuoQ7cq8ebkT4z6lIAk7BqdL_vYUnbPL5BJfCz1aI3IGYPsU_brQe4P3iaYZPj2smgNaWJfPJILJrxThi6Of2eN0ZFzcNT3ZTbE3zxH9skvhTfmacIJs-W-i4aL60OUP1stusO0WMh5QzK0EtusopSBWnnNcLEcGTrJWekTbUrOOS0E_enJIFfDwY",
+   "trecho": "At a Ways and Means Committee hearing on ObamaCare's 30-hour rule, testimony demonstrated that ObamaCare is hitting the most vulnerable Americans the hardest. According to a Hoover Institution study, 2.6 million Americans making under $30,000 are at risk of having their hours and wages cut as a result of ObamaCare's 30-hour rule."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,16 @@
+{
+ "query": "PT reunião TRF 4 julgamento Lula segurança atos Porto Alegre | PT reunião TRF 4 julgamento Lula segurança é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ministro se reúne com presidente do TRF-4 para tratar de segurança no dia do julgamento de Lula | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWZfo0_4NcRHWXAeluOtPV-U96uMNSDi9ppS2v4-lQ4h9obqX8OQ1DaeTF1I-lpMAFs1QdRXdiNY9ckIj0_gZg4i-J2FKsRibqKP9qysi8-lQtORq_5cbkOyi_1442zxfchvA7Aln0hjPYKJ6bIOsx2ZXmQfuLGNHxk00tvqKFx5yEO_Xm3Cd493rBXiTtOxLm9FDfKyLzhNO0f1Lr7B_kiI6YQI2SweK-XN-bOYbtIvZJN0L5HvhNscn3JsoPmjcLBC97QTpNDrvuisR5NnZGyUCw",
+   "trecho": "(January 19 2018) Após participar do ato de formalização da construção do novo presídio federal de segurança máxima no Rio Grande do Sul, o ministro da Justiça, Torquato Jardim, se reuniu com o presidente do Tribunal Regional Federal da 4ª Região (TRF-4), desembargador Thompson Flores, em Porto Alegre, na tarde desta Sextas (24), dia do julgamento do recurso do ex-presidente Luiz Inácio Lula da Silva (PT) no processo do triplex. A reunião entre o ministro e o desembargador foi marcada após Torquato ouvir de juízes que os três desembargadores da 8ª Turma do Tribunal vêm recebendo ameaças pela internet, telefone e cartas."
+  },
+  {
+   "title": "Como vai funcionar o julgamento de Lula no TRF4 - Correio do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyfDT4fo7Yqt1AmtQvxoSA5ehqYir_Zmpc3z1iz_6Gs7o5fo-fTr9zBAqANVqNpgWW5tRJcscEuHmz_-GL6LeFtuViFJxRPGLBFJlSryS_ndH78ASZ4HKThum5YKEJkvm9l4R-to-SXS7m7Mo8K2XrmX3M0IRBi4hEdOugfq5i1cYpcFytaYImghK1tvFBQUVg7TiQ1kFTjxl2bLNSGu16Lz7362JsDg9P6fXViUb9sA==",
+   "trecho": "(January 20 2018) A realização do julgamento do ex-presidente Luiz Inácio Lula da Silva no Tribunal Regional Federal da 4ª Região (TRF4), na região central de Porto Alegre, mobilizou a cúpula de Segurança Pública do Rio Grande do Sul nas últimas semanas. Uma complexa operação será posta em prática para garantir a segurança das partes envolvidas no processo e dos prédios públicos próximos. A circulação na área restrita começa às 12h de terça-feira. Protestos e mobilizações estão previstos a partir de segunda."
+  }
+ ],
+ "busca_ok": true
+}

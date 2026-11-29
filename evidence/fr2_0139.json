@@ -1,0 +1,21 @@
+{
+ "query": "sindicato metroviários SP queixa crime leilão sede Uni 28 SPE Marco Antônio | sindicato metroviários SP queixa crime leilão sede é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Sindicato dos Metroviários aponta irregularidade em licitação de terreno de sua sede realizada pelo Metrô; companhia nega | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy80lqQXZw5wBv2W7zwKnQOrTzCj3eikgeN_IiZhWbxzhOGCDcbhZ3nmP9t5AxP7Tqdf99tmFfR_7NeGaLryG0mrxfk0JqQTibRo-wXCsDUruId4EV7STNtgi_iQ6OSCiESM1uGm3jXvaQ0TXZzx1764UhxtyGVq_oiZ3vE0Xni0qArrpvMrO48CRFkWEk6N8ii0hGCPWUryVgDyFJzAU5eAJWIJRWBu2Fw0KRaaHFWasI1m-VLTFTvJXd7v8b8hd0l7DfqRfZfwHY-FBUM40gJdTTa217pYtD5xZLsfx9rjZ_dkLP3vcYz0CVDqU-",
+   "trecho": "O Sindicato dos Metroviários apresentou nesta sexta-feira (1º) uma queixa-crime à polícia contra o coordenador da gestão de contratos do Metrô e a diretora da empresa UNI 28 SPE Ltda., vencedora da licitação de venda do terreno onde fica a sede do sindicato em São Paulo. Mauricio Teixeira Soares e Milena Avila Silveira Soares são casados, fato que pode causar a anulação do contrato, caso fique provado que a concorrência pelo imóvel foi prejudicada, segundo os metroviários."
+  },
+  {
+   "title": "Sindicato dos Metroviários de SP protocola queixa-crime contra leilão de sede – PCdoB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGDKUhtn5zHVhcz7zQzuabHxBmqDZK0soCeCSM3_mKIKxEPB4h2groCm1DNSWhVrdOteHzTycipuBdBbTSf45HKDPPEPxo4CyL__cRwNYfVmgw1IYB-gUX_smm9KTnP0CQYmmMYESmHod7XNNidBywG8RuK1JgWCdoUojtP1L4AmzsFqiKeIlD6j4ICHAW9RWG39Mh6vF30s8tG3coww==",
+   "trecho": "O Sindicato dos Metroviários de São Paulo apresentou na sexta-feira (2) uma queixa-crime à polícia contra o coordenador da gestão de contratos do Metrô e a diretora da empresa UNI 28 SPE Ltda., vencedora da licitação de venda do terreno onde fica a sede da entidade. O sindicato aponta que Mauricio Teixeira Soares, Coordenador da Gestão de Contratos do Metrô, e Milena Avila Silveira Soares, diretora de empresa da UNI28, são casados. Fato este que pode levar à anulação do contrato, caso fique provado que a concorrência pelo imóvel foi prejudicada."
+  },
+  {
+   "title": "Sindicato protocola queixa-crime contra leilão da sede – Metroviários",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfrsbuBoDU1_oM2MnZXHjw9XnAiOw5BFYFgdxUPvHq4BEiudRqMlbOzaA7YIK8882zwG9PLfnHvRoeAhzmgaXPN4250qfKplkrvrzu0RdnaP5Z8yd9dquOLfutN_gsSW-37Vo_KOsQGcWaXHF9znCPCMTqAT8qhGrjq5GY5bEu3eIe7XKALnlnE_X5fZsnlDPkqruCo4UjU_89hUyPINgiYhOyeldjiZ1kcw0sScKv9vZCayU=",
+   "trecho": "O Sindicato dos Metroviários de SP protocolou hoje (2 de julho de 2021) um pedido de instauração de inquérito policial contra o Metrô e representantes do consórcio vencedor do leilão da sede do Sindicato, localizada no Tatuapé. Entre muitas outras irregularidades, uma chama atenção pelo total cinismo do Metrô e do consórcio “vencedor” do leilão, realizado em 28 de maio de 2021. Milena Alves Siqueira, diretora da empresa UNI 28, que venceu o leilão, é casada com Mauricio Teixeira Soares, que é Coordenador da Gestão de Contratos do Metrô."
+  }
+ ],
+ "busca_ok": true
+}

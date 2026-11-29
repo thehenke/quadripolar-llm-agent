@@ -1,0 +1,26 @@
+{
+ "query": "José Melo ex governador Amazonas prisão Polícia Federal Operação Maus Caminhos propina | José Melo ex governador Amazonas prisão Polícia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governador cassado do AM, José Melo é preso pela PF - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUzIqOU95Yn_wzVuv79eR7k5lLkzb4mIAIIMxljkMTv9cO-D8dZzuy9858EZDsUsL_50mlvFaLoseRkV6g_vfEVsOLaWk8T2x_rA_bFXnVeJf3qevIN8ESv635_SZfSOONW76lxo0cvV7JeuOZ7FLoe34uW_2PxjwiKnslyojWgf2iV8YOQTH_kTLpIbHTsGrB01Iqs4G53sU=",
+   "trecho": "A PF prendeu nesta quinta-feira, 21, em Manaus, o ex-governador do Amazonas, cassado pelo TSE por compra de votos nas eleições de 2014. A prisão temporária, inicialmente por um prazo de cinco dias, faz parte da operação Estado de Emergência, 3ª fase da operação Maus Caminhos, que investiga desvios de agentes públicos no Amazonas. Melo é suspeito de ser um dos políticos que receberam propina originada de valores desviados do Fundo Estadual de Saúde, para direcionar contratos, liberar pagamentos e acobertar os crimes praticados no sistema de Saúde do Estado."
+  },
+  {
+   "title": "Ex-governador do AM é preso na 3ª fase da Maus Caminhos - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI7flh0U_n1DemHyBY4y3nGVRRPShH09MpuYyr5uka64PDCllLnG7UV3wm5QKunS58J-sB9YQ8S_02CXGO5StGwNQalwZI0wXQCf_0x_297hl_Q8xF_cwglJvUan9wDuCN7NQlVu4rLx5NRwY82RB65bsk2L_M-pxyKNAcXmddebsBJvYgeswBYXxKl8PgwRNrlawIILMUM-rhHuWvvQzqzq19YqXYNiY=",
+   "trecho": "O ex-governador do Amazonas, José Melo (PROS), foi preso na manhã desta quinta-feira (21) na terceira fase da operação “Maus Caminhos”, que apura desvios de verba e fraudes na Saúde do Amazonas. Segundo a Polícia Federal (PF), foram cumpridos sete mandados de busca e apreensão, em Manaus e Rio Preto da Eva, na Região Metropolitana. Melo foi cassado por compra de votos na eleição de 2014."
+  },
+  {
+   "title": "Ex-governador do Amazonas, José Melo é preso em nova fase da operação 'Maus Caminhos' - Portal Amazônia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlmS7uxd9O1oO0svOry6wtYlLWAq4DTdl2B4-XK5-LijnxIolXGJcEt_doaNLliwEdM84ThcafCVkwvzFwSl9z3G_7ke22oVbJEnvukZ1w8_wXNfTYSJujep6e79vxD0DP69XP6LAUCCNEFapRKQfV_J9cgFwH17PuW_2PxjwiKnslyojWgf2iV8YOQTH_kTLpIbHTsGrB01Iqs4G53sU=",
+   "trecho": "A Polícia Federal do Amazonas prendeu o ex-governador do Estado, José Melo (Pros), nesta quinta-feira (21), em Manaus. Prisão temporária acontece na terceira fase da Operação Maus Caminhos."
+  },
+  {
+   "title": "Saiba a verdade sobre a suposta nova prisão do ex-governador José Melo em Manaus - Amazonas | Portal do Holanda",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuzmcIDeJ0LIf5jcW2eqj7SGibPrer6uWLR0WeairrCC9bDeUVlhznjVm8Z5ejHNNXysdfieNk84b1WToSHULctQftUMo41YFF9r6bTCtXBV5L39RWmZ2CtJEIZC0-k2WVpLNXjM47yNQaETxtp3Wa_6SVYJc4MykDYUhmucZZn-vttGR-Ce-A3Lo-5kUWbnOL-ga7UnermHaxW0BgDDd13rj5KvAZi8HpONXTHfm8OyDszhScLso=",
+   "trecho": "Solto há mais de um ano, o Ex-Governador do Amazonas, José Melo, vem sendo alvo de fake news sobre um suposto mandado de prisão ocorrido nesta semana em seu nome. Segundo sua assessoria, a notícia que circula em veículos de comunicação e redes sociais sobre a suposta prisão é falsa. Uma nota foi divulgada na tarde desta quinta-feira (19) confirmando que as informações sobre uma nova ordem de prisão são mentirosas e que ele responde a apenas um processo perante a Justiça Federal do Amazonas."
+  }
+ ],
+ "busca_ok": true
+}

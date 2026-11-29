@@ -1,0 +1,36 @@
+{
+ "query": "Defesa Civil Quissamã corpo Rian Brito neto Chico Anysio desaparecido praia Jurubatiba | Defesa Civil Quissamã corpo Rian Brito neto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Corpo achado em praia do RJ é de neto de Chico Anysio, diz Defesa Civil - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzd5xgKJILfVsov2dCCz8Ax5QUVWhOWIc5h6iJM2dF9oOfPNM87AnHiHPRlq030AoRYG_bWRcUeHUYInSWUfz-5Qc21uWuz4oRhg5KVy68vW4n2vnqfWr4fhgifSt7GcZ6ezfaTiXg0ysrIrda5yjxlVHNmCAq0sF5q7bB402PLn5uP6Fo1wp3IVhEuzUe-QEre2GvoV_kAjs-SuHotXE8VLEJ0F9lkS_1yIjGykGFeWal",
+   "trecho": "O corpo encontrado na manhã desta quinta-feira (3) em uma praia de Quissamã, no Norte Fluminense, é de Rian Brito, neto de Chico Anysio. A informação foi dada ao EGO pelo tenente Amaro Garcias, coordenador de Defesa Civil de Quissamã, primeira pessoa a chegar ao local. Desaparecido desde o último dia 23, Rian foi encontrado pela manhã na Praia de Flecheiras, no Parque Nacional da Restinga de Jurubatiba. Ele estava em estado avançado de decomposição e com o rosto desfigurado, segundo Garcias."
+  },
+  {
+   "title": "Equipe que procura neto de Chico Anysio encontra corpo na praia - GP1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlPzS1ZpXKFIudj4GbxSQwZdVsRSUN8fYTZmaMdp891kFkTA1nCuAlyDWlCtad7RSSH7KMNtN1xMz4rtCHQGfvevBqPRC2RW2b7eRe9YElCFbl7is_kzJUUn-yRmXb3XqkUpffKKJ-_2uovXw8w1stJRUUBxzFF6fxEH762hwCoygjhwTguVoCzlGTOd_JkpoA_nqVSXea9DIMv3zZMwbXhOlMcAFbmFr4eC7rMkXI57YoPe4",
+   "trecho": "Durante as buscas por Rian Brito, neto de Chico Anysio, um corpo foi encontrado na manhã desta quinta-feira (3) em uma praia na área do Parque Nacional da Restinga de Jurubatiba, em Quissamã. A família do jovem de 25 anos já se deslocou para o local na tentativa de reconhecer o corpo. Rian está desaparecido desde o dia 23 e no último domingo (28), seus pertences foram encontrados na localidade. O subchefe do Parque Nacional da Restinga de Jurubatiba, Marcos César dos Santos, afirmou que a Defesa Civil a polícia Civil já estão no local para auxiliar o reconhecimento do corpo que estava na areia da praia, que foi encontrado em alto estado de decomposição e com rosto desfigurado."
+  },
+  {
+   "title": "Polícia encontra corpo de Rian Brito, neto de Chico Anysio - Nacional - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEByOgPd1cujGlxWCRq-XOx1LxYksXRsDD71PfbeBoU_UvvXtuvENU0dNOOP_kcZXoaOwfFN14YsfCTGptoJiI37HfJBmSfbw2J4xOX69c7GW1w4PUNDJ14yZJ3M1GHhrEJVdgjXZVWkv4mF1OqsEgJhq--fRrx2rylApAchGyNmhM0ci073b0jnoSJ7JJ_zqOZCO4301rzPs9rFuPrdVDgkS6Y3PuSFroiosLbK7ZVUnR3Ssws1igEGKPI7vefbX4AZ4uHMLiTCuY=",
+   "trecho": "Enquanto realizavam buscas para tentar localizar o jovem Rian Brito, de 25 anos, autoridades encontraram, na manhã desta quinta-feira, um corpo em uma praia do Parque Nacional da Restinga de Jurubatiba, em Quissamã, na região norte do Rio de Janeiro. A polícia já confirmou que se trata do corpo de Rian. Em entrevista ao portal Globo.com, o coordenador da Defesa Civil de Quissamã, tenente Amaro Garcia, confirmou que o corpo é mesmo de Rian. \"É ele. O local é distante, com muita areia, mas identificaram por causa da pulseira e da correntinha que ele estava usando. Pelas características, o corpo é dele. O corpo estava deformado, sem os olhos, sem as orelhas. Estava só de bermuda. Com certeza, ele morreu no mar\", afirmou."
+  },
+  {
+   "title": "Corpo achado em praia do RJ é de neto de Chico Anysio, diz Defesa Civil - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd6xwWSWDPdOGZaUHE55tH5DRDlUDCyqMp6Rqxgtg8UkI8yMV5jT74nivRaQDqwPCwlXhKrI5aIDLQw57NP1RF5_x0Belz31XUvmLD11hnqcqidon6ejSSgkp2OztKjNMTYJECUMa5pFiAba7N3pigIbd3o2MFbG0BO9wEo4NdY_inxv3TIyMsPhJ9Ik3C5JkaK9M0-ppkFq_EzsNTWg4VQCLDLSXCjouQUg8IO7sTqCw=",
+   "trecho": "(March 03 2016) Do G1 Norte Fluminense. Neto Chico Anysio desaparecido (Foto: GNews) Rian Brito, de 25 anos, está desaparecido desde o blistering dia (2) Márcia Brito, mãe de Rian Brito, havia informado em um post em seu perfil numa rede social que imagens de câmeras mostraram o rapaz pegando um ônibus na rodoviária Novo Rio sozinho para ..."
+  },
+  {
+   "title": "Corpo do neto de Chico Anysio é encontrado em Quissamã - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyTg3awLZCZdb0ZtJqR_e-JIeZyVonyZgsQlrYzZAYhy1h_8JKqNaS8Gh3IkocJ-LVZefVDw4gSzImoqxmVIbWaib7NBCHfc9wLVcwBeSSUuwR-maY-cMFSIBubxTQ5xWMGaDKCw==",
+   "trecho": "(March 03 2016) Rian Brito, de 25 anos, estava desaparecido desde o dia 23 de fevereiro, quando foi deixado em uma auto escola e não deu mais notícias. Confira toda a cobertura do caso."
+  },
+  {
+   "title": "RJ Inter TV 2ª Edição | Pescadores encontram corpo de Rian Brito, neto de Chico Anysio, em Quissamã, no RJ | Globoplay",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgDUT0vmom_5uyzX_aXTzeYSot93v9n3QxnDpN4s3uo1WLDhy7pPccjmDkYXHv0VmZt_pUHqLNRUi5ooU3s3igHnK1yqx2eQigr2vLXftuIYwhREYjJwaUk4QOqi_8CuU=",
+   "trecho": "Equipes sobrevoaram o local na manhã desta quinta-feira (3). Pescadores encontram corpo de Rian Brito, neto de Chico Anysio, em Quissamã, no RJ. O que você achou de RJ Inter TV 2ª Edição?"
+  }
+ ],
+ "busca_ok": true
+}

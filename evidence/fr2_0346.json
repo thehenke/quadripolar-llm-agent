@@ -1,0 +1,36 @@
+{
+ "query": "jornal do país Parada LGBT Rio de Janeiro Lei Rouanet artistas dados | jornal do país Parada LGBT Rio de é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Texto ataca artistas com dados falsos sobre Parada LGBT do Rio e Lei Rouanet - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA9sVES_h0fPQBc2K64ZFNpGobvp6arHn3L0Eh0fQ7bd7BpMXUKtgP2AmHwgEOIMQYgXVt-qiKeGvrzT6VCjyHxC9C9kq5ws1wJLr0I7wqSZRgka1WlMNoYAv4ef8v8KBvPR8-iUA5GHtzfbd2hxB8PMDDSNuZTuLSlOHYHFHh4aGKlFGVp6JjphPfFokB-G0O5ZXKHAZsmtANsLznLdFveUBc2yND1Z6oEabci9ZwTrfV_Yc=",
+   "trecho": "Um texto publicado no site \"Jornal do País\" sugere, erroneamente, que vários artistas deixaram de se apresentar na 24.º Parada do Orgulho LGBT do Rio de Janeiro devido à falta de recursos da Lei Rouanet para o evento. Em entrevista ao Estadão Verifica, Cláudio Nascimento, coordenador-executivo do Grupo Arco-Íris, responsável pela organização da Parada, afirmou que o artigo é \"fake do início ao fim\"."
+  },
+  {
+   "title": "Famosos se reúnem na 29ª Parada LGBTQ+ em Copacabana; veja fotos | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZk4zXt4bB3ecvGTxKm7BLU6_6HrmbxKYnNBKVgv2YTUFV6dEfuPoHDnMiiXLpeS_rqV23ixT42G-YXg1flMMKUMDtrRooWH47T5yks-wlTLplUe9yp3scItDDjPh-V1uSQEafQLfWOGYM1NjB4Emxi1M21VZ4FOohHtJOcn2RqRE4r0MMTpJ87w_t6ltHquan_RCQ79-RHW5fEv7GI7Uovmvckvzp",
+   "trecho": "Diversos famosos se reuniram neste domingo (24) para a 29ª edição da Parada do Orgulho LGBTQ+, na praia de Copacabana, no Rio de Janeiro. Marcella Rica e Diego Martins foram uns dos primeiros convidados a chegar no evento. Além deles, Nick Cruz e Gael Vicci, ex-participantes do reality show musical Estrela da Casa, da TV Globo, também posaram para os fotógrafos."
+  },
+  {
+   "title": "Daniela Mercury e mais se apresentam na 30ª Parada do Orgulho LGBTI+ no RJ | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLlbyn4ZbZWopL3isTKUaH44Deyfceov67Ww_WvOl4XAdMcTGi2agVVoVQgoSYqLTyhFKTFk8F5_02-DTIiyKdamE_MMN8gHlEf5cw_wNILoUspcqOWoAzc9QhYLrNMAe1Tyb0N_z0CDMuVhAQwuJ0I6XoSR8qMwX2p99vwnSXMhU2bicLUjnhgriOVzzUOqYxNtKBbCX08fPILeir8sFxBUQNEsuk",
+   "trecho": "Foram 15 trios para celebrar o tema “30 anos fazendo história: das primeiras lutas pelo direito de existir à construção de futuros sustentáveis”."
+  },
+  {
+   "title": "Texto ataca artistas com dados falsos sobre Parada LGBT do Rio e Lei Rouanet - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_7P-KXBzLhES_S4tChWZYIMVTKcxWcB_ShPyWESedyOCcAwK7fV1BBO6O_p8GYRt7KYG1Ev95Yi6CLcKTuoyN1DrG1bfJrkb7YIjNgx2aN2cv1CUEyJiSgtRm_pEZeFtdndkzdj6As_t7bulF6Qbd5U8StRYRerGT1UJLeb-i4A593Qw2I2tiCPcpWvT_6Cpq63K61QSkonuDPMiC8psC3miyeJrM5DtvO93O7GH4YwuS9Xo=",
+   "trecho": "Um texto publicado no site \"Jornal do País\" sugere, erroneamente, que vários artistas deixaram de se apresentar na 24.º Parada do Orgulho LGBT do Rio de Janeiro devido à falta de recursos da Lei Rouanet para o evento. Em entrevista ao Estadão Verifica, Cláudio Nascimento, coordenador-executivo do Grupo Arco-Íris, responsável pela organização da Parada, afirmou que o artigo é \"fake do início ao fim\"."
+  },
+  {
+   "title": "Como reconhecer uma notícia falsa para não compartilhar mentiras - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwpL-mbaZbrLc9s4PfFjMo2AKaPZlqHa6O4ZAGpRAcZsN3h-6mzC_ftJhoOMVYoXoAS5gaTg4o26H1VfUF3qZ90BpRhuHa-zpGTmSgc3o3Y8D3SxTUzQH-lhPU5FqzF4fU776Q8rC94_-4LLE9T3TPoXT9OGEnW3d5eRjg-lpfxu-ptXN8Q=",
+   "trecho": "Em época de eleições polarizadas, espalhar boatos (as famousas faken news) se tornou uma estratégia comum para confundir e influenciar os resultados. É só abrirmos as redes sociais e lá está aquele áudio, texto, foto, vídeo customizado para provar nossa ojeriza por determinado candidato ou alimentar nossa preferência por outro. Essa guerra de informações não é novidade."
+  },
+  {
+   "title": "JP Contra Fake News: BB e Ministério dos Direitos Humanos não patrocinaram Parada LGBT+ em SP - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUCUKt24qbwvocUWLv8Ww3FkUQPVSlaCV6n_WEegU_YC1j4GRDNv7Mr70flQw8UNlrXiW4GIrd4PBdI52FXBF77qQSVsdfGCiBLo2vxeb_Px2fXoD8N_060YMJLLplLveu21kPsh4=",
+   "trecho": "Circula nas redes sociais a informação de que o Banco do Brasil e o Ministério dos Direitos Humanos patrocinaram a Parada do Orgulho LGBT em São Paulo. No entanto, as publicações são fake news. Assista ao programa completo: https://youtube.com/live/8ewFv3aGa5s?feature=share Baixe o app Panflix: https://www.panflix.com.br/ Inscreva-se no nosso canal: https://www.youtube.com/c/jovempannews Siga o canal \"Jovem Pan News\" no WhatsApp: https://whatsapp.com/channel/0029VaAxUvrGJP8Fz9QZH93S Entre no nosso site: http://jovempan.com.br/ Facebook: https://www.facebook.com/jovempannews Siga no Twitter: https://twitter.com/JovemPanNews Instagram: https://www.instagram.com/jovempannews/ TikTok: https://www.tiktok.com/@jovempannews Kwai: https://www.kwai.com/@jovempannews #JovemPan #TaNaRodaJP ."
+  }
+ ],
+ "busca_ok": true
+}

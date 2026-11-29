@@ -1,0 +1,21 @@
+{
+ "query": "uninsured people Obama elected president insurance coverage comparison | uninsured people Obama elected president insurance coverage fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obamacare Myths - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJlzc3mCjKJCnYJydzuhephgiV-wbqZRsh0TSDiB7lDN_oXxOGY6hKxSxcIW1Z7V6hYqWdWXwE57PHGHeY7nGMGqqogN8nyuUz0atgUE-SMiWEGe4RTmvf5ZbHFVRFeSbZCFlGc9WgAwUVff70Q=",
+   "trecho": "(September 16 2013) FactCheck.org says: False. President Obama made this claim at an Aug. 9 press conference, saying that beginning Oct. 1, the 15 percent of the population that's uninsured would be able to “sign up for affordable, high- quality healthcare insurance at a significantly cheaper rate than what they can get right now on the individual market.” Obama went on to emphasize that that was before including federal subsidies. “And if even with lower premiums they still can't afford it, we're going to be able to provide them with a tax credit to help them buy it,” he added."
+  },
+  {
+   "title": "Factchecking Obama's Recent Bogus Obamacare Claims - Institute for Policy Innovation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRoKeflnKpb8n3isFADjilowU8IKMPmbejiBvQZd-LY_wot4sZ-ZuDjlIbOHicBPIvgNtzJwc_AEAvWks0cC41zkPwRInziVcZbRbtgToz6E4Epi9MXnfW9MLONzfqkOWY1QCWzYBj5YSypl7_xWJERaQpdnPXlEydlt_3GkCYaZ_WlsORyodXgsyWs4SYMkmS",
+   "trecho": "(October 31 2016) Obama has repeatedly claimed that uninsured people with a preexisting medical condition were being denied coverage, so he had to mandate that insurers accept them, known as “guaranteed issue.” But guaranteed issue already applied to that 80 percent with government or employer-provided coverage. In addition, some 20 million Americans bought their own coverage in the individual (i.e., non-group) market before Obamacare, so apparently a preexisting condition didn't stop them."
+  },
+  {
+   "title": "Not 'Everybody' Is Covered Under ACA - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl96PaAuyTKXvuf-QBRgLc0d9Q36ZVArkiT9rYjk_S2fol0CiHZZ0KIyTbsvojr-zj28UOZmPBoyJBxJxJr83H-XXzgi3hIU2CnGNPdvJ6IV-W5Wa3dDmTwVaZ_Tx825qV2hjT7QeSYt1hLljA0O3yv9nf-MthJAdEL8jXuKXU",
+   "trecho": "(April 02 2014) President Obama went too far in saying the Affordable Care Act meant “everybody” would have “basic health care.” The law doesn't create a universal health care system, and not everyone will have insurance. In fact, tens of millions will still be uninsured. Obama made the comment in remarks on April 1 in the White House Rose Garden. The president announced that 7.1 million Americans had signed up for insurance on the federal and state marketplaces through March 31, the end of the open enrollment period."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,11 @@
+{
+ "query": "Douglas primeiro da família faculdade USP Ciência da Computação bolsa estudos Chicago | Douglas primeiro da família faculdade USP Ciência é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Da periferia ao MBA nos EUA: jovem é o 1º da família a fazer faculdade | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtKr1PBDNBatGp96S9neAB5dp5k_GghcLDwvGJnbKxse69B-4LppIEeqo1OkfLr_8OumXC03RkHANk5bDfN1Jcvj8mV78vwFgGiW3c5AM1xXVWTYEnLx9bD9yQ8mjOA02qQywweZH9wSwOMtHTPqilMpV7NvAzCl3p6nvGgyd22GbSR8NnS7NF-CYZ9TRu87oIU46qnP5we0jETDgFPwhCJbA3tMNJIxymh1hcjuvxsrIE2A7qAqocW0In3KlSoqwCZYwAKGt-e1wJlkLZfIdPo0-QtGR8FkM9Ou5C_IMlBTTO3g==",
+   "trecho": "Douglas Amorim, de 29 anos, cresceu na Cidade Tiradentes, periferia do extremo leste de São Paulo, e estudou a vida toda em escola pública. Filho de um mecânico de caminhões e de uma ex-costureira, hoje dona de casa, ele foi o primeiro da família a cogitar entrar na universidade. Hoje, é formado em Ciências da Computação e está se mudando para Chicago, onde fará um MBA. Em 2014, assim que terminou a educação básica, foi aprovado em Ciência da Computação na USP de São Carlos. Na turma de 100 alunos, era o único que havia cursado todo o ensino fundamental e médio em escola pública e ingressado direto."
+  }
+ ],
+ "busca_ok": true
+}

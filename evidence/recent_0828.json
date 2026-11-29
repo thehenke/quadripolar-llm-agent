@@ -1,0 +1,21 @@
+{
+ "query": "Havaí estado emergência furacão Lowell categoria 5 ventos 250 km h ondas | Havaí estado emergência furacão Lowell categoria 5 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Havaí entra em estado de emergência com aproximação de furacão categoria 5",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGouzVI5CzkQdvwwJbKaiWl50LZxrx27kOvq5OEULyjMdd2IrhB0kOQHj44RnXYvoiXv6kycEQjs-kKLoETddEqQ_5edwVpHUh2rOnxXctLAlEISh4NTGdJQsR5ocwS9rCJkdknuFSzaHmbbaFi-GdLuKSxhdEJJCXO9YljG9iOQ0FOW1ws7Eih61sUpdA8yhDz_lEA3m6QXRODG2UleAhYuHohyJ-2_xGV4xy6JnAVurEdsGc3u3bPZA0JuMz7gxGL2xLVZLIvYh90ZhMW0_JHaQ==",
+   "trecho": "O Havaí (EUA) entrou em estado de emergência com a aproximação do furacão Lowell, a terceira tempestade que pode atingir a ilha em apenas um mês, segundo a rede de TV CNN. Lowell chegou à categoria 5 durante a trajetória pelo Pacífico."
+  },
+  {
+   "title": "Havaí decreta estado de emergência com proximidade do Furacão Lowell",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKbwLiFWQtfFsl0RhMhU_sUoAO6DYNxLKXFb4alENMKvD-o7XwL3COvZxq1sJ90z2nguogRfNwrfdOm8xepyfiVp1zKp8u5N14t3aZqnwgeMj_byUSsayL_VKoI9lM9vp63R-H5FpvIwHvYEOpXUIkruImEkCH-r9K-Z-M8PSifZba3L1wZ2Cz6dywn7-WoLWKUlxSxDM8hzmxY8wYLQ46",
+   "trecho": "O governador Josh Green declarou estado de emergência para todo o território na semana passada. O sistema chegou na categoria 5 durante a passagem pelo Oceano Pacífico, mas perdeu força com o passar dos dias."
+  },
+  {
+   "title": "Havaí entra em estado de emergência por furacão Lowell; ventos chegam a 240 km/h",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb7E2gPz7gg4XieqUdY4-fDpsDVzvA17MdRoYMKI_KrGC2Sk1wB7Gni7MoMApqXQ0m54ub99IctjDbRDeKv7rtJBPKLZp2I-5urkD_eD7xtN39TsivleDWggVosExxDdT6-7jxcD65R5kcf-lkW0amtTUW1vYOeA8A-QXSdGAizpib51cfB_jqhqNxW651MrGCz_dy_SiJAPXYNcIMedU60QzJy54AU26hAgfAaPNrEz_KPyzBCONmFwkg=",
+   "trecho": "O fenômeno climático atingiu a categoria 4 na escala Saffir-Simpson, que vai até 5, e apresenta ventos que podem chegar a 240 km/h. Impulsionado pelas condições meteorológicas associadas ao El Niño, o furacão deve atingir o arquipélago americano nesta segunda-feira (7)."
+  }
+ ],
+ "busca_ok": true
+}

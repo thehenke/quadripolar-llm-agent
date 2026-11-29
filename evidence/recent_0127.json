@@ -1,0 +1,31 @@
+{
+ "query": "pet esconde comida brinquedos comportamento natural espécies cantos protegidos | pet esconde comida brinquedos comportamento natural espécies é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk7RW6g5lELJ74sHo8lwA1cP1p133kI6u__a5W2PkPJA-kzUhvLXk6wnY5CNWdFkqNXD7GS1-Ojd2GTK6IwHl_b7E6IDs0OlPdhxQAkSVuJJgfFk39wCM1M8BjfVzRtZOiEiZD9KUUmOGsXd0TufZbbI4e6gVhBLelHDctBAbKidYdSz3HnQWAobivU8XJWkULJFHB7mTWFo8VBnY2uiwlxsYe3OizDNJeyLwW_peljoUP-g==",
+   "trecho": "De petiscos levados para debaixo do sofá a gatos que escolhem cantos protegidos, hábito pode estar ligado a comportamentos naturais de cada espécie. Já os gatos costumam procurar lugares protegidos para descansar, observar o ambiente e brincar. Por isso, o contexto em que o comportamento aparece é importante para entender o que está por trás dele."
+  },
+  {
+   "title": "Por que cães e gatos escondem comida e brinquedos pela casa? Entenda o hábito",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhyMtxmoA06F3dyZw2nsV8DSYPgcEf6FeE3URqEMHsvY0t3rFuIzXU-H4z0rwyg2GCwSuS6jIk4qynP-Eyb3EFZDqvzrruCR5JsFVA6afAgLsoh4XGSqJ2SZZX6bcKa9G-asHNOrylzHcydYJg5KZ1PBFeBCVcdbmA1ZAKb3gIFHYRa1KVSW7wvLQRFC4DaDMqqC_PQ4Q295Qo24BpdhwgGa_o9OzUfTXVUz3KYewxnO3P-Q==",
+   "trecho": "Atitude está ligada a instintos naturais de proteção de recursos dos animais. Veterinários alertam sobre quando a prática vira sinal de estresse. Quem tem um animal de estimação em casa provavelmente já encontrou um brinquedo embaixo da cama, um petisco entre as almofadas ou viu o cachorro carregar objetos para cantos específicos. Embora a atitude pareça apenas uma mania divertida, esconder comida e pertences está diretamente ligado aos instintos naturais de cães e gatos."
+  },
+  {
+   "title": "Instinto ou tédio? Aprenda por que pets escondem objetos pela casa e como evitar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV73XAO20fml2Al1Rn_oo_RMDr9jEVeEeaJ-BdkKoz6j4ztm8Pt1sKD1TWOQdtWQfD9I6HWWRRYLFCrnbe_8zHOzvIgpd1bLY5uLNo4j5iT5N_LhID3Mpssxqrqo_GuE10LDW1OU_2LWaC8IGQPCZX2iufSFubxkZkjU1_xIp9egvZmiPI1arAucWnCfeEuT3ooSBQy19HPEGEGkiH67n1pXlO5c-g3gxWQPO5tuRWamMiAenWLFIyhTI==",
+   "trecho": "Quem tem animais em casa provavelmente encontrou um biscoito no canto do sofá ou um brinquedo debaixo dos lençóis. Esse hábito, que parece apenas bagunça, é na verdade uma resposta poderosa do instinto de sobrevivência e do desejo natural de esconder objetos pela casa para garantir recursos. Na natureza, tanto os canídeos quanto os felinos não tinham a garantia de que encontrariam comida diariamente. Por isso, quando a ... Se o pet esconde coisas por ansiedade, brigar só vai confirmar para ele que o ambiente é hostil e que ele precisa proteger ainda mais seus recursos."
+  },
+  {
+   "title": "Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhUTEg3Fuqv8Hc0bBVFg2OenC4SXvwpAN2v0LY4rvs3dZeIChC8W53J8IAB3kZYx1qrKW1xnARapxjTgFfyvWU2rnUqwj6JVst1JYgbKCL90f9_l6mq1Wu0NBg3HbKjs2FcBfk_yQQR9yPowoDFd1_xqBx04kVPpoPpiNuZXCKOKtxLDqbcD-nDNlk1vJxxD2LYu1RPsEocNvdardNyLIcU9rTj1bwZiegMtMMvbDnPlowZg==",
+   "trecho": "De petiscos levados para debaixo do sofá a gatos que escolhem cantos protegidos, hábito pode estar ligado a comportamentos naturais de cada espécie. ... Por que o pet esconde o que considera importante? ... Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento. CNN Brasil. ... Mais do que o objeto em si, a mudança na rotina e na maneira como o animal reage ao ambiente merece a atenção do tutor. ... Já os gatos costumam procurar lugares protegidos para descansar, observar o ambiente e brincar. Por isso, o contexto em que o comportamento aparece é importante para entender o que está por trás dele."
+  },
+  {
+   "title": "Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNYjG8HhGWOhFmegfmM_FKJ24BDaGUm505bQPHoKyXH8iP5leLsOfNIfvORWjZae79xKqzjZKQn3jqFCoHklfs0VLJTmFiwwWFWukB9CijgZs_6BTKAVt6jpLZPcGzka8U6agdrB7Yb7A6OC55NyvNTHI2hF4Cm_kpCQLd6krgfEYedBRx_kWa9pqdSxhpYAt62XnxHxLhlk2CmpC0sFcu_RVqdiEgW-Whb2foVgjziZGYlIoSu08dEBIAK0NghbVTjOZh",
+   "trecho": "CNNBRASIL.COM.BR · Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento | CNN Brasil · De petiscos levados para debaixo do sofá a gatos q ... Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento. ... Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento * CNNBRASIL.COM.BR. * Por que seu pet esconde comida e brinquedos pela casa? Entenda o comportamento | CNN Brasil. * De petiscos levados para debaixo do sofá a gatos q..."
+  }
+ ],
+ "busca_ok": true
+}

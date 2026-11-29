@@ -1,0 +1,36 @@
+{
+ "query": "women childbearing age out of pocket health care costs higher spending gender | women childbearing age out of pocket health fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Pink Tax: The Burden of Additional Costs on Women's Healthcare",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF061-TH0B6bGfcKLvKnwA6yzv2fZ-xRoYO0e0PeupFtORLlDOQLFq80kiYA0aBYW3jyGNYACExRHTbG2klyTw9Xie99-q4JuLNbkQmcd1XM308_x-iibzlOQzypfNo5Qrkn1u8ABG5giHp67UKlceWULvS1DJGms1E2djX_BOOR0uHnhcNzIhQGZsFxiRCbExf",
+   "trecho": "A 2022 analysis found that women between the ages of 19 and 64 spend an average of 18% more out-of-pocket on healthcare than men in the same age range. This difference in healthcare spending costs persisted even when maternity-related care was excluded."
+  },
+  {
+   "title": "Women pay more than men for out-of-pocket health costs: study | Medical Economics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEkbYkfIuVH7FG-PnX1VAybxT0Kaxu1D2pb0b4VYO8b9wXA2M_CZ7u0lwCK83M2b1GLEr-6m97sJXVqclDcqtK9I_I9ft04I1km-RI9OoUfaahfGy0wiFp3_W2Z7OJ3iHpVpMJcfmdz0NlW9g_k4uR6UVJjh0CLdpDVT7mr__9NZZVGrmKvlxJN8uM6APzrpWUplzZfWFJykzQF1It",
+   "trecho": "The study by the accounting and consulting firm Deloitte finds that women aged 19 to 64 pay $266, or 18% more in out-of-pocket medical expenses compared to men, even when excluding pregnancy-related services."
+  },
+  {
+   "title": "Effects of Rising Healthcare Costs - Women's Care",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHziM__URB5YOzoxG2ZtfCFWFHJfSJNLV4rDmxydQHMH_RVuN-Ptm25vd0ghJVTvqiaEEzHvjXR1vue0QkCeNuADR_bixqB7KQTPG1YUyXf76nQHLlnIwM1Ags0nl0fDW_l3lNkCayiGjatIma6Rdli15HjGc-KPD1WljYcK5Ot3wDVShX6z8Pjmn1VIA==",
+   "trecho": "Studies showed that women generally require more health services than men and are likely to pay higher out-of-pocket medical costs during their reproductive years than men do."
+  },
+  {
+   "title": "4 Fertility Myths Debunked | Right as Rain by UW Medicine",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSWFWkSrJ3n5Dv3XM94UNd6cT3v2hKRtn2Nl-EEjokUAJ6OJQW21WtlyG1VtC4gqoM6PJXqKWBPRBFDmgJHeX0vL5fvzvBz2h2SWkkMtO582dwhK8LrinKZlH3U5zYgO_pJN7TV-gzJbzTjXcHtStmTFsZxSTt5k_U5wTC8IHzmiH",
+   "trecho": "For people assigned female at birth, the reproductive lifespan starts at your first period and ends at about 50. Fertility declines in your mid-30s, but the precise age differs from person to person. Factors involving your ovaries, uterus and fallopian tubes can also affect fertility. There are fertility treatment options and pregnancy care available for individuals in their 30s and 40s. There is no universal “right” age to have a baby, only the best age for you and your Family."
+  },
+  {
+   "title": "Online Misleading Information About Women's Reproductive Health: A Narrative Review - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDGinSXop0k5wjJG7on5lZ0FGHaNCpnjgMC1oPxifcqa64k5PXCe_2sKVISqvQCYKeANGifnJRdyN-WJAcVoIZhdgFdSb6_DFLdH62ZwXl0EF76PxHcMme1sB__YmXT1jOzc9ap9xSoElYpHiF",
+   "trecho": "Health information that is misleading or false, also known as misinformation,1 is increasingly recognized as a threat to optimal health outcomes. Many patients now seek health information online, which may contradict recommendations from their healthcare providers. Although reproductive health is a frequent target of misinformation, it has received substantially less attention compared to topics such as COVID-19 and vaccines."
+  },
+  {
+   "title": "Debunking Health Myths: The Role of OB-GYNs in Fighting Misinformation - Flo app",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENh7RhNFLtvaPxF-FzpclH4Q-45u_7VRoyLZqo96IWnhICd33Ci6dSzq1t9uE7Uh7i-Vphb99dwUr0TBwAZ4QlMBA-SYHX77-ec_idTHMa4P7eQh-l8f_qbHk2NMNUkTmsXcXxmUUSELDHj-AS_QtXu-4Hn44bT4JkoSeSTU0nh0Fwj7TrgBN4NvFqAomY8tUIsE33_QR1H93HXjA=",
+   "trecho": "It's no secret that female health misinformation in the modern day is rife. In 2023, when a team of researchers at Ohio State University reviewed the 500 most popular TikTok posts related to gynecological cancer, they identified at least 73% of that content as inaccurate. In a 2022 survey of endometriosis patients, over half of them believed that they could never become pregnant after seeing the false claim online."
+  }
+ ],
+ "busca_ok": true
+}

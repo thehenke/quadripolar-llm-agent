@@ -1,0 +1,36 @@
+{
+ "query": "Ohio Turnpike lease revenue usage funding plan transportation projects | Ohio Turnpike lease revenue usage funding plan fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ohio Governor Decides Not to Privatize Turnpike | Heavy Duty Trucking",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpJ9V1MUPC7KPd9i4yo4yqJ8tqKvWAGyu50jc7DnnGIuVdlkvih3LIB0uNdX1NI4q-tZSXQva4x8zZQNu5pb8OeS_cQZQLJzYFK8ccUBcCvYNEw8s2Trqs-8XfEu9OO7Sk1xZsONNlVBd8xcwx2YDm0494uJlD12bCda-QQY64VGuPSneNNQWVvFW74g==",
+   "trecho": "Under the plan announced today by Gov. Kasich, Ohio will keep toll rates in line with inflation, and use the revenue generated to sell bonds to pay for highway and bridge improvements primarily on and near the Turnpike."
+  },
+  {
+   "title": "Transportation Gets Ohio Moving | Republican News - Ohio House of Representatives",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEosu9Oq3H4w3VwtW8h2pQ_71X5OT7Vopmiyf4MgVhKDgNCbVhtTZPPtLC-rCjW4a7RQ2mGEZRGaF0cCIPTt6amDTJBJZ_nIA9pa3JftIh0KRBStBrm-R9Mv2ZbZkYEvKnvh-z7RZ6_jnY23h2B6NsoThQ50IODKXvTxIqyQQuNWvlTajVjNQ==",
+   "trecho": "The plan passed by the House uses Turnpike revenues to support issuing $1.5 billion in bonds. With matching funds from federal and local governments, this will provide $3 billion for road and bridge projects that are needed across the state."
+  },
+  {
+   "title": "Ohio Turnpike approves $246.8M capital budget for 2026 - Government Market News -",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaNmmvVSUDytYbRvPMWSheTpwlQdW6XxJUABsmXG28V3_WOT0ssd8joqMchaaukVZbuk673tFfcDu4LRKAC24Oj2eCh_kyNwnocMxldGtIr4BP6rIsagnAjw6WPX0xZhYs2lBMOxjCERpi19Bc2qrCPesOu1T4d5fVZlOCTnULdjufnI4WIE3zPYNd",
+   "trecho": "The budget is funded by four primary sources. State tolls, known as the System Projects Fund, make up $213 million. The Renewal and Replacement Fund draws another $17.9 million, with the Fuel Tax Fund bringing in $13 million and the Service Plaza Capital Improvement Fund adding $2.9 million."
+  },
+  {
+   "title": "Ohio Governor Won't Lease Turnpike - NATSO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoG7t6EjZkOuRK2hUL0HuUUVn9NMzEcRZ4v2j8h5S6itJhodUTMtLNULTwYuP4_Y3fY5Tn0n4YwgyoTiHGGVNmGcEjZgT9waJpP9zWN7FJnYOGdqRxKIrPhWBZnYjq0SNMaSSd9EpSCtVBLavkF43K9UYR",
+   "trecho": "Ohio Governor Won't Lease Turnpike - NATSO (December 17 2012) John Kasich plans to propose raising $1.5 billion for highway projects with Ohio Turnpike bonds while preserving the toll way as a public entity, state lawmakers briefed on the plan said. The proposal means the Ohio Turnpike won't be sold or leased to a private operator."
+  },
+  {
+   "title": "Gov. Kasich's Ohio Turnpike Mistake and the Future of Highway Funding",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVKCJOVwF4eXy6p28zH-s9YXyYz571iNaPpNGfZmXCEbADo_8E7YyhNL4OOGJVeygAMjgkuB5y1jciOeQwBcVpJ3jO_XNXjDyeNGy5WBTXKZZG7hb6QJFx1bxkQLrvZQe8mDxUyC8e1wogiE4o6ppODqBxZd6HSAfVfPI=",
+   "trecho": "Gov. Kasich's Ohio Turnpike Mistake and the Future of Highway Funding (January 02 2013) According to the analysis prepared for the state by KPMG, a 50-year lease was expected to yield a net upfront payment (after paying off outstanding Turnpike bonds) of $1.8 billion plus annual payments of 15% of gross toll revenues for 50 years (with an estimated net present value of $1.5 billion). Instead, Gov. Kasich opted to have the Turnpike issue $1.5 billion in additional bonds, the proceeds of which will be used for transportation projects statewide."
+  },
+  {
+   "title": "DOT Overturns Grant for Ohio Turnpike Privatization Study - TT - Transport Topics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ3KuCUQ_oNxCTz9OsrVFT5jeneEvFc0ruJ5NDs_89oUFNQfwVtCuDmsYIRk2s8YzeUAj7ktQ_n5T3SjQs6FaZCYwUX6uX5BBWJUXEGBTTcSNzTqbJrq_lRkXimoOZC21m5ElGQHz4Ad_pT-7cbpogB8SKWZJErQg8TK94iBVuB1foUOgNNZa5YL9pZQKscU4=",
+   "trecho": "DOT Overturns Grant for Ohio Turnpike Privatization Study - TT - Transport Topics (October 11 2011) Ohio Gov. John Kasich (R) has been pushing for a plan to lease the Turnpike to a private operator as a way to bring money to the state. He wants to get an immediate payment for the lease, in addition to a percentage of the yearly tolls."
+  }
+ ],
+ "busca_ok": true
+}

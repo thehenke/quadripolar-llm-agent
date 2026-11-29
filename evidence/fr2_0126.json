@@ -1,0 +1,36 @@
+{
+ "query": "municípios zeraram mortes covid 19 tratamento precoce hidroxicloroquina ivermectina eficácia comprovada | municípios zeraram mortes covid 19 tratamento precoce é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que 52 municípios tenham zerado mortes por covid-19 ao adotarem 'tratamento precoce' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4CSXGVq3IPMSHLSFoL13-IMa5jk2C9B-hJl8g8Eg_ljZSY73RG9ipLTY5FIZMhi_tZEcFJuxpGKQnaNFu0IP3cadjbH-A9uSukviWynZBOBKtCD_3REoUn38Ezqd4wEVPTu-ouFMHfLQ6PGh_dwZoGO9UM1Dd8G2jbZESX0iUv5uHXtLnW2d6L4i1_GF7z5VnvFCKUa1d38xTDsb_lN_yV_QjuBkQrpPxiHmROqvc6wKQXhLtcXksA8P5pqpOA8dOA==",
+   "trecho": "Lista que circula no WhatsApp e nas redes sociais tem cidades que registraram sim óbitos causados pelo coronavírus em março."
+  },
+  {
+   "title": "'Kit COVID-19' não interfere na letalidade da doença em cidades de Minas - Gerais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENbh_F3yfBGuMxnhNMh-6M8lr2TLCmXjj4qDz7kLKhmYh7oxf-xdx4JzDoGoRXm9yoHQHmwdK1FIPT5DARrv5wi0NIhNfQLVtJea5GV8RVVptgzYIihYtKx-v5E7VWpMCDUucOufbod00-kvpJ5vpv7XhrJ3qfZOEh1Epvi-s4F2UF0wbUsgFJ_ybXX0-8QvGZ_OZwaQqhRruPatWcFWpOGMCyNr-v6DDnQ0wkAXJeRqtOAw-IkS-m00QYXd8qStgiM2ki8zS7KEXavsjCVFeReGE==",
+   "trecho": "Impulsionadas pelo discurso negacionista do presidente Jair Bolsonaro (sem partido), prefeituras de Minas Gerais adotaram - oficialmente ou não - o chamado 'kit COVI-19', composto por hidroxicloroquina, ivermectina e azitromicina, medicamentos sem eficácia comprovada no combate ao coronavírus. Algumas administrações municipais chegaram a associar o uso desses protocolos à melhora nos indicadores epidemiológicos da pandemia. Porém, um levantamento feito pelo EM mostra que não é possível relacionar o suposto 'tratamento precoce' a eventuais quedas no número de mortes decorrentes da doença."
+  },
+  {
+   "title": "A polêmica sobre o tratamento precoce para a Covid-19, criticado por entidades médicas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH72QHiCeBta3GOYBugqs2utMzJGh3Wen7ss7b9Jyw5amfzNwZtdeSCCIr_rKZZcQ4Pk0Z2N4nyyuhraChjcTEh7GxB9qrQFPnBKSeDMe3bkvLB--uO7vq1ocpNoKjJUIcZblIllJwY_yzbpE3SgJpCx3MDkGGB0Wv3Yppd1vdmc4GiCGyLnE9bpaW9WUXdly3pSUWx0Fw2KT3ojycaU9h4ccR9vWXKm1jbAUQGlj9HKy_JbQVbaA==",
+   "trecho": "Um assunto tem ganhado cada vez mais espaço em discussões sobre o combate ao novo coronavírus: o tratamento precoce à Covid-19. Aqueles que defendem essa medida afirmam que se trata da única forma de diminuir, neste momento, os óbitos pela doença no país. No entanto, muitos especialistas e entidades médicas criticam duramente essas publicações sobre tratamentos precoces, e ressaltam que não há comprovações científicas da eficácia de medicamentos contra a covid-19."
+  },
+  {
+   "title": "É falso que 52 municípios tenham zerado mortes por covid-19 ao adotarem 'tratamento precoce' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpf7e-tPRv4vegDKIMJ7QQOrQjdivBkv7mh_iDGJYSlYrhzI_KOPtnVPAuomBNPNSvmu7unBJpqXzy8YmlDVzsLTnau5fVFKxPBqF3LVpcabl0UwaZi6Q_VEAwPsPdjPpG79KXvqxDRh66uZ7lN9RCHthJQaG_X6jFEAkXAlgGXJD9E2mUPTFeD1O1q1U_kwn960Bwu-HqAnT8lSC9oVdhrQWTdUq7MBuZ2-NInRau0D3RU6FFkfX9SQBRI5YH62u3rqc=",
+   "trecho": "É falso que 52 municípios zeraram o número de mortes por covid-19 ao adotarem o chamado 'tratamento precoce' com hidroxicloroquina e ivermectina, como sugerem mensagens nas redes sociais. Um levantamento do Comprova com dados do site SUSanalítico mostra que quase todas as cidades citadas registraram notificações de óbitos no mês de março. Os benefícios das duas drogas não foram comprovados por pesquisas científicas confiáveis. A Organização Mundial da Saúde e outras entidades desaconselham o uso dos medicamentos para o tratamento da covid-19, em qualquer estágio da infecção. Além disso, conforme especialistas consultados pelo Comprova, a conexão entre o tratamento precoce e supostas quedas nos números de óbitos nas cidades é insustentável, uma vez que outros fatores influenciam os índices epidemiológicos."
+  },
+  {
+   "title": "Cidades estão sem mortes por Covid-19 há 30 dias por causa de tratamento precoce #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6sQCMemjnG1kbK_OwU-jUnwbTdP0yV6SqryVhZ_4YxNZ2pZZc-LPIxZ-5-C7vMhxyCGb2h7WJcRSlbeANGZ4c2uJviSmiY-WAZmEpcLXfKUjgC2HQ6TWbSIP7I6kgmjxjGvLMubaXtOBbKyFT_NbcZG9s_wDBfYBUaKspjYlMqVQ3Nsq9K5rL",
+   "trecho": "Boato – Cidades estão sem mortes por Covid-19 há 30 dias por causa do tratamento precoce. Uma lista mostra todos os municípios que adotaram o “Kit Covid” preventivo. A publicação viralizou rapidamente e encheu muita gente de expectativas em relação ao tratamento precoce contra a Covid-19. No entanto, a informação não procede. E desconfiamos disso, para começar, por conta do histórico recente de boatos sobre o tal tratamento precoce."
+  },
+  {
+   "title": "É falso que Búzios zerou casos de COVID-19 graças a tratamento precoce - Nacional",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE_sid7-SHzMG7qKaukIvf7w_wOWJCnNMVbjEmBKz_dRJtCvSKZZRW-CgWzhlNET7ilmIO4Ei37ePZwAKsawp4c7PYpURP-FayR7hbgod24uh-vAPfRMZJ69TIPm4aMZcBT30X0EzJHNAsGCjDjYbTMwY8tjtteCK2pTZU-Ibors7GhtvintU7pmTlnODRDbG9bukafb-bH105BUsIOnkXJkkU6ZbwS40hg92H_WHx9l03Pa-91l1jvofFwr-JFJwjWBTNInKpJ5cRDhDWzQrurxBSurdZYQ==",
+   "trecho": "É falso que a cidade de Búzios, no litoral do Rio de Janeiro, zerou as internações de pacientes de COVID-19 após o carnaval devido à adoção de um tratamento precoce contra a doença, conforme compartilhou o senador Flávio Bolsonaro (Republicanos-RJ) em seu perfil no Instagram. A prefeitura de Búzios não adotou a medida, que, além disso, tem tido seu uso desestimulado em estudos recentes da Organização Mundial de Saúde (OMS). O senador erra ao afirmar que o prefeito da cidade, Alexandre Martins (Republicanos-RJ), adotou um protocolo de tratamento precoce, seja à base de medicações como cloroquina, ivermectina ou azitromicina – todos sem eficácia comprovada cientificamente, mas usados em diversas fake news, algumas desmentidas pelo Comprova."
+  }
+ ],
+ "busca_ok": true
+}

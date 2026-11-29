@@ -1,0 +1,36 @@
+{
+ "query": "pobreza Argentina 32 população Indec atividade econômica queda 2 9 julho | pobreza Argentina 32 população Indec atividade econômica é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pobreza na Argentina volta a subir e atinge 32,3% da população - Hoje em Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPeMHvSpwhNNKratv-AiFvJGzADB-UpIgSODu1PiGQkcryliIH100Xk2Yc4DuRpmkbUPTFntjyclSp7fEplAePlRoL4G6ppn6oT7BZtAMrUhKYYbQkQTzPY1x23upI_ldYK6vcY7YxpAkBnQbAZkGBttGY8BiDOh9pnZ51lWCb5gGjxt5SXZEs69feXt1ioZhRr7VAGbUvfJF1-rbFq2BVyMlFSA==",
+   "trecho": "(September 25 2026) A pobreza na Argentina voltou a subir e atingiu 32,3% da população do país no primeiro semestre de 2026, o que representa 9,7 milhões de pessoas, contra 28,2% registrados no semestre anterior. Os dados oficiais foram publicados, nessa quinta-feira (24), pelo Instituto Nacional de Dados Estatísticos (Indec). ... O aumento da pobreza no país vem acompanhado do fechamento de empresas e empregos e da queda na atividade econômica medida pelo Indec, que fechou julho com retração de 2,9% em relação a junho."
+  },
+  {
+   "title": "Pobreza na Argentina sobe e atinge 32,3% da população - CenárioMT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJbbxWEqhYy9x0UUl-YsB1faie7yxbLrd4Y6leLYOkmp6PZZBJqePC-x8RLbIrl9pu6fXFhonNKt5e_QELSQoBmRAwNYmQ7wsqq_6KPsaF64JtRgZ7M4IseHwDCVTnb0PkoYe1lcf1sWy47nOugwA_GdZV5M8QaAqq3Zg3EQcenjsMkg94aIB8s5Wp70U=",
+   "trecho": "(September 25 2026) Conforme o Indec, o Estimador Mensal de Atividade Econômica caiu 2,9% em julho, na comparação com junho, considerando a série dessazonalizada. ... A pobreza na Argentina sobe e atinge 32,3% da população."
+  },
+  {
+   "title": "Pobreza na Argentina atinge 32,3% da população; a maioria é criança - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVaUtS-cn4lG7NnGrW0idnBtg7HnckLBE_aiAYjJHcrbHWfNazQfRwuH0lQ7jQf1hTKx78zHaYPCzJY2kQHWFQgBrvW-4zb56NLD753yTR4Yh2Sa4wsnfgZ18sXwhWV5I1W0KjLQnsx2g86czCc2YizoMCmay0Lh9FHGc5o7CLTTDwOisyVcxt4ckK8PQqicTf-NG1MWO4HyoyRg==",
+   "trecho": "(September 25 2026) O índice de pobreza subiu no primeiro semestre da Argentina e atingiu 32,3% da população, segundo dados divulgados pelo Instituto Nacional de Estatística e Censos (Indec) nessa quinta-feira (24/9). ... O censo revelou que a atividade econômica argentina teve um recuo de 2,9% no mês de julho, o pior desde a pandemia da covid-19."
+  },
+  {
+   "title": "Pobreza na Argentina volta a subir e atinge 32,3% da população - Monitor Mercantil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxmNL2ezTGl3eC_Q2tj4fpzetOHBisSXi7kbq4tvcbSCa5UayYuhhKb8EjASToW4gViNHXp17uJHgBlbqdmUH63uwcrmSZnd5BsPRB3mRggGrr-jZVAcORIt9F_ogK5sileuGjTmBS53JorYrivGtu55wyycuUw2m24LAU5WssKLRHUNdJGFm_jbc0uqW3Mhiuw9rt1XEHNiw==",
+   "trecho": "A pobreza na Argentina voltou a subir e atingiu 32,3% da população do país no primeiro semestre de 2026, o que representa 9,7 milhões de pessoas, contra 28,2% registrados no semestre anterior. Os dados oficiais foram publicados, nessa quinta-feira, pelo Instituto Nacional de Dados Estatísticos (Indec)."
+  },
+  {
+   "title": "Pobreza volta a subir na Argentina e atinge 32,3% - MS Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfUn4lTU6-Id5c1nWRqAlFxFWnZyMbvZtotB_FBcdttu7BJlXD5SLl0Rd53H-KEBfRPn1eVL9WhsyRHcuHnRBxkpOWWU-9AwKfQmlzWhfVu1tDnOIe-h-5CTqxi48Yz10pdtHpHUoso2LWCO3MTsah-5xShWfsK8EEBN9mtLJ0ZbDZOb_lsh43h7A1YjNrclspY9DtTwTrXq_0u17GW1SMjyIYAMeK1PMLBwtRwEWClngb-g==",
+   "trecho": "A pobreza na msnoticias.com.br/tags/argentina/\">Argentina voltou a subir e atingiu 32,3% da população no primeiro semestre de 2026, o equivalente a 9,7 milhões de pessoas. O índice era de 28,2% no segundo semestre de 2025. Os dados foram divulgados na 5ª.feira (24) pelo Instituto Nacional de Estatística e Censos (Indec)."
+  },
+  {
+   "title": "Pobreza volta a subir na Argentina e atinge 32,3% da população - JNotícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG3XYTWoAZjZ8hkDwxSYtkbbbbaBLrgkgM5P-YgPSwMiSH2OMbNmIwLtunUcD04VJoTJDrgCLSMvMK4fBLe34HQPLuulZ3E_CmiOZHn7MXao55m2MDILnB82c3S1ZbmXvarY0Gw7wD9U3nE9T9UgRCFiOvtCpMKgFO6ZEOXeE3uYJvZweS1OgOjVgVfElcGVq2",
+   "trecho": "A pobreza voltou a crescer na Argentina e atingiu 32,3% da população pesquisada no primeiro semestre de 2026, segundo dados divulgados pelo Instituto Nacional de Estatística e Censos (INDEC). O percentual anterior, referente ao segundo semestre de 2025, era de 28,2%."
+  }
+ ],
+ "busca_ok": true
+}

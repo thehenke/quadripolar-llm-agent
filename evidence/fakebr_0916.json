@@ -1,0 +1,31 @@
+{
+ "query": "Presídios DF condições desumanas mães detentos GDF R 170 milhões superlotação violência | Presídios DF condições desumanas mães detentos GDF é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Presídios do DF têm 'condições desumanas', dizem mães de detentos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzbaCtw7VrqiWGHE1g_vwuahr9NWY-P5R8tq85PbnFvY3DxMpKMraeDUyelbWu4dK43moow1iIMcRBAyFN8XyNpOVSV0vTGGrV-yuUicRB76CiyrLRMTi0i877KHCjqQ7NzlwbMQN69NrEWhVhH7N1NKmkWVzkkkRkDFMQsceOCs8HduXTozGmpD0nUbs0OwtCtn0iGwwwInt3HJZ7HC8mFtNuZA0v9M1BxNGwEw==",
+   "trecho": "Em entrevista ao G1, elas relataram situação de filhos e filhas que estão nos presídios da capital. GDF diz que está investindo cerca de R$ 170 milhões e que não tem intenção de acionar Forças Armadas."
+  },
+  {
+   "title": "'Tratamento desumano e condições degradantes', avalia relatório sobre presídios do DF | Brasil de Fato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkc9Y8GWNYfocxLPNOsVccsBuJR9LuQ8N1-YZrC3AO1xmd0lKebwh4b62GO4THpU2Zqvrpj1Z20ldAJFstUau1fHqu_RzCWPLjHsGaAdKrgd7gzjooPNLTKmRxgVQv0i-xYNq1VRU2BGkC5TfoS8hYwLlQ2Yx2zQV3Cwmfov6_cbKEFiCmaZSzl8awlNs8FvcUJERLqi6JF0jZSpEV67n_MtPOk4d9HLoMhOGQfQzvwPT15MomjMOATw==",
+   "trecho": "A Comissão de Direitos Humanos da Câmara Legislativa do Distrito Federal (CLDF) divulgou o relatório que apresenta dados que revelam a precariedade, violência e falta de assistência nas unidades prisionais da Capital Federal."
+  },
+  {
+   "title": "Comissão geral aponta superlotação como obstáculo à ressocialização no sistema prisional do DF.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ3A9JKUrbK2jmH2XGfOcROP8rJ5KjfZaZyCNCqBFiignaoOsCaG4Y_7CDiVLBCep6KjNcNPqTPq6ayib1CakrxEuDTKKKYRjYuO4okJOBSwQxiMnLvtKkm4FB7QQOX-6kmloVxDfl3mqDSLHoFKImYJAjFgt4xfWLYuq1azT1Fz_mzNTFIBAl6AFhIaIR0Tl-vz9NwoztlqsiXXCN_VJHDEFcqwv1Ac8V8rhanIVaRyxAyFR0x2wgVNcgcqlhiJ0TYgDKHC8QZ2qEMyoezHnxf4fLGVtj3C8=",
+   "trecho": "A sessão ordinária da Câmara Legislativa do Distrito Federal foi convertida, nesta quinta-feira (28), em comissão geral para debater a garantia dos direitos humanos no sistema penitenciário do DF. A discussão colocou em destaque uma série de problemas enfrentados pela população carcerária: superlotação, carência de atividades voltadas à ressocialização e reintegração social, negligência alimentar, falhas na assistência à saúde, entre outros."
+  },
+  {
+   "title": "Presídios do DF têm 'condições desumanas', dizem mães de detentos - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKKx8iicEn3JCqG-ujsAGoEnv9ixXksOP3gHAHslAJ5-V6VrLHyCfx_4KSCSw3PtmK2IjnjHvpv8hopRXvPuGGoMRQimlvaqNBJ8k9J4v-TAodyZ-ygPwHBfxcdcaJ1akUqdYkOc9dA0Iu3O-2KVxfwq34vwCiXj43T2BUNwa27BCXzPZJ1oFDWEwr1cy2NsLSog9OowjmhAkVt_l8z_aHyvYlS2ZzExihFzSbOQ==",
+   "trecho": "(2017) Presídios do DF têm 'condições desumanas', dizem mães de detentos."
+  },
+  {
+   "title": "Vara de Execuções Penais do DF desmente soltura de presos em atos antidemocráticos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRkMJ2LCo3lfRWLx8m2jPoUlTm3Ky3wmFbQnNaCtmqlmajDGDvkc90_AYmtqRe12ayuie9r4R5fkQ8V0zFVks6d90nEaLLvJirk39dyQipEzw2cWalTOobMWNaMr6yNhB9oWe8X78=",
+   "trecho": "(2023) Vara de Execuções Penais do DF desmentiu uma notícia falsa sobre a soltura de presos em atos antidemocráticos que ocorreram no dia 8 de janeiro."
+  }
+ ],
+ "busca_ok": true
+}

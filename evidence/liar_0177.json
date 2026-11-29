@@ -1,0 +1,36 @@
+{
+ "query": "George Allen Senate surplus deficit United States budget history | George Allen Senate surplus deficit United States fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "George Allen says U.S. was on path to balanced budget when he left the Senate - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEthpawgV9ekGIjMrmv3NB1tj1mLm9rJegh3KmoF0z_IAYcNdxClp7cD80fMuEZkX0FNhBhY1UcAHcvRSO4wqQ4c-qDznsALC8PKDDXwVABU2tSSmkc4CbvNRvg6eiMiSTNXIssU3Dx-BCnNpDU-Um_Gq7Vpg_7GjNZ8hlqGlWlhhbfxz8yO1RHva3-kbnPeFpPIVt3a3sZH9AFRplJz_6d1px16eFAEmoR",
+   "trecho": "(August 07 2012) When Allen came into the Senate in January 2001, the government was running its fourth straight fiscal year of surpluses, taking in $121 billion more than it was spending and paying down the federal debt, then valued at $3.3 trillion. In ... The deficit swelled to $413 billion in fiscal 2004 and contracted to $161 billion in fiscal 2007, when Allen left the Senate after an election defeat. The Allen campaign, in a website post, cited the steadily declining deficits from 2004 to 2007 as proof of Allen's statement that the U.S. was heading towards a balanced budget at the end of his term. ... The CBO was projecting improvement to a $170 billion surplus for 2012. But pivotal to the nation returning to black ink was $332.2 billion in added revenues from the expiration of the Bush tax cuts. If the tax cuts had been made permanent, the U.S. would have been heading towards a $162.2 billion deficit in 2012."
+  },
+  {
+   "title": "Democratic PAC Distorts Facts in Virginia Senate Race - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQUazMOnJNKdYrpzM72Ny8tsu7HFMpWXX09C0W5rP0ptg7qZC9VUm5DMRgF-5184qN82YHQ4--KMxhP8mBMwphQya5ACSmr-2G46JDNczKtnc58HbwzPVyVp6KUk5AwvZ92neaQh9JYhYFM2LQbqNnLBKxN5dUVnUuV1J56KDzFqOWn9P67TUsj5fxrGCLNJielbQ=",
+   "trecho": "(June 21 2012) It is true that the spending bills and tax cuts Allen supported and Congress passed in those years helped turn a surplus into a deficit. The government ended fiscal year 2001 with a $128 billion surplus, and that hasn't happened since. ... It's true that Allen voted to raise the debt limit four times and to cut income taxes in 2001 and 2003, and to approve spending bills. But, of course, Allen was just one of 100 senators, and all of these bills were approved by both houses of Congress and signed by the president. The ad would have been accurate if it said that Allen “helped” turn the surplus into a deficit — although he had a lot of help in spending tax dollars."
+  },
+  {
+   "title": "U.S. Chamber says George Allen cut spending and waste as governor - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkiv6J82vKuboeMNr3hUuDSOHD7CeFMidMrPEyFfTiRq1hN1iXYJO7DOqds45fYR_Tfr61PMxxAiSkIQAZhNDSz3Ad6m-hFMu0DLM6RqGKYpYC3PR5lZPiU6BFuP0sEY_4_KYtI4sMp-bqZmYN2VIeoXlRqRTExjHf1B01-Xw1ezUT7cKt7fUKtUkycR6SwzDuGHJOJUkKRxgYsf78iHFB5d_0jMiU4TaSLSRBY7ETPA==",
+   "trecho": "(February 23 2012) The U.S. Chamber of Commerce recently launched a television ad lauding the fiscal record of George Allen, who is seeking this year's Republican nomination in Virginia for the U.S. Senate. The 30-second spot praises Allen for supporting tax cuts when he was a senator from 2001 to 2007."
+  },
+  {
+   "title": "George Allen says U.S. was on path to balanced budget when he left the Senate - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbSB_mC430mUIL9o63YJnjC6xweat651bxrfVdB4mA1yWP9AOvKpzSLXrWRrx3z-4Ua4H3FMP_tsQtEH04UqX4g0V_vbdvn4pxd86ExKavXhvYlC7lniFIpROs-JmTTFaVVv-AxMpHZXJrBhQYwKNLbVZLEsctAL9E6lBEOSyinyTIjcciMpex2qc595_wsH_ir-Ks0NzpRcnuDWfCSmtKD6D1uyOF0yQo",
+   "trecho": "(August 07 2012) The deficit, as a percentage of GDP, would have been only a smidgen lower in 2015 than it was in 2007. So Allen is right that the U.S. was projected to be on a trajectory towards a balanced budget when his Senate term ended. But he omits a key detail that creates a different impression: the projected path towards a balanced budget required a step Allen refused to take — ending the Bush tax cuts. We rate Allen's statement Half True."
+  },
+  {
+   "title": "Democratic PAC Distorts Facts in Virginia Senate Race - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIE-czdL-25X21BakF44kdkdi5tZJLd-QT9ZLvlRvLIVRcHK_28pc6RHcO6hKH0Y5L4cvBGpY0qd9MyDioSoSW6QQzpUAe4euUn9K-Rh9U1emAaKLtUrzh-TvDvaZYf_nCgTix7VqS204E3fY1hcq7hTYGGSkszaJ5D5BMVR2TnPQDaE0u1FqZ_mUlQcYKoc9jGkw=",
+   "trecho": "(June 21 2012)\n... The Majority PAC ad contains exaggerations on Medicare, federal deficit spending, state spending cuts and Virginia's business environment: The ad blames Allen for creating “a massive federal deficit.” Actually, he was only one of 100 senators, and spending bills at that time routinely passed with bipartisan support."
+  },
+  {
+   "title": "English – Page 532 – FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExGTlsi-cy2d9j-hraRVc_DvsY1Dglstg-PXZZZ4-YgsL7OizlNzp8WvWKUFxfe1bj-O4JEc0XunlpUFwj_YNBtHnMs1wxlKxn7NT4iMLKwgI3-cj9c-iCPpFcHb5Uo4fleqmC43qj5B1bJa0a",
+   "trecho": "(June 21 2 012)\n... A Democratic super PAC distorts some facts in a TV ad that compares the records of former Sen. George Allen and former Gov. Tim Kaine, who are running against each other for an open Senate seat in Virginia. The Majority PAC ad contains exaggerations on Medicare, federal deficit spending, state spending cuts and Virginia's business environment: The ad blames Allen for creating “a massive federal deficit.” Actually, he was only one of 100 senators, and spending bills at that time routinely passed with bipartisan support."
+  }
+ ],
+ "busca_ok": true
+}

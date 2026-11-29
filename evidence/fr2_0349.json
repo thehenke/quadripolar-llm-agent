@@ -1,0 +1,21 @@
+{
+ "query": "alckmin professores trabalhar amor dinheiro educação boato | alckmin professores trabalhar amor dinheiro educação boato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Professor tem que trabalhar por amor? Alckmin não disse isto - 09/08/2018 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVzm0Bsvh50JwsvVOFzzR3uIFVSmgB587Pf22iqS9IM1C0eiz2LpkiwBP1vcC4f9ZuEfaNlfmaVsxpEGLMFG4U-j6RqepFeAD7DGtl-uGhCU-cT_1VL1tI-0RG85tWMvYhw8RsFvtlWUlP3OObkmKj5i2eKxatP_vOxOVNSaKYE_6Kc06I-zYZKNVNki3IT-WZEoRWcWlmDxS2cLquty178KqFkfJRfA9fRk-xBxcD6yXFPor5ihIKOZjEUV1_8Zfx",
+   "trecho": "The phrase \"Quem quiser dar aula, faça isso por gosto, e não pelo salário. Se quiser ganhar melhor, pede demissão e vá para o ensino privado\" has been attributed to Geraldo Alckmin on websites and social media, but there is no record of the PSDB presidential candidate having uttered it at any time. Alckmin is not the first victim of this rumor. As verified by Projeto Comprova, a coalition of 24 Brazilian media organizations, including Folha, which aims to identify, check and combat rumors, manipulations and fake news about the 2018 elections, the phrase was originally attributed to then-governor of Ceará Cid Gomes at the end of August 2011, when the state was facing a teachers' strike."
+  },
+  {
+   "title": "Professor tem que trabalhar por amor? Não há registro de que Alckmin tenha dito isso",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2dUe_Yz61Qk73JCjpJ_plElCR_Zjx5_7jg4B6WOnkO0J-nOYKRG6_C5FUYykUtYo8EDjezR1PW_ubC5Pea4VG23o4v9dC1AmZNMA7eErr9YGKk_-ywAMF8K2qVkFAkbcTeQpMkQwusktZRdff0UjoktFHLIdOrwTujqK2apFW_XmovBYzPuV-hOTv-V6O3iAnH-h4X33bZxf2wY-tiI35BljdluoNYeGWEYeRkWtiee2mGe8mcAhw2iLTJFd3dnObfri-WJzcpmdwCi0N1w==",
+   "trecho": "FALSE: The phrase was originally attributed to then-governor of Ceará Cid Gomes at the end of August 2011, when the state was facing a teachers' strike. There is no record of Geraldo Alckmin having uttered this phrase at any time. The rumor, associated with the PSDB presidential candidate, has been circulating online since 2016. Understand the case. The phrase: “Quem quiser dar aula, faça isso por gosto, e não pelo salário. Se quiser ganhar melhor, pede demissão e vá para o ensino privado” has been attributed to Geraldo Alckmin on websites and social media, but there is no record of the PSDB presidential candidate having uttered it at any time."
+  },
+  {
+   "title": "Não há registros de que Alckmin tenha dito que os professores tenham que trabalhar por amor - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCvyEtFHP8i0jqgNd8VpG-WATGJMQ8GlyaRRcLlnZyM4UTwflGSKXs89Fwv0LgvCCOTmWK6IcMFvYEw_GmVXPmZu2FqixqIl_MLgeVeUZHRItkeaNrG7qTSCebJZAlCqbBPIvvLhMqcX5PQGMDHcMZDRR_ZiTmVa7CQ24WiT2nUij6Pf-FcYD_HJMyGqMDk_nOwPDzzgxNCkcBHa_VUumoy-qiUmtEaHEAFp6wMsqY",
+   "trecho": "A controversial statement related to public school teachers has been attributed on social media in Brazil to conservative candidate Geraldo Alckmin. However, there are no records of him having said the phrase, and the accusation probably derives from a controversial statement made by another politician. Image. Football fans ask FIFA for schools, before the start of a FIFA Confederations Cup match in Brazil 2013, at Castelão stadium in Fortaleza, Ceará, June 19, 2013 (AFP / Juan Barreto). According to a Facebook post from July 23 of this year, which has already been shared almost 10,000 times, the presidential candidate for the Brazilian Social Democracy Party (PSDB) had declared that “Quem quer dar aula faz isso por gosto, e não pelo salário. Se quer ganhar melhor, pede demissão e vai para o ensino privado”."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "máscara academia covid 19 exercícios sars cov 2 ventilação prevenção uso obrigatório | máscara academia covid 19 exercícios sars cov é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que máscaras causam hipóxia e aumentam risco de contaminação por Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSUGEHOZRaYiK2iR-8cFWl_RltLeYaTjrd0rmBrCMfahYDA8VaA7VsnaIAvgNGSPAwrtSPSh6xQZ6pf11Avfk7ntnYQAJuYynKGPYyJUv9pLoTB9HHx5-aF7VxLvrjxyRDrjsSs0aPg3xFPN4Tm8vepQKp1VdrPsloRHw3pj10_i11r6EIFwY21qGuCWs4y_TTkw1xb9CFCsN_FAlkYjBuv-KsI78sOUiIMr7tRVsSS_s=",
+   "trecho": "A ideia de que o uso de máscaras poderiam causar problemas respiratórios não faz sentido. A infectologista e professora da Universidade Estadual de Campinas (Unicamp), Raquel Stucchi, já tinha informado em outra checagem do site Aos Fatos que a hipóxia costuma ser provocada por doenças como anemia muito grave, pneumonia avançada e insuficiência cardíaca, não pelo uso prolongado das peças. Claudio Méndez, professor de Saúde Pública da Universidade Austral do Chile, reforça que o uso correto da máscara não gera problemas de saúde. “Até o presente, as máscaras N95 - ou as máscaras de tecido - foram testadas para não alterar as funções fisiológicas das pessoas”, explicou ao blog AFP. O boato já foi desmentido também pela Agência Lupa e o Estadão Verifica."
+  },
+  {
+   "title": "É #FAKE que máscaras causam hipóxia e mortes durante exercícios",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH69Y1m7eD0d2mjXsWsRjJXqK2Ixa0N1S8hXema4kKHN0eBk0_7aBm-Hfzuxb2nkjq9NsvAxKLTuXe4jTtMTtHQmdBvpDXKVYo2FfQnQ6biMSXZrNIkSclTTw-SIcuSDQQnS8IurL9PQ2bRn7DqDOB9oeYK6HJFIT99wChi5ftfj6vGS4m28s6bnUVbss1_WVGfqa0Tbgjh1SuAASz-2uHzkYSlhl18CiE7Nn6Q8-RqG8i5c-FfoR6_4t4JqQ5KUcDQ2RVQxVVBJqfLIJs-FFESFs9ARHBLTjFD9G3k60dKZXEiOvM=",
+   "trecho": "Especialista ouvido pelo Holofote trata como notÃcias falsas alertas sobre mortes durante a prÃ¡tica. No Brasil, elas circulam acompanhadas da seguinte mensagem, escrita em português, mas com erros gramaticais: Especialista ouvido pelo Holofote trata como notÃcias falsas alertas sobre mortes durante a prÃ¡tica. Para afastar qualquer dúvida, o Holofote consultou um especialista, que analisou as imagens e as \"matérias\" em circulação nas redes sociais. Além de refutar a possibilidade de as máscaras provocarem mortes durante exercícios, o pneumologista Sergio Pontes Prado reforçou o uso para reduzir os riscos de contrair doenças respiratórias, assim como o novo coronavírus."
+  },
+  {
+   "title": "É falso que CDC admitiu que máscaras não protegem contra a Covid-19 - Conselho Regional de Medicina do Estado do Rio Grande do Sul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJziTdM9QOoBcfNi8GJAZrn5KwvhfODz9vqXUwRHImRPn1V2D4IoYnBtwUF9fNiAFPWYP6N1KyALZigeUeqfLB-wKbyhOCSd33v7Z9-Nh1v_dQX1H7XRGsQdaTZi6UNJ4a8WQxYRePce6VyeGuuwE3TuoNsr7B___ftB0Zy33tcCafaU2mjC_7Y5RGHUYoMm2DG50slQo=",
+   "trecho": "É falso que um estudo do CDC publicado no Morbidity and Mortality Weekly Report (Relatório Semanal de Morbidade e Mortalidade do órgão) no dia 5 de março disse que máscaras faciais são insignificantes contra a disseminação da Covid-19. A pesquisa, que vem sendo citada por peças de desinformação, concluiu exatamente o inverso e só reforçou a importância das máscaras."
+  }
+ ],
+ "busca_ok": true
+}

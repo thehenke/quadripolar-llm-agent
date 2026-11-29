@@ -1,0 +1,21 @@
+{
+ "query": "deputado Jair Bolsonaro filiação PSL pré candidato Presidência República nota conjunta Luciano | deputado Jair Bolsonaro filiação PSL pré candidato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pré-candidato à presidência, Jair Bolsonaro firma compromisso com PSL - Último Segundo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn2hxpCormQQnpkSaIiYkDUE5z88Cp5mO3TwksKzjG8cl6UEufi8BAHGk-prpK07HV9hHEYOde4kepMP-kCsvG8Y57SXiGvzTG7nWYRFlW5xp5vrklWezPgjn20HGpCJyIkU8TqMcBQy7qCluTWfHQrHrHMcfgxtpZSVaYDimE50RBeSG5jclFDA==",
+   "trecho": "Em nota conjunta assinada pelo deputado federal Jair Bolsonaro, atualmente filiado ao PSC, e por Luciano Bivar, presidente nacional do Partido Social Liberal (PSL), os dois anunciaram, nesta sexta-feira (5), que o parlamentar sairá candidato à presidência da República pelo partido."
+  },
+  {
+   "title": "Deputado Jair Bolsonaro anuncia filiação ao PSL - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHybYZwxUtdrn5-NQLSToKpACsg0y4flBcaDElD_TJi3qqW2w8cvYYQEeMrnsJA-ZZR1VZXjDAMJ4hwROuxgjh5VKJPUFX7pVnJUZI5iJgfOxC3-h0z7fgiN7k_paDYYWHuHg8xtCS4KsrLZbyr7La7n0_cZ1bHJfr63vT0UC9CT47R_RqGNkySwwLB7thFqKrp6Gi2IOmeXgZCtcSZATvm2aW",
+   "trecho": "Atualmente no PSC, deputado será o pré-candidato do PSL à Presidência da República, afirma nota conjunta assinada por Bolsonaro e pelo presidente nacional do partido."
+  },
+  {
+   "title": "Bolsonaro vai para o PSL e liberais abandonam sigla - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr2YB8o--9h-HO0cnGFB2gP20U6enYIR4GNIXdpd_Ss1S_6h6K85ZSaE7s0fVLY2HY-xEMetXhqfNVdKWGifT_IDZqpDBTSTjsvngTQiOH4Rs0C7XhYx5YFTYbGIuDUnDd6kjlRtrYGnsFOL3dodR1lbCUmTaXxTbA-u_IK4EANf8_4JRLaqMyocReoZ89ILvaQhujr6mUkDvP2ynOHteJkM4S4b5eVKB_Dl8g",
+   "trecho": "O deputado federal Jair Bolsonaro (PSC-RJ) e o presidente do PSL, o também deputado federal Luciano Bivar (PE), fecharam um acordo nesta sexta-feira, 5, para lançar o parlamentar fluminense à disputa do Palácio do Planalto na eleição deste ano."
+  }
+ ],
+ "busca_ok": true
+}

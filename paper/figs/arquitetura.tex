@@ -1,0 +1,46 @@
+\begin{tikzpicture}[
+    font=\footnotesize\sffamily,
+    entrada/.style={ellipse, draw, fill=gray!10, minimum height=0.9cm, align=center},
+    polo/.style={rectangle, draw, rounded corners, fill=blue!6, text width=3.0cm, align=center, minimum height=0.85cm},
+    tec/.style={rectangle, draw, rounded corners, fill=orange!12, text width=2.45cm, align=center, minimum height=1.05cm},
+    agg/.style={rectangle, draw, thick, rounded corners, fill=yellow!15, text width=2.5cm, align=center, minimum height=1.3cm},
+    saida/.style={rectangle, draw, fill=green!10, text width=2.6cm, align=center, minimum height=1.3cm},
+    base/.style={rectangle, draw, dashed, rounded corners, fill=gray!8, text width=2.5cm, align=center, minimum height=0.9cm},
+    seta/.style={-latex, thick},
+    fraca/.style={-latex, dashed},
+    rot/.style={font=\scriptsize\sffamily, fill=white, inner sep=1pt}
+]
+    \node[entrada] (N) at (0, 0.6) {News item\\$N$};
+
+    \node[polo] (E)  at (4.0, 2.6) {\textbf{Epistemological} $P_E$\\\textit{What is being said?}};
+    \node[polo] (Th) at (4.0, 1.5) {\textbf{Theoretical} $P_{Th}$\\\textit{Why is it being said?}};
+    \node[polo] (M)  at (4.0, 0.4) {\textbf{Morphological} $P_M$\\\textit{How is it being said?}};
+    \node[draw, dashed, rounded corners, inner sep=4pt, fit=(E) (Th) (M)] (I) {};
+    \node[font=\scriptsize\sffamily\itshape, anchor=south] at (I.north) {internal poles: factored, no search};
+
+    \node[tec] (R) at (3.4, -1.7) {Query rewrite + web search $R(N)$ (cached)};
+    \node[tec] (D) at (6.3, -1.7) {Decompose into typed claims (who, what, how much, where, when)};
+    \node[tec] (C) at (9.2, -1.7) {Confront each claim with the evidence};
+    \node[tec] (V) at (12.1, -1.7) {Citation check $\phi$ (in code)};
+    \node[draw, dashed, rounded corners, inner sep=4pt, fit=(R) (D) (C) (V)] (T) {};
+    \node[font=\scriptsize\sffamily\itshape, anchor=north] at (T.south) {Technical pole $P_{Tec}$: claim-level evidence confrontation};
+    \draw[seta] (R) -- (D); \draw[seta] (D) -- (C); \draw[seta] (C) -- (V);
+
+    \node[agg] (G) at (9.6, 1.0) {\textbf{Rule aggregator} $g$\\R1--R6: decides\\or abstains};
+    \node[saida] (O) at (15.4, 1.0) {\textbf{Verdict} $V$\\+ rationale: typed claims, citations, pole analyses};
+    \node[base] (C1) at (12.6, 1.95) {Direct prompting\\$f_0(N)$ (= C1)};
+
+    \draw[seta] (N.east) -- ++(0.55,0) coordinate (n1) |- (E.west);
+    \draw[seta] (n1) |- (Th.west);
+    \draw[seta] (n1) |- (M.west);
+    \draw[seta] (n1) |- (R.west);
+
+    \draw[seta] (Th.east) -- node[rot, above, pos=0.4] {$s_{Th}$} ([yshift=0.25cm]G.west);
+    \draw[seta] (M.east) -- node[rot, below, pos=0.4] {$s_M$} ([yshift=-0.15cm]G.west);
+    \draw[seta] (V.north) -- node[rot, right, pos=0.45] {$\phi(s_{Tec})$} (V.north |- G.south) -- ++(0,0) -| ([xshift=0.6cm]G.south);
+    \draw[fraca] (E.east) -- node[rot, above, pos=0.5] {$s_E$ and all prose: audit only} (E.east -| O.north) -- (O.north);
+
+    \draw[seta] (G.east) -- node[rot, below, pos=0.45] {decides} (O.west);
+    \draw[seta] ([xshift=-0.4cm]G.north) |- node[rot, above, pos=0.75] {abstains} (C1.west);
+    \draw[seta] (C1.east) -| ([xshift=-0.5cm]O.north);
+\end{tikzpicture}

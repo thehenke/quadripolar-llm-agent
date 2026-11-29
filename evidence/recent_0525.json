@@ -1,0 +1,36 @@
+{
+ "query": "Quaest Senado MT Mauro Mendes Janaína Riva pesquisa indecisos retirada candidatura | Quaest Senado MT Mauro Mendes Janaína Riva é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mauro Mendes e Janaina Riva se consolidam na liderança ao Senado; Taques empata com Medeiros - Olhar Direto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH75Gk0RuqD4XOHvwZqzHM2AqY1xkqHmFBNioe2eJ7CmOye2itDqF_b5hCQwhNhpa9iRDQ_DlInM-O6Caruo8SloPWZHcHVMKWibL_f_VNR8qlY-2Z2tU3uOv9oSYzT6kOuVl1dFshpKc2fB-xJVpOokbH-A40o0sTKN-x8sHcWLUjBpGv_DDYuM45rXKOuzJWCrSayIUieyjUiIcnTka8l9_CREyBz9DXqEN_0vCM=",
+   "trecho": "(September 25 2026) O ex-governador Mauro Mendes (União) aparece na liderança da disputa pelas duas vagas de Mato Grosso ao Senado, com 27% das intenções de voto, segundo pesquisa Quaest divulgada nesta sexta-feira (25)."
+  },
+  {
+   "title": "Quaest: veja como está a disputa pelo Senado em MT - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlTAC4_oXIvDPIbJNcxdM7osKW-IDq8HEA4M8rlEt83X-XENBdbEyu--y7TD44iepmWqhSBWg-xazOLr8tpzXsb54nYnEg5AoJ7eyV4YF-3K3ddL1UJfVAz1sxIDyoAadvnnNxkt82UOfpWwXSsoxeAkxbRyX2tWZmmiIQS2GoLIXlUZLOVxLOVxShKCc2fB-xJVpOokbH-A40o0sTKN-x8sHcWLUjBpGv_DDYuM45rXKOuzJWCrSayIUieyjUiIcnTka8l9_CREyBz9DXqEN_0vCM=",
+   "trecho": "(September 25 2026) Pesquisa Quaest divulgada nesta sexta-feira (25) mostra como está a disputa pelo Senado em Mato Grosso."
+  },
+  {
+   "title": "Quaest: Mauro Mendes tem 24% e Janaína Riva, 18% na corrida ao Senado em MT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MalkzbvHkXAkQHgKOaBNXCQRAzHsWfpY8SDU5OWJhKmMLpK7TPyXKvxKhCJAk9k-ntlIYkxleFgdwr_LuveC382-VC9tVy55TdyGqf-z6u1g6GQ8CLX1dmiBtEzh-dTvS67SvFde264bz8jpoue8IGjHUn89gIXNi44gssPRXizTvFvWcW2EzJYY80dXUDeqxNeOTws05eCjVD2aEN3-k06R7w==",
+   "trecho": "(August 25 2026) A pesquisa Quaest, divulgada nesta terça-feira (25/8), mostra o ex-governador Mauro Mendes (União) e a deputada estadual Janaína Riva (MDB) na liderança pelas duas vagas ao Senado pelo Mato Grosso."
+  },
+  {
+   "title": "Quaest: Mauro Mendes tem 27% das intenções de voto ao Senado, e Janaína Riva 19% - O Livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyHjshNQN59FVR8IOCvG6GUiKxf5x1pBpiyOYsHPQcJTFx6jQi2D3bXPmVMyOIYJhKTMrAQimgwprk0gpy-9PjE_9nZBsu8E5DRRp9T-FmOGZASxovNhsEs7goLEHBl6lGNQZhAX4F3WhRHsp0wdzZCKL1e-riWvbRE5Abgi5bssYm0HUNZPqy02ZYwgBnZncPOWcGUYiari-VyFgMsQ==",
+   "trecho": "O ex-governador de Mauro Mendes (União Brasil) lidera a corrida ao Senado em Mato Grosso. Ele aparece como a primeira opção na intenção de voto de 27% dos eleitores, conforme pesquisa Quaest. A deputada estadual Janaína Riva (MDB) está em segundo lugar com 19%."
+  },
+  {
+   "title": "Mauro Mendes tem 27% e Janaína Riva 19% na corrida ao Senado em MT - Folha do Estado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN6OV1f5tdup9331rs3UdzMIKNmEQbUPeV92Fcdm0JJNdUO-QHng6XWBdRQkZH3w1xk2Cm9osyotIu8E7Jen_HEmpUI6GtSXejl5gM91K3GWK9T72Hkqmph2KI9_r3d2pxEDJ-Wz1r_7wnw_549oIHWmp91GE3y4My6w0F6i1KJZwL63q2itBQ-0vVWvcgu_scgQsz1fwuc3Or4rUs8o6yYOR4IpbOKEsZbOybbbdj",
+   "trecho": "A disputa pelas duas vagas de Mato Grosso no Senado aparece liderada por Mauro Mendes (União), que soma 27% das intenções de voto, segundo pesquisa Quaest divulgada nesta sexta-feira (25). Janaína Riva (MDB) aparece na sequência, com 19%."
+  },
+  {
+   "title": "Mauro Mendes e Janaina Riva se consolidam na liderança ao Senado; Taques empata com Medeiros - Olhar Direto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFteZqCXyQ_ekHBzzPP431GhoZvQnz27ZM9CD5MdNdLZKzkZijoC184ga3goZFRiMZFWdPHZrr9L53_L2JNHZzzNKgZk7D3WYEwU60fKJYpCCigCyd_AeisK3ogv3iVQOJO_2xAa3kZpQJOb8B8eVei6yeuVN7JMWBDHfpPahkB5XSn5zJUkj56jKNny51FLULwC6Cf55krGQUFWapLo4zY1gnulNmkO1TKoP34ZAQ=",
+   "trecho": "O ex-governador Mauro Mendes (União) aparece na liderança da disputa pelas duas vagas de Mato Grosso ao Senado, com 27% das intenções de voto, segundo pesquisa Quaest divulgada nesta sexta-feira (25). Janaina Riva (MDB) aparece em seguida, com 19%."
+  }
+ ],
+ "busca_ok": true
+}

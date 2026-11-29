@@ -1,0 +1,31 @@
+{
+ "query": "military experts al Qaeda Afghanistan 25 30 members presence estimate | military experts al Qaeda Afghanistan 25 30 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Global State of al-Qa`ida 24 Years After 9/11 - Combating Terrorism Center - West Point",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqj3eBMa9cATwKAT5UJA8PXP40zUm6vMGxRk5zJL5omcGEXrGjtUUACEoCsxvwIMBByeBqFkPwjRE_MZfu9W1TK8T1H5vpEo-_cMEC1vODRdXQFSM8W5OahjoeAQHnnEI6v9BX2mtKSSd5oi8MzEN3wjIvXIpAYANO1HsS4FoeV7JuAW3T6g==",
+   "trecho": "U.N. monitors estimate only 30 to 60 operatives in Afghanistan, while U.S. officials suggest its presence there may be “in the low tens” as of 2024."
+  },
+  {
+   "title": "The State of al-Qa`ida Central - Combating Terrorism Center at West Point",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHFrnnIYfm78UPCuxczMQC9FyvNzCXwtw9g5V2I5EPC_Xlz0Fd9zd5HoN_3YFfKusjHQUlsKPyfmvD6DE8CVqZ9APUu2r1ouKP6me9xGoQTFJy9TUC_k9zuPrHZ0tMbiln7tFgikEVTO5CHqrRIW_tqq6e",
+   "trecho": "Estimated at between “30 to 60” operatives, al-Qa`ida's core cohort in Afghanistan is assessed by these reports as currently unable to “project sophisticated attacks at long range,” although the group remains “a threat in the region, and potentially beyond,” especially over the long term."
+  },
+  {
+   "title": "Cicilline says there are only 25 to 30 al Qaeda fighters in Afghanistan - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMNHFKiYgrGC00yxrZxyfXmRuPp00_V5k12k1_0w35fni5vAW9ihsOTt7zm-Ztpwg3tBwHigZUlKWsb4tphqyR5ieJjwPeGh3J7qxaLImmgoUP2nJUoYpxEzeJo4n6TYvv7AKJN8d4ffeDG6IVZSYfE-Ez8NaLdyhuf8bxCr22vm7I0LmRT2WSGrsmboi_7EtnP7RSdH_cE5du77DGM7mR7cAnkzvedFe6Zjn1",
+   "trecho": "(May 15 2011) “Most military experts say there is anywhere between 25 and 30 members of al Qaeda in Afghanistan.” ... We rate his claim Barely True."
+  },
+  {
+   "title": "Is al-Qaeda a myth? | UpFront - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRNuO3yB3r-qLsH66GDFjw1ZAxdLshYDXeC7wPKbNPvKRWdw1xNP8eyhQ7efdwHb_8mZ9yD-IIt7JO_BmmG13lGWCwBaIPVpqvaXExdC2a-LIFJr7dqG9aCdykcRW3E_rktFTvP2k=",
+   "trecho": "(September 11 2015) I've also um uh uh been in conversation with various American officials. the last one that I had was last year in which they told me that there are not there are perhaps not even more than 30 to 35 individuals. so if if that's the entire strength of an. organization."
+  },
+  {
+   "title": "How presidents and military leaders misled Americans about the war in Afghanistan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEom-6hUuGKoxzEEif_IpMmLMSuE9rPpsIxTSqzwXv-62TWHKgftqODnb4xyS55E8CzJp4iTFYcxxmYa--tj2rt9AauQ953M5FRcTgQJ-fPQeGl8wikJvAP7qkxxMXPcB_4Zc2gfrs=",
+   "trecho": "(August 12 2021) Craig Whitlock, a Washington Post reporter and author of \"The Afghanistan Papers: A Secret History of the War,\" explains how presidents and military leaders misled the public about the war in Afghanistan for nearly two decades."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "Gov Pat McCrory 500000 disaster relief fund House Bill 2 | Gov Pat McCrory 500000 disaster relief fund fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Roy Cooper says Pat McCrory took $500000 from disaster relief funds for HB2 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxj_tEnw_QdhELlO0mr25flMk2LuqT7TKAnUa-fk1X-IFM_HJQEfzsmHibT4sdxoNNtnjNmcRGAkB6k57Kj7RFRsHimiUuKGiWaECvZ2h4kIPyzH5ez5bnPthy9xwnfTpc0pOfibvs87fehBPaYyQafXLrxBcsqoBUXUBdu5u0fqh18vr6wQiuSfWMNqut2IW_XrRc-ZT25R9-iY81wl0_Wmgpd-cQzw==",
+   "trecho": "Gov. (Pat) McCrory took $500000 directly out of the disaster relief fund. And you know what it's for? House Bill 2."
+  },
+  {
+   "title": "McCrory lets HB 2 funding bill become law without his signature - Metro Weekly",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0gA4fg8H1QMi_pQfZQiBCda-xELvURyoPVQX8SdeKGUfBpjSYAZGM53ZK2jGCOaPp6bycqJNpp6lySo9DPTOh1RpelP1a6I5mGbtjXL46TmEsbJR2ya-nETHOUU9pxMbnCtujd9VZy694_IkYV-QbgbwRPXigGA_q7uiyZwq0wWE5JbH6RndDMyNYU2O3xt683pgh4rArV7dWZw==",
+   "trecho": "Funding bill diverts $500,000 meant for disaster relief to cover cost of defending anti-trans law's constitutionality. ... Under a bill approved last month by the Republican-run legislature, $500,000 that was previously earmarked for disaster relief will now go towards legal costs, reports the Raleigh-base News & Observer."
+  },
+  {
+   "title": "SL 2016-124 (HB 2) - North Carolina General Assembly",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7IV0GMOnXwnASe9DxWLCVBqN3WfBjJk-S7pPrN5tPJaaWG1acbF6ho5Q4xO0NMNvfi1gvoj6cjALgKotbsIRUn1Pk9kAEo1dVjbKg8SHxB9q9HyfcnhCxGJKZhoS_xcJYzJzCraV6Sc_9PNKGFmYULUV_ygaGdTszZfIm4fJi5b8znM95Epm5PeIOLrWJ",
+   "trecho": "AN ACT to enact the Disaster recovery act of 2016. ... SECTION 1.1. This act shall be known as \"The Disaster Recovery Act of 2016.\""
+  },
+  {
+   "title": "Roy Cooper says Pat McCrory took $500000 from disaster relief funds for HB2 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6k0KJBd6UV9dVAlaqiqHbv2i_PI69ihu72TXiPIoHq3H1eF5DdtVnCpxEY8p9fKlmUIzAzBBmdgIJkGP_8XWFRZtxcLV_Yp0Ef2S9zJt_Luc-gswGylEhT_WE4KbwCamGr5_MfPSbi72VMqi4uRCU039iZtVfTCgu31_CjTzMw246Vu5QSQ3SkVBTaYIONMRPV_pU-Kqq58M2N7auVnQB0ol40nvV",
+   "trecho": "Roy Cooper claimed Pat McCrory pulled $500,000 from disaster funds to use for lawyers related to HB2, but McCrory stated it wasn't true, saying the money hadn't been spent. PolitiFact rated Cooper's claim as \"Half True\" because while the money was earmarked for HB2-related legal expenses by the legislature, it remained in the disaster relief fund and McCrory had stated he would not spend it. However, McCrory did not veto the bill that allowed the money to be moved, and he still had the discretion to use it in the future."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Barack Obama John Kerry Bob Graham missed votes 60 70 percent 2004 | Barack Obama John Kerry Bob Graham missed fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Senators Missing Votes - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaUpWErgnC73dx-KYyocr-PgRRFd2pZcxbydDmVtOpfg-io5x4l-sXin6ORepA8T9G4hMCLCuG-YrUkq9Fg6-91LIVodDj6Aqu4xSY7gxaGFIbEXZvcIixsVKlm0H9jmN7QoBIjrd31gOZTj2_xVlgYV0R",
+   "trecho": "Q: Did Barack Obama and John Kerry miss 60 percent to 70 percent of their Senate votes while running for president, as Marco Rubio claimed? A: Yes. Obama missed more than 64 percent of votes in 2008, and Kerry missed even more — nearly 90 percent — in 2004. ... Back in 2004, one of my predecessors to the Senate by the name of Bob Graham, a Democrat, ran for president missing over 30 percent of his votes. ... Later that year, in 2004, John Kerry ran for president missing close to 60 to 70 percent of his votes. ... In 2008, Barack Obama missed 60 or 70 percent of his votes, and the same newspaper endorsed him again."
+  },
+  {
+   "title": "Was eventually getting Obama into the White House worth Kerry losing to Bush in 2004?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQZh0Eq8Xf677DJu5iwvAd0aIAIisd09XnlJRc94QoxEAsJmtYKNmabM-5NW0w-H6UIECPEr2dAigm8Nz7NP4v-klmIinIM_saeGLK1UtWQ33NeDdcemlKVMM2HNWPUqevSf6HDXrVPweSephkhGphclRNdRU0-_GSzpXkdSm1fpE0uHHIhIyykAzANJHU0b-P8Vh2hIFBJAoSbIJEna71_Wh0Wg==",
+   "trecho": "Regardless of what you think of each respective candidate or your partisan preferences, Kerry had an excellent chance of beating George W. Bush. Kerry lost by 2.5% of the popular vote. That is the last Presidential election in which the GOP candidate won the popular vote since Bush-Dukakis."
+  },
+  {
+   "title": "Could anyone have defeated W. In 2004? : r/Presidents - Reddit",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuoFnWso0Z4LTb7npjjOdtEriHP90O2dE5Vh9PctCIeDoAey2lGNScVaDeVYC0QS8Oaa2XYPKTzt55TXpHXRp477DMwVA4y8N68hsbcE-uSPT2XIqAw6uQRl4yPXn4gndILOOM0a1_ICn7KR00Xi0Gzvn2ICrrfe1v1i142LkORCbgdg1_873WfYryRyhUsOzxyf-T",
+   "trecho": "2004 was Hillary's best chance and she passed it up altogether. Bob Graham on paper would have been the perfect candidate but apparently he was very un charismatic on the stump, even for a Senator. Who knows how an Al Gore rematch would have looked (probably not great)."
+  }
+ ],
+ "busca_ok": true
+}

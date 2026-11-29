@@ -1,0 +1,21 @@
+{
+ "query": "Palocci delação Lava Jato Lula corrupção Odebrecht mensalão BTG Pactual propinas | Palocci delação Lava Jato Lula corrupção Odebrecht é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Em mais um caso, PF conclui que delação de Palocci foi invenção - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzBFlLQwhLyb_93oSE6WDu_fhiQ648bbtbDjlok6ZoqqiisBnIJzAFBGf5PVq-VE4dtahppFG2TfOtZu9WktYqw3eHMjmhHrMixjLG4oCQEVoDLdybVA5SiPZ6uARoyrcYF2fKEqbTbPbOaFyTjByDqfzWyTj8GtsFi5RxcpjS_H0HeiflbYxMSq9irRNNk6HpryB8KJ7ppQ1PIjUlmGn9k_P5u_Q=",
+   "trecho": "A PF desmentiu todas as acusações de Antonio Palocci sobre um suposto caixa milionário de propinas para o ex-presidente Lula. O tal caixa seria administrado por André Esteves, do BTG - Palocci havia dito que, a partir de fevereiro de 2011, o empresário \"teria passado a ser o responsável por movimentar e ocultar os valores recebidos\" pelo ex-presidente \"a título de corrupção e caixa dois, em contas bancárias abertas e mantidas no BTG Pactual S/A, em nome terceiros\". O delegado Marcelo Daher encerrou o inquérito sem indiciar os acusados e afirmando que as informações dadas por Palocci em sua delação \"parecem todas terem sido encontradas em pesquisas de internet\", sem \"acréscimo de elementos de corroboração, a não ser notícias de jornais\"."
+  },
+  {
+   "title": "Delação de Palocci foi homologada, mas não vazou; boato circula no WhatsApp - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcNuiFCvZHmIAFhbhwYk7BJ8u0gtnUOrB9-nOOUk6tAFCvstuTSKr2mH8i_JPR7otuhaxQs_gstYvf3VpB7BJWcBff3s54Qc5FslHycsUcISgOHQahYodmz2qUAMdwjNiavFxrUR78T7yTZmTedGZalLmhx9NMMJB8bz_DOype5qKy_Pnza2VZhvB3yG8wcyZL4xuVUr8zzWIgwqdYSlFtWkYDpOoAz8zDOc6Qw9-wHQw=",
+   "trecho": "O boato mais repassado para o WhatsApp do Estadão Verifica (11 99263-7900) na segunda-feira, 25, envolve a delação do ex-ministro Antônio Palocci, preso desde setembro de 2016 por corrupção passiva e lavagem de dinheiro. O texto compartilhado via aplicativo diz que a delação do petista -- homologada na última sexta-feira, 22 -- teria vazado. A alegação é falsa. O conteúdo do que o ex-ministro disse à Polícia Federal, responsável por ouvi-lo, ainda é sigiloso."
+  },
+  {
+   "title": "Delação de Palocci sobre BTG e Lula não tem provas e foi baseada em notícias de jornais, diz PF - 16/08/2020 - Mônica Bergamo - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeGIBUhg12n4uKdVx9Pc1SaEvcoe7LZKXRb9gHcofEJLCKzJztJWuvOpTM6AU5C2EJPvITIHNEgidCLCBEiHNxVyzJu_jEFG6pMYOwSnTDn6SYPT_EvTIYV3JJv3tToAehXlP80ELjghFx7DSV-neRDKNbL7A3joVvqcbRplfOsTeNNmnGTHDmCXcHc2Vd_G4duhzul8vXbtiwRef4UhleaJKOwTvoZYdAqXGhyQSvQ0YbcqY7ENkuq7Cls5ODB5nraActxIrPm7LLidbG5b5AdjUryrCRfmDPxXU9",
+   "trecho": "Palocci havia dito que, a partir de fevereiro de 2011, André Esteves \"teria passado a ser o responsável por movimentar e ocultar os valores recebidos\" por Lula, \"a título de corrupção e caixa dois, em contas bancárias abertas e mantidas no BTG Pactual S/A, em nome de terceiros\". O ex-ministro ... No relatório de conclusão do inquérito, a Polícia Federal relata que foram feitas operações de busca e apreensão e ..."
+  }
+ ],
+ "busca_ok": true
+}

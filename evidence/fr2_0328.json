@@ -1,0 +1,21 @@
+{
+ "query": "dia D vacinação sarampo 16 fevereiro 2019 SUS campanha vacinação gratuita 1 | dia D vacinação sarampo 16 fevereiro 2019 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Saúde alerta sobre 'fake' a respeito de vacinação contra Sarampo - Prefeitura de Cotia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwB5kcPmAblxqbTf7kvKmZTQJ5bTEtqdljyCy4o0Lt1tJo3SXkfg3wrYddzkdl4wrDZEOtF5R_QXFaLHDYZ614gFKasdqHpL2C1UOF2gRjOUrG_WPC4wtlLomw3uddT4Ny7SXt8cHL0hNMjFYU6XUM6ENfhXsU9Io0aH-PALFnbZzRuu1korDpbKruJiv27fZg==",
+   "trecho": "A Secretaria de Saúde de Cotia informou que é falsa a mensagem que está circulando nas redes sociais e em algumas páginas da Internet sobre uma mobilização de vacinação contra sarampo que aconteceria em todas as Unidades Básicas de Saúde, no próximo sábado (16/02), conhecida como Dia D. Importante a população ficar ciente de que não há nenhuma ação programada para esta data e, a Vigilância Epidemiológica informou que todas as campanhas de vacinação serão divulgadas por meios oficiais."
+  },
+  {
+   "title": "Notícias falsas atrapalham vacinação contra o sarampo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFROdSWziaj-e9MWlDon7BNNs9K6YIdEp7KkQWa_grryeCm3Zz0Jb_LqWigPE8kMXthNtI5HpkC5U8pkt1hSVOEzqd6ES9tASuQXLnRhAgb-cNVjGcAV26TG__Ef77K9ZERicvIsJoaIbkCzZfAt_-NppNlbVu1qE80Od0nRfvu8ZFnWlgC475j1_TQ6a-9hC0DcLic5NXc1w==",
+   "trecho": "Na semana passada, a Organização Mundial da Saúde emitiu um alerta para o aumento dos casos de sarampo no mundo. Entre os motivos para que as campanhas não atinjam a meta de vacinação estão as conhecidas fake news, as notícias falsas, que geram dúvida e criam mitos. Resultado: muita gente deixa de se vacinar."
+  },
+  {
+   "title": "As Fake News contra as vacinas – Ministério da Saúde esclarece",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWjWKgQb9MI5wXwh_LIX8VOoAIlXSFI_wg4rDcipA6ZGcBnlts2-QuleegWOVndZikBtgH8nSBlLxAkmKtflM4zXxLCf1tNeL_RtVGi0_mpEMMNtrGDgNR0JSk4_d8Hqcceqmh7d7xRL6OCBqUcR1ZKfwf3QlFozQaDFhkdBmwyv6SP_EOtQ44sM57GOckkmONDQ==",
+   "trecho": "O Ministério da Saúde informa que não existe, no momento, uma campanha nacional de reforço da vacinação contra o Sarampo no Brasil. A imagem que circula nas redes sociais diz respeito a uma campanha realizada em 2018. A vacinação contra o sarampo deve seguir o Calendário Nacional de Vacinação. Quem já foi vacinado, de acordo com a sua faixa etária, não precisa receber a vacina novamente. Confira sua caderneta de vacinação. Em caso de dúvida, procure uma unidade de saúde e informe-se."
+  }
+ ],
+ "busca_ok": true
+}

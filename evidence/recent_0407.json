@@ -1,0 +1,16 @@
+{
+ "query": "Datafolha Eduardo Paes PSD lidera intenções voto Rio Douglas Ruas PL Anthony | Datafolha Eduardo Paes PSD lidera intenções voto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha: Eduardo Paes (PSD) lidera com 43% das intenções de voto no Rio - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtHcygF6NEb0xHbEtBFZCoVY-SKgdOFyS5LCabZICGyz_n98KVYrHKG-Lyyl4Nk8iBfUULNYVaqa-v4kkC3L6ClINA-c6tZoFN_hnQ_4Ja3iBGaxhHvupqKgit86H4n4vQbiFg7ch09Ob0WYTWwThmpKOWY5TgN55iDviBNyiPFtWTjVy2ZOQ2r_G6905Hljj5OgpDGSpBrH-l9l5P3jmsE0lapDGcFxK1tbToqpLkqvSV",
+   "trecho": "(September 24 2026) Datafolha: Eduardo Paes (PSD) lidera com 43% das intenções de voto no Rio · Douglas Ruas (PL) atingiu 30% das intenções de voto, seguido por Anthony Garotinho (Republicanos), com 8% · Considerando apenas votos válidos, Paes tem 48%, ante 33% de Ruas; sem Garotinho, ex-prefeito pode ganhar em primeiro turno."
+  },
+  {
+   "title": "Datafolha: Eduardo Paes lidera cenários de 1 e 2º turno no RJ | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYcVZx3v9I8-YUZ5uYluS4QMaR-aLXin_1WmQ1xZgFufl-0AzcDux8XKIt5BIiF9ZzxBd_4wCBgOY9rlbybPATDA6CXbfJZ7ibloXjsy6UFcxIC7X_z76zGuDx2hHqgFehdjio-6u1I1JxnxxYeujouXx-p_L1CY2jHVPDHdG3QhDUVwT-qg3WvOQXwisfQuinBh9FbO6uy8g=",
+   "trecho": "(September 11 2026) Foram entrevistados 1.204 eleitores entre os dias 8 e 10 de setembro; margem de erro é de três pontos percentuais, para mais ou para menos ... Segundo a pesquisa Datafolha divulgada nesta sexta-feira (11), Eduardo Paes (PSD) lidera cenários de primeiro e segundo turno na corrida pelo Governo do Rio de Janeiro."
+  }
+ ],
+ "busca_ok": true
+}

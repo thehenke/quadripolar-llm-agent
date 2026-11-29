@@ -1,0 +1,21 @@
+{
+ "query": "Brasil 225 mil mortes Covid 19 consórcio imprensa casos vacina aplicadas 2 | Brasil 225 mil mortes Covid 19 consórcio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil tem mais de 225 mil mortes pela Covid-19, mostra consórcio de imprensa - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXCj3fjrQtYBFWToO4XLXbTNubffHx4wfXxJO-xrDlH3PjNhbzerhwcR36WPX4QkCkLnvpZ55fexQyN379ma8CID35KXrXhX1QkmuyWLDiU-VdrEGUM9-7noCYYXAb_nJn725qORJcoElcxPURRe2CF53k5VvS-7Mh-VFq4qhCpqlM6y1VGeOHXOjcqn6jD0kFwv6a2chfidCcq0nA1jOgtTDodmKuOD01DG4LntL5yy8fdqQ-vP1QSWfT5t_QfJh5EFK4",
+   "trecho": "(February 01 2021) País registrou 609 óbitos e 27.225 casos da doença; total de infectados já chega a 9,2 milhões."
+  },
+  {
+   "title": "Brasil passa de 225 mil mortes por covid-19, diz consórcio de imprensa | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYVvLhKff0U6gcEInr7U_ipJHHz1jmQWdkYfTgLkQpoyZXgFMoTyiUPj5egQ_85j-63Ekj13Mc8nI-5O-oX1pzYf-DF6wgCp3ycnpCIr3UnfmpTp9uujDocCFDp0ZssJN407pbNK8fPAvSvZFdFHEW00PwOWzFhbp6qOn7cqCLEUqiosxRECMR8wVkfeStbTe",
+   "trecho": "(February 01 2021) O balanço, atualizado às 20 horas, mostra que no período de um dia foram registradas 609 vítimas e 27.225 novos casos de coronavírus."
+  },
+  {
+   "title": "Brasil se aproxima de 240 mil mortes por Covid-19, diz consórcio de imprensa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLzzBVMepIrb0nvfwsLHvVZUgLM7NcCMeSL77qMr-A6GrEldNKsptrHjpAFKb1mtwwLuVFkx0zIjgqIzgr0a123UXXcYyawx2Fk7zr-NNYQQ1FrMRNawTtE6_HYKOnClKyNLpWROq14QKdWPIVbrlDiZlRUmtlhi6sMsNVYwrkltZz0NlFQF55Lp8kjeKPrlexqgJGgdHWEm2ue1HgtiruSn7AEpmGvAMt3lJdkv8m7566Dr5jQYCcUEjoGQp2",
+   "trecho": "(November -1) (February 16 2021) - O Brasil contabiliza 239.895 óbitos e 9.865.911 contaminações em decorrência da Covid-19, de acordo com boletim divulgado na noite de ontem (15) pelo consórcio de veículos de imprensa - formado por O Globo, Extra, G1, Folha de S. Paulo, Uol e O Estado de S. Paulo. Ontem (15), às 20h, o balanço indicou 239.895 mortes confirmadas, sendo 601 em 24 horas. A média móvel de mortes no Brasil nos últimos 7 dias permaneceu pelo 26º dia acima de mil: 1.092, a 3ª maior da série histórica. A variação foi de +2% em comparação à média de 14 dias atrás, indicando estabilidade nos óbitos por coronavírus."
+  }
+ ],
+ "busca_ok": true
+}

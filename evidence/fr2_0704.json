@@ -1,0 +1,21 @@
+{
+ "query": "Ladra ativista ONG presa aeroporto roubar biodiversidade Amazônia espécies traficadas | Ladra ativista ONG presa aeroporto roubar biodiversidade é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil decola em apreensões de animais traficados na aviação civil - ((o))eco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLt1ZpMBSih7B4SNSMy3OuIPgkGlrqUENS-h-Jabo3Lc6M6CvEMaYvqKH5fIWv8BA5drlMlIrC1eSrNJOh3raN4jv0lnG0NJWa_q1kMynSUJitL0_C0I1wjPawPudRZZel9mhognnIp7-4hZqXe6aN5j_IU0x3X81OIdbgkD1CyN9ff1AlSki5bNxCCukeuMqHEs_n0rufv0m2jp0pOQ==",
+   "trecho": "O tráfico de animais selvagens no trânsito aéreo global está vinculado a mais de 150 países”, alerta Henry Peyronnin, do Centro de Estudos Avançados em Defesa (C4ADS, sigla in English)."
+  },
+  {
+   "title": "Fraud and corruption drive illegal wildlife trade in the Amazon - Mongabay",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3Bc7gSa8PamP0FIrxlMBdmZdjDK_ssciGhWh77ogbdLCS41YJdol4C34DYLT1f3dFnTwkHhSzZyBh6sESbou9hKBNYeh_yw76kwtTQqYk_xgVR6LSo4pgMZJ0b80-1mcuqICC7_suX3_DZo0kNqx0hcMcO-3QW66C9gMZey73sokkpiuXxk3N9GUy520wfySc1_x6HNBvZgHj6FdF",
+   "trecho": "A new report has found wildlife smugglers employ sophisticated methods to smuggle species from the Brazilian rainforest, including widespread fraud and corruption."
+  },
+  {
+   "title": "Illegal wildlife trade in the Amazon - WWF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc2wWpABkd74ymNQB8yTnvY4K1ZgYkpkWznug3Auwr2pII0yqTMEZeEvXuM4IsegJUBUg-Fd5N7fRCGTRo9JynQRVWkMOCHLZeYiznwDQFOqvoSzQH3Jc_hJHUGMLUSPO6tTBoqlIpCa8PBjPgQPzex2sHFH00b0wCfgwea-zTK-yUCrGtnANL59_9HwI9bnH1y4Uu4K7EF8u2fCMyWa_EoGLURx6sMWIR5mCGjQOrqlbjLPZQJ6d9",
+   "trecho": "The Amazon is home to different kinds of predators, such as harpy eagles and jaguars."
+  }
+ ],
+ "busca_ok": true
+}

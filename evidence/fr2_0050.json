@@ -1,0 +1,36 @@
+{
+ "query": "Brasil 1 240 mortes Covid 24 horas consórcio veículos imprensa secretarias saúde | Brasil 1 240 mortes Covid 24 horas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil tem 1.264 mortes por coronavírus em 24 horas, mostra consórcio de veículos de imprensa; são 63.254 no total | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcooRsTOvO5izMTo1JQ9iZI6P7l_1VVXhStzW3hk9_eCZyA2c1R_Z7JFOGACJC7fxjDaajWbH2h_6Z6JWOvTqA6HOHqG-l7A6X5KFulDK1EWq-9nXrbW6SSEtMzKdDztKZOQcgS6WWIeiMUEqMPglg3ruDhKccTKe7P83Pyrbn3_QORv4KE1k4CklinHcmhIbjv5LkIadLVhuXzKVXYax4gl03CBnEth-QMbmhOEsZcG4x7WV9d3mCwUxe0zjFiPlZkXJ6OoI7Z_uCsuk4Rm0XK5NKn4SeY13sxN57",
+   "trecho": "Brasil tem 1.262 mortes por Covid-19 em 24 horas, informa consórcio de imprensa. Carregando. Brasil tem 1.262 mortes por Covid-19 em 24 horas, informa consórcio de imprensa. O Basil tem mais 264 mortes registradas por conta do novo coronavírus em 24 horas e passou da marca de 1,5 milhão de infectados, mostra levantamento feito pelo consórcio de veículos de imprensa junto às secretarias estaduais de Saúde nesta sexta-feira (3). Com isso, são 63.254 óbitos pela Covid-19 no país no total. Veja os dados, consolidados às 20h: 63.254 mortes; eram 61.990 até 20h desta quinta (2); uma diferença de 1.264 óbitos. 1.543 ..."
+  },
+  {
+   "title": "Brasil tem 849 mortes por coronavírus em 24 horas, revela consórcio de veículos de imprensa; são 37.312 no total - 08/06/2020 - Equilíbrio e Saúde - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyHJzh5h7P7JObd-JTiPCf9VCSCfc4JRplr2ddsfXGeRA3yY4K9Ud7lq3wO9nl6KVRzifJXsNnEQeHPV8YK_srVUT1QKjEEUh6-X30S-YFHb7HDCqftLWY0b-8wtlF7mDrKjCaIqFqwjL9WkUhXT3cwBr86dkT_ropfAvMtKHvn8cv-eM8UqA-6OMQtBzOBie1vqAWse9k-a99jZWQ3D3UlBY1B40NX1Wk2wKx-tWobduhrjJE4PKB6yNTcvrMWsAe3p7SpjNI9vEckdXz1IcXFNunE72xMaSfpPfLFeRVyi4EGs7SIQ==",
+   "trecho": "Levantamento feito por jornalistas de G1, O Globo, Extra, Estadão, Folha e UOL junto às secretarias estaduais de Saúde mostra ainda que houve 19.631 novos casos de Covid-19 em um dia; são 710.887 no total."
+  },
+  {
+   "title": "País tem 1.661 mortes por covid em 24h, diz consórcio; total é de 472.629 - GMC Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYgPmx1LV2fhmJoNfAah5qLzGx8itE0UPNHii4cKWh8aTR_4KWC4kRlEDk16FLQh7M-eD5A8PJuDEt_oKeSok1XStjBch_239I5E0kfyLVWSql7_CAPO3GJZ0wxq_mwf-UFRRFpMmIiT-US2MtBjIs6XKS1MeHa6Fdl4PZMp-_PwV4QWLoXCpaxbV_5wnr4Hg1npFYFzrWnPVUWR9MJ0qB6D5r2xscreX0E3U=",
+   "trecho": "O Brasil registrou 1.661 novas mortes causadas pela covid-19 neste sábado, 5, segundo dados reunidos pelo consórcio de veículos de imprensa. O número total de vítimas desde o início da pandemia no País chegou a 472.629. A média semanal de vítimas, que elimina distorções entre dias úteis e fim de semana, ficou em 1.641. Os dados diários do Brasil são do consórcio de veículos de imprensa formado pelo jornal O Estado de S. Paulo, G1, O Globo, Extra, Folha de S.Paulo e UOL, em parceria com 26 secretarias estaduais de Saúde e a do Distrito Federal, em balanço divulgado às 20 horas."
+  },
+  {
+   "title": "Covid-19: Brasil registra 1240 mortes nas últimas 24 horas - Band",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBFGEEKGoCXX1VeO-GFVsmC_BdT31RJyG9dTGaZlao3VYTjWbWnkze4YA-K_Wf564szLngyY5ybCFTqLTafaTiuUN9AjPvE62QN82u_2w7pdZuAcPM24XKN6qRtNw6skFVhOpF5SKZfu_hj1KloDo-hDnww8Mv5qsuTXv1KcKdMGtf8z5W9g1MnHeK_S0XOoKQT1HFfc0lOSz4hSw==",
+   "trecho": "Em boletim divulgado na noite deste domingo, 4, o Ministério da Saúde atualizou a situação do coronavírus no Brasil. O país registrou 1.240 mortes nas últimas 24 horas. O número total de óbitos já se aproxima de 332 mil."
+  },
+  {
+   "title": "Brasil registra 1.240 mortes por Covid em 24 horas | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGco1q3gJmzFM3qoff0g79UB9-qW4Luj2BXZI79NV0ozTJgfqo6Yx2w2x9mk9B7udnRQ7l5wDfYuMkSsBkV7VMWVzIrvrxkmgcjeKGj5spmPOocCXbAVjveUIiLH8jR2gcbG51OSxz8o_J-_FyddCCukMaUv_Jmb2cqpdRsAxq6v3IYGTe08MdJpPYgV4IebBUzuWL-xKwmhCPysg_fQ7jbQ5xyruxiRYfphQ==",
+   "trecho": "O Brasil registrou 1.240 mortes por Covid em 24 horas, segundo os dados coletados pelo consórcio de veículos de imprensa. O total de vítimas é de 226.383."
+  },
+  {
+   "title": "Fato ou Fake? Uma análise da desinformação frente à pandemia da Covid-19 no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsEwPDcv-Nr8RevqpysepT5H67MxkNNpLWa8NYewtiz2rCbPMhsVuSpi0QZTFIYebtJpDlWwFN1dE_eTk7SnSE2QoBmu0pxUEijROaYiQYuC_0Be0YlUEFhoC7XPGazh9L1zFDrm9anJjIUyTscsaYW4n-KX7KAJSW",
+   "trecho": "Este artigo tem como objetivo apresentar uma reflexão sobre as notícias falsas a respeito do novo coronavírus (Sars-CoV-2) mais disseminadas nas redes sociais e mostrar como podem causar prejuízos à saúde pública."
+  }
+ ],
+ "busca_ok": true
+}

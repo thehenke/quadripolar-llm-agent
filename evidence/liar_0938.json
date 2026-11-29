@@ -1,0 +1,21 @@
+{
+ "query": "Freddie Mac electric co ops credit unions government sponsored enterprises GSEs | Freddie Mac electric co ops credit unions fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Gingrich repeats claim that Freddie Mac, credit unions are 'government-sponsored enterprises' - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH32Ifiuz8_WX7mkwHiz1putRiqM3g3kQEg8AYJK6yXFRu1AXO8KENzJ74wWYyLQVRCMtruxkRevGzhpjqFRVAzacZHnJhgRWdVHq1vLXrvvWj6SwNQ2aJw0qr971hwpM8EgDwyGJscFvXCQraZnDdZMi-rIsjFgGkmW4-VT7kBq_y-PVVe39y_Lv44-LjvXNBsRltUR93mow9luyzHq9Ei2iWppPVk1ctkBA==",
+   "trecho": "PolitiFact has checked Gingrich's claim that electric coops and credit unions are government-sponsored enterprises and found it's not true. Congress created Freddie Mac, as it does every GSE, by passing a specific law to bring it into being. Freddie Mac has stockholders and a direct line of credit with the U.S. Treasury. The term, Government Sponsored Enterprise, applies only to a handful of financial entities listed in the federal budget. None of those characteristics apply to credit unions and electric cooperatives. Once again, we rate Gingrich's statement Pants On Fire."
+  },
+  {
+   "title": "True Lies: When They're Not Who They Say They Are - Freddie Mac Single-Family",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5vBPZvqqEvRcVFTt10WAKDTuJv8oXnU8w6zzVDlvi1kILCT71my10zW5ficOQ47sKpDEUqqZ9Ww9DfCFjCL6AEmAn2qDLVwaS7xrBPkjItVJGuQeXYEv8W3za7K_MFkN2nrtKg1jBzpPPfzFSda9bEt7ymyHQwsxLZa9oD2paGhuIly1kI2_KprqRuKpjGS0kzA==",
+   "trecho": "This new twist on a more common type of misrepresentative fraud is demonstrated by a recent case that Freddie Mac's Single-Family Fraud Risk (SFFR) team investigated. While an initial tip to SFFR implied potentially fabricated income and employment information in two loan files involving one loan officer, we received a second tip shortly thereafter. Through the investigation, it became evident that the borrowers would not have qualified for a loan without the third party fabricating their income and employment information and taking it a step further by misrepresenting their identities."
+  },
+  {
+   "title": "True Lies: Beware Phantom Employers - Freddie Mac Single-Family",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEedccY-YIdDl0ZRTtu3TsvWNZVsEfjup8urGkqfr2QU9MjNto_IQc6goHwy3tWV8fNehy9nHc4giNfQRaq0_WltKE_kE5EszNKTlG-_IMrWnIEQhY1c7QtMb0RVoTtf3dmsj9x7KuToBI1ymT8BFcllOwLaYE9tCe_pCc_fqFTqVloQZC9",
+   "trecho": "Two Freddie Mac clients brought to our attention multiple loans that contained suspicious income and employment information. Our investigator on this case discovered that employees of a mortgage broker (the “facilitating broker”) created fictitious companies that borrowers could represent as their employers in the loan applications. To add authenticity, they even created websites and phone numbers. The websites provided a veil of legitimacy and the phone numbers were almost identical (except for one or two digits), yet most were forwarded to a single phone line."
+  }
+ ],
+ "busca_ok": true
+}

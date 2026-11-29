@@ -1,0 +1,16 @@
+{
+ "query": "school districts staff unchanged or increased 2011 13 state budget | school districts staff unchanged or increased 2011 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "School districts face second year of state budget cuts | Tomball - Community Impact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB2WEgqKqb1j8yFQqklTdtGAckdrVrM7RhBPZR7KDpMmKt-bniwc0s8sZwH_UnYeRQZy_UwtXX784Djou7iHIog0cfSokm68t3ogKNpcqgRQj62r2fkDkSXsmikfQCRL7P-Inmhr2CKtCbIku5FNX7yTTvzRJa48VswdWXZ0l6NmbVYmAC8nju2P03143gUCgvhNwenIKdoDUbN8IGm65I_5mDRA==",
+   "trecho": "(July 05 2012) Tomball ISD hires additional staff due to growth, while Magnolia ISD adapts to operating with less staff. ... Due to the pre-planning, there will not be any major changes facing the districts in the 2012-13 school year. ... Because of the state budget cuts, MISD cut 124.5 teachers and support staff for the 2011-12 school year, but it will not have to make any staff reductions this year."
+  },
+  {
+   "title": "Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiry64rOUjTe8yyXHWEasvnqRejNbE8gJZLud9ADFBGq9AKucchv26dP90Imaso0GB4eTg8pWt_NEBdM_lBS3HKF3IlUYrXFHEF7VKkZZGmfkAINk9YyCngMHOYcDg9EVPbCerR73Sgm8VSbvJ1vD65Om20kJ4VAz7eaylLkyuwHHh",
+   "trecho": "Since 2000 the % increase of students and teachers is about 8%, but for Admin Staff it's been 88%."
+  }
+ ],
+ "busca_ok": true
+}

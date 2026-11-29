@@ -1,0 +1,21 @@
+{
+ "query": "escolha ministro Saúde Marcelo Queiroga divisão Centrão Arthur Lira Jair Bolsonaro Ludhmila | escolha ministro Saúde Marcelo Queiroga divisão Centrão é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Centrão vence mais uma: Marcelo Queiroga vai comandar o Ministério da Saúde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgX6BcPl_ZdB37x5DULjQpOtLrqNxr0F58YtfDLIG_7_ehLfHsX9UKadR_cir1-7ecxwZw4Z_Hy4Fgg4U1VSsjhfCVYALesPVi_mr9-6_2tioAkJkI3s7c2Q3-drZ-FLBABjrZFhqVMQidpwb5gBBdkK7edvqe2ILxMPUVLmdJCCZgiUyisYhk9j33-AHpl-AHYeCxFgjy9Z0VoWi_4eu0x_ampEjEaJypmhXSqjHyYBG02j5h",
+   "trecho": "(March 15 2021) O aval do senador Ciro Nogueira, do PP do Piauí, que esteve na tarde desta segunda-feira (15/03) no Palácio do Planalto, foi determinante para que o presidente Jair Bolsonaro nomeasse o médico Marcelo Queiroga, presidente da Sociedade Brasileira de Cardiologia (SBC), para o comando do Ministério da Saúde. Com isso, o Centrão vendeu uma."
+  },
+  {
+   "title": "Ministro admite que governo não contratou quantidade de vacinas anunciada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-f8uCoJbsB4XXjNA21FiX8OTA6jIVMSHsOBzO2QqsEYnps1PKUu3OzSaIX0Xk81W5CtAejPVzMl0mEV1b59WRHxlDotnRenp6t5812Nu3s9J_qQc5BsK5bcruXlFFXrnli5qlMLBk1XZS8sLSOYOG5u-652HCItRZg8pD9Q4sBEzlYVHfe5XN7qzEYYcLCGN7XPFOxiejhCSdjOALKvKQUktg3HNf6n3Wa3y29ZQzt8NmDvmVp8eHUnJnijM=",
+   "trecho": "(May 06 2021) Em depoimento à CPI da Pandemia nesta quinta-feira (6), o ministro da Saúde, Marcelo Queiroga, admitiu que foi divulgado um número superestimado de vacinas já contratadas contra a covid-19. Em peças de propaganda, a pasta dizia ter comprado mais de 560 milhões de doses."
+  },
+  {
+   "title": "Pazuello diz que sua saída foi resultado de 'ação orquestrada'; assista | CNN PRIME TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhfem0DKDxsnIxbuxll90eBRKgteRGeWaCdJG4MgArOz5vFIOZRQG-ImZisDAKzI4Og00uI1QdPaEtNBnNisoPPtFJaX_BLKZGi6WRUlO0hrA4uwJt6C4Uqfi9ceKc3yMCaXSAYg==",
+   "trecho": "(March 24 2021) Vídeo interno da cerimônia de posse do novo ministro da Saúde, Marcelo Queiroga, evidenciou o grau de descontentamento do agora ex-ministro Eduardo Pazuello com a substituição na pasta. Em conversa com Queiroga, Pazuello diz ter sido alvo de \"ação orquestrada\" e afirma que desde o mês passado sabia que o presidente Jair Bolsonaro (sem partido) estudava trocá-lo e inclusive que o nome do cardiologista era cogitado."
+  }
+ ],
+ "busca_ok": true
+}

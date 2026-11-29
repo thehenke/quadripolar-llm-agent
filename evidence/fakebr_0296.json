@@ -1,0 +1,21 @@
+{
+ "query": "Maranhão pobreza extrema IBGE 52 4 rendimento médio R 1123 informalidade desocupação | Maranhão pobreza extrema IBGE 52 4 rendimento é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Maranhão possui maior proporção de pessoas em condições de pobreza extrema, segundo IBGE | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv8YFYk4pR3-bSJYeIpve4E5TOk-aEbBBVCtnMDnHXL_8y6J31kUBOxiaaD0W4S554nCS_Wxb-JkEHqS_fjhIhD_SuoYdpIfrtGAMHfw6yZSvoVeqDgM0pAfkcXZVdsjXL3tUYkwZCCfD55CTVcVP92_MwCNwd9yIukANLvUYHwhK2GAkSVhsMDE1PBW3_7_3hFVXhvh8tSBUcYy_gh2PkhJ073oIvk2Uz0c_CSqVjCv-yNS43oNVOq2q6oCyALAySDP",
+   "trecho": "(December 15 2017) Dentre todos os estados do país, o Maranhão apresenta 52,4% de pessoas nessas mesmas condições, sendo o único Estado a atingir mais da metade da população nas condições de extrema pobreza de acordo com o índice do Banco Mundial. ... Em 2016, o Maranhão apresentou R$ 1 123,00 de rendimento médio, o menor do país. ... No contexto geral, mais de 60% dos trabalhadores maranhenses em 2016 trabalhavam em emprego informal. ... A taxa e desocupação (de desempregados) também cresceu no Maranhão. Em 2012, o Estado estava incluído no grupo com taxa de 6 a 10% de desocupação, sendo que em 2016 o Maranhão faz parte do grupo com taxa de desocupação de 10 a 14%."
+  },
+  {
+   "title": "Maranhão tem menor rendimento médio do país, aponta IBGE - ID Previdenciário",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQScXjDUC5tyKEr68ZM0rNpSPhyoocWWH0R9enyOOy-wSjvC25iJ5_Q9eW0BqiiW9XK3zxQMpqGPXKm3hjxSJfhLdRpRC49TwUm3FeJvBsVz1TsVoyHrRu1giAbm90OivHOUWMeg0tCPQaCAJ4lcab3W2WlRsCmrl8qXBIuKwtcvJefPA5-xWWO2FwG-UMxZh0zp0=",
+   "trecho": "(October 11 2025) O Maranhão registrou os menores rendimentos do trabalho e da renda domiciliar per capita entre os 27 estados brasileiros, segundo dados do Censo 2022 divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O rendimento médio mensal do trabalho no estado foi de R$ 1.855, valor 35% inferior à média nacional, de R$ 2.851."
+  },
+  {
+   "title": "Maranhão tem menor rendimento médio do país, aponta IBGE - Imirante.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe4dqzTlAOP9u-A5umE5z5W2M_MdW0xfQqRBpnqOy559iehni4rAtJUdSh0xHS2T5wrfOkI7Mh2DES-eyine0CLPZdM7yh0-CSPoUeK33sTcEnQ39uaRLGIXnlIsdD5-PxYelmDAr5gUZ65J-RuArhQB61zAmlWkFXMndtcqY4bZD8dI2iITvDE19aRhTvdfaHZPYlHfnKY6sWFj92eS8fptE-Bg==",
+   "trecho": "(October 11 2025) MARANHÃO - O Maranhão registrou os menores rendimentos do trabalho e da renda domiciliar per capita entre os 27 estados brasileiros, segundo dados do Censo 2022 divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE). ... O rendimento médio mensal do trabalho no estado foi de R$ 1.855, valor 35% inferior à média nacional, de R$ 2.851."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "query": "Georgia public schools 9000 classroom teachers lost student numbers increase | Georgia public schools 9000 classroom teachers lost fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Carter scores well with claim about teacher cuts - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHhr_T_ndPHrcO9NPme7-Yfd8Dd9yjBsc1kb13dwWHZEht2LBCYHIJIwKCboao_kVAFDCwKtxEWKLVV-3GQmVsUwTKpxdeUhIZu7auGjE34u89YTLbuAWCaEvNjHuuirzwA0uustZX_LkjVhYAt0pvhyETpXtoS7A-Cyb4uHYa0ec0iFmM1OuIiGawSothYVJLMybS8j8",
+   "trecho": "Since February 2014, Jason Carter stated that \"Since 2009, Georgia's public schools have lost nearly 9,000 classroom teachers while the number of students has gone up.\" This claim was rated as True by PolitiFact, based on a November report from the Georgia Budget & Policy Institute which found 8,982 fewer teachers in surveyed districts than in 2009. State data also showed that student enrollment increased from 1,615,066 in fiscal 2009 to 1,657,506 in fiscal 2013, and further to 1,723,439 students by October 1, 2013."
+  },
+  {
+   "title": "Declining enrollment forces budget tightening in Georgia schools - The Current GA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1GVrvjg2sn3ydsE9bO8M3TVF8oow9g8su87SFJ6oY4cTc9diQ8nbFnvIKUfw74S2rvoUVEAmCQ3Dt7YM22O9uBpubrPu0-k5gsfZ_Xt3XXEB5zl7tBeeZVstBrEanOQ_FjOtvM5jhl_OHSa_R8bCLS1vjG-5depvVhihjr1eDTNnqIcOVTyarPspvIGb7HcHzGfHeq8KbZFnRSk4xTltT",
+   "trecho": "As of July 2026, many of Georgia's school districts are tightening their budgets due to declining enrollment and flattening property tax growth. While some districts are still giving pay raises, others are eliminating vacant positions. Enrollment in Georgia public schools peaked at 1.77 million students in 2019, and has been falling since 2023, primarily due to fewer births. Despite this, from 2019 to 2025, schools statewide hired the equivalent of 18,000 more full-time employees, boosting headcount by 8% even as enrollment fell 1%."
+  },
+  {
+   "title": "Georgia teachers running on empty, according to new report | - Capitol Beat",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk1Sf4N3mXpi2SAFjxfQT-2N2X6XcZKMa0xC_x7fyGGcTwdua567MV4iPZs_FWgO-z5W2YQHQFVlEzOFWeF1s9wltb3ta8Njgnq_FuQyfhUERE85RMQxJYVoWJFvNPq7H64Skz7c6YA7W2XPVLJPf6Ze_L45jX7k1qPZslpZQPBx4aZ59UDU1WODuW7g6Uh9Vo90Qv-0I",
+   "trecho": "A June 2022 report from the Georgia Department of Education indicates that Georgia teachers are struggling with the impacts of the pandemic, leading many to consider leaving the profession. Approximately one-third of educators surveyed were unlikely to remain in teaching for the next five years. The report recommends reducing class sizes and hiring additional support staff to help teachers meet student needs."
+  },
+  {
+   "title": "Carter scores well with claim about teacher cuts - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaZ8pjOW2WTx1PzJ3vaeJ6zPlhQlsV2-JjkLQ9EGR-Gvig4e4xtkbwPJNfwCaGIaVKQ6nslZbEJcm4DtukboArEs9cndehbb_CGyNy69RNChKf8W8oXrSdw6PJukN23pRADYHdIsb2tJdr5iFeLaiMjCg7ETbQSC8SvrkpEfujVz5RXuYoS6A9H5HkY13k5LxqOvzbntY=",
+   "trecho": "(February 21 2014) Carter scores well with claim about teacher cuts - PolitiFact (February 21 2014) Carter scores well with claim about teacher cuts - PolitiFact On Tuesday, Jason Carter, a Democratic state senator from Atlanta and an announced candidate for governor, called for Georgia to do more to support its teacher workforce, including: restoring its commitment to a 10 percent bonus for National Board-certified teachers;. bringing back incentives for highly qualified and experienced pre-k teachers;. and resuming HOPE scholarship programs designed to train and recruit teachers. Carter said there's ample evidence that Georgia's public schools — and thus teachers — have been dealt some tough blows. “Since 2009, Georgia's public schools have lost nearly 9,000 classroom teachers while the number of students has gone up,” he said in a statement. Carter, a grandson of former President Jimmy Carter, is expected to hammer hard in the governor's race against the policies of the GOP majority and years of state budget cuts to education. Those cuts, combined with falling local property tax collections, have forced school districts to reduce staff, increase class sizes, furlough employees and shorten their school years. Chances ramped up for education to be a hot topic in the Republican primary as well, with State School Superintendent John Barge in the mix of announced GOP challengers to incumbent Gov. Nathan Deal. We started our truth test of Carter's statement by asking for the source of his information. A spokeswoman referred us to a November report published by the left-leaning Georgia Budget & Policy Institute. The report was based on an online survey taken over the summer. Of the state's 180 school districts, 140 — representing 92.8 percent of all public schools — participated, according to the GBPI. Among the findings: The surveyed districts now have 8,982 fewer teachers in their classrooms than they did in 2009."
+  },
+  {
+   "title": "Carter scores well with claim about teacher cuts - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaZ8pjOW2WTx1PzJ3vaeJ6zPlhQlsV2-JjkLQ9EGR-Gvig4e4xtkbwPJNfwCaGIaVKQ6nslZbEJcm4DtukboArEs9cndehbb_CGyNy69RNChKf8W8oXrSdw6PJukN23pRADYHdIsb2tJdr5iFeLaiMjCg7ETbQSC8SvrkpEfujVz5RXuYoS6A9H5HkY13k5LxqOvzbntY=",
+   "trecho": "We checked in with the state's two major teacher groups — the Professional Association of Georgia Educators and the Georgia Association of Educators. The data developed by the GBPI and cited by ..."
+  }
+ ],
+ "busca_ok": true
+}

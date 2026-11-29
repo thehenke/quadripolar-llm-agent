@@ -1,0 +1,21 @@
+{
+ "query": "SP vacina idosos 77 a 79 anos imunização drive thru São Paulo | SP vacina idosos 77 a 79 anos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SP começa hoje imunização de idosos entre 77 e 79 anos; veja onde vacinar - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-dvJ9d5Ut4rQeGJCO1zHqkBAoHR0AW5cQcVsv1gECwUokeYscUuFo7sRtbnau1pND43TV_sQqBwnW3USMiqJPGiW9nusP-d0QHDwUYIvlcGEeikJMGMLzOdmxk5zxs_GCMGmESRbDxfBflC8vw2EW_61zmuuY2-wPeykb6gABEYQ3G-iuagoHYEPoyuyuaTDvIgh9aUoVigLKDqTgfhxFpwtHbufSQh4M",
+   "trecho": "A vacinação contra a Covid-19 para idosos entre 77 e 79 anos em São Paulo começou em 3 de março de 2021, com a expectativa de vacinar cerca de 430 mil pessoas nessa faixa etária em todo o estado. Foram inaugurados pontos de imunização drive-thru na zona Sul da capital paulista, incluindo o Teatro Paulo Eiró e o Ginásio do Ibirapuera, com planos de ativar mais locais como o Parque Villa-Lobos e o Clube Monte Líbano. A imunização ocorria das 8h às 17h em todos os pontos drive-thru."
+  },
+  {
+   "title": "São Paulo ganha o 12º drive-thru de vacinação a partir desta quinta-feira (4) - Secretaria Municipal da Saúde - Prefeitura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjqh1E7oUnMjDkLPs-iFVGXk5u3jmFO02pZaUsX7UCHdO09neRyYToZfPULtCcW_yqiYOaexsJYs07GVTUXLryse4fajtuAlSCz7Y79-VkWZTXKbcgLjGYuFgiIC0mDaA3PI-7ewWLUAHHEck0uSgw8m4g",
+   "trecho": "A cidade de São Paulo expandiu seus postos de vacinação drive-thru, chegando a 12 unidades em funcionamento a partir de 4 de março de 2021, além de 82 drive-thrus anexos às Unidades Básicas de Saúde. Esses locais funcionavam de segunda a sábado, das 8h às 17h, e ofereciam vacinação para idosos acima de 77 anos, bem como a segunda dose para quem recebeu a primeira em um drive-thru. Entre os drive-thrus listados estavam a Arena Corinthians, Igreja Boas Novas, Autódromo de Interlagos, Clube Hebraica, Memorial da América Latina, Estádio do Morumbi, Complexo Esportivo do Ibirapuera, Teatro Paulo Eiró, Clube Atlético Monte Líbano, Subprefeitura de M'Boi Mirim, Centro de Exposições do Anhembi e Club Athletico Paulistano."
+  },
+  {
+   "title": "Prefeitura de SP começa vacinação de idosos com idade entre 80 e 84 anos em UBSs e amplia pontos drive-thru | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_6bfJVl2CwacT3clMD2FaPZx11fMbU9vS35dUZtHegp8Gt8VuATMVLpmy_ABO557lZAqLVg1MrUkHVTdTylYiKaMukAQIU11bknzoGnyYaSuatUF9tCsFtvWy2RjueJVRN5nLp_Etc6KKaTrYop_Jivhzd9WX47v1u2O1evhKuMIm_9zybqiUnn4X9bMGt0f-s61Kdhozqb3AwE1tF9z0BQr4yjnLkGJEYnfUVSJIH3BTHVWe3i5lMTdIZFx-Ffrsp_5epst4jzByAr7T1hPHm_zA8kMmefhFFguNf3BrFsH7",
+   "trecho": "A imunização para pessoas de 77 a 79 anos em São Paulo estava prevista para começar em 3 de março de 2021, com cerca de 430 mil pessoas nessa faixa etária a serem vacinadas. A prefeitura de São Paulo ampliou os pontos de vacinação drive-thru, totalizando oito pontos a partir de 2 de março de 2021, incluindo o Estádio do Morumbi e o Memorial da América Latina."
+  }
+ ],
+ "busca_ok": true
+}

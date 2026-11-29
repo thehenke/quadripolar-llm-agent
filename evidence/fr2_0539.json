@@ -1,0 +1,21 @@
+{
+ "query": "Ministério Saúde formulário consulta pública vacinação crianças 5 11 anos instabilidade Microsoft | Ministério Saúde formulário consulta pública vacinação crianças é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "As 11 Fake News sobre vacinas infantis que circularam antes e durante a consulta do Ministério da Saúde - Especial COVID-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUiKYEUt9_oZlBUgJSsnG9xs6sozEOWUVgXH3Bcvj7N9k5-dwea1SCBUDqyLni1LiFDZMH6BgY_gEaNgDtvXLewCyWq3kwzy2dmE83l3Bp0IJfmScYhXKGud0y687CcRGqUs98RXFKU1ZVQ5UkphoZzeXF4IcT_YAwQu-A7H7sdzviH5_lG6MeiX4RgBfxtC2LGcX8q-1J04Iyrb_tmQs6Zk43YOV_73jnxFUzV2sIktirBxIt4a2TjxCq5SVxAMHQh0qAgAGyxI-5",
+   "trecho": "Dessa forma, dado o momento em que o Ministério da Saúde solicitou uma consulta pública sobre o tema, a desinformação pode ter sido usada para distorcer a percepção das pessoas sobre as vacinas contra a Covid-19 para crianças."
+  },
+  {
+   "title": "Consulta pública sobre vacinação infantil confunde população, diz ex-diretor da Anvisa | NOVO DIA - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrjyNuuSe4pYYqdPBSHGlsrzCpJD_Xi4Y8aSzFZPFQP5ykZPbrROlqCe_uOtacQbas0yS6ZVUavGA_ZDgFUQWD9qv31VH4WVWtUPacrFtptMmwCkZ0q_-3VrWgQRKK0USlc8fZG0U=",
+   "trecho": "O Ministério da Saúde realiza, a partir desta quinta-feira (23), uma consulta pública para definir a inclusão de crianças na campanha de imunização contra Covid-19. Para o ex-diretor da Anvisa, Gonzalo Vecina Neto, a iniciativa incomum do Ministério da Saúde confunde a população sobre a segurança da vacinação infantil."
+  },
+  {
+   "title": "Formulário da consulta pública era inseguro para os usuários, diz especialista - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEswG0fNS8-UHVZMbsR2UGy6xPxbsKRVLUnCAQhiRmyaUoy9CVgkrImjyGnxS87rMXYBT73bkjE44FHOdxEdLa2w-MTHNn5fljuY_PdFiWV7MVeZLl4BMpnQzk1neHNPWExGARLXyhAiUtDf_RoZDNQLindDYWRHOaipprK3PvBWSfFDja7a7-WVr2wpkrpBuz2AaTf8acoGpilcMmNEnXKWdW8jmDOCSOICwY_",
+   "trecho": "De acordo com Fernanda Campagnucci, diretora-geral da Open Knowledge Brasil, a pesquisa sobre a vacinação de crianças de 5 a 11 anos contra a Covid-19 não segue os preceitos da Lei Geral de Proteção de Dados."
+  }
+ ],
+ "busca_ok": true
+}

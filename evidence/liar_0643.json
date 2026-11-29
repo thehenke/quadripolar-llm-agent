@@ -1,0 +1,21 @@
+{
+ "query": "San Antonio ordinance men womens restrooms access city proposed law | San Antonio ordinance men womens restrooms access fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "San Antonio ordinance won't 'allow' men into women's restrooms - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENwCOK40nQL3-UEenNzLWALdEvxwDCPrFS8STifBCkh5q1O2vAwM00Vj6HfIAib7hxlFuOZYhzaQ7omKrCwjivj2a2SOa_43gF8J5EektvrasJHEPT8vuZktTOPqJ3NUyWj-2Ic3X0xnX8gbVbjTqLMP9v_rTHx07T59yKQXdnaZDvfzKpK4AafrCZoh9H7q44gP6syOwOXMhuLdEx81JNUwfIt0JtgMzs",
+   "trecho": "An Aug. 15, 2013, email from Texas Values claimed a “San Antonio Ordinance to Allow Men into Women's Restrooms,” referring to a proposed nondiscrimination ordinance. PolitiFact rated this claim as False, stating the ordinance would not change existing bathroom policies regarding who could enter which restroom. The proposed ordinance aimed to consolidate anti-discrimination policies and add protection for sexual orientation, gender identity, and veteran status."
+  },
+  {
+   "title": "Texas Women's Privacy Act - City of San Antonio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGvcY5RxgzL3aNKCytk6YoiyDFVVhWiRgdJzST32_Mrqik_wBDEalcoq-Xp33PK0Cy1cCTB_DNFfGws2yM5lv3PgxWRrqDnz5SkjZIg2xEjDrZyfKNBzSQcXw-eHZ3a202OyhkI07MEzMAeJeSek3xJAHvahA4ueiTbtQov-6PSnI0quR4B3bnhFho844=",
+   "trecho": "The Texas Women's Privacy Act (Senate Bill 8) is a state law requiring multi-user restrooms and changing areas in government buildings to be designated based on the biological sex listed on a person's original birth certificate. The City of San Antonio is committed to complying with this law, which applies to city facilities, schools, and universities. The law mandates that these spaces be designated for use by either males or females, based on biological sex."
+  },
+  {
+   "title": "San Antonio City Council says men's, women's public bathrooms must have baby changing stations - MySA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbt2UzMKW5dj5pSB1ofCoNrEzqjDrGZcvISyXrC0O4yEd_67bmp3ESSlpikFeTWuvOmVBrZlU9WPoDY_FqAu5GvNPitinNl5YYlFHyuwvWzNbvaUAPXXhhKJeWod1WUnDSXPQ8tdGgcsCk26AuOXnFWO1xTRyYaWZ-nCrFFjjmJwg1nIi97mpVn_72b1wP4S2YAaxeSTVXJbDshTqJ9Jt0DrsG",
+   "trecho": "In March 2020, the San Antonio City Council unanimously approved an ordinance requiring all publicly available restrooms, including those in city-owned buildings, hotels, and restaurants, to have baby changing stations in both men's and women's restrooms."
+  }
+ ],
+ "busca_ok": true
+}

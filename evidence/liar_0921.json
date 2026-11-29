@@ -1,0 +1,26 @@
+{
+ "query": "immigration reform average wages increase 250 household impact policy | immigration reform average wages increase 250 household fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Will Immigration Reform Increase Annual Wages by $250?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX-Odzj4GDhH34HpVJ233i0GsqCN9Sjnvdov-jabY-2n7clU2Yl6862nBpBhHNjgsM1mSAP9DHdxFRDmYEk4j361IYZBty4MocD4PzTaD-WEqX7eOzxM7qpefq7cU1dmNs8vfEqzaIum9lySJe8wLAVUuUyZsQbgRCpH_sUw-febvvnsKRvR0",
+   "trecho": "(October 18 2015) This number comes from a calculation done by the White House regarding the 2013 Senate immigration reform bill (S. 744). When the Congressional Budget Office (CBO) did an economic analysis of this legislation, they estimated that the average real wage of the entire labor force would be 0.5 percent higher in 2033, 20 years in the future at the time of the analysis. The White House then calculated what this would be in dollar terms."
+  },
+  {
+   "title": "Understanding the Economic and Fiscal Impacts of Immigration Reform | Urban Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsUhf9NM9Q8s2t8AWhapYSpXpbtn2ItQGQfp24KUUMGXmYWnIQh3ubTOVqopRVlFeQ65o40UF-8gkMik7cIvItUYJNXMIgeSCybseXa20ZIJCtOZoyk_-GkX3IYsogcULdLefKzlJBbVMUnzlfRKrUHMwzwinZanTquMbf-S646K8Mm1RiFdZD486K8Mm1RiFdZD486anCLoLNY4s9257tKAINwk28P9Znipx80uR9afRvCtPtobq7hLKwJVTJvhJFN0mXSFTNXiV0TtxzQ-VtUcuQ==",
+   "trecho": "All three economic impact studies conclude that immigration reform will increase GDP and that economic gains per impacted immigrant will be positive. The CBO economic impact study finds a reduction in per capita income and wages in the first decade, followed by increases in both these measures in the second decade."
+  },
+  {
+   "title": "Immigrants Do Not Displace US Workers or Reduce Wages",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOATMHJC2iQy_T2z6BnMzEQnsO32btGisczOCx6-zq8vDYlDwEe-CNHXchmHuN8_REjluvfxy6RtyBjIW31b6cvJB2aP90aqXjrpPJBZn9oX8PDnhvinlGPZJj2EcE9CCyxxREdURoEnab6u-Vdgb7jghtRQ0wjcLa0iES3Tk9xLtL2S1baN1my-m-RImzuRAAUt8aAKjI",
+   "trecho": "(July 09 2024) A new National Bureau of Economic Research working paper confirms that immigration continues to benefit American workers. The study finds that recent increases in immigration to the United States correlate with more jobs and higher wages for U.S.-born workers."
+  },
+  {
+   "title": "politifact.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPtMb7GgZdvHJiB7ErnKj2Aqb6nCJHEQXDZbjiKpA5c8qlJoX0yyTSqxIN4q3jTYA9_Uh_2Om8eTCnsnyjd-wuuybnST5SlEW7ofYp8wu36LUGZm_9nXbsVLAotd9xXwq98bltMf3Ho5TOdqNHmT_DD-CL32tI8FTB9u9ASXb523ipNyPKbs0bq7vqJuhiQcIt7Gs4PKpxTcUXmxH_wIWsNq4AiBqE2R79xeQ=",
+   "trecho": "```json [ { \"title\": \"Gov. Martin O'Malley says immigration reform will boost workers' paychecks - PolitiFact\", \"url\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPtMb7GgZdvHJiB7ErnKj2Aqb6nCJHEQXDZbjiKpA5c8qlJoX0yyTSqxIN4q3jTYA9_Uh_2Om8eTCnsnyjd-wuuybnST5SlEW7ofYp8wu36LUGZm_9nXbsVLAotd9xXwq98bltMf3Ho5TOdqNHmT_DD-CL32tI8FTB9u3ASXb523ipNyPKbs0bq7vqJuhiQcIt7Gs4PKpxTcUXmxH_wIWsNq4AiBqE2R79xeQ=\", \"snippet\": \"O'Malley's claim that immigration reform would “make wages go up on average $250 for the average household” would not be accurate anytime soon. The $250 in question is a calculation based on mathematical assumptions — assumptions that some question — that refers to a long-term result over two decades. In the near term, the same analysis projects wages would dip slightly.\" }, { \"title\": \"Will Immigration Reform Increase Annual Wages by $250?\", \"url\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF1QLU9LrecZDYP6pC_tKiYRNaVEzZl8hRPHJnM5M0VX4mD8OuAa7guXF0POb2Rr1D2Ii90wBZ-bi7Rm1HRon7fzeJCzs1zFUKdDRlRUaa0ra3OBzEuSLEoHsB3i9kMpIn2mq-2oNy2V1mFl-LtWMCkYu9X7RfqMtXOfOscPcOrLDB2KO3fqM=\", \"Snippet: \""
+  }
+ ],
+ "busca_ok": true
+}

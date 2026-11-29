@@ -1,0 +1,21 @@
+{
+ "query": "Cornell University ethanol study 29 percent energy loss gasoline production | Cornell University ethanol study 29 percent energy fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rep. Matt Gaetz says ethanol study shows it's not worth the energy - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdF1dRcteSa1VSID8cRT9oOAga34Jbuw-gIY4VopNXiAjgx8AEr7yGY03NUEHyGbGNZBcuQPblHQWpSEh2pHz0qBM2AFzDxqlcywHfwPWHY8Odda9tJWGW4gA4BE2UUWIsNRb_mMw5DqU6KpBQFhSGzhkpUatIKhQeUNXsSNpKqwS6iHDhcqzzOzvk1KMhelrT2538Ve6cTO-NvMgsbP31l-DTbbMO",
+   "trecho": "A Cornell University research study concludes that ethanol generates a 29 percent energy loss, meaning it takes more than a gallon of gasoline to produce a gallon of ethanol."
+  },
+  {
+   "title": "Study Says Ethanol Inefficient - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf98Zhc5GDefAbDGSPyWtj6YgsgJKbtpoO1jwPcCqeXN0W_eA1dEJneyo2fjGjnYy7SipNXg58wLFQCZQxbVkL97ZX84rwgQw0UgRPLhimiihGERN_PwzmgP9iQblHnwGmpBm28Qw-Xqi4W-1S-WzrLgIsMwOX",
+   "trecho": "But researchers at Cornell University and the University of California-Berkeley say it takes 29 percent more fossil energy to turn corn into ethanol than the amount of fuel the process produces."
+  },
+  {
+   "title": "Ethanol fuel from corn faulted as 'unsustainable subsidized food burning' in analysis by Cornell scientist",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxVOzlGUnguetNspxmpcnrqQyDpuXrObdNlY6ydLKOTd2lkkJGcSFNX72QU3CfNT7lnx5GnEX6OVDKBvd-szfIx4GB9Ii2OSAHHVuzv-7I1z2KDeqMKX87SGWfOqToQkAlz8YfMFGjFQfan2OPntF8CNmk3sKYiPqZoDpRmtr2Njr0RbpT2_oSMnzwTa0y3XFS5hOL",
+   "trecho": "Neither increases in government subsidies to corn-based ethanol fuel nor hikes in the price of petroleum can overcome what one Cornell University agricultural scientist calls a fundamental input-yield problem: It takes more energy to make ethanol from grain than the combustion of ethanol produces."
+  }
+ ],
+ "busca_ok": true
+}

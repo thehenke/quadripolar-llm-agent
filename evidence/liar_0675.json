@@ -1,0 +1,36 @@
+{
+ "query": "Texas legislators in state tuition illegal immigrants law voted against | Texas legislators in state tuition illegal immigrants fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Texas Senate bill aims to end in-state tuition for undocumented students - WFAA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkV2ydFURDkJEqGwHJhHigeCoREm7dHrhE6DggkEboOq3ZeP25aRrvoprLe2hfc72ZLxKH0FJZp1cfP92aBMUN178FdMQwR78Tke4-xQh_TuXyu01Bn_L9qSDRFz0sB26ndtStkLMPDI4mcuYagJfFYagZd7Zp86XuXcMA-wnOTgVBKY-Ei_A5WHZnXJp0dNWN6g0oWT4uOMwo_7147qiCtL60BT3QSrm2AppBLRt2TfvkRnsu9Yrv7xhgwdIVDO_c0zFn8FVeY9BOd5oHkWqYRRBuHBM036kAqK8MAbRcdK10CthJA2a0HEGYSgcTiGLR",
+   "trecho": "(May 07 2025) A bill that would make college less affordable for undocumented students, including those who have called the state their home for most of their lives, is advancing in the Texas Senate. The Senate's K-16 committee voted 9-2 on Tuesday to bring Senate Bill 1798 to the chamber's floor for a full vote. It would eliminate undocumented students' eligibility for in-state tuition and require those previously deemed eligible to pay the difference between in- and out-of-state tuition."
+  },
+  {
+   "title": "In-state tuition for undocumented students ends in Texas - The Texas Tribune",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2umjw5_Aa5jVCWTBaaH3ug493rU0kB-vedR3PGRNHp0mXCfOb_Mgb1w0BhEQE34ehAmN77lkD6TOlJd-lbxbrF1bd4n0T02suBnvBVNVKDVGrp0Ib7Sq3kiYT8XTrCs9SQE3u-cxVPwtPHFjgs4rSs0wlB65NJOSMkNwIMl_XYSbJkh2hmtxTrv9aeX2Ks16IwDxF0-LPNk5jTQx_KcWJFQQ=",
+   "trecho": "(June 04 2025) A bill to end this practice advanced out of a Texas Senate committee for the first time in a decade this year but stalled before reaching the floor. The measure, Senate Bill 1798, would have repealed the law, and also required students to cover the difference between in- and out-of-state ..."
+  },
+  {
+   "title": "Halting of Texas' In-State Tuition for Undocumented Students: Explainer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa4xb5hMc1njBdVD33uTVCFmAivGuBRexzWMw91rJ3UeHt0LHXr4ex_qZJVwoHUmzhIuMpiuJbEmYfdmSuEBS3cmwHdhYbTXWOhL_2VAQnEY0FYUEmQoev701FJpa-AjdUyOQ4PFthebF8CusZCzl5mb-ROAPiYuAlvpNSxh3qCWl-3KUaXP6IqnpsGDU0mQRMfC9PzzVf3DYIoNr832_xgGw3-g==",
+   "trecho": "(June 06 2025) Neither the Texas Senate nor the Texas House moved forward with the legislation, seemingly ensuring that the “Texas Dream Act” would continue to allow undocumented students who grew up in Texas and graduated from a Texas high school to have access to in-state tuition rates at public colleges and universities. Repealing the policy now, through a judicially-approved court settlement, undermines the decision of the Texas legislature to keep it in place and is in tension with previous legal decisions permitting such policies to remain in place."
+  },
+  {
+   "title": "Bachmann's Wrong on Texas Tuition - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4AUXpU7EFlk1M5A5A_Qi-pYoeWfH1kj8duWhZ1mND3Gt75NyrZds2ZY_Lk-m6KyV-d-nKjk799Ox4SpkWgj_dVE5vwGpXqmo6iynmPovScND_EL9KWJNRq0L8aN-nf2xVbIfEyojZ2xO-8IQjzR2YaalghoKf5n9usbGuK8E=",
+   "trecho": "(September 30 2011) Bachmann, Sept. 29: We can't settle for a president who would encourage more illegal immigration through magnet policies, like tuition breaks for illegal aliens or their children. That's an abuse of an executive power. That's just not true. The change in tuition policy followed the usual legislative process. The bill passed by votes of 142-1 in the House and 27-3 in the Senate."
+  },
+  {
+   "title": "Texas agrees to end in-state tuition for undocumented immigrants after DOJ lawsuit filed against the state - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK7pGh7nq91ht_rJyVB3FTbxaAlVYPAqM4fyi1uGPG4wUNgFIXfDVRxTlwYxwIjiExx3yXcSZ6nXNUB88JzB2zs3G3NGJaHuxI2hInNFLcWsTr3M3e8vZ4F0eVGS0zMmIWGiNBkbarCP8jYhy3InDPEhMzvgyLMkABvZaf1H7usbGuK8E=",
+   "trecho": "(June 05 2025) A 2001 Texas law made \"dreamers\" eligible for in-state tuition. A two-decades-old law allows undocumented immigrants who live in the state to pay in-state tuition. In 2001, Texas passed a law allowing those referred to at times as \"dreamers\" to become eligible for in-state tuition if they meet certain residency criteria. The DOJ said that policy is unconstitutional. Paxton agreed and, in a legal filing, asked the court to issue a permanent injunction prohibiting Texas from enforcing the law."
+  },
+  {
+   "title": "In-state tuition for undocumented students ends in Texas - The Texas Tribune",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpogZouaWqpbdI_aTnfeXBeu0TNXOwlrfqBjI2hYUgW7hBAFqVgYhMm5wGYSLFmOxZh5OSz6NNHypRzFxE7lwnaB7qsZV6NLjE0vrBY8tkT3gEarkgZJ9ugPPV_GKHhm8sFbpHnAKgGQdekFc9lNZTQ7onoQtGDOnHF9Sd-YgXEgHckIKn2SFdc6tJcjvzK1LiAa0YEYpQJf4ImwR_jrxSngU=",
+   "trecho": "(June 04 2025) Undocumented students in Texas are no longer eligible for in-state tuition after Texas agreed Wednesday with the federal government's demand to stop the practice. The abrupt end to Texas' 24-year-old law came hours after the U.S. Department of Justice announced it was suing Texas over its policy of letting undocumented students qualify for lower tuition rates at public universities."
+  }
+ ],
+ "busca_ok": true
+}

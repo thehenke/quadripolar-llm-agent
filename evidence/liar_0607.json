@@ -1,0 +1,21 @@
+{
+ "query": "North Carolina study million people voted twice 2012 election fraud investigation | North Carolina study million people voted twice fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "One Person, One Vote - Computational Policy Lab",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcI_zOyc_sYrs45_nSAkH0XkKzAgGfHV1UKnR1Dm0Xj_igV4uIYQ48Xz7KxqB2tpW6tPN8DOoyPVTDEqm0ESr33Y-r05e7sFqVjL0mVcLcmqwtBWSC6TzASweQ0Fk3uZzNh5lwkp6ROzeZCiBLt2W8H16aqxaF9nbCPkXOfg==",
+   "trecho": "Prominent officials have alleged that millions of people vote twice in presidential elections, calling into question the bedrock of democratic governance. Past investigations have found no indication of widespread voter fraud, but critics argue that it's simply hard to detect. In the most comprehensive study of voter fraud to date, we examined over 100 million voting records for the 2012 presidential election. We found that double voting is exceedingly rare."
+  },
+  {
+   "title": "Double Voting is Extremely Rare, and One Solution Might Be Worse - ProPublica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcBv648olDrPVW2deEGZM7wlWLhvoZy5-Pr9YHLhomj2q7uTngWbDVUsRNBqHhaFuoWiLIbm8XmaC365nkrk9asgboHqyBOCV8AE5Y2puvSjJSrjxSnSSNXWRl0wQGwi9jlnBis_lG48Xz7KxqB2tpW6tPN8DOoyPVTDEqm0ESr33Y-r05e7sFqVjL0mVcLcmqwtBWSC6TzASweQ0Fk3uZzNh5lwkp6ROzeZCiBLt2W8H16aqxaF9nbCPkXOfg==",
+   "trecho": "Using national voter file data compiled by TargetSmart, a Democratic firm, the researchers found more than 2.8 million pairs of 2012 voting records where two people shared a first name, last name and date of birth. Some of these cases actually represent two different people who have these traits in common. The researchers developed a statistical model to estimate that 30,000 of the 2.8 million pairs were likely be the same person recorded as voting twice."
+  },
+  {
+   "title": "Were there 1 million fraudulent votes in the 2012 US election? - Skeptics Stack Exchange",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVwx3lUNJHT11a4HT-RmkRsWkjfRgXdndpgxyVhSsSCBoY_ZLYTLjhbO44bOJRya1J_iT5dUv7CECum0gJhEgeNxD5q7EFBESgK83_g9kV5z8YXcFscF4-8b-kAKa_juVUnq35VDYCOH5Ky5eaLHciRqjaVgBwQ2yMNdXWWHZCag6-5lQJepMVLw04P8xnoxQQK_MmgJQsHOMo9oBP7BFUSpDlfCLG1ghagg==",
+   "trecho": "But now, for the very first time, comes concrete proof that massive voter fraud might have taken place in the 2012 election, sufficiently widespread to have tainted more than 1 million votes nationwide. And: Because North Carolina makes for about 2.5 percent of America's population, the projected number of actual double votes nationally could reach to 1 million. So is it credible that there were 1 million \"fake\" votes?"
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Procurador da Fazenda Matheus Faria presidência vaga Dilma ex presidente corrupção redes | Procurador da Fazenda Matheus Faria presidência vaga é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Matheus Faria é o novo presidente da Funpresp-Exe - ANFIP",
+   "url": "https://www.anfip.org.br/matheus-faria-e-o-novo-presidente-da-funpresp-exe/",
+   "trecho": "20 de maio de 2024 — O procurador da Fazenda Nacional Matheus Faria é o novo presidente da Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (Funpresp-Exe)."
+  },
+  {
+   "title": "Matheus Faria é o novo presidente da Funpresp-Exe - Funpresp",
+   "url": "https://www.funpresp.com.br/matheus-faria-e-o-novo-presidente-da-funpresp-exe/",
+   "trecho": "20 de maio de 2024 — O procurador da Fazenda Nacional Matheus Faria é o novo presidente da Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (Funpresp-Exe)."
+  },
+  {
+   "title": "Matheus Faria é o novo presidente da Funpresp-Exe - Sindifisco Nacional",
+   "url": "https://www.sindifisconacional.org.br/matheus-faria-e-o-novo-presidente-da-funpresp-exe/",
+   "trecho": "20 de maio de 2024 — O procurador da Fazenda Nacional Matheus Faria é o novo presidente da Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo (Funpresp-Exe)."
+  }
+ ],
+ "busca_ok": true
+}

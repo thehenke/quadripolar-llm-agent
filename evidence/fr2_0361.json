@@ -1,0 +1,21 @@
+{
+ "query": "médicos máscaras covid 19 proliferação respiração vídeo sangue contágio asfixia uso prolongado | médicos máscaras covid 19 proliferação respiração vídeo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Máscaras impedem proliferação da COVID-19 e não atrapalham respiração - Nacional",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGHgpoxHk_qAvD4Qj6yIWtLaUybJGGsJ2W_1wtTmwh30cCFANqL8KIIwFhsYSckoKdtPMVdfgO5L0ODAcUMfw0xa6mGeZI6WX8_3B6JXrVfc6UZZqV0brUgiUyoIdm8eF3UU1JQKvXofw95a7KoK9pqPYarhcFciYbRNDrlm4vNfPV-EJ1_DnRVLfIXEZ6mjjgULJhGcH4CjcNxKCpZRXkE6n4IGrPlJYy96FWD3LU8TCd-hGrtsi5SBTA9ByikHNArQ2jj1xHy6OziSJ8NKhohqBEEbXy",
+   "trecho": "É falso conteúdo de vídeo que afirma que o uso prolongado das máscaras contra a covid-19 pode afetar o sangue e aumentar os riscos de contágio. A afirmação esconde que isso só seria possível em caso de asfixia total, o que não acontece com o uso das máscaras em nenhuma hipótese."
+  },
+  {
+   "title": "Boato tóxico espalha informação falsa sobre máscara tornar o sangue ácido - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ2Drvk4LfSnlcIlY4NlJkgFOYzkpIXSY6qy9Rm75-vaaOTYU-u7-J7QZFEOtR_06Rg-R2uOjmbqYRojZ4DSwPxEiAz1wqwUI3GbNNnycoPunSAAHFLsAfAyIUKQiTszPc3SAHgZHIMQsrSwHvRQGveRtkV3XjHQ6wiB7piVBxYqWKCCt8JXFf-7NGRDEL7jTjqnM-Un-r25jBUNzaGM4J-ilmOanapHtE0bp6ycEoc1s=",
+   "trecho": "De acordo com o infectologista Alexandre Naime Barbosa, mesmo que as máscaras dificultassem a respiração, não existe qualquer relação com o surgimento de câncer. \"Se fosse assim, locais com altitudes elevadas, que possuem menos oxigênio, teriam maior incidência da doença, o que não ocorre.\""
+  },
+  {
+   "title": "Top Fake News: é mentira que as máscaras só devem ser usadas para conversar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzITBuxLaNaW-JzPzv40OBXsNXTznThK47PRF_4-3_3AxAExZMdzBPunVqiTBlN3JOaVRB5y5PZmlCAWLaer1zeO4bM3hJTZMmL2j53zOj_DlmJnCOq5HIFGq_rdEuP7bOlE2hTPM=",
+   "trecho": "Você acha que a máscara só deve ser usada para conversar? Acredita que a Covid-19 é uma trombose causada por uma bactéria? Então assista a esse vídeo e se previna contra essas e outras fake news que estão circulando na web."
+  }
+ ],
+ "busca_ok": true
+}

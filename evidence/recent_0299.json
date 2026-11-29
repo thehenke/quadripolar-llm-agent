@@ -1,0 +1,21 @@
+{
+ "query": "USP 1000 variantes genéticas personalidade SUS estudo herança comportamental genômica | USP 1000 variantes genéticas personalidade SUS estudo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cientistas encontram mais de 1.000 variantes genéticas ligadas à personalidade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf5X8LoF4A7ofmGAM_cDN1RXaasqlAbEn7XImCWdSDVA8GhG7_SgBOxQWjoelrTXxJrKxVhy8lJYknUj5pMZYUWZ2TUMvx4eZqNpnHCyUxAl_KPBx59iHUyi5rkvo2USIyWGX8zz2tl_klC_0-l7C852S09ErBriyQ4sKqksz9xejwyHgJhyvOAgy0db6BRsYmaUu_5HxnL3oyWINyWsbTmjUJ4kDrO3pTWEfcXdFD4hoPS8-X3qAguZpMCaM=",
+   "trecho": "Cientistas encontram mais de 1.000 variantes genéticas ligadas à personalidade. Diferenças genéticas comuns identificadas explicam só cerca de 5% a 10% da variação de personalidade entre pessoas. Estudo reafirma entendimento de que temperamento é moldado não por genes específicos, mas por milhares de pequenas variantes."
+  },
+  {
+   "title": "Pesquisa mostra que algumas variantes genéticas têm efeitos opostos se herdados do pai ou da mãe – Jornal da USP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVXPtf7hGkcpM4jqpsR7Qs8PGou78x3yj5V0aVNxlzJtgoOBNX-hJglzIMg4qFbic1QmWgVfu-Xd2oQ2XPdHIARDbjOTKaj6rHNlZv5p0vtn5oWlJBeDNuTEGJkGtKC9SYAvViqTSkztYN-JZA8i5qRHS2wCdpMrypFkZeaicMtlCW4LshsGtBhMn4XkrL-_vXUJdo-Du3rlgLeDHlZFl8LNwjQt4LKMGDOr6jY55mnfsq0k78FrJSvr-_mgU=",
+   "trecho": "Uma pesquisa publicada na revista Nature mostrou que existem pelo menos 30 variantes genéticas, envolvendo 14 genes, em que o efeito na descendência é diferente, de acordo com a origem parental. Quando uma criança é concebida, na grande maioria dos casos, os genes de origem paterna e materna se comportam de modo semelhante."
+  },
+  {
+   "title": "Pesquisa inédita financiada pelo Ministério da Saúde identifica pré-disposição genética a doenças em brasileiros - Notícia - UNA-SUS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_8FqxAZ9NM_bKXbIRKqa_6aPy9jRnOzlWbug2vbxzpPujUPOpkqw_1M3aBWlM6qlb_nLhsFOr9h-6jQaXV9DsWHiTVTpEQ8OONqx8FbLdGGhLv733fPq77OkO83WWWppTJbWUxWmDUps9f7iTcjN79UhQ-L3iTtebk93qDlvB7vcAssLh0cTuMTzJtZHjzsXPJOAc2Kd-WR5d1wM4D9GokrMoVZKnzDdwHujcFEzjPZ0brWJaPY4MMt46TFZUR49zq6Q1J0gXzU-7C9PTlg==",
+   "trecho": "O Ministério da Saúde financiou um estudo inédito do Programa Genomas Brasil que identificou, na população brasileira, 8 milhões de variantes genéticas nunca antes relatadas em outro grupo populacional do mundo. O estudo Genoma de Referência do Brasileiro — que teve um artigo nesta quinta-feira (15/5) em uma das principais revistas científicas no mundo, a Science — revela que essas variantes genéticas podem indicar uma pré-disposição genética direta ou indireta a doenças cardíacas, obesidade e outras patologias."
+  }
+ ],
+ "busca_ok": true
+}

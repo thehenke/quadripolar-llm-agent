@@ -1,0 +1,21 @@
+{
+ "query": "Jeep encerra produção Renegade Avenger Brasil 85 anos concessionárias mercado nacional | Jeep encerra produção Renegade Avenger Brasil 85 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "História, aventura e autenticidade: Jeep inicia vendas da Série Especial 85 Anos para Avenger e Renegade.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw2rLAPWxjMscoPtr6KagmBZfoavp1xBYD3nTvwceWYx4JNwFbpR--ZN23yoj7i_jyJhd41J_WZ2_8SA38qoogEHvJWJh6FqYE0LBzDzlHa3lAAL8Qsk4ErQkxlRb0toYzdsGACiPaRU5NbLGuBvFqxB653o5iVVH5yBch7qVei4nyzEbQgj0lztRNBZX05Ogcz7AudZu39I5mkFfNMO2Pm6T8BOKoErVCci9gXkbTvz9IWGaRrwuc2cFmFrC7FwgXd-Hz8Jqumex43FFnnGU7dYMPQ==",
+   "trecho": "A Jeep® celebra 85 anos de uma história marcada por aventura, capacidade, inovação e conexão com diferentes gerações de consumidores. Para comemorar uma data tão relevante em sua trajetória — também profundamente ligada à evolução do mercado automotivo brasileiro —, a marca inicia as vendas da Série Especial 85 Anos, formada, neste primeiro momento, pelos modelos Avenger e Renegade. Com produção limitada e itens exclusivos de design, acabamento e tecnologia, a série reforça os atributos que consolidaram a Jeep como referência no segmento."
+  },
+  {
+   "title": "Jeep lança Avenger e Renegade 85 Anos com tecnologia e design exclusivos.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOxR1jxyTaqaxr78fuitUfnvsrXUBj2BBHBMeUDo07shU40Ve4YuJwOAbHdyIkeHCq6WWApe2uaZeSQT7tjtqLVOiE6B9zM8X9ELTBw6ZhP0yhpfrRBWcNwjV7p0ELzmXx1oFERgaGXTImAXdiBzx9WDyR-qKXI2VeF7dPj2UM54121fx3BparPTqjz9TG8GToZvb5Qn1777Y6FSYU-ezmr9gG_J1QGxXBOc1UtIsWQvqJVgPODjt8tJWosw==",
+   "trecho": "A Jeep iniciou as vendas da Série Especial 85 Anos para os modelos Avenger e Renegade. As novas versões comemoram a trajetória da marca com produção limitada, itens exclusivos e já estão disponíveis nas concessionárias do país. A série reforça os atributos de design e tecnologia que consolidaram a Jeep no segmento automotivo brasileiro."
+  },
+  {
+   "title": "Jeep Avenger 85 Anos: série especial chega ao Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc6pCTAq_lUVdD7kn5xtlHrrt3vpVlo8BelbYpk4KHdX-p_AeQT9Hky-iLLV8L2dyaaE1GxdokrzdtyoBUCUlyUgoXyvi1s7edYg3qJus48ZIbphiUCzDaqvWw_xeYGUAYHRX62xd7vfvrA-6UwBoDKOvuTGst5pc2mT4ZXjZhgTwJhj52d9tDIdLBu9ulORsl9oStMcgGLOq5U3GR",
+   "trecho": "A Jeep iniciou as vendas no Brasil da Série Especial 85 Anos, criada para marcar o aniversário da marca e, nesta primeira etapa, aplicada aos modelos Avenger e Renegade. As duas configurações já estão em distribuição nas concessionárias brasileiras e combinam equipamentos adicionais de segurança, assistência à condução e acabamento específico. Os preços são de R$ 142.990 para o Jeep Avenger Série Especial 85 Anos e R$ 167.690 para o Renegade Série Especial 85 Anos. Segundo a marca, as versões têm produção limitada."
+  }
+ ],
+ "busca_ok": true
+}

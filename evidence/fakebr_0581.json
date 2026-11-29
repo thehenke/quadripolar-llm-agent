@@ -1,0 +1,21 @@
+{
+ "query": "Lista Fachin prefeitos São Paulo delação Odebrecht caixa dois repasses eleitorais não | Lista Fachin prefeitos São Paulo delação Odebrecht é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A lista de Fachin - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcKN3NIk0Dr_Gp22WGXaGbCRh2niD4hg_MdSre2lvqRB1sWD8SsbjOPkfQ8weZmMNnMT2P_JOD4e4yIXk9dpGtzCGkWzpVz-er-eWTcIAzK0GmCJrV4wjR25GGXdnjmXpoDF2RQfkIOATbiqnyJfgIizmHvRCL3OwFiDvK_H_mjmbPCOZJd3_v2jLL",
+   "trecho": "Gilberto Kassab (PSD), ministro da Ciência e Tecnologia. Kassab vai ser investigado por receber vantagens como prefeito e ministro. Qual a suspeita: Segundo depoimentos de Benedicto Barbosa da Silva Júnior e Paulo Henyan Yue Cesena, ele recebeu R$ 20 milhões em vantagens indevidas no período de 2008 e 2014, por suas condições como prefeito de São Paulo e ministro das Cidades. Segundo declarações de Carlos Armando Guedes Paschoal e Roberto Cumplido, foi um dos beneficiários de vantagem indevida paga a agentes públicos em obras viárias de São Paulo em 2008."
+  },
+  {
+   "title": "Lista de Fachin",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB1rhU2KT5hn5aC36vzEjml4SR53aNN0s9unhuNesnu2oTGqGoVIoFXr_MUv3Gu6wihSYfJT1-XW1FAHIS9Wxu7XhSX1KZ1xa6GtXSnoRVn8ITgGyqezz47NruBBaPtpc1QL-fLmVwlCURyOKZqJGVTx1f4v0=",
+   "trecho": "Os políticos incluídos nessa lista são suspeitos de corrupção, aceitando dinheiro não contabiliza- do para o financiamento de eleições, conhecido como caixa dois, e (ou) pagamento por “serviços” presta- dos, como, por exemplo, aprovar medidas provisórias e intermediar a obtenção de contratos para a Ode- brecht em empresas estatais. [...] Entre eles, os ex-presidentes Fernando Henrique Cardoso (PSDB), Luiz Inácio Lula da Silva e Dilma Rousseff (ambos do PT), além de prefeitos e governadores."
+  },
+  {
+   "title": "Políticos citados na lista de Fachin negam irregularidades - 11/04/2017 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaCNgNaaMu4Q9UNRoTaiPzYg1Zmt8yyogD7KAudPYCMWN1rEcok3MHdZkW6_95Fa7ktESSqsrGdSsLA5EsqGaDiJXdC1SpnkwauQO3Z7VHX6aOqwoA4G3RI3jT5GvRjdIlTbl-jpgNjsZXuAlrVjrGxZQWnafr883TAYo-tt-1FyErILXqtWvvTrRRpLjIhbeItM0Ny-dN5lzDlNGL1Qryz9RhHAOATeQ0mhBR",
+   "trecho": "Citados na \"lista de Fachin\" e agora investigados sob suspeita de corrupção ou caixa dois [...] A maior parte deles afirmou ter recebido doações eleitorais legais e declaradas à Justiça, e negou contato com executivos do grupo Odebrecht -cujas delações premiadas deram origem à abertura dos inquéritos, contra cem investigados."
+  }
+ ],
+ "busca_ok": true
+}

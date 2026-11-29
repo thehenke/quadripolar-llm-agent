@@ -1,0 +1,36 @@
+{
+ "query": "Nova York obriga uso IA alunos escolas públicas 2026 2027 | Nova York obriga uso IA alunos escolas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Nova York restringe uso de inteligência artificial em escolas publicas - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFoAnwJAA_zucM-yUd5eMhmJi0hfxVc_GaTrI1zXGegFm6JzZVZhOtPrISVk38I_EnVfJzdz6oBx18SHA6jOqMjrIKrRsK62CWUKeKg2qIK3z7uMmrzttGGyObdYUSZpHk_srfPpwSP2x98vCLjJqMOVdoR0KcYtgdg19ChpMrxIjb3syWcp6oj32HUOs13udNIXG1G4e5wumZAPJnGeZbrL4QkhUrNQ0EV-ccDKZpUjM=",
+   "trecho": "A cidade de Nova York restringiu o uso de inteligência artificial nas escolas públicas de ensino fundamental e médio. A medida foi anunciada pelo Departamento de Educação da cidade e valerá a partir do novo ano letivo de 2026–2027, que começa na 5ª feira (10.set.2026)."
+  },
+  {
+   "title": "Nova York proibirá uso de IA nas escolas públicas - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZPyjdcEiWtHaXYvF49aTPLtIAjrQqdejXzQguZbY3wJXLBxoLB69nnFi9WANDDWu0sG1HiDf8bC5Fl2LvFZvIeLQKtUvlBBNM5O5RD_Pas6MMDJGJlduZVDP4EonJ6hPJphqhFORsjiR8jl_DY9cFedqZc_m05k99XxrtowJQX6p42NagllGBGiehOaDFIuKPkqHDk98xjTR5_4H4vBwE2daKpM-9PJ1DnlCFpAKC4l5xtCpJIzv9EjeH8oM2aDvi",
+   "trecho": "Nova York proibirá o uso de inteligência artificial (IA) por alunos das escolas públicas da cidade até o oitavo ano, informou à AFP nesta quarta-feira (2) uma fonte próxima ao assunto, confirmando informações da imprensa americana. Professores e responsáveis têm se manifestado contra o uso da IA nas escolas por temerem prejuízos à saúde mental e ao desenvolvimento cognitivo das crianças, além do impacto ambiental da tecnologia."
+  },
+  {
+   "title": "As escolas públicas da cidade de Nova York proibiram o uso de inteligência artificial",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwxNqI0HMlZmiOj5F-qAbS4ElR4czC8SfFRWF5yd3XeZkAhI6QnhcewJJyq3aB4-h_K6B0lRfqhGkIGorxvv7HuUkPMhciGO-npMiJvFagvWyKTPm5uwV1TfpnT2fQcQe3YBv6k9tIx_6JLKJKYF3g1OAPnIqFGeop2xgNl-WKuqmdJB13b5eOhkiuVNj8Scb8NvN2Bb8nQ_m-yPMUiw2Vbr5yz3c1HuOgxcpEF8bg3ZtlB3DR1S4pEi0Pl48T",
+   "trecho": "A cidade de Nova York limitou o uso de inteligência artificial nas escolas públicas de ensino fundamental e médio, respondendo em parte às demandas de milhares de pais preocupados com o avanço dessa tecnologia nas salas de aula. A informação é publicada por Página/12, 03-09-2026. A medida, que será implementada a partir da próxima semana, afetará um total de 600 mil estudantes."
+  },
+  {
+   "title": "NYC vai proibir uso de IA por alunos até o 8º ano - Diário Brasil USA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH-Aqst4z2_IZBLV5_2CzToJpkg09qrx84WH_6Nla5AScwRgfeii-IF92L69E3LApDUc4xXNd8WLxuWvTjSqN81T2IVbil47UnAh83RGunQPEBtMMw1_jwMvfSWEN0U9YfC0ROJArrUuNw386Z44EntHGHMneVdj8HRtrxFk_vSonin2VGvXx0f2Ig3Qd69Wm56w==",
+   "trecho": "A rede de escolas públicas de Nova York, a maior dos Estados Unidos, vai proibir o uso de inteligência artificial por alunos até o 8º ano, idade equivalente a 13 ou 14 anos. O anúncio oficial estava previsto para esta quarta-feira (2), com entrada em vigor na semana seguinte, segundo o jornal britânico The Guardian."
+  },
+  {
+   "title": "Uso da inteligência artificial restrito em escolas de Nova Iorque - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY5KEOIKAlbGYzQ4hl4ygq6Z5_HA0Hxr3ssjBDIVdFunSZYfdJaJLi6E-W4MqwHBKl3tHd5zswiKucSwPdJY6rQX3BL82HvxNlN-QovOpWZGe2erqsbzyU0SXbUZQPVctUpU0326MRcHpLXc44h9pwjIYLg0lNtv3DYziZq64eWU17tDfOsT9qpM-ai4WQ4-PxS5_i4vVcz0SBgAXjhQ==",
+   "trecho": "Nova Iorque vai proibir a utilização de IA por alunos das escolas públicas até ao 8.º ano. A medida faz parte de uma política que pretende proteger \"o pensamento crítico dos alunos\"."
+  },
+  {
+   "title": "Nova York proibirá uso de IA nas escolas públicas - SWI swissinfo.ch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkuvKSkUtNbfsHLGq7t_mYJ2JQTAqkoHoTCP2ncFEUiw3mhzemM3fqEsTsoVDrevMVCgxW7WWeTRaP_n2CDOnU6qZwlllAxxlVh2PYBgMrEtetmRYyEZvy8HWsez1s1bq-I5k2gHX4ITO43bkRv_7roLPilS5GEJ0cRaIRlFivFJaDx0zvnnZo9xvQxhlnEDyKPxvIlrAvmCHQ2Ag==",
+   "trecho": "Nova York proibirá o uso de inteligência artificial (IA) por alunos das escolas públicas da cidade até o oitavo ano, confirmou o prefeito Zohran Mamdani nesta quarta-feira (2). A restrição terá duração de um ano e impacto sobre quase 600 mil estudantes da rede pública."
+  }
+ ],
+ "busca_ok": true
+}

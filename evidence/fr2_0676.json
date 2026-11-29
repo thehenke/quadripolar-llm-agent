@@ -1,0 +1,36 @@
+{
+ "query": "Boulos fake sair país derrotado São Paulo prefeitura PSOL Bruno Covas PSDB | Boulos fake sair país derrotado São Paulo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que Boulos tenha dito que irá embora do país após sair derrotado em São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH805xuErDJixtmOaIJ3y9McSxw_lvRv_E0KyPea_sBg0bQtv_GNcGDB1qQs5Cp6IWvNwl4sfWJjTK3h2kpwrxOGCpK3wzPMTZ6Ujr5m2vnK7hsI2UHypQn0EaH-DS23NDOnGHxQBmu3c4FUwNBhho6p-fkoyDF2XMKwVyudnNIWsA5_8TyuXX_kVit14-f9Sj11m5JoEXJ6rQ-E6Kgfn3zE4VgRCXflwJr5X4dqxphy4A7ht14m4s5sOolRvwMpgRDQlum1lXlR4nt",
+   "trecho": "Circula nas redes sociais que o candidato derrotado do PSOL à Prefeitura de São Paulo, Guilherme Boulos, declarou que irá deixar o Brasil por conta da vitória de Bruno Covas (PSDB). É #FAKE. — Foto: G1 2 de 3 — Foto: G2."
+  },
+  {
+   "title": "Boulos não prometeu deixar o país após derrota eleitoral - 03/12/2020 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGwEBNoMm8ozFo1WbaOPrw0qzt-MBQN-BojwfG4rSh_YjRpd8RdCLQFMjv6l0BCMaSopDUCkgOg_jOcum3cuvwo_q_c3iMID3xJrBkr1RwCA8h7ey6SsP47nsSKE2tZgBbtb84et4F90H8nj6t1LgGjwTrtvUnWyDAOJghLxV6zpOdn9ehdnID5xAL4F7TliLCcFdQDdN49KMVvR-wCcZzB0q_et6k=",
+   "trecho": "Neste caso, o post no Facebook que compartilha o link com a notícia falsa teve mais de 3,3 mil curtidas, 2,2 mil comentários e cerca de 500 compartilhamentos desde a noite de domingo. Falso, para o Comprova, é o conteúdo inventado ou que tenha sofrido edições para mudar o seu significado original e divulgado de modo deliberado para espalhar uma mentira."
+  },
+  {
+   "title": "Com ataques e humor, debate digital esquenta em SP e acende alerta para fake news - 19/11/2020 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0VTaVwqWljx747ivQKJYB6FiZ9obgLQ4q3Edptc9PxKbSg6ng0QCbdsjrVnGEmwy6kG_qvRYRFGIVgutsYECLJSjQP_rqwyonBU9hSabo4px7N-pe5YpgReN2VArXi7UWt_vWjJc-I4MeRLHXbRnXHdUqlY9pWb4RA9502DqriBXXfUvNgFwanyp_un68YkI4zdFL5xvD8RfExXyiaJkHApFsC4aXXzM5dMEwO2pEe_bv_97mCFA5m_f9jgol",
+   "trecho": "Bruno Covas e Guilherme Boulos são alvos de campanhas nas redes sociais. Facebook; WhatsApp; X. Salvar para ler depois. Salvar artigos. Recurso exclusivo para ... Bruno Covas e Guilherme Boulos disputam 2º turno em São Paulo · Primeiro debate do segundo turno entre Bruno Covas (PSDB) e Guilherme Boulos (PSOL · Primeiro debate do 2º turno entre Bruno Covas (PSDB) e Guilherme Boulos (PSOL · Guilherme Boulos (PSOL) posa ao lado do candidato derrotado Jilmar Tatto (PT) · + 17 fotos."
+  },
+  {
+   "title": "É #FAKE que Boulos tenha dito que irá embora do país após sair derrotado em São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXK6BTaNQe-HUnPvpmZB-giXZx5W35BzqLyVW95x36bwuKMOer-9RqUTJ2OrEfx8d7hVv88PzAyQN8bXU0vygVnTfUs258L5eW-hOI-pbyLZaz4S2cH7yr8q44UfRk3yiSYHcmyYMDk5nJC3QANPSl11SK3eZ9aylkAK6MNmLsV3itM9fAFM9CNb6trsREY1RZgVMDfa-CVbxsUe6e6QnbXS86ZINA2hcg1CEfBwsamJ7aGMLl9Kw51j6mbshqDaylrmCnU0mwJCnC",
+   "trecho": "Circula nas redes sociais que o candidato derrotado do PSOL à Prefeitura de São Paulo, Guilherme Boulos, declarou que irá deixar o Brasil por conta da vitória de Bruno Covas (PSDB). É #FAKE. — Foto: G1 2 de 3 — Foto: G1."
+  },
+  {
+   "title": "Boulos não prometeu deixar o país após derrota eleitoral - 03/12/2020 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLyNA-2FNyzFL3zIT4bS8inUxZ5o7qOFMYrMxcsTg3cB_oPCCGC-UI79JOTR_9IqsDzPIwbI6CJgF7ok2BDQlEOlSFtjY6-tHoofINfxUIpfGmI62QCT00phxVTFzh9Qou1EEoQO1y49KAC8W7bOZ2xI-LyuDizf6Gf_oFC4ZCbbRKDMvv0OQYm-wOHlhmXZObn7Dn7kVtYlyjFA_CoGc738O2T5M=",
+   "trecho": "Não há indícios de que o ex-candidato à Prefeitura de São Paulo Guilherme Boulos (PSOL) tenha anunciado que deixaria o país após perder para o atual prefeito Bruno Covas (PSDB) nas eleições, como diz uma publicação que circula pelas redes sociais."
+  },
+  {
+   "title": "As Fake News não param! Sinal de que estão com medo. Já perceberam que é uma questão de tempo pra derrotarmos o ódio e o atraso. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZsLZPvD8G5Q9FnlUREq5F3g_4BXrOSn8ZQyHKOYBj9mOs-mU4XluPKV2b2UwkXy6Rkm879EKw6EX1RDmThANLZKdeWvcM8-Ln-SY1C1RDJmMMwu_DLubSipZHlBnmF-jihLs614kDtflKPRETFm4phEQJOasYloCU8PzIIMJADqJiKQy_yWjmEgx21dLnXO7CJ3yntGUfcSTvhyEDvY-qJjY-JchDS30Kq2a-zpNuXQbVLfIfOnagQ_m05h8wAcp7Cb-vqFLq4HxJsw--E4yllWPmsCjizs6BjQ7DRitmnFo=",
+   "trecho": "É #FAKE que Boulos tenha dito que irá embora do país após sair derrotado em. G1.GLOBO.COM. É #FAKE que Boulos tenha dito que irá embora do país após sair derrotado em São Paulo. Candidato não deu declaração que tem sido compa..."
+  }
+ ],
+ "busca_ok": true
+}

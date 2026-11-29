@@ -1,0 +1,31 @@
+{
+ "query": "Exército operação desmatamento ilegal embargos 100 campos futebol ES autos infração R | Exército operação desmatamento ilegal embargos 100 campos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Operação contra desmatamento ilegal embarga área equivalente a mais de 100 campos de futebol no ES",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHczU7ADJXMU9wzDTLhfE-e9LUcr_oxEj9p7zjltm-s0zI0Fzws3IgvzRUf1V9nmlz_ouAbH1KzUhURtCAkdSrfepBxRuvwMvH4usEcbSWP_bcUsEynVfipxuzbtAMoBrbm88gpsOBCdetYFur81RlQYxQBIYX-nOoU0NgmzNhuzUP9CP6LowPo4lxrye8b7qIHivuXVHWGGOqrUihXXGQr5t1BfRPXbi3ODJPloYsCYFpVioDgJSAscAmCO6z3ww7r1RlFVYInY3XI",
+   "trecho": "Uma área de 80,18 hectares, equivalente a cerca de 112 campos de futebol, foi embargada durante uma operação de combate ao desmatamento ilegal da Mata Atlântica no Espírito Santo. As fiscalizações aconteceram entre os dias 10 e 21 de agosto em Afonso Cláudio, Brejetuba e Laranja da Terra, na Região Serrana. Os locais foram selecionados a partir de alertas de desmatamento identificados por sistemas de monitoramento por satélite, como MapBiomas e ES+. Ao todo, 98 pontos foram fiscalizados nos três municípios. Durante a fiscalização, 53 aves foram apreendidas e outros 16 autos de infração foram registrados por captação de água sem autorização. Ao todo, as multas aplicadas no estado chegam a R$ 656 mil."
+  },
+  {
+   "title": "Operação contra desmatamento ilegal embarga área equivalente a mais de 100 campos de futebol no ES",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDUeM8tT9sxxuarQBdOreuqy6IFcc0X3JH89Z2jU8hU4bwKGrJwoLvs1akmsGOFV6PQQPq192aYiyOdy9F9x27DplQ7bc7oMzKhxlRtWYrrYHpS0j28Ny5soz2qYxUsVhzNuKiGV-oKcPp1SY6oxkNZGRPjzwjun-QZzRgMwSyKElivX9c5ZunlD5AnQLJswwXKmZyvkQ_EDziP7LM305m_L9A2COCaue3a33Q6OHqe7QHBoSu00e_8vBvcQJ8CYbIr_GAs8cEByR_Z3pMQjg_Ap1IOtN9V3t5Vcc2Ww==",
+   "trecho": "Além dos embargos, foram lavrados 84 autos de infração em Afonso Cláudio, Brejetuba e Laranja da Terra, na Região Serrana. As multas aplicadas somam R$ 656 mil. Por Felipe Sena, Gabriella Guerra, g1 ES e TV Gazeta. 01/09/2026 09h20 Atualizado há 3 semanas ... Uma operação contra desmatamento ilegal embargou 80,18 hectares de Mata Atlântica no Espírito Santo. As ações ocorreram entre 10 e 21 de agosto em 3 municípios. Ao todo, foram fiscalizados 98 pontos nos municípios. A fiscalização resultou em 84 autos de infração e multas que somam R$ 656 mil. Durante a ação, as equipes apreenderam 53 aves. Outros 16 autos de infração foram registrados devido à captação de água sem autorização. O Ministério Público estadual acompanhará os desdobramentos. A promotora Bruna Legora afirmou que \"a meta é chegar ao desmatamento zero na Mata Atlântica\"."
+  },
+  {
+   "title": "Ipaam aplicou multa de mais de R$ 5 milhões e apreendeu materiais usados em desmatamento ilegal no Amazonas.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo_FU62xPMF24HgoftPLh1lIDD1dYmAtPYapbc3OX_sDPh_RvM-rFGc0aS3xDwXHi5fZro7HD3Z88-pXdhF5wMvdZWA7zOb-yBk1_6-58chudSoSPUahcgkgDudzq0Yu5du8aknZPamVUR18iaPgwWuwNQdAuXbXK0bJB51tNATR1SgUJb0rVIacV4trNHGaS1WoF_AsfvICur0XEftfKz519YuGPqjEwElHDhnn0zia2WYYg==",
+   "trecho": "O Instituto de Proteção Ambiental do Amazonas (Ipaam) divulgou na quinta-feira (2) o embargo de mais de 1,6 mil hectares de área desmatada ilegalmente, o equivalente a mais de 2,2 mil campos de futebol durante a 5ª etapa da Operação Tamoiotatá, maior ação de combate ao desmatamento e às queimadas no estado. A ação realizada nos municípios de Humaitá, Canutama, Lábrea e Tapauá também aplicou multas que somam R$ 5.189.697,50 e apreendeu materiais utilizados nas práticas ilegais, como uma motosserra e uma motocicleta."
+  },
+  {
+   "title": "Uma publicação falsa está circulando nas redes sociais, alegando que o governo federal enviou apenas 100 militares ao Rio Grande do Sul e que o Exército foi impedido de enviar helicóp | Jovem Pan News - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV8tupVl6opE0xDt_qtEzJa5B5B166pHPTA7hKruayDoYA2_gEj8lM1r4j1O36xKkZiSm28uxNf6hkBsAxCqrZyDSi4JYpDMDWK8hiCMfY3rAyF-2gOGQNVd_xTtIpKCiukbpTuWIcEfsOa0mRE_aabFdmeUNTf8DQWHxPieUTJGqVLFe2kaNMI8mFuaEhE71CBA2V_rCRIVFY_3swDOaCzgvlzLWiec9d5DDOl_ybXj6u6XEoyVYPB5F6apT1DZab3VXB2Kv667uRAsccUn-Sm-F6_IqCE5qLmA==",
+   "trecho": "Uma publicação falsa está circulando nas redes sociais, alegando que o governo federal enviou apenas 100 militares ao Rio Grande do Sul e que o Exército foi impedido de enviar helicópteros para resgatar vítimas de enchentes. Isso é uma fake news! Na verdade, mais de 3.400 militares foram enviados para auxiliar nas operações de socorro e resgate no estado. #JPContraFakeNews"
+  },
+  {
+   "title": "Exército desmente boato sobre 'intervenção militar contra corrupção' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0kSqjRwrzdQcESiD4x3jtZAuttwrjCG1htzkwAG8qZmkNU4CSwIK__lA7CU05TmpKJX-u8t3uRXGPAkb7nJQNqyYDd3SilehHCBxee-a4Hd6UY96mEHybLavNIs-8Bs9d3sAczWG2kM3dv5ZnXhR1AYP8Zq8WQq70ajW90DWmp-wtFFz7PDjJ2FMBfjr2WjLhGB-ybBwqtKAsAPLJWYW5gFlXmUlCwrxiAA==",
+   "trecho": "Um boato sobre suposta mobilização de tropas para uma \"intervenção militar contra a corrupção\" foi desmentido pelo Exército. A mensagem dizia que a ação iria interditar o governo federal e \"devolver a lei e a ordem aos brasileiros\". Em nota, a assessoria de imprensa do Exército classificou o boato como \"falso\"."
+  }
+ ],
+ "busca_ok": true
+}

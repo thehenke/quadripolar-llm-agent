@@ -1,0 +1,21 @@
+{
+ "query": "Tiririca deputado PR SP 100 presença Câmara 2015 assiduidade política | Tiririca deputado PR SP 100 presença Câmara é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Tiririca e mais quatro são os únicos 100% assíduos - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxIjbsV0R6JMaTM8MGVXK83_wOs9mKZBLJWkCNP7jAleVahi3MFGUaI5evqjyvSVfEVliUpKPCLQEAkQXfDA2mCaEA3Z1hMOcnUZOBoCASrgTkuTB_ySzP86eKbeI3Mv0OM-MXsuJ3yt0Rua8qdoi70nBRHnimPJBz4o-Rr9ncJDkcbhpv46WeZhFjgpdhhuPGYmSS2pEf7KVXG0vS",
+   "trecho": "Na legislatura passada (2011-2014), cinco deputados federais participaram de todas as sessões deliberativas de plenário, ocasiões em que a presença física é obrigatória. Em um universo de mais de seis centenas de parlamentares com assento na Câmara, apenas Carlos Manato (SD-ES), Lincoln Portela (PR-MG), Pedro Chaves (PMDB-GO), Reguffe (PDT-DF) e Tiririca (PR-SP) estavam presentes em todas as 393 reuniões organizadas de fevereiro de 2011 a dezembro de 2014."
+  },
+  {
+   "title": "Tiririca chega ao fim do mandato com 100% de presença - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_wduHHfXTPO_QVqoqIFiZ-icIXCXG91UphoYpYxIfzWLr4TMRzjoj9RSJ_f0Df8wbgnOd95n2mfnI2-Z8vE5Wg1ebMrHE4hMedvGfiRJvs8g3LdBFsTC293BypMUCS7THy4dYleTazv_Gowsf9T7SgGLCSQE8S9djU0jIAPw2-HAw3h28OzIlQbaEUHzAFlY7m3x-Z-8kQw0rSv_hl7M5PudL2IfiyBkikCD1Scg4QQ==",
+   "trecho": "Líder na pesquisa de intenção de votos para deputado federal em São Paulo, segundo o Ibope, o palhaço Tiririca (PR-SP) caminha para o final de seu primeiro mandato sem ter faltado a nenhuma das 372 sessões deliberativas (isto é, destinadas a votação) da Câmara desde fevereiro de 2011."
+  },
+  {
+   "title": "Tiririca chega ao fim do mandato com 100% de presença - MidiaNews",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeXRi09-6HdngHWP5PdECS-0O156UzLNkZh8qNspB3DDyfanRBgNcgUYmBue--4NOyHC0HzrPDxN2QgupcMx6_DX9sTix5TXlHLzy9vLC_xVfGzWMTg89p84oihBlZmCrhUTLHiZ_c_j5B_vq-AiBgNEnCzPuKBpfvsO3vvZrkPke0SHU2DZ-2WSWcF1LDTS4HM4UBp_m0u5VvNyk=",
+   "trecho": "Presente em todas as sessões da Câmara nesta legislatura, Tiririca nunca subiu à tribuna. CONGRESSO EM FOCO. Líder na pesquisa de intenção de votos para deputado federal em São Paulo, segundo o Ibope, o palhaço Tiririca (PR-SP) caminha para o final de seu primeiro mandato sem ter faltado a nenhuma das 372 sessões deliberativas (isto é, destinadas a votação) da Câmara desde fevereiro de 2011."
+  }
+ ],
+ "busca_ok": true
+}

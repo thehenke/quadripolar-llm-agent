@@ -1,0 +1,21 @@
+{
+ "query": "John McCain amnesty proponent change position challenge | John McCain amnesty proponent change position challenge fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rival says he's forced John McCain to drop amnesty for illegal immigrants - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOjBp6-EGpIEvle84Cjwh8z4ACHqZ7CtT-AhI70eMA4vL_ywo1Nb_-ZqjhKoyjImiquswExbzpAqwXmNDYcEdtEwRw_o3we4Ex5z4bJBsHiABQPdYp3ljUITwQAwfjWvuit68afNZ5oH4xA16HF27jC81WDCHXvis8q64p3gADs4ZDmwvqxx8QS0vNy0gjKmqk0cC7LkBS98b0d3FCginIB4G6Ana5JoQ=",
+   "trecho": "PolitiFact investigated a claim that John McCain changed his position on amnesty due to a rival. It found that McCain shifted his stance on immigration, prioritizing border security, but never fully backed away from reform. The claim that he suddenly changed his position was rated \"Pants on Fire\"."
+  },
+  {
+   "title": "And it's no free ride – PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7xfP4ymudzaJEHJ2ZHkHNhUV9CFsCbSJxyGrYrYFzbGM_Xvt9K0gohSVNVlHl7MDaoVcLdzGv8HGmm4zryxMUC-T6iNYoZDGjVdZalizlw2Iho781aJ0jVqGcuwAMPK5TzpQlRUQv64LhOisRyeQQkYvNTvLgbwRW8_W-mxN28MB77Xmt1IJYY9w=",
+   "trecho": "This PolitiFact article discusses John McCain's immigration record and his assertion that his proposed plan with Ted Kennedy was not \"amnesty.\" It details the hurdles illegal immigrants would face to gain legal status under the plan, arguing that these conditions differentiate it from a general pardon."
+  },
+  {
+   "title": "English – Page 609 – FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQUHISAwD4Ig1VYE-ymphsXyIndOnXVKvcFDFVdROfB3rMOk4zpDUgKN94I9yLMClZ3bOFOf_CEdVn_-DPWFRqPAFNnLOb_7Z9ChFRP1pF4qo4SifBi9iDH_FcleapC4VbCXdLizoX8sr0AAZuwC8Nu7bmmyxmMWkyyJzG",
+   "trecho": "FactCheck.org addresses a political ad that distorted John McCain's immigration record, specifically the claim that he \"wrote the amnesty bill.\" The article clarifies that while McCain was involved in immigration reform, the ad misrepresented his role and the nature of the legislation."
+  }
+ ],
+ "busca_ok": true
+}

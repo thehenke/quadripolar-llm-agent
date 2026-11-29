@@ -1,0 +1,21 @@
+{
+ "query": "Bolsonaro manifestações 7 setembro Brasília São Paulo discurso conflito STF TSE | Bolsonaro manifestações 7 setembro Brasília São Paulo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que militares fizeram ataque contra petistas durante desfile de 7 de setembro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRKub_hgNHFiiEX7cedn1v_K4hkOR-lI23iaEVE6Dj3jVonI-qhmH1XVBifa_X9s3Pi4kFVWe3WdoEF4QITpDe_Jfj4C_4LmOxQEjCX1RC1FMzdROSr0Ix2hAqbQ5JAENasLAr1xap9Le_y9omkF-yImf-bJ3MAy-RzLHkW3wNqRfU3jvakEM2rdFYgPyxK6HYTBNqTkRC9Aqpa-xnT22KHRkdCj9f0b8wVgni6w1rQIwI7xn3YDw7E7XvpzbwrAiR_iYnf4McMYF7GGDbg60xwJa-VogC",
+   "trecho": "É falso que militares fizeram ataque contra petistas durante desfile de 7 de setembro. Em um vídeo manipulado, militares aparecem marchando e cantando contra petistas e a favor do presidente Jair Bolsonaro (PL), durante o desfile de 7 de setembro, em Brasília. O áudio original do vídeo foi substituído."
+  },
+  {
+   "title": "Vídeo de ato contra Bolsonaro compartilhado como se fosse de 12 de setembro é, na verdade, do dia 7 | Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHNS4SJXbSqLRzZoHEWR3RmRBYoB5goNHw4VWkyfqCxRVltEm1DWjgmMNxRhf95g_mFNqM5oURTsdPjbTH7asZXlS7hk2ozvuazUH1b2hZX2oqYjsVpL12fWwYxwk-B_kRmb4H8F8=",
+   "trecho": "Uma sequência em que se vê uma grande faixa com a frase “Fora Bolsonaro” e ouve-se um homem dizendo ao fundo, de forma irônica, “é muita gente, é de impressionar”, foi compartilhada mais de 38,6 mil vezes nas redes sociais desde o último 12 de setembro, quando aconteceram protestos contra o presidente Jair Bolsonaro em todo o país. Mas o vídeo é, na realidade, do dia 7 de setembro, quando ocorreu o ato “Grito dos Excluídos” no Vale do Anhangabaú, em São Paulo."
+  },
+  {
+   "title": "É falso que vídeo de manifestação em Brasília seja de lançamento de campanha de Bolsonaro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMQ1ldvHsHRM3VVOmOrU2xqwI7xx_1eK431n-QHPtoXkq-_nI9MgB8ukilFTHH5Eu4UR9bKhG9-PN8EoLlao1Ne8jvaBjxuv0XdtWHXQuteJRGXjeu6Z1_fFDiY9gYoZ2qD6rsu5gnZL5CrJvaMnqCJ7PDxbx8H0a-8Symh_MSCag_UXOFL-Qw",
+   "trecho": "Um vídeo que mostra milhares de pessoas na Esplanada dos Ministérios, em Brasília, não foi gravado durante o lançamento da campanha de Jair Bolsonaro (PL) à reeleição. As imagens, na verdade, são de manifestações em apoio ao governo que ocorreram no dia 7 de setembro de 2021."
+  }
+ ],
+ "busca_ok": true
+}

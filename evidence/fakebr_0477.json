@@ -1,0 +1,21 @@
+{
+ "query": "Brasil Índia África do Sul gestão diplomática Síria Palestina independência Antonio de | Brasil Índia África do Sul gestão diplomática é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Post desinforma ao atribuir pedidos de entrada de 19 países no Brics a Dilma Rousseff",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpm081zXA8zcF9A87fm5MtS3AQAdVZBKzJLNUUgXG_AygqevXBjVNTD1yjMqMX6oxay1g1UiYBVfy36iA6u0EFHusuqnzITTmwWkRlfTpQktT5O8DW2wxsY0r0cKTxaufXyY9xMkdETiuEZLSwn7iHAifFA4CQc57os9AqJc41PEgRiW0N",
+   "trecho": "(April 27 2023) O que dizia o boato * fake news [notícia falsa] * Brics [Brasil Rússia Índia China África do Sul] * Dilma Rousseff. ... (April 27 2023) Ex-presidente assumiu chefia de banco, e não do grupo político, e parte das solicitações de adesão foi encaminhada meses antes da indicação de Lula. ... O que estão compartilhando: que 19 países encaminharam pedidos de entrada no Brics após Dilma Rousseff (PT) assumir o cargo de presidente do Novo Banco de Desenvolvimento (NBD). O Estadão investigou e concluiu que: é enganoso."
+  },
+  {
+   "title": "É falso que Holanda, Índia e Rússia tenham oferecido apoio militar a Bolsonaro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0Qtc8uKVaGcN-RV8VYpttb3umKczb0BC5eCzyXzeQkNF5y7A77-4UUSohcBU_CcU4hlH87LXqjz6fq_xtkv545XNhhL5gzyreVuh1cj-5H-8anFS_WUa9-2L58TOyIV6Nck33iaMWQYq-GXO8iyUO1EbV2iOFlJ3l7OV9NQEiWwc6oHs1jc8jvACTcwOWagsm5TR6GhIOvVXRkxQ5fl8OJsUIL3-5P1N4dg5-8C0=",
+   "trecho": " (Comprova) É falso que Holanda, Índia e Rússia tenham oferecido apoio militar a Bolsonaro. ... (June 05 2023) Falso: É falso que Holanda, Índia e Rússia tenham oferecido recentemente apoio militar ao Brasil e ao presidente da República, Jair Bolsonaro (PL), sob qualquer pretexto. A informação foi desmentida pelo Ministério das Relações Exteriores do Brasil ao Comprova."
+  },
+  {
+   "title": "O Brics será capaz de liderar a nova onda de ascensão geopolítica que vem do Sul?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrhN3lVybsnhSyYyDheqmCDWdJWFWwX7kT1yfQr4Tn0zQreQGA830eItvYQ3hwyRqyZMlcIs2ZCVqNfjZA33NyWAVtCldRkRRraccucw3DYRdAnI1WyskJwtz7lSJ5edF3k8TE5vN6Oj2KD2GMGYIscI4D9CBT234mhvC5Vy-08_rZvw34wNYd6ppYzXKbB-tMk64xA2xme95GB8jvnd1OmU1qZBLGWC9ltpv75CQLXxJdq05O329tPDhd",
+   "trecho": "(August 21 2023) Outro artigo da Reuters vai ainda mais longe, propondo de forma arrogante que o Brasil, a Índia e a África do Sul abandonem o BRICS e formem outro bloco, alegando que a associação com um \"país quase pária\" como a Rússia e uma China agressiva seria prejudicial aos seus interesses."
+  }
+ ],
+ "busca_ok": true
+}

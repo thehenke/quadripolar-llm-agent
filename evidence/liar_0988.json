@@ -1,0 +1,36 @@
+{
+ "query": "New York state tax burden per citizen Florida comparison | New York state tax burden per citizen fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "New York vs Florida - Tax Calculator",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF30TrkCOoXuHEiJ4J-QCdTG6HJQ1zWTXaPesGjSjw3FLecl_1BJOaSnkggc0D3Y96Y0MnuJIp7EGNR-cZrLpPoWiJG8U_q1Dt9kf5F6K0iteptLWDOmvt_H3OrxlpBVzf6L1iYnAhP698X2nCFRJRDaLRoxSeA2iNMk9KUGhGbL1U=",
+   "trecho": "Florida has no state income tax (0%). New York charges up to 10.9% state income tax; NYC residents add a further 3.876% city tax, bringing the combined rate to 14.7%. At $150,000 income, a Florida resident saves approximately $13,189/year compared to a New York City resident."
+  },
+  {
+   "title": "New York vs Florida: Net Salary & Tax Comparison 2026 - expatriation.io",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY3UUH-HEFtCZDBgx4YB-6U-wD-NjOb8WYDTOxGlYUahVVYj8uf_ckSId3QlYCjD6fyYlIy1YLW8lA_VSVJIhO8zmK81PMsJkysLtTDUwG54LZfajTsY8SKN1OaRNOmP4X9ZT5W6hTIuGkBpsDmEAadd8T",
+   "trecho": "On a gross salary of €80,000, the effective total deduction rate is 28.7% in New York compared to 20.0% in Florida. That translates to a difference of roughly €6,913 per year in favor of Florida."
+  },
+  {
+   "title": "Florida vs New York Taxes 2026: 0% vs 10.9% Income Tax",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6du6IPrKb8PVjh3RnzZoGTlPV_2eHOEM5xgG30-8N2NjapSlMTgJf3_dA3s3OkApsrqYVMGukvboEbKR1qJBtFjZ67V5yAv8Quh1uxz_-r8Z5ZlZ8vv46mytdz1myokJcVuLjpuuuuKKgoyZm",
+   "trecho": "Comparing Florida (0% (no state income tax) income tax) vs New York (4%–10.9% progressive income tax) for the 2026 tax year, Florida saves you about $3,515 per year on a $75,000 single-filer salary. The gap widens at higher incomes — on $150,000, Florida saves you approximately $10,946 annually."
+  },
+  {
+   "title": "Is New York's tax burden 'among the highest' in the nation? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHeB77Ve6XtByXD0DZxlfdg9YL7iYLFvLfYTfA4JXjQKAO_dVWKtKgZHidRPF9NUEb7LE3lQixi6G2y3NlKRE46heaHsjvD2DtmA_-7nD_22gOesx-BcZUvOPLNUbwEI7nfafsWNtlcmOHiOsMGamLjYTWLcok1oXiAW4UTtQKCrTM1pqAFWeYbjsyQ_ofGnHQz9WFh-FgkZxluwda48zEfD-3G6cCBRrqQuCs",
+   "trecho": "For state and local income taxes alone, New York state ranked highest in the nation for the amount collected per capita — $2,789 — in 2015, according to the latest data from the Tax Foundation. For property taxes, New York state ranked fourth in the nation for the amount collected per capita — $2,697 — in 2015. The state has some of the highest local property taxes in the country. More recent analysis from the Tax Foundation shows New York state ranked second in the nation for the amount of all state and local taxes collected per capita — $8,722 — in 2016. The tax burden for the state's residents remains among the highest in the nation."
+  },
+  {
+   "title": "Comparing tax burdens, New York at (or near) the top of the list - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVBvWLRCGbTWUaUZdUogVU1Ko_xiJ43KlIIIXS8jfIMRFQsToYmQDf-WMZD9YYOUWnpN-DyCr_Ods7njyI392YDOx_pmmLYKS62nozTtjPJJJk3Gy9rPo3bZAWPQEVM30H4ly7bHB9CY8QPD8AUnaDskIrrvKP9ax6tVAugS7CIzAcZl2AD_aoQXdYHUg0vXQrS61fKaiJMwGrs3ka2nU0L-pz93le6IrELw==",
+   "trecho": "The last study of state and local tax burden from the Tax Foundation was from 2022, and New York was at the top of the list, with an effective tax rate of 15.9%. The Tax Foundation also measured how much state and local governments collect per person in every state, and it published its findings in 2025, showing New York as the costliest state with the highest combined state and local per capita tax burden at $12,685. A WalletHub study from 2025 found that New York had the second-highest overall tax burden, and the highest individual income tax burden. New York's overall tax burden as a share of personal income was 13.56%, while Hawaii had the highest, at 13.92%. Considering only personal income taxes, New York is first, at 5.76%."
+  },
+  {
+   "title": "New York has the highest tax burden out of all 50 states, study reveals: Full list",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWe7bMCXJeoTKtLckjiTQ5M7bC734i5No0P5QAgomlDLljPH2vuM0GRPFS9NvSseO0zBFkbnU7YBIlZ-QlcWJi_YWia5BTk0eviws6FRVT1PArgluVmaBM7M3MN2Ogs27FGRetdznuBvrgwH16vDB5FbFNLg=",
+   "trecho": "WalletHub found that New York had the highest overall tax burden, while Alaska had the lowest. New York's tax burden was reported as 12.02%. Unlike tax rates, which vary widely based on an individual's circumstances, a \"tax burden\" measures the proportion of total personal income that residents pay toward state and local taxes."
+  }
+ ],
+ "busca_ok": true
+}

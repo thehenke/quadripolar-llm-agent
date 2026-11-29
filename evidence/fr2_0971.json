@@ -1,0 +1,21 @@
+{
+ "query": "Enchentes Maranhão Pará Tocantins desabrigados rios transbordam estado emergência chuvas fortes | Enchentes Maranhão Pará Tocantins desabrigados rios transbordam é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chuvas colocam 5 municípios do Maranhão em estado de emergência - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuUk2H4F2dyxciPUbMo7mwj-Z1N3tHvmV08o0xWYvSEiGbSmwoXHiQXyAkb2WbU_qoyGSVYr0OIZVGR3Y9cPP9-_3i7IWcJQ-WlKWBs1cXfNFhayD5qeAu4YR5Y27dHfVlBOqoA6TT-cZFaFTT6h9LUN12iQKSokct3SvfOHlh9WudaJs0G2mewSqPq2qJDDVTOKJNoXX06fKuxb3M1rmxFA==",
+   "trecho": "Cinco municípios do Maranhão já decretaram emergência por conta das chuvas fortes no estado do Nordeste, é o que informou o Sistema Integrado de Informações de Desastres (S2ID). Os municípios nessa situação são Mirador, Grajaú, Barra do Corda, Jatobá e Paraibano. No município de Mirador, a cheia do rio Itapecuru deixou pelo menos 203 famílias desabrigadas e desalojadas. Em Imperatriz, o nível do Rio Tocantins ultrapassou a marca dos 9 metros e 236 famílias estão desabrigadas e desalojadas."
+  },
+  {
+   "title": "Enchentes em 3 cidades do Pará deixam famílias desabrigadas; Exército é acionado para prestar apoio em Marabá | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRzWvzd2eToREe4Cm7g1M9QuWDST3ij82bFJtAuXelfXv9h4fT4yl3-Fxy5G8BUeuvj8BhNYovRdtkoMNGAp3c7AsL6jI13NhlhyuJjsq-iOliRCV5E4fGYpMpKVXqPQLx9Y7JiT0MEyliKR9Jqjlqyb4guYbDZcP2UDyEiuLoycr6lw-1VMFe3zGoKt4zMAhQBZsG3eP4dZZolnmg8IfxmyKwdrLjJ9UAqswSbMcI0NNUYebqEkAJsIHHidHCykw1GUBMZTjDEESYNYGQrREHKQU=",
+   "trecho": "Os rios Tocantins, Itacaiúnas e Xingu transbordaram no Pará e deixaram moradores desabrigados e até isolados nesta sexta-feira (14) nas cidades de Marabá, São Félix do Xingu e Oeiras do Pará. Ao menos duas cidades já decretaram situação de emergência. Em Marabá, 81 famílias estão desabrigadas, 88 estão desalojadas e 13 estão ilhadas. O rio Itacaiunas atingiu 11,21 metros de altura, resultando na declaração de nível de emergência. Já o rio Tocantins atingiu 9,54 metros."
+  },
+  {
+   "title": "Maranhão: 76 cities are in a state of emergency due to storms - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkl1id3pDtZ6O4MTebObqgD_sUPvOucY6e66tu1UiR2XNphqwH4Ux6-Uxa1HWnBANTrmroprjZSqXoEz9gKlJZGqjEJ5OCw5VjcmVt9_i1Ldl7ldFa5EMHd6D5ateKEhu7C_W_no=",
+   "trecho": "De acordo com a defesa civil do estado, além das cidades em estado de emergência, dois municípios declararam estado de calamidade pública: Buriticupu, cercado por erosões, chamadas de voçorocas, e Cajari, isolado devido ao transbordamento dos rios e igarapés que atravessam a cidade. Até o momento, mais de 41 mil famílias foram afetadas pelos temporais. Dessas, cerca de 8 mil e 500 estão desabrigadas ou desalojadas."
+  }
+ ],
+ "busca_ok": true
+}

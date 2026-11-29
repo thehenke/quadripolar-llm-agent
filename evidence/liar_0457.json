@@ -1,0 +1,36 @@
+{
+ "query": "firearms dealers noncompliant federal law 2011 license revocation rate | firearms dealers noncompliant federal law 2011 license fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "ATF's Authority to Revoke Federal Firearms Licenses (FFLs)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3RMeZpf0i_gKO_sPCIy19g74rW61FARmAuAh8O30abIakgmFD0ymU9Pw5yh49BEUtMW1wYbw2aUrE_5CSEkdubEzSqFIFdGJzzMHqb1k15bYYi1N1eNxPkJiIAVqU28-TFFOSHxr5BNU6OaeaRmKFV6ISwsc8zR5h7Tmvw7NVa2PPX7U5BKK5aYLHCNXB0pfO0-vG0u7p5uHUfgBLvExsudHbfp-Fc9gWsXg=",
+   "trecho": "ATF's core mission is to protect the public from violent crime, particularly crimes involving the use of firearms. An essential part of this mission is ensuring that federal firearms licensees (FFLs) comply with applicable federal laws and regulations, particularly the implementing regulations of the Gun Control Act (GCA). Some regulatory violations of the GCA pose inherent public safety risks and, when willfully committed, will result in ATF taking action to revoke the license of the offending FFL."
+  },
+  {
+   "title": "ATF's Authority to Revoke Federal Firearms Licenses (FFLs)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc0uTb6Ezjuf95hIljdSuLbjURMtB4seAZMi0rtpXGK4o4L_uIyCUckzVspNqCEYX0YfsKd_Dhs9S3hqu3JUcLsCgb9cGNP_ffmuQfmY9_Uobsy-q4OuRGoJblNyf1Qv-9Xk5WTJnlp1eh8ylbmepsO6M37vYE5CXceD_DbmcMAje7wgEcYvxF2FJEhUIXDutRR2AGVLhk1QH8KSRkc6nkaBB9xvuROrfl2MVgJfhMOQjiL_2RCL4HzhnEgOTLlEoy4bbWYpZ5p2bzlJweedkxmGo=",
+   "trecho": "Consequently, the courts have also held that a single willful violation of a GCA regulation is a sufficient basis for ATF to revoke an FFL's license. Absent extraordinary circumstances, ATF will issue a notice of revocation whenever it determines an FFL has willfully committed a single act of one of the following violations: Transferring a firearm to a prohibited person. Failing to conduct a required background check. Falsifying records, such as a firearms transaction form. Failing to respond to a trace request. Refusing to permit ATF to conduct an inspection."
+  },
+  {
+   "title": "Federal Gun Laws and Regulations",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGCTJV-6fXb9B2cYqAlAJ2ewEfmbCasMhIL1JLTxxUHBIhY9-1zeNmt9YgZvfD9bQRB8mHw0CMruqOD279MH1_aShxZm2MSLz4sDxf2uEs9DY6KYwmPgeKGPcEbxSW2LUzkkG5JNoxs2ebVGYYQpldn4jjmON8p4DbYMI9bB2xzb2E1zGZMUbtkM5na7Lv5vqEaA==",
+   "trecho": "Federal law details a limited and cumbersome process for ensuring that dealers comply with the law. In order to revoke a dealer license, ATF must find that the dealer “willfully” violated a law. This means that simply violating the law is not sufficient; rather, ATF must prove that the dealer knew they were acting illegally, often by showing a record of warnings issued to the dealer."
+  },
+  {
+   "title": "Less than 1% of noncompliant gun dealers get their licenses revoked. Here's why - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn519LpBcZ02qpjxzezBFXbPeFKEMzXJdhsd7N_BZNntQlljwVnHgTDQRuFhFns0R5GzY7rV8W-ihANylVAlWdF77FKqMOQYglBdHa1A412SVF3t_tuEIGOBtwPlU1kzObPrUSvTTr57m9-xmtMYwiPhJADPNIvVpUk3eP0xIEIcaekJKXPhJMC2ihg4XpeSa-ect8BpixB7DGC1FpIioj4MIMRdwgYKfAIa9f",
+   "trecho": "“While 38 percent of (firearms) dealers that were inspected in 2011 were noncompliant with federal law, only 0.05 percent of inspected dealers had their licenses revoked.” ... Clinton's numbers are slightly off. About 30 percent of inspected dealers had violated firearms regulations in 2011, and about 0.7 percent of them had their licenses revoked."
+  },
+  {
+   "title": "The ATF Catches Thousands of Lawbreaking Gun Dealers Every Year. It Shuts Down Very Few. - The Trace",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx2jnoN3mIWwqXtwdqbNGzemc9UlOYENX10zb7gi3kmgflUzs3rg56g8ke8O82vl4GofLKbEfOvw4FdlszhWR6QELRy5w1E4slnV0d0CnnxJkLWJNwBPMoljnr1M-D0sZnCtveHmGCDe1AMolC-QdHF0VvyWx2UtyAPvgSSUMTTOa1myNPZVWCEnM=",
+   "trecho": "In a sweeping investigation, The Trace and USA TODAY found the federal agency charged with policing the gun industry let dealers get away with falsifying records and selling firearms without background checks."
+  },
+  {
+   "title": "Federal Prosecutors Aggressively Pursuing Those Who Lie in Connection With Firearm Transactions | ATF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVzcTsQ_qMlKnY26B9PkZnlmc_WmRj68XzshjIeKfjPEpkNYXSH1Y406rjulPXh45Z016ExS4QO7ysc4XjAB7kza52CezJxRUnWn9pXuTW8MAtvKSiHamBbYpWaqi3XmYxnEZUIElttP_Et742i3LFduIG1aeHuXlGjVxrtAXtthBBfK4h_2jZe3s8V2k2bbAY_fzDpXvvjALVLSI9dNN4WHqlNDi7WZkqvAktkl0Bha1hYGLmHqmYnxA=",
+   "trecho": "Federal Firearms Licensees (FFLs), who sell or transfer a firearm to a prohibited person, allow a straw purchaser to buy a gun for someone else, or fail to keep proper records of who they sell firearms to may also face criminal prosecution."
+  }
+ ],
+ "busca_ok": true
+}

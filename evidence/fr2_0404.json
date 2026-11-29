@@ -1,0 +1,21 @@
+{
+ "query": "vagas emprego falso roubo dados Facebook páginas falsas redes lojas casas bahia | vagas emprego falso roubo dados Facebook páginas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vagas de emprego falsas servem de isca para roubo de páginas no Facebook - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET1K1zb6UcnhyRpy1of8fhhddBhtSejEDJKEXheDFLkPS4XfLJH5suDNnxVVYjBnWbwSm98t8W0DAcEfNQtYs5_IAUaT24ortklPVOSqzS2tqWPP364NK7-ZaKyxtOsy_U4BIZAzA5bnsyIn9lwcYzcRVHoSbrMzl91xQqTIyzplzmrI4e8B_I9y60S2_hvGsZaz5wkZJoVty3THvm7gkkV5W5yRAaOpirtuxyCCmJdA==",
+   "trecho": "Conteúdos enganosos nas redes sociais podem ter impacto direto na vida de quem está desempregado. No Facebook, ofertas de vagas de trabalho em páginas fraudulentas, que buscam se passar por redes de lojas como Casas Bahia, Lojas Americanas e Havan, servem de isca para roubo de dados e invasão de perfis."
+  },
+  {
+   "title": "Golpe do emprego: criminosos usam links de vagas para roubar dados e dinheiro #MeioDiaPR | RPC - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9LAkBkFnVzhlNi-wYKb_Q5dz7h9s_JW2giHGFFhtTsHDvoBr4PRoPJplSqmiSQN8j1OyZgpjis6Y9wCQPVdyaz47KWe8olt07tEWt_vnk3Axlb9-VBeU2ok6ALv5mspRI1yxAiWmmLG_Hi4z47RJixDJ6MFPu_jm1tADWNWR0K4vkpHOpimgqEkp-rwYo6JOHwl4PZ1sex4uyGMTPVV2bcMbIS1jnsG82BoACeSaUOZYlAuh4HaIbhTrNNE-LvIhi28cSQFG0",
+   "trecho": "é muito provável que você já tenha recebido uma mensagem como essa a oferta é tentadora trabalhar meio período para ganhar até R$ 2.000. a única exigência é a idade a partir de 22. anos para conseguir a vaga é preciso acessar o link essa outra oportunidade é ainda mais. tentadora até R$ 3.000. para trabalhar 15 minutos por dia tudo que a pessoa precisa é de um telefone. celular o levantamento nacional de uma empresa da área de segurança de informações identificou mais de 600.000. tentativas do golpe em todo o país entre setembro do ano passado e fevereiro deste ano nós temos notado aí durante as últimas semanas um aumento eh de vítimas vindo até a delegacia fazer boletim de ocorrência de tentativa de estelionato ou seja elas se atentaram que é um golpe. não clicaram não fizeram pagamento de valores mas vem até as delegacias de polícia a fim de mostrar quais são os números."
+  },
+  {
+   "title": "Falsas vagas de emprego podem roubar dados pessoais - ISTOÉ DINHEIRO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv21MbQUOGoWs0e92yEK16KPvEsDusgtSpVdUAWOs4x6B464Ph6-4S3PHlIlF86ArZWW9ZsK8M8bdsMZ2GGApz-kKDP0TTT9p7QV7BojIUXLA3sOFKl-epQs0EvaEsYXh8SQy35MNmqkDfw6e3_x0phYmd6ODLxK1hnCXErbS_ZzrJp-rk05WcVKE",
+   "trecho": "A taxa de desemprego no Brasil, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE), atingiu, no primeiro trimestre deste ano, o maior número da série histórica da Pesquisa Nacional por Amostra de Domicílios Contínua (Pnad Contínua), que começou em 2012: são 14,8 milhões de desempregados (14,7% da população). Esta realidade faz com que muitos brasileiros caiam em armadilhas na hora de buscarem uma recolocação profissional. De acordo com um levantamento feito pelo laboratório de cibersegurança Psafe, a pedido do jornal Extra, foram detectados 346.196 tentativas de golpe que simulavam falsas ofertas de emprego apenas nos primeiros cinco meses deste ano."
+  }
+ ],
+ "busca_ok": true
+}

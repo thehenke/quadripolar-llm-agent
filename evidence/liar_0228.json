@@ -1,0 +1,21 @@
+{
+ "query": "state Rep Fred Clark D Baraboo ran red light injured bicyclist | state Rep Fred Clark D Baraboo ran fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Wisconsin lawmaker cited for hitting cyclist - MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAVS04cSC2ohvKxjZSUvfGnl2Iw2oZcfLWxRB9T1jdA51ICD5wtozXGdXif14BJ7wCnLgUJcjKy5G3O83p2-hXYpcGdjGELlatkJhav0sKP5AwiGYUzseuLO1lsRYrFSpsfatVr7Hyysg6wecbypSpGnog290B1-NYucLuFCfFlTRgb0==",
+   "trecho": "Police say state Rep. Fred Clark ran a red light Tuesday and hit the cyclist, who suffered non-life-threatening injuries. The Baraboo Democrat was cited by police and released. Clark released a statement saying his primary concern was for the cyclist's well-being. He says what happened was an accident."
+  },
+  {
+   "title": "Video shows Wisconsin lawmaker hitting cyclist - MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGCGOznlszrwMcId8eXnuXxd5ChS2TfytKQl_34JzUSnEs7mddIXSOGcoXYppC5798LW4L3w_5SUNDCA0IaCyO3XRYrQ0y79yhEhfLzhoztSucBR7F-32hYYDlNfgKFdxTZrBX30AXA2t5rY-70yplCSWuG1PImibdGeL7A52EqzDNZu4gzInh2A==",
+   "trecho": "Video taken from inside a city bus shows state Rep. Fred Clark running a red light near the state Capitol and violently smashing into a bicyclist. Clark, a freshman Democrat from Baraboo, was ticketed by Madison police for running a red light on Aug. 18. The video, released this week by Madison Metro, shows the cyclist riding into the intersection two blocks from the Capitol after the light turned green."
+  },
+  {
+   "title": "Wis. lawmaker who hit cyclist pays $88 ticket - MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPzkddzeWNSDof65oYLj2wyN_455tpy8LiX0cE9CDmcLdi_k0o9akPq0mKXAZQaUwok7xH1FO2gvUuR8wXlmA04Si6PbrvEq0nprutFAKZvy4ALiKw_OqCXWNKDGPdTM4ii3i2yt4ricbVoEQnGfiMbGQIrYWN-s0=",
+   "trecho": "The Wisconsin state lawmaker who slammed into a bicyclist after running a red light has paid an $88 ticket. Rep. Fred Clark, a Democrat from Baraboo, was issued a ticket by Madison police for running the light on Aug. 18. Madison Municipal Court records show he paid the ticket on Sept. 1."
+  }
+ ],
+ "busca_ok": true
+}

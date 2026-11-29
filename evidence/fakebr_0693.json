@@ -1,0 +1,26 @@
+{
+ "query": "Embaixada Coreia do Norte Londres polícia pacote suspeito Avenida Gunnersbury esquadrão antibomba | Embaixada Coreia do Norte Londres polícia pacote é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homes evacuated as police blow up package outside suburban North Korean embassy in London | ITV News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4cpv32U_9VLQB1S2D8RPjU3HeK6mdWmOgLPPLVxHQx2EKPPIk1Pt8E4RPW24Ub8wildQ6CVlfZ88aofhPHltcxb4LIwUFZ9F7sYvNHvQeLBnFZ9t5vCXldB1QjutTzpImCLHEl8md3JNPAlg5Xmx7whuVPtZxSu__dg5WT-VmqNhtjCffrlYTlUd_PbAm6YOPgghAVqpBQslhAXYpIraXeXvn1_c0QUadOQMwbPpdoOIpk",
+   "trecho": "(September 25 2017) Homes evacuated as police blow up package outside suburban North Korean embassy in London | ITV News. (September 25 2017) They exploded the item around 9.30pm and confirmed it was found to be non-suspicious. Officers and other emergency services attended while the item was assessed on Gunnersbury Avenue. Road closures were established while the surrounding properties were evacuated as a precaution  ..."
+  },
+  {
+   "title": "Police bomb squad carry out controlled explosion near North Korea embassy in London after reports of 'suspicious item' - The Mirror",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBFwBsV_KfI74oySmCcLf5QjjTS3xzftqx_1vfuJzI3YuKifARea1HHi1EYerAz6DSJXiA-emKb2NATb3xfVHnPJ57yxlctUWLSm_A2Uhjg1Vvo5cStX3biA4CeKMGmyMulJwepFpB4c-TTxHqQQ7Dst_ENK1rukkbgpdxmfQJX0l0c0vlUD8=",
+   "trecho": "(September 25 2017) A cordon was set up outside the embassy in Gunnersbury Avenue in north west London which was evacuated along with nearby homes while a controlled explosion was carried out."
+  },
+  {
+   "title": "Polícia bloqueia acesso à embaixada norte-coreana em Londres - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPhBSYxaWgxtZ_8fA6kPvTDo1gjVNUpIKKyHVI14tVIt5T-EyHnyCfV4oNLUKRhAWflBhrCY7u_-yQCkhMYYZ2S9uPkYpli0DRZRJ1oweAXEIMEb3-tCS4oYNX6xMhTrSdXey_jnos331JwjqTQ138c9lcI-qWlRaZIuEMgrGdCYtzJyAGVWjPSXgEQSMAVlWP-dLPDEzuN9dnGh-PFVE=",
+   "trecho": "(September 25 2017) Polícia bloqueia acesso à embaixada norte-coreana em Londres. (September 25 2017) Pacote suspeito foi encontrado do lado de fora da casa, em Ealing, e explodido, mas nenhum item perigoso foi revelado. Equipes de emergência foram enviadas ao local e casas vizinhas chegaram a ser evacuadas por precaução ... A polícia bloqueou ruas que dão acesso à embaixada da Coreia do Norte em Londres após um pacote suspeito ter sido encontrado do lado de fora da casa, em Ealing, no oeste da capital inglesa."
+  },
+  {
+   "title": "Polícia bloqueia acesso à embaixada norte-coreana em Londres - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZt7zbF5b5VMxWYHp-dYFenYraKSNX1a-MTLmMVAIh_R9UAJ0i3Gc7AaAZoj32qaP5rQ0EQPHUu-oPIjsjL8hT7rS-qE4wizbIOnQPY0IQeOQ7VPJ1lgWjTRp-XLpV6NxnOVLP7UNIMMYZzU1BsX1V36XZsYNjcF7MMGZIh92asMFBNmJyInVFLmqlKnPNyK8MjfcypxqEhyCT7fhSveIt",
+   "trecho": "Pacote suspeito foi encontrado do lado de fora da casa, em Ealing, e explodido, mas nenhum item perigoso foi revelado. Equipes de emergência foram enviadas ao local e casas vizinhas chegaram a ser evacuadas por precaução."
+  }
+ ],
+ "busca_ok": true
+}

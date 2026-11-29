@@ -1,0 +1,26 @@
+{
+ "query": "Michel Temer encontros noturnos fora agenda oficial entrevista SBT Lava Jato | Michel Temer encontros noturnos fora agenda oficial é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Agenda secreta do presidente: entenda o que diz a lei - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHou1x_0Y_f_WCoD4NY83uItIBZ9owW10FWKlPG8TY3e6bPa_FhfnZKP8-9jMFUTTK-bD00wqqFIYonHpVvyH7rczGz-WX4-qK7EMxgMMT6ubZd0Ap5djkCyiou1aS6DpXFPAtGcRodFyOYQNr4tAXBfdnkiEePrKvS74XRk5vbZnbZawhisXFSYiAf_izs6uVP644",
+   "trecho": "Em entrevista ao SBT Brasil, em 24 de agosto, Temer afirmou que conversa com quem \"quiser, na hora que achar mais oportuna e onde quiser\"."
+  },
+  {
+   "title": "Temer teve encontro fora da agenda à noite na casa de Gilmar Mendes | Andréia Sadi - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrOO-qfyppBTYg5LmsU_S08jxs9AcnCOXglBXzKTrSX-hJVcB-V3iCKXtXC0kIHdkS1RFBR4hkZH3D51_mO4pyVS5z37z0UnsaiY0hcUiFq8yuvMj82ty1Y_YgzwSSPgKdi38r7ArrZwJi2i3oRk0WgCa8BCCthlKzSN_9xZ5rOEok_CiJU_7pEwoe7guDbDVAfyoFO8_5EOxUi7v_yTKnPx-njEFH5BkL6erZYts=",
+   "trecho": "O presidente Michel Temer se reuniu nesta terça-feira (27) à noite, fora da agenda oficial, com o ministro do Supremo Tribunal Federal Gilmar Mendes..."
+  },
+  {
+   "title": "Como a agenda de Temer ficou ainda mais 'secreta' - Nexo Jornal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGErB_BO_kKxSl2f8oX-bl3jpGzxemdgic05PA53ewNe10Us7KJf27HgPAFPjBI-opXZyvrDvzC4nGYa7hZIdld0fR87b63ktcNSgfzBtNWHDYB9xgi7qe6Xj2BF_EvHXJCg_vjQGx9aAXjrF8GgAHUKcHnd30pU7QGlZy7REIYjNvybCa7M0gAMQVG47ZNcJOsGbCEy8hRybbSLg=",
+   "trecho": "A rotina de compromissos de Michel Temer já rendeu críticas de falta de transparência, além de problemas graves para o presidente na Justiça. Foram encontros ocorridos fora da agenda oficial , alguns deles tornados públicos graças a registros feitos por emissoras de televisão, sites, jornais e até delatores."
+  },
+  {
+   "title": "Checagem jornalística em tempos de pós-verdade: o caso das delações da JBS envolvendo o presidente Michel Temer - Redalyc",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMZOkS58wCOER7kbSy-QyQXW7zBabT3_OdTr7YumkqBscfzxc54GykDox4P67TJqg5DA0_SN6FKi6Tl7phmCgyIJHqOo8VVOhzreyA45-I9GGTNj-DQhhzIR6HAFKOR0dO4VQHzSdnciES6CczDoUqYw=",
+   "trecho": "A divulgação de boatos e notícias falsas (fake news), tão em voga na atualidade, está longe de ser uma novidade. Em artigo para o El País, o historiador Robert Darnton (2017) conta sobre um historiador que, ainda no século VI, escreveu um livro repleto de informações duvidosas com o objetivo de arruinar a reputação de um imperador."
+  }
+ ],
+ "busca_ok": true
+}

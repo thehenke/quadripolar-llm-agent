@@ -1,0 +1,21 @@
+{
+ "query": "college tuition increase rate inflation 1978 nationwide comparison cost education | college tuition increase rate inflation 1978 nationwide fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Scott Walker says college tuition has risen at four times the rate of inflation - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEPz89vytgzHe1wHRt3beS8dTNwqyjqj9_LMLcIUTKlfr7MzwGj8mChDrhk5zgi5yq7KOlB2eqV7XAnVkHK_ucJ3O_rYHnyf1i1ChOd2OEC2-NPvR1o7WhwH98u3I3gqlSWjxGJlRiAW5tLt4A34M20Xl5WoGkC3kN3XVxieW1IW2WroL9xH5NIEQNCXqvJZyi1BNjNjegV4lo0R9fjFreRDKKUqkgEIYR",
+   "trecho": "Walker said since 1978, college “tuition nationwide has gone up something like four times the rate of inflation.” Average tuition prices from the National Center for Education Statistics and inflation rates from the Bureau of Labor Statistics back up his point. We rate the claim True."
+  },
+  {
+   "title": "Has college tuition increased four times the rate of inflation since Ronald Reagan was president? - Gigafact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX8nhdTlxMhnbLyWTJoWar4VOXG7vqDOQyFnwZ81NbIEGKy5Q1HNP0-b5XL05prxCIZ7yaimVjGaUnZG7LPsfgVMNnQpc8tLP4_GIhbIf1q2Uy5wXInQvZM622JV49RJB9P9XZqMOJVt2n7qfsizUNwDdJhmXxLcXweHy5luyY5cbdz-IQPZu7qpJNoAuGQERe09uGfJ4Lp4eBBMsJdUR-RQf8zwZLoY_Wl3-7KhbtgNepV4DO02A6As4QvhmQANu6FQm7kkvjXxx_",
+   "trecho": "This claim, recently made by former Wisconsin Gov. Scott Walker, is slightly different than, but not far off from a previous accurate claim he made in 2016 that college tuition as of then had grown four times the rate of inflation since 1978."
+  },
+  {
+   "title": "Myths and Realities about Rising College Tuition - nasfaa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdp_5IzmwFuvuOSIVwmL4aq2yi2zUHWQMjkA9kZ_AZ7uaLd1Cu2bz55t3suXB7R7jaG5S6xkBI_1mafjZuHeSQnh6Aoq_yDRSUSj1lQ3eVsVoAsiUvn_K0PBPodHgOdIEHjxBYg3nPwZ3P-dqTjCK71EPh6c16HlGgUa2TulF98MqZNjAb9n_lsPEfGE9WRBDEODtX",
+   "trecho": "The list-price tuition at U.S. colleges and universities has risen by roughly 7% per year since the early 1980s. The inflation rate has averaged just 3.2%. These are some of the numbers that fuel public anxiety about how to pay for higher education."
+  }
+ ],
+ "busca_ok": true
+}

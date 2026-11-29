@@ -1,0 +1,21 @@
+{
+ "query": "hospitais campanha leitos UTI secretário São Paulo plano SP covid 19 fase | hospitais campanha leitos UTI secretário São Paulo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Hospitais de campanha vão focar em leitos de UTI, diz secretário de São Paulo - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmVoyT8MKl8W9ab9sLW4sXqcV7b8ddPu9VmiM1WjTCEoMhryy6JtXNr3LCMWaXjWXXaAz4bZgkjy7l0o7A_dM35NOQBelUOKzypLTANjRbOcFhUzagEurLO_xoiSyKlITd80d9lkYmoJCS9cAGGeEkF0D1FarB41hUTtoDqmmGAu4zy0drlSXzY2M2zLiNP1bZwhWlSwFEeF6JOnN8mF7qkHBz1brlyg==",
+   "trecho": "Marco Vinholi, secretário estadual de desenvolvimento regional de São Paulo, falou sobre o plano do governo para ampliar o atendimento às vítimas da Covid-19. O governo de São Paulo anunciou, nesta quarta-feira (3), que o estado vai entrar na fase vermelha do Plano SP de combate à Covid-19 no próximo sábado (6) e, com isso, em todos os municípios paulistas só poderão abrir os serviços essenciais até o final do dia."
+  },
+  {
+   "title": "Estado de SP tem 11 hospitais de campanha nesta segunda onda da pandemia - Secretaria da Saúde - Governo do Estado de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMrZr2t_FuhdTaF3UZgOpRnBGg5jPbfZ_3ecYU0DvxExQr9-fBoqWIwSIxRhd1H8Id_7gu1t_jlTAXTC9cKtzLwWuHkfJTiPocJ7iwDp3mr3T4tGarkGU-vC32wkqQyPB9h9JE-Xgv009bvA2wn6GJOR8ibDwujOyDc6Dum8INeXSo3DATeQandSWxJB05-_0s6vRoENHzH3AmMMqjtlX-6hzq-oG_2GlIcwwwoGBax0yaorIJRPCpdvS4M9tbUU4=",
+   "trecho": "O Governo de SP iniciou, nesta quinta-feira (8/4), os atendimentos no hospital de campanha do Ambulatório Médicos de Especialidades (AME) de Sorocaba. No total, já estão em funcionamento 122 leitos de Unidade de Terapia Intensiva (UTI) e 131 de enfermaria em serviços que passaram por adequações para abrigar pacientes com quadros graves provocados pelo novo coronavírus. Até o final do mês serão 159 de UTI e 140 de enfermaria nestas unidades."
+  },
+  {
+   "title": "Covid-19: Governo de SP anuncia abertura de 11 novos hospitais de campanha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhX4reYOSZSF0H03p3BzW3qedbShBeIgVK0ba_dm1aZLr3BAW-BdWfcjuZiNrUPq88tSWJXvQnEkt6jEkqlpt4W76Am5l-t9NVR_liev4cXgjP5yvAu7pZ3t9cmoYkylXi7u3l0zxyhla3G603hzYrbX3QfauLg93FKjtJfhc5nWMQo6CpOhI4hWhvAo_zP32NRrAIhX_ZyvA_40RE25KWVOmELWbumdjbVQKfCJKN3Ki2dg==",
+   "trecho": "Em meio ao crescimento de casos da Covid-19 no estado e a elevação crescente da ocupação de leitos nos hospitais, o governador de São Paulo, João Doria (PSDB) anunciou a abertura de 11 novos hospitais de campanha, com leitos para atendimento primário e Unidade de Terapia Intensiva (UTI). Serão 280 novos leitos, 140 de UTI e 140 para a enfermaria. A previsão de entrega é para o dia 31 de março."
+  }
+ ],
+ "busca_ok": true
+}

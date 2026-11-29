@@ -1,0 +1,21 @@
+{
+ "query": "Governo barra compra 114 lojas Epa Supermercados BH monopólio varejo mineiro | Governo barra compra 114 lojas Epa Supermercados é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cade aprova compra de 114 lojas do Epa e Mineirão pelo Supermercados BH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOcjGu2FF1x5sTmZLYGODy98koqs2i819CyUD6hlE56BddNtmCsvCZojWjmdrpRb-7rDXgeByd1ONlwWyNiR5AiLD3eKzRTfAWwUKDQ_bwOWwGJ7stUHqJ4K4X91PVf6DhVBKygoVNybsas7KX7io-4dXA-9IYNa-IfDJ4Bsocn7eyX-GuEk4e2cUkbnOMRXVnw5-ambK022QbaG43xY5eDK5qPNghRGs=",
+   "trecho": "O Conselho Administrativo de Defesa Econômica (Cade) aprovou a compra de 114 lojas do Epa e Mineirão pelo Supermercados BH. As unidades estão distribuídas por 19 cidades de Minas Gerais e operam sob os modelos de supermercado e atacarejo. O que está sendo comprado é o ponto comercial e as instalações; ou seja, as marcas Epa e Mineirão continuam pertencendo ao Grupo DMA."
+  },
+  {
+   "title": "Cade aprova compra de 114 lojas do Epa e Mineirão pelo Supermercados BH - BHAZ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRX8rkXuo3BC6OHwwIcOGhn1F4oTjXIdRmBMhzfrUvnQiX3Vs2AR10wod-9K5QtfzBkcqo6OtgREwCmFVGGezrvJR0JB3l4G4rXalghaQmTUjRh_Ivd935UDrBE2RPu9oLXVSR_JqaGzQbNIj_RNurA_aECHJxAYEZX44DdLatH_97K2HjctcayjE6t78nE1TQh8p",
+   "trecho": "O Conselho Administrativo de Defesa Econômica (Cade) aprovou, sem restrições, a compra de 114 lojas da DMA Distribuidora, detentora do Epa e Mineirão, pelo Supermercados BH. A decisão foi publicada nesta quinta-feira (24) no Diário Oficial da União (DOU) e libera a operação do ponto de vista concorrencial. A negociação entre as empresas começou a ser divulgada em abril deste ano. Na ocasião, o acordo previa a aquisição de 120 estabelecimentos da DMA, distribuídos por 23 municípios mineiros. Em 14 de setembro, Supermercados BH e DMA apresentaram um aditivo ao contrato e retiraram 6 lojas da negociação. Com isso, o negócio foi reduzido para as 114 unidades agora aprovadas pelo Cade."
+  },
+  {
+   "title": "Cade aprova compra de lojas do Epa adquiridas pelo Supermercados BH - BarbacenaMais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_pr6cqWv1iF6pP940WIwga4YGddrEpSjeZDf3fJkT1IsjeAufaGMc1iwRIdr1Ho6xtA1iiuAdZJXMRkT-2-lWX2LkF4DV5yAUmlxwZ04VeIdmxWp8TCF-gMjNwullgVUpCYoMLqON-0Z72T8h9tE-1qbiV3i76niATx9aKiMusE-gdUFqIWaPa96Fm0jLRGd64sInckZjDzYFKn8X1wlIsKw4xpsAyuwskoUpobHZlrPVxZYWh--iQADwgQ0xyqlg",
+   "trecho": "O Conselho Administrativo de Defesa Econômica (Cade) aprovou a aquisição de 114 lojas do Grupo DMA, do Epa e Mineirão, pelo Supermercados BH. O documento que oficializa o acordo foi publicado nessa quinta-feira (24/9) e inclui o endereço de todas as lojas envolvidas na operação. A compra foi aprovada sem restrições pelo Conselho Administrativo de Defesa Econômica (Cade) nesta semana."
+  }
+ ],
+ "busca_ok": true
+}

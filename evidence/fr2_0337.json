@@ -1,0 +1,21 @@
+{
+ "query": "registro vacina Pfizer falsa primeira mulher outubro 2020 injeção filmada mesma roupa | registro vacina Pfizer falsa primeira mulher outubro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que vacina das farmacêuticas Pfizer e BioNTech para Covid-19 cause infertilidade em mulheres - Sociedade Brasileira de Pediatria",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHk5WTMaRwUGxvSXts8DVoiAlb6cJuDKEkmZcNQIwl3fxeOqmzTESREm7dv5HcfOE-Zt1x9up5OO8-hLYe0TLgQdTYKhBEkwz_m6F2HYB_97NnSpBrLgDCB1Enri__ufVVKv1sU89N4-XBOZTOPMC3l3huDUYBBWJW8Jby6gRnOoPbkG33wM9iFjq70RGlLQ5v7VpF4ub5fCPgFlCnS3HxNu7CfpQJ3318R_LHc1mnz_IOJv7I",
+   "trecho": "É #FAKE que vacina das farmacêuticas Pfizer e BioNTech para Covid-19 cause infertilidade em mulheres. Viralizou nas redes sociais uma mensagem alarmista que diz que a vacina das farmacêuticas Pfizer e BioNTech para a Covid-19 causa infertilidade em mulheres. É #FAKE. A mensagem falsa cita de forma incorreta a proteína spike, da estrutura do coronavírus, que permite a entrada do vírus nas células humanas. O texto diz assim: “Urgente. A vacina para a Covid-19 é a esterilização feminina, denunciam especialistas”. (…) O presidente do Departamento Científico de Imunizações da Sociedade Brasileira de Pediatria (SBP), dr. Renato Kfouri, afirma que não há por que desconfiar do efeito da vacina em relação à fertilidade humana."
+  },
+  {
+   "title": "Fake News sobre vacinas: o que é verdade e o que é mentira? - Unicamp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKinyPiXf6LHpBc6WlkKtaiJhjWGpiW_I3ayE1X2BPwsA5UI_TsMOQjcWZNfx451-UtBliKur1ooDfmDOG1gpDwRvyz_DhfZA-GqW8fYYb0YddFMcgy8i-NzDqHldFQyp8U8iHZXnYlRRW3wGHcQhTgwPPynXnKuArkzFgU8ApspSfac_zPZ1Y5eN84swlbRAHMO3evZmn1046AhJcgpQ5",
+   "trecho": "VACINAS SÃO USADAS PARA CONTROLE POPULACIONAL: Não é verdade. As vacinas nunca foram usadas para controle populacional e não causam infertilidade. Esta tese provavelmente teve origem em uma das tantas teorias de conspiração envolvendo o nome de Bill Gates e um projeto da fundação Bill e Melinda Gates de conscientização pelo planejamento familiar na África. (...) Antes de você compartilhar notícias que chamam a atenção, sem fonte, converse com seu médico ou com especialistas, procure fontes verdadeiras, não confie em achismos e nem na pseudociência. Na sequência, são apresentadas algumas considerações sobre as principais fake news que circulam nas redes sociais envolvendo vacinas."
+  },
+  {
+   "title": "Fake News sobre a COVID-19 - UFSM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_dpKUKIE0WAX5DvdFA5JGXO0CbWpPcI9t9dqFMgRFnzuSSxVYAokbWWnHdHoPoSo7qtiDmuKvEqHSh0bSHBBaE2K7g8OO_o1hfHoy1Eaz_5teoo9Cwvkdfc_nxcorvsZPPm48SCNA11kP7WmeATgT0P33kTGoSRXtcQhR2CJXVH84mau6hRc5o0u7WNqDaLB8YqGbZKhVriV7zSFkUr2KqkRKHygJliUU",
+   "trecho": "Todos os dias viralizam boatos e informações falsas acerca dos imunizantes contra a Covid-19. Por isso, na matéria desta semana, listamos algumas das maiores 'fake news' que circularam no período da pandemia e falamos sobre a onda de desinformação registrada no momento. (...) Essa é uma informação falsa. Segundo o Instituto Butantan, a CoronaVac, vacina do Instituto Butantan feita em parceria com a biofarmacêutica Sinovac, se mostrou eficiente nos ensaios clínicos e em diversos outros estudos, tanto no Brasil quanto no exterior."
+  }
+ ],
+ "busca_ok": true
+}

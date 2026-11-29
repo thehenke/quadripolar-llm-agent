@@ -1,0 +1,21 @@
+{
+ "query": "Dee Dee Myers Benghazi attacks Stevens body dragged abused streets | Dee Dee Myers Benghazi attacks Stevens body fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | Chain email claims Dee Dee Myers says Amb. Chris Stevens and her relative were killed by mob abuse in Benghazi attack",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuNI8OFcV-1PBMRPPdOGrWLtux5u_R6cNl20u75ieZ8PFNIbDI9rsSJAH6z_7PKeds0ctngvkjX13pU9ORvIDRNuXU5706AlNVlVfXQew_TH-CiRHDuOcNUXaZOTS-63kzFSfUoqt6JKtqtlmuq9AzCav_I5cghh19e1g_Pk-l_q0xpm4jbLej-xveq5R_ZPwfQh_glPNpwuakQX7c9-4eFDzmiDFN4eg=",
+   "trecho": "An account of attacks in Benghazi written by former White House press secretary Dee Dee Myers shows that the body of U.S. Ambassador to Libya Christopher Stevens was \"dragged through the streets\" and abused."
+  },
+  {
+   "title": "PolitiFact | Laura Ingraham says Ambassador Stevens' body was dragged through the street",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi1NSQnCNp3HAHB5NqCSc_TmEXEZTvo3QGUGNBjbCKbLj3DivLPROwxn9fBWA0CfEiagWyBe74wBIgN1wqi8FIguKEqnRQH2zIUW0yePMRI3g2uqqx49HAjyRsUknD60RirxOPivnxA4rp3lSQaPBbfgAdPf2fpXfd1nva18Nl8sMPqfIpIPvb-NeLYEeflTFY3PIe1mHLt6ybKhCzWE8G4Tii",
+   "trecho": "Conservative radio host Laura Ingraham restated a debunked talking point Sunday, claiming that the body of U.S. Ambassador to Libya Christopher Stevens was “dragged through the street” following the 2012 attack on a U.S. diplomatic mission in Benghazi."
+  },
+  {
+   "title": "2012 Benghazi attack - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdMVIceg7rpPpyazwvQN9NNlaYEj9WXZWoo7-5qAStk8NQ-A8S6ETXxVI4EVJkCof3_axnSlJKXftLkmcHHGSrNXgN20T86nQXtd9Dohr2dOJ89gZ9IzoByOPEwKPyMxnGVqhwaQNAaCtHb0T",
+   "trecho": "At around 1:00 a.m., Stevens was taken to the Benghazi Medical Center, a hospital controlled by the Ansar Al-Sharia militia, in a private car as there was no ambulance to carry him. There he was administered CPR for 90 minutes by Dr. Ziad Abu Zeid. According to Dr. Zeid, Stevens died from asphyxiation caused by smoke inhalation, and had no other apparent injuries."
+  }
+ ],
+ "busca_ok": true
+}

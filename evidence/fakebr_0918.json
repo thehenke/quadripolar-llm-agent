@@ -1,0 +1,36 @@
+{
+ "query": "ministros saem governo Temer Cristiane Brasil condenação trabalhista Ricardo Barros saída pasta | ministros saem governo Temer Cristiane Brasil condenação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Posse de nova ministra do Trabalho é questionada na Justiça | Sindicato dos Metalúrgicos de São José dos Campos e Região",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLQMC4KPb2rFjq1cXqaNhoOhv7kW2ToI7cm48wJ1uLqqqcvDGJixxPDWD474vHeajU624SKkFWdPmDki7yoC1LjFDDgxcplY9BQKYKNjR5vU9sBz1fWQr2OV5gTDb57yAjW70bgkLCadHU6MHhEOHEQ10VfaYuUq-wn6DtYaJhkdCgB4l9uCCgcG8hUt-CuKatLrv05dBwtxbSg_2w41OIe7xRvCDa",
+   "trecho": "A posse da nova ministra do Trabalho, Cristiane Brasil, programada para esta terça-feira (9), está sendo questionada na Justiça. A ação popular é motivada pelo fato de Cristiane ter sido condenada pela Justiça por descumprir leis trabalhistas. Em um dos casos, a futura ministra foi condenada a pagar uma indenização de R$ 14 mil a um motorista, que trabalhava sem carteira assinada e controle de jornada. Em outro caso semelhante, a multa foi de R$ 60 mil."
+  },
+  {
+   "title": "Nova ministra do Trabalho foi condenada a pagar mais de R$ 60 mil em processo trabalhista - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7jc7EHujqVik9-k5GEyUkJRe9_rIsT_XaKbZQOZ5qb_AUC8WDB3LBStCW_fnGGcBJ6jWR3ZrGy62H0KhOjc--Za_XZ5d-T7D41yCyVtuNt0SXh8GfXXAFRWZdpIMdnH1XTBXqEqLbJgGSumKb84jB1pvlTghLt3cbnv1InUaUpLEQUnSiWzQsfQ-S13P2fuUxHNQ2wuhJByg3eC7wFb5Mccgx-EbDrrJMt4Vt0Xd3b_OLVr4DW0URpId48t0JyDtc0CTXSQ==",
+   "trecho": "A deputada Cristiane Brasil (PTB-RJ), convidada a assumir o ministério do Trabalho ontem (quarta, 3), foi condenada, em 2016, a pagar R$ 60,4 mil em dívidas trabalhista a motorista que prestava serviços à deputada e sua família entre 2012 e 2014."
+  },
+  {
+   "title": "Nova ministra do Trabalho é condenada por dívida trabalhista - Politica - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBkYe6F-_gOOSbqh2V2ToUI6U1tZKDPCFJrmF8Esv21ENhjfsIsEeF5SjnmgoWL4auerALAZKd1wZoRJb75N8vkfzRKSw8qsQT_mT2UxOTrAVtbU1_4sk6grU7NwJJ_-04qYndY0O514marB0zvyCwWDCORaZISu2I1f85e2q4rt6qno9d78uTFZ6tQZYCERIbXEmpM9DquHXdvgN7UdHrnbISI8xcefLneMIr-Biz",
+   "trecho": "A nova ministra do Trabalho, Cristiane Brasil (PTB), foi condenada a pagar uma dívida trabalhista de R$ 60,4 mil a um motorista que prestava serviços para ela e para sua família, conforme decisão do Tribunal Regional do Trabalho da 1ª Região (TRT-1) confirmada em segunda instância, em 2006."
+  },
+  {
+   "title": "Saiba o que está por trás da polêmica nomeação de Cristiane Brasil por Temer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTQQhu6tULOtle59HA5TOUbbRVSd8GcVYRY6Bs4xvv3F-p5clckwR2wpjHm8fQC3ZvTQWNa9KijsbrO1eXxOyC7TDb0vTME6LUHz5kW3YoEsIMDv6V-ENIZusqKo0nFWI0k722NC4laeAceYGqycbeqH5VcXMgRtdlfhxvDH4PTFyMOt332mbztI7FSXcsBgwQF5Z6_idV5TMupMc3xpEAk9Ixv7uOlji_E30Yk6V6QPOOnA==",
+   "trecho": "O nome da deputada federal Cristiane Brasil (PTB-RJ) virou a polêmica dos últimos dias entre os assuntos que envolvem o governo golpista de Michel Temer (MDB, ex-PMDB). Nomeada por ele no último dia 4 como nova ministra do Trabalho, ela foi impedida judicialmente de tomar posse por já ter sido condenada na Justiça do Trabalho por violação de direitos. O magistrado responsável pelo caso considerou que a nomeação da petebista ofende o princípio da moralidade administrativa."
+  },
+  {
+   "title": "Nova ministra do Trabalho foi condenada em processo trabalhista - Jornal do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM3THAUxVZWaS-yFqFQ-zT3Q-kBoM7emceViBtphJnFs8s-PiQ2nf9LcPOzQPCpZjAa5pZBdlZC95_NILnULpN-etcPgOO9vUftDBQ3ZVwsjy5d0hzPTw3_YyCjGSmm25CZ3tHmPkOdSoZMkA6zQsaF1sCRlRUE_TlhLPbaCFYX7SFq9Bxa1dVx_mU7JgPbBkbXbWgYrEU42dgJkL5Rh868U29QxlSaogdf6It-yQ==",
+   "trecho": "Cristiane Brasil não assinou carteira de motorista que trabalhava 15 horas diárias. ... \"Ela ficará ministra até o final [do governo de Temer]\", afirmou. Roberto Jefferson disse ainda que o líder do partido na Câmara, deputado Jovair Arantes (PTB-GO), também concordou com a nomeação e disse que ela tem a \"confiança\" da bancada."
+  },
+  {
+   "title": "Em barco, Cristiane Brasil rebate acusações de ex-funcionários na Justiça do Trabalho | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuSG9_p6BT8_L4G-8Vp4Y_c8aix65ofV89YUXbUKKRaNcMgoU5Q0E10zK02oSCJCXzndVUEhOA6swaHT8kNt6GMGMuCx2Fv8w4dOw0Jpx1owSijjc5Xe9faObUEPnoZWZvsfkYZ5Rfxhh02Q2xYEOQlFg6oVOwHKoeCb7cBC12LvybYfxIZmOHZf7pQa2IOXcv75fpfZ8kZiA2ObC6JOAE_M6BwUJubIJrusECPWhMXYZ74GYzuGpS_mbCnYCf4Lxt8s0tbw==",
+   "trecho": "O juiz atendeu ação popular que questionava a nomeação após o G1 revelar que Cristiane Brasil foi condenada a pagar R$ 60 mil por dívidas trabalhistas com dois ex-motoristas. Desde então, a Advocacia Geral da União recorre para assegurar a posse."
+  }
+ ],
+ "busca_ok": true
+}

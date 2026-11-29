@@ -1,0 +1,21 @@
+{
+ "query": "TST julga dissídio trabalhadores Caixa terça feira greve empregados tribunal presidente | TST julga dissídio trabalhadores Caixa terça feira é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caixa leva impasse da greve ao TST e bancários mantêm greve por tempo indeterminado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlhEHjjtMtiA6sU4frWTIM7b3jWjZMlTktT8DeBQM_3jz_UQqAAOb2RzhRKybR3g0exchD_WOZrLL0cIhMCfJACiURiY4g7unLl0NwmyRD9d3Et0VQBxRC-TMtVWZcUy7vmuerh6t5h4Yzq1SkfY2cPAgXqcXwaSaXQ9uwXEpH1OBePiicNkhQNM038_9odP9AA6PcPbY6ys70rTdzuZSimgoS6DiOnnVq655rczv5Ex6pjcZSLpM=",
+   "trecho": "O julgamento do dissídio coletivo está marcado para a próxima terça-feira (29), às 14h30. A convocação foi feita pelo presidente do TST, ministro Luiz Philippe Vieira de Mello Filho. O processo vai ficar sob relatoria do ministro Maurício Godinho Delgado."
+  },
+  {
+   "title": "TST deve julgar dissídio dos trabalhadores da Caixa na terça-feira (29) - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHnoQtqDRV7DiSesJMBWY1S5q4IMNd3ya-4RfSQ0Os66quq93ypEhDXYwqKNaVhkJhEpBP9aUsPppPBNssXaQQM1B10F8DRBxX0Jm33gFMlhI7dWq7XmNOcha1m8kcMFjD5MX4CQKBgsxZAc_ksIsnzR6-6e5pvXeDtoyKDAyg4JDigFQOzDnde3gq0wbuQSRkg2pkTOOhAhtfhX9rj6ITfDqhGAGp_4X7PbQ8442KWQAoiQ=",
+   "trecho": "Presidente do tribunal convocou julgamento para 14h30; empregados estão em greve desde o dia 10. Banco acionou a Justiça após fracasso de acordo sobre plano de saúde dos funcionários."
+  },
+  {
+   "title": "TST julga dissídio dos empregados da Caixa na terça (29) - Sindicato dos Bancários",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC4XRuOC6-E1vf_S_LOagqnFgWyvV_DrvLWMQxrtiR94_skbbHPfoiKNmKZ2yVlkdKrHmtMpcotKisT6ZBku1aF1BWPmx7kNSCGYAxNhboinmQ5EDpzUqPQpNf7AxL7_QFoiqBSWrdoPVboO_TPjIcFpmU1DN3Bbw22ytlnq_daX1SQfecxIKX7qlxhKtqlNRB4Fs=",
+   "trecho": "O Tribunal Superior do Trabalho (TST) deve julgar o dissídio dos empregados da Caixa na próxima terça-feira, 29 de setembro, a partir das 14h30. A data foi anunciada nesta quinta (24) pelo presidente do TST, ministro Luiz Philippe Vieira de Mello Filho."
+  }
+ ],
+ "busca_ok": true
+}

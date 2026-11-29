@@ -1,0 +1,36 @@
+{
+ "query": "caça britânico cai explode País Gales exercício Otan Rússia | caça britânico cai explode País Gales exercício é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caça militar britânico cai e explode em área residencial no País de Gales.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHDl50StBHVkp5EIOsGdybizdhL4FeW2DNsLTXCvjq5PIbRsVwRpVFiqarXMp01OjQYNEC608ONRjP05SI7kgE5gRiHeQBzf_HaOXHSbxMTO2LFQpwp6JDklt_gpJdnucoUFtF2IoDyDltAq5T2jkqrk1d4Fn7zi3KCYJ7vELFooGdxRCTkstcs40ntXkzAuMJcpzOYB0xCB8YDZqEJ5vfpnJ3KQ==",
+   "trecho": "Um caça militar da Força Aérea do Reino Unido usado para treinamento caiu logo após a decolagem, nesta quarta-feira (23/9), e explodiu em solo no País de Gales. Os pilotos conseguiram ejetar e o incidente não deixou vítimas."
+  },
+  {
+   "title": "Caça militar britânico cai em área residencial no País de Gales.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH64DHswSxkRm3ZYvFm9_0X3IlQXpIcQ-FzDsLseoQJIq_cboWP6Z0lhNucx126H5TgNfNGtflVUA3yE24Xa8GAsW7kMYfBGoPPJ4kGIAGymCXnYCdSuWcDrXJccPAUv0CUXMZpF0HJSFk_Mrz7uijpcMkuQbqbDTpntQ6poltu46h",
+   "trecho": "Em um vídeo publicado pelo perfil NavCom24, no X, é possível observar o momento em que a aeronave explode ao atingir o solo. Os dois pilotos a bordo acionaram os assentos ejetáveis antes do impacto e conseguiram sobreviver. Eles tiveram ferimentos classificados como leves. Não houve vítimas."
+  },
+  {
+   "title": "Caça explodiu - Um caça militar da Força Aérea do Reino Unid...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiFUP49ln6mjuYWz8n2halrNwENy3vnKzd-9YUs8AMcYZ2VJJ1SWCrQkB7vczh_Tkk25eqJfMOcf84uXqzjlADI5E1J-ILtq1UsjKpErJBL2fcjxrXopX0ylLwzx5hDV7yO7CrKYbgn2PGHBl6tJrKjsoBLdx2zSjFn816yhO5h7GQfCg_X_WRpmsrVT9o3DW9anWevFDpsT1pb_FV2_6h13scA1rBZ3Nr9fINn0VCY0B9qxfC6ezaO8j-v7LWdk0UINDpE8PFN4pgQpWcEaIfysGSBawxSbVE9mUAS8oJ84RnmGQn-06lXxytYEnYZjZaQA==",
+   "trecho": "A aeronave, um Hawk T2 de treinamento, apresentou problemas logo após decolar de uma base na ilha de Anglesey, segundo as Forças Armadas britânicas. Os pilotos ficaram feridos e receberam atendimento médico. Segundo as autoridades, os ferimentos seriam leves. Não houve registro de outras vítimas."
+  },
+  {
+   "title": "Caça militar britânico cai e explode em área residencial no País de Gales",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6BcV7UvI6SHDhv8sIbseKB04fMUJd7tEwYGWIpSZUbPWyGM7ebIjFqARBLpmfFq8gATVpKUNC1HjV4ETt4btSJXozkUcg4nBElgeCllCHryqHc2z0JAqZQqm-EbDVw3k0TfypdzXymiiIoKPBG6I7C5nBAUsY6CNua1-YEVF1oObPT3Goc0s_u32jo6wDEM2P0a96n_9BXkqMZjKPF7HRaR33mxo=",
+   "trecho": "Um caça militar da Força Aérea do Reino Unido usado para treinamento caiu logo após a decolagem, nesta quarta-feira (23/9), e explodiu em solo no País de Gales. Os pilotos conseguiram ejetar e o incidente não deixou vítimas."
+  },
+  {
+   "title": "VÍDEO: Caça britânico cai e explode em solo no País de Gales - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJHelq0GoJjjCgh7n80j6GN0dJR1csirDc7YjTZYkBTRQm08yzmYgyn-JUeKZpKRX8GR-1415NdWUJv9Cwrg4Zwu3XmGcVHSwr47Uz8EXeEJ4-i_DrBox9sindBvkJHkjMZJThMhmYFV8PfprjX-76COi0fNnx94ibDPUBhBZmNEWsA6gqw9RAf6i9qDf2kg-ZY1pS8nbjJZ0Fr4GgAA4LDOF7RfKYC2rBbQ==",
+   "trecho": "Um caça militar da Força Aérea do Reino Unido cai nesta quarta-feira (23) e explodiu em solo no País de Gales. Os pilotos conseguiram ejetar, e não houve vítimas. A aeronave, um Hawk T2 de treinamento, apresentou problemas logo após decolar de uma base na ilha de Anglesey, segundo as Forças Armadas britânicas."
+  },
+  {
+   "title": "Caça da Força Aérea britânica cai e explode após decolagem | A TARDE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQALquOsx80E4xMgg5CZViErpUDYG8ETpXVg9p5dPq7yuTbzQz-XYHipgHrQC6ykOyK_Zzk4KwGW78nYCAuA6UV3mwMRMK_ibtwP9bxHXYMSZD52gy46jXv0qKvXRsUiNp26uqGZU1L5pcVcoFF5gFQfO_UNkJmxvctyOBiOkHvHwL4_aMKDfc85u6K8EMiEC5oyeDMi81U5Y=",
+   "trecho": "Caça militar Hawk T2 caiu e explodiu após decolar de uma base no País de Gales. Dois pilotos conseguiram ejetar e sobreviveram ao acidente."
+  }
+ ],
+ "busca_ok": true
+}

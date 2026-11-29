@@ -1,0 +1,36 @@
+{
+ "query": "Exército brasileiro Exército dos EUA exercício militar CORE Lorena Cachoeira Paulista Resende | Exército brasileiro Exército dos EUA exercício militar é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Exército Brasileiro e Exército dos Estados Unidos realizam o exercício militar CORE 21",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL22obDg8xFC4lgVRcF9NIvFOHOCfOapcsrCVFv3F9xlNppAS_9LXbi-7fATtKnBEzwH_0r_udDPmtW3JK3ux7u0uumB5J8S6I82oB41h3YtwVLiQmY-sSOFwxcBSpZi7SNVsPLKw==",
+   "trecho": "O Exército Brasileiro e o Exército dos Estados Unidos da América realizaram um exercício combinado denominado CORE (Combined Operations and Rotation Exercise) entre os dias 6 e 16 de dezembro. O exercício ocorreu em território brasileiro, no contexto de uma Operação Aeromóvel (com emprego de helicópteros), nas cidades de Lorena (SP), Cachoeira Paulista (SP) e Resende (RJ). O CORE 21 foi o primeiro exercício combinado executado por tropa dos Estados Unidos na América Latina."
+  },
+  {
+   "title": "Brazilian Army and United States Army begin Combined Exercise CORE 21 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd2QIDD7cgaiM2lGjiMZ99Qkxlbo0JqKcnf9R37GxMq-KZGzZHP6StZ4gZMLcoSWmW30SmUoDQOjrv4rOYqjWAu-Kd1R5lDiwnpJayBJONmfGH4NJpYBCaJvDnI1D238DAuq-HTQ==",
+   "trecho": "Promover a interoperabilidade entre tropas brasileiras e norte-americanas é o principal objetivo do Exércicio Combinado denominado CORE 21 que envolve cerca de mil militares do Exército Brasileiro e dos Estados Unidos da América no contexto de uma Operação Aeromóvel com passagem pelas cidades de Lorena e Cachoeira Paulista, ambas em São Paulo, e Resende, no Rio de Janeiro."
+  },
+  {
+   "title": "Exércitos do Brasil e dos Estados Unidos fazem exercício militar em Resende | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDHFlk1c1KIfbvelMnHbLBD7kx7LWXmS9fHInBnTYHO1xyovkKiPmUNvK6g4m5NqT4NQ9PiD8DRWCmnNjJuJIDH-Os1GUbjjOxGeXIyRyBeK6inqOJat9NXwEp0X27C_0bu2vRL-UYGOzSS9B9L7Pg852fLsrhe4O6BjlK7WOVz-Ub1toQod-rlM7VFSV750s_-MjwxX_yugv5hlIxUTMTs83xrML_8q5cyyIweKkMgPHOfeDe36TGlFutxeVDhDc-2c9-cKFO31MtNm640w==",
+   "trecho": "O Exército Brasileiro e o dos Estados Unidos estão realizando um exercício militar em Resende (RJ). A manobra segue até a próxima quinta-feira (16), ocorrendo também nas cidades de Lorena (SP) e Cachoeira Paulista (SP), com a utilização de tanques blindados, helicópteros e munições reais."
+  },
+  {
+   "title": "Publicações enganam ao atribuir exercício militar realizado desde 2018 a suposto rompimento da FAB com o governo federal - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrWrp1kH9zeoP2Z42R1owI0cu85X2CvuaxgrY6ryfzRAwnQznDWGblQ4N7Ioa3hPIn04g85vjoBC76jWIAjqzqexYSE2025za0V78Y0tu43gfZiQSUcgr04H5uAFT7QyIgWCm7Ro7q",
+   "trecho": "Entre julho e agosto de 2025, aviões e militares dos Estados Unidos participaram de um treinamento conjunto com a Força Aérea Brasileira (FAB), em meio à repercussão da taxa de 50% aplicada pelo presidente norte-americano, Donald Trump, aos produtos brasileiros."
+  },
+  {
+   "title": "Militares em Foz do Iguaçu fizeram treinamento para operação de paz, não ação contra EUA - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxaOquBDWJpwGGQsFgC6LX_WZmsOA_-XtKXy3q4ljDXsGQi_Rk5qJ97Cv37VRf_dYMAaC1jESHnJCaGhDOarI-FpzD6pXADBepFCxv2fWgTqNd9jiALv2Mkx0CM8dJ7wanwW671rxlEO2VnyWJuNIyv_5UDumMRRUmqFsU2l_aUZARUoKDGUpWUJRgE4doySBnmJwETKiTyT9ehnWTXfIgKRQZFMA9CAXIk21cAFEHP_B7SqplEXkBfYikjUVjgEk=",
+   "trecho": "Militares em Foz do Iguaçu realizaram treinamento para operação de paz, não ação contra EUA Foto: Reprodução/Instagram."
+  },
+  {
+   "title": "É falso que militares dos EUA desembarcaram em Brasília; vídeo é IA - UOL Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPFbh9i_R0dvVONUSx3L3sCqPNJBXJH-i0o8B5ff-Uyh38V94OYN97uUXI1MPJkCuQygE2gOAddmL13Yol1fhkcvHsKHmUh-rp6g1OR84O8FxbBiW7FFhw8gw-Sy7_Aszsm8KzY5Jnxc9k3v-dR4WCqcNlCyBCw8BX_rAIEAI2m-snpwA9AkkaLPz_YsEB2Xb_oBJAY_gUMEICHKGP52_qBo_FbavmFOWZbljqBWacJg==",
+   "trecho": "É falso que o governo dos Estados Unidos tenha enviado soldados ao Brasil e que eles teriam desembarcado em Brasília, ao contrário do que afirmam publicações nas redes sociais.Não há indícios de que militares norte-americanos tenham desembarcado no Bra."
+  }
+ ],
+ "busca_ok": true
+}

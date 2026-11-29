@@ -1,0 +1,36 @@
+{
+ "query": "Estado São Paulo 37 casos sarampo escolas capital suspendem aulas paciente 42 | Estado São Paulo 37 casos sarampo escolas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SP registra mais um caso de sarampo e agora são 37 no Estado - A Tribuna",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsaZH0lv4MzlANOJZGeQ6m5Z29ALgzGpcerV5JZPI6OaITekLYC5WruB9AUvDeJM9vIVYL--mt3zIS1tFpLrF04iRr3XSGhIi_s8VrbDVCp2nX7QzgG98Nyhvv2hTw2RKjgfSCPS3c_a0KkxjUgrI_0tcqKwdW7unLWA0g79eKgOBgoQZkEkgUD2PMxbLxMJ2HKxvmrHuO6jIzYgHpc1IS1YD2SzxXHkFUh4EmD7LnOSpzZRTYUfA=",
+   "trecho": "Com um novo caso anteontem, o Estado de São Paulo chegou a 37 registros de sarampo no ano. Segundo a Secretaria de Estado da Saúde de São Paulo (SES-SP), o novo caso foi registrado na capital paulista e o paciente é um homem de 42 anos sem histórico de vacinação."
+  },
+  {
+   "title": "Estado de SP chega a 37 casos de sarampo - 25/09/2026 - Equilíbrio e Saúde - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT08kYiAAxFVaYF9Agv1MAGEn9FUUvIEZ8Jy4SkAMJThY0qrQAAP8CqorZfyPPvccPjQH-qU9Akv0eQpdKxDFIvgRykt1hK3SGFQZMITmexbmxxrWAPpB2H49KwpWgV4W1EMFbfBIqGHWg_fNVN4wGonDGgjHTjnJLtkNzPHs05IxDgXEk2efCNH38lf40DHCbQxcsV2LdIwpQEzsncBsDZ-2LoTLCgw=",
+   "trecho": "O estado de São Paulo soma 37 casos de sarampo em 2026, segundo informações da Secretaria Estadual da Saúde. O novo registro é de um homem de 42 anos, não vacinado, morador da capital paulista."
+  },
+  {
+   "title": "São Paulo confirmou mais um caso de sarampo e chegou a 37 diagnósticos da doença. O paciente mais recente é um homem de 42 anos, morador da capital, sem histórico de vacinação. Do - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEboJ0K66WEeUr63Krck-yf-_hrqxY8uB1hiFr_gGREpTRD1Dv0oKvXJo4lVxlnrm1NC9SshAYpCiY0lYzgOFdap4nI00T1NT4-ptMsm_5bpd64Wwz25uEXBx7xgPMHZS7HJinB839fdSrvG27JVnc7GuPZMTIRrwrY2wLF3puIDkQGsPWMug8mHQMj0JbKE1UN5wGonDGgjHTjnJLtkNzPHs05IxDgXEk2efCNH38lf40DHCbQxcsV2LdIwpQEzsncBsDZ-2LoTLCgw=",
+   "trecho": "São Paulo confirmou mais um caso de sarampo e chegou a 37 diagnósticos da doença. O paciente mais recente é um homem de 42 anos, morador da capital, sem histórico de vacinação."
+  },
+  {
+   "title": "Homem não vacinado é o 37º caso de sarampo em São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3bfQ-20IL7SZa2rR8Uyj93SGroySxoQNNUdFZvJ_EoR-Plm6tAFjhOSL5hmtvPYddZ9CORa6h10JGm6nfZNszBYansiFZhlUdynLqdsGiPTAf2Udxm0hY09YYpTcqLjGgpddB8Qd_2yFcgGXjTpWVU_EWMptp9jj7VOmmiyOjNtJoscdSigU2FlmjOTI2boFykbKGBA==",
+   "trecho": "A Secretaria de Saúde do estado de São Paulo, divulgou, nesta quinta-feira (24), um novo caso de sarampo confirmado. Um homem de 42 anos, sem histórico de vacinação, é a mais recente vítima da doença. A confirmação foi realizada nesta última quarta-feira (23). Assim, já somam 37 casos de sarampo em 2026 no estado, sendo 33 casos de moradores da capital, dois de São Bernardo do Campo, um de Guarulhos e um de Santo André."
+  },
+  {
+   "title": "Novo caso de sarampo é registrado em SP; total no Estado chega a 37 - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENYHejqQ-svm6IrkIHGo4ChL2hCBaPzPIjbToamg_2DSU4vBoyFUacXCTu1zLXY9AQ2RO48zIURAyYOSD0yzVM4JRlAZ7uFnrQzctIR3pVK2u6PqRT5e-Y1dHyVN3jyGCBSDBmum1e1o1r-tlhD7zvXJDnCJSn0PENFtdFx4VWakWdmk5MTSvHYPhautBL8HqgOcFc3GPfrEek-aJDnKIuvgf6LLq7kw==",
+   "trecho": "Com um novo caso registrado nesta quarta-feira, 23, o Estado de São Paulo chegou a 37 casos de sarampo em 2026, de acordo com o governo estadual. Segundo a Secretaria de Estado da Saúde de São Paulo (SES-SP), o novo caso foi registrado na capital paulista e o paciente é um homem de 42 anos sem histórico de vacinação."
+  },
+  {
+   "title": "ALERTA SANITÁRIO: SP REGISTRA 37º CASO DE SARAMPO – 25 NEWS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuDJNEXhvtF0mOjo6Fysp5GpHj7BkLtXv-d0oHnDROudO4C5mIC4FnEILJGxf2tH9l50M1qFd440MJavoZtRAuU4AmyAd2MvbJ3PtydGYfVo38rLekSXQ0b4_vvXpyLsT1485XENW6ZkaZU6aZ8MO0Ig4PVY5TM9-QAuTgf2GzhZstHl0isxk=",
+   "trecho": "Em novo balanço divulgado pela Secretaria de Estado da Saúde de São Paulo (SES-SP), as autoridades sanitárias confirmaram o 37º caso de sarampo registrado ao longo do ano. O diagnóstico recaiu sobre um homem de 42 anos, morador da capital paulista, que nunca havia tomado a vacina contra o vírus."
+  }
+ ],
+ "busca_ok": true
+}

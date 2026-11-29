@@ -1,0 +1,21 @@
+{
+ "query": "Texans property tax sixth highest nation state ranking homeowners | Texans property tax sixth highest nation state fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fact check: Yes, Texans pay some of the highest property taxes in the nation. - Houston Chronicle",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiyRw6C4yj5QKdk0t7j9dXOMi4RJ06UMw4Wyhm3Mi9q7Ey3tn_DBELm17VxhgkTXlrx8qELxzWOsSdnccJ--BZbLqRGnE2lM833Yh3d3zF-uO19IGJ11sBzCQXx0I9F30gJVoUTd2uMeGuf9KT4PBAUFfoKbH6kMBgq7ExnlIefRj0CXTo2Z3xdek15iGGEpfLgIoyyajm5uumN3iD4fUGZdHwLzmiLl3n5bSnSjH3P0ODpPlUmJ0",
+   "trecho": "PolitiFact rating: Mostly True. There are several different ways to compare and rank states' property tax burden. Depending on the ranking methodology used, Texas has between the 6th highest and 13th highest property taxes."
+  },
+  {
+   "title": "PolitiFact | Are Texas property taxes the sixth-highest in the nation?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVWdYt1xfbCYcdm_p88NaFrgJ1ng8m70NXWWG2v10K6LXWePoLJsVeNDKhcrXvFk8IbpXelCV-FgQIOtiCrUUTsHriAdz7qVb7g2RyF_fZuXTZi8LgKUNfmaNaxo1a1OTMFg5znssL25GUD8JnJypzbSFKqIxmZPNb2wPnuF7jQzoXRzWa_rkt1fLB33DuCmsbYUHoDfFCiISEuculehuozxUoQdOHMw",
+   "trecho": "While it may be true that on average, Texas property taxes are the sixth-highest in the nation, the actual taxpayer burden on residents can vary greatly by locality, making the average less representative. We rate the claim Mostly True."
+  },
+  {
+   "title": "Fact-check: Do Texans have some of the highest property taxes in the nation? - Texas Standard",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIH0tVCbvwWpYIoq4RH3zBU4vfCVMz3as1QYLse52gNkqNwy8LWq5sTPe5ty-8CBPBSEUP2AoxU2F95CihlfgjAxzxmJKEGXzK3k30ik7HxMOZNavT09KoYssmoBvCyMIg3o3t5Sb_-gdMOeC-d0KsvTQ0jUA0Lgn8WyAIop7e_h56X5NJA-BL_R938qLrhfdsoKnyqBlkPMpAzcsfs97DRsuprOcX5VY",
+   "trecho": "But has this rise launched Texas' taxes into the realm of high-tax states like New York, California and New Jersey? Does Texas now have “some of the highest property taxes in the nation,” as Huffines claims? … Read the full story and see how Huffines' claim rated at PolitiFact, and listen to an interview with PolitiFact's Brandon Mulder in the audio player above."
+  }
+ ],
+ "busca_ok": true
+}

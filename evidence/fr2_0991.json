@@ -1,0 +1,36 @@
+{
+ "query": "Beber água gelada não prejudica tomar sol não previne coronavírus diâmetro 400 | Beber água gelada não prejudica tomar sol é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caçadores de mitos sobre COVID-19 - OPAS/OMS | Organização Pan-Americana da Saúde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Fb5gpWQQpNiL_FVWIz3ehtZtKIFrTQJfPOB68IXsLRF6YV0HCpwqiYrprwEqAGVtoL0Fj6eqcGNOGuUtF2RFbnzZOXwe071uJGnRbG3Doun3goffMHnnTmxAoD1673jhwQ7AXUEFek7Ejv6L9820",
+   "trecho": "Beber muita água pode proteger da COVID-19? Manter-se hidratado com água adequada ao consumo é muito importante para a saúde, mas isso não previne a infecção pelo coronavírus. Se você tiver febre, tosse seca e dificuldade de respirar, busque atendimento médico imediatamente."
+  },
+  {
+   "title": "Beber água de 15 em 15 minutos pode evitar a contaminação por covid-19? - UFSM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWBnqim0MOkrwE59yQ-ii7aM4vxewm_FTwaibs6KE39q79BrFao7TqFRDUA5rDI2XEiNCoX_rYo_O5G6LeZWctaqoB0ZxfhUGLrmBhSwftlTvTeQSYM5iiXpganp6bfutoLpSsonE4fVPIMIEt",
+   "trecho": "Circula na internet uma postagem sobre a suposta fala de um médico japonês que recomenda beber água a cada 15 minutos para evitar a contaminação do novo coronavírus e de qualquer outro vírus que possa ter entrado pela boca. Os médicos negam totalmente a possibilidade. Assim, beber água apenas mantém o paciente hidratado. A ingestão não impede, portanto, que a infecção ocorra."
+  },
+  {
+   "title": "Beber água gelada aumenta as chances de infecção pelo novo Coronavírus? Verdade ou Mentira? Compartilhe essa informação com seus amigos e familiares. Não deixe que fa | Câmara Municipal de São Paulo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9gvl98q0X4x1RNsickOQSriBr0EgN77WYZdnMNEJX7v0OAx3PfIPDBjJEiGFUX9dzRUzCz7_TdybOHEWXcf6GbNQVykhTj0HnZJF-HLpohf3nVtNt4VheQ2y-MTZJmx5WQtatyR2aTXBhwZ1WW6po0em3NEFKLkcI3F-ehMpX7r0P-DrtXqD0MCROGVhGMKBGXkk",
+   "trecho": "Beber água gelada aumenta as chances de infecção pelo novo Coronavírus? Verdade ou Mentira? Não deixe que fakenews prejudiquem a sociedade nesse momento delicado."
+  },
+  {
+   "title": "Se alguém disser que água gelada faz mal, fique frio: é cascata - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh_CGSb7-YnYyMtt-jG_RaRGX44BrObmwvKQhbADNJua1-7Y8szywhEkqITAofANy4ULrdOB7p8oYUBoBiqLWpf0q2heWJMS8PJhNDUWWwkI4m95xUg8Xsh3IVWkbKyZFVnlf7ZLsqqkIfZVFaL3x6ha0hEuN4jWVq5eKzbxZnOnt4kOmy0KxYYmhEkcO33iGqK_exANpw7xHwAKxEFx90lvWkKTg=",
+   "trecho": "Boato que alega que tomar água gelada pode causar ataque cardíaco e problemas no fígado e no estômago já foi desmentido pelo Ministério da Saúde. No entanto, o Ministério da Saúde alerta que a mensagem é falsa e que água gelada não faz mal. Se alguém disser que água gelada faz mal, fique frio: é cascata."
+  },
+  {
+   "title": "É falso que beber 'água solarizada' possa trazer benefícios à saúde - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTJfimd0gq1TwSYvZZ5xa-2WQdMZMh75kHdBKKUCpMhwOHV2OqkyCkh3_muDHlTdIPgICzenYe07As1DK3O6ST_EeUz652-Co9gynDxRDbDteV54IuObhrDOpNcfGgtmMqfYKCPbSOyckcC2xr88nOZxIdTfm1LxofXB8mCosoABTbFeZyz5b3pBSSPP-7_7uMAIN8hCLGicgdpfF2mQ==",
+   "trecho": "O que estão compartilhando: que a água exposta algumas horas ao sol, chamada de água “solarizada”, traria benefícios à saúde, como regulação hormonal, diminuição da dor de cabeça e da queda de cabelo. O Estadão Verifica apurou e concluiu que: é falso. Especialistas explicam que não existe evidência científica desses benefícios. A exposição ao sol não adiciona elementos químicos à água que façam bem à saúde e pode trazer riscos. Se água estiver em um recipiente inadequado, ela pode acabar acumulando bactérias e micro-organismos nocivos à saúde."
+  },
+  {
+   "title": "Água solarizada regula hormônios e ajuda na queda de cabelo? É #FAKE | g1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTdk8NnhXwQjIEVERSmGUw0G-anG1Uv70EvQuP7ciAX-frFwTkn_UnPqTwV97K0xGUQpkJmMoiqniV5UH5vKcmPj-jnwIJWje2P93nss936pf0pKIMyBMbEipt0cyst985vFpraA==",
+   "trecho": "Já ouviu falar que água solarizada regula hormônios e ajuda na queda de cabelo? Isso é fake, não tem comprovação científica. Tem circulado nas redes sociais um vídeo no qual uma voz diz que ingerir água solarizada, ou seja, aquela água que ficou exposta ao sol, regula os hormônios, evita queda de cabelo e alivia dores de cabeça. Mas isso não é verdade. É falso, o g1 consultou especialistas da área médica e química e todos explicaram que a recomendação é enganosa."
+  }
+ ],
+ "busca_ok": true
+}

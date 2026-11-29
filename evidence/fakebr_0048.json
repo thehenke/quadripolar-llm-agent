@@ -1,0 +1,21 @@
+{
+ "query": "Farmácia Popular encerrada Campinas Hortolândia Indaiatuba Sumaré verba medicamentos SUS | Farmácia Popular encerrada Campinas Hortolândia Indaiatuba Sumaré é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Campinas e três cidades fecham unidades do programa Farmácia Popular do governo federal | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEic0MBHCsfct1pGBk5xzwlhHPDkJI5MM5SEMxMfcbsmYriNzoO3HHAn4sAQ5MJfnbjDVgwAC7rRXP5tH6byYIpDrqdKy5kmwlmfIVQ5eOR2-TNIHKfXrDAecRWC5Clst0s11eZ-bIEwBOCwMJShUD4BzhubZ6y58V3G0knLKLM5bUZPYCQK9t-Vbu5bKsfwa8Y_4RuAPukayIOsP_B-xkqWtlB3AuWldtzSxWh_s_rFB-znxo2FWL4TQ0RC97excsqZ7Awru_xjQ==",
+   "trecho": "Hortolândia, Indaiatuba e Sumaré perderam as unidades. Ministério diz que municípios receberão mais verbas para medicamentos e que poderão distribuir na rede pública."
+  },
+  {
+   "title": "Farmácia popular fecha por falta de funcionários em Campinas - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhvtBr5lnFT9fp63TeKxqwvPZTnfqhVmN9imU-uDsk11D16fHyneFGG5pl6yTz5YKdc_4Fgc5fx7TfpfFx9dQ2aGDoUSr0uxhU6vYtcRIYfrHUmm3ZPpRdupLoF04PevHNHT7rAw==",
+   "trecho": "O fechamento de uma farmácia popular em um posto de saúde se transformou numa dor de cabeça para os moradores de Campinas, no interior de São Paulo. A única funcionária que atendia no local está de licença e a Prefeitura não colocou ninguém para substituir a atendente."
+  },
+  {
+   "title": "Governo exclui 5 mil farmácias do Programa Farmácia Popular por fraude - Carta Campinas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnzNlZicP8KauO1EcChePhFXHJOp96GkEF_lp1JrGxfFDD_qxzkeK1h1yNpchbbIKTX-4_JObfBftegPi0mYkSLgPskGZTjfP3ANgDHwGP-3ptA6cc0bYHz9wMqaAC25hk5weWdmNTGy-TTyVnnsDnLxu-G_8k3pfcgIozIuPy4lpcozzY3s2YO1NBUw1dQD_2dRUQ16zrgjGYCLvn765BjSarETOc==",
+   "trecho": "O Ministério da Saúde anunciou o descredenciamento de 9.180 estabelecimentos que integravam o Programa Farmácia Popular. Em nota, a pasta informou que a medida acontece após a retomada da renovação anual obrigatória do credenciamento, interrompida em 2018."
+  }
+ ],
+ "busca_ok": true
+}

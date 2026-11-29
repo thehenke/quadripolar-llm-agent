@@ -1,0 +1,31 @@
+{
+ "query": "Texas federal spending exceeds tax payments budget surplus state revenue | Texas federal spending exceeds tax payments budget fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "A Decade of Government Growth: State Budget Surpluses - Texans for Fiscal Responsibility",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzKRb1it9I5ZvUwP2qqBBXmD7UYZSk1OpSvG2ojsAH4REeJcNHXWuCQq5V00sz9B2HmG9J4ccdFVYraibj9vlC85fpNx1Q6FICPJGFElSAkZSZQWWx8q92PQUmKN8onwAyFHtMoEEsrIpqs_RaMyMsD_IHhGlYz5Ed-Z7hIwY56xGkAsRxxDEF70uH",
+   "trecho": "Over the last decade, the state of Texas has experienced unprecedented budget surpluses. These budget surpluses are state tax revenue that exceeds the normal needs of the state. Put another way, the people were “over-taxed.” Covering six legislative sessions since 2015, the total available state only (not federal funds) surplus funds totaled $151.7 billion."
+  },
+  {
+   "title": "Texas lawmakers have gotten used to state budget surpluses. That era may be ending.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIDgFdKejodb-7z2t83oh3ut4MW0XSrQsuDKmnN4kZ59Tr16orG3WUwkcwQXdjYRsjv38YQQAOdN0anhYbWnypCDBebj_B996qXwl0YwWqT8SNC-9H0nwE2CF8NXLFrpgRyulc69ERb7qvUkpfXkpFbfQmn2BthXYCOT-FIx0K",
+   "trecho": "The era of massive state budget surpluses in Texas could be coming to an end. As the last of the federal government's COVID-19 emergency funds are spent and sales tax revenues return to historic averages after a large spike, budget analysts say state lawmakers will have far less wiggle room when it comes to funding their spending priorities. Federal funds have long made up about one-third of the state budget, but the pandemic saw a significant increase in those contributions. In fact, federal dollars accounted for 48% of all of the state's revenue in 2021, according to a study of the state's income by King and Baker Institute fellows John Diamond and Joyce Beebe."
+  },
+  {
+   "title": "Texas | Urban Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEieEvd14yFHUm-WvN4bHvqoVR9jGHtqG10XUSkhMuUP5U2ZQz8nKD0xgAXLfTN-ij3Kqqcxo7m5qNLVTcH5I8w6VZaFHLCK5ZFTVD6mSL6L4QqwhROuPhCGcQPnvBL6hbgL362gTeLBiLc5IKnrxuwzh1nf_m9RHxYUqnSqIw-U_c6WznDrfRFal8h52zEnhkGqDY7P-C3BhC-Si9GbvZ9qi-lDgbMeGx6Lpe42azCbG29ELLL0nYnyasHOGgl0Q==",
+   "trecho": "Texas enacted its FY 2024-2025 biennial budget in June 2023. The budget reported $144.0 billion in general fund spending and $321.3 billion in total spending over the two-year period, an increase of 11 and 6 percent over the previously enacted biennial budget, respectively. Under the American Rescue Plan, Texas received $15.8 billion in direct state fiscal aid and $9.1 billion in local government aid from the federal government. According to the National Association of State Budget Officers (NASBO), Texas's total expenditures in fiscal year FY 2025 were $137.1 billion, including general funds, other state funds, bonds, and federal funds."
+  },
+  {
+   "title": "REQUEST: What is the difference between federal revenue collected and federal spending for Texas. How does it compare with othe",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMewJsjjtR-24dWUjYpijD7SX1e-uPugP5vufASScm0hRIXTE1yJGVAgTBgrab_XZgTawIL93yZrEetOEFOTw0RxlfO4hYMUo-Fy6ih8s_AanuAfTyhdq-Z4SzWHpuGk7x7btRhv_taszKIjrIP0oLSj93gFcs6JJHHAXQ3JhchD1TnXhJ7A4OdnAV-M8ltf7WZj3xKBi5L5iYhZ_OB1wD35pTgzl7Fg==",
+   "trecho": "Whether Texas pays more in federal taxes than it receives in federal spending, depends upon the fiscal year. In FY 2012, federal spending in Texas exceeded taxes paid by 43%; by FY 2013, it reversed direction, with taxes-paid exceeding spending by 21%. Basically, collections went up and spending went down. The big ticket items were for contracts with the Department of Homeland. Security and Lockheed-Martin."
+  },
+  {
+   "title": "Federal Budget - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvTf5L0UgX6oH5hzWULWC_45PHFh5UaZwaEQobZ6CWhGxNaQNtVkN-Ke6V141aBQuxmRrwA8xgHMA0OJe4oCBz2Co_DD5NxD7LdRom0XOInjujCvMJM7HNJNc0ZiSJ0I=",
+   "trecho": "California provides $83.1 billion more than we receive from the federal government. Texas? Receives $71.1 billion more than they provide to the federal government."
+  }
+ ],
+ "busca_ok": true
+}

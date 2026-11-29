@@ -1,0 +1,21 @@
+{
+ "query": "Datafolha Rio de Janeiro Flávio Bolsonaro Lula pesquisa eleições 2023 margem erro | Datafolha Rio de Janeiro Flávio Bolsonaro Lula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha no Rio: Flávio tem 44% e Lula, 38% na disputa presidencial - Rádio Manchete",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0LSdhgWTayQ9YSuryi6AkXcDgG2uet60Fhfo9X0u-aA7vlbXa8SJHIJ2baQNnj5EoGur9MJzeFRMWpe2lRTRAWeFPeZu1Tiw5npwvrxSw3FN-ABd7umLM05fqBGy2y70T9JbedNfsASIFCofd61aKR4OHVANS0n-T62DS3CNfh8RpzJAJZbcVPLXYMZJuPOTdzN-zv7_h",
+   "trecho": "O senador Flávio Bolsonaro (PL) aparece com 44% das intenções de voto para presidente da República entre os eleitores do estado do Rio de Janeiro, enquanto o presidente Luiz Inácio Lula da Silva (PT) registra 38%, segundo pesquisa Datafolha divulgada nesta sexta-feira (25). Na comparação com o levantamento anterior, de 11 de setembro, Flávio passou de 39% para 44%, uma variação de cinco pontos percentuais. Lula foi de 35% para 38%, oscilação de três pontos. Como a margem de erro da pesquisa é de três pontos percentuais, para mais ou para menos, os intervalos das estimativas são de 41% a 47% para Flávio e de 35% a 41% para Lula."
+  },
+  {
+   "title": "Datafolha: Flávio lidera em SP e no Rio e Lula ganha em PE; MG tem empate - Band",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6h5hiwIPzjvexcMpAzHCuLzmrKy5fExjBb6GwLQZjPatl2Te1fE06NPSeDI1Ho-VeaZnijb7e6-OtRhxcshbVrUl2cc13EOW6o0AwmxcjeOMn0B0IPaXcprZNqcw9kbg5Sp7tlMaXqB7orrUC4WCgthK4RppGSeW9z_BdbahTzO0CcOEXW_7hz937HYMVnysFnz3Ls58Ke9c9KD-krsSzLQojZppP14ImkEM",
+   "trecho": "Pesquisas Datafolha divulgadas nesta sexta-feira (25) em São Paulo, Rio de Janeiro, Minas Gerais e Pernambuco mostram Flávio Bolsonaro (PL) à frente da disputa presidencial nos dois primeiros estados, Luiz Inácio Lula da Silva (PT) com larga vantagem no eleitorado pernambucano e um cenário de empate técnico entre os dois em Minas; os levantamentos, encomendados pela Globo e pela Folha de S.Paulo, foram realizados entre 22 e 24 de setembro."
+  },
+  {
+   "title": "Datafolha: como está a disputa entre Lula e Flávio em SP, MG, RJ, DF e PE - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd_Pwmrge6tFOGe4dlb88Mh_CngEA5RRVFH1E09As6MVm_-rVogOArLaJStDv_lNQys3HeqqOkG6nmeLL3ttb_0MZaudlDglB-Q3Xz0z5Emgp1zPPRIH52K19X9a-_260r7gElegqpHP7h-ao_0Yr3y4ntnUgeMhCLMA5tYzsFI4JqAzjB4JeZulbT2uWP9n0SuOAbH5GG4E3Gseuhmc17tnU=",
+   "trecho": "Os levantamentos foram realizados entre os dias 22 e 24 de setembro e tem margem de erro é de 3 pontos percentuais, para mais ou para menos. O nível de confiança é de 95%."
+  }
+ ],
+ "busca_ok": true
+}

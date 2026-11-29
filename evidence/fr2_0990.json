@@ -1,0 +1,21 @@
+{
+ "query": "vacina contra covid 19 danos irreversíveis DNA blog católico Mater Salutis Robert | vacina contra covid 19 danos irreversíveis DNA é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que vacina contra Covid-19 cause danos irreversíveis ao DNA - 27/08/2020 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Qj_8MxaTpkWOvakr9Scs2RTl3q8wlEcDc1abXhAZ9ANE8ipGDekYxrSoumSoQAUkH-Q083uUSMIB8S5lj0xPqmLiZ4BRN7xMXLWlhnVoBjVGsyB7kP3AjFVjwce-uwX2BOn9qNW7hmMccoV0ii6d8WrkNF4j4T4GjGx3yfDdJalEtQM6RNWFdInp5KUIlyYc4rjPXB2j19kFa1B1pT-dfq0uMPFokF2z4M8fnhryb_hd5nPJxJ5qINZGJQ==",
+   "trecho": "É falso que as vacinas em teste contra a Covid-19 possam causar “danos irreversíveis” ao DNA das pessoas imunizadas. As alegações são de um post do blog católico Mater Salutis, publicado no dia 13 de agosto. Um texto atribuído a Robert F. Kennedy Jr. trata das vacinas de mRNA que estão sendo testadas contra o novo coronavírus."
+  },
+  {
+   "title": "É falso que vacina contra covid-19 cause danos irreversíveis ao DNA - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRtzVY82qAcPmqeQC4z66BtwUnHmnVeOQwZ5jhmzWboZ3phS3UVAKB8rsVcizeyRDAgp-LuGdqHjKBVVMg-oqMOn16SyhpFNzbN6euL5OzzBXrLoALHBDJZIJ6bqFG7TdcswARQ7QSXo5TedxVubVBUStf0WtlbVesh978ZVtG692o8fOMC9bT47tUjjFDzkdPlMpTckDjrt7MaVnfWNI0q7y_v_oM8FN7l2Q==",
+   "trecho": "As vacinas de mRNA são desenvolvidas para não interferir no DNA humano; não há qualquer evidência de que sejam capazes de causar danos genéticos."
+  },
+  {
+   "title": "Vacinas contra a covid-19 NÃO alteram nosso DNA e crianças morrem SIM com a doença!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Onpgq3zDYjsRxXyKaebKaj9kIPS3FEd0icNY81iRjAq-09mIIaznT01hy7t3wGmdZT11v88q4aq7QEUFS7VyM-PsVVnyYMFqk0Q0rq1AgcfM8uC0nrhPxJn3DIi2IWG9SFHmLtc==",
+   "trecho": "E também é mentira que quem tomar a Coronavac vai ser contagiado pelo #coronavírus. Nada como saber do que está se falando! Neste vídeo o professor Luiz Carlos Dias, do Instituto de Química da Unicamp, membro da Academia Brasileira de Ciências, explica direitinho como as vacinas atuam nas células, mostrando como é impossível que os imunizantes contra a covid-19 acessem o núcleo das nossas células."
+  }
+ ],
+ "busca_ok": true
+}

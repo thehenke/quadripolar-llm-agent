@@ -1,0 +1,21 @@
+{
+ "query": "menopausa sono aumento peso doença cardiovascular estudo Endocrine Society obesidade pós menopausa | menopausa sono aumento peso doença cardiovascular estudo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A relação entre menopausa, sono, aumento de peso e doença cardiovascular - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb6d_jRS4ehVDRCXgXmXknNUMkCKdb_8nvcm7UycT56GKLdfKahyLK2D6_-4pRdvuBT3oMkdnKgHgB-B7jVfozunY9ZLjkFjyj9Zyd18xSKYuTMAwCdi-7Whs5Pyt5rwaRtuXLBfSyYp7DZ2YKtRc1v2zcYUjtQrumbQieIOBYHV2D2z2CJG-yM6d4N6_bV8T3hBC04tqluuu-oINJRDcrAgivoYSchg9pSzQHkHxKbDEneOafiH_tmOZxG1imOpQU-qZ97WjBqoBGQWfA0ocOC_WFIQ==",
+   "trecho": "Trabalho divulgado no encontro anual da Endocrine Society mostra que problemas para dormir podem contribuir para o aumento de peso na menopausa, ampliando o risco de diabetes e outras doenças. A pesquisa aponta que, além da redução do estrogênio, distúrbios do sono predispõem mulheres de meia-idade a ganhar peso. As taxas de obesidade aumentam na pós-menopausa, e um estudo da Universidade de Pittsburgh associa o ganho de gordura abdominal na menopausa à doença coronariana."
+  },
+  {
+   "title": "Obesidade na menopausa: especialista alerta para os riscos e estratégias de prevenção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVUT7kqV2SOEV5DinoPSpf6RMiFiWHSdh4RJjdjM2RuRutOryNQA1dvTgpgkIPzv5dx31-9EbqsyeVoI2yVuFEATVeK9-haQUvioodlZe-_6hXRpc8c7FoCclJA6qlzm5nsehhJSMNXE_Wu10seZxkGRkVO0Tt3ENSh42ShX45w53PERG_U3qRdtGDHyV0rRfbZCBNTJmEYBkOFyBeY8_6FIG0MQLGl_lzmjQHfG2wjDC-1Df84g==",
+   "trecho": "A redução do estrogênio na menopausa leva ao acúmulo de gordura visceral, aumentando o risco de doenças cardiovasculares e metabólicas. Mais de 70% das mulheres na menopausa apresentam sobrepeso ou obesidade, o que pode intensificar sintomas como ondas de calor e alterações de humor. A obesidade abdominal está associada a um aumento significativo no risco de diabetes tipo 2, hipertensão e dislipidemias."
+  },
+  {
+   "title": "Menopausa e síndrome metabólica - SciELO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnzunGn6cwgXzgo0YjIIC7XyuZigx7BQPHT4fmE_1O3OTsAlByBI2B0lbBFvVK1e1Epzg8b6STRkRu8EschJSb9AC6zV1MbxMS59e_IiAoRKWmBemcu_GshVWViKbosovnDakRtfGSp-jPFQJgSxexu7XE1pVE1J5rBg==",
+   "trecho": "A incidência de doença cardiovascular aumenta consideravelmente após a menopausa, em parte devido à síndrome metabólica, que inclui obesidade visceral, dislipidemia, hipertensão arterial e distúrbio do metabolismo glicídico. A obesidade, um componente essencial da síndrome metabólica, também está associada a um aumento na incidência de diversos tipos de câncer. A redução do metabolismo basal, diminuição da atividade física e acúmulo de gordura abdominal após a menopausa contribuem para o risco aumentado de doença cardiovascular."
+  }
+ ],
+ "busca_ok": true
+}

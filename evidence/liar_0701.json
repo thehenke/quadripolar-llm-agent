@@ -1,0 +1,21 @@
+{
+ "query": "Only one president cut Medicare seniors Barack Obama United States | Only one president cut Medicare seniors Barack fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Romney says only Obama has cut Medicare - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKhPAx8umDJ6co_IU04MTbgDrFeP3CAa1QhNo47lfWcvyoNuNwH7aVbViEcExIPLabRdTBew_W_FQKCYLRdKM_MyuA0fQeNIl05iaznCNOkI-TouRTkj9oAa93oRC5R6eUaQSrpdeg_-GDGBXdawzRhhEM6VYaKEPFK3TCqF4u08WHLKkp-eH4LhJ7vbHbULWCNxMuiSr2vBcCA1o=",
+   "trecho": "Romney said, “only one president has ever cut Medicare for seniors in this country and it's Barack Obama.” The statement gets it wrong on every front. The Medicare belt was tightened in 1981 and 1982 under Reagan, in 1989 under the first President Bush and ..."
+  },
+  {
+   "title": "Romney: Obama 'only president' to cut Medicare - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGJb-zF-dXMcTTa8HmXZLEoaB8DBI0PyzqxMJDzxRKVjTcPgdcQQfz3lPNyebyW5YzE5ZameWe6f7qImXH1zHtevvSIClj6CaImc8uPaM9mBHuH-vavgtS2kX4efx1o8gAFbzyqrLERBRgC_5cvR7cAPI2UuJ5KdH_mI9Il9T91fNrn3uSunw4v_HoRNZyj99hrzv1TNedaRFSBHHW",
+   "trecho": "Romney said Obama “is the only president to ever cut $500 billion from Medicare.” It wasn't a cut, rather a reduction in future growth (the size of the Medicare program will increase dollar-wise). And other presidents have cut Medicare in the past, though you can debate whether specific changes to the program constitute a “cut” in some of those cases as well. That's a historical footnote, however, that doesn't affect our ruling. We rate Romney's statement False."
+  },
+  {
+   "title": "Obama's False Medicare Claim - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG853qXJG1v5QxEX30rqLSQGVyCb6OMXFRqPz-Y24keP2VGn0AH-Iom0ucAaCtsjJ1O5CNCzWwuyL8p3q8GBwRBAXNJcZz1ul9sADAGeV_Smb3jVW3vpEJmFpzvNsfAeP74cBlYvKBupM1tlWl5vi7upcO3TaMUHqo=",
+   "trecho": "In a TV ad and in speeches, Obama is making bogus claims that McCain plans to cut $880 billion from Medicare spending and to reduce benefits. A TV spot says McCain's plan requires \"cuts in benefits, eligibility or both.\" Obama said in a speech that McCain plans \"cuts\" that would force seniors to \"pay more for your drugs, receive fewer services, and get lower quality care.\""
+  }
+ ],
+ "busca_ok": true
+}

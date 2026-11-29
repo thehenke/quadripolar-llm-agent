@@ -1,0 +1,36 @@
+{
+ "query": "MPF condenação Bendine Marcelo Odebrecht Lava Jato propina Odebrecht Petrobras R 3 | MPF condenação Bendine Marcelo Odebrecht Lava Jato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "MPF reforça pedido de condenação contra Bendine, Marcelo Odebrecht e outros réus em processo da Lava Jato | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSm3yp9WKIISnanTw00ncMLuzVE9MPPS9p2rS2jjSGN_NbCtZwN_F-nKdbcfWvn5hjPPB7YjjVLH2J_iO8jBfI0YiBLRupHiEaw1jBS0GPBrR8E8KHPgfZ_8pXA5PdghJ2NJl4GXIVDfz_2epqrfMx5Oshehg7fC1Sr--aQJMaSGW0MKlXyhSFuF6dFbLiknBtIZVGII29sYVmZOzhl6k2m-IA4so3YO3T3wvzOOVyJtNlP8eZuSK5tE7YDnjjmgOCdTd0quqVzECRyOgYNQCUYg==",
+   "trecho": "Ação penal investiga pagamento de R$ 3 milhões em propina da Odebrecht, para facilitar contratos entre a empreiteira e a Petrobras."
+  },
+  {
+   "title": "TRF4 confirma condenação de ex-presidente da Petrobras Aldemir Bendine por corrupção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDJUmbtD3_EsHMV66vznpj5QYKkhovqzNzdSQE2DitwIsLhkjI3Kyf8PlKFile6q1qw81NDMbteBhm_wisy449zr2BkaTU2wKH--rau8yeDBjOh5BpekoWa-Ms7zXRTHk2-5D8exHz9KW8L3yc5zi3aGjb7QppSe1mMOBcfpWauvWIjCSf7b-4WOXGPRjD-bA==",
+   "trecho": "De acordo com o Ministério Public Federal, a empresa Odebrecht teria feito o pagamento de vantagem indevida de R$ 3 milhões entre junho e julho de 2015 a Bendine, na época presidente da Petrobras, em decorrência de seu cargo. Após o recebimento dos valores, o réu teria dado início a movimentações internas na estatal com o intuito de favorecer a Odebrecht."
+  },
+  {
+   "title": "MPF pede a condenação de Aldemir Bendine - Tribuna do Norte",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBbbDY0-ClqRnggHVEJ95E-GWdkpExVm8y3PtfjGmjCGa0oRA4SwAB-UZmbgljPJHy7g49CFm_beaDW7hbZEdRk4i7ZL7xIF2r43pYwLHtdrUJaVrh6lnYHB3rgQrMs7rcEwUlPu_WP0WCy9_zAHtoNzKmRxhk-g653Pt5pyCZaNabeXgIoIeH6tQB",
+   "trecho": "A força-tarefa da Operação Lava Jato pediu, em alegações finais ao juiz federal Sérgio Moro, que o ex-presidente da Petrobras Aldemir Bendine seja condenado por corrupção passiva, lavagem de dinheiro e organização criminosa. Bendine foi preso no dia 27 de julho do ano passado, alvo da Operação Cobra, 42.ª fase da Lava Jato, e foi denunciado sob acusação de ter recebido R$ 3 milhões em propinas da Odebrecht."
+  },
+  {
+   "title": "MPF reforça pedido de condenação contra Bendine, Marcelo Odebrecht e outros réus em processo da Lava Jato | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY-QzSUmgnEZdc_Mve3bu1N_rb54c-SolGMYTkEFk1j9RGvbP-EyLvjaTLOL3V_WnqA7jIJAlpraE_OlT2aDks8Ga-uIzprii_gRmZEffFtAZdf1sUqMyYVT33Iwm2raSlA9wzyZHZovwQ_sI_7gMxQvPa48JY81yY1HxT0QHFQEyICr-b9wklZ7VYGA2Br9s1csw5MOGBTZxAfbI-LRs_RiOu2mezQigGUImmJCZWlGdRBzd_-GEiVUyuAfppBy5JemjjLBv3oy2mO53GcC2Giw==",
+   "trecho": "O Ministério Público Federal (MPF) reforçou o pedido de condenação contra o ex-presidente da Petrobras e do Banco do Brasil Aldemir Bendine, do ex-presidente do Grupo Odebrecht Marcelo Odebrecht e mais três réus de um processo a que respondem na Lava Jato. Entre os crimes citados pelo MPF estão corrupção ativa e passiva, lavagem de dinheiro e organização criminosa. A declaração consta nas alegações finais, publicada no sistema eletrônico da Justiça Federal na tarde desta terça-feira (30)."
+  },
+  {
+   "title": "Operação Lava Jato: TRF4 mantém condenação de Aldemir Bendine por corrupção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeLh4JhPrJLPEAK6GbbC1eO_GQolkN84sl7J-lI0uZdNFQAE2MziOePmK7dBXjbm5P7q1ISFwO50Q-VN5XtAOEUyDgpNXnuOSvxfoVzt1aW-RbLOjuU1MntuxscXQTd_w5PBDjU5U0g0-sFECpEP3uyG_J_eK8SJ6n48_lnBMXMZSIiVPPat7ySqVnHc7C7_E=",
+   "trecho": "A 8ª Turma do Tribunal Regional Federal da 4ª Região (TRF4) decidiu hoje (19/6), manter a condenação do ex-presidente do Banco do Brasil e da Petrobras, Aldemir Bendine, por corrupção passiva, absolvendo-o do crime de lavagem de dinheiro. A pena passou de 11 anos de reclusão para 7 anos, 9 meses e 10 dias. O julgamento da apelação criminal no âmbito da Operação Lava Jato foi concluído hoje, após pedido de vista do desembargador federal Victor Luiz dos Santos Laus."
+  },
+  {
+   "title": "Propinoduto desvendado - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk2Ri4SSAPI7q3evoOKRuES2e-evjejgrOdDKL8UGUp_shl81Ba7Qp2j53uMUiJAk0AC9zyLVCmQVQCoXMEc8gUhssLRe7Q8W0AzfWfTEO0UJiG65xSDFx3c0yW7XMkvceGQ4-Ugu0I4hvIUhrR4GLa42xLYQHH1yV3yWLw_XHUj_nUrvOshF46NzdNiHFXWtvRFnv4vF4l1w=",
+   "trecho": "Marcelo Odebrecht e Otávio Azevedo são acusados de corrupção, organização criminosa e lavagem de dinheiro. Documentos indicam que recursos saídos de offshores foram parar em contas de ex-diretores da Petrobras; empresas negam O Ministério Público Federal denunciou à Justiça os presidentes da Odebrecht, Marcelo Odebrecht, e da Andrade Gutierrez, além de outras 20 pessoas, entre executivos das empresas, operadores e os ex-diretores da Petrobras Paulo Roberto Costa e Renato Duque."
+  }
+ ],
+ "busca_ok": true
+}

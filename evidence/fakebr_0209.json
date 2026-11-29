@@ -1,0 +1,36 @@
+{
+ "query": "candidata DF direito se dizer parda concurso público autodeclaração racial banca Justiça | candidata DF direito se dizer parda concurso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É legítima a avaliação de heteroidentificação pela banca examinadora posterior a autodeclaração do candidato negro/pardo para concorrer às vagas destinadas às cotas raciais em concurso público? - TJDFT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVgy-J4ddnb0Azwzqps0itKwgC-eBw1rIbfPy7qMJbMnd51IbX6ekhCTtevCktqFwBCzSvaF2T_C2I9PGdcFXMBoNcDsGKYrlCES0cvHPiwA5YWyvk9qDd0QHdhUbB_fEAICjRw7Jncmdrn-EBLbr8PbnaZmGKrzLoGay6t8O2aSAsZtEF9fs1fj6YztMaih_GzvDpqEJNmg9yoUjE3RWGQq1t1F1Ckbnd3wF3hko2zVZAcuxKbnBRuybDF9PgzNZ3KF3GvEBC0UC8fEeVut_3Eaajczi6NbJfH_QbSkmiHXFjncqQZl08etPepH_izPvuGBJ-KxH__mgmO4mC2SDRHUBLPuhbmx3Re2ew5z5g22v6Nwaju2aVI9osNUx0bQ8_RVuS9Z0Os1a9-V8cTwN33UyE6Xtd7NEGrT6fDx3tiS3D1E4Hvs4yNqqvAGPOculPQ2iaAJXuf8K3DfM8LwbNm7VCahuaBkCDsQpT7Ur6GmbmbGcjdFnRBukCb0VH8jllF4g=",
+   "trecho": "É legítima a avaliação de heteroidentificação pela banca examinadora posterior a autodeclaração do candidato negro/pardo para concorrer às vagas destinadas às cotas raciais em concurso público?"
+  },
+  {
+   "title": "Candidata do DF ganha, na Justiça, o direito de se dizer 'parda' em concurso público | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN9xH-iuRLMj93jtuMceCn7GZ7xWBKmqkZmKR2L9lfCamHVYXLvo5D7b4WGltADRGrsdNr6Ui2KVNxv4Dy_LXxYGhTTR8WqsI2M3t0aM0uHSYyNBzQINPcKt0cYi1Yvbnzty06NOZUEsI9IrPBr5nqOKCzT97zJ40pYBvLQ3zloMvG--oSt03oaEWzx0iHxE_yqPA1cxyYd0qqVts0eYsImhixioQ6FwI7CbSQkQ3FqbEkerkcfXhdJTYk18Tbbeo=",
+   "trecho": "Uma moradora do Distrito Federal ganhou, na Justiça, o direito de ser considerada \"parda\" e disputar um concurso público pelo sistema de cotas."
+  },
+  {
+   "title": "Justiça garante direito de candidata a concorrer por cota racial em concurso público - TJDFT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMd6h1Irln_WDsOT9f-9wY8QA2AQvE-XtjlN_GHAC6vDg4BmF2bAAmwHHJ_wUSIYUl93PEt_4Uvr_sJcJngfA9xw6QG3R1hBP0phrTF-f4NPS44lwKhqaRWVh5tMp-5Ya9vhHPhgcxIf5fFRP75Ad0Gujf6sKyYKIpqBGC8cxenZKj9RpWwZFGj5BblWtFlOfcQh5pe3r-7raZOUJhn5mu2aib-R14JaRj-tC8wfefgXr9I5mNXUY4koKfjsh28-boVsV4kOHkWpAyVTEjIkS3i8SPONp7Rg==",
+   "trecho": "A 2ª Câmara Cível do Tribunal de Justiça do Distrito Federal e dos Territórios concedeu segurança para que uma candidata, anteriormente eliminada do concurso público para técnico de enfermagem do Distrito Federal em vaga destinada a cotistas raciais, permaneça no certame."
+  },
+  {
+   "title": "Candidata do DF ganha, na Justiça, o direito de se dizer 'parda' em concurso público | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfoTXbN2b45H4TxAHPZCin-n1A9mL77sbwK9pIqzGksNFUkFkGTV1ycWQ393H0f_H1TfUxsmAhNN8xByNMVRjKyCMdyzfLMB5KonPtSnJ-VT-Diif9M0AK86RQIBb1GJycWSGJmCI1_EK8GalhAUMjdqT8eccd3ZRdePFq9K0wadAZSGhUS-rMGd8cZRwThzkd5iuIHDcA4pai3Ndg6oU8PBblPX3zINypah8YpfrX8PW-nobW1hYVAU5lIqHw42s",
+   "trecho": "(October 07 2017) Candidata do DF ganha, na Justiça, o direito de se dizer 'parda' em concurso público. Vasti Gomes, estudante de direito, afirmou que sempre se considerou parda mas, por muito tempo, teve medo de se inscrever no sistema de cotas. Ela é filha de mãe negra com pai branco e se considera 'a mais escura dos irmãos'."
+  },
+  {
+   "title": "Candidata excluída de concurso por não ser considerada parda consegue nomeação",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEseaZOKeGuAfvSXPe0iv0IlIHWNo_gMXZseRugC8YIL494hY6Md4x3zUUVz5QRg5CMq8CU8dyk5m_Otx1Zj-JkxvogN0VyiR6HosB6hFFJVlmXquzUazPN0LqT1IvFe5xuKNMiD-baid5z3VO5iPXd1shSGS57JIYkX0H_UzwMgfxuJ_466WinvT_f3BoG88E1VL0qW4LYnOtPmCz-VKGeC0WSdT-SYlYBjkIYLzoFhcUci6A",
+   "trecho": "(May 31 2017) A 1ª turma do STJ garantiu a nomeação de candidata ao cargo de oficial de controle externo do Tribunal de Contas do RS, ao confirmar decisão que anulou ato administrativo que havia cancelado sua inscrição na lista específica para negros e pardos. O relator do caso, ministro Napoleão Nunes Maia Filho, entendeu que os requisitos analisados pela comissão não guardaram relação com o que estava previsto no edital e nem com a lei Estadual 14.147/12."
+  },
+  {
+   "title": "Approved candidate accused of racial fraud at the TJDFT (Federal District Court of Justice): What... - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkx83TzlBPFhUpvK2pi2ojAgguvb3dVQGF6r-jyXdRHB3mJs3YNkiSinOz7CtRjYmFD_1a6QgDyGqcnek288mDZbeGbUhLvky6mpvKEclTx_lWJKxJctr22s70IekoBaLbKYfYiWg",
+   "trecho": "(January 05 2023) Este vídeo discute o caso de uma candidata aprovada em concurso do TJDFT que foi acusada de fraude racial. A candidata foi reprovada na autodeclaração pela comissão de heteroidentificação, mas posteriormente teve seu recurso acatado."
+  }
+ ],
+ "busca_ok": true
+}

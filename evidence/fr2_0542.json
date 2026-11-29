@@ -1,0 +1,21 @@
+{
+ "query": "modelo mais preciso sars cov 2 coronavírus 3D animação biomédica estrutura vírus | modelo mais preciso sars cov 2 coronavírus é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Modelo 3D mostra estrutura do coronavírus em detalhes; veja vídeo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZDatVoaRdoHxmX5SQfo5CJ6rlTeJ-W-jz_mqCuj5Mr6d4MTBel7XZ3JledAxmezO8dFLoOnaB_VpB2B7JsLXM3vxpXM_tkIo7nL1FsyyRbG48xJmhcCIfMqukx1fRm6F8MD4bnqY6u8acozJg4QiRIXnKvyM3reA2Y4Fb4FUeawFGQ4aoSGzIUmuwtmVelPRNH5qBerywTv9H_Wxv1ZIUkGIblp_UabJ6MEQvwSIN47vr6WK0hRaoZ6WgmZguKtYp8LHpd4fdGpMN8cRbxEKXnV8VLWyWxayMYeZG4m98jQ==",
+   "trecho": "O estúdio especializado em animações biomédicas Visual Science criou um modelo 3D que mostra as estruturas ampliadas do vírus Sars-Cov-2, o coronavírus. Segundo os pesquisadores, o projeto é o mais preciso até o momento, contendo as descobertas mais recentes sobre o organismo."
+  },
+  {
+   "title": "3D model of the SARS-CoV-2 virus at atomic resolution - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVzqm3s98le_jhWV7KtmwCESk2Xzlu2Ty3fjlBOs7A2pEpIZFqH6FqpdB9KLqvEBLvlcRFoSUrZ9e9g_Q5huWHvPH8dp_pWhl71xRlxZ52B73ALBSIP3Pog3A2lPoJfNrUKpYg==",
+   "trecho": "Biomedical visualization studio Visual Science has created the most detailed and scientifically accurate 3D model of the SARS-CoV-2 virus at atomic resolution. The model is based on the latest scientific research into the structure of coronaviruses, as well as input from expert virologists involved in the research. This is the most accurate model of the SARS-CoV-2 viral particle currently available."
+  },
+  {
+   "title": "Modelo 3D do vírus SARS-CoV-2 em resolução atômica - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgYHfMhiqWE4IH1OQoBxiGvfz2uJ_TPYiu4e3cgUymnR9mT-aYtfWMe_fSXK-HMvJ6aV3Sy1whviRm1LeCSAAay3f7v17kDnSA0bO8ILaJ0q0OwX70fE1k0tcRlvnwljhoe3trQw==",
+   "trecho": "O estúdio de visualização biomédica Visual Science criou o modelo 3D mais detalhado e de maior exatidão científica do vírus SARS-CoV-2, com resolução atômica. O modelo é baseado nas mais recentes pesquisas sobre a estrutura dos coronavírus, bem como na contribuição de virologistas especialistas envolvidos nessas pesquisas. Esse é o modelo de maior exatidão da partícula viral SARS-CoV-2 disponível atualmente."
+  }
+ ],
+ "busca_ok": true
+}

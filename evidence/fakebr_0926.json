@@ -1,0 +1,21 @@
+{
+ "query": "Alexandre José da Silva idoso 80 anos primeira vez cinema Teresina cadeira | Alexandre José da Silva idoso 80 anos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Teresina: idoso cadeirante vai ao cinema pela 1ª vez e emociona a web - 180graus",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxiM0D6VQs4OSpzc8t4Icfd3t9bzzYHTec8oXLuV1Wm_uS_X58WkwHnnCKVE6L97t7w5Wcw9VZBaKXwv-d9V5sfNdmUxz336EnY2LxrvryuovXPN7plQfXrqIWZSYZc6ZrI_KYu4ZjAzITl5169gQknP-zfmYD765Uq5mU0jC5yMOSKPacBMBt7M3EzKy6hdnIh3Pdqa5tML7v8dnS",
+   "trecho": "(March 15 2018) O Maior Portal do Piauí. Seu Alexandre José da Silva tem 80 anos e emocionou as redes sociais com seu relato ao ir ao cinema pela primeira vez. Ele tem dificuldade de se locomover, e sua a filha, Rosany Caetano, conseguiu uma cadeira de rodas, que lhe permitiu várias descobertas, entre elas a ida ao cinema."
+  },
+  {
+   "title": "Aos 80 anos, idoso com deficiência vai ao cinema pela primeira vez - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEL16uxUVn4h6zzYwh9vnnDojsWzGRfn4gpMAGNjtPVxK-xYQM8havtieOua4ldooh3BxeBxAOr8X0_NYLJBqwlLiM13ObJiNWaTVR3B1QtOYoq8_u0LnR2yVdWyRPKEjlC04mz38Tq4uzpEJK7WzKMU8Yr8xklwstiF73wBhlru4Sfr-WCfAfstcHw5dO6bQkJ7usJkuM1x09CjLADBAG6Z5qKg6P8-xf8Hpp",
+   "trecho": "(March 16 2018) Alexandre José da Silva, de 80 anos, e a mulher Hosana Maria de Sousa da Silva, de 68,na primeira vez no cinema. Foto: Imagem cedida por Rosany Caetano. Nascido na zona rural de Landri Sales, a 377 quilômetros ao sul de Teresina, Alexandre José da Silva, de 80 anos, foi ao cinema pela primeira vez nesta semana."
+  },
+  {
+   "title": "Idoso com deficiência comemora ida ao cinema pela 1ª vez aos 80 anos: 'nem sabia o que era' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_4xIjWdTtCRXpgf3JL_IlGKLKlVtlYadstjz2TwXuK9Al5BiA_Apu-BWPJQREu28fVqhXXguvAOgcj1s9dtCRAOMII8Tt5BNpLxQw6Xk7l02kXA5UK8-NktBuU92ySpwuRPHInYapnbBvLzHM93GvODTmS4nFuINFg6xw4p7lGlOueto4eXhLHGF_skQVdLZITtUlkhe5ngMYa5A6uAn94Y6YRt-5wEBPKBKbqRvf8EcWVEbSYsYVzUFyG68cpZ7znH4=",
+   "trecho": "(March 15 2018) Alexandre José da Silva tem atrofia nas pernas e não consegue caminhar desde os 15 anos de idade. Com a filha, o idoso já visitou o Zoobotânico, Parque da Cidadania e o circo pela primeira vez."
+  }
+ ],
+ "busca_ok": true
+}

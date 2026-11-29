@@ -1,0 +1,21 @@
+{
+ "query": "Trump encontro Delcy Rodríguez Venezuela Casa Branca Washington visita oficial Estado | Trump encontro Delcy Rodríguez Venezuela Casa Branca é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Trump meets Venezuela's Rodriguez in first face-to-face talks since Maduro's capture - TRT World",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHupmldAhJXlhjXfgz-R8FPszYl3Z6t61jLh-KADM5g-S0uYzmICkEfczSuu1bUmQk03Jkq2rmxaC2AoU02dk6Vnwt_y8fap5YIpN14b4fMr3K2xzlA3YVY4ra8Ki5OrXRul1FsyJqj8g==",
+   "trecho": "President Donald Trump met with Venezuela's interim leader Delcy Rodriguez on the sidelines of the UN General Assembly on Tuesday, according to the White House, marking their first face-to-face meeting and their first encounter since US forces captured then-President Nicolas Maduro in a January raid."
+  },
+  {
+   "title": "Trump meets with Delcy Rodríguez, who describes the meeting as \"historic\" - ara.cat",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-10kQ_-_l6G4vZIyY01O3eZLkj68UPMCjJzqX2-I-TNX4PZ0_3bcrIxkdRhsi6vySSAYOAtlsErM6ZbwmfgseehAMNbaV-xFFXI7uwCkXuAd0885o8_jhUVmaUdi19ywKG9S7eaodkY4Q2qLUkUjp0I9FjQnvfd4dZA1AVtkzpygPNEVryMFYtpXRNcccFtWZNdt0hMPnVz3ScOJXKR7Q7K1_zAR95dPo9fi8iQZ9Bw==",
+   "trecho": "The interim president of Venezuela addresses with the North American leader bilateral cooperation in energy, mining and security, a few kilometers from where Maduro is detained."
+  },
+  {
+   "title": "Em Nova Iorque, Trump e Delcy Rodríguez se reúnem pela 1ª vez - pleno.news",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx8fTUatoPUkBqThNoVqe_6zuSZR2goxA36XGnclvr0lRuWeSgPouWVx1R3mu7GtOVfI5m7wEn8qnkgUhVRZy1bSWgiVQufUjFdha1bNoZmn_4Ty8T2chkU_TXz_FCiol_VpNttzQVnXjYmx7ClrZ76HbR3_gh77VI_4WMAN4xzxMuiqfIMpm2Blt-k2_KaIMlScsGdZHvMmzPR-t4rA2qgsDpRenvkku8k_A1",
+   "trecho": "O presidente dos Estados Unidos, Donald Trump, e a presidente interina da Venezuela, Delcy Rodríguez, se reuniram nesta terça-feira (22) pela primeira vez em Nova Iorque, em um encontro que representa uma aproximação inédita entre Washington e Caracas, confirmou a Casa Branca."
+  }
+ ],
+ "busca_ok": true
+}

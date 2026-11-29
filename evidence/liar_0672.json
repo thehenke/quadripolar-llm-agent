@@ -1,0 +1,36 @@
+{
+ "query": "Republicans vote income tax hike payroll tax capital gains tax dividend tax | Republicans vote income tax hike payroll tax fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "ICMYI: WSJ: \"Republicans Effectively Voted to Raise Taxes. They're Fine With That.\"",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVTXHoHNQKpnLNkekquNWYjNbbDkr8aVfyOCE_0f24zj9zunAdDLL02ntLV7EXXLoD7XuzbDlFHyvIOLbADvabhHaEeCdLKVVMAK5VE8I57d-ndo9e_aT_DtwALecad3_9cPNRAAXpXKkiM19u5L21xngipYdRj9UjYWmidbOUTmxi-yh8LC63FciMMo3oD8BCGJOuKgaMgYM6tcVw6OSZ49jjrFangxf2CUxfMek=",
+   "trecho": "(April 29 2023) Republicans finally found a tax increase they can support. The party, united for decades around the view that net tax increases are unacceptable, on Wednesday advanced debt-ceiling legislation that would raise taxes by more than $300 billion over a decade, according to official congressional estimates."
+  },
+  {
+   "title": "Republicans Advance Bill That Hikes Taxes For Working People And Cuts Taxes For Billionaires - Don Beyer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJYkBTHmvJ9RWJVv10Zhv3MSfT_mDjfV5mWxRyJ5AoaZAdNYJ8QZhKwxEfP1xrGwsUM9ALZl8KDtOuOoI-twyfsn6LXLf1zMuMJ7-TkPq_PGyCh66Um2WsfPcXSGTWXTm2zI58wRtlu-dFx80azG6eqBTa6qh6LasuJbA=",
+   "trecho": "(May 14 2025) At the end of the 17-hour markup, Republicans advanced the bill on a party-line vote. Distribution tables produced after the beginning of the marathon markup session by the nonpartisan Joint Committee on Taxation (JCT), Congress' designated scorekeeper on taxation and spending, showed that the most benefits of Republicans' tax bill would flow to the wealthiest people in the country, while the lowest quintile of the population would see a tax increase beginning in 2029."
+  },
+  {
+   "title": "Republicans Have Long Opposed Social Security Tax Hikes - Here's Why That May Be Changing | FinanceBuzz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDJYB2yYLa2vko-GU5ttDHhhrQAlwPk2AQt2rzCF-oH1sSyjgK5xPPWQrdMbQkngdP9HxN5UHoW2BROA8YBJsMZi09MTRUbLEgW2CXVdYVSKXmt2c6mV6IitXnfd3ApjzaO_4yIIlaSMHboBX7zkRMabs=",
+   "trecho": "(September 17 2026) The pressure is on Congress to implement a solution to preserve Social Security benefits for seniors, and legislators are responding and changing their stances on proposed ideas. In particular, the proposal to lift the Social Security payroll tax cap has received rare bipartisan support, with some Republicans breaking with the GOP's long-standing anti-tax-hike stance."
+  },
+  {
+   "title": "Fact-check: Republican super PAC ads falsely claim Democrats hiked taxes for middle class",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErJ3qn9i4Qasyy2vDU7Nlj5PeLrurcvPDQKWqPOCyAUIVWueR0VTiaKOQwznsFMkelaVohXgz90Sj3eX4nX4uY93oX763cP8z2DgFBd9Yw2SAeDWXOTocM1r3vTG-SHQRGnPAZzw11ypn8TFugLdB1g4nV3lhvyhJ8fM6LpLdLMYcp8eiwu7-bgVpp1JDvh4AkwzmVXreRwZInytpbGj2JkWvx7Cc1bEUZtt0dFV7Bj9R2KDFj4QDCbtUvoA==",
+   "trecho": "Two super PACs working to elect Republican congressional majorities this November have launched a barrage of ads that falsely claim Democratic lawmakers voted to raise taxes for middle- and lower-income Americans. These lies have already been disproven by independent fact-checkers. One ad, released Wednesday by the Congressional Leadership Fund, attacksDemocratic Rep. Dan Kildee of Michigan for his August vote in favor of President Joe Biden's Inflation Reduction Act."
+  },
+  {
+   "title": "False Tax Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrPwBmbduVn2nZvGlkrdwKaIr3SbnuQ1FrJiJeBXReb7N0c3y5TfW2NEvq72ao5G1YiGfupjSkJ49zd8yJeJYCnBXhvmFYn7kujTzomZgSOkaG_SKuOVCHiRIl3RIN9yciIkHmjb0iuz_KtgrY",
+   "trecho": "Some of these figures aren't accurate, and none of these increases took effect on Jan. 1, 2014, or had anything to do with the Affordable Care Act. And the claim that “not one Republican voted to do these” is false. Here's what really happened, and when: The top income tax rate went back up to 39.6 percent over a year ago — for singles making more than $400,000 a year or couples making more than $450,000."
+  },
+  {
+   "title": "Return of the False Tax Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnTv-DkppyUlFAdPW8jaryGTsVPejraUrokqpM_59SykqsHhPCigYmXiQVsbfJaiwqEB5pl53qC3zrPb0kjMHrzMv25pkKROwhKaX0wKDDa19pQjPlTYoE6IzYKsPnGHTSe5O9Zi_VkP4VYyiVuleU2lC0uoulIvcGEao=",
+   "trecho": "That is happening now with a viral email that purports to list income tax increases that take effect this year and that “were all passed under the Affordable Care Act, aka Obamacare” without Republican votes. We first wrote about this email last year. As we said at that time, “Some of these figures aren't accurate, and none of these increases took effect on Jan. 1, 2014, or had anything to do with the Affordable Care Act. And the claim that 'not one Republican voted to do these' is false.”"
+  }
+ ],
+ "busca_ok": true
+}

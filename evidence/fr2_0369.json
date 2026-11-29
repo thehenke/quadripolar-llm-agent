@@ -1,0 +1,36 @@
+{
+ "query": "Bolsonaro pediu comando PF Rio Sergio Moro depoimento superintendência política | Bolsonaro pediu comando PF Rio Sergio Moro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bolsonaro pediu comando da PF do Rio, diz Moro em depoimento: 'Você tem 27 superintendências, eu quero apenas uma' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGiUh57_9ry7Qdjy-YsAbXAZN3vDHFBkGZU-DNyO38cXZgH-U6CBNwQnqgfjmGUnukzloeUjHCl9hNLoptc5nas_l7ilxM3f5xAhyeromEMEsRvJ7u-auItd7dxehnWl6pGZmpz0mcn3wEXkcsp4KK0D1MbWyPxRe_e85FmZ0PLtD-227k-3hgpCTLSnxmOXoiKgrlOTt5JwYr7w3sI1_DG1ibwZJ0SLaloBuDC1mXa5AJNnuc8Y2DtOfnOA16xOfXM6bdcyp3M5RTv_G8PzJkxGomCdo=",
+   "trecho": "O ex-ministro da Justiça Sergio Moro afirmou, no depoimento que prestou à Polícia Federal no último sábado (2), que o presidente Jair Bolsonaro disse em fevereiro, por mensagem de celular, que queria indicar um novo superintendente para a Polícia Federal no Rio de Janeiro, estado no qual o presidente construiu a carreira política."
+  },
+  {
+   "title": "Quero apenas uma superintendência da PF, a do Rio, disse Bolsonaro a Moro segundo depoimento - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbUVcrnWD5DAI5q-ZwMtPrYrKRKenRabTAUX2RFQ3QySTwkJ56yfFJzwRwhTZSdRugt5OzyfoCYoBlIRlVfa4plIuDxrUMxrpmM69CHNt9Crt7l9w2Ovk0cnBhmLrLiPY9oJudAq_HnXpfkTjue2ScV9HgUZdFPPKk35YxkrDzmkp5eDYUJzOltd4VVOVLHSxfawiica1ed-Dcz-FyyTGLYXjBTjYPiz-KDUOV8BcnO6dTxWkbC4fWVoCpYvY=",
+   "trecho": "Em depoimento à Polícia Federal no último sábado (2), o ex-ministro da Justiça Sergio Moro afirmou que o presidente Jair Bolsonaro pediu a ele no começo de março deste ano a troca do chefe da Polícia Federal no Rio de Janeiro."
+  },
+  {
+   "title": "Moro disse à PF que Bolsonaro pediu troca na superintendência do Rio; leia a íntegra",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSuTkeHECaadIo0MWnK2FJMBzdZhb0Z8zC-B6e_aAjDomN_lt8WbnsZG6GhWYAQXnX8-M9jnT9kmW8oJVB9WIjeRYD6CJD4B72MT9j55uUKWGOgM45eolA5K-lWch4hI3CFjeJDDVFLLx0RrNYnsBzDRr0dhjHPz17pJQDM-V04yP9MoY5i1QhmjL0OLxpoHCNTtkUaI4WK8KetZqWAMy2wBkoUoUWMovUmFf6A_XW3A7Daz9mnW6JzagLZSQlqw=",
+   "trecho": "O ex-ministro Sergio Moro afirmou à Polícia Federal que o presidente Jair Bolsonaro teria pressionado para uma troca no comando da superintendência do Rio de Janeiro, segundo depoimento obtido pela CNN Brasil."
+  },
+  {
+   "title": "Moro diz que Bolsonaro pediu direção da PF no Rio; leia a íntegra - Jovem Pan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPGldtB7o64hQlhpT-e8olYCs-w07D-ieeHw5QUdcYUPbkNT7-UmH6-m-_9htA_E21IxK6fvvIa1YydoNGcd5CHjtw9pIQRO89ZDd_2tarw2oPvFrg-TD_lKv-LcA8yJ4H_11m74n_CCVAQPw6ZpLSQMvqcHmIfWAqHqnIOj5NDRD3QoEuLv3jcQ==",
+   "trecho": "Em depoimento prestado no último sábado (2) à Polícia Federal, em Curitiba, o ex-ministro Sergio Moro afirmou que o presidente Jair Bolsonaro."
+  },
+  {
+   "title": "'Mentira deslavada', diz Bolsonaro sobre acusações de Moro - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-xb3OKP7IsnxeU-vlnJyjP64HVH4MAMt4TbPdPtY4mNvrx2Swo0rsNxlTkcex9AzLd1fgXpmqMGX5HDH2dlURYqR3IYL5Ua-zZ7piv4q_ltVhodVvhN0uniEu1Mn29mdmy7h7hU5MAlhFDOSrbQlTDVXjwvv9Pe3epiFSHfMXWeerVzcjCLlHcmTBAhOCIDBjlt3Yb1oxOOM=",
+   "trecho": "O presidente Jair Bolsonaro (sem partido) afirmou nesta terça-feira (5) que as declarações contidas no depoimento do ex-ministro da Justiça e Segurança Pública Sergio Moro são uma “mentira deslavada”. A CNN obteve o depoimento do ex-juiz à Polícia Federal com exclusividade. Bolsonaro também mostrou mais um trecho de sua conversa com Moro no WhatsApp para rebater o ex-juiz."
+  },
+  {
+   "title": "Em conversa com Moro, Bolsonaro usou inquérito das fake news para defender troca na PF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVMQpzzW1MJKFxsyikpRzQwUfl0uqMyv5n3WE43th65MlVquSejQNCcKkXLFUo0iaWoyZiVGyG-ByizIJzV3BtGHJ2hRjVtkJpBDo-j2B7n2_EW1hAfcbCcgZB4ryx66CztxsItvrta3ZQpkex2Wsk1VfJP10PD3t8iS_oCp5fjxvtoc0Pb5bG9lwmdOaAYifahD0h7fvTHBUuKj1VAnCvGUvYhsJdocVum_DfTnucBkD41pREgI3JX8374bOVh4vzg7w=",
+   "trecho": "O ex-ministro Sergio Moro (Justiça) mostrou troca de mensagens com o presidente Jair Bolsonaro que indicam que o mandatário queria substituir a direção-geral da Polícia Federal, entre outros motivos, devido ao inquérito das fake news que corre no STF (Supremo Tribunal Federal) e que teria como alvo deputados bolsonaristas."
+  }
+ ],
+ "busca_ok": true
+}

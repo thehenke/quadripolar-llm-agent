@@ -1,0 +1,21 @@
+{
+ "query": "lista de compras Dilma adenosina lidocaína midazolam quetiapina amoxicilina Secretaria Administração Presidência | lista de compras Dilma adenosina lidocaína midazolam é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "RELAÇÃO DE MEDICAMENTOS DO ESTADO DE MINAS GERAIS (REMEMG) 2018",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe1cl84WP2YeuaJojYvLOWnepeiheW_BL59Fi-eCeiZL6keqJvs_BGCJTLrJH6KQv8_Tb4M5dJ3cMi0yUtReyPtF5YfYDHkQfHiGRHv6p8GE0svXVNEpCPgx3MZrMAd3g8UO9C4Jbq3Zjxdtqeq3M0gY7zxI_OsBg6TNfBPxQvhWJ6UaLCNGWYzPf76VjRrUAa8Mw=",
+   "trecho": "O acesso aos medicamentos do Componente Especializado ocorre nas Farmácias das. Superintendências e Gerencias Regionais de Saúde, mediante deferimento de processo administrativo de solicitação de medicamento. Informações sobre os medicamentos fornecidos pelo SUS, tirar dúvidas sobre a forma de utilizar os medicamentos e receber informações necessárias ao acesso a."
+  },
+  {
+   "title": "RENAME-2022.pdf - Conass",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIJ8Pm91O1GMNp7pFRCgcCyZgqxwngG602e4ZfvqhrqAKeHepti6ueYXw-OSVQqUdqSMmVjcWZdS-XJqpCd_46xzmUMC_CNvRinJilWcUUsXyHf0WCcvzI-dY8NS9JYJsodWg9hl1xYmm8ZEukmEltfVENRwFKkFeL2aFAXHy3",
+   "trecho": "2022 Ministério da Saúde. Esta obra é disponibilizada nos termos da Licença Creative Commons – Atribuição – Não Comercial. – Compartilhamento pela mesma licença 4.0 Internacional. É permitida a reprodução parcial ou total desta obra, desde que citada a fonte. A coleção institucional do Ministério da Saúde pode ser acessada, na íntegra, na Biblioteca Virtual em Saúde do Ministério da Saúde: bvsms.saude.gov.br."
+  },
+  {
+   "title": "Relação Nacional de Medicamentos Essenciais (Rename) — Ministério da Saúde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHovPd-xOZH_qQjp8ZqL-iAtCmJlYLbQSYUFGUTlHe5ALLLorAA6Q92bYFMqDcXHSqI11JrH3MbtlApthv4HDHfh8kGEC-VNw99JuNYevdcKWzxQU3afKfbXvpAn5CmzFDfBp3iaU3oUBkJj4pEahweeWfJ",
+   "trecho": "Entre os recursos disponíveis está a ferramenta Rename em Tempo Real, que permite consultar informações atualizadas sobre medicamentos e insumos. Com filtros por nome, tipo de financiamento, forma farmacêutica e outras categorias, o painel eletrônico permite acompanhar alterações na lista e consultar informações de forma organizada."
+  }
+ ],
+ "busca_ok": true
+}

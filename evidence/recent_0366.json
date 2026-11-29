@@ -1,0 +1,21 @@
+{
+ "query": "Setembro chuva 10 vezes média Centro Sul meteorologistas tempo instável volumes superam | Setembro chuva 10 vezes média Centro Sul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chuva já supera recordes históricos de setembro em várias regiões de São Paulo - Notícias Agrícolas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_3hiZczF_baUoTrbB_r1seAlCy1vHGbtEwesVYu1yvRw11xy2-A_j7b-tiMO8ODU7nf7FyDJEhNriiWIp1LwGo6OJ2zYf9JWuY51TZQKaPPcA1M25loz4QosxLsRmDpuNHvT5eomv6T7L7vAQ4UharByvq5mWcCLpgGMLIfZ2KIPHzz6WGFZyQVFv-Eorp4sIKdvqQ9GpTRWOc_NHU0hiBF7bmewgTEVJTkOcCXJTN3tzjrHTNZV8ltC4A_mS8SNKaf8fVpnQ5z_j2R42fGpkgg==",
+   "trecho": "A chuva que atingiu partes de São Paulo no fim de semana já fez setembro de 2026 entrar na lista de meses mais chuvosos para algumas localidades do estado. Nos primeiros 14 dias do mês, estações automáticas do Instituto Nacional de Meteorologia (Inmet) registraram volumes que superaram os maiores acumulados já registrados para setembro em diferentes pontos paulistas."
+  },
+  {
+   "title": "Centro-Sul enfrenta sequência de temporais severos ao longo de setembro - Agro2",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVqm7viePcZUvEpwX1z7Ko1I3uO3qsQSTytY6P5Hs0aHtX695wxLqdlQ6X0imMP_ZS4alqmq5hB3wb-eKkHRTjpVD_a4Hb-hboIDWATHWhe0fhvxlvBIznQNNJnz1DS5CHyWYNuEOwziAe_QX3AArZ4PF9GCXFdpKNMUH9jctIkbmnUOlabitCEkxglar_7gC04wGVpDn06XqMpBiVHfcVTCqCacc=",
+   "trecho": "Chuvas intensas, granizo, vendavais e tornados atingiram diferentes estados, enquanto algumas localidades registraram volumes de precipitação acima da média histórica. · Chuvas e temporais severo em setembro."
+  },
+  {
+   "title": "Setembro tem previsão de chuva acima da média no Sul e Sudeste - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECCu0g659xUqNEQykypA-M7yLeRifS8S-dDjdfjQAobR-3EnkpeVcsHnZaCZz12lGOGqfZqTerpQ466HQRbidjfuICIRl6KVmakshDw19KvWvkBkfiMYlmm977M-eF_TLghx5QPVaZbscPtu47oBDvZtQ46qdx0zuOZzxhr2AeUpiHOfEQppDIW8D8kfeMceYAoQk3_43mvrHDtlnaDp-FlgwTbaqVVGUKefSnWYoDoyAXtPY7qCBfySZN",
+   "trecho": "A previsão do Instituto Nacional de Meteorologia (INMET) para setembro indica chuvas acima da média histórica em áreas do Centro-Oeste, Sudeste e Sul. Em contraste, volumes abaixo do esperado devem ocorrer em setores do Nordeste e do Norte."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "governo Dilma Rousseff reajuste gasolina energia elétrica gás 2015 inflação PIB Copom | governo Dilma Rousseff reajuste gasolina energia elétrica é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo reajustou combustível mais de 200 vezes em dois anos - Assembleia Legislativa de Minas Gerais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4DaEvz77ZfUaf-Z3G7DOhSSnO-FW6ZWNSIFQ4pexZr-fpfCsQwMqTvR-FvxoJKvi7waJylD6y93MrUTPywySnFmwWd_zsn3zPIcBk5cORAE5rI8wD67NF9CTP1Kv7GQREGFuVCawxxUZsmAUyLB9pH-_iUXomVkgUJIMvPscQX5pJ-KC7R5AumPFharZt8WnadjvwMpq0V-LQwhJL2Wn2PLRUrRSxUqS3Rrk=",
+   "trecho": "O autor do requerimento para realização da audiência, deputado Rogério Correia (PT), associou o aumento de preços da Petrobras ao que chamou de “golpe”, iniciado com o impeachment da ex-presidenta Dilma Rousseff. Ele defendeu a greve dos petroleiros, afirmando que é um movimento “pela defesa do Brasil e da Petrobras”. Também fez críticas ao Tribunal Superior do Trabalho (TST), por considerar ilegal a paralisação, bem como à decisão da Petrobras de promover, em plena crise, mais um aumento no preço da gasolina, de 0,74%. Por fim, lembrou que no governo Dilma a gasolina custava R$ 2,60. “Hoje, o combustível está a mais de R$ 5,00 e com briga nos postos”, afirmou."
+  },
+  {
+   "title": "Para Figueiró, Dilma mentiu sobre situação econômica durante eleições - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwa6UwC9tFrmWCQEPh-XNBIo-JpQdj7iqu8-Ewb4K5C1-EwzQPsPCm16wQadrWKZPpPxzjeX1eWh9i09vD8K-057i7Xbe0g0BTyOiBt4Clp5jtqk9b78EWsPB3N5EGnhIYFUda9_ouiGsEQ4KWYgBNW4TUqnb-QmAEnIfAuvQqCL1hdjl4-2fIKw25Ldt2ayLqDOE-cAQ-FmsHKuvN5dl3QjcmYdQSPLNLQFZ5eWQNfyScDpYYrPzE",
+   "trecho": "Figueiró afirmou ainda que o governo também escondeu da sociedade, até o segundo turno das eleições, várias informações negativas como o aumento da miséria e do desmatamento. Além disso, acrescentou o senador, após o pleito, Dilma aumentou a taxa de juros, o preço da gasolina e anunciou reajustes na tarifa de energia elétrica."
+  },
+  {
+   "title": "Opinião - Chegou a conta da demagogia - Alesp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQeWLzZvJuhPAgP35o3D6t-K8m-auvmedQKdyC2rnV7OcKH0Z5m80w5oQcqBiOAgGoIPs8ETcH2LPnWxKjfEj3Pr0YVSHDEEWuf3Be2db7Pt060Tt5XiN8FnH9qkOqQnUkNeGJ7OU=",
+   "trecho": "Depois da decisão populista, demagógica e irresponsável de baixar à força a conta de energia elétrica em 20% no ano passado, agora o governo Dilma Rousseff ameaça jogar no colo de todos os brasileiros a bomba com aumento de imposto para cobrir os prejuízos causados ao setor elétrico. O rombo chega a R$ 5,6 bilhões."
+  }
+ ],
+ "busca_ok": true
+}

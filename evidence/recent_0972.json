@@ -1,0 +1,21 @@
+{
+ "query": "pesquisa álcool brasileiros saúde ótima boa consumo bebidas alcoólicas | pesquisa álcool brasileiros saúde ótima boa consumo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasileiros se sentem mais saudáveis do que são, diz pesquisa - 95 FM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6uQrJ5zamO8KFYW7d8wxxvux6OgD8w2rexLQbEiz4qWvitfh6Mnd8JDGXva5IJnn8KGpD81UZeUePGt26JnIjj3GQZbtcJfLqLA2oclP0GehR0Bg6UCpHEHIGADNHpdrJBNY6LXXz9kADb7jvULyNUVqm0_qm_kc9At9XCnMxK0F6t0uy8gZcrWIEAoFkhE2MJ-LGotkimyBWmiEvIg==",
+   "trecho": "De acordo com o Victor Piana, entre os que mais consomem álcool está a maior parcela dos que consideram a própria saúde ótima ou boa. Essa percepção chega a 64% entre quem bebe de cinco a sete dias por semana, contra 58% entre os que não bebem. \"Esse paradoxo ilustra o perigo da falsa percepção de saúde. A socialização e o relaxamento associados ao consumo frequente de álcool fazem com que a pessoa confunda sentir-se bem com estar saudável”, diz a pesquisa."
+  },
+  {
+   "title": "59% dos brasileiros avaliam a própria saúde como boa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRVAJELGsi1RYrfMRyqpHnk_YVq5a5zOKv3pcZydFVWV_xtQWI1lp7l_J7ft7aSQKoIgjqQlaIdL91Voz-KsQsh0hX0Hhq-jgzIreozqQ448YiyL7tj9isbZQblZ_E1I0EzoCq8afoXhS4fLK6eke1Us0NWI_7Mfn80wPRylEiorTTbz7ntylOR7eXrynhZOJTxfLp1xgN2jhrBZEOQ6_bUnhMLDNSw5FYmk2CHu37FNBWvw==",
+   "trecho": "O consumo frequente de álcool também chama atenção: 64% das pessoas que bebem de cinco a sete dias por semana ainda consideram a própria saúde ótima ou boa. Especialistas alertam para os efeitos acumulativos do sedentarismo, da má alimentação e do consumo excessivo de álcool."
+  },
+  {
+   "title": "Brasileiros dizem ter reduzido consumo de álcool, segundo pesquisa do Datafolha.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtAon0t_0qlhEX7tpQfjIoK7Z8p8oSkQDzoqeSpQSVrWziVSYme-bDQYNHroS7c3Um5DZZCWBAnompSGeGTSEWXhXf7JJ3tKUIHz5axSVopVXiioL2CjBWf3HBQYWaTGeMsTKfpSyucx0_aHr3LdsNIsOQLH3_np12YQFMgvk66pXPHcOj_FgXPcpwUe8DpBHbKwot3kiSAlX20xr9u4yq3ftiLfP9xtw0gTdcumKKRiyaYqPmoH6vG1O6OGl05acBo5f9wbI1BPNDRHfT",
+   "trecho": "a pesquisa mostra que a maior parte de quem consome álcool bebe pouco de 9% tomaram até duas doses na semana da pesquisa de 6% ficaram entre 3 e 5 doses e apenas 10% ultrapassaram 11 doses na. semana. a maioria dos. entrevistados. 81% afirmaram consumir bebidas alcoólicas na medida certa o levantamento também revelou diferenças de gênero entre os homens. 58% dizem beber contra 42% das mulheres o álcool é mais presente na rotina de quem tem renda acima de cinco salários mínimos e 34% dos que não."
+  }
+ ],
+ "busca_ok": true
+}

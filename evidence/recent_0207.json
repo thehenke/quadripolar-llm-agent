@@ -1,0 +1,36 @@
+{
+ "query": "TSE e Título download dia votação Justiça Eleitoral recomenda antecedência | TSE e Título download dia votação Justiça é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TSE libera download e primeiro acesso ao e-Título no dia da eleição - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkSdIcu17hacr4HLKt_-Cl5XTtZqhb0DPQEduveST3peOJ5ETHTytRmbSWO1vn5VpFrGtJhhYhJdmkqbgvNFACuz9XdiWmphej15aIk32JnAYsw0TWmDb4XsPyEEsMabLXasIQf6pL008HYlpIVbEs3vyaVr96qYkEfusGsmzetTjCwGqkdZ-3Bvnn2JQwZhmGweE6uodzvJrUGqeW5-CAwOv48hlqUyiZUDhEKMORtY2cS52pbA==",
+   "trecho": "O eleitor poderá baixar e ativar o e-Título no dia da votação, tanto no primeiro quanto no segundo turno das eleições de 2026. A mudança foi anunciada pelo presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, na quinta-feira (24). Em eleições anteriores, o download e o primeiro acesso ao aplicativo eram interrompidos no dia do pleito como medida preventiva para reduzir a sobrecarga do sistema. Segundo o TSE, o aprimoramento da infraestrutura e o monitoramento do aplicativo permitirão manter o serviço disponível nos dias de votação. Apesar da mudança, a Justiça Eleitoral recomenda que o eleitor faça o download e a ativação do aplicativo com antecedência. A orientação contribui para reduzir a concentração de acessos e permite conferir previamente os dados e as funcionalidades disponíveis. O aplicativo e-Título oficial pode ser baixado gratuitamente nas lojas de aplicativos dos celulares."
+  },
+  {
+   "title": "TSE anuncia que e-Título poderá ser baixado até no dia da votação - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ZqQUJW8MHFoq4xDfxFOOyLv0scGc23L8nYLBzp9DYlYBSf7FwRi37Q5vlSfh8J7fc2KkjkS_aA4bWrmDtiLMstuF7EVOyrZ79Hb5xRxhMJT1oNsjIgNhP2QYC-fUl0vzXs7Fmkh_iaxDPLk2gzvZoYfdmSpiASaBXPzBcfR9n8yszM-hAh7meimS8Im9yQE8fYSLgD6szrVwfaQwPuOaWk8vHTk8IgthM-IIxCKmIhlcscKaetwm_KHyyKzwSHU",
+   "trecho": "O Tribunal Superior Eleitoral (TSE) anunciou que o e-Título poderá ser baixado e ativado no dia da votação nas eleições de 2026, uma mudança em relação a pleitos anteriores onde o serviço era interrompido para evitar sobrecarga do sistema. No entanto, a Justiça Eleitoral ainda recomenda que os eleitores baixem e ativem o aplicativo com antecedência para evitar concentração de acessos e permitir a conferência prévia dos dados. O anúncio foi feito pelo presidente do TSE, ministro Kassio Nunes Marques."
+  },
+  {
+   "title": "TSE vai liberar download do e-Título até o dia da eleição - 25/09/2026 - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLmHDFOuIoibWovrqxyu-w-lGDjaF1FeKa3PHFdPp4SW9cDS4MNqAy_7XnPqQYrnnoQWSt52GaL0fJisW8d-dSmdnoJlCpDA9szCrSSJY8UWZhg5r0ZuPWnyN8yr2tkTuIxR7bgYTa98jUhjTQT4GXfParNAAPMyoG_Dp53bfLFxDE3css22hFaK7Ai9RA2h34kTJy4FLFkmpBW7GdO61tZWmznKc=",
+   "trecho": "O TSE (Tribunal Superior Eleitoral) vai permitir que eleitores baixem e façam o primeiro acesso ao e-Título nos dias de votação, tanto no primeiro turno (4 de outubro) quanto no segundo (25 de outubro). Em eleições anteriores, o download e a ativação do aplicativo eram suspensos no dia do pleito para evitar sobrecarga. Apesar da liberação, a Justiça Eleitoral recomenda que o eleitor baixe e ative o e-Título com antecedência para diluir a demanda e conferir os dados cadastrados."
+  },
+  {
+   "title": "É #FAKE que aplicativo e-título do TSE é vírus espião",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO4AWMh64iwrfmwrDcYjj6Pd1wQ-3p-AiqD_-KhhT7IaeYvRf0zsGww1fE09b_nd4rTxCS2Bh30v9mHeRf3lZBaMUihMiCLVQy4fx7zfXwAcrry2ST2FPvpyXUkBrA6AtRLgxdc5fntbnC4WX_bFZJGaPPVgRQhtrgyK_-SVfDdrTSdk5PIGFCc0-n_V9Hxi23YgvrTCKU1n94dxE_Y2vCI1Ncl1SLUlv2XQ==",
+   "trecho": "Circulam pelas redes sociais postagens com a informação de que o aplicativo e-título, do Tribunal Superior Eleitoral (TSE), é um \"espião\" de celulares por conta das permissões solicitadas na hora de fazer o download nos aparelhos. É #FAKE. Selo fake — Foto: G1 2 de 3 Selo fake — Foto: G1. Selo fake — Foto: G1. As autorizações de acesso servem para autenticar e salvar documentos e justificar voto em dia de eleição. Todas as solicitações cumprem as diretrizes da Lei Geral de Proteção de Dados (LGPD)."
+  },
+  {
+   "title": "TSE desmente boato de que e-Título seria aplicativo espião",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwgT_mnjOK4VQq_8ykkIKyPuRcF407p0yCxFcA8W9G4ZmobMEFibyZvNb35eVCfOmOec8ctHLqvMy5OW0GqC1mroMiBdSHD77l4VGEWb8DDYqcFtfPbj7PE8V-85Oewo38u66pq8yuyIPi31kGllleEjWoGpWOcREHetEm5zh0syQSuYXAyfrg2vyydHX_HyI0Ix3YiRxw",
+   "trecho": "O Tribunal Superior Eleitoral divulgou uma nota na qual afirma ser “falsa a afirmação de que o e-Título seria um aplicativo espião”. O boato estaria circulando em diversas redes sociais. Folha de Pernambuco. Notícias pelo WhatsAppReceba as notícias exclusivas da Folha de Pernambuco pelo nosso canal. Entrar no canal. “Importante lembrar que o e-Título, bem como outros aplicativos da Justiça Eleitoral, observa as diretrizes estabelecidas pela Lei Geral de Proteção de Dados no uso e armazenamento de informações de usuários”, informou o TSE."
+  },
+  {
+   "title": "TSE desmente boato de que e-Título seria aplicativo espião",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBR1dPE4Usx2xGAufR11HhRgdX_0Qww8iRqKWMfDMIY4vagob-EDBGzcimZ3ov0oDdiFCcKSGydsoz2aA3mFE5sJOIV7oZo3XavgTtgQdNKCYWbRcYEAj2PSbOK02y7Lo1MzmJU4I=",
+   "trecho": "O Tribunal Superior Eleitoral disse hoje (13) que é falso que o aplicativo e-Título seja um espião. Esse boato circula pelas redes sociais. A Agência Brasil explica que o aplicativo respeita todas as diretrizes fixadas pela Lei Geral de Proteção de Dados, no uso e também no armazenamento de informações de quem baixa o programa. Lançado em 2017, o aplicativo permite, por exemplo, consultar o número do título eleitoral e o local de votação."
+  }
+ ],
+ "busca_ok": true
+}

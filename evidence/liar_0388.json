@@ -1,0 +1,36 @@
+{
+ "query": "Donald Trump ISIS not our fight statement conflict declaration | Donald Trump ISIS not our fight statement fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Donald Trump declares 'war' on ISIS. But Congress probably won't. - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf4NPkhco4phKSyrLv2Gre7l3treqDPLFrQpnq4GOrjoO5leia2vtN-t_Q7jkO6eBjrPdzCiQCi2ccWHszb5tj8Vk_KJG1khoXGfU4bNBmcs1PTY9PoVBoaEcL9cefLJmc0P617JL_JGqLpn5pN0ueojRXulRxJDy3GbmEHzow6KVhZCozfXprFgOeu7-k18p8LhfEt5MiAku66zj01i7J5Ajuqf5DQV4-XYIQb61goSfI-opdPvUrfyoEPalCqCFqkyV0oBOXuzI41OYVhA==",
+   "trecho": "In the hours after the Thursday night attack on Nice, France, Donald Trump called for a major shift in U.S. foreign policy. Asked by Fox News's Bill O'Reilly whether he would move to declare war on the Islamic State, a.k.a. ISIS, Trump answered in the affirmative. \"I would,\" Trump said. \"This is war. If you look at it, this is war.\""
+  },
+  {
+   "title": "AP fact check: Trump prematurely declares victory over Islamic State group | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZy-KxwsTZEwonxqVc_fyVhvepatG1wuwSzlzWYxHkXtpolQyzs4gYLupqSOoZeZJWVvQ4E9ycUA3ywieAKbv8BBiGQMrpxxXVyA6NCvUKClE4Qotsd_sVzJ_O_fteVh6bfptk57N6yN3ZvwBDKzyst2m5neiyI1uWco351G8imGNKeA8xMjSCs-as4XlChvJT9VdcZfFDGKU_mPmJ5EwaAfz9CABnLkr",
+   "trecho": "President Donald Trump is declaring victory over the Islamic State group in Syria, but the militants remain a deadly force, and U.S. partners warn a premature U.S. withdrawal will allow them to storm back. The U.S. commander-in-chief made the announcement in a tweet Wednesday, using the surprise declaration to justify a sudden decision to remove all U.S. troops from Syria, a policy shift that caught lawmakers by surprise."
+  },
+  {
+   "title": "Trump Declares 'WAR' After U.S. Soldiers Killed In Syria Attack; 'Will Hunt These Savages'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1mN2HqHARrlJ53TZpNdQJtS8uX-CTo3xYpz6qAmCMvoqIQfgFbooxh5gdQX5AqzVk41pAN1HzrxMc_ZlbE3zXpFSKNs0tol3v-jUxF3p47U21QObEmsJRnL_FHaaMonZ_pvmLZQ==",
+   "trecho": "U.S. President Donald Trump issued a stark warning of “very serious retaliation” after U.S. service members were killed in a deadly attack in Syria. In a brief press statement, Trump confirmed that two soldiers were killed, and three wounded. A translator was also killed in the ambush by a lone ISIS gunman."
+  },
+  {
+   "title": "Fact-checking Donald Trump's 'major' speech on the Islamic State - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_WnyQRKk-uPqiaJA8lUXSFDG61zzFYvJlZyhc0VaaNupkSvSnjRbzxo93troL-iJvDqnW-EXD2tvxWTVMhI7m7SUmTuEfiuzMqUev31BGvLZYk01RWHkjQMLHJ1giYa0p0IhDnMT0-ywhUuO17X0Nlcs6jjqCK9eZ1O3CMNIuz5S4-Yl8pRULJN2gu-oKhBLJIzQiz_ms5JbDyyRIgGC_hPRot2tGGEciapoJr6FU34XPvYY8PLI=",
+   "trecho": "(August 16 2016) Donald Trump traveled to Youngstown, Ohio, to deliver what was billed as a “major” speech on how to deal with the threat posed by the Islamic State terrorist group, a.k.a. ISIS. For reasons known only to Trump, he continued to repeat false statements that have been repeatedly debunked in the past. So here's a roundup of some of the more notable claims made in the speech. As is our practice, we don't award Pinocchios in roundups, but readers by now should be able to tell the real whoppers."
+  },
+  {
+   "title": "Trump's False Tweets on Syria - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJjPfMuHX0WztBE42kEYk7Vte5BOaQGK5D7r6FOrrAo9dUksSaos-YKR1e7Q7cezp6CQHvJrGkijMqRk-N_H8h5oJu6FGIOOHgc9wIkddYU77n5d8CiOjCvilVfxkOEP1LH9-fB-7JcnKvng3E4w8a5WvCXNevtc40",
+   "trecho": "(October 10 2020) After announcing a withdrawal of U.S. troops in Syria at the border with Turkey, President Donald Trump tweeted incorrect statements about the conflict. On Oct. 7, Trump claimed the United States' involvement in Syria was originally supposed to last “30 days,” but experts told us they had never heard of such a plan."
+  },
+  {
+   "title": "AP fact check: Trump prematurely declares victory over Islamic State group | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdrvXd3YKnL-xyb-e5zfNIzGBfAoxFQBWRb9JcQDFImADVPW0Mg9rjgdMbXD8w-MRDSLN1ml6NGvEmFMMieTWUtkfgIdIEiRQPuwpP3i1vxYIhGHK9xW6S_WZg_4FAOQhtVXaTldCiMvgcyxMJ9qEoJzVIrX70LwqNC3TkEfNhQk-lgAQrB_Q9YNmdz4-UifGJZr5AdTaqWvIeVzAklIUDWugRNvG3QYh7",
+   "trecho": "(December 20 2018) BAGHDAD — President Donald Trump is declaring victory over the Islamic State group in Syria, but the militants remain a deadly force, and U.S. partners warn a premature U.S. withdrawal will allow them to storm back. The U.S. commander-in-chief made the announcement in a tweet Wednesday, using the surprise declaration to justify a sudden decision to remove all U.S. troops from Syria, a policy shift that caught lawmakers by surprise."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "query": "University of Wisconsin Milwaukee student faculty ratio 2 8 second lowest history | University of Wisconsin Milwaukee student faculty ratio fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "University of Wisconsin-Milwaukee Overview - College Factual",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTdq7BKv-cRA2m4MdTPWPv3p5cWihJIC3wH5r5dn8SmpQbaNLGUYM7G2mjOi3xfjdvOjqcp9HwHECJhvwUWOlsrm7RT2IQ1jN2Jt0RueeO0a7VZXUrqUaGeXNxgPL6vohn-5XzOUMswN2KMYPjiE5LgNK06rBILCAuVyERgIoxohnUwPzG",
+   "trecho": "... With a student to faculty ratio of 17 to 1, University of Wisconsin-Milwaukee is about average in this regard as the nationwide rate is 15 to 1. While this does not translate directly to class size, it's a good indicator of how much time professors will have to spend with their students on a one-on-one basis.\n... The full-time faculty percentage at University of Wisconsin-Milwaukee is 63%. This is higher than the national average of 47%."
+  },
+  {
+   "title": "Facts & Figures - UW-Milwaukee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw98V5hU5Q8niGAgOpOv5Xp48lano_aLVL7tq6mLqZbq4VzMGFnM9gMcvsmLW5hv2ihWnw0WyYvoeLgRAhXLvNPR_9jXNuzVglAnb2i8vHl8DW2ka1zAKSmw==",
+   "trecho": "... 17:1 student-to-faculty ratio.\n... Total enrollment: 23,104 students. 19,217 undergraduate students; 3,887 graduate students; 3,213 students who are fully online; Students from 72 Wisconsin counties and 50 states; 85% Wisconsin residents; 43% of undergraduates are first-generation college students; 1,244 veterans and military-related students enrolled, more than any other Wisconsin university."
+  },
+  {
+   "title": "University of Wisconsin - Milwaukee (UW) - The Princeton Review College Rankings & Reviews",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_PBxH50lN7aBtKpwZ0SFCxXHw067U_XAtm3gcnkTw2FeZGk1qk0vr7RR4fy94rBPVshrs40flZZEVeH1vhYaggfhZ5p2bJ-CL7o5MZqactdykDmgvXCaldSCigP-hmAvE7ZNUendO5SpRgUGRerqLv15yR0leKux8TrAf1SkqecmCZOWpPlRLVw==",
+   "trecho": "... Student : Faculty. 19 : 1.\n... What the school is known for: University of Wisconsin—Milwaukee is “a large, economical, urban, commuter school offering many good programs,” including an architecture school that “is probably the most prestigious at UWM” and a “very intense” nursing school."
+  },
+  {
+   "title": "Scott Walker way off in saying University of Wisconsin-Milwaukee has 2.8 students per faculty member - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR0mMCf4VJghGZ1l6pt1sVh2cutTkcc8vw5K4QqW1Psb77I3ByRGzm0db-hnIeQZ-ybBT3AXkfZwtbn19Fz0pVbsrhvI7-aHdBhGOosTamC3q0wWqDdBEmkyY7nL6fYCwLH-BFsVkCBtcpHxHNEpnbSJw6M99K7CGOTbhxcwdUUEgM0cpNelWeVjqTfu5RLCCli55049ldVftwAtGx5BmcBYvPOQjr9ohc",
+   "trecho": "Charging that the ratio of students to faculty at UW-Milwaukee is shrinking, Walker said the school has “2.8 students per faculty” member, “tied for second-lowest in its history since 1994.” But Walker cited the wrong statistic. In fact, UW-Milwaukee has 29 students for every professor, associate professor and assistant professor — and that ratio has been growing, not shrinking, since 1994. For a statement that is false and ridiculous, our rating is Pants on Fire."
+  },
+  {
+   "title": "Facts & Figures - UW-Milwaukee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-CNL7rDYJwa93IOru2bm-Q2erDw1dzMu6o9wK781vtQLNei3bPVEbKodpMxs4Azrf4Xn_JxOH_af3QIJkTS7ZV3YXh2CXAtIcprm7_KPPSlD2Ljt68bSMOw==",
+   "trecho": "17:1 student-to-faculty ratio. ... Total enrollment: 23,104 students. 19,217 undergraduate students; 3,887 graduate students; 3,213 students who are fully online; Students from 72 Wisconsin counties and 50 states; 85% Wisconsin residents; 43% of undergraduates are first-generation college students; 1,244 veterans and military-related students enrolled, more than any other Wisconsin university."
+  }
+ ],
+ "busca_ok": true
+}

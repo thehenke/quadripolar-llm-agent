@@ -1,0 +1,21 @@
+{
+ "query": "Texas ranks 49th per pupil funding states education budget | Texas ranks 49th per pupil funding states fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Latest Fact-Checks On Texas Association of School Boards - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcW61rmxuqx8Jb_07j4lTej2925XpzkkactL9yZ0x_fDCMgPvi_oHnkdmroqyPy3pglTl-WQlfm3Ab9Jxi2DnUincjGe1-WD8ZgOGerOyWt2300SZlnktjakBzxIN7G6U51ZfqK126S7CIrg2SNnA40V3hlLy1ugptltdbzB7Y7bJQTpnVnRNe4NTRv6H-jKacjePO6-GFF-nRykO89Sv-CAJFTYt2tA==",
+   "trecho": "“Texas ranks 49th in per-pupil funding among the states.” Mostly True. By W. Gardner Selby • April 24, 2013."
+  },
+  {
+   "title": "Fact check: Public school funding in Texas - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkjzShMKTNne-P2KU1IJSGG9lEzAVd3kXCmx404FQMYNqRUSIBe7kKJ6DFcKlEXLfc6qZ9rW8VlUFmoIThJxS1noggLGBwLDRF6BMMvahrzELm5tr0yNWfIcJDcIouTJjoTill4USRyDtcD5oJdSHabfRj4mStg4gLTJHY",
+   "trecho": "Texas ranked 36th (out of 50 states plus Washington, D.C.) in per-pupil expenditures, $2,316 below the national average, according to the National Education Association. ... Texas ranked 36th out of the 50 states and D.C. for per-pupil spending in the 2015-16 school year, based on fall enrollment numbers."
+  },
+  {
+   "title": "Texas officials' claim that school funding is at an all-time high ignores inflation and temporary federal money",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWJCpQmRu5xwtqMnUdei5REF3HW1jup7AhIW1ttvsOopoRJNW1HOCdMDNBVGx88QRhDHOB4GqCwj3gXVMWai9nK7UEGWfOEg57hTAsNdvOq2jZZyN0R3CDVCluVNBbSiI0iVkg-B7A9VYtpe1LUb2pD3x50O_-Y81thyQjWK0DH7YJ",
+   "trecho": "Still, Texas ranks 38th among states in per-student funding, according to a 2024 report from the National Center for Education Statistics."
+  }
+ ],
+ "busca_ok": true
+}

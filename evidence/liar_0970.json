@@ -1,0 +1,21 @@
+{
+ "query": "Cleveland 15 an hour minimum wage increase most aggressive proposal country | Cleveland 15 an hour minimum wage increase fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "$15-per-hour proposal in Cleveland 'most aggressive' increase in US? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd7AKhDKYDGeucgh1pw0woFRbcYJM0b1976qKZlRLyQ_-zZ_d3-JXrzPEVaKpxNNzPr8ZFoQpZ0ixHo_BZmWdEiHWeZBZx8Lb3x8gKjRSjWS2r-asFochpB1Q9X186y2D4rTXnVxpWyFZD3o0aL1dHUcERVJ6JGTP7tAjA1x1coLEsrIAUbX0qyW4xACKmkk9Z_57u7QkAr13w9JSPwGvYgn8jQhc=",
+   "trecho": "(May 09 2016) On April 25, the Cleveland Plain Dealer Reported That raise Up Cleveland, a union-affiliated PAC, delivered 28,000 signatures to the city council from registered Cleveland voters who support a minimum wage of $15 per hour. The current minimum wage across Ohio is $8.10. “We have serious concerns about a Cleveland-only wage hike that could put the city in a competitive disadvantage in the region and state,” Roman said, according to the Plain Dealer. “As proposed, the hike is the most aggressive minimum wage increase in the country.”"
+  },
+  {
+   "title": "$15 minimum wage: The differences between Ohio's competing proposals",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERiUAMteb78sTIZ6MRnqIFR8bBkYG3Cqf_mrmCk0jT7IfsWYEWHJ_YVteiz4YbTzbMDn1G3ywig0FARySfUDgADlZaDnSBRUS2L3IspCYhI2MApzvvE0X24Ngf4uBrtzK02SNrTCjA0vJWhRaBPysAPQB7WdWZ-raPx7c53ydl21oBlk5JH28VBVzou7xbUsFWMeNNxdXUgDZ9sjmHzS85Pf8EPuMtPppw8oxdcg=",
+   "trecho": "(May 09 2024) The nonprofit One Fair Wage and others are collecting signatures to place a $15 minimum wage in the state Constitution. In response, lawmakers recently outlined their vision for a wage hike. ... Even those who don't usually bet may be willing to place a wager on this: Ohio will have a $15 minimum wage. There is less certainty about how this will happen. Will voters approve the raise for low-wage workers in a November ballot measure to amend Ohio's Constitution? Will the state legislature approve the recently introduced S.B. 256, which calls for the wage hike?"
+  },
+  {
+   "title": "Ohio Democrats propose bill to gradually increase minimum wage to $15 per hour by 2030",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_579YPIezlaJAke8KbkY20c9esAciwPlvS66qyKSvv5sJ3EhCp0YY7bck1oF59U0kzXHrvo_9QKjJ-_MoIbPMG-E2f5CNSvMhXl87sEPA731whhPGPTp8jmZPw6mudRGjiCjZztEzwh9gyYSCh5qIQOKg3UOQ3ovIKnK0ibgJPQBo45SiEhqaR4x7BHYwXRj-acls5RcEMuc-JcJQ--bLM-sds6yGiH57A9EHD5L0Cvd8rmP7NtFfQyduEsTm6ydh9VzE3ygqFVTeboedrNTUEnVX0g=",
+   "trecho": "(February 10 2025) Ohio lawmakers are once again trying to increase the state's minimum wage to $15 per hour. State Reps. Dontavius Jarrells, D-Columbus, and Ismail Mohamed, D-Columbus, recently introduced House Bill 34, which would increase the minimum wage by a dollar per hour each year for workers until reaching $15 per hour in 2030. The bill is in the Ohio House Labor and Commerce Committee. Ohio's minimum wage went up to $10.70 per hour for non-tipped employees on Jan. 1. The federal minimum wage is $7.25 per hour."
+  }
+ ],
+ "busca_ok": true
+}

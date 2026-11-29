@@ -1,0 +1,36 @@
+{
+ "query": "São Paulo onda de calor 40 C recorde histórico previsão fim de | São Paulo onda de calor 40 C é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Alerta vermelho prevê onda de calor com mais de 40°C; veja estados afetados - TMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMUqDdhGt5fkc8BdYobxip7UhJy5vEfYWfvTu60oqN6EZBuYzdjqMh-X6ySd7zbEt_dZlML_B5HVT3ZdV5Z4w5lgixKVNfRZYdhQebNMr47-UsNUTT0k5Mx0VnnZDaEBAYWgemo0WAp9Q9CBsCoPYVXWW7FCNwObFS73J",
+   "trecho": "(September 25 2026) Alerta vermelho prevê onda de calor com mais de 40°C; veja estados afetados. MS, SP e PR estão cobertos pelo alerta em toda extensão; frente fria só deve aliviar o calor nessa quarta (30/09). Por Laysa Zanetti 25/09/26 às 19h22. Priorizar a TMC no Google. (Foto: Fernando Frazão | Agência Brasil). O Instituto Nacional de Meteorologia (Inmet) divulgou um alerta vermelho de grande perigo para onda de calor. O fenômeno tem previsão de início neste sábado (27/09), prolongando-se até quarta-feira (30/09). De acordo com o órgão, oito estados podem registrar temperaturas superiores a 40°C ao longo do período."
+  },
+  {
+   "title": "Alerta vermelho: Inmet aponta onda de calor extremo com máximas de 41º C no Brasil - Primeira Página",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6Xr8YOY__1pnY-kap5rlGvGzj4n5ZSYIG9hYwwxBzYMDTZwJy_-40ljX_wqS6ZqZFRjoNQ84uQ6tXfl7Ve1OFvdxRNmDcQlgMS4GfIx8-r_1njsNalilCiKmXJtcZmf9S1KUv_tzy011WFJ9RwkOaSll-VLU0ChxFvDv_3zwBERVXf0Eih75vIXc-O2ZoEAWw0JQJ-Wnh6YFJVPANzBikJRfv6aIRQaAH1UdjBk-jwig=",
+   "trecho": "(September 25 2026) A primavera de 2026 começou e já deve trazer uma intensa onda de calor em grande parte do Centro-Oeste, Sudeste e Sul do Brasil a partir deste sábado (26). Diante da previsão de temperaturas extremas, o Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho válido até quarta-feira (30). Inmet emitiu alerta vermelho para várias regiões do país, com temperaturas até 5°C acima da média. (Foto: Inmet). O alerta vermelho abrange áreas de Mato Grosso do Sul, Paraná, São Paulo, Mato Grosso, Rio de Janeiro e Minas Gerais. Segundo o órgão, o episódio é caracterizado por uma sequência de pelo menos cinco dias com temperaturas 5°C ou mais acima da média para o período. Em algumas cidades, os termômetros podem ultrapassar os 40°C. A previsão indica máximas de: 41°C em Cuiabá (MT); 40°C em Campo Grande (MS); 32º C em Brasília (DF); 32º C em São Paulo (SP)."
+  },
+  {
+   "title": "Onda de calor: Inmet emite alerta vermelho para 8 estados; veja quais - R7.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-4K8rb0x6AK3xyMcIHNTGEvR8WwI-3kmt4rGLh3R1M-pgPFhrKgHQ7_3Vrj6amS5trgaH41AZ5ZWEEISIpX_d5L4l2DQ5pgngR1lmqaHwBQ3dhOyuaT9rngitv7fmattZ4rMgczOO-8VZN_daJgzy0Gd5T6eNREqyQ2NQCH5V5q1pJl3B8cFs8e4hJ2NSL5Wp2XO7akbhOCuFbzNcbboJ_y5Vhwyw8zdVDKijBf0n",
+   "trecho": "(September 26 2026) Segundo o Inmet (Instituto Nacional de Meteorologia), uma onda de calor deve começar a se estabelecer a partir deste sábado (26), em partes das regiões Centro-Oeste, Sudeste e Sul do Brasil. Em algumas localidades no interior do Brasil, há a expectativa de os termômetros atingirem e até mesmo superarem os 40°C. O instituto informa que, até terça-feira (29), está vigente um alerta vermelho para onda de calor, que é caracterizada pela persistência de temperaturas máximas pelo ... Baixa umidade no Estado de São Paulo merece atenção. A Defesa Civil de SP alerta que a mudança no cenário climático favorece a redução da umidade relativa do ar, principalmente no norte e oeste paulista, “onde os índices poderão ficar próximos ou abaixo de 30%”. Ainda de acordo com o órgão, até segunda-feira (28), a estabilidade permanece na maior parte do estado, com temperaturas em elevação. No norte e oeste paulista, a combinação entre calor, tempo seco e ..."
+  },
+  {
+   "title": "Inmet emite alerta para onda de calor com marcas acima de 40°C em oito estados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_vQU8KlI0m1THL7Uo15n9uKkBMHZdaPqo4C_g0nh75CS4wadNXiita32AiFQtuqJlI-oA5yCcjdutZHUDl8SdkHwJUaq6tFnIQUXm-8Ba4GGZBKxkP4UIjQkBp6qTNdyZoG4QitumP1l_q8gYR-X327UJTyFoKbvZrPoo0-owwDc-P-GZZ1YwOLyaOpJqBAq51lRu-DIWU11NV2rpnMLfP2Ut81V36UTQcnzCJoqWVzwhkkIS30MEgBTFU5QH7T0=",
+   "trecho": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta vermelho válido até a próxima terça-feira (29) devido ao estabelecimento de uma forte onda de calor que deve elevar os termômetros acima dos 40°C em oito estados brasileiros situados nas regiões Centro-Oeste, Sudeste, Sul e áreas do Nordeste e Norte."
+  },
+  {
+   "title": "Defesa Civil alerta para onda de calor em SP com temperaturas próximas de 40°C",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSV1lIQDk6bhyuyd8a3hpjMCx2eM2ZguIahQuvz2JspJC1DKI4dYTDR3MEnpc3rLYogHeQyhoZMPiGRqNX_R2kMm1TDk1Q4yLZlmW0JkkvjCFalf39iFev1lFMNanx-7t0xC5brFTj00DJt9209OlIlmev5baD1OwEibsycj2FFGnQqs3XntrLv-6739sznKdwzMElhPBVGWxRHVsMDp5wci36UMsLt4QhtpCdg==",
+   "trecho": "A Defesa Civil de São Paulo emitiu um alerta para uma onda de calor provocada pela atuação de uma massa de ar quente sobre o território paulista, entre sexta-feira, 28, e segunda-feira, 31. As altas temperaturas favorecem temperaturas elevadas e baixos índices de umidade relativa em todo o Estado. As regiões norte e nordeste do Estado de São Paulo devem ser as mais críticas – a temperatura pode se aproximar dos 40 °C e a umidade relativa do ar atingir valores inferiores a 12% nos períodos mais quentes do dia, como as tardes, informou a Defesa Civil."
+  },
+  {
+   "title": "Alerta vermelho: onda de calor pode passar dos 40°C no país - Grupo Rio Claro SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpkYWFk_IByB7DHV3vLSnobVbcqiGtoxjGVYSsJKQXgE0k4PdWRtIhw3CDhyX0cxTRepHcJbVodFeJu5q4S4oxVGTJEzgILJ_CYaHuomCq9X9QHz_gH5csTB2xP-cWzRSGRKURoCQN_3B5P6qMfqz32XpnQfjCDQSv4q0F3ZGlW-wMYcwt9yFG48d-OWBGEeU6788foyPnF3UKCPn8Qw==",
+   "trecho": "Oito estados podem registrar temperaturas acima de 40°C até quarta-feira (30); São Paulo está entre as áreas abrangidas pelo alerta. O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho, de grande perigo, para uma onda de calor que deve atingir diferentes regiões do país a partir deste sábado (26)."
+  }
+ ],
+ "busca_ok": true
+}

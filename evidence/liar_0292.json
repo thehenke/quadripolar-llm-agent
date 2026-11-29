@@ -1,0 +1,26 @@
+{
+ "query": "Senator Clinton spend 1 million Woodstock Concert Museum funding proposal | Senator Clinton spend 1 million Woodstock Concert fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Yes, Clinton played lead for Woodstock museum - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENIyqJvS3CpkKoB6QIbMruD-gK4zA0kbtRmVHlRlMOXR2TKjVh_1Fu7DOEsyLx9IcJYAhIf1JsvXdBpqCD9oEQ-SmEmpiRAwpvqpmt1yTciBzVoOQXkKOG5NO4lWuy0aCl9wsCmLZ9rZGBPmEikNGJdx8OpL9vSBJZzbQ9qaOdS7d_3GL4sKk7Gfw1ZH5I5mB19K-h04mfjNJ_XtTugxpQAcA=",
+   "trecho": "McCains' claim that Clinton tried to spend $1 million on the Woodstock Concert Museum is accurate. The Senate Labor, Health and Human Services and Education Committee Appropriations Report shows that Clinton and fellow New York Sen. Charles Schumer did lobby for a $1 million earmark for the Bethel Performing Arts Center in Liberty N.Y. Clinton and Schumer intended to use the earmark for a museum located at the Performing Arts Center that would commemorate the 1969 Woodstock music festival in their state. The Woodstock museum — officially called the Museum at Bethel Woods — is due to open in the spring of 2008, but without the federal money."
+  },
+  {
+   "title": "Clinton Takes Heat Over \"Hippie Museum\" - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY74rw2U_4czYkyspOGiOIsKGHKkSzeaEEWQCNYMTQCRiOFXRUAvzkL6d_SL-A0kE1lEGrZNTnKG7_ORlWa1ZsdmoTEE2bGsa7KW83RlFGgHCM4QVjhtHyrvp1txmYTe0iTnQeQybdUa3328ZArGeyM-zIQ2-FUN13nHltFEw=",
+   "trecho": "Republicans say presidential contender Hillary Rodham Clinton can forget about getting $1 million in taxpayer funds for a Woodstock museum. Clinton and Charles Schumer, Democratic senators from New York, want to earmark the federal money for a museum that would commemorate the 1969 music festival in their state. ... Sens. Jon Kyl, R-Ariz., and Tom Coburn, R-Okla., were trying Thursday to strip the Woodstock earmark from a massive health and education spending bill on the Senate floor. Democrats moved to kill their effort, but Republicans won a key 52-42 vote - seeping with presidential politics - signaling the Clinton-Schumer earmark would soon be gone."
+  },
+  {
+   "title": "$1-million Woodstock earmark is abandoned - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPnlIekv_WC0yayOpJyxAb43pDgrE0QX2I761Crn7GpQi5SjmqqOpEHVXLyvZqoneFpM12xlhsYijWDeyL0ISlLEW8uZ7aekaEvR-WuqIfixxqNAYUdXKqPjvpLbfyOen8CF5ZOWeQkPHJilL669Jy9tWWOyRULpusGErc3c7zHKT4gIztrd_1",
+   "trecho": "WASHINGTON — Republicans say presidential contender Hillary Rodham Clinton can forget about getting $1 million in taxpayer funds for a Woodstock museum. Sens. Clinton and Charles E. Schumer, Democrats from New York, want to earmark the federal money for a museum that would commemorate the 1969 music festival in their state. ... Sens. Jon Kyl (R-Ariz.) and Tom Coburn (R-Okla.) moved Thursday to strip the Woodstock earmark from a massive health and education spending bill on the Senate floor. They won a key 52-42 vote -- seeping with presidential politics -- and the earmark was dropped."
+  },
+  {
+   "title": "Yes, Clinton played lead for Woodstock museum - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdgIHawoBmO5FvnDGYbJkYP3T6gLVMX7BBNoO1kL4tH7Xy3chigtgZ9jT4qkOXo5hZpCoyk-Wa0nfoDVwnofnk7YUwqpE7RZ8NGWgGm7QG5OFWIpUTLrMNDruBB0ioz-doL_hEeaNOLRPl7_MaGUY_vyzGXQ17Ow8LEIJAjkZs5qFYZ-CM0NB68h5a5q_hxgF0K3zatKEm41IilefbKcM0o7I=",
+   "trecho": "Senator Clinton and fellow New York Sen. Charles Schumer did lobby for a $1 million earmark for the Bethel Performing Arts Center in Liberty N.Y. Clinton and Schumer intended to use the earmark for a museum located at the Performing Arts Center that would commemorate the 1969 Woodstock music festival in their state. The Woodstock museum — officially called the Museum at Bethel Woods — is due to open in the spring of 2008, but without the federal money. The full Senate then approved an amendment introduced by Tom Coburn, R-Okla., that stripped the money for the Bethel museum and instead redirected it to the Health Resources and Services Administration for the maternal and child health services program."
+  }
+ ],
+ "busca_ok": true
+}

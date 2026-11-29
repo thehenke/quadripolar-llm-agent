@@ -1,0 +1,36 @@
+{
+ "query": "valores a receber Registrato consulta PIX herança benefícios esquecidos dinheiro conta bancária | valores a receber Registrato consulta PIX herança fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Consultar e solicitar a devolução de Valores a Receber - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIPHGcqdSRDEo5yCw2IptALDzhRhxEMpGX6rjG7k5fGl5uGOQu9E6LWKoznfVtAzl8fdjzKK94ShCBxG9e7JkzgZq1RI9-TR87kssaEPWuX0Yu_PrXgNCb2MKRennEIe7nqVpL-UIKu40WpfCJyCt64-_dzMaM2We96gweoYL01lacW16D3US7Wa3ijeDuPtOd5QQ=",
+   "trecho": "O Valores a Receber é um serviço em que você pode consultar se tem dinheiro esquecido ou inesperado em algum banco, consórcio ou outra instituição financeira e, caso tenha, mostra como resgatar o valor. Acesse o Sistema Valores a Receber (SVR) com sua Conta gov.br, nível prata ou ouro e com verificação em duas etapas habilitada, para saber qual o valor disponível e solicitar a devolução. Se precisar de ajuda, acesse Dúvidas na conta gov.br, ou procure a instituição financeira para re"
+  },
+  {
+   "title": "Dinheiro esquecido do Banco Central: veja como consultar e receber via Pix - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEO1yaLDifArT0_6b70Emgh0z5WGcJYJK4KxnAHqPnj62vtWee4I_v8RBMTnXbJ8oN5yv-BuZ8rWCn29CJxcbmleI5QIUFq4vzwVXLev8EnyCbIyJVVyiXyqXrTfwN8yvIbXWXThJqNRbxQEVfHRDjCK7ZhLpp7NuiOC4vJ-UAhWbvj543KjbRE2V5q2zEDb25xysXY_Tmwsamjbcg9Prq7YwjRXn5NHwYkmgZHDzuSNkymPVJ2RcLlSOHIe0oLSH7kYk=",
+   "trecho": "BC lançou nesta terça-feira (27) uma nova funcionalidade para solicitação automática de valores esquecidos em contas bancárias no Sistema Valores a Receber (SVR). Ao todo, estão disponíveis mais de R$ 9 bilhões para resgate no sistema, segundo o Banco Central (BC). A funcionalidade não estará disponível para empresas, apenas para pessoas físicas com chave Pix vinculada ao número do Cadastro de Pessoas Físicas (CPF)."
+  },
+  {
+   "title": "Dinheiro esquecido nos bancos? Consulte valores a receber - Blog Nubank",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElKiAWVoFESZmFgGlnDdpgBQZW0vPASM1NkSmfY95H9NqQ_jzcTCM0CtBH6iozp-AVWw27LjWmEfBKUGLCOkcYe67lmzu13ljhtY_vapMLMBLirqCs2-Ye4X7chL-bXO8eeVo4UH-bYExG2GSuOCEILtZMqijKie9njo5yXqs76vvHHbYVBsirNeUblYDmwbrynDR0T-nJcFVQ7A==",
+   "trecho": "O Sistema de Valores a Receber (SVR) do Banco Central está disponível para consultar se pessoas físicas e empresas têm algum dinheiro esquecido em instituições financeiras. Pelo site oficial valoresareceber.bcb.gov.br, é possível consultar se existe algum dinheiro a receber pelo seu CPF em alguma instituição financeira e, a partir daí, resgatá-lo. Os valores podem ser resgatados mês a mês, de acordo com a disponibilidade divulgada pelo Banco Central, e são liberados para aqueles que fornecerem uma chave Pix para a devolução."
+  },
+  {
+   "title": "The rise of Pix scams in Brazil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqw9A4NvIqhhQ5j2YYyynkgZdrtRwgqk-671f0OQ8-hWcTBBQylRgSLRhAUiBPu-AiYznlPpnq6xQQfzqc3UgYjY3MbA8rRYKDKHfJCR8ARMGpE7inN4Fgzsh6wT6fKY9q8wMN0jTrZyObAn5h0x3fAedwuAMcyN-AbsGmrZuaEgi2fn9ig4QNLqpu3rrFVYjgeyO1vZUjCFHCYXRr3fPbW1ZFt5U0aex5vQ==",
+   "trecho": "With more people using Pix, criminals have developed new ways to commit fraud, known as Pix Scams. These range from direct approaches, like fake requests using social engineering, to more elaborate schemes, such as fake e-commerce websites and cloned WhatsApp profiles. According to a study by ACI Worldwide, a company specializing in payment services, R$ 2.2 billion was lost to online fraud in Brazil in 2023 alone. The study also estimates that this number could exceed R$ 12 billion by 2028, highlighting the seriousness of the issue."
+  },
+  {
+   "title": "PESQUISA BANCO CENTRAL: Encontre uma instituição regulada/supervisionada pelo BC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZxNvu8pF7Yykpaxh7uXeelQqjvuMA2erzH2zIrbs38qlYTwP__nCh8XsqFLeypMJruPwGOcfW-4iwTp6UFD_IaxZovSgMdNPwBWeAyshn-v7WHpPK83oY2lvSZN35Ju6tYltlRhA=",
+   "trecho": "PESQUISA BANCO CENTRAL: Encontre uma instituição regulada/supervisionada pelo BC: https://www.bcb.gov.br/meubc/encontreinstituicao CERTIDÃO BANCO CENTRAL: https://www3.bcb.gov.br/certiaut/emissao/emissao FIM DAS CONTAS BOLSÃO: https://www.bcb.gov.br/detalhenoticia/20906/nota RESOLUÇÃO BCB 518 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=518 RESOLUÇÃO BCB 16 https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=16."
+  },
+  {
+   "title": "Central Bank Scam - Unclaimed Funds - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-d7Jl3r0ntAGeJ0LlUimmxxU4w9Xy7_6tPs75o0JhWORTNdPm7hJE7LOFLDTDUM31iHAbWtHngjmtfCyl7s3c4Ex4LngzlyrUN3IAOvCh2J070m9XjEI036DJvhXYvDvx8pbFCF",
+   "trecho": "Central Bank Scam - Unclaimed Funds - YouTube. Your browser can't play this video."
+  }
+ ],
+ "busca_ok": true
+}

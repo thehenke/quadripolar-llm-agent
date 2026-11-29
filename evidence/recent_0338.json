@@ -1,0 +1,21 @@
+{
+ "query": "OIT nova geração emprego inteligência artificial automação crescimento jovens adaptação | OIT nova geração emprego inteligência artificial automação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A inteligência artificial generativa deve complementar empregos, em vez de destruí-los | International Labour Organization",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2nEMdpqqc1hxBm-PdBSul33BQcjF7ISOGCoMLvjp05pW77Aq0ZLJDUqYIoSLPL6KkDscPKuZ0sJoXzljLcluoC2NpF6o0va2MpGO1JJ_CWE9TFKCW0-nIH5qbqt9HWpsoJVwhidnTWvupewVr4-7P_s8fIH0xeklCIfkEjLzHSbkPK5oK63TD0m3XBvuzfZhwbP6g_Zf9AAm-yyFMgWCjGh-pCRFO_mKWMM4p_72P",
+   "trecho": "GENEBRA (Notícias da OIT) – Um novo estudo da Organização Internacional do Trabalho (OIT) concluiu que a Inteligência Artificial Generativa (IA) tem mais probabilidades de complementar empregos do que de destruí-los, automatizando algumas tarefas em vez de substituir totalmente as funções. O estudo IA generativa e empregos: uma análise global dos efeitos potenciais na quantidade e qualidade do trabalho (Generative AI and Jobs: A global analysis of potential effects on job amount and quality) sugere que a maioria dos empregos e das indústrias está apenas parcialmente exposta à automação e é mais provável que sejam complementados em vez de substituídos pela última onda de IA generativa, como chatGPT. Portanto, é provável que o maior impacto dessa tecnologia não seja a destruição de empregos, mas possíveis mudanças na qualidade dos empregos, principalmente na intensidade e na autonomia do trabalho."
+  },
+  {
+   "title": "OIT: Um em cada quatro empregos serão transformados pela Inteligência Artificial Generativa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcqv4hYF96y3TgoHWyLWPP_vIVUKjY_8wjtR3bO3af29vs5_216e_RMMcfRx8O4E6l2FUDnBab3Tjhy_RRLe235knAKjeWJo-22xwBehR45ojKX7pk4JMT36UqUIL6NXwEnT6ix-utlJKgFHxbisEpJelfschUhiKYv7NbA2r3IS4vngDKKzIjXpS1RI5mywTbofPCBYvKOjrJs7PoNfvrpfFLCoyBopHNR2pOgJ0=",
+   "trecho": "Um em cada quatro empregos serão transformados pela Inteligência Artificial Generativa, de acordo com um novo índice publicado pela OIT e o NASK. Nos países de rendimento elevado, os empregos mais expostos à automatização representam 9,6 por cento do emprego feminino - um forte contraste com 3,5 por cento desses empregos no caso dos homens. As atividades administrativas são as que sofrerão os maiores impactos, devido à capacidade teórica da IAGen de automatizar muitas das suas tarefas. No entanto, as capacidades ..."
+  },
+  {
+   "title": "OIT: IA generativa deve transformar empregos, não eliminá-los | ONU News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0BRY-vF7BDEDsX1KiDO1tPrajq1L6EYtSLHh0YJsU5ZhT89bcidlDYeex7vbSdVkE97-YNckXpo1pUllhjw69b2CVvA2Y0WKjXVuDw6K_XX5-SHJ0WACzghVh6SS2wApSz9msP33tQryPujemGWets78mEXc6-FTgW9PoGSPrU5wUZdl_HOja1zmoiOtIKS-l8uZ6JoEACOhO3_actF8sxI6j0hJnjNIZKunWqhLF1Xs=",
+   "trecho": "Lançado nesta terça (20) pela Organização Internacional do Trabalho (OIT) e pelo Instituto Nacional de Pesquisa da Polônia (NASK), o novo índice global sobre exposição à inteligência artificial generativa (IAGen) alerta que um em cada quatro empregos no mundo está potencialmente exposto à IAGen. Apresentado no estudo \"IA generativa e Empregos: Um Índice Global Refinado de Exposição Ocupacional\", o índice combina quase 30.000 tarefas ocupacionais com validação especializada, pontuação assistida por IA e microdados harmonizados pela OIT, correspondendo à avaliação global mais detalhada até o momento sobre como a IA generativa pode remodelar o mundo do trabalho. ... Os autores do estudo argumentam que a IA generativa tem maior probabilidade de transformar empregos do que de eliminá-los."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "vídeo teoria conspiratória acusações sem provas governo STF Exército coronel preso corrupção | vídeo teoria conspiratória acusações sem provas governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Coronel do Exército é preso em operação da PF que investiga tentativa de golpe de Estado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3LYo_wfrAIJKZIl9W11LAIu1cmto2NYd1e6XCTYGCLH_d6MsVrj5tuRIIYdImGYyImtQWCESBXhyaGu-vRzYaTDsf9lhkD5KCPZUvOF8vIr7z7GY4r9shwaq-uczrGKG5L3ccoZU=",
+   "trecho": "Foi preso, na madrugada deste domingo (11), o coronel do Exército, Bernardo Romão Corrêa Neto. Ele foi detido no aeroporto de Brasília assim que desembarcou dos Estados Unidos. O coronel é um dos alvos da operação da Polícia Federal que apontou a preparação de um golpe de Estado no Brasil pelo governo do ex-presidente Jair Bolsonaro."
+  },
+  {
+   "title": "É falso que STM autorizou Exército a prender Moraes e que Lula e STF lideram esquema de corrupção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlt4_hyUrfW8ECtjPD9Jscsvh8-6texZgd-_RKVxzS49ovKRKHliKWeuuNjFgTtnS2r7jcI7_ZRGIjtcREEf-cemrXiY1uuKaUSDzWm8qU0UBRdDqQEQBJWYftX1HmoSN3LfMJ9K0b5J5zhauaakiIphI80ajQQVHtb8iPnEMFGMkdm8ZYdiMHKqCpNJ093ZqEgFAx9q_",
+   "trecho": "O que estão compartilhando: vídeo afirma que o Superior Tribunal Militar (STM) autorizou militares do Exército a cumprirem ordem de prisão contra o ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes; e que o presidente Luiz Inácio Lula da Silva e o STF lideram esquema para desvio de recursos das Forças Armadas. O Estadão Verifica investigou e concluiu que: é falso. Não existe qualquer ordem do STM para que o Exército Brasileiro prenda Moraes. Também não há registro em fontes confiáveis de notícias sobre um esquema de corrupção organizado por Lula e o STF. O vídeo contém outras alegações falsas, como a de que a Polícia Federal (PF) teria feito uma operação conjunta com o FBI (órgão federal de investigação dos Estados Unidos) contra integrantes do Poder Judiciário."
+  },
+  {
+   "title": "Tenente-coronel do Exército pede novo depoimento à PF sobre minuta de golpe",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZGn1k6cTBSsFVAURWNAPzT61S8iJkYEYLyEtIcr4HCf6JU3tCaog3wZ7OeDJJ0Dys1U3aC4M0Mleo6aS8Snca6vZYQh4cR91lI2TVXkxfu11h9pz_eIHnYA1VbbzgNhijJQjY0Ak=",
+   "trecho": "No primeiro depoimento à Polícia Federal, o tenente-coronel do Exército Ronald Ferreira de Araújo Júnior permaneceu em silêncio. Ele é investigado por ter ajudado a escrever a minuta do decreto de um golpe de Estado para manter o ex-presidente Jair Bolsonaro no poder. Agora, ele solicitou ao Supremo Tribunal Federal uma nova data para depor em razão de novos relatos feitos por outros investigados."
+  }
+ ],
+ "busca_ok": true
+}

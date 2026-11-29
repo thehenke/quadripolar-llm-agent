@@ -1,0 +1,21 @@
+{
+ "query": "Butantan vacina Coronavac Ministério Saúde acordo outubro 2020 23 4 milhões doses | Butantan vacina Coronavac Ministério Saúde acordo outubro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Saúde diz que houve \"interpretação equivocada\" sobre acordo por CoronaVac - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMbidMckU_c1wyvnsosc8EJfDg8v5aT59AUqwvbWDoIFxMbjT8YM1NoVYG_k4Z35EGI7ghkHbjT9r3_fa2ERPkdPxLJWpudjHQzOiK9OXbANSMFyhr6hqKWZUWk5rbsPlhV91Nad7UcCWGBL46xjrq9Gj--v52cG3w7uBOHbSm3mX7SS2O-dD1psLWdaI4HBn6VEYJ2LT36dXBxZxhAzJZ6HBBLLjMXQ==",
+   "trecho": "O secretário-executivo do Ministério da Saúde, Elcio Franco, afirmou nesta 4ª feira (21.out.2020) que houve “interpretação equivocada” do acordo firmado pela pasta para a aquisição de 46 milhões de doses da CoronaVac, a vacina contra covid-19 desenvolvida pela farmacêutica chinesa Sinovac Biotech em parceria com o Instituto Butantan, de São Paulo."
+  },
+  {
+   "title": "Vacinas na mira dos boatos - revista piauí - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3jzMW0RrhaN_S1eSmxADm8KqvwjDfza4EGwTPo31fnFpD1p0i7PEbdQuCSxY2HROxJ1tRMmLQ1cl_41kbJjoGLF-E1H5kMxKtzZUsMbliosGVMyzqRazfvzXrfRuhQ4xBhL2RNIjjvv99K6E0gC97nhhs",
+   "trecho": "Boatos sobre as vacinas contra o novo coronavírus se intensificaram nos últimos meses, especialmente em meio à guerra política em torno da vacina Coronavac, produzida pela empresa chinesa Sinovac em parceria com o Instituto Butantan."
+  },
+  {
+   "title": "Top 5 Fake News mais absurdas sobre a vacina – Agência Da Hora - UFSM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf8-HpPyK5wBC5ycMorFIKY4ZKzaBQ0gi7wxzZML2fF_KuZ6vKlSo3zW8_Mxx-uLMNIvdA-DW-_fU7yXw98qxHdb7kcaE_GiWP7ii_Up6veMwwHGfYssYkVpqJwcuwUFGwzgjYBo54Ns8P5zDtpaif-NtO6Jyi27sYj7k6wmcxJ0mIX94GPc8efiIsJRJLdVLPOgdeRMrum3uhsWnkRXqPuTqiklUKTGY69Q==",
+   "trecho": "Todos os dias viralizam boatos e informações falsas acerca dos imunizantes contra a Covid-19."
+  }
+ ],
+ "busca_ok": true
+}

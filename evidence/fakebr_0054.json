@@ -1,0 +1,21 @@
+{
+ "query": "Trump Coreia do Norte ameaça mundial ação global porta aviões submarino Seul | Trump Coreia do Norte ameaça mundial ação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Trump ameaça Coreia do Norte com poder de fogo nunca antes visto - RTP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE2x-82mwDZN5t6WXSAo7b8s-qREn6JZhs-aZQpet8SbK-f9WdPBeYeRlYdehKQruDkoA8gt4-o9t2mFJoMX2JvKKxOtv9fcwz5jyhVzAqP_hlIea9EDeMm9SN6otDvQZl6cP91-FQgwB0-ts9G_t3QaWzvlzP0UeEOZuF7JeWlTomtgTM4M3jp9_AS5SrWQB1hbF8JT9iMsUO2BN17uAN9EwYEwMI",
+   "trecho": "No aviso deixado esta noite a Kim Jong-un para que evite novas ameaças aos Estados Unidos, o Presidente Donald Trump prometeu lançar \"uma guerra como nunca se viu\" se o regime norte-coreano continuar a alimentar as ideias de um conflito bélico nuclear."
+  },
+  {
+   "title": "Ameaça de Trump contra a Coreia do Norte navegou para direção oposta - 19/04/2017 - Mundo - Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHA-OOlbKbU8v2q4Zs5_QWaorXoIncJ2j7M2duaG6P1CozGfMhhmKVQL88Z2cdiEFWPBGTfiOH3PL6JOrKv_wiO6scBQTEHOFMjhXjDZ7Qe7AFoiQrW255V6w_DIEEYptHZHvKpjkwwt3nkO4OCv_8Ha3mfrcPOj4w28cRWspXJtoRFXeW8y6votVTbpMSiKQ5Ssm7pATdfqPri3uuz8oqZhOaltG5KV1WlI7sqa5-oKZrL-4Wxw==",
+   "trecho": "O problema é que o porta-aviões, o USS Carl Vinson, e os três outros navios incluídos em sua força de ataque estavam, naquele exato momento, navegando na direção oposta, para participar de exercícios conjuntos com a marinha de guerra australiana no Oceano Índico, a 5.600 quilômetros da península coreana."
+  },
+  {
+   "title": "Coreia do Norte acusa EUA de ampliarem “aliança de submarinos nucleares” | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQb7V2hmbUa58PdgIGW9q-PXqWWzOLJ8ckh2T8HunQ2vTJk718vIi-PfcfycPHH8WNQApn4NlkggHz2SpGpk0Xo_nJKmuT9JZBQm10y9VBgxCg5LNWWq-2MB_kvoZ86R9ImWlprC0-oXL6xq6lDk32fwCERKawV3dfQS0HLnklzoIVgfDkdbstK3qQKrtsiEPbsvQS5IaPW_UOhiuPjtEGXYYZUKk9Af9NRP6OLw==",
+   "trecho": "A Coreia do Norte acusou os Estados Unidos nesta terça-feira (15) de ampliar uma “aliança de submarinos nucleares” que, segundo o país, estaria prejudicando a segurança nuclear global, por ocasião do quinto aniversário do pacto de defesa AUKUS com a Austrália e o Reino Unido."
+  }
+ ],
+ "busca_ok": true
+}

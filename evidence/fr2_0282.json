@@ -1,0 +1,21 @@
+{
+ "query": "Pequim metas qualidade do ar 2021 PM2 5 35 microgramas China poluição | Pequim metas qualidade do ar 2021 PM2 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Meeting Anti-Pollution Targets, Beijing Breathed Clean Air in 2021 - Sixth Tone",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhtBC7JhFT4Nt2zmjOQCU-_gHz-z4NAN93Ks6gmRE6AKsFQqXpVLT584nYJEZ7aRJLb1JvIj3uWW68BFhkJJLbD4-BcYDS_1oDmy1a_e2m4aCKISYSd9gkIt7znv1VJ6Zq",
+   "trecho": "(January 05 2022) ... The capital's annual concentration of smog-causing fine particulate matter, known as PM2.5, dropped to 33 micrograms per cubic meter — lower than the country's interim air quality standard of 35 micrograms per cubic meter, according to the bureau."
+  },
+  {
+   "title": "Beijing's air quality meets national standards: a major milestone in China's war on smog",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEegJj_rJGbR2M4gLTJ3rvnAhNsl1GCMuEAxyZ521SApu_7-ccWcvbsIZzoOLUL2_Y-dE2eeOXrqFGtVfMkIvwwsP2AJAGin5Mz_lGzisPh7DTjD2vSV5Pg1PXKHMsTClrct6jVXDGlOjU8mKv-MJOgEDuwnv3J7kF3rXC_SXuUcW4HGNGbSGs=",
+   "trecho": "(January 05 2022) Beijing's air quality met China's national standards in 2021, for the first time since monitoring started, and the first time this century. The average concentration of PM2.5, the most dangerous pollutant, and the number one focus of China's efforts, fell 13% on year, to 33 µg/m3, against a national standard of 35."
+  },
+  {
+   "title": "Beijing Meets Air Quality Standards for the First Time - Yale E360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0kLoec3z8ddX-flG13DAZA52bxtGE-Yzofi_Tk7tkPBHlPwSn3JhkDzyyooRr2c8rkOOE-29yCPaJlNgOK91nbnxaKdq1K41rr2mBW1_olifdt2WeBFK3seJFuQ6Kgfmrkii8zqYgs2tYn6AJigR08E_fAGRRZ1cB8vVz9cNb5lfHdeVT0sNiPuOovTsd",
+   "trecho": "(January 04 2022) ... In 2021, Beijing averaged 33 micrograms of particulate pollution per cubic meter, the first time that particulate levels fell below 35 micrograms, the interim goal of the Chinese government."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "G1 Monitor da Violência 1 195 mortes 546 cidades Brasil 2017 | G1 Monitor da Violência 1 195 mortes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Uma semana, 1.195 mortes: o retrato da violência no Brasil - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbn_S2ZnDmrkpVLphXsvXRAMYmzYLcCA7lXGo2TgBXALX-7xo_He2PLKCnM54T7tdXYIMEpEFYDGwabdx_OR0t8-oamgq2AZz_71Fty20lXUJwiN5bbEJgNKJSUmLwnu86g6vhkF9mvGmyGzF2UqiemGl7zvYvCBb1dQB51Il5Dr3omUU1B0jT4ktBzGxKmqJcCrgZJ7XLlcRNdF5aUxZAJu_k7PEn3NY=",
+   "trecho": "O trabalho é o ponto de partida de uma parceria do G1 com o Núcleo de Estudos da Violência (NEV) da USP e com o Fórum Brasileiro de Segurança Pública. O projeto tem um nome: Monitor da Violência. PÁGINA ESPECIAL: ..."
+  },
+  {
+   "title": "G1 Monitor da Violência - Análise dos números da violência no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGRJaA6De7Rman6kHess8LdDxYcFcfPAZDQ4A8SkH2OfkowK_Sew2xBSEw2MAYksfejnGgV58xdtuaoU9YG46KxfrO4xLvUpbSnPh_HXW8YIdnckhHLuahSjaL0McHCuFOldLRwg==",
+   "trecho": "G1 Monitor da Violência - Análise dos números da violência no Brasil."
+  },
+  {
+   "title": "G1 Fato ou Fake - O serviço de checagem de fatos do Grupo Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELWxNX9fEJZqcm-suVEl2PPG0GLlyIbNhuWj8haobEFb6RIqRjm-n9LbDK28DOzAdOazUB-uf3DpesJ3yae2ktMHUBPHeAOva319vvt_dzNAcfqesvwrJOjoj4_wk=",
+   "trecho": "Serviço de monitoramento e checagem de conteúdos duvidosos que explica o que é falso ou verdadeiro em mensagens disseminadas pelo celular e pela internet."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Bolsonaro sanciona cadastro nacional condenados estupro lei federal dados segurança pública | Bolsonaro sanciona cadastro nacional condenados estupro lei é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lei que cria cadastro de condenados por estupro é sancionada - IBDFAM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERjOvlO2hqbTQ24JeLbiunZys_7zp6hsNxNlWujgqwMsiYwHqy0fMcsyX2FcKPlsGKJBZmJcEWRicSnUDm9ML3eYvYI0jAMW7u_xMq6nPpeEmTDX1od5imvPCqnDc8g8YbPedz54Gnl0GNXFhH0hQXSynYALYz9JeSTn_hu8kzNuGvlvhouZR0awHp7LTxyufKYlfSQn0pPz5BG8aRDLpk",
+   "trecho": "Foi sancionada nesta quinta-feira (1º) a Lei 14.069/2020 ... A medida determina que a base de dados deverá conter obrigatoriamente informações sobre os sentenciados como características físicas, impressões digitais, perfil genético (DNA), fotos e endereço residencial. ... Os recursos para o desenvolvimento e a manutenção do Cadastro virão do Fundo Nacional de Segurança Pública."
+  },
+  {
+   "title": "Bolsonaro sanciona lei que cria cadastro nacional de condenados por estupro - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt6DlXemKUO5glJldsgSXAO8mCSGuuIaNA2-Vn9dcFJCyACjaC1K1jq1Pq2v3SzfD1p3_-m0d7862Po5vNFmu98dkuLzSryGzGLpy8GkXyUUsDyNCM3ZRdW-xcIwr1hAtnaPos7aXlDxBr2pmx6Uwp16COIKxZFRjH78HI3VueRRh0YObh01087FSGOs3gWuKvb2jqeGJ5d00wCF2pVvdFjU7wRukPrYRFmeSUEZ9G2ZI=",
+   "trecho": "O presidente Jair Bolsonaro sancionou a lei que cria o cadastro nacional de pessoas condenadas por crime de estupro. A lei 14.069/20 foi publicada no DOU desta sexta-feira, 2. ... Os recursos para o desenvolvimento e a manutenção do cadastro virão do Fundo Nacional de Segurança Pública."
+  },
+  {
+   "title": "Bolsonaro sanciona lei que cria cadastro nacional de condenados por estupro - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp_6w8DCnn57SqJ1TphC8dBFjnPJgBu3VF8P1p0at3NjeXUD2DiJ9qU1ExFARbVIv0ldC3TO_Kn0jRWxxv_SprFEyLyTdcSNqJvKaEA7991fVZMwESpol_KDpytsaqYQEYQY3X0YT0TwJLBBG4KwDI0TWnZ7rLBoOqDax8iCH_ubrE_u1G1QlzoTN7pJQUsbK1Mukeznwq5XKnSqlu1WW_KmjrFliiRe8HiJZg==",
+   "trecho": "O presidente Jair Bolsonaro sancionou a lei que cria o Cadastro de Pessoas Condenadas por Crime de Estupro. O texto foi publicado no Diário Oficial desta sexta-feira (2). ... O Fundo Nacional de Segurança Pública vai financiar o desenvolvimento e a implementação do cadastro."
+  },
+  {
+   "title": "Bolsonaro sanciona lei que cria cadastro nacional de condenados por estupro - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjE2vTn0wWxWp3Fs1qCv4r-OYgLepjwWs9rGEFFlizODoQ5ZjF3vqD4TbgDtSusNfMKAfjT3jU6rdAz8C5wD-SvRCsogU2UV4tZAG9OF1-G5qlNRWxm1uc0al3K5qPScuHHzhICPyQ8FMD0KGkYYUtEo2WuyCBa_oDGfNFenqSAPJB6FGlGbCQjLM1BXzzRfziZ78oYNdN3YpjwNnwB0Nj3A5PNtBHN-6GDl2JMJw==",
+   "trecho": "O presidente Jair Bolsonaro sancionou a lei que cria o Cadastro de Pessoas Condenadas por Crime de Estupro. O texto foi publicado no Diário Oficial desta sexta-feira (2). A medida foi aprovada dia 9 de setembro, pelo Senado Federal, a partir do Projeto de Lei (PL) 5.013/2019, proposto pelo deputado Hildo Rocha (MDB-MA)."
+  },
+  {
+   "title": "Entra em vigor lei que cria cadastro nacional de condenados por estupro - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeLTbAHfwhwRcT8AWEkLWlnJvEuc7bJIdEMB7rur1yOhwiJm9rD6qBDEK0ct_HksX7XY57iERno_EACoX1ECjwlHQJrHVsZi1neeuDtw8r3I1j-ypUg6tEgF0HzZwFwjudQ0Zl6-r3N5406W_xvSKSNOOI1PslR49Ra8MrAb-tYbD20ixFYLNF3D7Rl23lwRxbojUTuY8bIoILj76OdCsIbPjhi8sElovLYqlRGO8WSdoE-92QL-8YJfg1ew==",
+   "trecho": "Entrou em vigor nesta sexta-feira (2) a lei que cria o Cadastro Nacional de Pessoas Condenadas por Crime de Estupro, que será operado pelo governo federal. Publicada no Diário Oficial da União, a Lei 14.069, de 2020 , teve origem em projeto ( PL 5.013/2019) do deputado Hildo Rocha (MDB-MA) e foi aprovada no Senado no início de setembro."
+  },
+  {
+   "title": "Cadastro Nacional de Pessoas Condenadas por Crime de Estupro vai à sanção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFeh5yJ9096JJQbVYILgx3bTvTn2wXxPZZarIiYx-NHLJcboq7DV9Dc5LkL_T07z5Ky5wfqI8HJu_Bp9yy93y290rvaIoROuz6pM6pw28LhUKW8S_9z11Au9fWIKo07V7eSeaIHjuLQMmRS8Qg9goIgnsx-hXh7PJb0lIdDsSEoTCQog0UVkUHf5x3SIc2yJSwyej7zGemnL2b44ZfL5oP7VU242Q0N2sELdC4g5beqRc11Nngt1N6",
+   "trecho": "Aprovada nesta quarta-feira (9) a proposta que prevê a criação do Cadastro Nacional de Pessoas Condenadas por Crime de Estupro. O cadastro deverá conter: características físicas e impressão digital, perfil genético (DNA) , fotos e local de moradia e trabalho nos últimos 3 anos, em caso de concessão de livramento condicional. O PL 5.013/2019 foi relatado pelo senador Eduardo Braga (MDB-AM) e vai à sanção."
+  }
+ ],
+ "busca_ok": true
+}

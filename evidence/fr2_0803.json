@@ -1,0 +1,36 @@
+{
+ "query": "Urna eletrônica Cordeiro RJ votos contabilizados Lula boato fraude eleições TSE | Urna eletrônica Cordeiro RJ votos contabilizados Lula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Tribunal - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx2qVOAng80zlDSBfL3BEODDSkr7a1XrX_ulJcQj7sTdROL51p9HqJc-C_f0Hme7jDsFVe_TXqv1svmzZPNLnsn1C5TJSmEg-DyZWtDxvzeY_W4pblB84kX5YiT61IKyOy9iZKPsGG3Vsk-7VU_dRSvAnv7MDcXgmnLdbdhEcAfNKRFqiLSKk_Q5hPSWzPyGrxM7vsisUAjgOb19kkgmN7Pqd1XCWo3Rih2CrqTl5LJUqT4sQeny-pOPm5Dj1oNmPnOkGjIgvMsS2LfoBYyQ==",
+   "trecho": "É falsa a mensagem de áudio que circula em grupos de WhatsApp sobre a suposta existência de uma urna eletrônica do município de Cordeiro, Região Serrana, na qual teriam sido identificados votos para o candidato a presidente Lula. A Justiça Eleitoral fluminense encerrou o procedimento de preparação de todas as cerca de 39 mil urnas que serão utilizadas - Facebook"
+  },
+  {
+   "title": "Não há evidências de que urnas chegaram a Cordeiro (RJ) com votos já registrados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUuQAr26lFyN_lJyT9s7YkWwzqRBRUJD8LRbk8CdRq4vJgZFMyE9y4AMdNnrwmJKyeubIJ8LpvpovIf9bQKC5i-YwiAIzqCtL-b8nOMoGSSxvf7ZHtpB8GwEb7hDyzvq3ZOtZjJloI4rYAsKh7lHwytxdZPYioh6p6Ui_9j_MnHyJbhP33CPwbEgDNTklAHUf87kdDV3Enr-Xah3hGG6L7u0Djkg6o-7zH7aPZQz7sa0Q==",
+   "trecho": "Falso: É falso o conteúdo de áudio que afirma que urnas eletrônicas teriam chegado à cidade de Cordeiro, na região serrana do Rio de Janeiro, com votos registrados para o candidato do PT à Presidência da República, Luiz Inácio Lula da Silva. Em nota, o Tribunal Regional Eleitoral (TRE-RJ) comunicou a abertura de uma investigação no cartório da 52ª Zona Eleitoral (Cordeiro) contra o suspeito de produzir o conteúdo de desinformação."
+  },
+  {
+   "title": "FALSO: Urnas eletrônicas de Cordeiro (RJ) não tinham votos registrados | SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG4AZbyU4seE68oYxk4W62cy51l-E4qgnOs_2FQAIjdgHvuN33zo_h2lGTTbqcgZ6xHcggHvziKy0CUWtSvBowbpRQre4QjooIfz4WJqLLXp7bGJzkxc-qYFohDLW8DGQmR2TyQfBkwCaF5Fzja6iqrX7tCpXIcQTbssVFEse4YlHH5Q7Ytp3z7ofTEke2SmQEsI-jfIG95aPMpaPdpBB7fenY2iAN79PbVajAy18bvcQ==",
+   "trecho": "FALSO | É falso que houve fraude em urnas eletrônicas da cidade de Cordeiro, no interior do estado do Rio de Janeiro. Em um áudio, um homem afirma que urnas chegaram à cidade já com votos computados em favor de Luiz Inácio Lula da Silva (PT) antes do dia 2 de outubro, o que o Tribunal Regional Eleitoral do Rio de Janeiro (TRE-RJ) negou a ocorrência de qualquer irregularidade."
+  },
+  {
+   "title": "Tribunal - É falsa a mensagem de áudio que circula em grupos de WhatsApp sobre a suposta existência de uma urna eletrônica do município de Cordeiro, Região Serrana, na qual teriam sido identificados votos para o candidato a presidente Lula. A Justiça Eleitoral fluminense encerrou o procedimento de preparação de todas as cerca de 39 mil urnas que serão utilizadas - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKHHqLioT7YET64iUJ3ItMUixdHikXTZfQZEuDHCf0F03I_J9Ha_Dl_UatuJtVFYGjIH33nj1PqYd1FKRAqc0m8DFtoFHHWNJ9AXTfUUtEHd9fGl9KUihVZFW6S6i3BFlWmWiNNXSxeaN57hyGJOGd5thnDTLSCFZarzZcyVjZnLLY27EISp6e7Ykha0QEW_6uehM8h_LgsmVSzWQJBrVT9I_DsWtwnOncP0pMwpD-aPbI8p6EJNDgk5dJxiN_Cwck9M-aNEHykje7bPKqOA==",
+   "trecho": "É falsa a mensagem de áudio que circula em grupos de WhatsApp sobre a suposta existência de uma urna eletrônica do município de Cordeiro, Região Serrana, na qual teriam sido identificados votos para o candidato a presidente Lula. A Justiça Eleitoral fluminense encerrou o procedimento de preparação de todas as cerca de 39 mil urnas que serão utilizadas em todo o estado, nestas eleições, sem a ocorrência de qualquer irregularidade."
+  },
+  {
+   "title": "Não há evidências de que urnas chegaram a Cordeiro (RJ) com votos já registrados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgHLarn_ykcZ7cDeLC9RVVi-4VNQLfXScNxWQ93zRcC8VlAV2mH9D5_Q1RgjaFHbFygSZ2VIKwj5mGaoUQfgqhw9dNKUkfg8ZTp8VJN3XIzIfhqKjT1DCeL0Il9rDJtYUxTQqU_-5FycBGWXe6PRKhKcDSlUPe9iYsBssv4s1Gwc-PD5z6GRTmyKaG9eojfp0iq4IujlWHCl4VvM53KClIGgv2xa7XXcYNpT_ej2sWw==",
+   "trecho": "É falso o conteúdo de áudio que afirma que urnas eletrônicas teriam chegado à cidade de Cordeiro, na região serrana do Rio de Janeiro, com votos registrados para o candidato do PT à Presidência da República, Luiz Inácio Lula da Silva. Em nota, o Tribunal Regional Eleitoral (TRE-RJ) comunicou a abertura de uma investigação no cartório da 52ª Zona Eleitoral (Cordeiro) contra o suspeito de produzir o conteúdo de desinformação."
+  },
+  {
+   "title": "FALSO: Urnas eletrônicas de Cordeiro (RJ) não tinham votos registrados | SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf_EyuLslFTc0aCLQPpmRoyEUyooKE3yYv6rtjeUhkxf8DAEmGFVuJgk8fHZLKaepWSPIOfQoJ_DWSmBLR3vBnis_iAESGdzxi96gGnYuECVTAXmVI5l5a8LJpVtTjTt9M9Vv5mOlWQ0DYphO08Qdsw0j5K78yDWTYk1ijZI8rMqAoQsqda-HDdl9fQG9zMjEn4VUFLmUaDZpc5UpD6t5U0D5aPgmnF_deQthtkj7_kAWg==",
+   "trecho": "É falso que houve fraude em urnas eletrônicas da cidade de Cordeiro, no interior do estado do Rio de Janeiro. Em um áudio, um homem afirma que urnas chegaram à cidade já com votos computados em favor de Luiz Inácio Lula da Silva (PT) antes do dia 2 de outubro, o que o Tribunal Regional Eleitoral do Rio de Janeiro (TRE-RJ) negou a ocorrência de qualquer irregularidade."
+  }
+ ],
+ "busca_ok": true
+}

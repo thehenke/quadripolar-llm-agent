@@ -1,0 +1,36 @@
+{
+ "query": "U S Sen Ron Johnson voted unlimited carbon pollution oil gas companies | U S Sen Ron Johnson voted unlimited fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Sen. Ron Johnson voted for “unlimited carbon pollution,” environmental group says - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiWS4Jr4JRrsfvavoku0R8E6NFOj1l0kFfxphIL3msXalXiTQvahGVSrN9gV2sB74ldNjsLkU6K7mrrD2Tvg2MibsnWrz-86hb1RuM1W9U9CTM0YG8dApv0BInpC4wxzuoQN-aZ6WVa2TyQILqCg-_97WfnzFjelcmdmpud_Hqmai12ZrotBiuSoo4vrwGe8b27VGIMP-lKT4Q1QMUb_2WfOm_7k90jZBklrkMCx5AES0b2TeYyFU=",
+   "trecho": "The League of Conservation Voters said Johnson voted to let oil and gas companies “keep spewing unlimited carbon pollution into our air.” Johnson voted twice to prohibit the EPA from regulating any carbon emissions. We rate the statement True."
+  },
+  {
+   "title": "Environmental group claims Ron Johnson voted against carbon limits, took cash from polluters - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdN7LXOyR3Y3nFW22Ncml4QEE66LcZ7nNeRJDcU6awNuLEZPiTZARzj3fhzDjjndjcABlssLBqh9l4p3DtzULQWReF81xUL739EtTrrU9z7G0Y_ZtUARkr37WGKJ8iaN90HLLC0xUdkMckiUwwpUYDaAI2pHahsGC4K2GMb-ZRlBThrnnvavQL4TR70ImQBB0gpz74WNeLeh2-dA0ENelr_6N8fFW67EBwVLp6n-Nqa9QlnE8JQfA=",
+   "trecho": "We checked a similar claim in 2013 when the League of Conservation Voters aired an ad that said Johnson had taken “more than $100,000 from oil and gas and voted to let them keep spewing unlimited carbon pollution into our air.” We rated the claim True. Johnson voted twice to prohibit the EPA from regulating any carbon emissions."
+  },
+  {
+   "title": "Climate Power: U.S. Sen. Johnson tries to run from his job-killing record during second debate against Mandela Barnes, state treasurer calls him out - WisPolitics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP-VorcJvWBh4lF_zDCA63N_PqxpKeE3HPDL2hOZ8pspKPqN_lcYxDgmUyo86tviexBIm-KW1BpeTOKobH4twMjtSQiZpiYwnD4yjw0dEO1RqFrChlrjXKaWGj9gFgKWz35Ia8sDuSC-ms3DxaP-fP91KNwTfyCkGha_Y6__ndx2WKudgANEmcfRLJJl6VNb3pNVvuyXlLMtGHL49cpzrd_s9JDVbgoa_SXwqbh8NWP2ZMbLCkRJBGywSgLmgGl8v82soFZ-akAqkB1hHG1802_DcLC5w1D6xIYW-BtNV3J-wxIUbu1FblXWUghwO0Vrd32o8=",
+   "trecho": "During his time in the Senate, he has voted to expand fossil fuels and enrich oil and gas executives and their shareholders, while leaving Wisconsinites behind. This is not only catastrophic for our climate – it's bad for our economy."
+  },
+  {
+   "title": "Everytown's Misleading Ad on Johnson's Votes 'Against Funding for the Police' ... Republicans Revive False Miscarriage Statistic, Twist Fauci's Texts About COVID-19 Shots",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeWpdf3suQBNQVV_UZD93qsKHpxguxY-CfPP2XcO4ogixtVh5ACjAHZMewu463kRyJ0tNooq8EkUjOaLwRpTzIaTGo3HGtvgUmUTQW2HrxJhSlWpB6IZc1EC9wlB6R9qnNXpKrCiTztA==",
+   "trecho": "A TV ad from a gun control advocacy group claims Republican Sen. Ron Johnson voted “against funding for the police, preventing local departments from hiring more officers.” But the two votes cited were against trillion-dollar spending bills that included a host of measures, well beyond law enforcement funding. ... Studies have shown no connection between COVID-19 vaccination during pregnancy and increased risk of miscarriage. Despite this, Republican Sens. Rand Paul and Ron Johnson resurrected a long-debunked claim of an astronomical rate of miscarriage after vaccination while also accusing Dr."
+  },
+  {
+   "title": "Our ruling. In an interview, Johnson claimed: “We do not have an approved (COVID) vaccine in America … the Pfizer vaccine available in the U.S. is not FDA approved.” That is entirely untrue. The Pfizer vaccine was approved for full use on Aug. 23, 2021, by the FDA, even though emergency authorization continues with some subsets of the population. We rate Johnson's claim False. This fact check was originally published by PolitiFact, which is part of the Poynter Institute. It is republished here with permission. See the sources for this fact check here and more of their fact checks here.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlQlVFupaxYmNyQTY_jkkovskCFto30rERvL1PdryVqQe3wZ1nsL_km5Vvva3oCJTu4V0wvVJ4QZVRJ1kfI8yhLrPNLZK_mtauTFwSG8qKnjyQ5BdosvKtCxk5ruf8OWf6IivFcA2HjGTR0YWUkzGw1MpN0PLUKKWUMbLJG1mEIK9OlG_UEJ6Qp6Y2xkLg8VPXQs9VetP1NaYeAXrqN4qfzQLrA1gXffFeY2uRDwAtlC1svYlcnfL52kNq6ck=",
+   "trecho": "In an interview, Johnson claimed: “We do not have an approved (COVID) vaccine in America … the Pfizer vaccine available in the U.S. is not FDA approved.” That is entirely untrue. The Pfizer vaccine was approved for full use on Aug. 23, 2021, by the FDA, even though emergency authorization continues with some subsets of the population. We rate Johnson's claim False."
+  },
+  {
+   "title": "Ron Johnson Gets Caught Debunking the Big Lie.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUcJL0XTdIn7s2f9drIRIDVBGAlUF0V71JKi7TVMi4KEfniL2Q1hYtuPYMwQLhY0i5Tsj48yY9Wu9mCQG-PZ2rVq62fU1xwVJnnJq__0Ua-WEKiSbu2n967_Zvangykhru1oblQG4GOae2KDC6_SUJwVJ1DiGQVugUjBQALgjR",
+   "trecho": "After months of amplifying Donald Trump's claims about 2020 election “fraud,” the senator is captured ... Johnson is the king of false claims—on everything from Covid-19 cures to tax-policy votes that invariably end up benefiting the senator and his campaign donors."
+  }
+ ],
+ "busca_ok": true
+}

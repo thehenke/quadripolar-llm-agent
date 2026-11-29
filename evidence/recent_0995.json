@@ -1,0 +1,21 @@
+{
+ "query": "licença maternidade STF decisão trabalhadoras CLT servidoras federais militares benefícios pagamento | licença maternidade STF decisão trabalhadoras CLT servidoras é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Entenda o que muda na licença-maternidade com a nova decisão do STF - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNmCd8-J3MxtVk_wEoBgXE9b47YXbg63-MeaSKZjxCelNZG3e58UNLZWOsOOkuXJuvjVm8K8T3QKHih1R9BxQVY0zg9J85SmlDfyznoNc_DntXuYPsh_K6xBvcJVQWEHLzoZxpqqF_pR4jnKNhOlrmZCtHgyPgjN0BxJqAGoI6_lbPnttRYk8Ys8X2OCLMzSVn5_6eAzkUASm4eQwmNaVpKtzmyTbL0-PWgdsDmMV3_7Zn1Q==",
+   "trecho": "Decisão vale para trabalhadoras CLT, servidoras federais e militares e para benefícios em pagamento. Prazo de 120 dias pode ser prorrogado por mais 60; regra não altera estatutos estaduais e municipais."
+  },
+  {
+   "title": "Licença-maternidade: entenda o que muda após decisão do STF - O TEMPO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaE32wkdQP_8sYX6As6U7Y_APfHSk1bGGOrH7Xo3YraakzOfLgPzBl2G_8cuqvv2M65Hd_EkiYKGuNopuFnapcya8R12skvtPUF7X2octYC1uFFnQIGHS7aHaZv0s_tJg3qxK43bxHyJ5bBmidQcPDVRSJZOTeZfti116OzOMHAe364p923XGsXdXRiEIEykA6mBcrGGrexa4Qe4P_qFhU",
+   "trecho": "O Supremo Tribunal Federal (STF) decidiu que mães biológicas e adotantes devem ter o mesmo período de licença-maternidade, independentemente do vínculo profissional. O julgamento, concluído na quarta-feira (23), estabeleceu como parâmetro 120 dias de afastamento remunerado, com possibilidade de prorrogação por mais 60 dias. A decisão vale para empregadas regidas pela CLT, servidoras públicas federais, militares das Forças Armadas e integrantes do Ministério Público da União."
+  },
+  {
+   "title": "STF unifica critérios e prazos da licença-maternidade para todas as mães",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEShaobIfAityFd_BJTxtS-0XtLhn_EGK-3dWWWzbIh7nmW9Q-wxyxlzbq51yvHdI7QyHb49Xf_7x_txsyPmab400S2YChnrIc61mk9nJtkV_rbjVYs4mdFUtrdm2BPzzXws4N_L5cZ-mSlusMty2a4cgluiit6d-4kyZt0x-_tAvM2EQnqLhUQ4tTxAJvpoYLTLlmBYRurOuPjQIOZ3mrve3IZkiL2VtDnp9PUB4sMe8MaHjD4Wg==",
+   "trecho": "O Supremo Tribunal Federal (STF) decidiu, nesta quarta-feira (23), que todas as mães têm direito a critérios e prazos uniformes de licença-maternidade, independentemente do tipo de regime profissional da pessoa beneficiária (celetistas, servidoras públicas federais e militares). A decisão garante a mães, sejam biológicas ou adotantes, licença de 120 dias, prorrogável por mais 60 dias."
+  }
+ ],
+ "busca_ok": true
+}

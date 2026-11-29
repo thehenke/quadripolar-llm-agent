@@ -1,0 +1,16 @@
+{
+ "query": "Collor Dilma Rousseff apoio presidente afastada impeachment Palácio Alvorada Lula votos | Collor Dilma Rousseff apoio presidente afastada impeachment é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Collor afirma que impeachment de Dilma não é golpe - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq0l0R3CR68lMSQAkIcEOBZkcpm377Ob_q7x8SapisOWT2AP6VXpFcVYaNSWxHqK-MJT0BxfMZDU7iQ-Ww9sDS_E31cdd5kvXPFL09DAaESIYI7PrEctYLrhHh2826RaWT_mmXfgyQnn5JYoql_9q6MIeDkcd2tUDCsCVK0iwgdHhq8ufDafQOD4DjedYAcFg_SgOb4fHc_YI8ve9Rh9DuogR8XRsZ",
+   "trecho": "(August 30 2016) O senador Fernando Collor (PTC-AL) afirmou que o impeachment de Dilma, diferentemente do que ocorreu em 1992, não é um golpe de Estado. O senador explicou que em 1992 ele foi condenado em meio a “tramas e ardis”. Já em relação ao impeachment atual, o senador ressaltou que, além das infrações às normas orçamentárias e fiscais que configuram crime de responsabilidade, o governo afastado transformou a sua gestão em uma tragédia anunciada."
+  },
+  {
+   "title": "Collor compara processo atual ao do impeachment que sofreu em 1992 - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyi1GPqncrvsEvDzuXTlE_6bpeub_OmYuxT6rFgQsZnQQwYPraFNMUARlw6aEt1mb6eomF4S2AbM1U9M0oI41g4ZyQ0VBAy5XLG-KpE2R0Yiu951TyKlAEjqnbSdDaJ-pocxrfXGJZskTv9Cwdv8DuyvatAEiHrvHzxZDjdSjSjWExOMUhm4GgXk2Luh3qWlndv7h6njuUpnOo4GWMpT7MInTyDxCu2vibraefl9KWHx0=",
+   "trecho": "(May 12 2016) O senador Fernando Collor (PTC-AL) foi o 38º a discursar na sessão que aprovou a instauração do processo de impeachment de Dilma Rousseff. Ele comparou a condução atual com o que ocorreu quando era presidente da República em 1992. Collor votou a favor do afastamento de Dilma, mas no discurso não declarou abertamente o voto. Explicou, contudo, O que considera crime de responsabilidade."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "new permanent residents family status immigration statistics United States | new permanent residents family status immigration statistics fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Frequently Requested Statistics on Immigrants and Immigration in the United States",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQkoL1AcBPiRpuvumEkEP8qnSzyVSkkVluZVveKAT1FvalbTPeip0KmBTYjbaxaup5fun-h_TvZhAkoy3MovFbjQbkhJPYVlEe_A-f3OIIzYs6_mh8uzb87wLLoYHA6iTvlhd5vwe9lAlBHyaB3j2F02yl52u0TfNbZFyKsRN5PSnW8yqrTFsb4F1f55IC9g36DxODOdV5J5utP-VPHLYjTgzIeqcsgKrEexWabskOo2vJCukX",
+   "trecho": "Of the 574,000 new green-card holders from abroad in FY 2024, 77 percent were immediate family members of U.S. citizens and LPRs. Meanwhile, 58 percent (783,800) of new LPRs in FY 2024 received a green card from within the United States. Most of these new permanent residents were spouses, children, and parents of U.S. citizens and green-card holders (53 percent), followed by people who adjusted from refugee or asylee status (28 percent) or obtained a green card through employment (15 percent)."
+  },
+  {
+   "title": "U.S. Lawful Permanent Residents: 2024 | OHSS - Office of Homeland Security Statistics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9Ae60k9IJJqMBELQtUswtsRDokpiY58UScyiu4UhAZ-47nxPdCq1x51PbQniKjBkIdtI_uVA4oZSlWjsFaumDNEMnZ04Sr0GlrB1u0dfwENJJ-voJzyiA5xiDCnTwB_Cr4qiY4IesOwIv6K-wKatX6Xw20GABQ4vJvklueq54874Rc6P3SHjXDCRPHM7PO6H7NOBlzPqOmfIEaIX6KTBfujWg_Q1M",
+   "trecho": "Almost 1.4 million people became LPRs in 2024 (Figure 1). The majority of these new LPRs (57%) were already present in the United States when they were granted lawful permanent resident status. About 63% were granted LPR status based on a family relationship with a U.S. citizen or current LPR. The leading countries of birth of new LPRs were Mexico, Cuba, and the People's Republic of China (China)."
+  },
+  {
+   "title": "How many immigrants get green cards every year? - USAFacts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF57D7183UjKJUc93VeH3yFCiLq7D6vvJc1A4umqVaBOJWDI2ZRDncqLithDZPFzql8SH_aQXRsk7ICBJIc5NdUnNyg1gi8uEdZPJsV52wZFvYk6SqxPZDfAMN2cE0uOueJDt1jiCvhxl6DIC9ZPNJUf7O0nd3cy9KPLHnesGSI3Y8ScXuMz0wtXC77Esw8g75BrGQMhYxpFRNQgK8g",
+   "trecho": "The US issued 1.32 million green cards during fiscal year (FY) 2025, 2.7% less than the previous year. That's the number of people who became lawful permanent residents (LPR) of the US, commonly known as green card holders. Green cards grant immigrants the right to live and work permanently in the US with a path toward citizenship. The total includes individuals who obtained green cards through family sponsorship, employment, refugee or asylum status, and other avenues."
+  },
+  {
+   "title": "Immigration agents say they've identified 3,100 'fake families' at the border",
+   "url": "https://www.wnyc.org/story/immigration-agents-say-theyve-identified-3100-fake-families-border/",
+   "trecho": "An error occurred while loading this page. Try again Navigate Home YOU ARE ONLINE\n\nAn error occurred while loading this page. Try again Navigate Home"
+  },
+  {
+   "title": "Fake Families at the Border: A Fact Check - Center for Immigration Studies",
+   "url": "https://cis.org/Bensman/Fake-Families-Border-Fact-Check",
+   "trecho": "Since the start of the fiscal year, in the Border Patrol's Yuma Sector alone, agents have identified 260 false family units; that is, aliens who did not honestly identify their familial relationships. The existence of such false family units is not exactly news, however. For example, Fox News reported in July 2018 about the phenomenon in McAllen, Texas."
+  },
+  {
+   "title": "Immigration Fraud: What It Is and Why the Consequences Can Destroy Your American Dream",
+   "url": "https://ghazilawgroup.com/immigration-fraud-consequences/",
+   "trecho": "Immigration fraud occurs when someone knowingly provides false information, conceals material facts, or uses fraudulent documents in any immigration-related matter. This includes applications for visas, green cards, citizenship, asylum, or any other immigration benefit. The key word here is “material”—meaning the false information could have influenced the government’s decision."
+  }
+ ],
+ "busca_ok": true
+}

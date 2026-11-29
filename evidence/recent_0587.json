@@ -1,0 +1,31 @@
+{
+ "query": "Argentina pobreza aumenta Milei eleições taxa 32 3 inflação governo | Argentina pobreza aumenta Milei eleições taxa 32 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Pobreza na Argentina sobe a 32,3% no primeiro semestre - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1DHNS8qS8aaOckmf34VJ9z9T6FRnPH58Lds8tXZfSTer0jHZ4UwdFtXePkdUIua9VSX36WS9Xzye6ls1mquZf5l7CBn9Os3Ji020CLjWTXLmPwnyYycI5nyBS393Q1Mb4sZNlK6yj4MKPQi6awXNiN3yPJ4AQjMnxWwQvI-gA4Mvz1oHeKQUr9yojKjdv915ZyqA9kIrpc0u0o8rNRX8aY0Q=",
+   "trecho": "BUENOS AIRES, 24 Set (Reuters) – Sopas comunitárias lotadas, o ressurgimento de clubes ⁠de troca e famílias que recorrem a empréstimos de curto prazo para comprar mantimentos estão evidenciando tensões ⁠sociais crescentes na Argentina, enquanto economistas esperam que dados oficiais divulgados nesta quinta-feira mostrem o primeiro aumento da pobreza desde que o ‌presidente Javier Milei controlou a inflação. O Instituto Nacional de Estatística e Censos (Indec) da Argentina informou que a pobreza atingiu 32,3% da população no primeiro semestre de 2026, ante 28,2% registrados no período anterior."
+  },
+  {
+   "title": "Pobreza na Argentina sobe a 32,3% no primeiro semestre - SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8d6KCVVJcRRbIJ9e9_Wdwc-LgSXJYRIbW0CrboCLqFgUCwmYaIqVY70eujK_ncqJfV_ykwm7QFb_NlnJMGykCLIsCfLTuSa4wybN5RdAhgeHhpdJ7SUc2vaNXWHnfMMRlSr_CR8MNJYvvzx9ct80YXrrGh3jmpyucGf0Xvde2Ct_7Oe0knvOi905E66959lQzFFG4TeuWS5In-7w=",
+   "trecho": "A pobreza na Argentina atingiu 32,3% da população no primeiro semestre de 2026, segundo dados divulgados nesta quinta-feira (24) pelo Instituto Nacional de Estatística e Censos (INDEC). O resultado interrompe parte da queda registrada durante 2025 e representa um novo desafio para o presidente Javier Milei, cuja política econômica prioriza o equilíbrio das contas públicas e o controle da inflação."
+  },
+  {
+   "title": "Pobreza na Argentina volta a subir e desafia governo Milei - ISTOÉ Independente",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEowCQoKde3ymZg8u_Sv9idQz5uRA__HW7Gu7ykveDrmxTxC6oHRINFnOBBPLU7eZILyEWioZvJnRdbLQZBerOMdgrR9Nfe71MRCqLcaCm_KdpW3WD1xua55QjGebzp-8dvGt-x0B8x8CIGtdbdkFwLiqw8dpJnCa-Y7rf2v54DxZZrAqoVlrEsFZJkQ0BsSvVsSKikAIL7qF2amX5qXKYqx1Xv",
+   "trecho": "A pobreza na Argentina voltou a crescer, atingindo 32,3% da população no primeiro semestre de 2026, o que representa 9,7 milhões de pessoas. Os dados, divulgados pelo Instituto Nacional de Estatísticas (Indec) nesta quinta-feira (24), indicam um aumento significativo em comparação aos 28,2% registrados no semestre anterior."
+  },
+  {
+   "title": "Argentina facing new economic test as official poverty data is expected to show whether the progress made under President Javier Milei is beginning to lose momentum.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1q4EiVXOET1ls6fCAQNcltmIgOmMTG3VKr-md1JcbwX-ElPCRFv0XDBfmMetuiveJqImz1V6_4zTiPQ3tWtKOSRlkuAR7IT1IEJSNuzsCSHrG69CMbkcmONvfkGG01RhPpTOiRsE=",
+   "trecho": "Argentina is facing a new economic test as official poverty data is expected to show whether the progress made under President Javier Milei is beginning to lose momentum. Reuters reports that Argentina's statistics agency, INDEC, is due to release poverty figures for the first half of 2026. Estimates from the Argentine Catholic University suggest poverty could rise toward 35% by the end of the year, after falling to 28% in 2025."
+  },
+  {
+   "title": "El discurso de Javier Milei ante el Congreso dejó frases fuertes, números impactantes y también polémica. Un análisis de Chequeado detectó datos falsos, engañosos y exagerados en la presentación del Presidente sobre pobreza, desempleo, piquetes y prestaciones sociales.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7SRahVhKXP1Do63jI_M927-rEyd9FMRgi7YU--cRTe6RJilesmr1zkdVA4PSjQXY8s639kRkRCEspCTQyuqBOWyKxr_I0UNUjsIEAc2N_KIAkcEMvJaXlZWcqx5-_I4LH7KkF6iU=",
+   "trecho": "El discurso de Javier Milei ante el Congreso dejó frases fuertes, números impactantes y también polémica. Un análisis de Chequeado detectó datos falsos, engañosos y exagerados en la presentación del Presidente sobre pobreza, desempleo, piquetes y prestaciones sociales. En diálogo con Matías Di Santi, director de medios de Chequeado, desmenuzamos punto por punto las afirmaciones oficiales: ¿Eran peores los indicadores sociales que en 2001? ¿Bajaron a cero los piquetes? ¿No aumentó el desempleo? ¿Se incrementó realmente la Tarjeta Alimentar en términos reales? Según el relevamiento, siete de veinte afirmaciones fueron calificadas como falsas."
+  }
+ ],
+ "busca_ok": true
+}

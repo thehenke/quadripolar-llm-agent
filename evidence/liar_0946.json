@@ -1,0 +1,21 @@
+{
+ "query": "60000 fewer jobs state 2008 employment decline | 60000 fewer jobs state 2008 employment decline fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "June Estimate: 60,000 U.S. Jobs Lost | WUSF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8yGeZBK58kaTj0m49vidIAF_ABoqTYgUizLWsL0LdF49qiL7tkTKGI5z8JVxC6bn0O86-KuNFMBIaS46wlaHtaeIW4tZTqQEFe7F_Z8NIjisDRTY32En36NIj86dgtVcKiMNCrPFup-IrJWDKgojtWkDxJ-4_XPF2mVh",
+   "trecho": "Investors around the globe are keeping an eye on a key economic report due out from the U.S. government today. Analysts expect the monthly employment report will show a loss of about 60,000 jobs. It could be the sixth straight decline this year."
+  },
+  {
+   "title": "Employment Situation Summary - 20090109 - BLS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAV3NWnCl2A1t22uMAvZZr-hrYetQK2JPVkjBrSxZ7TDqjZZFhelv86ZBKNFOcbhmzGbXL0i3qTae11-AvLvRHBPzCfqWuQqNt3AbctCZHh6BqoUf6MyLDYEwYNoi0_kokbbBS22XDvZVPknXvejQn4vROttPQEw==",
+   "trecho": "Total nonfarm payroll employment declined sharply (-524,000) in December. Over the past 4 months, payroll employment has fallen by 1.9 million, or 1.4 percent. In December, large job losses continued in manufacturing, construction, and employment services, while health care continued to add jobs. (See table B-1.) Manufacturing employment fell by 149,000 in December, the largest over-the-month decline since August 2001. Factory job losses totaled 791,000 in 2008, with nearly half of the decrease occurring in the fourth quarter."
+  },
+  {
+   "title": "Employment changes by state",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC7B6CwRAYA7uqyPO7zYjrPSXg8rohVAtINz1ArHRhfLmyp82N7XjXQTUcEqYa6g9q8ZaoMF6C34EH6Jbgy3MQC72Luv7mf_AV0Ih6IrHMMK8RWczAPDBTOhFN3_-WfeABYzKomTCiZX-6HgqEhKXZPu80FDpFeT4lGcS_ds-sPOG0xFaSbM4Ou74Z3-omIqLH-eA7QAxcfBZi_2iQSwSmTjfHtYL60ypBLXW0t-lH_AxABjgR7dvAP-wHSDo=",
+   "trecho": "The loss of jobs for the 50 states totaled 8,744,900 between December of 2007 and the end of 2009. These job losses are measured using the establish- ment seasonally-adjusted data reported by the BLS for the 50 states. This represents an employment decrease of 6.38 percent versus the December 2007 employment level. Table 1 presents the state by state job changes over this period arranged in de- scending order of percentage job losses by state. Nevada had the largest percentage job losses with a drop in employment of 13.11 percent of its December 2007 employment level."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "soldados EUA matam homens armados aeroporto Cabul general Kenneth McKenzie Taleban Doha | soldados EUA matam homens armados aeroporto Cabul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Soldados dos EUA matam dois homens armados no aeroporto de Cabul - IstoÉ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYBTV4pn0kNzCpxFT0fkTQHwVY1qgZ2aNEWtFN7COkHmgz8irqAXqfC8SBa47kFj7cTJpst4Q_QInBfidY7NabPdJHaMmGh5SPiSNQGoIcFufS5geeFKGVVWH0KkvCbOglvgASFFuj59_6CbDZMLjrq7mvwoAm-_0xbjotUWHkb9H2HMA3Ji2x72DsAp7zeG==",
+   "trecho": "Segundo ele, o chefe do Comando Central dos Estados Unidos, o general Kenneth McKenzie, exigiu aos funcionários talibãs em uma reunião presencial no domingo em Doha que não atacassem o aeroporto. Milhares de soldados americanos ..."
+  },
+  {
+   "title": "Taliban Take Kabul, U.S. Troops Arrive to Facilitate Departures - Department of War",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6U0fmCBXfwcMWAjGPmMob1pyLdMor4cwY8OeKEMy_XZVgvbnkzZHsGyLMhOhTTtFFRoTjY8ATQflsGysTBakEcwobiMTeR8-2UZyXouY7-Ifd448P8S9wYss4Hc7eROdsLMAPYGia67pq1J3ItGv9-z3F4vpdqeFkPn3G-aJLJYI-DsmfMGoImqQdGTQcLUWRm_Jg4uAJRvgqOyEyrEBjatlsRouFWAeIVfq6EiGKcbWkw1lo",
+   "trecho": "Marine Corps Gen. Kenneth McKenzie, the commander of U.S. Central Command, met with Taliban leaders in Doha, Qatar. ... There have been at least two incidents, Kirby said, and two armed Afghans were killed by U.S. troops."
+  },
+  {
+   "title": "US commander meets with Taliban representatives in Doha - Roya News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY6Wg26B_dacjDuOVENg9xQ3nBMDY-eSVKanxaJ6LqcHYvwTyL7idh5g3090kgtbooOryHz_rw8Gc-ynpMZ5pMmMmqq6v71Za2XeFrJ4nOcW8KyVQl8hDPkD4YcGyO7t4dWWR-wco3_OPp5h8s5cFKE4Wy0oPQXyTO96nAODHJyh9dLNw_y9yGmOhsSm5gCmsTcQ__o=",
+   "trecho": "The Commander of US forces, General Kenneth McKenzie, met Taliban officials Sunday in Doha to ask them not to attack Kabul airport, a Pentagon official told AFP Monday."
+  },
+  {
+   "title": "EUA matam dois homens armados que atiraram contra soldados no aeroporto de Cabul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiIkYHM9959hL1FYNoWTojhoN4nsNLtnlqUMX2WovNrt8Ly-0rR-0t45WnV_yaPivVA7ooF0S49xDVbiadxocN2xNG1JxK5NcNc1nWNy6arlrMb__qdyYwHZkCUwJnijRlOmhO0ttm6ovkILtigHLXyFc0QE246yBcTOxYHqRpQUgCiTKcb7n6sagPvp_C5Zlblc9d8KnCxQIxFZSItLlaW39ocuzWFN3rbzzNapACKa_Heio=",
+   "trecho": "EUA matam dois homens armados que atiraram contra soldados no aeroporto de Cabul | CNN Brasil. A tomada do Afeganistão pelo Talibã provocou uma corrida de milhares de afegãos ao principal aerporto do país. Testemunhas com quem a CNN conversou no Aeroporto Internacional Hamid Karzai, em Cabul, disseram ter ouvido muitos tiros ao longo do dia."
+  },
+  {
+   "title": "EUA suspendem todos os voos no aeroporto de Cabul após invasão - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdniF1qg6uzVanLumskzTD47hxJlzXNZ4GHrUKltuhuLrttR_VkmLhQApTTHfiyl47wkCzmOUkCCNlgxxgK70I5sgCviNV8cYpuBG1J7__ykM7EX-lgUQOi9tNuwGwGHvu5ZvmmgKgKwuU3vSagmQ8pjVA7Wzmo33pF-vSUInoopQs0yq4W31j4b8=",
+   "trecho": "Kirby afirmou que um soldado americano ficou ferido, segundo informações preliminares, e tropas turcas estão ajudando a proteger o aeroporto. O porta-voz também afirmou que homens armados atiraram contra tropas americanas e dois afegãos foram mortos. A agência de notícias ..."
+  },
+  {
+   "title": "Militares dos EUA mataram civis após explosões no aeroporto de Cabul, informam testemunhas - Jornal do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQNr3pLHI2ktyKup-ZT3Faa3clPj2A6rHd9EF8VMZDWddbyK5qICDJE0An4AjaZVBeqQxZS_Uw-ULPTZlFq48CJgx7_l8PvEGld2L6Cs8l8nBKYn6EnX32urrud6_0_KUZj3vxAil18-XTULftoO3eO3R3rub4yrM2MBrocD6wsEn83ltrTYlRangkSj1pspftnoaXSGktFEoDKXFWcBEfjMr1kXeezqs53uvnb2rloEyZdB0HA8nPdNd48nErXsyL_T2Vu2hhM35Xk0oVQ==",
+   "trecho": "Algumas das pessoas morreram às mãos de militares dos EUA durante a confusão provocada pelas explosões em Cabul, Afeganistão, na quinta-feira (26), contaram testemunhas à emissora BBC. Uma das vítimas foi um homem chamado Mohammed, um taxista de Londres, Reino Unido, que foi a Cabul para ajudar sua família a garantir uma passagem segura para fora do país, mas foi morto com sua esposa na explosão no exterior do Aeroporto Hamid Kharzai, enquanto dois de seus filhos continuam desaparecidos."
+  }
+ ],
+ "busca_ok": true
+}

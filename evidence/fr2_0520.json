@@ -1,0 +1,21 @@
+{
+ "query": "BR 163 Transamazônica asfaltada Exército Brasileiro governo Bolsonaro Pará 50 anos promessa | BR 163 Transamazônica asfaltada Exército Brasileiro governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "BR-163, a Transamazônica, está sendo asfaltada pelo Exército após 50 anos, diz Bolsonaro #boato - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvy-2_O7cBDUgCavEKwvbX2bEE2BxO3vxmJsgY0geqX-S-lcjHcPAQIRH3jPdBfGaUSbeAIYvPCyf3t_eDlOY0FEeK4Y3INVuYvUimD5G6URvWHwIJxA9y7dEayHulGiWT411JnvKY4QYhKAoOIynEc6_qpxVRGHgx5n3GZ4d_ajx9gw==",
+   "trecho": "Boato – Bolsonaro enviou Exército Brasileiro para asfaltar a BR-163, conhecida como Transamazônica, após 50 anos e durante seu governo. Presidente ainda publicou carta sore sobre tema."
+  },
+  {
+   "title": "Governo Federal conclui asfaltamento da BR-163/PA - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0tYZDpjCaG4KmNgLIuubccCEUqZymkG5VjspbGRwnkXyfL1Xs9Lsx5kOCTLWFawvhdZ2CYiwpLfaXIIIulOrZ1HU4tB1XurTkeLelbdEiQ0J3mvnDB_dKoXGVv0NELdCzB5CQRP23y9zrCZFx9FoNaCt1Yje_aX4K2DSVddIIRBkeUufVTh6Hcv1xTsYCyQ4cY9D1sTyN1y02P9tf3HurSD4_80PrUCRgMiKwlpnRQnnoq5I=",
+   "trecho": "Após décadas, DNIT e Exército entregam trecho crítico da rodovia, que passa a ser completamente asfaltada, de Sinop (MT) até Miritituba (PA). A BR-163/PA, iniciada na década de 1970, está completamente asfaltada entre Sinop (MT) e Miritituba (PA)."
+  },
+  {
+   "title": "Governo Bolsonaro conclui obras de pavimentação da BR-163, no Pará - Notícias Agrícolas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXVml3wcsDCp_cotMApEEXa_c1_6ggTfi7gepVblp1XdN8gmeTlZ1Z4qihzEbxitd6_WxvJm6VlNNzMTIOcbUUq3rTiuDZdbscDgUFlNVcqSb42jaQPuB-tWX4lwRPYHbWoobaNGocJCqnjB4FJeuzmbjTP5t-2MtcBxosk3eUbh-R4u6XuRZ9_9lxa9oCSrprFoFEEXJtwIeTqzp4i5y55g2C6meQQY7WhBLd_kUWlyREMo2rE_QYFDkSn00qyG7q",
+   "trecho": "Considerada o segundo maior corredor logístico do Brasil, a BR-163 atingiu 100% de extensão pavimentada. O serviço foi realizado por militares do 8º Batalhão de Engenharia e Construção (8º BEC), e deve beneficiar todos os transportes que fazem o fluxo de carga e comércio dos portos da Região Norte."
+  }
+ ],
+ "busca_ok": true
+}

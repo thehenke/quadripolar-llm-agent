@@ -1,0 +1,36 @@
+{
+ "query": "McDonalds hamburgers 15 percent real beef 85 percent meat filler ammonia cancer | McDonalds hamburgers 15 percent real beef 85 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Facebook meme claims McDonald's burgers are made with 85 percent 'meat filler,' which causes cancer - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoOf98h5UZkik3dbmV9mydhT5k6WuTS3F4GqAbAC1RuOpTjkqCO2WEURk0M2j9FJ88J6jUfdjlvyEDzhbi827eTSGUM9CaBWSs8S-mnhMHFIMXqWEiBZyOBBwX2tWtieaV6Yx4trSjCbkVionntCCx4GbwAy0oVSVeWRPsYFeVeiiqTbr6pPawXlmGNryrJkbhi4xI3fUkX00EjrQFdhQRdD0qJW3Z4isF4A==",
+   "trecho": "A Facebook meme claims McDonald's hamburgers are only 15 percent 'real beef,' with the other 85 percent being 'meat filler cleansed with ammonia, which causes stomach and intestinal cancer.' PolitiFact debunks this, stating McDonald's stopped using 'pink slime' (lean, finely textured beef) in 2011 and now uses 100% USDA-inspected beef with no fillers or extenders."
+  },
+  {
+   "title": "Social media beef over McDonald's burgers is all sizzle no steak | AAP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOpi7rn3nxlvDnqjL_QummBitsxfCM10LhbLo_xtsNPjcIg3BrW-9K9LHArdTJ5dDjIiSk03UswvN6J2JIXY78UkTwTa2OUutsXCkoiJ4ql6Nd1pt4SQ8Y0aDTRCQITz9sD8pjamOReNt9js-wptrw73BIKcGhBVbtJHRgddQzGlcWWCCzhFL539HxZcQXdVz34yBN98J7woY6Sw==",
+   "trecho": "This article addresses a social media meme claiming McDonald's burgers are only 15% 'real beef' and 85% 'meat filler cleansed with Ammonia which causes stomach and intestinal cancer.' It confirms that McDonald's stopped using ammonia-treated lean beef trimmings (pink slime) in 2011 and that experts say the quantity of ammonium hydroxide previously used did not pose cancer risks."
+  },
+  {
+   "title": "McDonald's - Our burgers are 100% beef. Really. We know you've heard the rumors, and we're here to set them straight. Swing by for the answer straight from the source. McD.to/odhfksp - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanswQtS4FLkDHzh7ibzLJSGVrAZ3nOizTSx_8d7c7N7fQLVl_gGZUFafNoJPryrZ7aIkPmb3i-JG52I22Ja04FK1o4oU-QERQ8m3cGnq9JHElcm01ahafaaxORxbTCabZk3h-iVvbQw6bK2OSDHT-sWV9Y-kPW8z7jTyed9pJyDB9zTTK2ayZpXBOpVIgCzpSQSSXkMlfkgJ-Y0vYIyox7tnmeSfXiNzvEehBmEuDluEetX6QbBrdRjJKKbrZzYKa6mu_FFnHtg==",
+   "trecho": "A Facebook post from McDonald's asserts that their burgers are 100% beef, directly addressing rumors. Comments on the post reflect the public's skepticism, with some users repeating the '15% beef, 85% meat filler cleansed with ammonia' claim."
+  },
+  {
+   "title": "Fake claims about McDonald's ingredients are recirculating on Facebook - Full Fact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuhbzEJInRgN_S2A6mMZ2Z27ZWyymj_MLDOC1wVyCov9wg-8ooEiwlOJpicfw6QDdSuIsmmU-sZmnNjFyOfAsuM5b4MIjtFYsQee0bubPpVWK-Cy5cSp0xyXXA_WMptkx4BGoa_-oK",
+   "trecho": "(June 29 2022) An old Facebook post that makes a series of claims about McDonald's has been recirculating. The post, which was first shared in 2018, claims that the fast food chain “lost its case after years of trying to conceal that its burgers are 100% beef” and that “It has now been found guilty as only 15% is beef and the remaining 85% is not even good for consuming but for dogs.”"
+  },
+  {
+   "title": "Facebook meme claims McDonald's burgers are made with 85 percent 'meat filler,' which causes cancer - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6wRLnZogDq7CcYkoUEdF5BUjuX3NiemrX0DJ5psHuFDw_iSqB7nBqWiJKQ8-1TBnl-eqVe1mxT6af9AOdtjZ3UIt5Dx1WgAF68GxuPct2pcANM79_CO1dYLsxBv6Oqjz0EvoOUTO_HbA5U0SGBQh_u_Wn5NdLaDhiASyhhiego9_mvCYobpI2veMUb5_ae5XDUUeVNUqyLTuZ9v0fgVvm1zrWh5UmaAIJYS0",
+   "trecho": "(September 04 2014) An unsavory Facebook meme is reigniting alarm about the content of Big Macs. According to the meme, the patties at McDonald's are skimpy on real beef and heavy on “meat filler,” which the meme links to cancer. ... One of the most recent versions, sourced from an anonymous blogpost on Raw For Beauty, says “McDonald's hamburgers are only 15 percent 'real beef,' the other 85 percent is meat filler cleansed with ammonia, which causes stomach and intestinal cancer.”"
+  },
+  {
+   "title": "Real meat not fake McDonald's - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4AtWgbU7EAxPZh9XMy9x7U6u4p489boo_yqWYaffrydfnb_o4ky3l_OdugGrCGsAbUJmn_0hoCP_8VNYzmaD4RiRUrW1qq2EowWqiVSKrASawzS4SA-94QMoqNG36SgbQQOQZQ-UXDV0zZqb3n5mxhIC20cHuWim2DmDYAhd-HPlA",
+   "trecho": "(May 08 2024) McDonald's hamburgers are only 15 percent 'real beef,' the other 85 percent is meat filler cleansed with ammonia, which causes stomach and intestinal cance. You'll Never Eat McDonald's Again After You Read These Horrifying Facts."
+  }
+ ],
+ "busca_ok": true
+}

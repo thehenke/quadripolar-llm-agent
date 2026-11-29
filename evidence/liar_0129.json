@@ -1,0 +1,21 @@
+{
+ "query": "Texas conservative exceção Austin política mapa eleitoral região urbana | Texas conservative exceção Austin política mapa eleitoral fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Texas's mid-decade congressional redistricting has intensified a political battle.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-w4LL8dKq90Kf8Z-BP3_si0yrZiIPFX4O858QJVU4x7E2pzRTo0YV1rCyx-euKER9J95iCrg-4-SD1U2lIF4F3Lu_RyeoOCAI15rcXEa-wJzOFRHoxJ0dDR7SHeV15bkuFCn40gw=",
+   "trecho": "(February 06 2026) Texas's mid-decade congressional redistricting has intensified a political battle. Republicans say the maps were drawn for political advantage, absorbing Democratic-leaning urban areas into larger conservative districts; Donald Trump argued a simple redrawing could yield five seats. Al Jazeera's Phil Lavelle reports from Austin, Texas."
+  },
+  {
+   "title": "facebook.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9fhRRNUpAmV_qrlxoPQc4AnPmpX7Nti7vPl0RuTDg8yp-pj8BD5YVQU6JuUj546WfeWZ4WhohO99HsIEWThZts52Df0SLyyI1W5nRhEOj85u2XYRpVtkUt9yZexr9TMzndWiXv5TlJRckvpJQ2w1HzjgxaOsN7xoabhgz1t3eqCJqT9XJ-WE7TeuWyhLq92I_QxRPQtp6CoM9BNj3Mr6Lb9pI3Jk8xAoeGG0g",
+   "trecho": "(August 20 2025) O plano, apoiado por Donald Trump e pelo governador Greg Abbott, foi aprovado por 88 votos a 52, com todos os votos favoráveis vindo de republicanos. O redistritamento visa eliminar cinco distritos atualmente controlados por democratas em áreas urbanas como Austin, Dallas, Houston e o sul do Texas. Fabrizio Neitzke faz comentários sobre ..."
+  },
+  {
+   "title": "swissinfo.ch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKfxwr315AOw4GMpuEEIDbFAloC6LHTBZEWg4YK_ruh9hVlslX9ndjM-lDahsCzxyeRjaBLaQ4gPb3S1takauVafplReGUae6JpIE5Uh0HKIei3AF9q1SOI1K6EDlOy0GBpI9PxCamOE-W5IytM_a_lXJaltldMFA6wL8p888mvDaVDtw9HvlKvbhWBm4YSRVTOaIWI0JfYqI8EH1X9I42RxnKcgU=",
+   "trecho": "(August 23 2025) Legisladores do estado do Texas aprovaram neste sábado (23) um novo mapa eleitoral, desenhado para ajudar o Partido Republicano a manter o controle do Congresso dos Estados Unidos nas eleições legislativas de 2026. Os senadores aprovaram o mapa em uma votação dividida por uma linha partidária 18-11, após mais de oito horas de debates, e apesar da tentativa de uma senadora democrata de bloquear a votação."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "frente fria tempo instável temporais Centro Sul previsão fim semana chuva forte | frente fria tempo instável temporais Centro Sul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Frente fria avança com temporais, ventos fortes e risco de geada no Sul - Notícias Agrícolas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo2d1G-noaUWA2m5WRW7y2fK6hSABPsBYSFuwyt5kUXXIidOkGYCeXNQsNTgKo4sWLefjZw6nCc4PHhlZDiY74jTEZS2bpGhYSL94pKjnl1kQM-iyijc2KNrTfR_-bpNBRIq8SkfvYsKRXcXR5b7Gc_Nkd0UIgQC0O9nlwt74Ybs8FpGWOkcRnw-hJRnZerDZXeuSuHdHilVsR1ZUCzF20vN460I7QAm7YK5jhS5jdwhg2mOEVurBx6f2zMj9TzSv0-1ikjbQM2JTg",
+   "trecho": "A chegada de uma frente fria muda o tempo em boa parte do Centro-Sul do Brasil nesta terça-feira (22), com previsão de chuva, temporais e rajadas de vento em áreas do Sudeste e Centro-Oeste. Ao mesmo tempo, uma massa de ar frio avança pelo Sul e derruba as temperaturas, com possibilidade de geada no Rio Grande do Sul e em Santa Catarina na quarta-feira (23)."
+  },
+  {
+   "title": "Chuva atinge todas as regiões do país neste fim de semana; veja previsão - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9hj7ljpuHkBa9V9sBLU9C0EtDQXQiH9HmubMs6dmsKB9EdJXK9q152V9cBP1xoR2o_w0pFIQoosCXdzSTxyO30rc9orRg8GQYXxKiCpGf3hSzGhbkZOoR-8IfHoc__IZHCrEDb_gZnGtLe4K6sFDC4OSihEx39uTy1YB3KeJypU7dXbiX7iq2dmqBwdItFSZISGEKSOLP1Nt6l0JnKAr3h6tPxfd-8zc6fNyFeTbecA==",
+   "trecho": "Entre sábado (12) e domingo (13), o sistema intensifica as condições para chuva forte, temporais isolados e ventos intensos principalmente no Sul e no Sudeste. Em Santa Catarina e no Paraná, devem ocorrer pancadas moderadas a fortes. O avanço da frente fria pela costa também mantém o tempo instável entre São Paulo, Rio de Janeiro, sul, Triângulo e leste de Minas Gerais e sul do Espírito Santo."
+  },
+  {
+   "title": "Domingo marca o começo de período de muita chuva e temporais - MetSul Meteorologia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1CVOwZGi_dv9dcXd3v_Yombc_8xtDtPV0V8HcR6hEGqFPuAtLnQeuOM3mNqG6AJuJxcuVMWGrJZ4nJaTyAu_h_cGacnCpmrDffF8N5VySL1kJWbg4_SEHLdH33SxkTX6rtxqoGJhTP7R-CazJYa0DdktdNligmikVx_r1zgB8IT3nwFC4hwH-5h_H",
+   "trecho": "Um episódio de forte instabilidade tem início no Rio Grande do Sul neste domingo (27) com chance de chuva forte já em parte do estado, mas as precipitações mais intensas e volumosas devem ocorrer no território gaúcho na segunda (28) e na terça-feira (29). O sistema traz uma frente fria na terça-feira com mais chuva."
+  }
+ ],
+ "busca_ok": true
+}

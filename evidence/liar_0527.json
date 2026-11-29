@@ -1,0 +1,21 @@
+{
+ "query": "tax cuts supply sider income tax reduction 24 percent revenue increase 42 | tax cuts supply sider income tax reduction fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The claim that cutting taxes increases revenue is false. If it were true, the ideal tax rate would be zero and this would be the easiest job in the world. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9hCvZML0MdHR7BDANjWUI2XWXQY7tqlPqoM1lgX5tUhMYY-Fa3Q79KOZgnjb1O902kCGA9RQjGBAPcvUpz0eAJfeSKbeOltcmZkvWQXNep3hmaPsV8EH1--Iq0DanxdfXMTP2h1V9lUkKZ13xtt_7VjQDCY9eNkoyx3TN-kDws9_i-Suk_8yTwZvRqB4-MObsJ_N_zFASYpU81WPKsp3IORPfFnL98E-6Agheqzy1Uq_T3gA80DwykuqyEcSqeEVUb2gZxOfJlUVNJTOQUWC9rg==",
+   "trecho": "The claim that cutting taxes increases revenue is false. If it were true, the ideal tax rate would be zero and this would be the easiest job in the world."
+  },
+  {
+   "title": "FACT CHECK: Income Tax Cut Won't Cost $5 Billion - Mass Opportunity Alliance",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpe6fhsKx8esmOImQSa0Cbzn-783Iyk0nme0SApBpA-7AKueRUNYsuNp3FdFhGaaHSHNnS9U2wpmhYnKPK4ZvVndcxaYKy2EvD_toRzoAkWtqbvElz51HeDMkJDdYYTDEem_op0pftADElkznJhuPgxRsVLwsVI8d0YwxLcRoM7l8hfNmXmvtAFYrwx4w35LBx",
+   "trecho": "Economic research spanning decades says otherwise. Economists find reducing personal income tax rates increases GDP substantially."
+  },
+  {
+   "title": "Debunking 6 Myths About the Tax Cuts and Jobs Act | The Heritage Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjpJ4EgSG_0mcZLzx2m32IVyeM_TZrSBiql-ypIML3Id3k3u2BEn-rjUTyY0b39djD03qTelVQqrMLdxRzFjcAWPP_lIm31L-IpyPuvDlONe7LkjF7Rvz9FBga6_XPg_FHnVl_oR1fDLlyBoK4Kr8PQRxg8ULbTm8qIy7bwmfoYckiLblgGBUlQX_53qlDV6dqiKL1sA",
+   "trecho": "Congress passed a $1.5 trillion tax cut and reform package in December 2017 that became the subject of heated, partisan attacks."
+  }
+ ],
+ "busca_ok": true
+}

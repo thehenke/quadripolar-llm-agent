@@ -1,0 +1,31 @@
+{
+ "query": "Bracell trens elétricos emissões zero transporte eucalipto logística florestal diesel | Bracell trens elétricos emissões zero transporte eucalipto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bracell aposta em eficiência logística e redução de emissões | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_PxR4-gYuUs_LKTw4JOnJC0KmOsSbgvxVJXkuhlTiDDYV9svBP3RsGH-kaMMkevtTepuT4Q-Edy3OtvU1Gs31rfajndlrzJfhUhsqbbylC69GMqOds2HhVlaTUIFmG4pqWLRVDcPYyMl5GtT9nIqvWXMxsP34QsO9j5kPBc4JSxswaEeT6g58Rhc5i4H12EzmZ4fBUQLXZlQ=",
+   "trecho": "A Bracell tem colocado a eficiência logística no centro da estratégia para reduzir emissões e aumentar a competitividade do negócio, especialmente no transporte de eucalipto até as unidades industriais. A empresa avalia alternativas como a eletrificação de caminhões de grande porte e o uso de biometano para descarbonizar uma operação que envolve dezenas de milhares de viagens ao longo do ano."
+  },
+  {
+   "title": "Bracell testa caminhões elétricos e biometano na logística - Vero Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEpcVE7_VjdAlGLaetbrXo_RzlgrHMNLwJVnVsBgbWSlBACEKrr0Y7WZs1r_HUqR658shjF2bSKbFN9lH98FfPMJ6BeZ_HKD7Px3PMRymhbPbY5VKBWeg_VRYpAepe1URr2mueL2yUTWpIa9KSs8CywX_btTB1fjnV7ZXLT98rgZjO4OMda-kHBCILDDSCbxL1bQ4AbrQ_",
+   "trecho": "A Bracell avalia caminhões elétricos e uso de biometano para reduzir emissões no transporte de eucalipto. Segundo a empresa, a logística florestal é hoje um dos principais desafios de descarbonização devido às dezenas de milhares de viagens anuais."
+  },
+  {
+   "title": "Bracell aposta em biometano e caminhões elétricos para zerar poluição no transporte de eucalipto - BRA 1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqrtVqWieSRghsWPskS4QlrJCKfUfYeJ-Ut8tT8HsegjQTtI24LgyAlkzjZ1NRwUggfK6D6J9LIfNEx7tI4b3NJ9qieT5oVgjFs5fH0z-sCivkly0RLNDezN99eA4B_u2lw35VHYOcvc2tH0L8vkO9rZNsetaEgC01-Ys8xTa4EGv49XwyQ1m4G4MI2-N4jrkltMF1C1ETF16Gpg2IpR5wLQNhU4GK8v2uOGN3ynfjcWLeOXMd23i63AJv5TpmhBTbkUjoxMviojQ=",
+   "trecho": "Para reduzir as emissões de gases do efeito estufa, a Bracell, maior produtora de celulose da América Latina, está investindo na eletrificação de caminhões de grande porte e no uso de biometano como combustível renovável."
+  },
+  {
+   "title": "Bracell testa caminhão elétrico de 30 toneladas para reduzir emissões - TV Sim Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhnUwBLUiDeF31uL8osR84hD4ssYlsBT-WelUT2X-ojw_eOKkIdMoTyEfkCsxf_YPCWl5fYtCPxyL6QFrw76KfVtNuLOrvgNM74ShgyFSZmYPqYfwYKrXKgDM6Z60Luet6Z69cy0G_Y-pRMC1EfjaRYscXLSe8O9zSghvB23zxWB2DyJEnkz9FDGvRELJWh3nK-rZjdghI0z3Xfwpe-tDc8BQ8lNOeGhggixRqD3c8n0Z1LuovTg==",
+   "trecho": "A Bracell, fabricante de celulose, testa caminhões elétricos de mais de 30 toneladas para reduzir as emissões do transporte de eucalipto até suas fábricas. A empresa também avalia o uso de biometano para descarbonizar a frota logística, segundo o vice-presidente Márcio Nappo."
+  },
+  {
+   "title": "Bracell testa caminhões elétricos e biometano na logística - Vero Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbg5u4aqQjK6wXU4YtaQA3ANVwFVTk4EO22il5VZzIKT96sjYCHBUrouM5rS1rCFFBNW3mjEl92Gr7qSFIKB0vs5w4Vh7wkbUT14tJLRXied9FxFUUyxk6i8uPqr4IENTsPmyAUwmyI8EOKRn_SWkz3dZpmqKvL4WQqW2uMdvJBYQMyfWiolSBIKGNANTNZZ0pKPJdir54ZQ==",
+   "trecho": "A Bracell avalia caminhões elétricos e uso de biometano para reduzir emissões no transporte de eucalipto. Segundo a empresa, a logística florestal é hoje um dos principais desafios de descarbonização devido às dezenas de milhares de viagens anuais."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Quaest Pivetta 59 vence 1º turno Mato Grosso Fagundes 7 pesquisa | Quaest Pivetta 59 vence 1º turno Mato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quaest: Pivetta e Fagundes têm empate técnico em Mato Grosso - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj1p4FAb3YhB-Q7HsTSBi1sCZbTjN_5t-UJxGut4NqL5_r6syQ0x3aDeXBzk0GAnfvW8L408WlUHRyO4AemrSyYQuV2RHpKMUigTJK20d5zl6lhnwXFg86Uhzw_CPXUiI0ygQssE3AVSLYr1ePm3gll2OpOSeygsbOwHMEUDzR11P7dRiGM1AsInrgP89yko60q7a3r9zYnWPR7BuTfXiRsZhDfY3oQQ==",
+   "trecho": "Pesquisa Quaest divulgada nesta sexta-feira (25) sobre as eleições ao Governo de Mato Grosso mostram o atual governador, Otaviano Pivetta (Republicanos), com 29% das intenções de voto, seguido do senador Wellington Fagundes (PL), que aparece com 27%. Os dois estão empatados dentro da margem de erro, de três pontos percentuais para mais ou para menos. A candidata do PSD, a médica Natasha Slhessarenko, aparece em terceiro lugar, com 11%."
+  },
+  {
+   "title": "A 8 dias da eleição, Pivetta e Fagundes empatam na disputa em MT - Revista Oeste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbkkUMc2S_tJLjd3uMj5OOqVsdO9ZVClInmE2JmEaUl6FehjJ8j11YwaopAdkdIhmgixlCSudhT0OlYYOW8ui2uXSXy_pWqwLMibf9iQXhIqgCWXIA2yj1VE-hhg8h1g1wDEwzVcYsUERB8VWYEk490-m-hkDb_9tLSYPDD2OsVlmyV_phOQ6uK1SyVcWW_X8BdYI6yoGZweuNYr0=",
+   "trecho": "A oito dias do 1º turno, o governador Otaviano Pivetta (Republicanos) e o senador Wellington Fagundes (PL) estão tecnicamente empatados na disputa pelo governo de Mato Grosso. Pesquisa Quaest divulgada nesta sexta-feira, 25, mostra Pivetta com 29% das intenções de voto no cenário estimulado, contra 27% de Fagundes. A diferença de dois pontos está dentro da margem de erro de 3 pontos porcentuais."
+  },
+  {
+   "title": "Quaest-Globo mostra 'virada' de Pivetta sobre WF ao Governo de MT | FOLHAMAX | Últimas Notícias de Cuiabá e Mato Grosso",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxvpQFfJE5Q3ajvHYZ4xVOY1jqBlpEn3vm-ZSL9Ptf1P-eNkUycY5xfuO87V-B4tJVrAhAvP33Yd0BryEUm8bj3cd9cumH6elqRUAkM1LH7xswsO7J4EyaEcc7jJhvcnCK6byU3_3kgiXxwlvr7i1eOJ6Xh6qr63USzvha4W-dFwi59IXiCTfIEzk5pgFHCM4PwnwoPVNDy6d7uncKCBHSV4E=",
+   "trecho": "Nova pesquisa realizada pelo instituto Quaest mostra que Mato Grosso deverá ter um segundo inédito em sua história. O governador Otaviano Pivetta (Republicanos) e o senador Wellinton Fagundes (PL) estão empatados no primeiro lugar. No entanto, numericamente, Pivetta ultrapassou o bolsonarista. Em 25 de agosto, Pivetta tinha 23% e agora tem 29% num crescimento de 6%. Já Welllington Fagundes manteve os 27% nas duas amostras do instituto."
+  }
+ ],
+ "busca_ok": true
+}

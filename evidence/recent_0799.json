@@ -1,0 +1,21 @@
+{
+ "query": "Esgotômetro Sabesp apagado centro São Paulo regra Cidade Limpa ajustes técnicos prefeitura | Esgotômetro Sabesp apagado centro São Paulo regra é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Esgotômetro da Sabesp fica apagado no centro de São Paulo por regra da Cidade Limpa - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbGeFQt4KJIvLdrgIDWGD1_jaxKDwnkoQ2WlgM8yo_tJCN2ggpz0GjN5M6UTyXve2b1zNo1opgbrl1SSa9EQ-xd-TmFpkuUKySNUsf31-WRt7svrRBvGSXKv2sk2b4biPAwcbeNCGhXYrPdYVWLSVJYdKbUpknT7HjVDyHwVg2o4RU12DejOdawTy0_wqJPjN77wGghrOmjuCNl1EGaqNavrFYvPPT95F0yaeeS-upZknJCQQsPj0tYCm2vZqSttc=",
+   "trecho": "(September 24 2026) Companhia diz que estrutura espera ajustes técnicos exigidos pela prefeitura e que voltará a funcionar."
+  },
+  {
+   "title": "Painel da Sabesp fica apagado no centro de São Paulo por regra da Cidade Limpa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1N7CPeJyDr_-M4x1FAsDslynhUYhvPsOUe-4_YPAnWGvrS4et0bSvs4po-o3NObqrJTigMrlotYgGlwBl-y1zcjl-1ljGss_7g7KCliBrCje8_WMCI3wgEYsiWMX766lLGn6_HZl2M1p0NE_xkJhKa0Jm-OYE2e3CANxOtM_U_NZcEx0WDqGD3i1eDnf-VanURkIMQU2Oqq1zpPNKJ_HFFBIT36KACvtOWWjrQuI63XFsUwrCTwFUlwA3vFrpG7Ehp1Pl0IJ0oisBLMA=",
+   "trecho": "(September 24 2026) O painel eletrônico instalado pela Sabesp na região central da capital paulista para divulgar dados sobre coleta e tratamento de esgoto na Grande São Paulo está apagado. Localizado na rua da Consolação, o equipamento teve que ser desativado por não estar dentro das regras da Lei Cidade Limpa. Leia mais (09/24 …"
+  },
+  {
+   "title": "São Paulo pode se tornar uma Cidade Limpa - Secretaria Especial de Comunicação",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA9mtAnA2vBYLaOYTfwTCih5pfJuWom1Z8-GR60gxvLoHik8YsYXW2OaC4phCJTVKhV2FjFCwrLC6_6SvnRUfFPZKCHca-_P0hk12y0_R8gr3fqJhybRYttnlXWbI1aUUhxxhCIXBwJSHMZlk9K3WEtTxAIR5i0rzY",
+   "trecho": "A Prefeitura de São Paulo regulamentou, através de um decreto publicado no Diário Oficial da Cidade em 6 de dezembro de 2006, a lei que criou o projeto Cidade Limpa. A nova legislação (clique aqui para ler a íntegra da lei nº 14.223), que tem como objetivo eliminar a poluição visual em São Paulo, proíbe todo tipo de publicidade externa, como outdoors, painéis em fachadas de prédios, backlights e frontlights."
+  }
+ ],
+ "busca_ok": true
+}

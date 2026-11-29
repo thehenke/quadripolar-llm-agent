@@ -1,0 +1,36 @@
+{
+ "query": "Segurança Presente RJ contrato R 49 milhões auditoria sobrepreço R 29 7 | Segurança Presente RJ contrato R 49 milhões é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato de R$ 49,6 milhões do Segurança Presente, no Rio - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIa-lheo_Mr2WTh5gepV7ntcTJMuN1YLlxOrlrAnhuCWdoSh0QsjD21VabfKQjl4II135eB-FLJ449QETT2KuGAzbO4aNuV8_qcipM3ZUNYpchiTFayL4A7okJjFTPh1k3sgTk9vT7t42gnrM0m9Cq2KjdOE8OM7yMCD_PyOibHDZWrimgGFuuT3ulwIrcsDwKRLOpFJrhYOHhsl8SFV3XAloKEnXYjOEvPGLFrFOJ7kUT3fFmmKF-1fY1gzg7CuJulwbmxCR2GclJ1CFA==",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro identificou indícios de sobrepreço e possível superfaturamento no contrato de R$ 49,6 milhões firmado entre a Segov (Secretaria de Estado de Governo) e a Fundação Cesgranrio para avaliar o programa Operação Segurança Presente."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato do Segurança Presente com Fundação Cesgranrio | Rádio Manchete Rio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe5hr9YX5NCySSySaMVCrXjlz3fgE8VbDoBIicqp9mx4sM5DON_mqJN6bRUkN8Te8OMoAaRgxbeeI6ct-sufxQ7Pyx6ku1JIyjqgm7LEOKzW0pnjLG0i00Y0dsszuwUMsl63H3gQNugSNnK0MkDbsLUeHNrp0wv7_SwiZNE0Ksk6mTX2bvH78qbkIjJGG6U6xol_Ac6-o_-msopPil2OBjvjpEpJz0eTbq3McXsv_1plndkWwds54z",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro identificou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov) e a Fundação Cesgranrio."
+  },
+  {
+   "title": "Governo RJ aponta superfaturamento em contrato do Segurança Presente com a Cesgranrio - Tribuna NF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGveNgi11ZOb34yH8NQ8_O1OLn5D_FweUIkRieOiGzwghfVOSrT-6kllIJLjTPmUnlqThu5Ax3pDVEkqRbqymLmHYSFpiyKAbKuYxdtkhmROtNYGJBdMYPogJeyLWfJWwg32aHw47ngVNUsP0RqP-XsZo5PYoVv2lDpf0-GkEG1LIUbmx43qzqqPietBFXH4UupBscSwq8n8q2rT4YXrmfQXqjnaVmNmQyHuQRmUM=",
+   "trecho": "Uma auditoria do Governo do Estado do Rio de Janeiro apontou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov), da gestão de Cláudio Castro, e a Fundação Cesgranrio para avaliação externa do Programa Operação Segurança Presente."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato de R$ 49,6 milhões do Segurança Presente, no Rio - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1jxpJAeqPg0Isr2YuzVpYzjHUdCe6moO8NV-wTpORBtWoMHfkrnOS55TdLa4MobPQWSXzJOSm0LPccxyd0UGXZNgUfYFf4b4l_d6xLVYhJgNUAOb0AXkU6IhOHYTwQPc2iC46vB3PFsB_wsvh5oSuW8AKW-k2qbEiLgWfji0TKU79LmT0UyAfUWRRgFcBUeV8e4DmySlG2rZbZwe8Rxcv2BGVHiW5aVAEDMVhbxRyzZ_OkqZsCSjRs6YLyRgxdbiodgi5Wvch87x-Xtxx",
+   "trecho": "(September 26 2026) Uma auditoria do Governo do Estado do Rio de Janeiro identificou indícios de sobrepreço e possível superfaturamento no contrato de R$ 49,6 milhões firmado entre a Segov (Secretaria de Estado de Governo) e a Fundação Cesgranrio para avaliar o programa Operação Segurança Presente."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato de R$ 49,6 milhões do Segurança Presente com Cesgranrio - Tempo Real",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO3SRLODbU9myL_GR2DMpx0wMDl4EWlZaOEE4V_as6HZDLYp5ouCiuWac8_gX7dAL7OCpCryVjDBeTAFjenU5cHkMlIDIB-PrJmbAwtryijWd2b3AdQciL0vwdyMy3KZlLsmV8MDfbJuJup7XS8s0UF3ibkx51Vlez-DSLtGueNxAaPw==",
+   "trecho": "(September 26 2026) Uma auditoria do governo do estado do Rio identificou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov) e a Fundação Cesgranrio para avaliar o Programa Operação Segurança Presente."
+  },
+  {
+   "title": "Auditoria aponta indícios de sobrepreço em contrato do Segurança Presente com Fundação Cesgranrio | Rádio Manchete Rio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWqGpQT1HlA4upOj7Arzjeud0828z0IMNOzOTWHzJ7YDPL09qU2gXIvS0MVlwawquDPNVUsYFkGGSs1FjU96WCIW2ndnCIqF_bZmpJ92djl_yPe2VA3hBEmcVN6KsD7NcPKJg4bDMBUl1ykn004yp20HMvsfRf3iZ3NE73Mlt2AmNfGTY6-_8VeoJ6Ib-Oqbw82ty2oRJJNwKw8_SV38IH0xIde92UJYrpBM2xn_s5e7yGzhmnys",
+   "trecho": "(September 26 2026) Uma auditoria do Governo do Estado do Rio de Janeiro identificou indícios de sobrepreço e superfaturamento no contrato de R$ 49,6 milhões firmado entre a Secretaria de Estado de Governo (Segov) e a Fundação Cesgranrio."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "brasil delta 1051 casos confirmados 41 mortes crescimento 84 uma semana | brasil delta 1051 casos confirmados 41 mortes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Casos da variante Delta crescem 84% em uma semana no Brasil - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpvy7SO_SNjwNOAvaboGf8wlk1FlA7QNUIK77RApeRl9jJVt1MNZB2gzrxbcOz2jZD_synqR2kycM0xQpQiziGoW44gJXYtxVPIFWfJNEUMf0yG8klEF5Qc1mkekKOEsOBRm3dkaya3IoaZ4AKIKV7Yc6xp9C7_WSVG9qTBS6LBsghHPQwOAKbTTogfb0D6w==",
+   "trecho": "(August 18 2021) O Brasil chegou nesta terça-feira, 17, a 1.051 casos confirmados da variante Delta do novo coronavírus, apontam dados reunidos pelo Ministério da Saúde. Houve alta de 84% em relação aos 570 diagnósticos positivos para a cepa divulgados em balanço de terça-feira da semana passada, 10. Ao todo, são 41 vítimas da Delta no País, número que, por sua vez, é 13% maior do que os 36 óbitos registrados até uma semana atrás."
+  },
+  {
+   "title": "Brasil ultrapassa mil casos confirmados da variante Delta - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi_Ga0DmEpPhDSXm_Y5X-QvOVeG9ZlbO7xF1wrtWEMKI791fd_YSoNveNxoKDhzv7MJPUii_dUOUOoJcRGby7yh-OUnj6zn-0_0MOt8ZUlK6_PxtuTp503lTZykTpUbg0f7sAwZJN3EIXuFPS5vTB_qiMItCeQYTTFkujuOoBX_derNPogSLIub_AwiDdGqlRKd6UCgpsmtAyfoeItzZAi5kcD5_Fd",
+   "trecho": "(August 17 2021) O Brasil ultrapassou mil casos confirmados da variante Delta do novo coronavírus nesta terça-feira (17), segundo o Ministério da Saúde ... Em apenas uma semana houve aumento de 84% no número de casos da cepa, pois na terça-feira passada eram 570 diagnósticos. A informação foi divulgada pelo Estadão. A cepa foi identificada na Índia, e é considerada mais transmissível. Até o momento, 41 pessoas diagnosticadas com a Delta no país morreram."
+  },
+  {
+   "title": "Delta: Brasil supera mil casos confirmados da variante; crescimento foi de 84% em uma semana - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB841NXltO-L5PWY2bf-JKv5MQo6-qbSiXr2VdHxtWN7L5q-gGkqy7NTGrH63BiCQM58lM3MERb8tmcvkcY5vxjNNd0J9uU5ZY-jlgdLOqeagIqmGfyzLsIBbUDxlENrR3_OFtTYHUEaxwFJNNcHhUZqgN19Bzi9-iWc0f4Nem63it4dMvtZB5fDXloj-DR3Gh4HQ44Umjd9dDJ2MyxpQjTEiSeBdhTfurVJOcxmmVX6Ub5uZjRQ==",
+   "trecho": "(August 18 2021) Ao todo, são 41 óbitos de infectados pela cepa mais transmissível no País; avanço da mutação preocupa especialistas."
+  }
+ ],
+ "busca_ok": true
+}

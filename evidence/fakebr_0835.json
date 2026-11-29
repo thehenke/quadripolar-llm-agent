@@ -1,0 +1,21 @@
+{
+ "query": "Sérgio Moro condena Eduardo Cunha homenagem Teori Zavascki sentença prisão corrupção lavagem | Sérgio Moro condena Eduardo Cunha homenagem Teori é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cunha é condenado pela 1ª vez na Lava Jato - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwL9vLaKs328q36Atg9n4hP1hkRWiBuChvhNLimfX7R-nhv4cylvZC3rqXZxH3jTpCf0WL9t6UFbB0Etgn1P797GWZEhinOZyk0tap2EN_GKb1yAsFvU4NdPxLS_Fp3s3avTXUdWTmA766RG_MPu7AQtP8pTvZjo0O7PMlJDLviXS7",
+   "trecho": "Em sua decisão, Sérgio Moro afirma que Eduardo Cunha deve recorrer da condenação preso, isso porque nem mesmo a detenção o impediu de prosseguir com extorsão, chantagem e intimidações. Segundo o magistrado, ele tem usado o processo judicial para constranger, inclusive, o presidenteMichelTemere Moro ainda fez homenagem ao ministro Teori Zavascki, morto em acidente aéreo no início do ano e que determinou o afastamento de Cunha do mandato de deputado e da presidência da Câmara, em maio de 2016. O juiz afirmou que as investigações sobre o ex-deputado só foram possível por causa da coragem institucional da Procuradoria Geral da República e do STF."
+  },
+  {
+   "title": "Sergio Moro condena Cunha a 15 anos de prisão - 30/03/2017 - Poder - Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqnT9La-hfXGuM23spe1hWT13vahAVou89FNvjVKLizsHpmLsPvXPqnThSpN9PnyceIAimHKn2p8tGCltixq4jYdJ2HeMwDa5u8jvynGtK3QUaj1I_5p1USsneFypEdE0WTdNQdY4yLSMJefciwH4qtmTQ7Ee7c5Vy4imKF0_RAh3Vf5xM_OugTkXYsvjqLDNgP0-Cs_G3BiRd3VZ3TH42S8w==",
+   "trecho": "O juiz Sergio Moro, da 13ª Vara Federal em Curitiba, condenou o ex-deputado Eduardo Cunha (PMDB) pelos crimes de corrupção passiva, lavagem de dinheiro e evasão fraudulenta de divisas. Somadas, as penas chegam a 15 anos e quatro meses de prisão."
+  },
+  {
+   "title": "Moro cita \"legado\" de Teori e mantém Eduardo Cunha na cadeia - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRiaX_FTrYgJnelGZWay_vI_aH6Lr7jCOJXeALeRDcm543UmZyKWFLv6rQlhkTYktHNhENuI_P3x3tevqZOALha2Dywm35dMNTsKjr5fvioZWnWnU34Ym68vBzWOC88Purb67dPf1M135tYcyOFRCFmypAa2eiI85zkZE26AdkUjHFdGgkuNz6CwVTRG_bLNjRIXvQLb7r3tzdObPsDBa1YGdee3Ow2BGleKiBWdB95grt3ttkW5Y=",
+   "trecho": "O juiz federal Sérgio Moro, dos processos da Operação Lava-Jato, em Curitiba, negou nesta sexta-feira pedido de liberdade feito pelo ex-presidente da Câmara Eduardo Cunha (PMDB). \"É a lei que determina que a prisão preventiva deve ser mantida no presente caso, mas, na esteira do posicionamento do eminente e saudoso Ministro Teori Zavascki nos aludidos julgados, não será este Juízo que, revogando a preventiva de Eduardo Cosentino da Cunha, trairá o legado de seriedade e de independência judicial por ele arduamente construído na condução dos processos da Operação Lava-Jato no âmbito Supremo Tribunal Federal, máxime após a referida tentativa feita pelo acusado de intimidar a Presidência da República no curso da ação penal.\""
+  }
+ ],
+ "busca_ok": true
+}

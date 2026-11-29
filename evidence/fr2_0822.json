@@ -1,0 +1,36 @@
+{
+ "query": "estudo 74 mortes vacina anticovid Lancet pré impressão governo encobriu fato | estudo 74 mortes vacina anticovid Lancet pré é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que estudo “censurado” pela The Lancet prova que 74% das mortes após vacinação foram causadas por problemas cardiovasculares",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwLIklcfzqPAzZOEDYi0Ic88AQsg2dpbM1MZ1N1m_S6E-2ANyXiBSVVuy4oII_T1AL_xfJ0x1TrI3MA2JukcfEME4pTyKbpOXFPGq1mUBPV3Nc27c35VSKsBhdSdkRpOwTUqDElwVk",
+   "trecho": "Quatro anos após a detecção da covid-19, as vacinas criadas para combater a doença continuam a ser alvo de desinformação. Em 2023, publicações afirmavam que um estudo “censurado” pela The Lancet provava que 74% das mortes após a imunização tinham sido causadas por problemas cardiovasculares derivados da vacina. Desde 22 de junho de 2024, centenas de usuários afirmam que uma nova versão desse estudo foi publicada em outra revista. Especialistas consultados pela AFP confirmaram que nenhuma das versões desta pesquisa prova que as vacinas causam morte súbita em massa."
+  },
+  {
+   "title": "Estudo sobre 74% de mortes por vacinas anticovid não foi publicado na The Lancet, mas em servidor de preprints que o removeu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF70sR-P4_aOYv2CDogLQxuqE1VKi31NZB1s33W7QkrDQEEkympoazciMuII5uHZJxeO4CQ0LJrpwGw_4zKhOch5JX083tu9ASNj-eQDIQMypW_2mmaRdOiZgjfD7nc7E_HZDXikXhz",
+   "trecho": "Usuários afirmam nas redes sociais que um estudo mencionando uma relação de 74% das mortes às vacinas contra a covid-19 foi publicado na revista científica britânica The Lancet antes de ser rapidamente “censurado”. Mas esse artigo nunca foi publicado pela revista, apenas colocado online em um servidor de preprint com o qual a The Lancet coopera. O artigo não seguiu o processo obrigatório de revisão por pares antes da publicação completa. A The Lancet decidiu remover o estudo do servidor de preprints, julgando que suas conclusões não eram suficientemente fundamentadas."
+  },
+  {
+   "title": "É falso que estudo científico concluiu que 74% das autópsias realizadas em pessoas vacinadas atribui causa da morte à vacina contra a Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcazZ2QYAaUp620dk8uaqnjhlXgsHUjZZJ-vEktOk7Oc_jHWHSyo1iZbrtwI2cOaNN4eSclLYFMZAHVPYMpPpVO-SXGKkhnqnawgH1n-t1VAw-Gw2liHSUAIe0FqNnfYw7oeQDTdEuYd7DZGgwRRUmwyzFdW_Yxv_3MgVTzFjIOUU3FNUMzblMnnrSbn2RKDVY13hoOyVKJKE6Fqn2zE_gl_Fm1rH-AeDH8_LJ-EjLOMjn240oPFmNXXq9AojR1gDbVhZssxmAxkx1J5FYI_Rme7a1XQlsYKfv0v8LpczvLmdo50KH0Jh1-Q==",
+   "trecho": "Publicação viral alega que estudo científico concluiu que 74% das autópsias realizadas em pessoas vacinadas atribui causa da morte à vacina contra a Covid-19. É falso."
+  },
+  {
+   "title": "Nova versão de estudo não prova ligação entre vacinas contra a covid-19 e mortes - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEppmWXVeXa-mZNLcj-S86W0Lg1ETHjGJ4Hmf8KeuLlDcq8QuFUPDOCJdFlAGjgISEKu6FiHY4y6sJh5xqKLN68Ei1jUh-GsCiKJxKRVf2K3lsr_X6zY-3UHSPMz2kzMeo-jDQ4S88=",
+   "trecho": "Em 2023, publicações afirmavam que um estudo “censurado” pela The Lancet provava que 74% das mortes após a imunização tinham sido causadas por problemas cardiovasculares derivados da vacina. Desde 22 de junho de 2024, centenas de usuários afirmam que uma nova versão desse estudo foi publicada em outra revista. Especialistas consultados pela AFP confirmaram que nenhuma das versões desta pesquisa prova que as vacinas causam morte súbita em massa."
+  },
+  {
+   "title": "Estudo que relaciona 74% de mortes à vacina anticovid não foi revisado nem publicado na Lancet - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSzlPP7oe58T8GbygMrWrfEGWJ8M0Bild_7XnNCdRZg41pfK-6GqWIyo7JHSGtBUqukuDmPlctI5ElCztGI9bFr65EvBfyoODLwJPJ4n7FAkqdal5UR_UlfA81iHOST0qdx1AGXKI",
+   "trecho": "Usuários afirmam nas redes sociais que um estudo mencionando uma relação de 74% das mortes às vacinas contra a covid-19 foi publicado na revista científica britânica The Lancet antes de ser rapidamente “censurado”. Mas esse artigo nunca foi publicado pela revista, apenas colocado online em um servidor de preprint com o qual a The Lancet coopera. O artigo não seguiu o processo obrigatório de revisão por pares antes da publicação completa. A The Lancet decidiu remover o estudo do servidor de preprints, julgando que suas conclusões não eram suficientemente fundamentadas."
+  },
+  {
+   "title": "Fact Check. Estudo científico concluiu que 74% das autópsias realizadas a pessoas vacinadas contra a Covid-19 atribui causa da morte à vacina? - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0M2nE7eE6qwemV-mNeNJq9SraQ07dJxWznAU_qVvhCoHMd4V1RNrtWL1dk1kMHXcjzV1V9Ozqh-JcPxYxlOJbrbV-djmUm0Oz8OAoNNxZxcGZF4qrb2YUU7Bg_GpIUqafuZS_-p4GR-RcPHEanc5def1NJiZdETKM0aA9HjhI64Y5_vtzCeT3vxDHbdeyLbedaENlAOwzYK1esxt9yqcLlTKUIoSRmRdln8VYVEtgwwaB-rWvlaNPmguGwDim3uX0pdpcgcmCPzZ6ZpTDZIX_pXbiPf9M_4ykJ9wnc9ly7MQF2cvNCvYk",
+   "trecho": "Publicação viral alega que estudo científico concluiu que 74% das autópsias realizadas em pessoas vacinadas atribui causa da morte à vacina contra a Covid-19. É falso."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "PMDB aprova mudança nome MDB desgaste partidário convenção eleitoral | PMDB aprova mudança nome MDB desgaste partidário é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PMDB aprova mudança de nome e passa a ser chamado MDB - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2nS7fI8fqa8KSyPqIV6xleMfvQOEWmPJtH4WaZSPMCanArdbGHD2dUAIIjgihrnXduSzT9ah2GFIclLKAlJwtB8epfbCJvYnkT8KgaQvL628tTkUYmya6hP0gO5oiQK5LiAhE4FnSHxk2Gfmgom_uoFfAh6nH7o0zBSvxJevuEFMakQWVU_QDOnSehnmACGatd-_v_rZc-fzUKp8=",
+   "trecho": "Alteração da sigla faz parte de estratégia para diminuir desgaste partidário. Na convenção, legenda também vai incluir no estatuto as regras de distribuição do fundo eleitoral."
+  },
+  {
+   "title": "PMDB volta a se chamar MDB: retorno ao passado para aplacar crise de imagem | Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGofqeVsqAW78dFCpYlD4DC1HsE8GzGyIFQRMzOoBJdtQCpQ-hc6DUKOWukMxJJ9oJ-arFnUQS7KRRwQ6iwpHfTCVG4Z8INf8U03m-VpQfO1E11xPssYfHlEwR7Gs3mQOpDzEdPBU-VKS4BS_VuD9b-AYBaAmDpmvf6tNi3Kr-vfPxsP8C4Kg==",
+   "trecho": "O PMDB não quer mais ser o PMDB. Pela primeira vez em 52 anos, o PMDB aprovou nesta terça-feira (19) a mudança de nome para MDB (Movimento Democrático Brasileiro), a sigla que o partido usava antes de 1979. A alteração da sigla faz parte de uma estratégia para diminuir o desgaste partidário."
+  },
+  {
+   "title": "PMDB retoma processo para mudar de nome e voltar a se chamar MDB - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfeMof_8woq1VKyVbOFxCU-9jxBXsYf7Ssni5K2hUEUavZXyjMZ9HMPHPPVxngKCyVq9tyUSXFW5RdWJbF4r2OYPSnIPHcHEiQkQBXuGhznUVOpgkDLkX-hX4ct5-MC8s1vtPEYforFgMlzu79-OFB9F-jDplDCty39Ll5OooO_g1yvbS2O1M4JiZuXncn2z56C6EuYrO5I1EvFduiPPQQ_bf0nZSQn0YINhSunfuz9wAS",
+   "trecho": "A direção do PMDB retomou um processo interno para mudar o nome da legenda para MDB (Movimento Democrático Brasileiro), abandonando a denominação de \"partido\" e retomando a sigla usada durante a ditadura militar."
+  }
+ ],
+ "busca_ok": true
+}

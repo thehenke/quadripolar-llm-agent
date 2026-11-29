@@ -1,0 +1,36 @@
+{
+ "query": "cientistas matéria escura experimento EUA choque partícula pista descoberta | cientistas matéria escura experimento EUA choque partícula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cientistas em busca da matéria escura identificam uma possível pista - 02/09/2026 - Ciência - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJyBvfMDY94o-c6dXhCsVcHL7GTkvbADF48p9CS59rhxeTixM77hAXpnocjiQ5nSxDpCIF_sI146QL1Fww-P5yX8CRZVACZaT3Rgdr9gasTGDSVhyWz_4tmAbJXiQV8KRsWU2pJVl2rpFKE-8_yttSdsXvwU3E2CIJThbcMi28S42wmh4cJIRXCjHlJRYa_TIIIE1RuWMEweu3m1LcoQBl395M-3TTxUBcIgC42lfxNcaOKw==",
+   "trecho": "Cientistas em busca da matéria escura identificam uma possível pista. Experimento nos EUA detecta um único e minúsculo choque de uma partícula contra outra. Esse sinal não corresponde ao perfil de nenhuma outra partícula conhecida, dizem físicos."
+  },
+  {
+   "title": "Cientistas detectam possível indício de matéria escura nos EUA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgHp9-VMk7LLXFZnOQD4S9EKp17hni1Ma6buLwQFuS_rbXr7DNMufAmexMUE7w7Cp_oZGUk_NiyegyqSu4HjH01qIYMllYLA09ZGWkCMzXRQW9mqitkqN42WfBVcKk5qTjoIA7u4yNelJUmGwM2L4Wy_Nbh84c4DoQJ9yr8C9NwSz8BybXo2QiuOAWCkC6uB5d3_ndYGvxFHmznz8CBuX0ksjHLT-gDhlDutj78bAk",
+   "trecho": "5 quilômetro abaixo da superfície da Terra, dentro de uma antiga mina de ouro nos Estados Unidos, cientistas podem ter encontrado uma das pistas mais intrigantes até agora sobre a matéria escura, uma das maiores incógnitas da ciência. Um experimento realizado na Sanford Underground Research Facility, em Dakota do Sul, registrou uma interação entre partículas que apresentou características compatíveis com uma WIMP, sigla em inglês para “partícula massiva de interação fraca”."
+  },
+  {
+   "title": "Matéria escura: cientistas encontram possível pista em experimento nos EUA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL5KrYqchusiDsEyoxON4aeh5n1Js3noVcORIfVD6nV1yMQpkdzUu_EcyabGf4b_Nr-p8AapniWkjDdn6JEU-ELW38wAo3a3cBow9xyJNQNYGq0QqvcjeGa0ZegfHWIxQfNSJwoJrXR1QCtVAGktE6DTO1VfGXKrpXc5o0thZIbxvS1qG4OIDPEIl-SdqtOzqyGATj4STbBrA2wLOXyJLgK5JkULrG5ym49CUsOWOXPVYLj12ypOPiZEMSErQz3d-Agnk24B4r33z9y",
+   "trecho": "Após anos de pesquisa, o Experimento da Matéria Escura LZ conseguiu registrar um pequeno empurrão de partícula na outra, causando um clarão no detector, que fica em um laboratório embaixo da terra, nos Estados Unidos. O registro foi compartilhado na terça-feira (1º) em uma conferência, no Japão, e está disponível em um artigo. Apesar de parecer algo quase banal, isso é uma pista de que a matéria escura existe."
+  },
+  {
+   "title": "Cientistas fazem possível descoberta em experimento sobre matéria escura realizado abaixo do solo nos EUA | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs9Qm5yp0_KftJMvIBfa4FQC8iJHBQ4LqMs6UvDzIWL0dCYAY7gWg7AREa-JtbUfwKB3io0i5t7iCwp2HDj7HBl7pEZ1Rl_Iyf9D11VHNV3ySgChG7Mwt9aV93aIuAwl8g0uV2n_dYkp8j80dQ9Wk07QSu3ad3Am5mucNUPbpwpkLcP1MfS-bGAY2VonliSd1NC3De4gGUp3_lYK92VAVGO0MVTNe05b80OO_Whog7OlvtPM7mhOhVMvLAIcUU4UdEXztdYH86BVNuwQ==",
+   "trecho": "(September 01 2026) Cientistas fazem possível descoberta em experimento sobre matéria escura realizado abaixo do solo nos EUA."
+  },
+  {
+   "title": "Sinal de matéria escura? Detector encontra evento raro e reacende busca pela partícula",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvsiwhuL54ZOuEW68H1gFgj6mtxMbF43jFtdLpK_tJg3kyCJspJ4vMdQgEUGPQBQH00b1-4h46Q9ehvAe0pA4hgBZU20Ot_CQHGn6ThGic7t_EK9y9bxj_j4shY6sRhV2-IDR-xkzqWLSz1bLIVnsus5B2-TsVbx0p1kO1d2feNDmHGJgHGZ18IoVaDhruhnOxNIYtwzlKu6HQMA==",
+   "trecho": "(September 03 2026) O resultado tem significância estatística de 2,6 sigma, muito abaixo do patamar de 5 sigma normalmente exigido para uma descoberta em física de partículas. Para Zabot, é preciso que diferentes grupos consigam encontrar ocorrências semelhantes em equipamentos distintos. “A gente precisa de reprodutibilidade nesse experimento”, afirma. Até lá, o evento do LZ permanece exatamente no lugar em que a ciência o colocou: uma pista intrigante sobre um dos maiores mistérios do Universo, mas ainda não a descoberta da matéria escura."
+  },
+  {
+   "title": "THIS SIGNAL MAY BE THE FIRST EVIDENCE OF A DARK MATTER PARTICLE - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENtdam3JB32Kr7CkFB5ubSeBNNpHFthV5C1rmqtZfRdEZWXGBCnql9B9mewuFm8ED7Igl_OgLmNtJRCxHNpuHyaxzkltmlsUoCB2LqBwUdWi3mal-gKsDqb103wl2hlZ0RFOee7vc=",
+   "trecho": "(September 02 2026) O resultado alcançou 2,6 sigma de significância estatística — muito interessante, mas ainda abaixo do tradicional limite de 5 sigma utilizado para anunciar uma descoberta em física de partículas. Se o evento realmente tiver sido provocado por uma partícula de matéria escura, os dados apontam para uma possível partícula com massa superior a 200 vezes a massa de um próton e uma interação mais complexa do que os modelos mais simples de WIMPs. O problema? Ainda não é possível afirmar que estamos diante de matéria escura."
+  }
+ ],
+ "busca_ok": true
+}

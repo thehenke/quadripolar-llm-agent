@@ -1,0 +1,36 @@
+{
+ "query": "Corpo menino desaparecido mar Santa Catarina Balneário Piçarras onda domingo | Corpo menino desaparecido mar Santa Catarina Balneário é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Corpo de menino desaparecido é encontrado após 4 dias de buscas em Balneário Piçarras",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPFA855bEs5U2uq6SfItC9vOtjg1IuxtaV85QYEetb--77g-XbtMAJt1GGyKYg-yoPkTzpkh5kw-ocrTXi-vXCXyJsIR9UcconIaEjwVd-UHzKKeByUZcg5bheDTTBWfG1MUzBaph91dV6TnaP5WHdK-oOXg9vfGNBpEFCJcbTsH9hwS65YaUyvuCDbivjsR4phGlU_hhy1hd1haPE50IIJi7sjoxsMszN",
+   "trecho": "Samuel Henrique Charles desapareceu no domingo (20), após ser arrastado por uma onda e mobilizou uma operação com bombeiros. O corpo de Samuel Henrique Charles, de 10 anos, desaparecido desde domingo (20), foi localizado na noite desta quarta-feira (23), em Balneário Piçarras, no Litoral Norte de Santa Catarina, após quatro dias de buscas por terra, mar e ar. O menino havia sido arrastado por uma onda enquanto estava no mar, no bairro Itacolomi, em frente ao Posto de Guarda-Vidas 7 (P-7)."
+  },
+  {
+   "title": "O corpo do menino de 10 anos que desapareceu no mar em Balneário Piçarras, no Litoral Norte de Santa Catarina, foi encontrado na noite desta quarta-feira (23), após três dias de buscas | Rádio Jaraguá - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoL1wAGVG9p5IeCXlKmjyfl1zXhTjzwbx-pPOZ9dyJI6T4fQZxK95UMivRQZ1eVQClA-KiwBPz34v0zDfbSEi4y97gQxxyEy8opTvhGDVThWvlNyU0noRGPx2xz_YELGUT3TZrmonXnRTXPvJfoIE8XQeVA6DoG6V1EKy-_sPalEnxA7Q_yDoY_KQduz1xP5TMWzTUe4Lv7D9JJe84jWBPrgyGtxjFrHMtDLU3okDLk5u-rz5ci0WpME82U1VlF0AiFOU91hZfaE5tyRvh3lAKuP0=",
+   "trecho": "O corpo do menino de 10 anos que desapareceu no mar em Balneário Piçarras, no Litoral Norte de Santa Catarina, foi encontrado na noite desta quarta-feira (23), após três dias de buscas. A criança desapareceu no domingo (20), depois de ser surpreendida por uma onda em uma das praias do município. O corpo foi localizado no fim da tarde de quarta-feira por operadores de drone da Polícia Militar e por uma aeronave que sobrevoava a região."
+  },
+  {
+   "title": "Corpo de menino desaparecido no mar é encontrado em SC - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6z9Wk1xSJCD1rvOHk4pCWcybNJWxcshtf0gQ_S4ncNi_HHgMA1meHe6Igv4qNWMz-V-lp5BrnKIii9ZSvdGGKQskSzrlA1ibSC4J4AKS4rQEmRxRfuQh4BKNouCNlLj97E42RL9_cfbUypdPznQJoegD-DK1pFMA9KHiRpLr5z-vE0Cz21cpcgyxuy47nuPuK6n8BNXw7MNA7jKIlmLCZ5H4Jnmb2OQ==",
+   "trecho": "Criança de dez anos era procurada desde domingo (20), quando foi arrastada por uma onda em Balneário Piçarras."
+  },
+  {
+   "title": "O corpo de um menino de 10 anos que estava desaparecido no mar em Balneário Piçarras, no Norte do estado de Santa Catarina, foi localizado pelo Corpo de Bombeiros na noite de quarta-feira (23).",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1BWyb6F3mdkVMLCz8TBJXEyldnAUjnVaKPctjgRwyg20ADeIiZeR3Gqo4mWO74Ax57QoiRCmmyoPoQBeR7T7GwYDp9Ke_QnDXNyhlsOMsulUPM3Uewa5ovuKPizLme_aBjMdtGFCbtbXmy7M2-EYmUeyK46djDzHfCmpzvScYh28gv0EdYkSQ1VmXHxBFOUwG7sWn3qEkzLe8kWzWsQUO1gwewq5zsRo4DsUhJs2WueA48g_awFw=",
+   "trecho": "O corpo de um menino de 10 anos que estava desaparecido no mar em Balneário Piçarras, no Norte do estado de Santa Catarina, foi localizado pelo Corpo de Bombeiros na noite de quarta-feira (23). A criança sumiu na tarde de domingo (20) após ser surpreendida por uma onda e se afogar na praia do Itacolomi. O afogamento do garoto ocorreu ..."
+  },
+  {
+   "title": "Corpo de criança que desapareceu após se afogar é encontrado em SC.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVaL19Ir2ulSe59ufR6XJwIgddPyZVuz4d0FWsKm2zOWdenED1zAWocIZ841XgPJMX_0zcRbn0Zk_3nzlKdsIyFBgPbOgSZ6uM0VecJPoNZb9evuRBloe7wRYTwNkJYZBt257k7lE_2RgYjHtsGFRCIrp0Z39nGxuRXAlebtnxqSd1ZyWAY7Ialx7t0laHYR7Sq8eRsUZgJpFSbLq8bMFHgeuA3RYmyALab5UY1fPopmAZKVoMIwu9fn57Us3cJxWhPKHRMNNvk7MWCmX40wckHW0ptsrKQZFKB1WMgtZrOp_o94b8Zmajy-MAqE",
+   "trecho": "Corpo de criança que desapareceu após se afogar é encontrado em SC. Criança estava desaparecida desde domingo e foi encontrada durante operação noturna do Corpo de Bombeiros. Lauryn Amaral, da CNN Brasil*, em São Paulo 24/09/26 às 18:56 | Atualizado 24/09/26 às 18:56. Bombeiros realizam buscas de uma criança de 10 anos que sofreu um afogamento • Reprodução | Corpo de Bombeiros Santa Catarina. Fórum Inter. Compartilhar matéria. O corpo de um menino de 10 anos, que estava desaparecido após se afogar no mar de Balneário Piçarras, em Santa Catarina, foi localizado pelo CBMSC (Corpo de Bombeiros Militar de Santa Catarina) na última quarta-feira (23)."
+  },
+  {
+   "title": "CORPO DE MENINO DESAPARECIDO NO MAR É LOCALIZADO APÓS BUSCAS NOTURNAS EM BALNEÁRIO PIÇARRAS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvI9npRVreNqTmRtHjtrA_7my3aVn_KOluCKIbTumrgEY6ML7a7yPMvEE5n-h_0iWRholqPBQzUwxRJMCDzRNMjeZffTJwhhwxnDUCuEYHZXNXQnNAdSiM6kU9RLeoIqQikJ65xjyKqO341fMY5TgN7hJzg5bEBX8V6twFRf99yeWr43oSbauhxylN3t5xinaMvyiyIn-qBaqWbgsyIisoW-Vefgt38PowVoRuP_MxZmgGpdS-y4Fz38YIAq-eI4YEgIGt1NwWHYFC5n0qF29Ix0BbwRM2UCXF",
+   "trecho": "CORPO DE MENINO DESAPARECIDO NO MAR É LOCALIZADO APÓS BUSCAS NOTURNAS EM BALNEÁRIO PIÇARRAS O Corpo de Bombeiros Militar de Santa Catarina (CBMSC) encontrou, na noite desta quarta-feira (23), o corpo do menino que estava desaparecido desde domingo (20), após desaparecer no mar em Balneário Piçarras, na região do posto guarda-vidas 7. Durante o fim da tarde, operadores de drone da Polícia Militar e uma aeronave que sobrevoava o local conseguiram avistar o corpo, mas a localização exata acabou sendo perdida. Diante da confirmação de que a vítima estava naquela região, as equipes retomaram as buscas durante a noite."
+  }
+ ],
+ "busca_ok": true
+}

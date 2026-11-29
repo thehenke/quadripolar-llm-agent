@@ -1,0 +1,21 @@
+{
+ "query": "Hillary Clinton state role teach train raise children parents secondary role | Hillary Clinton state role teach train raise fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Actor James Woods peddles bogus quote from Hillary Clinton's 'It Takes a Village'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-Wu6Ab4b67DXnM1EiUpXcYL80gsxiPPh252TPJWcua-8cQLlrJAeR7kVxVrs_FbTztoPWUJw2un70aQRLgRBKgqyH4xMqw4KiGvz2OkVrwRoTyTKKjVUcnSrn1_KS_X9TCVdsfcf3bAPhpATtOPBpG5Nn17NxOjElL8AQ5TNpqPfJ85HhYKQ9k96FxO9NBOgDl3Gy3sLrL7cAE4gc5umQiWdnQ5Ok",
+   "trecho": "Woods claimed that Clinton wrote that “the primary role of the state is to teach, train and raise children. Parents have a secondary role.” That's a bogus quote attributed to Clinton's book It Takes a Village. We rate Wood's claim Pants on Fire! ... The quote is a complete fabrication, and we've shown this before. In March, we fact-checked the exact same image Woods tweeted. At the time, we looked at her book on Google Books and searched for the quote both on Google and on Lexis-Nexis. We did not find the quote then, and we didn't this time after re-doing the search."
+  },
+  {
+   "title": "Hillary Clinton - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERPUrtkNY0LaXujO6rNju2xIOdpciw--QrXy4GDwFP4yEsM9rU9JIZ7M0drp_6TAlrKa3V4M6HGGzjsWkwGEXn0-2gosdAirJZvkwd-R_mW2GJU02YU-tJO1GLTDnHNWwQWkDDocIXiQ5O9ZfzQco=",
+   "trecho": "Says Hillary Clinton wrote, “I believe the primary role of the state is to teach, train and raise children. Parents have a secondary role.” Pants on Fire! Candidate Biography Children PunditFact James Woods."
+  },
+  {
+   "title": "Latest Fact-Checks On Hillary Clinton - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7lkb_ECUQDPizGsc-zyc8MWjvtxN8HocaS26cM6J9F_xxVfE3uswytOzWJV28WU7bmVPF1daAwwephHo-uTOLgg1EmVjkPKb0GlyrjkQYue0kBDWvOESe6rjpZUTC1VjUXiGXOueL6ABi7Ay3x97cQqGxXdk9UGcPH-qg7emKBh7UIEP6Zw==",
+   "trecho": "Online Hoaxes · Coronavirus · Health Care · Immigration · Extremism · Taxes · Marijuana · Environment · Crime · Guns · Foreign Policy · LGBTQ+ · Well Informed. People. Donald Trump · JD Vance · Mitch McConnell · Mike Johnson · Joe Biden. Media. PunditFact · Tucker Carlson · Sean Hannity · Rachel Maddow · Bloggers · PolitiFact Videos. Truth-o-Meter. True · Mostly True · Half True · Mostly False · False · Pants on Fire."
+  }
+ ],
+ "busca_ok": true
+}

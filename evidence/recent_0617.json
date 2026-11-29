@@ -1,0 +1,21 @@
+{
+ "query": "Quaest Riedel desiste disputa governo MS 15 pesquisa 804 eleitores margem erro | Quaest Riedel desiste disputa governo MS 15 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quaest: Riedel lidera com 40% em MS, Fábio Trad tem 13% e Delcídio Amaral, 8% - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Rjl3OtFX43cwauh4eGgxcWBf_CZmIu8ztF6LtKLO8J9toCxBVFPlvt1E_TzGeqBg0w0GMwrAF5IEwcJ154gdjk4E121eXAkyd5pLIaMDSnf2xxQxqx926tSW080oLGjx9Js4zVsZZ06Q0T_wnudf0cwpvDzGAu_PU_Qe_ACHRxbIwaR9xTFdb4a5Ue57a8Ug7qdG5UGq1-MsnXql9dLjl4HjWNqFWFPwEjroBisRGpJaVIk=",
+   "trecho": "Pesquisa ouviu 804 eleitores entre os dias 21 e 24 de agosto; margem de erro é de três pontos percentuais · Levantamento mostra pulverização da oposição ao governador."
+  },
+  {
+   "title": "Quaest: Eduardo Riedel tem 51% e, Fábio Trad, 12%, na disputa pelo Mato Grosso do Sul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUdITGcrY9WikEC8sF2hDoKbLzIhUHkWkLYT2SnNC9bnLaVtaDtTZk794R3gILDAZ9t--QMWRpkSyyAg-XTNWWb0pJrXMBbewls46xyW7jXsOYk6jrfY-Evn5T7EZhUkjvEhDnLTyml4Nfoic5qsAPneAxU6d_Dsa5DBKcSJ9mI_WBEqPA9U1neIlL6ByhOWk5dYJHIVmudC7TN96fLbYrIo3tSisLRaF8UMTkSQzK_WpKfAbkh8Rs",
+   "trecho": "Quaest divulgada nesta sexta-feira, 25, mostra que o governador Eduardo Riedel (PP) tem 51% das intenções de voto na disputa ao governo de Mato Grosso do Sul, enquanto o ex-deputado Fábio Trad (PT) figura com 12%. ... A Quaest ouviu 804 pessoas de 16 anos ou mais entre os dias 21 e 24 de setembro. A margem de erro é de 3 pontos porcentuais, para mais ou para menos, e o nível de confiança é de 95%."
+  },
+  {
+   "title": "Quaest: Riedel vai a 51% e lidera disputa pelo governo de MS - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvyFrZcYQ-OSWtdglWv7gC3vRkPOzVUkwI9OMBLPc-KXfeMAmiAu2JFKUTMBmxZ6jtY7p9NcJWpuNjIb4aFCWrqPAEILWPZpdIllgYD-CGCZOTAV5Mi16Dq0OgM9k91kj8GqTj4XXT0U7ghkg6Io_XeZaHOx-J9aVI-c1UtfHR7QFSb1luRxoVxO_w2xC1uNu93l7zsb4NiEQAWUxzFrFkTWqlQAtJGp5ka_lsxmYYyw==",
+   "trecho": "CNNBRASIL.COM.BR · Quaest: Riedel vai a 51% e lidera disputa pelo governo de MS | CNN Brasil · Pesquisa ouviu 804 eleitores no estado; margem de ..."
+  }
+ ],
+ "busca_ok": true
+}

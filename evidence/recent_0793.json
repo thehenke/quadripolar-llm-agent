@@ -1,0 +1,36 @@
+{
+ "query": "Quaest Eduardo Braide PSD Maranhão eleições 46 Orleans Brandão 27 Felipe Camarão | Quaest Eduardo Braide PSD Maranhão eleições 46 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quaest: Eduardo Braide tem 46% para o governo do MA; Orleans Brandão, 27%",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhI1uN2QeNtxkk1bHHJ1pX98b25dUt8dupfx4QdnyVZ2ywUni7QkVZkDmlizBVMBwBH44PYGWmIa-exns8WaimAQyFSyu0Zl2yt_7uimhZtsClNapyIjh2eFj_-vgXOPjQKWRxTMAxUsllEPsiQNZBUHWalwkk_7R7rcRz8hKKWcwzrcN5F1027rPs8sz35wffXz8V5FJe4h2GWEyBaLckn5Fj23s=",
+   "trecho": "Segundo a pesquisa Quaest divulgada nesta sexta-feira (25), o ex-prefeito de São Luís Eduardo Braide (PSD) lidera a corrida pelo Governo do Maranhão. Com 46% das intenções de voto, Braide aparece à frente do vice-governador Orleans Brandão (MDB), que pontua 27%. Felipe Camarão (PT) tem 10%."
+  },
+  {
+   "title": "Quaest: Eduardo Braide (PSD), com 46%, lidera disputa no Maranhão - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWYG5_fXPib-XobOkhYn8aBdwlOapzL6pfYAhxcgEJy5Ywhny-dlCGvq2rKIERW8uLZKrMioBN1z9EGJqQhpzxWP1w9rDEIDW0TMjg0IwJl6vIt6fetplIeB96XDR4BzTTJefOJkLW84YIbg1ehtrJxJEJt6ZVeV11z9hZIknmKZLNv4ahnKl7edjXuIIOxbdMXoNwoShWI_2zZzFmmNyx67685KCtNg==",
+   "trecho": "Ex-prefeito de São Luís é seguido por Orleans Brandão, com 27%, e Felipe Camarão, com 10%"
+  },
+  {
+   "title": "Quaest: veja como está a disputa pelo governo do Maranhão - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLEo1rou3DaqpsF06nNAfOOs1_4_zO9FuAyebhmT0LuuNhQ4NshgmmlwXT9SzmW5sAXTHAr3iDlX-eelnhM1W3nKHR69xroxmaElMk9_WkdmA4oTVyHwy0-Zsqu-2SvjmH8Fx7EddQ6Ges9dQWJq3MXTsr654JchTKvUfLn8ZnZ0BjAGpVE6hVloV_zq7e7zhbZAkN-UzH5vUs6BnnFPYA",
+   "trecho": "Pesquisa Quaest divulgada nesta sexta-feira (25) mostra como está a disputa pelo governo do Maranhão na reta final das eleições de 2026. O levantamento foi encomendado pela TV Mirante. Clique aqui e se inscreva no canal do g1 Maranhão no WhatsApp. Veja, abaixo, os resultados da pesquisa estimulada, em que a Quaest mostra a lista de candidatos aos eleitores entrevistados. Eduardo Braide (PSD): 46% (eram 44% em 24 de agosto);; Orleans Brandão (MDB): 27% (eram 25% em 24 de agosto);; Felipe Camarão (PT): 10% (eram 6% em 24 de agosto);"
+  },
+  {
+   "title": "Quaest: Eduardo Braide tem 46% para o governo do MA; Orleans Brandão, 27%",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3WrdD3lUSRYtQGE7fcXs1eaLQuWYfK58DbHeY5x9UO08J_YHmXRzvkH9vyiyolPKBR3bGcIMwZkiKPVtA-MS5oe9tEe7lsSwi_MmAR8OZ4Srsc5gSNZr6gc_54SKjPel5Y0TymBM-IOTdYmN8cvE6181H_8zkaloq3v7Hekg47OdZsCqp5JhA3FzfTNkc7bc2loR-d5ffZR6pgTAz4P5Xbe6TY8Nj",
+   "trecho": "Segundo a pesquisa Quaest divulgada nesta sexta-feira (25), o ex-prefeito de São Luís Eduardo Braide (PSD) lidera a corrida pelo Governo do Maranhão. Levantamento ouviu 900 eleitores maranhenses entre os dias 21 e 24 de setembro; a margem de erro é de 3 p.p. para mais ou para menos e um nível de confiança de 95% ..."
+  },
+  {
+   "title": "Quaest: Eduardo Braide (PSD), com 46%, lidera disputa no Maranhão - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETaQBOrmz3-QxdPhjjkG9ZjuAQZs8-WLFPKxu8sy6tVDSkWVFh1S-R4Y0oQVXVE0rTMOOVbg5yOqxBGJf9MfuwgW9ICuije2IF2KLiZrVxLwG-6Z_TVZN9JVhih6IldBWIhNC7ympoZGGCkL893ChL-5NMByyrq7wf0Lay7XDgn9a8rPcZ88RsF_yp_IpfxuFv9-_AvytjjkHEomgrpk9J6v553dJouHQ=",
+   "trecho": "O ex-prefeito de São Luís Eduardo Braide (PSD) lidera a disputa ao Governo do Maranhão, segundo pesquisa Quaest divulgada nesta sexta-feira (25). O candidato foi citado por 46% dos entrevistados em relação à disputa no estado no primeiro turno. Em segundo lugar está Orleans Brandão (MDB), com 27%. Felipe Camarão (PT) marca 10%."
+  },
+  {
+   "title": "Quaest tem histórico de erros expressivos em pesquisas eleitorais - Glaucio Ericeira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFtCx45ucBOg-M_f1eCPmYvceclnn4vfT2pCtDgFaSDhCAhzc4-zsmAEoQqEtLGOQE546rXdDHeOALR-_disC2RtWVHiH0tSwqyrv-bsSTegFzq5SGTffr5CYjdqJ-wj2MYSshJIyI5q-eZVH5Px893oV1A4wNDr-tZs_LYC7JTGxv9ZJ5iq-97eUo5eDCg2FOSwyneEuL9_qZUdfFCoAI8PkLqgTEWUo=",
+   "trecho": "A mais recente pesquisa Quaest aponta vantagem de Eduardo Braide (PSD), com 46% dos votos, sobre os 27% de Orleans Brandão (MDB) na disputa pelo governo do Maranhão. ... Já no cenário nacional, as previsões do instituto em pleitos anteriores mostram um histórico marcado por discrepâncias expressivas entre o que foi divulgado e o que as urnas confirmaram, inclusive na eleição de 2022 para o Governo do Maranhão."
+  }
+ ],
+ "busca_ok": true
+}

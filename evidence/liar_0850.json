@@ -1,0 +1,36 @@
+{
+ "query": "deficits falling fastest rate 60 years economic data budget spending | deficits falling fastest rate 60 years economic fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Deficits Falling (From Way Up) - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEywmfTTMviR5Z9jKczSRZmr57KyIxDd_SVJGVz1P83XAo-pyG6gukqfcjBcU5FcWww0cAJv0jmDfSvhzvj3veGhF3oFOK8D2ciFmRyWv7Wld8XMFam5njcanjJN2-QApnmWlelO6ggbJHl-SQZavW4Od3BZjkcU33PHg==",
+   "trecho": "... are falling at the fastest rate in 60 years. ... White House press office points to historical data showing that deficits, as a percentage of gross domestic product, fell from 10.1 percent in 2009 to 7 percent in 2012. ... That's by far the highest percentage over the last 60 years (you have to go back to the World War II years between 1942 to 1945 to see higher figures)."
+  },
+  {
+   "title": "Deficit reduction in the United States - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBFH-FtCA1IJLJLtIFtabsQvnJB_86Tl_WS0Gi-omH4YLnDyNeMYBurafTktna5MyByX4FrC7LhVAQLYId4rJLXU6nW2Lk5NSztbc_vjPKyqCiDURrwqknLQt2U3vppKlcxI8ZAoS7Xqo8HNS_o1sPZfnLiGz-5ANXcVMAJwxe",
+   "trecho": "However, in 2009 the deficit rose to 10% GDP due to a combination of economic conditions and policy choices. It then fell as a % of GDP for five consecutive years back to 2.8% GDP in 2014."
+  },
+  {
+   "title": "National Deficit | U.S. Treasury Fiscal Data",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEqOevfpru38eU-xoNCnGtYYgcaGuXhoR5SeAgyNE661Mv1zrW2fGf25e2Vn03MG3gtasCT_ynBQBr9Pj5ElEfXy_hHaSULDqHVkdLL9_uXTlx3y1cV5aWrkglMsuv3G0_4r1ijea-mDzEKVOUoomAucWgxWgZUX3P2x6P1FZndPeSJg==",
+   "trecho": "A budget deficit occurs when the money going out exceeds the money coming in for a given period. ... In FY 2025, the federal government spent $7.01 trillion and collected $5.23 trillion in revenue, resulting in a deficit. ... Compared to the national deficit of $1.97 trillion for the same period last year (Oct 2024 - Aug 2025), our national deficit has decreased by $8 billion."
+  },
+  {
+   "title": "Deficits Falling (From Way Up) - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJaiFGTPon_Z9Mw4R-7g2W_WSgZCYWlvcxx2_ieoj6BkOlN_ZO17Zk-mqAwGYFhUrqNqKq0hVYZ9gUHnPS4cvmT9c9dVWZgHN-PMfhXd5EWAmtMuLEd_V_iZbp_zgHe147DN--JoVmIuoyK_ZzleZnDSLODq1DUYdSVw==",
+   "trecho": "In recent speeches, President Obama has repeatedly claimed that “our deficits are falling at the fastest rate in 60 years.” The White House says he's referring to the decline in the deficit as a percentage of the nation's economy from 2009 to 2012. But that's not the “fastest rate” of deficit reduction in 60 years. It fell at a faster rate from 2004 to 2007."
+  },
+  {
+   "title": "Obama says deficit is falling at the fastest rate in 60 years - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA3zTLd_VhXgTVH4Xpmu_simG7oIqYCZbRd4HnbX6m5Whv9w3__rXlZ_fJas7mRlDGoWT8sLQBu70xknxTmmMvK6DLnHAAvTRxDfZucwLkr-3bEXpz5Qn_BWGW0ax1XIDWIvsZ9SIl3Hds4ftk9-TAY3JCAcb0AZihSHRJOJ9Yq6Wps02fNHtHVN5kzeA1rdakO0jFZwWCb1Gs7q4HtKSl0UPk8O5RcA==",
+   "trecho": "“Our deficits are falling at the fastest rate in 60 years,” Obama told the crowd. In light of Obama's ongoing battle with Republicans over taxes and spending, we thought this would be an interesting claim to examine. In this factcheck, we look at whether we are really seeing one of the most rapid declines in the deficit in many decades."
+  },
+  {
+   "title": "Fact vs. Fiction: Did Deficits Grow Under Republicans and Shrink Under Democrats Since Reagan? - Media Bias/Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_nR1A5y6hr2_X2gzDLbGiMfrorVLHT7PjX1AbTu3VCiYk-zTzFy9HAR6cEpUcXDqMUXVRas3wcptez6aJcqzeUAfXWoaAZjA3ePByqMoj9p42m8HC9OqU9PR-Fh3PJtzsq7cJm0LtGGNE7AvlgpViiAIFFLSQB8DpZ18QeYQaVQvoV2Wv9Ph59WvCKB4IAuYgN1cSEPZTwH2gIuieurHaF-P9VwuYeGjUKywMaJqNaC2y6ithQlnjZrkgkJrTEY_aNw==",
+   "trecho": "Since President Ronald Reagan, the federal deficit has grown under every Republican president and shrunk under every Democratic president. Meme capture. Explanation: The claim is mostly accurate when examining absolute deficit changes during each presidency, using data from the Office of Management and Budget."
+  }
+ ],
+ "busca_ok": true
+}

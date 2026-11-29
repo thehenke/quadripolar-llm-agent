@@ -1,0 +1,21 @@
+{
+ "query": "tensão fronteira Belarus Polônia imigrantes UE escalada armada arame farpado União Europeia | tensão fronteira Belarus Polônia imigrantes UE escalada é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Polônia fecha fronteira com Belarus e agrava crise migratória do Oriente Médio para a UE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDkK4hzGNPlKr4lmgEf9L1n0yYLa3vz5jZZcg8y_63uor5CxiaD57eAoFgpfq0248zIxuS55BrlKPYzdzuGLME4eoxMIlaeklSqtlL-ljOQOYok7Q6uFRirIeTrFX1PYCUfxusTXEVsV7ebEBhgduVaSZp7n7gtY_uEDtv3wyk-US8V2DiT6DoIYYrB0AC-AsjxRDdzDFDJkF92MEgz9rC",
+   "trecho": "(November 12 20221 ) Milhares de refugiados, a maioria curdos iraquianos, sírios, iemenitas e afegãos, que querem abrigo na Europa, estão sob condições catastróficas após atravessarem a Bielorrússia e chegarem à fronteira da Polônia, em florestas congeladas e acampamentos improvisados – a descrição é da CNN – e impedidos de seguir curso até à Alemanha, por 15 mil soldados poloneses e arame farpado, enviados pelo regime no poder em Varsóvia, que é particularmente avesso aos que chegam do Oriente Médio. O governo polonês acusa o presidente Alexander Lukashenko de “fabricar uma crise” em provocação à União Europeia."
+  },
+  {
+   "title": "Um drama humanitário \"orquestrado por Lukashenko\". A crise na fronteira entre a Bielorrússia e a Polónia em seis pontos - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyoV7m04zw2z0Y7wG6rJ9B4q24qe_tFGKODTQRE0MUS8g6vhjvsxWdjbf0hLR_YHtmSGVBNa9zFfflO2rjJyOurYagBYHN_Ze9sTfQ0v9TuvMi3DKbFiB80m8RsauFZiX_-kptxP6fiPGskWb6vui9p9_g6y06-fxnH7PlefiqGhqPaYqd3nk8mKX9Yq2xaVDhsQ0ideF6lz9g1_lDJSzJ44wY3EdKe4lX8eIyNYTNCZtyL49Y5Tl1Owhbsb775_D-Ii5J-zg-R00mt-fOy0_Y4Q==",
+   "trecho": "(November 16 2021) O ambiente na fronteira entre a Bielorrússia e a Polónia é cada vez mais tenso: sem conseguirem entrar na União Europeia, os migrantes atiraram pedras às forças polacas, que esta terça-feira responderam com gás lacrimogéneo e canhões de água. Cerca de quatro mil pessoas continuam acampadas junto à fronteira da Polónia e já há relatos de conflitos e violência. União Europeia avança com novas sanções. A crise migratória em seis pontos."
+  },
+  {
+   "title": "Em meio à crise migratória, tensões entre Belarus e União Europeia aumentam - TV Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCR4GyAWvxXm5Y84gNTVzCi_4-Zv_-gt2eduuDhT8RWXIVuHOiCcmYImRLNR4bN2_Pf047Gmnc0tWeeF8RT9q75KbfokCRY4xgn_fXTxYyMtt4Zn71ImXfkDYpRz9XXaZhNf2gkkqBYciWhNXEmyvDQqyiMkftu--wHvcPcb49fypek3EfovBXwS2kpk-_HS_duqcvR1dEykl8LjtYXzP1h5eJrELAoOLS-jtnQ8QtJ1pDMpdQOQ==",
+   "trecho": "(November 10 2021) A crise migratória envolvendo refugiados do Oriente Médio tem se agravado na fronteira de Belarus com a Polônia. Os imigrantes estão há meses na região, completamente desamparados, tentando se estabelecer na Europa. A situação tem gerado tensões entre a União Europeia (UE) e o presidente belarusso, Aleksandr Lukashenko, aliado do líder russo, Vladimir Putin. Autoridades polonesas enviaram o exército às fronteiras, o que pode culminar em um conflito armado."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "third lowest minimum wage developed countries labor policy economic comparison | third lowest minimum wage developed countries labor fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "David Cicilline says U.S. has third-lowest minimum wage among developed countries",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX6TRzJZ_HAJOiQiLld7qEb9iiSf7XdqHysJzjURs6-y9PoJ55BWGSduE3ckcOmtc4FUCe5dnpnzMXjYiSzdd5tIs9fyWEjs9Zju3PFc8Kd9_SDMAYQKA0Cs6YbbrMPXAck-zdCsZJpwSePoo8PeSEEc2aVq7BX_0wT74-jDjZAY-T8XafOO8H6-YgX--HraROBUfHwitpXAf6lZrzVS20bpJH8OLBeLIb7uFz",
+   "trecho": "During the interview, as the screen flashed data from the same table that we found, Perez said that the United States has the third-lowest minimum wage among OECD nations. ... Although the U.S. minimum wage is not that low in terms of U.S. dollars, it is third-lowest in a more meaningful comparison relative to the median wage. ... In a comparison of the 28 countries in the table, the United States ranks 26th, above only the Czech Republic and Mexico. ... We rule Cicilline's statement True."
+  },
+  {
+   "title": "Minimum wage: 14 countries, and why the dollars mislead you - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlQBHLdwyfdFHVYovts8O1T-yZPIu02vXwr8-agX1xhmMPmGhNbrszxCDfnWLlRBXiPalJVYrnOUpCkQiTlPeF4Yqc4Dy06_ZlIOy2_aM_Aa5oBrhcgD0g1TPH5JJXcqksvcs=",
+   "trecho": "$3.08 an hour in Mexico, $17.83 in Germany. But Colombia pays less than the United States and its floor is 90% of the median wage against 24%. Source: OECD, 2025 — statutory minimum wages, converted at PPP, and minimum relative to median wages of full-time workers."
+  },
+  {
+   "title": "Let the Data Speak: The Truth Behind Minimum Wage Laws | Cato Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRMqUdBxcVxVhiTxN_fiAPpIkxcjL5SHeuoe_CqYIbFx5Eqv3j-Olf-5asfisrH4diLGSHOzEV_gcoggXPNyNFI4RmwYW6G5IqlNl6aT2RJr1QCHxHn5r6QPdmE_V7GShf1TsmA_m0LbHRVRX6f_S4SKVENMPRxJ_S8n8p3HsESWdMOHXj74hr",
+   "trecho": "Yet the glowing claims about minimum wage laws don't pass the most basic economic tests. Just look at the data from Europe (see the accompanying chart). There are seven European Union (E.U.) countries in which no minimum wage is mandated (Austria, Cyprus, Denmark, Finland, Germany, Italy, and Sweden). If we compare the levels of unemployment in these countries with E.U. countries that impose a minimum wage, the results are clear. A minimum wage leads to higher levels of unemployment."
+  }
+ ],
+ "busca_ok": true
+}

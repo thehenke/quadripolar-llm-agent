@@ -1,0 +1,21 @@
+{
+ "query": "UFMG pesquisa anticorpos Covid 19 bebês gestantes coronavírus medicina fetal | UFMG pesquisa anticorpos Covid 19 bebês gestantes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Faculdade de Medicina da UFMG já identificou 68 bebês nascidos com anticorpos para covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGakr0Z_HoDaxSZOWg9nf63UKeki42fSa33FPV74UOXC7x1AKkmiKbP1piMx_r49xVpimoHBdO5G0cefkb5bmLvnaC6mIXwdKRz0oPEzLqfEvGk3RE1UfwbauBFIRgvOzzD2XwQ8mIbIQbY3fAXYtPKqQZuCyl4h3Sgq7ZVkjWfCP7OuMdFOJssDEnCbxa9EaS5dbIcPJKBYTaYw8-W1QrB41FPUhRtQFms8tcGBsJ5sAs2hQ==",
+   "trecho": "Resultados preliminares de pesquisa da Faculdade de Medicina da UFMG mostram que a maioria das mães que se infectaram pelo Sars-Cov-2 durante a gestação podem passar anticorpos para os bebês por meio da transferência placentária. Estudo inédito utiliza o teste do pezinho e testagem das mães para identificar a infecção e irá acompanhar repercussões no desenvolvimento infantil dos recém-nascidos soropositivos."
+  },
+  {
+   "title": "Pesquisa identifica bebês nascidos com anticorpos para covid-19 - UFMG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI4-M4t9NCJZVQAYtAMZXWW-QoSemU_V56NYeWyGS6U5c8h0miqFpMW6E6olpARpZREQEw4jayyKDjlqmL_mDOu5vzyCJqGVwTHCL7ZVqmn0LOWcaTK5KCgNi6i2ez99JvYTPNo7oeWo6z45ZtwgbYoXCIiBXWnM06oClFN0kQpPjGGISIITjN0dfPDOvzpBp7rOEpOCgOeW3pamC6sm6tc-kkOB3_RyR7TkXSyB2zq7oNZDLHsFgyp8WjfOc=",
+   "trecho": "Resultados preliminares de pesquisa inédita da Faculdade de Medicina da UFMG mostram que a maioria das mães que foram infectadas pelo Sars-CoV-2 durante a gestação podem passar anticorpos para seus bebês por meio da transferência placentária. O estudo utiliza o teste do pezinho e a testagem das mães para identificar a infecção e vai acompanhar repercussões no desenvolvimento dos recém-nascidos soropositivos."
+  },
+  {
+   "title": "UFMG identifica 68 bebês que nasceram com anticorpos contra covid-19 - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9dgd-15GPMTL8XYlrytu5RsLiEYDwrmc4y3Yo33EYdkUv3rJ72v_DaO58e-cgOLtTsgjnSmP18XGXscBkwubpvRgIyfZXIavkg5OEDL_KVPkKxEEOjlVQ1LF2wNe6GwrZSIvldESPYN6XKGdN3g90N1Q7Is0FpF7VCbDJD7lLa43bRU7kxOuFdbJrtoatw7b4CXWoIDOvPus5iY6qg88s6GSSQ6NwpQ==",
+   "trecho": "Pesquisa da Faculdade de Medicina da UFMG (Universidade Federal de Minas Gerais) indica que mães que se infectaram com o novo coronavírus durante a gestação podem passar os anticorpos para seus filhos. Os resultados preliminares foram divulgados nesta 5ª feira (26.mai.2021). O estudo detectou transferência de anticorpos mesmo nos casos em que as mães não manifestaram sintomas da doença."
+  }
+ ],
+ "busca_ok": true
+}

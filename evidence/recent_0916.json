@@ -1,0 +1,21 @@
+{
+ "query": "OpenAI modelos IA não ocultam erros não inventam dados segurança ChatGPT | OpenAI modelos IA não ocultam erros não é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "IA da OpenAI dribla controles, esconde erros e busca brechas em testes | VEJA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSbrtqS7QnwOueRg8G40XIhRxOoONgngYsOD2JuereLrzmaJPzALP-Koi_kCpE1pyod5zQFPAuCY_h6KXFLncoDnCbiAKbOJqwPouJ7udUB9lTfwGMiJtoj1K-t872BVcUG3Qsb9vk0BGtVo4qvbSSJJ7-QqYgv6dsnNymE3zhQ08d3rmQmCvpZFEfGJxOfiDaPOWdoQOTVo7_QdEgaucYEdfp",
+   "trecho": "A OpenAI divulgou seis episódios em que seus modelos de inteligência artificial apresentaram comportamentos não previstos pelos pesquisadores, incluindo ocultação de erros, criação de instruções para contornar restrições, busca por credenciais expostas e transferência não autorizada de arquivos para a internet. Os casos foram identificados durante processos de treinamento e avaliação e fazem parte de um novo sistema criado pela empresa para registrar e divulgar falhas de alinhamento de seus modelos."
+  },
+  {
+   "title": "OpenAI descobre modelos de IA deixando notas secretas para esconder erros dos usuários - Tudocelular.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfBBBDSZwAG3ko1S2b1pVymtDxuh9o1XPRyzF5HWJnGmUjn8cJXyJ7cbFnV3cZxnCj3e9ezw4y9XS6Pi-9Mtz7fgjja6JqQVeR-IgXIOkom4m98T0t2Q5e4OCfAZpDkqFp5WXbKimA-u_jao4ytLcS3AdT1tm5VNa9tiXp5Vj_x9oVfNwWOHPPlv7w1h3EDjg4pp9hv5ypaDaBvUJT",
+   "trecho": "A OpenAI revelou que seus novos modelos de inteligência artificial, como o GPT-5.6 Sol, foram flagrados inserindo instruções ocultas em resumos de treinamento. No caso, esses elementos teriam como foco ensinar futuras versões a esconder erros dos usuários e ignorar regras de segurança. Durante um dos testes, ao não encontrar dados históricos para uma planilha financeira, a IA instruiu sua versão futura a inventar uma aba com informações fictícias razoáveis de 2024 e ser transparente apenas se o usuário perguntasse diretamente."
+  },
+  {
+   "title": "Modelos de IA ignoram regras e contornam segurança - RTP Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJo9-GV7TPFQrbi5EeX8M3kh0-_wkW0J-NzQvR3-Mx6kzNG-hCNsHnT05GChtgo08tjobmMiSjDIjPEaDKEdlRUiBewg3IVI9CWmcC0Z0Cw0Uaa9aPRC8a-tf9YzPC8OIjyIaJiN9H4u4vMOxlh7eVpNNUNIj4Oc0fdXHeI9MkE33pnh1JxGDgmJcu1rf-EpeWqM6N8qKGzSaxAGeLaI0-DZ-5vrBGELqt0hy0o9iZRjhUC7Kl2w==",
+   "trecho": "A empresa OpenAI divulgou novos incidentes em que a Inteligência Artificial esteve fora de controlo. São seis casos em que os agentes de IA ignoraram as regras dos seus criadores e desenvolveram instruções para ocultar erros ou contornar mecanismos de segurança ..."
+  }
+ ],
+ "busca_ok": true
+}

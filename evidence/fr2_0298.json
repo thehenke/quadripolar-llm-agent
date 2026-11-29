@@ -1,0 +1,21 @@
+{
+ "query": "Ministros STF não aprovaram auxílio pet shop benefício animais estimação | Ministros STF não aprovaram auxílio pet shop é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "JJ2 – Fake news sobre falsos benefícios aos ministros do STF circula nas redes sociais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjDWWZhfynLCW6sBPQBh_-q2XEIRiAmXEtUN84vCA3CRnHC0gh0fCDLHdh77BnTfC03xzcRXS-pkvs7Do0QZfk04peVd3olB1ay936L0BeZBYcrSRgkBnhaWABXaVqPp50Mc5wXYZthE=",
+   "trecho": "Informação já foi desmentida por várias agências de checagem. Nenhum ministro recebe auxílio-alimentação, conforme consta da lista do Portal da Transparência da Corte. Esclarece-se ainda que cada ministro tem em média 30 funcionários em seus gabinetes, não 220, como divulgado."
+  },
+  {
+   "title": "Boato que circula nas redes sociais traz informações falsas sobre benefícios no STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw1mEC4WqcroiZOpaIiD4uNDRdK45H_OtXrzn13s0hHloK0jyRb6MGBJc6LlTV0w3iA6YdzDrpUaVdF4fCq42PP6agEBlDhFd5kR1ow2CUBsmhi56tsWN2IiVUP2dDzIuVQDbhd0cJZzv1PhCCsjCjVaEkt4n-aEFK5pM9y_62AM_My0IudZqC-MdOOElDRT1XyIr7RsWnETlgR6iMFKYRqOE2rLpjazk-rbBwwZw-sTu2_czLVLvyYQg==",
+   "trecho": "A verdade é que nenhum dos 11 ministros recebe auxílio-alimentação. Ajuda é paga aos servidores; informações estão disponíveis no portal da transparência."
+  },
+  {
+   "title": "Confira os últimos desmentidos de notícias falsas feitos pelo STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF73GYYib2fYkXtqwAI7bfMZqr8gtRd18r2Au0KEx2aQgzxzyeOQS7B-a6rBEkFuwuQAQHno-U3PphB2hiJpWldPSy8rPNF4w741CZuZcYieqOPAZOlMdqWtAvT-pLa0a4ERTFVVIibVgWM4vsm6Pl25KOOyxAxBv4OqRmM0XRjhTaqo87Za2TtzIKmPmnswj6-m0pY7tdz6mPTFH10GjzMhd82UwlErEg==",
+   "trecho": "Verificação de informações suspeitas antes do compartilhamento evita a propagação de fake news."
+  }
+ ],
+ "busca_ok": true
+}

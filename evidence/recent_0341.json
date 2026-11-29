@@ -1,0 +1,21 @@
+{
+ "query": "CFO CEO transição Brasil 13 liderança estratégia função financeira | CFO CEO transição Brasil 13 liderança estratégia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A Nova Rota dos Executivos Financeiros: De CFO a CEO - Diário do Estado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrSblEG64KkE3pudIHgetvBw25zE8CC95vh_SZXJbsu9d2rkr1o5Gc3Y3hq6u6N4gD5v5MkEbYMJ3mev9mj1y0-YpJffYxP9Mg8VL9Y-SWMR1895MjhCUrnBON1pkHwlvoolvxdv3iP3sWExfD0vj_tk1ExkVaJvH9OI4HiE5T7fDUk0WVTt7jLOUskAXiZA==",
+   "trecho": "No Brasil, 13% das transições de CFOs resultaram em promoções a CEO, segundo um estudo da Russell Reynolds. Esse fenômeno reflete a ampliação das responsabilidades atribuídas à diretoria financeira, que agora se estende à estratégia e liderança. Os CFOs não apenas administram números, mas também tomam decisões que impactam diretamente o futuro das empresas."
+  },
+  {
+   "title": "Cresce a transição de CFO para CEO no Brasil: entenda por quê - Diário do Estado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoUGua7_sTGBgSalViueHtGEfSu5ipMvyt_BgsZOrm74STzHkiFagDBHoSeOFiqWP8g_yXFC7dq6RcJUNW62SIyJSGVwVlqABgisrNyA53aAfreCLSplmkSQv97ECluL0pEv3K_xK-Zwm6NLooEPGHtCuaMKkY4K_cOZWMZv6xibpfyFOrHcMBQ8xfM08pmCuzNGrezRoZcw==",
+   "trecho": "A transição cada vez mais comum de CFO para CEO está surgindo como uma tendência no cenário empresarial brasileiro, com 13% das promoções observadas no país resultando na ascensão de executivos da área financeira para a liderança máxima das empresas. Essa mudança é emblemática do novo papel estratégico que o CFO vem desempenhando, que vai muito além das finanças, abrangendo áreas como estratégia, transformação e comunicação com investidores."
+  },
+  {
+   "title": "De CFO a CEO: por que a cadeira de finanças virou caminho para o comando? - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcZBkbE-DmIhO4CIHcLeHKgTjQXIMeyBY-nSrzKtPJvBFt230JbdEVYDgFWWR406aWSpWgp8XdGJc1O88jlxJcU6ND8qbsl48QcIj_ChKiKkLsf5o22zs5xdpWLwtniUmDoQa_5STBUU6qOaKARk4QOaC1GqGBw8Hp3BThlIQA52O192j5WPB8t5A6P7qsa3f3NzmZVZ4b6WKC5Qp1BDx8T6HAtLcV8",
+   "trecho": "No Brasil, 13% das transições de CFOs levaram o executivo à cadeira de CEO, enquanto a função ganha peso em estratégia e liderança. O caminho entre a diretoria financeira e a principal cadeira de uma empresa está ficando mais visível. Segundo levantamento da Russell Reynolds, 13% das transições observadas no Brasil resultaram na promoção de executivos da liderança financeira para CEO."
+  }
+ ],
+ "busca_ok": true
+}

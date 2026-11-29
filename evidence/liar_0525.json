@@ -1,0 +1,36 @@
+{
+ "query": "United States school performance ranking world twenty sixth PISA education data | United States school performance ranking world twenty fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PISA Rankings for the United States in 2025: Where Does the US Stand? - Superprof",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW5FQu5HC9STRr2HKk0lguzv9IQuzv7Jk1-_xuu1uBz44ZrLdioAtRqSvN8fOJlZWLIS72mRVn1XW32bySMk_fS3EIlJabEkOHgcZ5taWrEeAR5pZp7UaIENXonz07n-Uu-Sc01UPg4FiHhowbNalk",
+   "trecho": "The US is comfortably above all four: Science 502 Up 2 points 13th of 91 · OECD average 482. Reading 490 Down 14 points 13th of 90 · OECD average 461. Maths 463 Down 2 points 27th of 90 · OECD average 463. Problem solving 513 New test 15th of 85 · OECD average 500."
+  },
+  {
+   "title": "Scores on PISA Are Leaning the Wrong Way - The Heartland Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGXaRETmrWep7fAnrZgD3hTHUoxJgqVbO9MMhbxtmWDdnd8oHTC_5L9pt-4aRQuj2KHQD-Ekr05BLLwvrP0IDYxynvwgaYGrjgoCFRfwV5NeM7JyxvIR0s4NM7W-ZZMpc8NaD-KILnRc9jBPtgkh8sKkcidPAwBODyi6f611n2h1E=",
+   "trecho": "Overall, the results show that the United States ranked 13th in reading and science and 27th in math. Reading scores fell by 14 points since the last test in 2022. It's not just the United States that's moving in the wrong direction."
+  },
+  {
+   "title": "United States - Student performance (PISA 2025) - Education GPS - OECD",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdnJ91tF8HQS84dXi5XxiB9J1zmH7aXWv6hOB69N8JJEGRIMMAYyXrvO2Gp9HuHIWLN6kIk8aJhDzdL0dRRr6j0FHpGLopNNR71aoURmQ-3pcnHkkZfV8b_zOL67hQHHYoqfIRxnXHZbyyeap9vbuBNadIFhkHuHWG5etScPfSPLea",
+   "trecho": "In mathematics, 15-year-old students in the United States scored 463 PISA score points on average (OECD average: 463 PISA score points). The score difference between boys and girls was 24 PISA score points (OECD average: 13 PISA score points), while mathematics performance changed by -2 PISA score points between 2022 and 2025, a change that was not statistically significant, (OECD average: -9 PISA score points)."
+  },
+  {
+   "title": "U.S. education system doesn't rank worst in the world, and cost isn't highest - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMZYpscaAOez9Ad-xWWGmNMu9Ib3Yzf_7LxfcuTWg7uFqkh0J7S1L56ebKDvL0CKBv_LF_bq6pxVeto1Bl8dCCbtbC_2eIZmVtFHyomul7l3XxzUsbscL-V9pwhC_1B78mt_NrRWBhAwbKMA_oYGjZ_9S9Eh1tj2worsFpuVlEXnJroZx2sDYtvOmPA8Qj1SiXU0_fYX7E3U4grXah9YblU7UwS23c3PgZ",
+   "trecho": "The U.S. does not lead any international rankings for education, but it is not at the bottom of the list, either. Cost per pupil is higher than most developed countries, but not the highest. We rate Trump's claim False."
+  },
+  {
+   "title": "Trump Wrong About U.S. Rank in Education Spending and Outcomes - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwHvmhUJz3LNM4p_z8GZ8tUXbbMSnQeYG9IR0lw_vuofJ5iB95Yc6_qvkfNVrv_t5FS7cKXdUglIL0DQ9lQMZD954LtD3Pryv6qQ47H0Rd4JcjXtUxDhNpqtIpi5HDU-p5NeQ3IjL5xS0Qhib5poUMnV8OL-SntGfrFiNMTmFFHIzkvY7LtjZE8OK5vZm_qYCW_xpXpSNMiEJSKg==",
+   "trecho": "U.S. high school students performed above average in science and reading, and a bit below average in math, according to the latest data compiled by the intergovernmental Organization for Economic Cooperation and Development. And in other international assessments, elementary students in the U.S. scored above average in math, science and reading."
+  },
+  {
+   "title": "math Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPAvXa9TgmNjsSHomV-pAYUTZW-Ky4yheWVk1-PQq96wqP7_R2CqXLmZiO_JcPFbOoEYv_L8i9V_Uf5LnxmS0oxxrck2iiTjmjOVonk_WZDWG5k72_4Ai8uUDydXo2",
+   "trecho": "The two leading international assessments of student achievement rank U.S. students better in all cases, and in most cases much better, than Richardson claims. Furthermore, neither of them even tries to cover all grades K through 12."
+  }
+ ],
+ "busca_ok": true
+}

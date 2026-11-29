@@ -1,0 +1,21 @@
+{
+ "query": "mulher esfaqueada morta briga esposa ex marido Itaporanga SP polícia | mulher esfaqueada morta briga esposa ex marido é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mulher morre após ser esfaqueada em Itaporanga - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdeBa7FdMLiU6Txn0Af3hN6TDrkxpvqa7X6ZwdLS5Oyr-wUj4wRt2cA97NTZVG6rFx3AszN_XkQsAfAqqzjk1JqA6UC5tRSZwhfO3QR_6vO71XSScqnLY3-n9Qwt5ElVIyaU6-b8_XRVRdUMWzrMVC-lARn-ZAiTRy1FMY0K2TsL1QDXjYGFcIng_FtfO_HAoTvtiMLdW46qnX4yxKu7i8om7REYnTMsVUcZ6T-Tk=",
+   "trecho": "Uma mulher morreu após ser esfaqueada na manhã deste sábado (7), no Centro de Itaporanga (SP). Segundo a Polícia Militar, a equipe foi acionada para atender a uma briga de casal e, no local, encontraram a mulher morta com perfurações no corpo. A PM realiza buscas para tentar encontrar o suspeito."
+  },
+  {
+   "title": "Mulher é assassinada a facadas em Itaporanga; companheiro foi preso - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkvDbFv9QACd6QZTvMNHAByWZCUaSs6VbZuCH91lBJHewJVJMxBAglYUBiO8stDrU7Dj0kxqov9QsCvt5yTlB067-aqEfAG8cKWIT5knzDP0te1zO1iLCcSXXiPVmf41w5uhvc9B9EiXQGfnb9AMm_eLAYmPhpUZp8FNcvsEzTLvVmkjYu_vBVVBShECF4Zpug_fe2-Yabcwm2G8QHMSaYndSEmbJsOMBTjCHuCdoDvSQ6WPQ91XjlwNSM2yk6Sns4Trg=",
+   "trecho": "Angélica Aparecida Ferreira, de 26 anos, foi morta a facadas pelo companheiro. O homem foi preso tentando fugir a cavalo. Uma mulher morreu esfaqueada na noite deste domingo (9), em Itaporanga (SP). O companheiro da vítima é suspeito do crime e foi preso quando fugia a cavalo."
+  },
+  {
+   "title": "Man wanted for the murder of his ex-partner following breakup - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCWSZI6xLxayt5zaSId116bUV2zucxnBgY2Kd0MDDv38QTazOufkmHFrjgtE0uxcEuBfbJ-uUHRPsat6BdmvSxDPUNz5L5g3ab7g2JEGjDxIG3Hz_O_kXfpY7NIoovzNju9i7cdL8=",
+   "trecho": "Admilson Soares da Rosa, de 54 anos, é procurado pelo assassinato de Elaine, de 51, morta com 20 golpes de faca na cidade de Itaporanga, interior de São Paulo. O relacionamento, que começou em uma festa de réveillon há dois anos, tinha terminado havia um mês."
+  }
+ ],
+ "busca_ok": true
+}

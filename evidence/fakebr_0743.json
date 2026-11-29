@@ -1,0 +1,21 @@
+{
+ "query": "Sérgio Moro acata denúncia esposa Cunha lavagem dinheiro evasão divisas corrupção | Sérgio Moro acata denúncia esposa Cunha lavagem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Moro absolve Cláudia Cruz, mulher de Cunha - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNLi5rnAz-hBlAvjmFzrSd8ojXXXfN9F92uwjKvlfXc-nY8pt5tHBdWlXgJ-29rDQWjgqBH9egWV7F_Kbu2FK2LRFSV3psxzIig3DXdz_ZmIFkXJuD9qFPoIGOzHbt9jjDp15jgdcOwVieQCZq5RcZaZVh8mMuOp-lxcvh4wzavnZ1Fh6GFydznJJs7La6mQ==",
+   "trecho": "O juiz Federal Sérgio Moro absolveu nesta quinta-feira, 25, a mulher do ex-presidente da Câmara Eduardo Cunha, Cláudia Cruz, dos crimes de lavagem de dinheiro e de evasão fraudulenta de divisas, em processo na operação Lava Jato. O magistrado apontou \"falta de prova suficiente de que agiu com dolo\"."
+  },
+  {
+   "title": "Moro aceita denúncia contra mulher de Cunha e mais três na Lava Jato - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhlQJ9CjMPgLNOnU294H3Vx2EgTvlqZslT90EAEumaxpl9bbAybhWmR8Yygj1CHvCd3-_aQV1tK76DnS38Q1iTT08vLKsVy7nivm2DQPwu0wZqcd3PUjjV_svpbapUy2VfmhRcKKhqBYTAM-Elk6412uAvrzSUbJwtTxyJjAx4hDNiccGRrQE1Q0Ir5dyuZgAU_qoHVqQ6UmGmFQkNxlbo6XCraapN5cKyNisW4XG4Y_O-fScMEL8=",
+   "trecho": "O juiz federal Sérgio Moro aceitou denúncia nesta quinta-feira (9) contra Cláudia Cordeiro Cruz, mulher do presidente afastado da Câmara Eduardo Cunha, o empresário português Idalécio de Castro Rodrigues de Oliveira, o lobista João Augusto Rezende Henriques, e o ex-diretor da área Internacional da Petrobras Jorge Luiz Zelada em um processo oriundo da Operação Lava Jato. Com isso, eles se tornam réus no processo."
+  },
+  {
+   "title": "Sérgio Moro acquits Eduardo Cunha's wife in Lava Jato - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVQSy_2wylacd7DopxuG8xcYyukO8515crE3rb2GKqGNeU9qn4JpTYsDz7r2QGrdDIe3Qy_iEEkGD2s0zohtubT7aRFkIWV4xHln-qALVXvHo6HbLHQ9mLuG4diXIFWI34cuyRXA==",
+   "trecho": "Claudia Cruz, mulher do ex-deputado Eduardo Cunha, era dona de uma conta secreta na Suíça que recebeu parte do dinheiro recebido por Cunha como propina em um contrato da Petrobras. Sérgio Moro alegou que, embora o comportamento de Claudia, que alegou não saber das fontes de renda do marido, seja reprovável, não é o suficiente para condená-la."
+  }
+ ],
+ "busca_ok": true
+}

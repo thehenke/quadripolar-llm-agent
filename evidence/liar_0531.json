@@ -1,0 +1,21 @@
+{
+ "query": "Barack Obama attack Pakistan embrace Mahmoud Ahmadinejad | Barack Obama attack Pakistan embrace Mahmoud Ahmadinejad fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "A distortion of what Obama said - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEioMHoGUphouByRzBLzwGzFIIDxTOtZjQss1YLgrsXDROtZ9eL1x5krW_IlF6TRhBDAmKM1kAve6SIStcOq7oq5IceSZ6wVLphyJEGdjVblupxJi5UrqCkBzVCZSvSsuFHsvX4D9fubmJ1ZuptH--OSRcYK0lDmzFD2u02OmhsX1rjumiH11GTu75YZsTeOEDnItX20A==",
+   "trecho": "PolitiFact debunked the claim that Barack Obama said he would “attack Pakistan and embrace (Iranian President Mahmoud) Ahmadinejad.” The article clarifies that Obama's statements in August 2007 referred to targeting terrorists within Pakistan, not attacking the country itself. He stated that if actionable intelligence about high-value terrorist targets existed and President Musharraf would not act, the U.S. would. PolitiFact rated the claim as “Pants-on-Fire wrong.”"
+  },
+  {
+   "title": "Barack Obama makes angry attack on Iranian president's 9/11 comments - The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLncIBJcmH5sRD-TPNCcJBMNgqSmJu3CR0q_8DIe9VtQSq6L9UcwDa2aZttlqMz3_2IKWcgzCC6wc6R78H9UEjQ0q6c5tZSvSsuFHsvX4D9fubmJ1ZuptH--OSRcYK0lDmzFD2u02XOmhsX1rjumiH11GTu75YZsTeOEDnItX20A==",
+   "trecho": "Barack Obama publicly and angrily attacked Mahmoud Ahmadinejad in September 2010, calling Ahmadinejad's claims that the United States orchestrated the 9/11 attacks “hateful, offensive and inexcusable.” This directly contradicts any notion of Obama embracing Ahmadinejad."
+  },
+  {
+   "title": "Iran news agency picks up \"Onion\" story, tells Iranians rural Americans prefer Ahmadinejad to Obama - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ817j-9X9ML1fSp-Wwi_CuV-kK0QN5SjKjYMAtSugstbVMqJV7EdMHACyQG1P-ArOZuwOT4Ta3JQqQMfTLznui0e2AvFk3gkmIkIT7_jO1N1B-lzF5TGvpNaNO7I1j-FXLSy5JqtUP4rjqJlvZHYELoY4iTz9RyG5ChUyq0dzWPMju8yIvN7XXoRif2dlKioUxnjhighLeR8d9GUBQXioeM5Z8oQZDVAqUzi_4oGXa4fEW7IHkdm7uA==",
+   "trecho": "In 2012, an Iranian news agency was reportedly duped by a satirical story from 'The Onion' claiming rural Americans preferred Ahmadinejad to Obama. While not directly about the 'attack Pakistan' claim, this incident highlights how misinformation related to Obama and Ahmadinejad can spread."
+  }
+ ],
+ "busca_ok": true
+}

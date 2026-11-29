@@ -1,0 +1,21 @@
+{
+ "query": "vacinas RNA mensageiro infertilidade tumores sangue puro mutação genética verificação notícias Lupa | vacinas RNA mensageiro infertilidade tumores sangue puro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falsa a informação de que vacinas de RNA modificam o DNA humano — Senado Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCBD4tlnhHMJe-_-4Dtoxk97-kCnMmxlzHeoUOTPUjRqZOw7MFnS9wY2sP_6Vk-0hzYetWeNS-uxXQat9krdvXrgBNIiC0w6aHuza907iV_zpMhqAD_VOyfmtL9HFw882CoElBTK82qgcKcuyNmOdkkhCuyCvk4LSiotiaQWxld0qlbbMFQLoRPvJV_Sl4VVmdJJWc1G_AXQeKGBBT9Ou0UwxB0UROCooa0t7uw0jWxQ",
+   "trecho": "A especialista Marcela Dias Hanna explica como funciona a tecnologia do RNA mensageiro (RNAm) utilizada em algumas vacinas contra a covid-19. E esclarece que esse tipo de vacina não modifica o DNA humano."
+  },
+  {
+   "title": "Fake News Não Pod #3: As vacinas de DNA e RNA contra a covid-19 alteram nosso DNA e nos transformam em uma nova espécie?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-Cs2oTCdHC_sA2k1bbyd-oANwhVeRg9ZW3Yf8Do9hh9WDrasV4GtrA2xVzJ4Da6w4QKFkq14WR8coghttn0sLL0NTJ2cU1Et91lwWw_JaQ8LYw7Of1dbKWbfZAM0DaqXL6klFDcFdngq_rYD8aW9mvCNbkxuFaxvZosoTfP9zXe2mgH4jo57Kmss-svd_WBdtQrFdfeJcpVssZLN9SFnIezNODUAaFpEFRbNRZxFDk8vlBSQShJFnFVDuC3WWPlFaH7BpDR0j1-CiGNa8BB4v",
+   "trecho": "Nem o DNA plasmidial nem o mRNA são inseridos dentro do genoma humano e, portanto, não alteram nosso DNA. Ainda que o plasmídeo seja inserido no núcleo, ele não se multiplica junto com o DNA celular durante a divisão celular."
+  },
+  {
+   "title": "Desmentindo as fake news sobre vacinas | Unicamp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRacHI39vJ31qPRjaYQO9ov8KJnUFFMTML49V_ZcuaqmPRevHquzhNkqaIqd2ND1TwTX7cQZ4guMIDwMdIiuoj_ZXiZOnRbYLFM15tGWSg1K_yJSRclWDf7JLsb6gJFtU7m_qU7LoWkoqT1GVPmKdUBsx1w7d-A0XaPoWnfMumjwWTO0-eELUBAca_4wGWdJBodKbWT3LNhnA",
+   "trecho": "Algumas das notícias falsas mais comuns declaradas como razões para não se vacinar são: As vacinas não são seguras; Receio de tomar a vacina e se contaminar com o novo coronavírus; A vacina pode causar outras doenças, como autismo; Bill Gates teria dito que a vacina pode matar cerca de 700 mil pessoas; A vacina da Covid-19 contém chips implantados para controle populacional; A vacina poderia alterar o DNA; As vacinas são produzidas a partir de células de fetos abortados;"
+  }
+ ],
+ "busca_ok": true
+}

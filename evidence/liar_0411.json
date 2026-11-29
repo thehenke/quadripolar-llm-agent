@@ -1,0 +1,21 @@
+{
+ "query": "review regulation pipeline contract exceeding 1 million first day office | review regulation pipeline contract exceeding 1 million fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "FERC Rescinds Pipeline Contracts and Reaffirms Capacity Posting Policy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXaGEi9-MuMqsbALxJr0fTskKRzK69wQT7c6esy0OB8QLTRFlq4ZbTvz1TVW0Rab3Oh6b7AexUn169fPrHwIbJduKIwFxb35fuG1s1INUg7RapiScugXQmJIeQhlgFpuiX8_BA2Vhr-yOdFQD4ztEaS05v8LN2N3OeoZg81SJcRKqMVG5T9p5X2f9KU_uF33KWKbIH",
+   "trecho": "On October 15, 2020, the Federal Energy Regulatory Commission (“Commission”) issued an order finding that Northern Border Pipeline Company awarded pipeline capacity through pre-arranged deals that were unduly preferential toward an affiliated natural gas producer, and unduly discriminatory against similarly situated shippers. The Commission rescinded the pre-arranged deals and capacity awards and directed Northern Border to hold a new open season."
+  },
+  {
+   "title": "FERC Initiates New Review on Contracts Between Oil Pipelines and Their Affiliates | Akin",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGdDVI1oLYBOJ5xpFF57MKaBFgJbGq8IeYb1stZU-xk2izQJaoGqIQ1uDt_EhmLv-BnNOYLJq-lnsl3ET5wU6z5Am9ZPqbvPnNB5RloNMTsn6llqeRakpCO7WLRgVNTZ9GRu01FIax5jMKHRY62INAY5thjnifAgj3iwdctFs59daKdkscsEcabUoyeBlRuU9_mTs_SUJtb371QCZqfs_WVuFsXqBlgWWR5bzaT8BEbqteqoNitb4=",
+   "trecho": "On December 15, 2022, the Federal Energy Regulatory Commission (FERC) voted to issue a Proposed Policy Statement on Oil Pipeline Affiliate Committed Service (the “Proposed Policy Statement”) in a new docketed proceeding in PL23-1-000."
+  },
+  {
+   "title": "Oil Pipeline Affiliate Committed Service - Federal Register",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFi7BWuaw2dkOjIBdLZinc0kHPpYNoKx7Z_KLyCfNAXi6VGB9Wnl2C3N9E442qx6MEoTFicjy31FtIx5KrjYyVHLydTfnFA6Qja9qftkrshRjGwK4GHjkJzujBKMe1029PZ7UPTjbyjk7HTaXBn6f69HTov6CwnUNWUKLfH8D4KFL6XH2HJM5ImJSaUSTM3NuAgJqZyzulNVd9P4GkR9qq6B0=",
+   "trecho": "The Federal Energy Regulatory Commission (Commission) proposes to revise its policy for evaluating whether contractual committed transportation service complies with the Interstate Commerce Act where the only shipper to obtain the contractual committed service is the pipeline's affiliate."
+  }
+ ],
+ "busca_ok": true
+}

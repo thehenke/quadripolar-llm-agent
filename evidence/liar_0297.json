@@ -1,0 +1,36 @@
+{
+ "query": "Google search spike Brexit voting reasons public awareness referendum outcome | Google search spike Brexit voting reasons public fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Google search spike casts doubts on U.K. Brexit knowledge | abc10.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW2z0R2vdTfb1QT2AMDE97cYm8fskW_6jwT9u4-SyyftIosnsnERFwayNFkcfK7xLtcFRKnwWsFfAHzL5o0sT-8R_EUZXFj9QfJUb2_SmYCZNB-xisHSh3skJ4XC1tXOutbevJjJmO-av_4THsTJ4AWjhgqayB8OwEslkd59kt4yMl7Yw8VZPEFGJOAYF5DsTj7SCoXPVhb9a_GOvoFX6S9CbiJpx0AypwMrq9pSA=",
+   "trecho": "According to Google Trends data, the world's largest search engine saw a 250% surge in searches for \"what happens if we leave the EU?\" at around midnight local time, two hours after the polls closed. The question of \"What is the EU?\" was the second highest search in the United Kingdom since results were officially announced this morning. Google's data provides a unique insight into the thought process of voters before, during and after the polls closed."
+  },
+  {
+   "title": "Google searches after the polls closed indicate some Brits had no idea what “Brexit” even meant - Quartz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnDmodTAFd9m1P4j6qsm1N3v1k77Hk4w9XdP5IdhoKJ0yvlNnm-bFqdLs__VB5tJAvnn4bPjd0WKrLaL-GpgWuwOisjiflQKLQGAtsQdSozht2dm8oCraU2XKnzZv1zylKdRooE1jjMiJcDlhdrYv2JnxIn6yrq368R06m8fPcZtJzh3kCOve2gk8XeVB24U1AiyBiDlvBI6N2ZPCl8d_ZB6k39WQtRPBw",
+   "trecho": "As polls closed Thursday night in the UK and votes for leaving or remaining in the European Union were tallied, Google saw massive spikes in searches for “What is Brexit?” and, even more alarmingly, “What is the EU?”—suggesting that at least some British voters didn't really know what they were getting themselves into with this Brexit thing."
+  },
+  {
+   "title": "What's missing from media claims linking Google Trends to Brexit vote - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGieKoEnPSbKErg36ewfp9eFWoZm7js74gDz_2it2LXB0Ki-P7SoOzFPLg1yoATZin8O1kJf-DG49dkkdOVj20CdIXxOyzSb5cp6hfcTzV79ruw9xmWLwyqJN2qIPVLbPyioM9XHkfVk9f4GJJ1S6wswCoUCtrfxuo2tiA58LkboK6ATiHZ-73OUIk8AhFxfPfSz8CQ_lGMCCQt7nQ1W7PUGqZALahNUw==",
+   "trecho": "News stories and Facebook posts pointed out that searches in the UK on basic questions like “what is the EU?” and “what does it mean to leave the EU?” spiked after the Brexit vote. Daily Mail, a daily British tabloid, posted an article with the headline: “Google search spike suggests many people don't know why they voted for Brexit.”"
+  },
+  {
+   "title": "“Google search spike suggests many people don't know why they voted for Brexit.” Mostly False.",
+   "url": "https://www.politifact.com/factchecks/2016/jul/01/daily-mail/google-search-spike-suggests-many-people-dont-know/",
+   "trecho": "Like other media accounts, the Daily Mail headline said “Google search spike suggests many people don't know why they voted for Brexit.” This is misleading. It's impossible to say if UK voters were the ones doing these searches, and the numbers of searches are hard to determine. Relative to searches for “Brexit,” searches about “what is the EU” were far less common. We know people searched “What is the EU” and “What will happen if we leave the EU,” but we don't know why or how many. Point being, there's no evidence to fill those gaps. We rate this claim Mostly False."
+  },
+  {
+   "title": "Google searches after the polls closed indicate some Brits had no idea what “Brexit” even meant.",
+   "url": "https://qz.com/715020/google-searches-after-the-polls-closed-indicate-some-brits-had-no-idea-what-brexit-even-meant",
+   "trecho": "After months of wall-to-wall coverage, one might think all Brits going to the polls on Thursday would at least have have known what a ”Brexit” is. Not so, according to Google $GOOGL Trends data. As polls closed Thursday night in the UK and votes for leaving or remaining in the European Union were tallied, Google saw massive spikes in searches for “What is Brexit?” and, even more alarmingly, “What is the EU?”—suggesting that at least some British voters didn't really know what they were getting themselves into with this Brexit thing. Google data also show that people in Northern Ireland, Scotland, and Wales were wondering what leaving the EU exit meant for them. British justice secretary Michael Gove commented earlier this month that the people of the UK had “had enough of experts.” But once the reality of Brexit starts to sink in, Brits may find they'll need more than Google to explain the outcome. Google Trends also indicates that some in the UK are appalled by the outcome of the vote, with a spike in a search that's essentially the British equivalent of Americans threatening to move to Canada. Follow Quartz's Brexit coverage here. Daily Brief. The essential business news, delivered fresh every morning. Join 500,000+ readers who start their day with Quartz. Sign me up. By subscribing, you agree to our Terms of Service and Privacy Policy. Quartz. Global business news for a smarter world. Topics. Business News · Money & Markets · Tech & Innovation · Generation A.I. · Lifestyle · Leadership. Products. Daily Brief · Weekly Digest · Member Benefits  ..."
+  },
+  {
+   "title": "Google searches after Brexit vote raise questions about voters' understanding",
+   "url": "https://www.thv11.com/article/news/nation-world/google-searches-after-brexit-vote-raise-questions-about-voters-understanding/91-246400000",
+   "trecho": "The United Kingdom may have voted to leave the European Union, but a look Google searches in the U.K. raises suspicion that voters didn't fully understand either side of the issue. According to Google Trends data, the world's largest search engine saw a 250% surge in searches for \"what happens if we leave the EU?\" at around midnight local time, two hours after the polls closed."
+  }
+ ],
+ "busca_ok": true
+}

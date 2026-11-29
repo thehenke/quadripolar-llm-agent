@@ -1,0 +1,31 @@
+{
+ "query": "TV Brasil interrompe exibição programas jornalísticos Brasil no Mundo ONU multilateralismo | TV Brasil interrompe exibição programas jornalísticos Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TV Brasil suspende novos programas por falta de orçamento - 16/04/2026 - Outro Canal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWikJPuNe1F375VUBasdKPwvgNThiM1-LL-zh55a2Q9fOyQ0S4tD5SaiukiuVJRmHJtAwPVnSw8NOhFvZcl8ujWQNZx0WEZRxp7k6HPq6hsQaPXveXNU8iCGM7-Asm5ro8Q-PGLkuUVIV05QEm_0K1gMJN8qj_xUTnPuy4feszF_8aAzPif3wtF7LS29qiprR6VVuYmJPRaqGk_nu1ePdJDoqSFV9PVc0RlEYUnZnsctAqULUQ5BghCzKI4UTQyfdI8W7oxXtTTHxcUswl7Q==",
+   "trecho": "(April 16 2026) TV Brasil decide suspender produção de novos programas por restrição orçamentária. Atração do escritor Lira Neto, que contaria a história do jornalismo atual, foi uma das atingidas. Empresa diz que voltará a investir em projetos assim que possível."
+  },
+  {
+   "title": "Brasil no Mundo | TV Brasil - EBC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV8fHMDyw9Ew02oCjo5ILNgXuQMKkq8cNMxA8TB5EOhncdos7S6nl5Y6AQFlid3u3hL6uHxCU-12rihJPu9WVG9fYHpGNFyudGhd5ADaiSFYVMIh9nvfTWZXfd-1jwzMfZG_dG",
+   "trecho": "(August 20 2026) O programa Brasil no Mundo se dedica a destrinchar os grandes acontecimentos globais com a profundidade que cada tema exige. Conduzido pelos jornalistas Cristina Serra, Jamil Chade e Yan Boechat, apresenta análises consistentes e, a cada edição, recebe um convidado que contribui para ampliar a compreensão do cenário internacional e de seus reflexos na sociedade. No ar em: 24/09/2026. Beatriz Bissio analisa a crise do multilateralismo."
+  },
+  {
+   "title": "TV Brasil debate multilateralismo e crise na ONU em meio a conflitos globais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6x2VfCjIWrhtOb7tCZ4myh0LPjQPyzMlCI2VhiFHL5hU_701nTEroWiyFKVOw4u5ZxG3uGcYFDARIQL75SSLj1zdvaTeyOHpwe1V0YUzwnfMJaXLxFgl0_PiwPzYFWg0fpPetNAu0sDFEFa-mm2yb5JQMS0iyG1lNk0ibFc-Nhmkqyu1zGEYt4kah-3Z-TPDBaigLg9BNtL0",
+   "trecho": "(September 25 2026) O programa 'Brasil no Mundo' discute os desafios da Organização das Nações Unidas durante a 81ª Assembleia Geral, com participação de historiadora especialista em relações internacionais. A edição também aborda tensões geopolíticas, disputas tecnológicas e conflitos regionais que impactam a política global. A TV Brasil coloca em debate nesta quinta-feira (24), às 22h30, o multilateralismo e os principais desafios enfrentados pela Organização das Nações Unidas (ONU) em um cenário marcado pela escalada de conflitos internacionais."
+  },
+  {
+   "title": "TV Brasil suspende novos programas por falta de orçamento - 16/04/2026 - Outro Canal - F5",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6tkGDs3wXVXhMnxlJ6bVbKyMxmrmgEhmHO2kyMnlly45l2XhJpIJQZ3ZgGrBniXULhVa83J9ht0RIUbfetVHwSuDFjJhFYUST8x_Z5ocGikpvufreqkIp8jRbsigPjdX0IJCn2CrzKqwAl5FJvIViFBZhCWxTOViyAqVqSF3mSK2ZQq5yaE_iL1hGRtypSXEtTmifJYqvrxkwTF48kOAdEd19gQfSHC6b53lcfYek_8XHj8z_0Frohc1oJr3oH6knbatN45UWe-EXduAG",
+   "trecho": "TV Brasil decide suspender produção de novos programas por restrição orçamentária. ... Você tem 7 acessos por dia para dar de presente. Qualquer pessoa que não é assinante poderá ler. Assinantes podem liberar 7 acessos por dia para conteúdos da Folha."
+  },
+  {
+   "title": "É falso que Senado e Congresso ameaçaram emissora de televisão — Senado Verifica - Fato ou Fake?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTXnZpVAoYNzDBugrNf0Z8HL49Lf0IDD8I_Pp_WjZOgPRMiR0lggCLkIy1mV889zwPUeUVCP1p5JuBYRv2R1iy3pUkFtmhAiiFb28RC4Jpn5d9gNKosoMHZswVILbqCV_llDjv7e61LGMNZNszbeyOye-NHsabdQZkOZogsrhNz432Y5yMYkBVhe7EgiVqFyKY-ptrkoIKh8FWWGyzJ2ausjE",
+   "trecho": "É falsa a afirmação de que o Congresso Nacional e o Senado teriam ameaçado uma emissora de televisão para retirar um vídeo do ar, como vem sendo divulgado nas redes sociais. De acordo com a postagem, o objetivo era fazer com que a TV Tarobá, afiliada à Rede Bandeirantes no estado do Paraná, deixasse de exibir um vídeo em que o jornalisa faz comentários sobre a atuação do Tribunal Superior Eleitoral nas eleições municipais de 2020."
+  }
+ ],
+ "busca_ok": true
+}

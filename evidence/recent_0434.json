@@ -1,0 +1,21 @@
+{
+ "query": "candidatos presidente Brasil 500 data centers isenção impostos 30 anos planos governo | candidatos presidente Brasil 500 data centers isenção é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por que os candidatos a presidente querem construir mais data centers no Brasil | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsl4IuSZ3nsR_WkgwXB4nY0CzJRUJXYlpy0d1b7EyvXec5PLSjv6rWZlsNX1sKEN6VlZenXUwzr1UQbMG7xeqq9AJMaJZm9lODlwcVP9TUFb28sFX3UwM-fBfQM05rs10IDLYtlUnMos7SXQFg4wLQVHzEjXNBOB36CCajRbcZ1UCOY5vt0XvUXzXULvBNAGdYB6z6nkM9vhGwmGiCFZWJGNQZlcfCZP8ALET-mtcLhCuz53u5jomPH79ZnGsy3L7UAP3o",
+   "trecho": "A proposta de ampliar a infraestrutura para a inteligência artificial, incluindo a construção de data centers, aparece nos planos de governo de diversos candidatos à presidência do Brasil com maior intenção de votos, como Flávio Bolsonaro (PL), Ronaldo Caiado (PSD), Romeu Zema (Novo) e Renan Santos (Missão). Esses planos frequentemente atrelam a expansão à redução de impostos e outros incentivos. Augusto Cury (Avante) também aborda a inteligência artificial em seu programa, mas sem uma proposta específica para data centers. Especialistas alertam que os candidatos precisam detalhar o tipo de data center que pretendem atrair, os benefícios gerados e quem arcará com os custos de energia, água e infraestrutura."
+  },
+  {
+   "title": "Eleições 2026: Lula e Flávio concordam sobre Data Centers? Entenda - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa2L4aeke27-aNPctTfP1cmvfYDesg8YdarpXxgrm2XmoKwfeQrsT1IumTGhGZJEPsjKlAMDRb9zRpnkoSSvWYlzqCvU6VEKcXSgzI2L8T23zEjISielJDKmdzv65Kg9h53Z0gXA==",
+   "trecho": "Lula (PT) e Flávio Bolsonaro (PL) compartilham a proposta de ampliar a presença de data centers no Brasil para transformar o país em um polo dessa infraestrutura, essencial para a inteligência artificial. Lula propõe critérios de eficiência energética, uso de fontes renováveis e avaliação de impactos ambientais. Flávio Bolsonaro foca em energia mais barata e confiável, além de redução de impostos para atrair investimentos. Ambos os planos de governo indicam o objetivo de transformar o Brasil em um polo de data centers."
+  },
+  {
+   "title": "Câmara aprova incentivo fiscal para investimentos em centros de processamento de dados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOfJc2RsWb1bE3kMZMIb5DgdBSzAlpM2KgsQX8hhWbZ6H_Bv36vyy7D_ujxHxZ9Z7U9zap1TLqQNZKGhbO03qtjUq-633UH_FLUuJOVPqeY8jO0PrMjCc2NZGybBktsnjVd7laWAbytJpCF8nyxCQ_p7K9V6AnzTfEHxphMzzgSx4ZV3K7zTGpNN2-gLRAcwfM68Uz4f4Z4sIDr_3K9ZcB7vUsXW5PlXxPz46RZ9O83ZruApaJ-mNnJbIRU4g=",
+   "trecho": "A Câmara dos Deputados aprovou o Projeto de Lei 278/26, que cria o Regime Especial de Tributação para Serviços de Datacenter (Redata), visando incentivar a instalação de data centers no Brasil, especialmente para computação em nuvem e inteligência artificial. O Redata oferece suspensão de tributos por cinco anos na compra de equipamentos, exigindo contrapartidas como o uso de energia de fonte limpa ou renovável. A estimativa do governo é de uma isenção de R$ 5,2 bilhões em 2026 e R$ 1 bilhão nos dois anos seguintes. O projeto, que segue para o Senado, exige que as empresas beneficiárias publiquem relatórios de sustentabilidade."
+  }
+ ],
+ "busca_ok": true
+}

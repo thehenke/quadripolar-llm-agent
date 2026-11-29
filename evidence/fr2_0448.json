@@ -1,0 +1,36 @@
+{
+ "query": "Senado aprova Autoridade Nacional de Segurança Nuclear CNAE segurança nuclear CNEN Eduardo | Senado aprova Autoridade Nacional de Segurança Nuclear é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Senado aprova criação de autarquia para fiscalizar o setor nuclear - Diario de Pernambuco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8joXbZzh4-_KF1qTgDepAuhbbzwS8VU_pwaSRiUD2RfPtPEZswdj8gE8M7SELE0gGeLcpCDjUDN6wfx5KyJgGUWzjn1Fem0sCbvbQ-5wJ3eGa2FuaNzPt9p4cqm_spCQABtK4YJebGbhr4QTRndUt39_jyQ3buK4dI6dH9vwKO63gO1hqJuweu8kgJ3tgwms7ldJfeTUY8E6e6NW3YWHcmva89zJ972bl0o6G9x7I9Y83oDUd997pyA-5y-xQD4yIdg==",
+   "trecho": "(September 21 2021). A ANSN será uma autarquia responsável por monitorar, regular e fiscalizar as atividades e instalações nucleares no Brasil. O novo órgão surge a partir do desmembramento da Comissão Nacional de Energia Nuclear (CNEN). O texto segue para sanção presidencial. Em seu parecer, o senador Eduardo Gomes (MDB-TO), relator da MP no Senado, explicou que o governo apontou “a necessidade de criação de um órgão regulador na área nuclear para desvincular as atividades de promoção e fomento ao uso da energia nuclear das atividades de fiscalização e controle dos usos da energia nuclear bem como de repressão de ilícitos”."
+  },
+  {
+   "title": "Senado aprova Medida Provisória que cria a Autoridade Nacional de Segurança Nuclear",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGxRvdvlBiFF6torAWu_fr7FMN4o6ymiuqpfRbl59fIN7rjTrWCFfq3kE0QOnj8qPUBw_T9Q7DlIlnhYFAVkjVoOk0iCc0JWa4_Gh10Dn5hUgr2NETso4KoOvHsBfiyFxC7m8agnDw6BnPB6NGrrryWax14jwWW1abMyC6k85etT_KCswdtu9xIgL2vKoLVyju5aLmzUXrGS0GF2RBWz705-U=",
+   "trecho": "A criação da Autoridade Nacional de Segurança Nuclear (ANSN), determinada pela Medida Provisória (MP) 1.049/2021, foi ratificada pelo Plenário do Senado nesta terça-feira (21), em votação simbólica. Em seu relatório favorável ao PLV, o senador Eduardo Gomes (MDB-TO) rejeitou as 36 emendas apresentadas ao texto; em Plenário, os quatro requerimentos de destaque para votação de emendas foram retirados pelos autores. A ANSN também contará com recursos de multas e do Orçamento da União, e receberá da Cnen o pessoal necessário ao seu funcionamento."
+  },
+  {
+   "title": "Senado aprova MP que cria a Autoridade Nacional de Segurança Nuclear",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAgW7gd1n7uHxPPLllV2LhZRnvSVc9ZTCslP9KnsO40kTrAghpMzaIQB5eqG7BS8vdWn0jncB352G7W2zX0XN93lY7gIjdY5lCnlWuGhKQ7rWvs4UTKU7wEVAJsID_J8PubUlFNLRay5n-lXVCUTagb5sHpqk3EqokTakgcHug-JP3ewiM5Y8f5iVLpGZeNi1Tm8iWdf68x5OAkIZOY5zTHYh2DVgg0Sj7sqgSH2lNm_QdBeXjHdm4",
+   "trecho": "(September 21 2021) A criação da Autoridade Nacional de Segurança Nuclear (ANSN), determinada pela Medida Provisória (MP) 1.049/2021, foi ratificada pelo Plenário do Senado nesta terça-feira (21), em votação simbólica. Com validade até 26 de setembro, a MP estabelece a ANSN como uma autarquia federal com a função de monitorar, regular e fiscalizar as atividades e instalações nucleares no Brasil, a partir do desmembramento da Comissão Nacional de Energia Nuclear (Cnen). Em seu relatório favorável ao PLV, o senador Eduardo Gomes (MDB-TO) rejeitou as 36 emendas apresentadas ao texto."
+  },
+  {
+   "title": "Senado aprova MP que cria a Autoridade Nacional de Segurança Nuclear",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj4UhlN1RqYP2-iQSfakjgqsfWeGeFy95DW2oKDFQeJLLUfgNxs6wDLhWghu-j_PeqMoVdUGL302zHxnqazQA1XJeKB0xxpLO2nVuLWM-Tq1BAe-Lhln_BUVhg27jbuF3gDTvMubQ-yfXlKlwBAYgZTpZQVFfOu5QM_nbdc7mZ1IOogemkNf_UeYKwDW0QLjf9DenYEdKc6XbZOc6hSvtXpvI8bojjH808btbooO1JEROovJhKPjKv",
+   "trecho": "A criação da Autoridade Nacional de Segurança Nuclear (ANSN), determinada pela Medida Provisória (MP) 1.049/2021, foi ratificada pelo Plenário do Senado nesta terça-feira (21), em votação simbólica."
+  },
+  {
+   "title": "Senado aprova Medida Provisória que cria a Autoridade Nacional de Segurança Nuclear",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4lkF0mBskFXMlnidF3_AXtUaNKzOVZT--NLUUnfJlbZsLyW4BoSA-V5W7zvXV2g35fcpzJiYud1htcUHiz36VXvgbVAr3YBzENG3M0wECveQkyHtE4-0wwI4eBSLul9AyP62JlgTJ0Yo38nefNWCTKo5zXObScfyD4k7PYMfbQMaYbVlzo_ZOjhglMBCYmGnfzNOk3WazkjB6kaPojLVTyYw=",
+   "trecho": "A criação da Autoridade Nacional de Segurança Nuclear (ANSN), determinada pela Medida Provisória (MP) 1.049/2021, foi ratificada pelo Plenário do Senado nesta terça-feira (21), em votação simbólica."
+  },
+  {
+   "title": "Senado aprova diretoria indicada e consolida criação da Autoridade Nacional de Segurança Nuclear - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIJY325j7C0M09BVMG6xNF4Vr8s3BVsVwKg_-9JGRwcoSOeNohaW-Ma8UNHIswt50F1BmPg9ZmzrkZQrt6rYNuXwtEq6F3q7Q8NTdVFker-DaAgN_GvOoGa0GJEO2cXaeG9UodwplBcKQMSzqUZrH6r0g3OhDVkAjZwHEz06zqxy_Arv228mR03FOFdrdP1nGxmkg1t5-wQ3A5OWz6EoWdC5XJpj4cDBFOkRAohgjt3cY-VajQLlQL8u__xKs7QmjRl7bK7CttaRJYT5HMSF4y4Thr",
+   "trecho": "Senado aprova diretoria indicada e consolida criação da Autoridade Nacional de Segurança Nuclear — Comissão Nacional de Energia Nuclear."
+  }
+ ],
+ "busca_ok": true
+}

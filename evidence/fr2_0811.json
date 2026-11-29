@@ -1,0 +1,21 @@
+{
+ "query": "EUA carro bomba EI aeroporto Cabul drone forças armadas Estados Unidos comando | EUA carro bomba EI aeroporto Cabul drone é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ataque de drone dos EUA atinge carro-bomba do Estado Islâmico em Cabul | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM0BZ7iMFRRoaNve_WNEtAUJJkygffgvQHV-Az5PHP6Yyonrk3XLYMLv5etOnM__u6S57PeR64DE4Rknp_6zm-wvJAIpMZUEJOIEGt5iysCdyr41kkdOUKek2ZkQ5feVDktVRyeWMXI2HoTRTBvc3GyJtUv4xFXSNz9MrcpL6sJfdrA8J5w1XlmanOVKjoj2KK8emdhHVEMLKo",
+   "trecho": "(August 29 2021) As forças norte-americanas lançaram um ataque de drone em Cabul neste domingo mirando um homem-bomba em um veículo que pretendia atacar o aeroporto, disseram autoridades dos Estados Unidos, conforme o país se aproximam do fim de sua presença militar no cidade."
+  },
+  {
+   "title": "Ataque aéreo dos EUA destrói carro com explosivos do Estado Islâmico - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLqOgBj3jF8kOdEiz77X2fFg_cv93HCuXqPAp2_oe8y_He54SGEegH1P0FF3xVInkxVHg26ziu_n7rLQ6gKbvyma_0vDzlGqiaCbLh-kE3el1vSRfTl4gqHoCnqhvUw0ecFJCz2rfIzypCv6hO6Z27kXm59ySciMql4Z2wY9jU4DwPop11qC1Eb7xcXjrCZpmZdZ_5mxZSQPhTPTTEmdiAz5CPT7wLhQ4iGZNBeW8",
+   "trecho": "(August 29 2021) Os Estados Unidos fizeram um ataque \"defensivo\" com drones mirando um homem-bomba em um veículo que pretendia atacar o aeroporto de Cabul, capital do Afeganistão, neste domingo (29). Segundo o Pentágono, o objetivo foi \"eliminar uma ameaça iminente\" do grupo EI-K (Estado Islâmico de Khorasan) contra o terminal aéreo, alvo de atentado assumido pelo grupo jihadista na semana passada."
+  },
+  {
+   "title": "EUA explodem carro-bomba do Estado Islâmico no Afeganistão, diz porta-voz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV7otohT2cYCG-ivQb3NVKw_k-YO3BOJ2A0z80tlkNtsNv-IAzzzKpuzcYdowxKUBgfnhbOuudz0S2yuWbKHPyMnw0tWwSl7l4b96wxuYBr7w11ZdLzR_fBZ1dDeFggULAnyI6bF8SfeVBhDMWzNKrK-D3nUNlqhBhqHOPFmINXpT2BeBud5lmvhncXHVdz9pWeb7igdGffuoQFVrNPHrBU48iLzMn96UExuEsUMj6Ag==",
+   "trecho": "(August 29 2021) Um drone das Forças Armadas dos Estados Unidos explodiu um carro-bomba que era operado pelo Estado Islâmico em Cabul, capital do Afeganistão, na manhã deste domingo (29), de acordo com o Comando Central dos Estados Unidos."
+  }
+ ],
+ "busca_ok": true
+}

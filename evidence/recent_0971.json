@@ -1,0 +1,36 @@
+{
+ "query": "TST greve Caixa trabalhadores julgamento presidente tribunal decisão empregados | TST greve Caixa trabalhadores julgamento presidente tribunal é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TST deve julgar dissídio dos trabalhadores da Caixa na terça-feira (29)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFeXzSbtiQlJhFkvDqMZ5VpcDSU5SbqDeDhM7DmWGcioxuMlomhQnfN11-4zH-AySuFIBqxVZkxYrXSARPlspejit_9m8Wx6YNaTwW7sNctu6V2l4PzAMW4xgR58h7pEKiwPT8ZP03i9G0gM_wWQ5GLc2SRVRNA4YmVszcWY8op2HfjTlt4OD_XLX75TIFL9XekThLh5tdpbTwp0tJIohvCpWoT-NPS1vU4JqyDQdu82wUkQ==",
+   "trecho": "Presidente do tribunal convocou julgamento para 14h30; empregados estão em greve desde o dia 10. Banco acionou a Justiça após fracasso de acordo sobre plano de saúde dos funcionários."
+  },
+  {
+   "title": "TST determina que ao menos 60% dos funcionários da Caixa trabalhem durante greve.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6Z6kVBb2VQaocBgXE0tyjKxd_15BSdvNYkL6Fi8AqbHZEv7GMaStbX5yL5rNiHxShYEfpL3hXqkQCFUxtb7DbK05AcpeE3xwSO7l1PJMzgImOr391BFuuPAcZbLOd_1qaL5uaxrM1zqKcmSW4eVu-ZfczI4Cuue_N5y9a3Gw0M8A-PZovcZK2UIM4F0XuNtZR2Vc-WlWNJOPMspVW50bx3L3vDhWRNlT4NceWUE2mBFcNOf3Uh56zSCpeY1QQWjXc59H86LVCaNHrBauoT0hglEuP",
+   "trecho": "O Tribunal Superior do Trabalho (TST) determinou que pelo menos 60% dos funcionários da Caixa Econômica Federal permaneçam em atividade durante a greve, em cada agência, de forma presencial ou remota. Em caso de descumprimento, a entidade sindical estará sujeita a multa diária de R$ 100 mil."
+  },
+  {
+   "title": "TST decide que 60% dos empregados da Caixa devem permanecer em atividade.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhR5Y_J01m0CfJkPdiE7B1An2DMxnKWltTw3tJIO4KRXwGaqNWrlo0aaS97RyLo6-J5HkvMHAKbwEYEs4dMild-rvjRoRkDayouKHmyDIy-DppaSC6ycI8tXJTFC3kVvYFIL1ifFQhPy94mTNsrH3LE9jdXl0CYCGHhmM2xSvdUg==",
+   "trecho": "Decisão liminar do ministro do Tribunal Superior do Trabalho (TST) Mauricio Godinho Delgado determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante greve decretada no dia 10 de setembro."
+  },
+  {
+   "title": "Greve da Caixa: ministro do TST determina manutenção de 60% dos empregados em atividade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6qPkXyeU-UfKT2NoVFZXdKUMP-f6InLRt5rLvsV-kV5I36TdzKeXqsX3ZpV0nZx6KRcyYRqCU5UNDuea6OFMFN10LjnG9i1T11Noj_hCbOtqLlionDBkgrYrKDhhgdIggeHUcAKE50ixKbBQ-hqqkGVQ__Y2CMCEj5txPSiAqCBDwmStjj52FP18leMHpw3qDbXsspR0DUcHn936Xj4mI7La5r-Qoa6IYlaM=",
+   "trecho": "25/9/2026 - O ministro Mauricio Godinho Delgado, do Tribunal Superior do Trabalho, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, por agência, de forma presencial ou remota, sob pena de multa diária de R$ 100 mil para a entidade sindical que descumprir a ordem, válida a partir da divulgação ou intimação desta decisão."
+  },
+  {
+   "title": "TST determina que ao menos 60% dos funcionários da Caixa trabalhem durante greve - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUVebcjuo5a_QJGtSd_78gxyyE2xaKRA-AeJwzW87l3o-szLVSJQXcz7ptlEs35K5UnnkxDCd85vqtXS0Qzxfw2e4dQwkhApkvSZJ26zUdR808d3eRotjC2nqSlXnmlES9yO7Cbx3BPGG84hG4CKpP14yDOA-bsEPdUrWkg78_9voVJblqtvhtzSaDVq2b9XbAG4QHVkU9lPxUGoJoGcm6KWLGsPnIvhcDFneRMbFQHrCBpx8-TAk4SQLSSMDCsO22dISBruBYaVwoAYxpIroWv7zc",
+   "trecho": "Decisão atende parcialmente a pedido do banco, que queria manter 80% dos funcionários em atividade; julgamento do dissídio está marcado para terça-feira (29) no TST."
+  },
+  {
+   "title": "TST determina manutenção de 60% do efetivo da Caixa durante greve nacional - Campo Grande News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQuLtYat3SNNFi7u-Hr7GCz2sMocJu25wi7v-CJ2Ewt8FuxmF5Xt5z9IaR5_HHloqOr_mD6kqR3gFU1ypVm4At6pOGih6TKV42Z14giDFdr7QJv1bjX2N4cvb92ikQv6w_wuv148ww0dnQ01fCkJ2IiHPcMDvE4yxt7PJks5mCKsHWm589gMMdCxIBZDZFh_sSpi9W5c87R09xXRGUkN174BRXzGGJTOcRxxVaKMEk",
+   "trecho": "O TST (Tribunal Superior do Trabalho) determinou que os trabalhadores da Caixa Econômica Federal mantenham 60% do efetivo em funcionamento durante a greve nacional da categoria."
+  }
+ ],
+ "busca_ok": true
+}

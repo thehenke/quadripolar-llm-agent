@@ -1,0 +1,36 @@
+{
+ "query": "anistia a corruptos projeto votado madrugada acidente Chapecoense velório coletivo Michel Temer | anistia a corruptos projeto votado madrugada acidente é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Esses deputados que votam o que querem, de madrugada, de costas para um povo de luto - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1d1-ni4Oo71XSL3ajzvs5L0JefHHJQjXnj7W_Nr21J1deIIo6D3y6yobHLOyrkS04GX6tqsAyaiYTP6wLgC6RHOgkS_h8pTdkqvUtnGEXhgqb-Dnn0ocRAhSpLUN7Fv3IJNL_aa4or_E10yMqKST330rRvJTVuehKmxf-jOdEw4KIWVk=",
+   "trecho": "The article discusses how, in November 2016, while Brazil was mourning the Chapecoense plane crash and President Michel Temer had decreed three days of national mourning, deputies approved a package with ten measures against corruption in the early hours (4:19 AM), disfiguring the original text and introducing a controversial measure to punish judges and prosecutors."
+  },
+  {
+   "title": "Câmara articula na madrugada anistia a caixa 2 no pacote anticorrupção - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoPUHfOi1_Q0QFcHn0__v1s6uM-Eu04A7d3nK3DaWRCL_f8nrQz3wqyvwkkCfh96VXbS7uuOZtdviy3veEH2Za92W4QFBHtnplPQB0-VEd2e90Iel-9DJxmdrtC34oEKTzvvDviATj3TL6Etqgi7dhfH7tsa7nNd7VDxFFOoya5wYBHtzr2MvLONCu5P7elvROblaM8F9z9H5c3UnFm484Ui4xKKnw6MjLi_BRvchmCsFE",
+   "trecho": "In November 2016, leaders and deputies met in the early hours to articulate the voting of an anti-corruption package, aiming for an amnesty for the crime of 'caixa dois' (undeclared campaign donations)."
+  },
+  {
+   "title": "Temer, Renan e Maia afirmam que não haverá anistia para o caixa 2 - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzaEkJmFqhm4DbOhjWJ_lKyuA1_nHpyjZwhGPrDhd4fl6HsKIozmmkl-2RO1PCbZhPJQTVqqvJk9OAsNmUMYbi3R3yibmk_zJ7fkNfGg14BlFGRmrgWFzGCxK-oEvAgAVGHD552L6X3tq4uMzcDnZrFdPPnCcPxkZBkGvoxG4ExrEvjdY1nF9yWfY6jqA4jR0wh1wWesE0s6WiqiDlSS-HM2DchH3cmergsv0PqEoe-FyEIyljm31NTiGiN3MLCM0dxpATlMqbKB7K",
+   "trecho": "President Michel Temer announced in November 2016 an 'institutional agreement' to prevent any measure aiming at amnesty for 'caixa dois', stating that there was no condition to advance such a proposal."
+  },
+  {
+   "title": "Lula, Hugo Motta e STF inventam anistia fake, que não repara injustiças | ÚLTIMA ANÁLISE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJn9ErbI8njv-uxyqpo_VBfs_L1kQ5rPsz7lZmFbel6dnjjEJr7uPzV-Bvy7xi_7h4mcBzW6niEDh9yawE8Sn7vl0sIBlndZbSBOfHo6mHT-J_4WEIkERdaWHZ_OvRn7q1auUOfQ==",
+   "trecho": "O Última Análise se volta para o xadrez político que se desenrola em Brasília em torno do projeto de anistia. A votação do regime de urgência promete ser decisiva: ou avança a proposta de anistia ampla, geral e irrestrita, defendida pela oposição, ou prevalece a estratégia do governo Lula e do STF de empurrar uma “anistia light”, uma versão fake, meia-boca, que reduz penas mas não enfrenta as injustiças cometidas nos julgamentos do 8 de janeiro."
+  },
+  {
+   "title": "A Câmara dos Deputados aprovou, na madrugada desta quarta-feira (10), às 2h26, o texto-base do projeto de lei que reduz as penas dos condenados por atos golpistas, incluindo o ataque de 8 | GloboNews - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJm2vcCCqyZvM41oGIXnal8jmz8ec_h_u7t3rfiO6RMm6CrULVmVqMn6vTkFxrRqDfUpr_QXhJUkaw3y_Y-uYQkb-F2DVsvJbed0v1dfjtP76VPcK2KxOhqE5vtcwPYraCvJw3huwoi8q4JLbdUBoBzHzTSg0jdDZqasw3jRBPP9crTrfPyRnbZI_QlwslP03A5JhSsjhd1ZXyXSKw5wNiUOUdoh8xIYjgx1Ej2IVmda2nE5AOV0noOF8Sd1z4EHPzD0LGb9CHmgtI8BDO03K28A==",
+   "trecho": "A Câmara dos Deputados aprovou, na madrugada desta quarta-feira (10), às 2h26, o texto-base do projeto de lei que reduz as penas dos condenados por atos golpistas, incluindo o ataque de 8 de janeiro. Esse texto ele foi para a votação às 11:30 da noite o texto base foi aprovado por volta de 2:30 da manhã. Esse projeto ele não dá anistia aos envolvidos em atos golpistas mas ele reduz as penas dos envolvidos nos atos inclusive no ato do dia 8 de janeiro que aconteceu e traz redução da pena pode beneficiar inclusive o ex-presidente Jair Bolsonaro."
+  },
+  {
+   "title": "Debate: PL da Anistia pode ter o mesmo fim da PEC da Blindagem? | CNN ARENA - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL6EiStLs4WZi3QjswdA7qGCMynESTVdQ0H5ByYnbeqb9KwJwCLNuh0c9VfxHg52Z3paWFWhuU3lp0kiIFwyhDxR1CHwvGv2D-nQPKDfVw9l5y5wIZ4Ezv4Ek-tX3DYsUCrCxy8w==",
+   "trecho": "O debate se volta para a possibilidade de unificar os dois crimes de modo que levaria a uma redução sem que seja inconstitucional. A discussão é válida mas num outro momento e num outro ambiente."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "enfermeira demitida Bahia UTI vazia instituto couto maia salvador covid 19 denúncia | enfermeira demitida Bahia UTI vazia instituto couto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Enfermeira Sandra M. Guerra foi demitida por postar vídeo de UTI vazia na Bahia #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFabMg78wBezP_tvyJ4jzsEX3E8QEEw_dhKYiGr3YAmOkgpp8JZ3ntltsHMHjR5EPZd49IDbM_pHheIs2qUOVJRcldwR1S3Oqhyg1FVl7Sc8LNLnTfh5SOgJ1btFFyYp-g2pzoSyZsBv9FLnQ2xQLO1GRwn0ur9JGvTXgIAxip0m6Q2Ztq9FPwJwFvpD-mnmwB16TWnGbbpmpM",
+   "trecho": "Boato – A enfermeira Sandra M. Guerra foi demitida após publicar um vídeo da UTI do Hospital Couto Maia, na Bahia, vazia no dia 21 de abril de 2020."
+  },
+  {
+   "title": "Na linha de frente contra o coronavírus, tem que ter sangue no olho, diz enfermeira alvo de fake news - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtWRToynxqAYi2hC46w3ZtxlKyYPo6eGw4ze2QMwCRVo5bvkYB0X1Wfp5hoRslRlLZd6_fDtjrJ2kTeqcM-n9ZWco4h3WhREeJYTcuYSj1HBNVQvjRGnb4xien0OZ5ZhSUHVOkQ2EVKJUw0w95-h5nSXqbdqamwL9Iin2mpoRjwtiHOhcr94xDPXfXixYZB5S62J9ORTm4oOmFuAncJ4DIYsQy_OO7jyu3f5Y7OUOdrAsplbFUX0AeEUrCXZkkBS1J4lUHD8mpHI2ukTRKpzRDeAefkACM=",
+   "trecho": "A enfermeira sacou o celular na UTI (Unidade de Terapia Intensiva) e gravou um vídeo para tranquilizar amigos e parentes, mostrando os novos leitos do hospital. E afirmando que havia apenas dois pacientes suspeitos de ter a doença. “Como vocês podem ver, hoje é dia 21, a UTI está vazia e totalmente equipada. ... A profissional tampouco foi demitida, como se afirmou nas redes sociais."
+  },
+  {
+   "title": "É enganoso o vídeo que mostra a UTI do Hospital Couto Maia de Salvador com leitos vazios - - Coletivo Bereia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr5JZFh8DfKa8RpLm5QxQZnGTsWLhmGuGrVuGLgZnB_n9TTnwTyB5j971aC-45ZoJMmQpkGvejNklXHlxdM57eaC9Xmq7b5UB4NtDb8pygElF9_e89pdPEYF8m4oA7dXoTFZdknbqT_uAWb64diIDSo1BodPfmxJcjSOidkI1C0vy-E_QKiynse3jM5rzBN5KUcPzuOrLKKsORA1yVQC4dDeic79dD01JbI_ZNDImaDcVI",
+   "trecho": "No Youtube, o vídeo foi publicado, em 22 de abril, no Canal Jorvideo News, com a mesma chamada: “A enfermeira Sandra M. Guerra, foi demitida no início da noite por ter ingenuamente divulgado imagens da UTI Referência Do Vírus Chinês do Hospital Couto Maia no dia de hoje, 21/04/2020. ... Ana Cássia não foi demitida e relata o incômodo de ter o vídeo que produziu para animar pessoas no enfrentamento da pandemia ser usado para espalhar mentiras para negar a gravidade da situação que ela enfrenta diariamente."
+  }
+ ],
+ "busca_ok": true
+}

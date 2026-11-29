@@ -1,0 +1,36 @@
+{
+ "query": "teachers K 12 53000 over 50 years old aging workforce education statistics | teachers K 12 53000 over 50 years fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Teacher demographics: Key trends & insights - Wooclap",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGybYyeKc0dn3OguhGV_MdODqzmURU9JWBYUYvS5sBOY65K8OxdDjmIQ0-dVtXO0f9WSt-UfKyK_hbr5hDMcz8biHT0d4T8Apt1OqItZIwBfZQ2gcPwx13RXgLiK2YXPuQdVMn9_OlRlN3Ybk6ZlJt2",
+   "trecho": "Nearly one-fifth of the workforce is over the age of 55, which means almost 700,000+ teachers are expected to retire by 2030. With ~14% of teachers under 30, the influx of Gen Z teachers is gradually growing, but still a small minority of the workforce. The growth of racial diversity among the teacher workforce is slower than among college-educated adults. About 8% of public school teachers are 60 years old or older. Only about 14% of teachers are under 30 years of age. In public schools, the average teacher is just under 43 years old, In private schools, the average age of teachers is around 45 years old."
+  },
+  {
+   "title": "Who are the nation's teachers? Key insights in five charts | USAFacts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_FfIT3L4QIFw-fo3tjBtxyO-uFes2XCRk7Fxj4qlng2yfBYzxsdGDJYkhI3hocVr67FGtNTqokNWTk6z_-ERG3ZJNoqvawenhn0dLgVF1YCTvKcGElozmF-GXkKCQf4oo--LHiLIWydBYWUL9r-antMKwr7ko",
+   "trecho": "In 2022, teachers ages 30 to 49 made up over half the teaching workforce. Teachers in their 40s made up most of the teaching pool (26.1%), followed closely by those in their 30s at 25.4%. Teachers in their 50s (20.4%) outnumbered those in their 20s (18.4%). Those 60 and older were 9.7% of teachers, the smallest age group."
+  },
+  {
+   "title": "Key facts about public school teachers in the US | Pew Research Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHudkWSom7qXHGhbCLVReJS-gkepwHjhYHwkhn5dq09qJPqlAwQiwMQ4pfEmHQKqxzgrvGVBFTBsI9uUPepHnXhZyd1-KezAg43dZnmC-I-9efWxNUO1WuoCUUG0CyMCE6UPw9KMQOYAtHvWWa-IHy_b9J966mUz5C93Hd086HoN6DU9L9QrvHfKwmwIpOoqi-FWnOuLTSAh77uOwj4O7kF",
+   "trecho": "Just 8% of K-12 public school teachers are at least 60 years old, but 16% of U.S. workers are at least 60. Public school teachers are more likely to be in their 30s and 40s than are U.S. workers overall (56% vs. 49%)."
+  },
+  {
+   "title": "More than $225 million in confirmed fraud has been uncovered across K-12 school systems, according to a report based on investigations by the U.S. Department of Education's Office of Inspector General. Rachel O'Brien of OpenTheBooks.com joined The National News Desk's Jan Jeffcoat to break down how investigators uncovered schemes involving fake student enrollments ...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnb53g3taciTdwSpKdb-QQn5JRkblr5LMetcuAUqKtK2jIWvWdrLfafjj914p1vRyvIOrgEo7-SPRoqlQLDqb5xoU_W6LgnS84eboVV_4RY3956Q3YTKlZ3WwR24qynGnG-VRrIYuIVbSi1SwYjHZLSeOrvI4JlaOJY9tiGcNKtVqThwzK3RjxvOQTbQBaiHiCKOGtcaMBc9W2JDWpLSYeV1wqNyd2Jm3pSpKCKvb8iJgHzsliLuWK5AawPcBoZLwd",
+   "trecho": "More than $225 million in confirmed fraud has been uncovered across K-12 school systems, according to a report based on investigations by the U.S. Department of Education's Office of Inspector General. Rachel O'Brien of OpenTheBooks.com joined The National News Desk's Jan Jeffcoat to break down how investigators uncovered schemes involving fake student enrollments ..."
+  },
+  {
+   "title": "Hoax Letter Stirs Confusion About Missouri Schools",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr9tv_RpqGSmya_x-dfxF7ndQFrnwR4jY1mGXE58NZs5QlO22S4y4NOT_euwIIS0M09RWrCFvcyXNY1Y2T5QBuC6q7Ct8dXGmAfmFbGjtLcGrrHvfdJRuX0aK_4Heu1wWU1XQB-Yo=",
+   "trecho": "A false claim that students in Missouri will have to repeat the school year was pushed online through a viral letter with a state logo as part of an April Fool's hoax. State officials have publicly debunked the claim."
+  },
+  {
+   "title": "DeVos' Outdated Statistic on School Efforts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfND700kPLgnn09x4tBuNjRaHmj9imfd7E4atLsrXH1p6CQKJp7K6Y7Tt_lgzdTkrjcifWbaKNnfW1PXyFfQKdvtr2eBFmbXB_VepDZQIGVIGctw8Em1YeVKIH2Xk=",
+   "trecho": "Education Secretary Betsy DeVos used an outdated figure in claiming only 10% of school districts had “provided any kind of real curriculum and instruction program” after the coronavirus pandemic caused schools to shut down this spring. That was the case for 82 districts in late March, but by late April, 56% were doing so. In late May, the figure was 67%."
+  }
+ ],
+ "busca_ok": true
+}

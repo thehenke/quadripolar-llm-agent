@@ -1,0 +1,36 @@
+{
+ "query": "crime rate plummeting statistics national crime data recent report public safety trends | crime rate plummeting statistics national crime data fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Violent Crime Falls at Historic Rate, New FBI Data Show",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvl2MfCufZeOiq-c2mrVQ1QuGOEJbYl7oh5I47VBt31XWdEt3j8PNddYjSAMtQ3d2ruib9cxaNTf0VshwhQyoIUf9hHi05Orpvj6NrKExmUoS3n2UlUN52b2jT3Yrg00yYS3df1733lemAvnrwWF35gW8H53c-MTxLuwfkkxf4dg1enozt4lD1cCW5Fo72sD9sPw==",
+   "trecho": "The nation's violent crime rate fell 9.3% in 2025, marking the largest year-to-year decline since the FBI began estimating crime trends in 1936, according to newly released FBI data."
+  },
+  {
+   "title": "Violent crime plummeted in 2025, with murder rate hitting 20-year low, FBI says - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUkUdmD9Un6RPM3CW8BIJokbtuMt14WqkNd2Teki2l3OZ1LzfZ7fN7YNOFGs4FlFC1c1B2-waJ_7oVD-P-TehlV9Kgh5b5pIFtvrvdRPFovy9Buh35N5SiTgHCp9DWjfIYkxbkUm1aL6nR5KgYfES89xYL8gioeQTREujDqDsTTqdWjexOK5ml",
+   "trecho": "Violent crime rates in the U.S. have plummeted, with the nation's murder rate reaching a 20-year low in 2025 and violent crime overall showing the biggest one-year drop on record, according to data released Friday from the FBI's annual crime report."
+  },
+  {
+   "title": "Violent crime is dropping dramatically. The explanation isn't so simple.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0n6zSCLYKJK7z3VQlJ1GsFmUGmahmwqobsJ7DRQgssxWtxbilQiNh4HLdOGbcJmsYiEcs1cLD8CoGjzDL0EYikQtEpaBlfhhdqI5anc9Bf5R3s1c83NFDKSz_hiPz3VzFCiB0RPwKkY0HllSEBoUoTXuppJuquyFu6lNsmtQktNRDY8Vdf_JUKaQzPVIXe2ZpaO-MNKs-d6SP-FbmyJ9dMWda0voYT7_QE83z_0IcNaENHYhasRJKWtq2aaqE",
+   "trecho": "Homicide rates are falling precipitously in many cities across the United States, dropping by 18 percent since the same period last year, and by the end of 2026 the murder rate could plummet to its lowest nationwide in more than a century, according to a new midyear crime trends report."
+  },
+  {
+   "title": "Crime Stats Still Show a Decline Since 2020 - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdWQVlpRHGQ3wSSqYnmNM2TPZpEUgnNLA3REAGySSFTQgCq2IRLfsF3oLcucHKewZ21llT3-1hv8Abe3AcufvBij9FzfPIBVwxuwMbXEmNdc3U0TtvH91sE1_A5CaM4yNfCJgeBQy4ZXptLpX3TZ4bH-Yzfq4AOetlG2QnGKzByjtskvhbDN04WQ==",
+   "trecho": "“Victims reported 44.7% of violent crimes to police. In urban areas, the reporting rate was 38%, lower than the national average.”"
+  },
+  {
+   "title": "Trump's Misleading Crime Drop Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG90rWTCaeroz2UBb0nmnnDATNVW1CBXkMegwpS_o66H_ZQHumrpCyuNoTi_Ondrx2CJsR-ytrQ-mqUfTefi7zgVmHJHiDBKVNkTh78NAH1RnuGn1VCOkAMMHZkC5TsEiTq1PxLLvzoo0WpSXNEFOCmJqG5RByZBG-i2hx_EOGjn5U==",
+   "trecho": "“Trump's speech embracing the FBI's report for 2025 is noteworthy because he previously disparaged the FBI reports as “fake,” “phony” and “a fraud” when they showed a decline in crime under Biden.”"
+  },
+  {
+   "title": "Donald Trump falsely claimed that US crime statistics are “only” going up. In fact, most US crime numbers went down last year – and the decreases included one of the largest national declines in murder ever recorded. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhZJQhdMH6AK4b34rw-05_4ZaOoysgQH3Ng-VxVeCFa3wHxeejxheUiiDc_m_EExaULTbzuWEM8wda_VE7c6a2-sVdE5reW83xgASOTM04hMG-DWTerOH1XzZYV5YQ52aH3BnxXCBHUfNvzxve8WlxfjpG2_lPvyLl50sOuF6zy5mNhLRhp878fMoe2DSlh6UGeB2Y7rS2OiXgD028UBwXRpbKlBxfG2zvhVx3YsooExqyajFt9QftleKRhMFMxs0==",
+   "trecho": "“In fact, most US crime numbers went down last year – and the decreases included one of the largest national declines in murder ever recorded.”"
+  }
+ ],
+ "busca_ok": true
+}

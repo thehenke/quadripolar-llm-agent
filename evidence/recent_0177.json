@@ -1,0 +1,21 @@
+{
+ "query": "histórico familiar doenças genética predisposição mutações desenvolvimento doenças | histórico familiar doenças genética predisposição mutações desenvolvimento é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Será que posso ter? Explicando a predisposição genética - Dr. Consulta",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb5KCjAQM8Do1cYffH2cYZ-j099tnVfJMJJ537FiX_QMa6GaeJsRJlJX7ibm5jzNCrD2gsglhxAT82fp2hqPNKasofRO2BTfP3neBsTlWqe5w9mM-KYVW4lShSyg-BnUmw6vhXvo9JjU590GdeTP5DfHY=",
+   "trecho": "Ter casos na família já indica uma predisposição genética? ... Em partes sim. Considerando que a predisposição resulta de variações genéticas herdadas, é importante conhece o histórico familiar para identificar possíveis mutações. Quando um ou mais familiares de primeiro e segundo grau, especialmente pais, irmãos ou filhos, são acometidos por uma doença, o risco de desenvolvê-la também é maior."
+  },
+  {
+   "title": "Doenças genéticas hereditárias: o que são, tipos e prevenção - Rede Américas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVY19EkKeJ4JUtglhRzPTfSbnWdXG7w18sKF6LJ0CIC0R6GKdz8d5dG1XyoQjyZLhn10xDz8VnVms00E7rzhUvrQeVr2FcG96i_kQB0h_oG6-4sy5_3GXGq0nQoAh1LW8usGtAFqNa95QGRmbQI4SiGi-5kOn5rhq6f44JofyGkQ=",
+   "trecho": "A forma como isso acontece depende do padrão de herança da doença, que pode ser complexo. Um especialista em genética é o profissional mais indicado para analisar o histórico familiar e explicar as probabilidades. Quais são os principais padrões de herança? Os padrões de herança descrevem como uma característica ou doença é passada através das gerações."
+  },
+  {
+   "title": "Saiba mais sobre distúrbios genéticos e síndromes de predisposição - Together by St. Jude",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEroxCfYX-bsFzmfSCgUyuZN1wRQEjLnEC16wczezTF-mkNAOry0eVCDq8AjjeT1NoeJHA1H5yt_rb5DZersYNYbBo_mp3ZLYNS00rEcW37dTRRbccHXjK_KexClovyGQb46BUnzUT0OLT69dN-Y6g4K-SpYjlJHynIl7cwFPcEW5aKO8MaW5D5vmiZM6hh6772iW3zklzcEfYfs4Xx464=",
+   "trecho": "As crianças com neuroblastoma hereditário têm maior probabilidade de ter um número maior de tumores e de serem diagnosticadas mais cedo do que crianças que não têm histórico familiar da doença. As pessoas com neuroblastoma hereditário têm maior risco de desenvolver: Neuroblastoma · GanglioneuroblastomaLink abre na nova janela · GanglioneuromaLink abre na nova janela. Saiba mais sobre o neuroblastoma hereditárioLink abre na nova janela."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "STF indenização presos cadeias superlotadas decência cidadãos Celso de Mello poder público | STF indenização presos cadeias superlotadas decência cidadãos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF diz que preso deve se indenizado por precariedade em cadeias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Foaohfo4bVzfSQEzft6YsexxmX4unGDXRatYh5-a573CgGrU_5FhkC56qIl3qe5PYarLTpWP2N4CGP4WBmDwSM9c9nx4QoWVPJ07eMLq9Q3ZzBjUni5hOTc1bztq0yyWdyv0nk1wzBE5u4BZxa78S1pZmMLjSWPajucCp_6YAVweWxPGsQmaKZNLBMrF6bMN83-VsLmKkNrNDlvEIh-UP-w=",
+   "trecho": "O Supremo Tribunal Federal (STF) decidiu nesta quinta-feira, 16, que presos em situações degradantes têm direito a indenização em dinheiro por danos morais. Por unanimidade, a Corte entendeu que a superlotação e o encarceramento desumano geram responsabilidade do Estado em reparar os danos sofridos pelos detentos pelo descumprimento do princípio constitucional da dignidade da pessoa humana."
+  },
+  {
+   "title": "Decisão do STF, que reconhece o direito à indenização aos presos, divide opiniões",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBQjDPWqK7EKHwo-0rOH9rTyi4zGc5PKzDzoW7GOsn03B9_TaxGIkKsmWTZGNA2xmLiMjX3USnZV2CfUdRm8fjcxIScl5q6eMEsqtx4KrviKOJ-zT4dzKijdUoRUnawz95kGtqyQ==",
+   "trecho": "A decisão do Supremo Tribunal Federal que reconheceu direito a indenização aos presos expostos à situação degradante divide opiniões. Há quem acredite em uma mudança no sistema carcerário, outros que a determinação vai acabar punindo os contribuintes."
+  },
+  {
+   "title": "STF: Estado tem obrigação de indenizar presos em situação degradante - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkQL1m8BVrNeHXR0p1Cat4PO3Ga_HQGWt1ir2f2lV1I5sRQgQh7pW9kNd3rZkojUmYXs4GGgBQYGQkNF_f4xi-I8uYk6feSBesXyQuCGou7_JecQDCIF-adXycEXhgpqeJfSO2Vil3DIfQPbNceqXzLr2zSkm98LbBAG1-2SGOe5TVTMGyAEsFrwjHN2Z0GUDtag1yF_VXVmAv0P3WT03wL-YcsxL8Z9i-",
+   "trecho": "O STF finalizou nesta quarta-feira, 16, julgamento de RE que discute a responsabilidade do Estado por danos morais decorrentes de superlotação carcerária. Por unanimidade, os ministros entenderam que o Estado tem obrigação de ressarcir os danos, inclusive morais, comprovadamente causados aos detentos em decorrência da falta ou insuficiência das condições legais de encarceramento."
+  }
+ ],
+ "busca_ok": true
+}

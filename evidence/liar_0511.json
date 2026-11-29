@@ -1,0 +1,21 @@
+{
+ "query": "military strength al Qaeda members country strategic buildup counterterrorism forces | military strength al Qaeda members country strategic fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Al-Qaeda International - FBI.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8RzmDPeHmiNk0ifGrsQrSXfrcr2NWwp3iP-ahzf_uw2oZnUDEVPaoTL458xGR0KlbD_omjDks5o0-u57kGFiTmPaQ2DHy1axzDo10qY0RM1KgUJHmFx02xJi9EuKTCy9W7Ovthk5AUiCD2rPyGZ6kKPakzg==",
+   "trecho": "Al-Qaeda began to provide training camps and guesthouses in various areas for the use of Al-Qaeda and its affiliated groups. They attempted to recruit U.S. citizens to travel throughout the Western world to deliver messages and engage in financial transactions for the benefit of Al-Qaeda and its affiliated groups and to help carry out operations. By 1990 Al-Qaeda was providing military and intelligence training in various areas including Afghanistan, Pakistan and the Sudan, for the use of Al-Qaeda and its affiliated groups, including the Al-Jihad (Islamic Jihad) organization."
+  },
+  {
+   "title": "The State of al-Qa`ida Central - Combating Terrorism Center at West Point",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwocaqLhTLa0Sd_a3kXqhAskOYvYQapZJ8Z20ayM9OiILE2Uxx8I2L-7Hypxb4p0Hff6Ex3WhbFVNO2CiTSEvhxHpyYVnm0DEf2iGmRamYWHDuLKgjZ8Q6a95PoEVSNGPgbI1X4jksMItCreOr_GcAjSd8",
+   "trecho": "Benefiting from its “close relationship” with the Taliban regime, the organization is said to have quietly developed its infrastructure in the country, establishing training and housing facilities in eastern and southern areas. Estimated at between “30 to 60” operatives, al-Qa`ida's core cohort in Afghanistan is assessed by these reports as currently unable to “project sophisticated attacks at long range,” although the group remains “a threat in the region, and potentially beyond,” especially over the long term."
+  },
+  {
+   "title": "Al-Qaeda, the Taliban, and the Future of U.S. Counterterrorism in Afghanistan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU0mqFw2hvW803eaaLKXf_BlsfLIR_40oZG1zlCIuCquwWqE4VCgL7RdNLMbMIbjT0ZKoYWRmqFPpl-QAIqV4vnZFiytvC6DocHFNZOQLXsoa8dCRHW2_3WVCndeDH6uzJzaD6KSgPx1bYDx-ral2yFSQ-mugheKw85tcKIizMTfZUU64tlgNx8BH3",
+   "trecho": "Today, al-Qaeda's overt signature in Afghanistan remains limited. And when compared to the late 1990s—during which al-Qaeda built up a large-scale, highly visible infrastructure within a year of the Taliban's takeover—no such overt activity has been reported in Afghanistan, at least for now. No major movement of foreign fighters into Afghanistan has been reported either, nor have the main al-Qaeda ideologues called for a grand migration, or “hijra”, to the Taliban's emirate."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "not single unarmed white person shot police New York 45 years | not single unarmed white person shot police fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Racial and ethnic disparities in fatal police shootings: Variation across U.S. states and the role of firearm ownership - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqCjvEOYLCgbNEXVtOLDUnjlb2zGygxig1oUeUUGWAgqch4biUQVpR0HL3drBUlXmDwX1R0iBIRis1Hv-fdH0Y55OU_9Tr2Wht5OUkVBzvl2pa1wcQOpRURgs3cffuARI8VArClpmg8N9g3Vw=",
+   "trecho": "White fatal police shooting rates vary elevenfold across states, ranging from 0.39 in New York (80% Bayesian credible interval [CrI]: 0.32, 0.47) to 4.53 in Alaska (CrI: 3.43, 5.90)."
+  },
+  {
+   "title": "New Report: What Americans Get Wrong About Police Violence - Manhattan Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl1hrUqKghQI8xhJh8ym-_jPuwIxYEyQVucEliTAB8pVgwuxAo8Hf8KZOSwAzX32KYNqqI9U2sXn7ux8H6LLWE3IIG4ScLnHlF_Rkra3vGEEMgI3P-dlhU5ZIBlpPqFCJxw0yFLBWpPYAUOkNpEtVz9TE5f-nbfEXpddpFgfLeBtYg9mdzgP0DxJFEo-_jy7tS4yz3ck7t",
+   "trecho": "In 2021, one in three people reported that 1,000 or more unarmed black men were killed by police in 2019 when the actual total number of unarmed men killed was 73, with 29 being black and 44 white."
+  },
+  {
+   "title": "NYPD: Police accidentally kill unarmed man Rafael Laureano in confrontation - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQrB-6WLiHhzCEc-tvBC6NfvC3ZOnsfU9PwOKMSiDS_O9e9T-d7nIiGZtlbFIuTo5clbVGQtuBhyVrJLD5m9pJWMU-iT9dWxVzwYBmNktYIjZPyonXPfLowMb_Odizu8_v1VMCgVjymy4HmYwLmr-A6Hn_bkdl2V6GU64G0ELXfXN8syKaKnwViifC9Ol5zpRpCQ==",
+   "trecho": "NEW YORK - An unarmed man who intervened in a confrontation between New York City police and a knife-wielding assailant died of a gunshot to the back after police fired shots, a medical examiner says."
+  },
+  {
+   "title": "Fran Lebowitz claims NYPD hasn't shot an unarmed white person in about 45 years",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrG9NW0lLOOft9O-nMaF-paZjqo4bhmts5U23W8xsEMydeM4u8RLMu27oaAm1LOjY0w0ljdKqly9q0SkCqd9T7jX6bytISTdHUlaf034rrhlWND1__-0HFoVSaoHgV5RG0XaCuvftyVQl3nq356sttqx94YE7ricF_B_gsd-tX5mcusmp4jtupgmnH4vZO8di_riQXDnisPzig1VPv7_AYelCnmcMIM3Jt",
+   "trecho": "Lebowitz said “not a single unarmed white person has been shot,” and that is not true. We rate her claim False. Note: This claim was fact-checked as part of a reward to our Kickstarter campaign to live fact-check the 2015 State of the Union. Thanks to all who contributed."
+  },
+  {
+   "title": "Hannity's Dubious Claim About Studies Showing 'No Systemic Racism in Policing'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTFEoJTfgRBgzbT3CNJn28ulYylzb-KCU0l_E12ZHtwdmrJSgrZl-CNXF2J7cIHlSu-_6Jk93qW-1Yu4u4JZ7XwRV3q0H741WgieVDuzECIIDXVD46_7H3GHRIL66eQLvP3MLHEJMUw7-ALYUKKxS-QgmRgPhbN1ZsOykyn_4aM01mvTDuIvRC1p-dI0G6brn2rI=",
+   "trecho": "Hannity argued that the incidents of white people shot by police are “largely ignored” by the media. Hannity then continued, “According to a study from Washington State University, listen to this, they were reported on by the Washington Post in 2016. Quote, 'Officers are three times less likely to shoot unarmed Black suspects than unarmed white suspects.'"
+  },
+  {
+   "title": "Fact-Checking a Police-Shooting Database - City Journal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaiiDEbjDNMlnRpUia-1emA3MDS7yBrrdLrQiqTVwSWq3Ter1dB4T-QyBaEGAFPOOIk0u5YtIn0ydHBwxS384XYFIe81cByf0d0-XID7eS9Jfwoc_1We57A_qHMss9K3uP7W8m7rtxIJ5pcGt4ceGEWhAyZSZ6z3W6zV-Pt_V5zilFPAZelpTDVDAOtP9Fi0x_qu0W6brn2rI=",
+   "trecho": "Examining the database's featured graphics, one would never know that, of the 7,096 individuals (the Post refers to them as “victims”) fatally shot by police between 2016 and 2022, only one in 18 were unarmed. The database also shows that more unarmed whites than blacks were killed, a fact neither it nor the Post's often-skewed news coverage spotlights."
+  }
+ ],
+ "busca_ok": true
+}

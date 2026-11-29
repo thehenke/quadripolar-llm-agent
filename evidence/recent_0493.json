@@ -1,0 +1,36 @@
+{
+ "query": "U S China relations Trump tariffs White House state dinner bilateral agreement | U S China relations Trump tariffs White é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Trump hails US-China ties at state dinner for Xi",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYa7-Ht_n-f6ZQkxdg6LxM8__huGqAdMrXLlMrt3zwg5ggbGvpyblqowVXwdvoMdVBMTS382Ywm9H90UpPiBq-rPPx_B3znCXbNwrE0RIFnG7pZ-Ru7YE29sEYj0gIhCuGAEhwiWtWuKw5LgZ6n3fwNh71rKR1M12rp_DxEN0SL_Lpctg4u4K3jRVWnB6-dZiZLQ==",
+   "trecho": "US President Donald Trump emphasized improving bilateral relations with China during a state dinner for Chinese President Xi Jinping in Washington, framing the remarks as a reflection of friendship despite longstanding differences between the two capitals."
+  },
+  {
+   "title": "northeasttimes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5h0pJuh7HEXaHmJSGuLaEKOrYgYV7Jba23RpWXIGI2rkaIzUTJzyi0MhiVgJQyGs9n6szTQuvs6HcAoz8b3YTJ7LtP9iOVNXd0_l7dsxsnuFv-s4vOkJSeEDNIa5N8LuFWAyyQTz8pv2BOR6ZvSx2-Ml7GjcyskD8IBGJdd5ogn99XMX7vc9YZIWrVvdNYXuHVnB4q0TdfjGkuTwF22_XOqs=",
+   "trecho": "President Trump is hosting Chinese President Xi Jinping at the White House Thursday for bilateral talks and a state dinner, capping a three-day visit built around trade, artificial intelligence and a fragile truce between the two economic powers."
+  },
+  {
+   "title": "cbsnews.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGPiKo25tzCVB4i7xkveVuE8BUOXZa0bfzCCDUI-hCxy8V7LYtnnpYh7FevfUiVhVqkmRD1PI0DVtn10jwM0X43KFr5vXQj0D1ylECMyUs8m5Gr9i2hTg7bYJJutgYYDjbkRAtnsIp1Tc0foKRoZ6wiNDxdVjdMpdRL5TQWpx4prFKg2x-7ixDConnO7aH_Qjb-aCl1w=",
+   "trecho": "The visit comes as the U.S. and China extend a months-long tariff truce and navigate uncertainty around Iran, Ukraine and Taiwan."
+  },
+  {
+   "title": "AP FACT CHECK: Trump's fallacious tariff tale - AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxD8UKjlf6s5w1cuDpoH3-rvyD5gWGnIPBksd5hGE3FcBhBApppxBb3XJkyYN_eoUKdEqVkYPkkEYjpGhZsJN_E5_V1Fc8E5YrQhiaMEV-_uuEFuBKGim4-rIDY3DaV2vmkkUkLEpf6hveikfP-TOiUTfX6IlS",
+   "trecho": "WASHINGTON (AP) In escalating his trade war, President Donald Trump is persisting in his deceptive argument that tariffs are a pure win for the U.S. and a loss for China. He will not acknowledge that the costs of tariffs are being borne by Americans."
+  },
+  {
+   "title": "Trump Tariffs, US-China Trade War: Factcheck - Business Insider",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw8rAkCI0GwOo_HIfQKQgCgPTSF2G64K8STn0is8XXy2e-YSawB8LUZySrzPenE7iggljldnB_ITqvnH-aqsRDNgnNodsf6bqauFuZb67HUg2B4yF30Z5-KtrNlyE9BPrMEEf595hG9XsZpcK3dqRBh-uRdGKwlJysqczctI59YiTd7yIsdfIBuzk0xg==",
+   "trecho": "President Donald Trump repeatedly makes misleading and false claims about trade. Some of the top falsehoods portray trade as a zero-sum game and seek to minimize perceived costs. Trump says China pays US tariffs, for example, but there is a strong consensus that businesses and consumers bear the costs."
+  },
+  {
+   "title": "Trump Wrong on China Trade, Again - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHjmiyOb4RgvnEgeizvl8WsAz7wb3ErktiJK2u4GlQTI-LOLy3nIZC5FJuik1eoPsVtIzgpXDVhpJT1mNsxlipoE-878pId7BElxjKPBYTqJUO5idH7n7KdoPl4NXMHhgpjveK4nBiQ8xWPAUp7Srjh9LSbQTIhiv8uIPi2D4=",
+   "trecho": "As U.S. trade talks with China drag on, President Donald Trump falsely claimed that the U.S. has “never taken in 10 cents from China” in tariffs, but “now we're taking in billions and billions of dollars.” The U.S. has collected billions in customs duties on Chinese imports for years, although the amount has increased greatly since the trade war with China began."
+  }
+ ],
+ "busca_ok": true
+}

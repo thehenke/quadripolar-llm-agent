@@ -1,0 +1,36 @@
+{
+ "query": "federally licensed gun dealer license revoked misconduct inventory personal collection background checks | federally licensed gun dealer license revoked misconduct fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Executive Action to Strengthen Background Checks by Addressing High-Volume Gun Sellers - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsG_ZmJ1zLlDdxwKValAGRv5UeYX-gqeOowMAxW7B2jvCSme3GiPzSDA5EWgrfIQzeo7_MYMmoXV4wr8F1F9D3YNDjwlRS95HEKHnkJHtacZZ8dixjDPZFgoTb76gyiYeaK4GJ-5I6ZmgA6cYOncn5h_iQeqIMVn8R5EwGHamWyIhq4FcSwdy4U1GVSEqoW-FLb-IhNZx12fnI-VGi_kfD6IKdxiUITaziFcl5NVEXXMhKIkBqei07lixKhw==",
+   "trecho": "Under current practice following a 2006 opinion by the U.S. Department of Justice, dealers whose licenses are revoked are permitted to transfer the inventory from their store to their personal collection and continue to sell those guns as private sellers, regardless of the quantity of guns sold in this manner."
+  },
+  {
+   "title": "Revocation of Firearms Licenses - ATF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9SMT_bnzfXpS1Q3k7ZiOmdzfbQLxDMMUfOq4gzwgAaeMm47GCEyiakXNJuiN9kvRp0TXpKbNo7uidvUurYYMhxX8tKbq3x0WeJmBuM-8fuLtP00MkJN2i865u0pKD1uAIkMMxZa7hPdkpHJdWKO0n3mcCJtw7h5-54x5idoGgaFoGGLzmC-ba3_UVwK6TW7oRIwOn06b6bLAC9vlqLADqZoXHiUv1HkgYCcI==",
+   "trecho": "Absent extraordinary circumstances, ATF will issue a notice of revocation whenever it determines an FFL has willfully committed the following violations: Transferring a firearm to a prohibited person. Failing to conduct a required background check. Falsifying records, such as a firearms transaction form. Failing to respond to a trace request. Refusing to permit ATF to conduct an inspection."
+  },
+  {
+   "title": "Federal Firearms Licensee Quick Reference and Best Practices Guide - ATF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6FHXpENNytHczbiNOBoq5czQcHl1ZnQm1lmAFvqjzWzY__c7v5487dXUCoouH_v8RyVCOKke0CbWxd89NVMYE6tL83nJe5cyQqQW8_L-76LKgPzwHCZPIMssMKPHVQvqhE_YXLXaO_MFhhWNYamg3HTV09SLS9tvzUWgYluuDhk66och-i0q154vQ0mthcXaYoJqSvcRPn-W7v8ZqyBo2AO0ergTkwcvZySj4S2AwNGYnj4uWLW0IdQaqdg3MbiQ6ss_dK7UcQnRxHwXZHNtAKTI==",
+   "trecho": "Consequently, the courts have also held that a single willful violation of a GCA regulation is a sufficient basis for ATF to revoke an FFL's license. Absent extraordinary circumstances, ATF will issue a notice of revocation whenever it determines an FFL has willfully committed a single act of one of the following violations: Transferring a firearm to a prohibited person. Failing to conduct a required background check. Falsifying records, such as a firearms transaction form. Failing to respond to a trace request. Refusing to permit ATF to conduct an inspection."
+  },
+  {
+   "title": "ATF Steps Up Policing of Lawbreaking Gun Dealers, Revoking Highest Number of Licenses in Two Decades - The Trace",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn-LF6Se7gt6XUtPoM2vHFiBAsU6T1I_P0AGspsPKziEUGIydTv2KsewsFQ0D1Wqsdpz7gBzFJbhu9Qi3SykzCpPADoxF33JTquU5udUMf8Zk6PDdjMqmiwYICPBSUFm5k1793gd0x_ws6SbEOAjtMFlHLYiY-lOPzA4G3d832Nadb",
+   "trecho": "In 2024, the Bureau of Alcohol, Tobacco, Firearms and Explosives revoked more gun store licenses than in any year over at least the past two decades, according to agency figures published on October 4. The numbers reflect a sustained and expanded crackdown on lawbreaking gun dealers since President Joe Biden imposed a zero-tolerance policy three years ago. Investigators revoked 195 licenses in fiscal year 2024, up from last year's record-setting total of 173."
+  },
+  {
+   "title": "The ATF Catches Thousands of Lawbreaking Gun Dealers Every Year. It Shuts Down Very Few. - The Trace",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjhUZbgOAagTrTaoVa_dDjb37f-ZvdziKbzXD4KSfQagyz8GUwzpweLTcoAD3qM53MG--wKbF67eUhdC4B8jkXpry5Q3ogJwg_HEG3d5_H2zQcmF7bMR5mlx0vZivmQcd5jEMw9k6N8fsI2iha8rBuC3FUK6JaMOmPOeqc5F90rFd8FtcX2ZXasmw=",
+   "trecho": "In a sweeping investigation, The Trace and USA TODAY found the federal agency charged with policing the gun industry let dealers get away with falsifying records and selling firearms without background checks."
+  },
+  {
+   "title": "Trump DOJ Ends Policy That Shuttered Dangerous Gun Dealers",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP-cdA43F0cIC3BU1ob_UmYdQE84Sq61Nngftid7Pz2Ij0BP3_OEz44L02-JRmYdkhKYS25HpveBtoFylF64Ff98tfklUGUfK55lzp-kdEWBl-Q8OxuWo0LYnbPdbfXe53_TlB8jk5Poanm-Eo1oPRA4UQYRiPgpMrITP0G-DNG2fZ9Sj4qjvtdskmfbOw5GvRCqK8",
+   "trecho": "The Biden administration's “zero tolerance” policy tasked the ATF with revoking the licenses of gun dealers who willfully violated gun laws. Such “qualifying violations” included transferring a firearm to a prohibited person, failing to run a required background check, falsifying records, failing to respond to an ATF crime gun tracing request, or refusing to permit the ATF to conduct an inspection."
+  }
+ ],
+ "busca_ok": true
+}

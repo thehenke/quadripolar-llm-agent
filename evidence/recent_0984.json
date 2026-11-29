@@ -1,0 +1,36 @@
+{
+ "query": "Prefeitura São Paulo emergência saúde gangorra térmica postos 24 horas aulas suspensas | Prefeitura São Paulo emergência saúde gangorra térmica é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "'Gangorra térmica': entenda mudanças bruscas de temperatura em São Paulo e veja orientações da Defesa Civil - Agência SP, a agência de notícias de São Paulo.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0OvvMd0bB1goTJ1zXD5PTXvOW_ifI3X03FdMpDig--P_hgdPTJT9SbjmPT6HhBvn-2lYKT8a_8PMAV_oTUDTMAa-olQxe2wT0EjCPnfQmz0JW6M6_DSFWKaA-HIfIcyrgahE8uMarR3uUF7GyrriiBxqSht44VULlW0oUQP-sDTky0J50ovQCXQEHi59twOAnokYzpdkKvvnfFKgtN0bJu22Aq76RJzdHNcsFnzYTN4ngCqijzD85arpHNhBf3Sx2wll7vw==",
+   "trecho": "Frio em um dia, calor no outro. As mudanças rápidas de temperatura registradas em diferentes regiões do estado nos últimos dias são exemplos da chamada “gangorra térmica”, fenômeno que, segundo a Defesa Civil do Estado de São Paulo, ocorre quando há alternância entre períodos de frio e calor em um curto intervalo de tempo."
+  },
+  {
+   "title": "Prefeitura realiza mais de 303 mil atendimentos na Operação Baixas Temperaturas em maio - Prefeitura de São Paulo - Prefeitura.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER4NlU4ZQ9NTQCunPl57ODNiXC9GhCXFRpGX4jGyPbhsNNGc8tTSYRxy1Dd_scJPa0QwXzts6THORte3DRuM1jf2B1CdcdYqN-XZus7fhhiDDWIPJrqsfCaLe_vGjsicJ8x_3rZY9iJK1gBpJHc5TA-J47fGR0U2jLzo0ykJE0qgDA9_7cqg4N4ZYzU5Jlk6pBHsS1b9QFdGhsU0HeZ0FqPJdhuHw8DdP359GgbV2-AEdU8kKof03OX98zxsJrM7j4m1gzxoqZm0q4N1lOwg==",
+   "trecho": "A Prefeitura de São Paulo realizou mais de 303 mil atendimentos durante os dias mais frios de maio na Operação Baixas Temperaturas (OBT), divididos em duas ativações. A população também pode colaborar solicitando abordagem social por meio da Central 156, disponível 24 horas por dia por ligação gratuita, portal SP156, aplicativo SP156 ou WhatsApp (11) 3230-5156, sem necessidade de identificação."
+  },
+  {
+   "title": "Operação Altas Temperaturas - Secretaria Municipal da Saúde - Prefeitura.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGYnUT_xUuXFOqju73VmBAZoPFWUFHXgEHtURS2P8BWDXuX8_vNQkg1B_OTv2S6oLC6coyGI2WLlxh7j98TsR8horFZ2znLyzh8cQbrXDzP4TPBBAdIiEQ-PdD8WgnHeZhxRwPjNAN8LPcrJGRmQOJY50ApQmsU3RMJyGL2Mj2nZHTMI11QEXyW2M=",
+   "trecho": "Considerando a PORTARIA CONJUNTA Nº 629 / SMADS / SMS / 2024, que dispõe sobre as medidas a serem adotadas em situações de altas temperaturas e baixa umidade do ar, além de orientações gerais e especificas à população sobre como agir nessas condições, e que as bruscas mudanças climáticas demandam ações para garantir a proteção e a saúde de todos. Estes documentos técnicos foram elaborados pela Secretaria Executiva de Atenção Básica, Especialidades e Vigilância em Saúde (SEABEVS), por meio da Coordenadoria de Vigilância em Saúde (COVISA) e da Coordenadoria de Atenção Básica (CAB), no âmbito da Secretaria Municipal de Saúde (SMS), com o objetivo de fornecer as principais orientações de saúde, tendo como foco a pessoa idosa e foco no ambiente escolar durante períodos de altas temperaturas e baixa umidade do ar."
+  },
+  {
+   "title": "Saúde esclarece fake news e alerta para a importância de não divulgá-las - Prefeitura de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtTLL_jGjOOIYBt_BAVUE1yrhsTv5tKH1c742Y0c6lz5gzGM5MrUxo8hGQG_uh8InFq1M866ExsZaSMX3zLoWziQbSoLZ6Ha7ejoqyFW2WBmB3xH1MaeWpKVQOYXd6n6EsC_BhfdX0o2l0kYDiynfvidedhjbmaxmLewLz3AIRs63vNtpAHmx-qmYEpwPfrvK_xowhy9RaCRRJwJQpGGtHrJ08itNbqYrc",
+   "trecho": "A Secretaria Municipal da Saúde (SMS) de São Paulo esclarece as notícias falsas que circulam nas redes sociais e aplicativos de mensagem sobre o enfrentamento ao novo coronavírus e tratamento da Covid -19. Ainda não há nenhum remédio, chá, vitamina ou vacina capaz de curar a doença. A higienização das mãos com água e sabão e etiquetas respiratórias, como cobrir a boca com o braço ao tossir e/ou espirrar, são, no momento, as únicas formas ... Saúde esclarece fake news e alerta para a importância de não divulgá-las - Prefeitura de São Paulo - Prefeitura."
+  },
+  {
+   "title": "É #FAKE site com endereço '.com' que se passa por página da Coordenação de Vigilância em Saúde da prefeitura de São Paulo - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFd_U1mHuE_Uit_DXjIDQj7cuGmGIEZyySIo9oDfwOPb1BEizw1kh5rvchYxKLzb8EJeYfilA0V9Zl8c4a9Hn1HeWgc7wopvOwVLgkdnlOkm6dpz2ET6_bSRfoaYsAfZ9kPekRIRY2o-2xGpP2hXSHl_tea1ZPZkTnhCJkj3lMr0dqnA--1eH-VkrpHp5CSzPtDE4fAuhnXlIW47UXT91m0wov9QY7syWC3L9K7r1_EL9eJV1efvcJfMRy2Gkfq31nijl2TO10IBfVj9RpDUjGFY9EwRMe8L7EArjE1pO7X1AzBSRLSleG2oxA",
+   "trecho": "(May 08 2026) Um site que se apresenta como a página oficial da Coordenadoria de Vigilância em Saúde (Covisa) da prefeitura de São Paulo exige login e anuncia oferecer serviços oficiais. É #FAKE. Selo Fake (Horizontal) — Foto: g1 2 de 3 Selo Fake (Horizontal) — Foto: g1. Selo Fake (Horizontal) — Foto: g1. ⚠️ Por que é #FAKE? Nesta quarta-feira (6), em suas redes sociais oficiais, a Secretaria Municipal da Saúde de São Paulo (SMS) publicou um alerta sobre um site fraudulento que se passava pela página da Covisa."
+  },
+  {
+   "title": "Alerta de Fraude - Secretaria Municipal da Saúde - Prefeitura de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk2i2lzwh0hLP9exSehepa-luOjZFzi2CkDwI_c0M8bI1nq_5n6fGabtHhIepK7ufTw5vghvqwPuO2QvH5rWE0jFHx3Q-vK10oSUZ_DpB458q9IqPnGazpsjJPvb_As3Kss6718Mh_2gaHD4dO3O5Sqkrn8jehtiG647sqHA==",
+   "trecho": "Frente a denúncias de estabelecimentos do setor regulado sobre recebimento de e-mails e comunicados falsos de agendamento de inspeções sanitárias para verificação de medidas de prevenção e combate ao Coronavirus, bem como de solicitações de atualização de licenças de funcionamento, a Coordenadoria de Vigilância em Saúde – COVISA alerta: - A COVISA não possuí sistema de agendamento eletrônico, no qual o estabelecimento recebe links de acesso para agendamento de inspeções sanitárias;."
+  }
+ ],
+ "busca_ok": true
+}

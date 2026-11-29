@@ -1,0 +1,31 @@
+{
+ "query": "Obama first five years black unemployment increased 42 percent Reagan presidency dropped | Obama first five years black unemployment increased fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Was Ronald Reagan's record on black unemployment better than Barack Obama's?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ4dathMqS89NlDl7_zTiUMZ-YfuYfkKNezLn8WjiRRy9xJe1kXSTe_QBYzJAsF5gLrgoH7TqQl9kRyeEhkOS9B8agn2BD0uSHpN4atoyxY1Yr3EvMLWHM3s-dMpCEmAZGgDc5kiZ3ry1eKysQRhLyemXFhT1eZ-F-XckIyNeiD0HOtsBWil__SDMi7QioMfVcOWYdgoaqfyzNy7SOuThcmwDYAMo9mekmyQ==",
+   "trecho": "The meme says that “during Obama's first five years as president, black unemployment increased 42 percent. During Reagan's presidency, black unemployment dropped 20 percent.” This claim is problematic on several levels. It presents a time frame cherry-picked to boost Reagan's record. ... But during Obama's first five years — January 2009 to January 2014 — black unemployment didn't rise at all, which is what the meme said. Rather, it fell from 12.7 percent to 12.1 — a decline of 0.6 percentage points, or about 5 percent. The meme's claim of a 42 percent increase is way off."
+  },
+  {
+   "title": "PolitiFact: Was Ronald Reagan's record on black unemployment better than Barack Obama's?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-eWnWrRbi8Bsr2ne4VjI4JNVf2Jp6FqVnMcPfkJPq9l0yYdiXve6w_gk1QCd-se4gHrD-VPjW5ZM7L_YG_rT8XtxAciPoPC5J2AqDLoIojTAQgc-ChiZGxFptplUC7pfOxRvHP90GguOl-7Triz3H6Y-AuHInPf6fjHXOLxZPJqlZqN7T3chWW9UQa4NJIJRRhDfh4tZYPgtglOFlnQYdt1jNx0MO3qxb9E2genA7Nw==",
+   "trecho": "\"During Obama's first five years as president, black unemployment increased 42 percent. During Reagan's presidency, black unemployment dropped 20 percent.\" LIMITED ACCESS: SUBSCRIBE TODAY TO READ MORE."
+  },
+  {
+   "title": "Was Ronald Reagan's record on black unemployment better than Barack Obama's?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHka8_0k9VNkE37ZoG35UVPekFTzmhDX1ijC6JZUDOQvkv4rH3-pZc2HtfL1ukF5UEkpd56DGnGaZk6FsiH6QZinglcVux0fD_LGMAT6IkvSOGd3alzJkpXXyGpSN2H-EX_DSLz9l0rhmuXDezdyW3cRVkTUOBc17HekHu6Z5QlK6qfMupMHeDggbor5lV8WoImgpgNfF5WKrzyzhYQFS3yPcslZYN_o6PMzdk=",
+   "trecho": "The meme says: “During Obama's first five years as president, black unemployment increased 42 percent. During Reagan's presidency, black unemployment dropped 20 percent.” ... But during Obama's first five years — January 2009 to January 2014 — black unemployment didn't rise at all, which is what the meme said. Rather, it fell from 12.7 percent to 12.1 — a decline of 0.6 percentage points, or about 5 percent. The meme's claim of a 42 percent increase is way off. ... We rate the claim Pants on Fire."
+  },
+  {
+   "title": "Rand Paul, Obama & Black Unemployment - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHHlnIWHFcU8IK_Kfwf2VgederxcRMT2WE3FzapZufGFCu1z5J5T1RAT9p4ygF9l40VUlp7qh3dxcdKJi_4kNWEnQ2ZXDm47EBKzZ8VG81Ny4Na37JH6Ce6EXd4TpBgqlDP5IR81De1yt7RSe1r8JFfVCRt8CbjaX39i6R-qj0jw==",
+   "trecho": "Sen. Rand Paul says “black unemployment in America is double white unemployment” and “hasn't budged” under President Obama. Actually, the black unemployment rate is lower now than when Obama took office, and the gap between the races is below the historical average. ... It reached a high of 16.8 percent in March 2010 and dropped to a low of 12.5 percent in November — lower than the 12.7 percent rate when Obama took office."
+  },
+  {
+   "title": "FACT CHECK: White House Apologizes For False Claim About African-American Jobs",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI_duWV0fQs-9l_kF2TcYUfbH1wb1ueVjG3-EVlHFrv6YCnSN3LZZwDL3WTbIgzNx-93i-YJgE_wh8i5WYqwrMzVzXRtyrXGGK1uW0jCHQjCHtEnwLvRcTlKGeoIxypYgSz4TJv5WEfc5d89-911C07_0TH22sdgI3S0_S-JU4caTOk0Om3H1vLe8DepOrBMFNHWdB2-0GltSE0lJJCEKY0Px1pEWDnIbuXQ==",
+   "trecho": "The White House was forced to backtrack this week, after wildly misstating the level of job gains by African-Americans under President Trump's predecessor, Barack Obama. ... But when it comes to Obama's record, Sanders is off by a factor of 15. According to the BLS, there were 18.4 million African-Americans working when Obama left office in January 2017. That's 2.9 million more than when he was sworn in eight years ..."
+  }
+ ],
+ "busca_ok": true
+}

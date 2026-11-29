@@ -1,0 +1,16 @@
+{
+ "query": "Jogos Olímpicos Rio 2016 fato Austrália Vila Olímpica reclamações Eduardo Paes | Jogos Olímpicos Rio 2016 fato Austrália Vila é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Delegação da Austrália se nega a ficar hospedada na Vila Olímpica do Rio - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHpXKemg7OAn2t-B5v5Jcz1EuzKXPQA5YD5IPr7PMA_DbtbqqzZUtU5y_CXO5rUNIUkn0V82Gr3mwSmm1gwNVoKLoUZdhKxHveH2WVpNW-VEXlxBAgLuvf_YQpKHOmUDwpQJyXgpsigSY7w51aH0ZxICTN2PG7AAtvK8gUifkzag_grZO0",
+   "trecho": "(July 26 2016) ... Edifício da Vila Olímpica destinado ao alojamentoMarcelo S. (July 26 2016) Delegação da Austrália se nega a ficar hospedada na Vila Olímpica do Rio | Esportes | EL PAÍS Brasil."
+  },
+  {
+   "title": "Após Austrália, imprensa americana critica Rio 2016 - Panrotas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyPNLKO4zs2pL6_07LlWvJbu6BV_OqnEL0SDpdHqLLvtzfRo7KJ76i7A9xm2BRLdFEyxpbgomQw1CN9RD9XonzsJM-Ff8n-YdasZv9V-w1plg4MS9hsmXNNqt_yxIP9tyYM1eYvUQoU1YK0ab_eZpcqLYQqr3LHuevm5_XR2wbtkStB0OcyrzI5HW_fZLxyAklnG6c1ZmGbcXrlmJbmYxPvdFxHWcXeFli0MiMRRIK1joNEo4=",
+   "trecho": "(July 25 2016) A imprensa dos Estados Unidos repercutiu a informação de que o Comitê Olímpico Australiano se recusou a hospedar atletas da Austrália na Vila Olímpica, no Rio de Janeiro, alegando questões de segurança. A vila foi aberta ontem (24) para as dele. Vista aérea do Parque Olímpico (RJ). A imprensa dos Estados Unidos repercutiu a informação de que o Comitê Olímpico Australiano se recusou a hospedar atletas da Austrália na Vila Olímpica, no Rio de Janeiro, alegando questões de segurança."
+  }
+ ],
+ "busca_ok": true
+}

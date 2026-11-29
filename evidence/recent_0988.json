@@ -1,0 +1,36 @@
+{
+ "query": "eleições 2026 primeiro turno 4 outubro e Título celular segundo turno 25 | eleições 2026 primeiro turno 4 outubro e é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Faltam 10 dias: equipamentos que comprometem o sigilo do voto não podem entrar na cabine",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFNMj245aIbqDeVVYYUYeHrZ9yuxL3r13vMQmTzeKwKHQrDobfffwQegWCJ9SqaUk5SMzSuKp_adqRc-DBHBxkn7RTDaGkuJ2o5tXhA_-Zwtlu9vm-9EweJhO0uYb7SaaXJz6JWLdwy3p_yD0xawlSAPkKBhbaDP-1fIrXUndxHcZ3Iqz95_Rl8c8WBZxqro8j3bGecher2UjaRgwDWQ7n3KodZfgACkvEi-7rQbOET5pdGD0_haIpFW9tGKGgFhE-iL_vBo-KTp_-TlWD",
+   "trecho": "Faltam 10 dias para o 1º turno das Eleições Gerais de 2026, marcado para 4 de outubro. Se houver 2º turno, a votação será em 25 de outubro. Por isso, a Justiça Eleitoral alerta que, no dia da eleição, não é permitido levar para a cabine de votação celular ou qualquer dispositivo eletrônico que possa comprometer o sigilo do voto. O eleitor poderá utilizar o celular para apresentar o e-Título ou outro documento de identificação em formato digital aceito pela legislação eleitoral."
+  },
+  {
+   "title": "Dia da eleição 2026: veja datas e horários no primeiro e segundo turno - UOL Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPH8Nw4rvWpS9G1yuGfqZBn8540pQTOk_62mmTPf59U__OeCEPd_rV-2Xneifg0fXC520vz9yRiV9hOdjK6m8jiRR_h2FLMJSexX8IPLw_ZTwewSN___24Vo3RgT3JPCk5HiY5PuBr9AfkmkGTsYBr-8uizLh4PRgu_Z6GfT4fUPODGr7eIVfgzKiqGrsXBXSQMrEbdeEEGM5yBwqxrLNTNgCIYPgUSEIf-mpWTAPEIkjbe3ac",
+   "trecho": "O primeiro turno das Eleições 2026 será em 4 de outubro, e o segundo turno, se necessário, em 25 de outubro."
+  },
+  {
+   "title": "What is the 2026 electoral calendar like? – Poder Explica - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5K9evq4LdTyuB4sx72_PDb0yaKVwbjXeKhgDHcdGAEhacc7xdH_o2kn5xpXAOnqInZKd8la49mpGrwcaCeeyXvbD-0s27dxX8l2JKjdSTXwxZm00vla1XyUZfq-K9IpBm0xUW9O8=",
+   "trecho": "As eleições gerais de 2026 serão realizadas em 4 de outubro, com eventual 2º turno em 25 de outubro."
+  },
+  {
+   "title": "A 10 dias da votação, TSE desmente boatos sobre voto branco, nulo e uso de IA nas urnas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGNckR1rGxAYoTkYCeIE4WjBXTUVFN8TXfdqe5133dq2fmlfZ4t2bXRpp8Oi3dQVWD8K9CUTupjVuK35X8Zyv2W7RIF1gwNdRuQL5hbT_MrXHj4gu0oHHRkaXjZMM5xnKjqdDK9dKNgoFoamkmGwbSFPnJQUTasnR1LdMz8cWXhutDc6QMCn1-hTiR7jH5vvXYHCnpxr8xr0AsjKv-bImxDh9Xfbs-DJLfz6B54UAhUmAGI3IV0z3x_xRFeXY=",
+   "trecho": "Às vésperas das Eleições 2026, com primeiro turno em 4 de outubro, algumas histórias falsas voltaram a circular, enquanto outras incorporaram assuntos novos, como a inteligência artificial (IA)."
+  },
+  {
+   "title": "Eleições 2026: Justiça Eleitoral desmente novos boatos sobre votação e urnas - Diário de Goiás",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPQAbuQOgo9RTp215uO9fwBpw5HugozrWhoqCYi1uBi_coJG-8jcsRtvz4ho5DwO0KcjzVIncVK_g7rA-e2a4wg2OO1kTbXfFLvedTpRL91TKpBIzIoFJ4-39dkjgL-SQYBmRQsAEQPU41kdtL5M7fvOzMVw1oIduJnmrLXs1g4PymUfKraXofprIh78Iqm_WKzLLQ63huxlwAVwL4f7q6uKHlG3cuiogI-m8=",
+   "trecho": "Às vésperas do primeiro turno das Eleições 2026, marcado para 4 de outubro, informações falsas sobre o processo eleitoral voltam a circular."
+  },
+  {
+   "title": "Faltam 11 dias: veja três mentiras sobre as eleições que voltaram a circular nas redes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCp0xl3GEqp7S_CKQueBvfCTK3bPiAiRg3AEEiZMoJBySyM01aGpE0nppsl4zZ_9uIr1cXdllgwF44jQuRL_qWPPMeWxtndd6vZ1NavpqXByRQXe3aXOHctF4Ch58iFm2vHuR-Xl-um5q8yP7fnlZICivcjhHUILwwftLa57qkB5kVQpraJbybz1SO_J175DjUP8j_ZOOab1NMToRj2ELghKPLPSUD5cMoU9cwJYQAgNqDNMsspa7onw=",
+   "trecho": "O primeiro turno das Eleições 2026 será realizado em 4 de outubro."
+  }
+ ],
+ "busca_ok": true
+}

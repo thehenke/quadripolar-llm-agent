@@ -1,0 +1,36 @@
+{
+ "query": "President Obama cut veterans benefits policy announcement | President Obama cut veterans benefits policy announcement fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Sanders Statement on Obama Cuts in Social Security, Veterans Benefits",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA2VVibi95_qONMeV1XSYNpzGCtB90FewjVUdWeudHeTFQNn7q3hExtIYK_vIkARpQz92v_rovSsQeUTzS-d9eJj8b-cRBmEmMuuxYuz5sDsC3qsF2Ag0pZhcHrvHA_vK54dRFRGuBjt5hwMeJSHbDn-imhRl1RcgJ4jIwy5NX9_17RozcahhU26EbFa2JNVJ-hkds3bKhLRLIEBuITwOGzmw0x3bQ8JYDIJPs4EHwKQ==",
+   "trecho": "Sen. Bernie Sanders (I-Vt.) today issued the following statement on President Obama's proposal to cut benefits for Social Security recipients, disabled veterans and others through a chained consumer price index."
+  },
+  {
+   "title": "President Obama Signs Bill to Give the VA the Resources It Needs | whitehouse.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgAkxU86MYzlibZi5VolqWpUCXtZXd1vYZCtPb0BM0Re9JQknKgpZrCejyDkweb0jYkhmfC0v9teBoIzbW4fxhfBEOlMhNOOHxV9e8qY3gcSCNZlHKuE1ScikcVDt7tYeKa936SWWrP874SyOzN8XCZYhP8BesCYszFUpTBM6ELLhQf5KTxo14oHmgshS45VLAOeADP1avrhLhWBarxqQ6OJ4j2VM=",
+   "trecho": "President Obama signed the Veterans' Access to Care through Choice, Accountability, and Transparency Act of 2014, a bill providing the Department of Veterans Affairs the resources to improve access and quality of care for veterans."
+  },
+  {
+   "title": "AP: President Obama To Veto Troop Benefits | House Armed Services Committee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSWK7orWwueOgiypv-fdue_tz_wzPO7OqLN8khSWJQxh6puaHnU9iKj3c-NehAw4j1ntOnK_iBGY1F9VKg33QsHG0fQi-7nxg_FDqC04DhgXpg5jrIJghHyZN7gVXnGoEQbPgm4-VCqaKyQgliMtdQYUcH1qkomnMQoKwovduOZd44=",
+   "trecho": "President Barack Obama threatened to veto a defense policy bill in 2015 that included major changes to the military retirement system, which could reduce regular military pensions for those enrolled in a new plan."
+  },
+  {
+   "title": "VA Funds and Syrian Refugees - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6fBKgk4JvhGeMlbu1xbwgCRQT8n-gxewPaVbezH6a7tffz56f-iwhOHqLrONXt2DEImJdtk-47F9GbyDJ9sDteY31VoMH3cUnUS-z-UDfL2PcAu5lKDDSThJK2vPZ3fWlixDv3gDNLffRfkri",
+   "trecho": "Q: Did President Obama cut benefits for veterans by $2.6 billion to give the money to Syrian refugees? A: No. The Department of Veterans Affairs transferred funds to close a $2.6 billion gap in a health care program. The transfer is unrelated to Syrian refugee aid."
+  },
+  {
+   "title": "Veterans benefits claim backlog dropped in Obama's second term – PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkIpX2Ost8GF57hYS5eZH0x_eQj2Ol69rPZLhG7jwmLQxep4dO6DOQ28tBe822_6FfybGxyHzB59_aJTat_C0GifymilCM1C_7VidE4l2vIHqWp2LBO5B7MuI3bc0vyH37t9MRaxEqq6PTT269vpDMR5aN_Rh_7-SKQdQwIwO8ZWhGzK0n8nqz3ngYI6esEMx4UeBvfa8B-gk5Tc7NOLmCuJEJl6XGanRXIpln3aw8eLJarSiCU5KcXlOSGKirvYLPWgKq",
+   "trecho": "The number of backlogged benefit claims filed with the Veterans Benefits Administration peaked at the start of President Barack Obama's second term — with more than 600,000 claims pending for more than 125 days as of March 2013. In his 2008 campaign, Obama pledged to reduce this backlog, and until now we rated this pledge Promise Broken. In the past year, the claims backlog has reached a new record, but this time a record low."
+  },
+  {
+   "title": "A Message from VA Secretary Robert Wilkie: Setting the Record Straight on VA Progress - VA.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl8BEVt6wBU61wQVtk84ZQzCUzspOkSnx8KUI7PIt9h92QYozXWkp3uFr-lgVxUEUYqqpvaOHW8WyPPFpJ3Givebdom5tq3MEsH2XDhMsQyyn3vb1Sf6mmzoCeOYfoC_hOlx6SDbt8zSf5M6krF0qRUPdk6xXt-UdDMM09v7sJGHcxQj8AF3IKORZgz6dl3Ogk6nubCAm60ecnLA_ZNoZ1_gd9wQ==",
+   "trecho": "I want to call attention to several inaccuracies in a recent media “fact check” article that claimed the Trump administration is taking credit for progress made under the Obama administration. This unfortunate piece went out of its way to misinterpret President Trump and my own words. Worse, it gets basic facts wrong in a way that could create a disincentive for Veterans to seek care at the Department of Veterans Affairs."
+  }
+ ],
+ "busca_ok": true
+}

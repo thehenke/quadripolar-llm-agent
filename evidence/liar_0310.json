@@ -1,0 +1,21 @@
+{
+ "query": "atmospheric conditions football pressure drop one and a half pounds per square | atmospheric conditions football pressure drop one and fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Deflategate: Could Physics Be at Fault? - News - Carnegie Mellon University",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlaFMX_abgQlnJoMcDkGAGaVOoPVgjJ2wGqCguXGMGd7DUu9GqsDqet5jxtd6FRScq1mBDyjdzXG8MPBSr6gWTdlsc463c5S3GLfjEB11_2Gd_HUc3-uyUgN-urUJaXG7jv1Wl0OcubNGTErZb99zYBuJuLxfiEMqZ9EcFF5tLuod3Hq30yWLuGAL83Oa2",
+   "trecho": "(January 28 2015) Carnegie Melon University's Gregg Franklin explains how physics could have played a role in football's latest controversy. \"It's pretty simple physics,\" Franklin said. \"If you pump up a bicycle tire using air from a warm room and then take it outside on a cold winter day, you'll find that the pressure in the tire decreases as the air in the tire cools off. The air pressure in a football is no different. \"If a football is inflated to the minimum pressure allowed by the NFL-12.5 pounds per square inch-using warm air, the football's pressure will drop below this minimum value as the air cools.\""
+  },
+  {
+   "title": "Fact-checking Bill Belichick's claim about 'Deflategate' - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtVytb4SmDtF6NDSHOCrapWyqygArrvVrbN03Rl0A7G4IbA8KeSofeV5r8r7D7_I0Ld1dqrIhlNDAuO1VgFnS9sAyUG429jii994YvWVlkjZsYK3KNeehLeX_EemIgBzFxnT48oY4O4OrfXqpz8CgbPuxsY0VywqQWBjVcKxhjZ29KxVk5jqIxDlZRMfJQB6zKlfrOmAeCG9_vf9ib7_Hg",
+   "trecho": "(January 29 2015) Belichick said that moving the footballs from indoors to outdoors could explain the loss of about 1.5 pounds per square inch of pressure. Experimental and mathematical results are in that ballpark. Lab tests said air temperature alone could bring down the pressure by 1.1 pounds. The ideal gas law predicted a 1 pound loss. The rain that day would explain at least another 0.2 pound shift and possibly as much as 0.7."
+  },
+  {
+   "title": "It took football to get people interested in physics | MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj-51wzEWy2GPZ0pJVK964sHgJn7Mnn4JsVaB6mJ1aObbn4juFbaxg9U5ICj-QE-Y3Xy1PCyoH1HtdMrWgkeOOa0HC-EhB4jgL-pGcjp4DFcZDCCL241ImRADkv1yb5TYjEoovgl1Fgf1ar1VIavUKxow53XGK_oxqnC71n6ktbRd4fMRTBNzBFDbWO9TY-vhZcSlswu-3uQ==",
+   "trecho": "(January 25 2015) HeadSmart Labs found that on average the footballs dropped 1.1 PSI from the 25 degree temperature change alone. The Lab also found that when the leather was wet, the ball dropped an additional 0.7 PSI. In combination, it was found that on average the footballs lost 1.8 PSI with a max of 1.95 PSI from exposure to game day elements. Meanwhile, Bill Nye the Science Guy, who's a mechanical engineer and media darling, insists there's only one way to drop pressure by 2 psi -- with an air valve."
+  }
+ ],
+ "busca_ok": true
+}

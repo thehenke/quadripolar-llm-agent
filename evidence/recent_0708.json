@@ -1,0 +1,31 @@
+{
+ "query": "Desenrola 3 0 renegociação dívidas governo federal R 15 bilhões Orçamentos 2027 | Desenrola 3 0 renegociação dívidas governo federal é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Desenrola 3.0: governo lança programa que compra dívidas com 90% de desconto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBN6NjRpXFzMDFiqlwC7px4Q98-JxqA6bq4l7PhGqpkV68XVrgeQso-6vFcLGjju9cP9Iagt3nvrLYms8hVmD15v6XablkHmIJLUXBOlSr6ExMFGMkKeSYOAEWGQZJOXYMKgeN6aS3Ps-t0FoxxIfutASJ9HIj3FJSc4qOCFtutFN29I3hKTFPB9uM6CaWBp18eSefS_oUoWJHTTjW2tNMdGs=",
+   "trecho": "O governo federal anunciou nesta sexta-feira (25), em São Paulo, o Desenrola 3.0. Pela primeira vez, vai comprar dívidas atrasadas dos bancos, não apenas facilitar a renegociação, como fez nas duas versões anteriores. A proposta prevê adquirir até 150 bilhões de reais em débitos de famílias, com desconto mínimo de 90%, usando 15 bilhões de reais do Tesouro (previstos nos orçamentos de 2027 e 2028)."
+  },
+  {
+   "title": "Lula lança Desenrola 3.0 para renegociar R$ 150 bilhões em dívidas - Vero Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjBmvosD0yayBUAi5Ro2CahfroZ71Nq1BiIdI8UZYaMGs87_deFxkPNghl5v6pATE0s97LqO_0Q0QAMuiKf70Qkvt6T_1Z3zZKgxoBo-FfxKysyPPGg2Ubye9rcUtf9I8t_1rhbnb2LFVxsx_GhzYys4BWanVEmfoD3wOwhrbOSCD-vmQgU7ZxV57y2_ZYAzM4uZgUAM-AkhqZRjyIq0=",
+   "trecho": "O presidente Luiz Inácio Lula da Silva anunciou o Desenrola 3.0 para comprar e renegociar débitos de pessoas físicas em atraso de dois a quatro anos e meio. O programa mira dívidas de cartão de crédito e crédito pessoal a poucos dias das eleições. O modelo prevê que o governo adquira as carteiras bancárias via leilões, oferecendo descontos de até 90% aos devedores. A equipe econômica estima um custo fiscal de R$ 15 bilhões, que será incluído no Orçamento dos próximos anos."
+  },
+  {
+   "title": "Governo anuncia Desenrola 3.0 e espera desconto de 90% em dívidas - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp0StyAUF-KMfXU2sVuCYvPh31oxpYZs26U8PKxcdL7SeEwpFz3_3f7yfqsvxYzr12xM1446NzD6C0cZoc7iGvgUB6HRv4uJcDcyY9gLO4aRH48M1SoSlOmkgQW9W-N8rsq0G2wNVW8LT_Z64dEDbQYNcsysX3LO3JdCeVTPXUCMQ7w2sIxcoX_7YcnoSQAs5Uh4Rpcymas_93l6haAlVw9ayS-UoWJHTTjW2tNMdGs=",
+   "trecho": "O impacto fiscal da medida deve ser de no máximo R$ 15 bilhões, caso o deságio projetado seja alcançado. O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que haverá impacto primário da medida, e que a despesa está sujeita às regras fiscais. Ele explicou que o processo de leilão iniciará neste ano de 2026, mas que o processo leva um tempo, de forma que o desembolso efetivo fica para 2027. Moretti disse ainda que as depesas serão ajustadas na previsão orçamentária de 2027 e 2028."
+  },
+  {
+   "title": "Governo lança Desenrola 3.0 para renegociar dívidas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvMVOIfbqa16FxcWd0U7FFOkO_y4WtxleHkclrOyAQW7mil5w_-ZHmDlhWG6gQcMco3jJclCs_Lk-itvnjHU-yVkVLoMOTR0NwJMnx4YLpzVEcZqXX9BJAqppIXr8woxSe-BAGaroPTDok2dhlB_mNs7rdF4m3MSlOf8EQ0JwqfLkzxiFOraC2TU0RLV_2s4GJCu5pd27QadVLJEUFv48eWbi7uqpEAfcfmmHgcthEqc6A-8euqg==",
+   "trecho": "O governo federal lançou o Desenrola 3.0, nova etapa do programa voltada para a renegociação de dívidas de até R$ 10 mil de pessoas físicas, com atraso entre 2 e 4 anos e meio. Na nova fase do programa, a União comprará carteiras de débitos por meio de leilões e repassará os descontos obtidos diretamente aos devedores."
+  },
+  {
+   "title": "Lula Launches Develop 3.0 with up to R$ 15 Bi to Buy Debts.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwIXATNxpwY1lSSflf6H6rsH5pRTQzL_q_EXo2pevX9hxkgexc-wGU4LYshXIujDyxYn5i2XIP8X6_N_vMBSYC_W0cWnwA3phTnWd6XEsIjTCKo5zG-cWpgcq19cQtq53lFHE3ADbfZz79Th8Ti7cdGtk5IzNc2kY9Etwkw8tnrV1PGw=",
+   "trecho": "President Luiz Inácio Lula da Silva (PT) announced a new phase of the government's debt renegotiation program this Friday (25). Named Desenrola 3.0, the program foresees that the government will allocate up to R$ 15 billion to acquire debts from individuals who are in default."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "state Legislature outlaw stem cell research microchip brain secession Union | state Legislature outlaw stem cell research microchip fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "States Move to Restrict Stem Cell Research After Obama lifts Federal Restriction - PBS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeQohwBMMvCDtCtmcQhnzRWRjaq8bgu8nbzXyocYNWQG6D3uxlqFuGc_zeFheD1qadnJesTJRaf5N17fEFFoCjcbh_biEyLyaXIKI7NJoE8rB2IoHl2cj0sqKP7Vl8P0MnbqjOyb-Af8BgJ7gGU6dFaGIYQU79mhzkMaRPuAUOzA4=",
+   "trecho": "Researchers in Texas, Oklahoma, and other states faced potential restrictions on stem cell science as several state legislatures moved to ban or restrict the research following a policy shift. The Texas senate passed a budget bill amendment to ban state funds for embryonic stem cell research, and the Oklahoma House passed a bill making it a criminal misdemeanor for scientists to work with embryonic stem cells. States like South Dakota, Louisiana, and Arizona already had laws restricting or banning embryonic stem cell research."
+  },
+  {
+   "title": "Updates on Embryonic Stem Cell State Legislation - Neurology Today",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMwggPqRhPh6FWxiI56GCzq34VRP-0f4PYsjqlRcG61b98DNRutjKky4vE_27ybH7GW-DsU6w-9mZUsN5iq7wDSwUwGAC-30yPPh9JUWFLoSrRDGSq3XMymSbsVvQv2V-1RiPhZBF8Ish4cehe-XriF1Z1bY3PQYBxsH4E1Og=",
+   "trecho": "While Congress debated stem cell research, state legislatures were actively approving or prohibiting the use of embryonic stem cells. Florida considered a bill to provide $20 million annually for various stem cell research types, while another bill aimed to prohibit state funding for embryonic stem cell research, redirecting funds to non-embryonic sources. Maryland approved a budget with $23 million earmarked for stem cell research. Texas's House State Affairs Committee approved a bill to ban state funding for biomedical research prohibited from receiving federal funding, potentially impacting stem cell research."
+  },
+  {
+   "title": "States Take Sides in Stem Cell Debate | Pew Research Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7pgzEkZ7ZjLealD1dHTqs8Gt3mkrz5BbAfUSDqKdvB_JIXbm_15bw6wF_uPWrOH1IDY29G_rLoKa5R5JGx47zI1Y7ORDE_CUOX-fUoBh2bI0gsiPdDJFXoZWpMBGXYE1_sjD3Cso_SwctXbffduiV04FAGAT9-xotgjsDIyY5IzWJmg4s5I=",
+   "trecho": "The debate over stem cell research has led to varied approaches among states, with some like California, Connecticut, Illinois, Maryland, New Jersey, New York, and Wisconsin providing significant financial and political support. Other states, including Iowa, Massachusetts, and Missouri, have legalized the research but not offered state funding. Conversely, Arkansas, Indiana, Louisiana, Michigan, North Dakota, and South Dakota have restricted these studies."
+  }
+ ],
+ "busca_ok": true
+}

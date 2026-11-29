@@ -1,0 +1,16 @@
+{
+ "query": "crise Bolsonaro STF impacto R 138 bi cofres públicos AGU processos União | crise Bolsonaro STF impacto R 138 bi é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF reage a declaração falsa de Bolsonaro sobre pandemia - Cofen",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKT-2ixBGYcbJUQvf-zu4Xoa7uodrBHmww4eUEPyowwwR3lpl6abXGBkdMcrozRyLaYYY4dvTtmR_11WtW0_gDVo6qNNjQjgIsUTotUGFO6yIdyOz0_QaEYhQ23BBSQdvB3YVh7uNXA8wkzqcLOFZ5a_Pgt02_G0ulflhJ8ANiK_9X1vCJxq2XA4h0yg==",
+   "trecho": "'É falso que o Supremo tenha tirado poderes do presidente da república de atuar na pandemia', afirmou Suprema Corte."
+  },
+  {
+   "title": "“Uma mentira contada mil vezes não vira verdade”",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOBCb5ZH4EQqpe5XueTm-JPyMaUMgx3ojmZ4bfk1ZOiu2t1XdnH8hMRFlVgu0Exv_9po2ea_0CY-fVuiNJbzxtvoWGEHwt418J5rnoDOWUqOVM2WE5ubNjwVKViPzav6jgsEVTLylDzyRu1zy47oYI0lvR0Af6FZflrqBzH__YOxNgToH89I94HEUrL6kOnGcg9snNNi7ZduijHauQ5Jt6dg==",
+   "trecho": "“Uma mentira contada mil vezes não vira verdade”. Com esta mensagem o STF rebateu o discurso do presidente da República, Jair Bolsonaro, e de seus aliados de que a Corte teria impedido o governo de atuar ..."
+  }
+ ],
+ "busca_ok": true
+}

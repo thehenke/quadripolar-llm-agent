@@ -1,0 +1,21 @@
+{
+ "query": "2 million 3 million criminal immigrants illegally country border security unlawful entry | 2 million 3 million criminal immigrants illegally fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Trump's claim that 2 million or 3 million criminal aliens are 'here illegally'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-d4jdj-wpp0vsKhq8AxSLP4MpZ_CoMza9Z4McWyLi9hjdbIuylagzL8lofa2ha9H3ILKZEIH-GNFej9sO6Df_KF8FzQcw6Y_ArrngAc3bd46-hEC5ezKeym-ttamz5mkpFi5m_aBbii1WqNDMXrsCpttrXKUn73z1-fvFu8bEcnQZi2c5gqLa-v8G4rCuTaKvB7J2hgojbgscls_ZFhxpXOFKqz-bO4xbIOBIYxwQL588LesmOg5juD_KAen7F33jN5ZkVlSNshVzC6g=",
+   "trecho": "Donald Trump claimed there were “probably 2 million, it could be even 3 million” criminal aliens “here illegally.” This was an exaggeration, as the data he referenced (1.9 million noncitizens convicted of crimes) included lawful permanent residents and temporary visa holders, not just those illegally present."
+  },
+  {
+   "title": "Fact checking Trump on crimes by undocumented immigrants - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg86vWreWZS7TthGzKE-hWvS9pF1raGVceffa1eRZn-14f6penAf_exUeDZgAYmOEsLVa2Vj7T6iGJchawakp1RUI-tKUJIEONVkgMhtNxbxui0l7UkuCU_tXYmGcsqw81jAba_g==",
+   "trecho": "A CNN video fact-checks Donald Trump's claim that 2-3 million people entered the U.S. illegally and committed serious crimes, explaining that the 1.9 million figure from a 2013 DHS study refers to 'removable criminal aliens,' many of whom did not enter illegally."
+  },
+  {
+   "title": "Correcting the Record: False or Misleading Statements on Immigration",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBmualZQZouWW0MtpbaDGItf-e_3T92bDrDTr-WSJNOA9FUkCcUUrOE_HzibSGhwDMaadQvadjicopDtu6ldc3YushZ-Zk9MeQtYB9qIA57ztx8O2dIb_xBsqQGR82uNBR-FzJaZOEjJC6QkQW4sQnz96cROBAy-CW8AeZvp_4CkDWH3uRcsrEu_dZEp4vxVQ==",
+   "trecho": "This article debunks various misleading statements on immigration, including the assertion that 2 million undocumented immigrants have been removed or left the US, stating it's vastly overstated and based on conjecture. It also highlights that immigrants commit crimes at a much lower rate than US citizens."
+  }
+ ],
+ "busca_ok": true
+}

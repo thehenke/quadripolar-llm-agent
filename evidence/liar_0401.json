@@ -1,0 +1,21 @@
+{
+ "query": "communities right ban mosques statement clarification politician public comment",
+ "sources": [
+  {
+   "title": "Cain says he did “not exactly” say communities have the right to ban mosques - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEkWL2KH0RRcuo63FXuT9CeAYkfaDRoMNCXMu3RkhrgXOFDvpg9Dhs8jRgVvPQH538NSeW4faMn5b4pb6FSuKFaiaS_d1iRjz3eO2nySOP0Dtcymnv_9Gg_4eC5nUbWTENNUpSkBYxFfsC_MbVX7cwmVsGP34oUXLp0G3Y1AVXvB_9U6uVE5PAD8lNjJFjJuXjAQeFFcyObW-BhFSB79WOydiewgKS",
+   "trecho": "In August 2011, PolitiFact reported on Herman Cain's clarification regarding his previous statement that communities have the right to ban mosques. Cain stated, \"no, that's not exactly what I said,\" and claimed he was misquoted, issuing a press release to apologize if anyone misunderstood his intent, but not for his stance on Sharia law."
+  },
+  {
+   "title": "Herman Cain: Communities have right to ban mosques - Arab News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnowf93UhqXV_RnyOxeDFNLBGZmuiZyFHrCKhIx90KY65BaNvcJZLXqm1OaLNq_rGb4a1h3mQ0aoxW0Yi900J6Q6uLE2kVdD_XihSZR-j8c_nhexny9nipWBgKc3o4",
+   "trecho": "In July 2011, Herman Cain, appearing on \"Fox News Sunday,\" asserted that communities have the right to ban mosques, citing opposition to a planned mosque in Murfreesboro, Tennessee, as an example of local residents pushing back. He argued that his view was not religious discrimination because he believed Muslims were trying to inject Shariah law into the U.S. legal system."
+  },
+  {
+   "title": "Obama Says Mosque Upholds Principle of Equal Treatment",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGekj8ylOpioPfsevfCL1XxX6lWIr2N86ozO-Ax4wyLn01Ym82hYTuK_DwaMfIGhRNkiVYjKgeNCo8h7sDeBrpVkIFucjvByuqz1e5Rz6rSsu9R3SXHg1kNUX2QMapWUqMxvhFaKKpvKcX4XMvwqL4zSOM=",
+   "trecho": "In August 2010, President Obama clarified his stance on the right to build a community center and mosque near Ground Zero, stating he was not commenting on the wisdom of the project itself, but rather upholding the principle that government should \"treat everybody equally\" regardless of religion."
+  }
+ ],
+ "busca_ok": true
+}

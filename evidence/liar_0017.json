@@ -1,0 +1,21 @@
+{
+ "query": "Latinos 17 percent countrys population 2 percent wealth income inequality racial disparity | Latinos 17 percent countrys population 2 percent fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Racial Wealth Snapshot: Latino Americans And The Racial Wealth Divide - NCRC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO6kt7EOxyWKwZY_Ks38ZGmi4rzMrycq3jP4upMLFqEZif7BWXMY4OIviq9Z7EWBFfAY5rPlb-mMW8a4-VBzhSZWacLB8BSWxPCGRLjg9Y1XfHKeg68I-9K3cUoWHnwnjc_Du_gPP5be7H2-NjZU56E8AeA2skhIspYbwTkEuwCz4iYRmcnk2xS7yw1Cmsub0=",
+   "trecho": "The US census bureau defines household wealth as the value of assets owned minus the debts owed. In 2021, the median wealth of a Latino household was $48,720, which is only about 20% of non-Hispanic White households' median wealth of $250,400."
+  },
+  {
+   "title": "Racial Wealth Snapshot Series: Overview of Latino American Economic Outlook - NCRC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkYgC-ocyXevjKzZ5763cfM3Ute45Ovjo1V5FjZGlDsIsTL0JzbVmgymVizIq4bxKEAAAVbhL6b8gBEeV9CS1khbxR4Jzis3hEQBezKeOqPo0U5icZgMZ1gGV3Wxl6rzP8OXigmXSoBiulkXMdFsEYMfFZHL5zHivLdfAowEIA0XK6n9e4ymJDz1BydCDv5oyEhp3fTCc=",
+   "trecho": "In total, there are 68,013,553 Latino Americans. In 2022, the median Latino household had a net worth of $62,120 compared to $284,310 for White households. The Median and Average White household has 4 to 6 times the wealth of a Latino household."
+  },
+  {
+   "title": "Sueño Incompleto: A History of the Latino Wealth Gap in the U.S.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4tqS-MRmI9fzLyXp-k14-68ADoYELiGgMVwFbHcz1QCaKmT_veN87aZKxZGVE42a0z8u024yzbdnT_ahYtwFpIimLKhITWvMba1UtOJAzjuxLYk-BuQUhvFXSc-xypTonDpOjBNr-DrLJ4Li4AGaO7LeCPNpzDNwHEDeK",
+   "trecho": "Latinos are central to the present and future of the U.S. economy. They account for nearly one fifth of the population, drive the vast majority of new workforce growth, anchor key industries, and contribute more than $4.1 trillion annually to the U.S. gross domestic product, an economy larger than that of most countries in the world. Today, the median Latino household holds less than one quarter of the wealth of white households, a gap that has persisted for more than three decades."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Unlike campaign super PAC political fundraising independent expenditure | Unlike campaign super PAC political fundraising independent fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Distinction between PACs and super PACs",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHEFeR9oBmZLSzrccVVctaDF04iu6dN7m9jOWJgYs1NUrDzNcW4iNontBCbWLRyESp5RBjAo6fXLzGxca22zIVqfonTTR8gW-2SDm_Bt3Kq0qOdafGP6NDgJhBEA==",
+   "trecho": "Super PACs are legally known as independent expenditure-only committees. Independent expenditures represent spending by individuals, groups, political committees, corporations or unions expressly advocating the election or defeat of clearly identified federal candidates. These expenditures may not be made in concert or cooperation with, or at the request or suggestion of, a candidate, the candidate's campaign or a political party. Unlike super PACs, traditional PACs have a $5,000 per person per year cap on donations and cannot accept money from corporations or unions."
+  },
+  {
+   "title": "How are PACs and Super PACs the Same?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1lr61zU1ITlZMyBaJzBbEopZXsWs05g_I-UZWkyqXrJXX5S0aKiOjvBwWQJXebnwNtCTRr-nr7GsjIUzjl4fIDjkhD1ka9Nx-qzs3Ess_UsqjNh0Y8E36TWfL4FMoIZOc5eiSYf2AkfgQToqZ9SXBFowYjrk=",
+   "trecho": "PACs are primarily focused on fundraising for federal election endeavors, while Super PACs, or independent expenditure-only committees, raise funds for outside spending, such as television ad campaigns and other promotional material. ... The primary difference is that Super PACs cannot contribute money directly to a candidate's campaign or coordinate their spending with any candidate or political party. In exchange for this restriction, they enjoy no limits on the amount of money they can raise from their donors."
+  },
+  {
+   "title": "What is a super PAC?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzqH4QdhZruksYsyH2JdyIoWxZlEh2Y1PK4HuEyBIHFq-9tDoC6-UADsn_1dXuzvnkYtPOSq9llQNaOuHR8UHo_B676-vcBdPhDMSmmnAeCQCVbRmiRrfHxB50dnj7dwZkt0NERaxq3oGa24HDEw=",
+   "trecho": "A super PAC is a type of political action committee (PAC) that can raise and spend unlimited amounts of money to support or oppose federal candidates, but can't give money directly to their campaigns. The Federal Election Commission (FEC), the agency that enforces federal campaign finance law, calls these groups “independent expenditure-only political committees.” ... A super PAC spends its money on independent expenditures. The FEC defines an independent expenditure as spending on an ad or other message that expressly urges the election or defeat of a clearly identified candidate. The super PAC cannot coordinate that spending with the candidate, the candidate's committee, or a political party committee."
+  },
+  {
+   "title": "De-Mystifying Super PACs: Understanding Their Role in Modern Politics - Aristotle",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhw_HBYgTbbrPy0Khwa_S5H1ZbqnrHieION0tl-56M-GPydNf4faPX68tqskXG1yGZWBC_DE2pznxoAk_S9zcGAJMfbUJtKMy_dQSu6abyt9-9LfrnHSVX_m687K6Tmu6HdCxxr02jeGZ4s4JOE83kp3BIUvdqBVpg4Q==",
+   "trecho": "What's a Super PAC? An super-independent, expenditure-only committee that can raise and spend unlimited sums of money from individuals, corporations, unions, and other organizations. Unlike traditional PACs, which have strict contribution limits and can donate directly to candidates, super PACs operate independently and are prohibited from coordinating their activities with any political party or candidate. The primary purpose of these political action committees is to influence the outcome of elections through independent expenditures, including TV ads, mailers, and digital campaigns."
+  },
+  {
+   "title": "“Pop-up” Super PACs Game the System to Leave Voters in the Dark",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMknPpKjjG4Poo1SM-rcFLIkG-cn825yXV-YYcep_ThMOaGP16--KyA-pLbQZR86kRo-BJqD2mCpg-1qBqq0LosJn4TQwNSSQeIVnnyK2S7XuIq3JUxx9QVXanHH5yi3ndbpTpZouArl2eoHE9znpsxldy-RAKVaQSqxpex2tRD6gZyFcfKY0==",
+   "trecho": "Transparency in elections is vital to ensuring that voters know who is spending money to influence their vote. Yet, wealthy special interests continue to undermine transparency through “dark money” tactics that allow them to conceal who's spending money on election influence. “Pop-up” super PACs are a particularly insidious way to prevent voters from accessing accurate information about election spending, and they are often deployed at the direction of deep-pocketed special interests. Campaign Legal Center has been tracking and exposing the misleading influence of pop-up super PACs for nearly a decade."
+  },
+  {
+   "title": "PAC vs Super PAC: Key Differences & FEC Limits - Quorum.us",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBLOXHhucxHVVAyrSvNq_CsR7EfKukTqc0PGKlQjsgp8K-MVfYWttXz5VVsQWjL7Q7-xPswjSvdOF-BheM6Sxa-tBmWNGMHq9ySO10K6XPXErtdNMW1D6ZBHI9WI2TfORt8hZU4CEY_TIqHYMnxlfqOl4LBQ==",
+   "trecho": "The primary difference is that Super PACs cannot contribute money directly to a candidate's campaign or coordinate their spending with any candidate or political party. In exchange for this restriction, they enjoy no limits on the amount of money they can raise from their donors. Super PACs differ significantly from traditional PACs because they can receive unlimited donations from corporations, individuals, and unions. Super PACs cannot make direct contributions to campaigns or political parties."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Havaí estado emergência furacão Lowell categoria 3 chuva forte ventos ondas 9 | Havaí estado emergência furacão Lowell categoria 3 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Havaí entra em estado de emergência com aproximação do furacão Lowell | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnXvrksQbMKwG3MlElZ1KaUFWv1vgRa3UxAqXsB6WZPklGPQodSvetGgG8KtUueYBifn8Zd3Gjw3Wa9jlV7PYf4k3YIlRABFUQHtoWxHnsR59cKoUrB6KjHRSGeiX9H2g-GLuVfrMqKOQNWrTC4AHtDpNjoZBDcE-EF2wRT--IAnzkoops5Z2wxodrEtIbNpAD-L4-qxzs1mxg1_ZjkJa4In5B0HtJ6O56PIW5ottObzvPcwf19mMfVdZKG0A=",
+   "trecho": "(September 06 2026) Havaí entra em estado de emergência com aproximação do furacão Lowell. ... (September 06 2026) Furacão de categoria 3 deve passar a oeste das ilhas entre segunda e terça-feira, com previsão de chuva forte, ventos intensos e ondas de até 9 metros."
+  },
+  {
+   "title": "Havaí decreta estado de emergência com proximidade do Furacão Lowell",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZDDyIHQlHiuRnIZdmzfKdWXGzl2Kw4I1m76GvmAUjNE_57cnSF1r-7FCDyKDKWCe_0vPp8kC81CkP3jnu9Xr_bal6z-iF9LDH1G-UhBY8SmdELKi0vavyFguCLX4RmNvbtVwiVc9c--4_72cylZFc90Lg2bKFEKLqnF8bRW1yyXd20BEDzTP4QtT4c-Bi0uncaRkGYW3fQE_UhQZFkKUa0g=",
+   "trecho": "(September 07 2026) Havaí decreta estado de emergência com proximidade do Furacão Lowell. ... (September 07 2026) Apesar de ter perdido força, sistema pode provocar chuvas intensas, alagamentos, deslizamentos e ondas de até 9 metros. ... No domingo (7/9), o Lowell chegou a ser classificado como furacão de categoria 3, com ventos sustentados de até 190 km/h."
+  },
+  {
+   "title": "Havaí decreta emergência com furacão Lowell se aproximando a 200 km/h",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWE24XdPY34hms763asCmmzGkovXsXOGZ_Y-0TOzI_QXRGM9UetE6SrHExpQUTlAIjK3LNysz5dvOH5w6OUXOLJr2AaIb9w2Df4jFUcbN0L7QlVhLajX7nxxh6z_QZie4UEiwIK-1j6jmRozQOYC0mOs4Xy7vGUuKtmfGlGBMtSDMe78BWXbi4xdSHjFwBIhu9UGW8_qdhT-lNB7aJTMzQmvCU53PUQ=",
+   "trecho": "(September 08 2026) Havaí decreta emergência com furacão Lowell se aproximando a 200 km/h. ... O fenômeno, classificado como categoria 3, deve passar perto das ilhas entre a noite de segunda (7) e a manhã de terça (8). ... a proximidade já é suficiente para causar ventos fortes, ondas altas e chuvas intensas."
+  },
+  {
+   "title": "Havaí entra em estado de emergência com aproximação do furacão Lowell | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrwhNUEbLTUbZGBNFVN-WJkgBofUVAep1wcXvHlh8zTzjSNWtLsT_I9bXZgImRvrqhTIQhpiIIMQDeAoC2iDpQGtiPp75zKtfQ6UbbCE1K0z6Jl0ioVB9lOUS6HwnBdyc77U0kcDwDvW5HTKb7PpMFBCRAXyyd4qFjDFH0z_uH1-cbzqyQfuM0Of_vCUK_5Ly42Dnoob1yQMVNm8yv9C4lzUC76UE8ySCGIduuuLMGs_xsry_TY083cgIOpSc=",
+   "trecho": "(September 06 2026) Havaí entra em estado de emergência com aproximação do furacão Lowell."
+  },
+  {
+   "title": "Havaí recebe alerta de emergência com aproximação do furacão Lowell | Jovem Pan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbJ8oamr5SRc-6NdqnoY6OuYKrLkxTQ4eiy8p-u4PcTwLirQEGRGfygbYVEUbJj4_7S1bHTO4qUSDaqg8RKo1KsX3_MM1NsdVdOm0_0zIjDfkta77jEwbhxkWoQ38koDrDK8EkPSYxjDRl_kF2kxIZs8ZTKJ1x9IwmIde4QfW0lUxw87-gzXgTWYZNGhZ4Eh_IwcsS6oJjh87q5mxM",
+   "trecho": "(September 07 2026) O Centro Nacional de Furacões (NHC) emitiu um alerta para as ilhas havaianas mais ocidentais de Kauai e Niihau, devido à aproximação do furacão Lowell, de categoria 3."
+  },
+  {
+   "title": "Havaí decreta emergência com furacão Lowell se aproximando a 200 km/h",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh5CggrwOe1kiu-WISsxnSxk4pP4O7BdAj853Xbtw1KUuzhe-56RfJ5SyJV-ywrQoWGxjKz4LRaZFjwoZPUejOrY1tXbffYMLrAD3WDfI2_st0un8dsma6toX2CXSU9izj_4AYy9YH3PW317pOEb5ABXgClOCmEN5QDV1WRZcdaRi2GibOVvCBFH-Ur0B5k8t5EgmupjrWPTbhwx8OqWnWucCrVKJC5Q==",
+   "trecho": "(September 08 2026) Havaí decreta emergência com furacão Lowell se aproximando a 200 km/h. ... O governador do Havaí declarou estado de emergência neste domingo (6) por conta da aproximação do furacão Lowell, que avança pelo Pacífico em direção ao arquipélago americano. Na classificação mais recente, o fenômeno estava na categoria 3, com ventos sustentados de até 200 km/h."
+  }
+ ],
+ "busca_ok": true
+}

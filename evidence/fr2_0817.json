@@ -1,0 +1,16 @@
+{
+ "query": "peixe com braço humano Arapiraca lago Pirucaba boato fato falso | peixe com braço humano Arapiraca lago Pirucaba é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Peixe com braço humano foi encontrado em Arapiraca, no Lago \"Pirucaba\" #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv60kRSDVLHpSWfXghniEKcd_O-7-KQFaWBMeltZ0dGFMvOSxBwB4IUYNwPE4iM8HJDHY-JJ-hn6ISKsaD3TYCXqRx7B7RVdLUGX_f1_RaJ251-BeW01vNDGqYHkGGI11UFKVblyqlXyQQkRfLjL8CRpsO9wX93EiS",
+   "trecho": "Boato – Peixe com braço humano é encontrado em Arapiraca (AL), no Lago “Pirucaba”; Ibama levou animal para analí. Nos últimos dias, a internet se deparou com imagens de um “peixe” que deu o que falar. Junto às imagens, o texto aponta que o peixe com braço humano foi encontrado na cidade alagoana de Arapiraca, mais exatamente no Lago “Pirucaba”. A mensagem afirma ainda que a criatura “foi encontrada com as mãos amarradas para traz” e que o IBAMA levou para analisar. Mas fique tranquilo, porque o tal peixe com braço humano não existe. Isso mesmo! Sem mais delongas, vamos aos fatos. Pela terceira vez, chegamos aqui para dizer que o peixe com braço humano, criatura estranha ou seja lá como você queira chama-lo não existe. Isso porque a história do “peixe com braço humano” é fruto da união dos boatos sobre o peixe com quatro peitos e corpo de gente e da criatura estranha de Orós. Vale dizer que “na nossa versão”, chegaram até a errar o nome do lago. Ao contrário do que diz o texto, não é “Pirucaba” e sim Perucaba. Ora, mas então o que é essa criatura da imagem? Essa o Boatos.org já explicou. A imagem faz parte da obra de arte de um artista plástico de Myammar. Para além disso, não é preciso se esforçar muito para notar que o animal não parece tão real."
+  },
+  {
+   "title": "Peixe com braço humano foi encontrado em Arapiraca, no Lago \"Pirucaba\" #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5oZwzt_upwaBbLc7OB5N4KBtFvEx8N0yxzioL1dho91YW8AyPwdMwwMozd7AMFdh2BNw8Ti3nDd2MpqeocJLioKcCh_t6RjfRBhqbcG9leas1Eksc4VuVWy-slZwg_Fu48gi_IOhXUqkHD8APL5652gJnzDxUbinbWA==",
+   "trecho": "Boato – Peixe com braço humano é encontrado em Arapiraca (AL), no Lago “Pirucaba”; Ibama levou animal para análises. A história do “peixe com braço humano” é fruto da união dos boatos sobre o peixe com quatro peitos e corpo de gente e da criatura estranha de Orós. A imagem faz parte da obra de arte de um artista plástico de Myammar. O peixe parece rígido e não aparenta ser carne, mas sim de um material espesso. Ao contrário do que diz o texto, não é “Pirucaba” e sim Perucaba."
+  }
+ ],
+ "busca_ok": true
+}

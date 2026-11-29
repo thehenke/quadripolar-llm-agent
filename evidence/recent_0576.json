@@ -1,0 +1,31 @@
+{
+ "query": "TST 60 empregados Caixa permanecer atividade dissídio coletivo Tribunal Superior do Trabalho | TST 60 empregados Caixa permanecer atividade dissídio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TST determina que 60% dos empregados da Caixa permaneçam em atividade durante greve - onda poços",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHiQfVBOSXVWbB_EjvELR-249C9P4d9TTavxAsxt7wld5CDCA8tJ-8A9KC6JHQTo5J6kv9hZb2GFZTIC40wPTUzWDJIeaS3ShC9IbJd69YVfqmPfaTm5vegdaS3Ll2KLtg2Yi6OikIgyZSIWUe_g95lk3TRY6rQApiNvZNJayuAwLeF0PToUVdH5sQfUvterIRJ_aB6KvsCtA8CiOAHCdJsi7o5307tw==",
+   "trecho": "O Tribunal Superior do Trabalho (TST) determinou que pelo menos 60% dos empregados da Caixa Econômica Federal permaneçam em atividade durante a greve da categoria, iniciada em 10 de setembro. A decisão liminar foi assinada na quinta-feira (24) pelo ministro Mauricio Godinho Delgado. (TST). A medida foi tomada após a Caixa ajuizar um dissídio coletivo de greve contra a Confederação Nacional dos Trabalhadores do Ramo Financeiro (Contraf) e a Confederação Nacional dos Trabalhadores nas Empresas de Crédito (Contec)."
+  },
+  {
+   "title": "TST determina que 60% dos empregados da Caixa devem permanecer em atividade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDTzSO3ohqyCKJAZjSZfD_Z1WQBy9DP2FIOZa1TD5p4v4Y0exd2qLNSlyk7Iq5HUrtHGeQ9AHnFpTgQ2KbZWmdnhbrdMjzN8GS8-Sezp3RGD1Z84rOlU-MsyqGe-LrHl52Ty0BXU9dFe8APKSK1oaPcq8uUPKLWGZnfDdjegumEPU9iVxsuLe2MoJoI2FrVG2K9Sm7kbARFnuddtUolRP_szZBU27FAugw-8wjFus=",
+   "trecho": "TST determina que 60% dos empregados da Caixa devem permanecer em atividade durante greve. A decisão liminar foi tomada após a empresa ajuizar dissídio coletivo contra sindicatos ... Decisão liminar do ministro do Tribunal Superior do Trabalho (TST), Mauricio Godinho Delgado, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante greve decretada no dia 10 de setembro."
+  },
+  {
+   "title": "TST determina que 60% dos empregados da Caixa devem continuar em atividade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHloPVXMD3N597bFie8h2ww1s6C7xhX_Af74JVKrgJx6mL5HXv-FZsenqZrREssySjV3cR-qcgJOBACA0USNzq2pnXIlbbC00yDOf5SU2b8rdZ5DPaB9pOiAErEYMYL1enP2irHPRMkzHcsBTVLk4QZu9AH4vL00plqGVBHLxsj700BBNcaRLY5bp1YV2b-anjQCx6CoeD53_EhVu1QSDSr565lzKKuzAV79xsXoQ==",
+   "trecho": "Decisão liminar do ministro do Tribunal Superior do Trabalho (TST), Mauricio Godinho Delgado, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante a greve decretada no dia 10 de setembro. A medida ocorre após a Caixa Econômica Federal ajuizar dissídio coletivo de…"
+  },
+  {
+   "title": "TST: 60% dos empregados da Caixa devem permanecer em atividade - O TEMPO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMnCW3ediM6EYLL7B7oivcb7eBiCKEeLqGYYbOwkVt77bNQ7Pk8cVm_TrIicwz1wDsHiGGcaawUS5C8i40pCq4Z1yNjjRzBo4N0vvT-0BxmDVUuojvUIpxs0E0PZugsWpWqVFAJI4rhXU0AWAs5p1uQUHags-WeVKUQPXbtIb09GIdKHfcfuP6rVV-p_APFEj_c4zh4e602hFBk6nQYh2qiuCqF4g==",
+   "trecho": "Decisão liminar do ministro do Tribunal Superior do Trabalho (TST) Mauricio Godinho Delgado determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante greve decretada no dia 10 de setembro."
+  },
+  {
+   "title": "60% dos empregados da Caixa devem permanecer em atividade Leia mais: https://www.otempo.com. br/economia/2026/9/25/tst-60-dos-empregados-da - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0y5AZGVvIszj1PlL2rnK9IF8LpVZGNyf0RfwCZErBcMDZPUxGIYY0CPzVENtp5JsV5t--9wKZJrSxmIssj7pHeTZt3GRIQblAF_4T0SOzCVcOEmAilqkcFRcM9lHIlbVnnVfO_1oFO45jcR-hIbKRUJIltLcS1Lcf8pl5N0hMJ2lm0aVNzvOZs8CpU8n_sZ_GmnzEx_EzrPrqW_mbg5uofUtBptPcirux1THvo6Tlkb5mmdtyZffDw0BsyBs4NzpjcZsgE-8zVDXxxfSx6R6RfBJtE2p4CtjdAQ==",
+   "trecho": "DISSÍDIO - TST: 60% dos empregados da Caixa devem permanecer em atividade Leia mais:..."
+  }
+ ],
+ "busca_ok": true
+}

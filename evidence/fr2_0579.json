@@ -1,0 +1,21 @@
+{
+ "query": "STF roubo celular abaixo R 500 não crime redes sociais julho 2017 | STF roubo celular abaixo R 500 não é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O STF afirmou que roubo de celular abaixo de R$500 não é crime? - E-farsas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGYQntO-A7yMVpAbB9kYfnPsg8j1cYHm43wnzIgjclqHk5afgzZoDsHufdgJYLIrSYWQ5DDqVK5kaD46yCaAHWaUSsWcp4YAvWYNH7xX8leyCtG6nycsELLWcxY4IDH_43Buf2awwuNf4fZ86ahJWIsytzvoRTTzLLkYZoX47k7VbkFeLs_2wTNe1Fw8VHVxbehsu6J8k=",
+   "trecho": "A notícia de que o Supremo Tribunal Federal teria definido que o roubo de celular com valor de até R$500 deixou de ser crime ganhou força no final de julho de 2017 nas redes sociais, mas é uma farsa. O STF invalidou apenas uma ação penal específica de furto de um celular avaliado em R$ 90, aplicando o princípio da insignificância, e não estabeleceu uma regra geral."
+  },
+  {
+   "title": "É Mentira! STF não 'liberou furto de celulares de até R$ 500' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2BT0hq6D_VZ03lvNWHo_JdEXETAhAf2EJo5Vx9WSpefjfaw-aPRubcRzhuz1p9mhPql8yTAbXYMvzJWJ0idWJ1qpl8naz-TUyj1FyfSmvZeBiN0LgPaJhVmpr5UG8mmPpTDdkACBWB2MfobW1PgEJLI9NnGOzllY6wxRZog0B7GspuWkklx8h7NlM4uoMbb44M8qrE77N8MU=",
+   "trecho": "Uma mensagem que circulou no Facebook e WhatsApp em julho de 2017, afirmando que o STF teria “liberado o furto de celulares que custam até R$ 500”, é improcedente. O STF de fato decidiu aplicar o princípio da insignificância em 16 de maio de 2017 para um caso específico de furto de um celular de R$ 90, invalidando uma ação penal, mas isso foi deturpado."
+  },
+  {
+   "title": "STF define que furto de celular de até R$ 500 deixa de ser crime se não houver violência - Direito Penal - Correio Forense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9nnNkyFwtk74RXlbeAsJjqNl00804X8VN9pUeYWHqthCwc49zBdPIBEQi10bPWXqxtcb0Db8hrjDwH4ZPUD203TPpwWvBAqeqoXZBUsrHM46bgkI9o38tzv-BEw5OGnPTun8WNC3QbBW_H1ddaKWz36efHeIZA074axnd4L6apmZGZ2u-mL3SzYe12gzabkl3R0Tu26ZtXu_SQgWasnBDxAtIC-Y9HWaYpRBnCR_lRvr34xh5jRv6qXP7Rz-m0yF_d-Q1",
+   "trecho": "O entendimento dos ministros do STF, de acordo com o “princípio da insignificância”, é que roubos de pequena monta não são motivo de punição ou busca da justiça, mas essa interpretação foi aplicada a um caso de furto sem violência, não a roubo."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "federal government lent 2 billion state owned oil company Brazil oil gas | federal government lent 2 billion state owned fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "George Allen says U.S. lent $2 billion to Brazil for oil and gas exploration - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOLtoQO2Qa0RPwg06zEtahVA405OdVZ0xEnDvwTlvqiwKgTiIa2103itjKUQBoL1dRim4eO5MSWCs4asqlP9MfLRM0LcA1xr0P_e3BKR4ANCD_k-4htilo2M6kmUxDWQe7jBCEf7_E-SYhBHtk-oM66_ZEIIx3tTSP7JauY379xjL4kWb5X2QGz2ewV8Pf0iNaemcM17n0VI143tMK9U2DAlhRxgVY=",
+   "trecho": "(December 12 2011) All of the articles center on a tentative offer by the Export-Import Bank of the United States in April 2009 to provide up to $2 billion in financing to Petrobras, Brazil's national oil company. The Export-Import Bank is an independent federal agency that provides financing options — including direct loans, guarantees of loans and export-credit insurance — to foreign buyers to help them purchase U.S. goods and services."
+  },
+  {
+   "title": "U.S. to Invest $2 Billion in Brazilian Oil | Portuguese Language Blog",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwsdD_IH7fEqwu13bMaOCaX8QsksimrP62YNlzRcbqk2vmue9vR0eCcQkIUO-UEzDWgfqJTXL2OlBcnuw3Q1yKc_H8FSpZXQu-3kQ1s0MiOju8P4DLsxIb4zWQA3Dga_CysQQUZB143DtLeRsKwgWNJPFQuuP0Jee0wWD5EDzV1rikNfBF13FSMjAT",
+   "trecho": "(August 20 2009) This week, the Wall Street Journal revealed that the U.S. government plans to invest US$2 billion in Petrobras, Brazil's state-run oil company. It is the largest company headquartered in the Southern Hemisphere and the largest company in Latin America in terms of revenue. Its assets, which include oil assets in Brazil and 18 other countries, amounts to $133.5 billion."
+  },
+  {
+   "title": "Petrobras - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW21_1A2GxLGwdl2OphXKLyfGGreb9zXc0Akt5s05TdoFdpGIw4ppEkjKs5IrCmvWMWNt3vSgzzOe-fo6gmvBPCVNcC9m_R_QIrBG7tVGEB3cFY1_nE4T7SH-VvMUtyFLC",
+   "trecho": "Petróleo Brasileiro S.A., better known by and trading as the portmanteau Petrobras is a Brazilian majority state-owned multinational corporation in the petroleum industry, which is headquartered in Rio de Janeiro. The company's name translates to Brazilian Petroleum Corporation."
+  }
+ ],
+ "busca_ok": true
+}

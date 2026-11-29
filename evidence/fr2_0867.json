@@ -1,0 +1,16 @@
+{
+ "query": "kits de testes Covid 19 exportados 2017 2018 fraude globalista base dados | kits de testes Covid 19 exportados 2017 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que kits de testes para Covid-19 foram comprados por países já em 2017 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQFvfNQrsh7ar3N9XFANgAQKzX3eArkZfohTviTuK1S0eZpqIVdiQC2bS6CIDvkQZ9oIUIdPR1epNFX6NwrbV_oF_SYxrIg8MYNFp4hPC6VZAwIt-P2Md3rLdcemsv-yEUaCBPJOWmyBy6_gnp9O5wHfR399fqNzLNy7NGg7NXKdzh_iD99CvZZrGFdEF0C8Uv-tpTdm2K3hdyyN0X2zRAheIJWjPhYus8qd6sm7IBtBysL81Nwhi1H4UbVx8-ZdNXGWbpnpL61NCNMYPoOsZm",
+   "trecho": "Mensagem falsa afirma que doença já era do conhecimento de governos à época. Pressuposto é que novo coronavírus foi criado artificialmente. Não é verdade."
+  },
+  {
+   "title": "Fato ou Fake - Coronavírus - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQbkjGtuO56iP1dbO-VQHBaZCN0TPAe9t6h0iBujfq8Qdkqmz-ZhwHqCDL1yfgOM2D6acUwxmmWr_5n56O2G5b4jY6kYYL-SBxSHzYviK5Sc4bqUhDhOF_cs10E7efC0UFdmLDU6kF0B8=",
+   "trecho": "Centro de Controle de Doenças dos Estados Unidos aponta que mensagem é falsa e afirma que relatos de morte após a vacinação contra Covid-19 são raros. Há 3 anos CoronaVírus  ..."
+  }
+ ],
+ "busca_ok": true
+}

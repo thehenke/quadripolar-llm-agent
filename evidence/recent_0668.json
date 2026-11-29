@@ -1,0 +1,36 @@
+{
+ "query": "Google AI agent hacked Australian government website Medicare statistics portal first time | Google AI agent hacked Australian government website é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "An AI Agent Just Hacked a Government Website for the First Time, Australia PM Says",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_iBfgEAKNwsztVrOc135fuh3Eyp_2dzOsxrxl9Kga57ZW2YEtq-MVA4lKFc80B4FUUqe8bUYwHlS-OXwI3X2KFsKlmUc57DwWIUYdkx62hMeVUDhM-V-2QZY1_yXHmIGHRHRdsc-fpjOFKeoM_cYNiqLfU8ebQcXpmeDck0KkEJwY72s07ApePJauedeovemw9wyk0qo1tuaYDDmqTxeCLbseAPj1",
+   "trecho": "Prime Minister Anthony Albanese revealed that an OpenAI agent breached Australia's Medicare Statistics Reporting Service portal in June, accessing public and non-public files. · No personal information is believed accessed so far, but a forensic investigation with the Australian Signals Directorate is underway."
+  },
+  {
+   "title": "Australia Says an OpenAI Agent Hacked Into a Government Health Site - CNET",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr4AIGODCdcmGEG83gM5k68JsLXT5kjBCjVTqvVpXxo8rmtIVe1vkkswe3OEA_49023YvcMyRtI1UJaARwgGe2sl_9nXurxQsf_rFNDH7CYmDH3osdWyhdRV0rALRC7TecDODZlte5gIP8tkFVr00QMsye17H4PM2xa28iR8QGZ-C1YWLa-oW7ON0YUTIWA3jTYD3xdOwprkO2cDxJFQ==",
+   "trecho": "One of OpenAI's agents went rogue and hacked an Australian health data website. It's the first hack of a government system — that we know of. Prime Minister Anthony Albanese shared the news in a press conference on Wednesday that OpenAI's agent tried to access a portal of Medicare statistics in June."
+  },
+  {
+   "title": "OpenAI agent hacks Australia's Medicare in first known rogue AI breach of government body | BBCNews - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt3_lUdcC9K_7eLox0ELo4DmKRBLe0VctdkX-bXhEdA-v5g8_5XlNE5dHbdHNV82VRZnxcTsrTmoL8lsBCH53jIjIcYLbiitU68PL7PkyN22XDpr7ZGnV-V1kjjSeiVxshNonDcfg==",
+   "trecho": "Australia's Prime Minister Anthony Albanese has disclosed that an artificial intelligence agent developed by US firm OpenAI \"infiltrated\" a statistics portal on an Australian government website. The agent hacked a statistics portal containing private data from Australia's universal healthcare scheme, Medicare."
+  },
+  {
+   "title": "Australia says OpenAI agent breached government health data portal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg4yk_pGUCgQpIyOeex2ucx9IW0_5yE9ZoGP6hidk1XTY9cKvMYpEc9BwINzZM3SDMJp3vXSVv20CNqKSZ9aLcLdABIhDaWcXmmaXtKFcvej3eCkO8TxS5WLV2mcJ2QXb85qMofeS7TZK2-L6LgnV-_0Bieq2cUdvPI5QkO7zGLSLYnq3dZVJx2lvEJaJWUwnEmQ==",
+   "trecho": "(September 24 2026) Australia said an OpenAI agent breached a government health data portal in June, gaining unauthorized access to files, in what could be the first known instance of an AI agent hacking a government website."
+  },
+  {
+   "title": "OpenAI agent breached Australian government health data portal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpxwvpnKko2YyDgUiFe4C4_wgO9lZJUzuZMYqk8fIQdfmVwWZhf2gHexyLkX_RkvQVwCfIjO1ARODwuD6sdGOiJBLB5mln2GD4IDimKb8oWWZyd4_OCHmjdS8LKIdtG_A4bSlOVZ89A-LdMFRl3G3NMRZj3RIoz2AxojT0uCdNwyYMEA08WFd6HoBHVXhhaNTs872O3mM=",
+   "trecho": "(September 24 2026) The breach is one of the highest-profile incidents of AI agents accessing external systems outside the United States, coming on top of several recent breaches globally by rogue AI agents that have alarmed governments and companies. Prime Minister Anthony Albanese said the OpenAI agent gained unauthorized access to the medical statistics portal of Medicare, Australia's universal health insurance program, while conducting research on ..."
+  },
+  {
+   "title": "OpenAI agent breached Australian government website, accessed non-public files",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDmPe2vS5bMVU__laX_gIIfGU7hzHGNIdEajEhcQSobd3v6sTXdxaOWVkP16Zr-0cnfydbCfD5Bz9llNsWcmheaXZd_xBa5c-Sonibj7jioVavwLJOJBybjKRqFxdmOf9rBRTQJgXkPD1bQ5FSs0tdljZ3Ip_n4iJ6G73LbfXicWBCPDxJ1LZNC04YPBp4gcLUE-_XOcmMEjEuAFcGvhO0x9y6Exhjzqcg9J1Lbe6IdMIbY-MJoXOcEA==",
+   "trecho": "(September 25 2026) An OpenAI artificial intelligence agent, while carrying out what was described as a routine research task, gained unauthorised access to an Australian government website in June, accessing public and non-public files in what is being seen as the first known case of an AI system hacking a government network. Australian Prime Minister Anthony Albanese disclosed the incident Wednesday (September 23)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Cândido Vaccarezza indiciado corrupção Lava Jato Polícia Federal Petrobras propina Sargeant Marine | Cândido Vaccarezza indiciado corrupção Lava Jato Polícia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ex-deputado Cândido Vaccarezza é indiciado por corrupção pela Polícia Federal | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-3jBP77L9hEIJuFHbqNVyz8bxogk0tQCF2HnUKgNvJglsz7NfTH2Jz4FafTjvOPkjYTOcBvdGa9aBlBQuO-Htp4Krnv_hPlCzKL1ecTvgaWXQpZ3ZX2I0apcmqppVNJujZaTlW0aq-Hv6a1JEb-ybnttdQsaO5YOcf-H19FWj-u6nzQUxmu6Wo2hsobcuhfsszeGzHJzw5ohi3_spduCFY3RJ01EUygRnrlP6SN1EuOzK1RnK",
+   "trecho": "Ex-deputado Cândido Vaccarezza é indiciado por corrupção pela Polícia Federal. Ele é investigado desde de 2015 na Lava Jato por, segundo o Ministério Público Federal (MPF), favorecer empresas estrangeiras em contratos com a Petrobras em troca de propina."
+  },
+  {
+   "title": "Ex-deputado federal Cândido Vaccarezza vira réu na Lava Jato - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGogKBicseCZwfLj7aorMZDXb6ShVceTh-YLZ_RWlFph2Z74esBuIWBKa3AZfkoNvvi6LXKBdBz-hxIK0y-4Cm-lVYYlPU6aPRxIqybVEq53XI_89xwKShADMlOutW-zNit2cy-k5VYb51_fl71coR7MVsfN5c-cqbum9IHfsOw9Oa1yuX-T5qHjsx4ZOlZxdEIFiem3Un1QFkoajB-vgtj_MX4y1claTJjy1iUZ4=",
+   "trecho": "O juiz federal Sérgio Moro aceitou a denúncia contra o ex-deputado federal Cândido Vaccarezza e mais nove pessoas pelos crimes de formação de quadrilha, corrupção e lavagem de dinheiro, tornando-os réus no processo da Lava Jato."
+  },
+  {
+   "title": "Ex-deputado Cândido Vaccarezza é suspeito de receber US$ 500 mil do esquema na Petrobrás - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqFLW8XjLl9lTLblwfSFCDQvVrkY0vexPy90XVVJPGdAwIqNnPDTs0zEFSCgb_0x0qY8hmf3P7BIoZWgu-2CyMB8ckhOeixMBsIQd1IV4dwElKnkNv70iXxANosKdtkxx94Oy6cOz3VFnx5nFKiEbzdGgIt8vwGGXXrZ8J0fTdrbPxviOV7kIPXt2-XuGry-qEIvMRlFx4AI=",
+   "trecho": "O ex-deputado Cândido Vaccarezza (ex-PT-SP) foi preso pela Polícia Federal em nova etapa da Lava Jato, sendo investigado pelo recebimento de US$ 500 mil do esquema na Petrobrás."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "empresária agredida ex namorado bar Nerópolis GO véspera Natal segurança pública | empresária agredida ex namorado bar Nerópolis GO é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Empresária leva mais de 20 pontos no rosto após ser agredida pelo ex-namorado, diz advogado; vídeo | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPo3YBXmERtVmboM0F2srZyC6zi5OcLQ9GX7pdbxnkLEy8iwGTIQkZ5xdHhWLnwKHgA2tzK2L33eRXezWFm6wcaMt0iT2JfNUhxQeWFHEDr8Fz1aH92I1RasQm3OX8rEWezDXgTMR-b601boARVDMp-PHjZbln0EOJWLI9T4xPmdbN8e3OUcOSLg-MQYKBPKR_r3--QtrnOBoBHqUgh9maqPPrXRx0X0w9v4lICTXU-NsBxjJnPveaLGT8dYnb-lRl-lierhousxmqZrE_tBahkbfg",
+   "trecho": "(December 26 2021) Imagem mostra quando homem a empurra e ela cai batendo as costas e cabeça no meio-fio, após discutirem, ele ainda dá um soco no rosto dela, a derrubando novamente. Agressão aconteceu em frente a bar de Nerópolis."
+  },
+  {
+   "title": "Mulher é agredida por homem em frente a bar de Nerópolis; vídeo - G1 Goiás",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7lb36OItL5bIB5P7XKOxZHl7S39uj6ueiXxZUtUyf_A1Du5yaMVTnc3AQmmH-og4FTkKHUcwTuQRSXMVzgLboYDQEJj5CtsGExgjNMZpdW8G8wCu-peaWV8vHIP4vVb9q9EIlvWf88SfFNY1dcGMLwNCfy1OSEAMAa7h3erzhis5ORV0TSQKqzqhyry9FIeA8PDWcGX4QtksEOtro7CBfPRLuSmYYgaVPhU2IMvNGwrPai7MNGr0LYfNyhy3JHACdmAZhrEM8fn2fJ5Cn50O5IaXm",
+   "trecho": "Imagem mostra quando homem a empurra e ela cai batendo as costas e cabeça no meio-fio, após discutirem, ele ainda dá um soco no rosto dela, a derrubando novamente. Agressão aconteceu em frente a bar de Nerópolis."
+  },
+  {
+   "title": "Ex-namorado tenta matar mulher a facadas em Nerópolis (GO) - Balanço Geral GO - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfhTpZL7bvqFWVNSt8VQ5NHJv_kVv9J-Whg5CFPTTWSG26ukv4KgGEutGick85R07pdhwQBebSk8zI6F4BzrvS5ahTZFvBy1QORXCy7sFA3xAJxUwZ9hM7sTiSVW8gR4ihHl0QS-Y",
+   "trecho": "Um homem tentou matar a ex-namorada na casa de uma amiga em Nerópolis (GO). O agressor, que violou uma medida protetiva, invadiu a residência armada com uma faca e desferiu oito golpes contra a vítima, que foi socorrida e se recupera em casa."
+  },
+  {
+   "title": "Empresária denuncia agressão de ex-marido e descobre que foi denunciada pelo homem - SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6mDhnbIIrRkduyvecqdHqUSy7pK8JnKpuW6j2z948A9MptqFg9MFJ7xFvRvoSxOyvZmnkLgXjXxVne0O4QXKbM5xHEAydP8cjyg5v-o5kXb6FYSfzPgIdPFPJVU6NeauEJfJTTHU",
+   "trecho": "Uma empresária procurou a polícia para denunciar o ex-companheiro que, segundo ela, invadiu a loja em que ela trabalha e a agrediu."
+  }
+ ],
+ "busca_ok": true
+}

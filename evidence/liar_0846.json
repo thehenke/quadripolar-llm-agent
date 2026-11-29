@@ -1,0 +1,36 @@
+{
+ "query": "President Barack Obama job creation failure black unemployment rate Ferguson Mo racial | President Barack Obama job creation failure black fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | Because of President Barack Obama's failure to \"push job creation,\" the black unemployment rate in Ferguson, Mo., is three times higher than the white unemployment rate.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQTL3nsha-0bdhH2gIUE-AciPMezqR2FRh_7YKsG0gSqREq72E9J30fR9PO_g2bDLj6vhVWs5t_5vD-jEZR9pR51F3cTSGLHbECZSjwXC24UCTMqflazSmTFLDLPo6GCXNdtZs_NktV3diFQmiTiDFQ4w2CIYgRslI-YkavkmcrK_6B0vceNXWwKli11B7TmaPXK4PyX_d7Yf6tOOFoUx1bjDffeE=",
+   "trecho": "Lou Dobbs claimed that because Obama failed to “push job creation,” the black unemployment rate in Ferguson is three times higher than the white unemployment rate. PolitiFact rated this claim False, stating that the black unemployment rate was 1.9 times higher than the white unemployment rate in Ferguson (16 percent to 8.5 percent) and that this had little to do with Obama, as African-Americans have historically been more likely to be unemployed than whites nationwide."
+  },
+  {
+   "title": "Obama's Failed Economic Policies and Black Unemployment - Cato Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1jac3LezanvQ8PAukfWJrkSrKGHYfTX5NzaJNfrDMMWWrZsKjgNqoTShq-Tf_tmb1uUGk0AUNSOLjUmRbPNETY1zrFHGMh_UVfb4d5hoh1HNBoXyd-NNr7yBN9rqkE9se-gDInlzonMLbwVcKCiKH",
+   "trecho": "An article from July 26, 2013, suggests that if one only looked at the data, they might conclude President Obama was insensitive to blacks, as they fared worse economically under his administration compared to Hispanics or whites. It claims that under Obama, adult black unemployment increased by 42 percent, and black teenage unemployment rose by 56 percent."
+  },
+  {
+   "title": "Obama's Failure to Address Black Unemployment - Acton Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbWEbdzQKaErJlesh9Bo5tZKiSZ3Q4S_IP6tmgdokElXU7w0BBoOqyWJfHWyvmZ3_8wI0k9uuXik3KG88KueOKCBQ99h-5iWVbrU6ukdHy1oxC-7D4Ra9Apm1dxjjmg0IC-IsUSDOcNLPr048ItUyILp0ZZzranYtoUg-gS5jbJd7m0_h4",
+   "trecho": "This article from July 11, 2012, argues that President Obama's policies did nothing to improve the economic standing of people of color. It states that the black unemployment rate rose from 11.1 percent in November 2008 to 14.4 percent by June 2012, indicating that the economic lives of struggling blacks worsened under his administration."
+  },
+  {
+   "title": "White House admits error for false claim on black employment - AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxJi-vdt1ZahtpeHpaJ5D42-g7Rr9-siNd5LB7VBoFm2k8mCx-QnhQIUc263rCT97aIZux6MZUM1riIplbm-qNihwuAjRI9p_qGs3p5NWj4jV9kvBsXpJNmOlaowMwJXmQplLUl4zkrPDqOge3v0acCuWLgDJS",
+   "trecho": "The U.S. economy actually added about 3 million jobs for black workers during Obama's tenure, according to the Bureau of Labor Statistics. “President Trump in his first year and a half has already tripled what President Obama did in eight years,” she told reporters during a Tuesday press briefing. But that assertion is false. Official statistics show black jobs went from 15.5 million when Obama took office in January 2008 to 18.4 million when he left in January 2017."
+  },
+  {
+   "title": "FACT CHECK: White House Apologizes For False Claim About African-American Jobs",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ8mvckkNlEU58buIYQ2quPTBJDuPnsV_SAUXXAMiVXh5tZv7V9DBoTV5UX6zQuqcHa-IUh2H9j1zAIepCQJl8VcGIfQt_T1XTl1s0NOoqUQ0z_dMSwp4K_iLpH1MfPQGHmv0H5RVr8q32KoC7IEPP81qasci4NF1fNi1rXUBTcW7GTX10IwGYkYff4WFQ7k6r8XgZBKSLun2xaeO_pYmpTIkSfQrUFaDtzw==",
+   "trecho": "White House press secretary Sarah Sanders apologized Tuesday for wildly misstating employment numbers for African-Americans under former President Barack Obama. The White House was forced to backtrack this week, after wildly misstating the level of job gains by African-Americans under President Trump's predecessor, Barack Obama."
+  },
+  {
+   "title": "White House Admits Error on Black Employment Claim",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNFf0TRR0IpBoFLRFbXggc9NL5j30jxAWa-7paWzYoxfdhYXqabEkRDb2JN6JdIUjJV1PKIhaT4nU0JgS_wyFr8YQF3kQ2G6qGdjP17N1raf2e_LM8tuSydt9OpGObuK1-M7LSKmG11SQgbX0J3DKr75oEzl-kVSW0OvF-g0NVURCNFnV6t1qqjwy4",
+   "trecho": "The White House has acknowledged error in its false claim that President Donald Trump created three times as many jobs for African-Americans than President Barack Obama. It was a rare admission of fault for an administration that frequently skews data and overstates economic gains."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Calendário Pé de Meia setembro Caixa suspende parcela pagamento adia eleições recursos | Calendário Pé de Meia setembro Caixa suspende é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pé-de-meia: pagamento para estudantes nascidos em setembro e outubro inicia nesta quarta-feira (04) | Brasil 61",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQvI0hqO-yiBPKsxiEK-yP9ALNX_1Qyc0ALCnmQafPK6wjJ8xqE6vYGnLnKlIe6nynsrfS1Q4uxZbvjlJd3s1Aj31Qpwl9NstVOxmMrpvg9c9n7JTxxjhfp9exDLLUcKv6i3a2ivftoLsZ8bTOeMF1W7j3IDXOJobegGvsm_WoX1qJ_GlUhJa1C9x6hih2pQAeAjHana6PyzUJbRG9sI4NYOWmEXj_qMcVPRHXSj5v04wymcsxSr6QxGUUO10",
+   "trecho": "A CAIXA paga nesta quarta-feira, 04 de março, parcela de R$ 1000 aos estudantes do 3º ano do Ensino Médio aprovados em 2025, nascidos nos meses de setembro e outubro. Também serão pagos os R$ 200 aos estudantes concluintes que realizaram os dois dias de prova do Enem. Os valores serão creditados em conta Poupança CAIXA Tem e podem ser movimentados pelo App CAIXA Tem."
+  },
+  {
+   "title": "Programa Pé-de-Meia - CAIXA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3JzFqByn_XkVnQdjGEMikLb0nF_1MHllIEvGg-d94VbAXgnXPNpdr4cJQtuNm4DdzPDiHdaxnkht9Gy13UWsMcWFNOgnJqkKbLNsKH0NJu1ywRqkd94JsIJBMsbxAp3AmegWQd1oP6NhD-xsYYeY0suLlZ7lhu_iJhaijjSE80KXHWQc=",
+   "trecho": "Pé-de-Meia é um Programa de incentivo financeiro-educacional, na modalidade de poupança, destinado a incentivar a permanência e a conclusão escolar de estudantes matriculados no ensino médio público. A CAIXA é responsável pela abertura de conta, se for o caso, e crédito dos benefícios para os indicados pelo Ministério da Educação."
+  },
+  {
+   "title": "Pé-de-Meia: saiba o que fazer se parcela não for depositada — Ministério da Educação",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENeAWCSIvnmIkUqfY2VFtlESQmaryySl0B11MCKrQyWUJwo3b71dw_w9x7NmRyis8jJNPyoUHTlUSKkD9kC0PiPwzcKhP3_PuneqO2U9ein4LANNalLL233E_th4BY_KPTexsQizS5Ggzkx9YdyoVgyYJrhefIFFfd_IM5zqRi47gAaDiowrRX_eedIC-274f9gbpT3WvNlS4K9BkkrAE9I7xPIP8ebf20nnBBTaWB",
+   "trecho": "Estudantes podem consultar situação do benefício, verificar registros de frequência escolar e identificar eventuais pendências que podem impedir ou adiar pagamento da parcela. Se o valor não aparecer na conta na data prevista, a orientação é consultar a situação do benefício, verificar os registros de frequência escolar e os dados cadastrais para identificar eventual pendência."
+  }
+ ],
+ "busca_ok": true
+}

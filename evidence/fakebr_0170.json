@@ -1,0 +1,21 @@
+{
+ "query": "Aécio Neves destitui Tasso Jereissati presidência interina PSDB isonomia | Aécio Neves destitui Tasso Jereissati presidência interina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Aécio Neves destitui Tasso Jereissati da presidência do PSDB - Politica - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE2Bq_8bdzenCMJsZlSD-cnv8Tw4tPQffAf2PSK-iwLYsAbnIOVCga8_uFL_KEiPrbW1jokhZ-iISNVADgjEsbZewpvi7DBwItoYaYaGrZD4uhk_ryOekRxawZJUSq51Jf7Y0R9A5sFrqkigQ5GJriZfECYrFoVO_m8MK4XpkfsjzOJhHRJj28XNgjb8MTqnhmvPwsJFfcjKqzYSaU5zFZHv3MLNJm-IoTXkXS3eBeeiouUUJc6WhV60FDN4RcwTmR9ArtLk2ytNqkTY04=",
+   "trecho": "O senador Aécio Neves (PSDB-MG) destituiu nesta quinta-feirasenador Tasso Jereissati (PSDB-CE) da presidência interina do PSDB. Segundo nota divulgada pelo senador, o motivo é a \"desejável isonomia\" entre os candidatos que disputarão o comando da sigla em dezembro."
+  },
+  {
+   "title": "Aécio Neves destitui Tasso Jereissati da presidência do PSDB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLx1v8WL1PZmpgoANrklq1r_6mNfIZ9sx5dsfK-3G3AOAUMeDsISMAmwSvscZE1HLaCJt4gUct4DB834GtuCAqBuFFuTyIONnnWVUuNwjeZJs0t_Kab_QNCgWQ4FxPr9gO-X2dFO49kCmBGiJ1UuzDdMa33gslB27MghlX8OG9vKnH4nek_htdg92csLfPRdpe_UOqsUU8ClMINX_BvtGL9gL60lEFiQ==",
+   "trecho": "Licenciado da presidência do PSDB desde maio, após ser flagrado pedindo R$ 2 milhões a executivos da JBS e ser citado nas delações dos empresários, o senador Aécio Neves (MG) destituiu nesta quinta-feira (9) o senador Tasso Jereissati do cargo de presidente interino do partido."
+  },
+  {
+   "title": "Aécio sobre acusação de 'golpe' no PSDB: 'Sempre agi pela unidade do partido' - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHs773YR9ZIIduOPD06C8hmMRBwwY5HxXVchdEnXJLCll5Z7I_fD-8jBPisw1ZYDHkTgfH10eyGW3fPIzBIF-wAxCdYqSpMEyD6AFwWCj03NvL3ty5UF7WgtwG3lKHzo6o5KoJJKHt4v1OLSDhCLFDhjRrFpdHMwV0dAWcbgdfkLKUAt_N7c8fb6wb0RNe0_HpO2NOFdCfUYNVmxwhBzoa5TvXVm_DWSIe1Q==",
+   "trecho": "2017), Aécio comunicou a Tasso que o retiraria da presidência interina do PSDB. O motivo alegado por Aécio foi garantir a isonomia na disputa pela presidência do partido, dado que há outro candidato para o cargo, o governador de Goiás, Marconi Perillo."
+  }
+ ],
+ "busca_ok": true
+}

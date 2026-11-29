@@ -1,0 +1,21 @@
+{
+ "query": "multinacionais soja desmatamento Tesco Nestlé Sainsbury s Nando s KFC Danone Morrisons | multinacionais soja desmatamento Tesco Nestlé Sainsbury s é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "UK industry leaders unite to cut deforestation- and conversion-linked soy from supply chains by 2025 - Tesco PLC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkYGrOnoiO-A2ydB2-1GrjCJkm75YeyE9B7LBePZf0q2RauS0v5dzoB4AnGV-kOJ8jOEjhf8-xyVYdWY__fXVaBECM2xhxDk22bfGGhmPFS3tyU6k2VBarxFbIC2DJWqYI86cyoMkPdN87Iw0kBSTTeeJPnmsk9lthTavcwDeK8w7raOu3F5JJ3-j2Y8a5WFp-Dr1k8py0TCGPGPXcWLMIsrY1k45NoR15NrSSf1MnorfHTuJTkZ0=",
+   "trecho": "Today (9th November 2021), leading brands including Tesco, Nestle UK and Ireland, Sainsbury's, Nando's, KFC UK and Ireland, Morrisons and McDonald's UK and Ireland signed up to the UK Soy Manifesto, committing to cut deforestation and habitat destruction out of UK soy supply chains by 2025."
+  },
+  {
+   "title": "Revealed: UK supermarket and fast-food chicken linked to deforestation in Brazil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMwzFtKD5DtD-TbjDOn-w4hXQUOyqHj5I0Yjn-Y0oj_rI59t9JobMv6ZCRxBMMAQhrMdnNFUe8mpI_K60H-mEhJd0zgv2F3GcM-U1NdyYlP20bXzudNGg68KWfcswUVt_BkmZSWNJGqwJTsntfOBeIER1RdEol6_tkgb7-GG2Y6PFdUcezqu28wBKAn8_XaUCOdGKEDTN0GIEQLMqXzFgOK-UKexdHf0gXUKLc8QwgBhNMLyCWRx9sVshH8bJEoVrDz9fd",
+   "trecho": "Tesco, Lidl, Asda, McDonald's and Nando's all source chicken fed on soya from the Cerrado tropical biome region, with an investigation tracking grain from a US company to mills supplying chicken farms for these retailers."
+  },
+  {
+   "title": "Tesco, KFC and other top brands could be selling chicken linked to illegal deforestation, report says | The Independent",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7hv3ksk18oEgxi78W3g9byjPbdZDmW_zJkTGwWiK46owF8fJiQS2E3K1PkXoEnJfh6hhzLQWuBM-XAgpb57oyAPRwAVVcxhuc7Rt8IkB-mwR5U8JGw7MwLBvrwHdxvAaw_-c6F333jnZsKFS3rIwRv73SrD01m2i5CLHomkvcsxrbOt7rIeTOeZeXEDFVUs9qxX86MxrLjwdNLowos1vIuw==",
+   "trecho": "A report suggests that Tesco, Sainsbury's, KFC, and McDonald's could be inadvertently violating new forest-protection laws due to a major UK chicken supplier's links to a US commodities giant accused of deforestation in Brazil."
+  }
+ ],
+ "busca_ok": true
+}

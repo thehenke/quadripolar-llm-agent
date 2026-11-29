@@ -1,0 +1,21 @@
+{
+ "query": "Tom Jobim Vinicius de Moraes 70 anos Orfeu da Conceição MPB Teatro | Tom Jobim Vinicius de Moraes 70 anos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Os 70 anos da 1ª parceria entre Tom Jobim e Vinicius de Moraes que mudou a MPB e rendeu até Oscar | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERYk6Ur6OxOayb6ncYpQTAXnUKObvxVfn2gS2YFD57veHFR3WSqVHYpcP9Y240oWAYcxV6vPBwwg3bpREBMPGd4CEe7z7DsfCig8sQ3dyHX-5kn_VNmsvU-7rYAn1NLWhjK8yDxGg3UlXZtjSPkNlke2wEa4JXpEtkgLWfDe2pFA7sqNkWHecgXeEV5K6xhZCuAmNPkbMqvASS-JLhVAleCv1eI3TSD37hmrxxnZRW4xJdAwqQ1BoyBCgVpGavt_5qFfLlRQWSPlv1",
+   "trecho": "Em 25 de setembro de 1956, estreava no imponente Teatro Municipal do Rio de Janeiro uma peça musical chamada “Orfeu da Conceição”, com texto do já conhecido poeta e diplomata Vinicius de Moraes (1913-1980) e música de um novato e talentoso pianista chamado Antônio Carlos Jobim (1927-1994), o Tom Jobim —que ganhava a vida tocando música nos inferninhos cariocas."
+  },
+  {
+   "title": "Clássico que uniu Vinicius e Tom, “Orfeu da Conceição” deve voltar aos palcos - PlatôBR",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1bSZ5w-1-e-E6EKNC7FiFQb-PKU66uOxTfyu2cZ0f40bXQbogNyS9wSi5V062PwBDYzV36CaWYeqDQnMrtKCNmI1xo_4RpL8JwTOFwXQtNBfzmzbfFDzN8oibXV2-qHc9GSC2aA6ST1lW4xihc31ZN35k6AVQ2lEuBG-MGTEAfiJa1LgauWgNnvAQrc0syt6VOG94lQ4lFHbu6h8=",
+   "trecho": "A clássica peça teatral “Orfeu da Conceição”, com texto de Vinicius de Moraes e músicas compostas por ele e Tom Jobim, deve ganhar uma nova versão para os palcos ao completar 70 anos, em 2026. A peça original, que estreou em 1956, ficou marcada como o primeiro trabalho da dupla."
+  },
+  {
+   "title": "'Orfeu da Conceição': há 70 anos, estreava a peça que inaugurou a parceria de Tom e Vinicius | Discografia Brasileira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGycOPlT6cIesDpl37wr-68-3j8G_drlfzL3A7nyNyhRRHSa17f7qBhUHKrx9CL_9L3IrnsOFhuysF_EbHGKpELayqupvm_ZyY8Y7DmmfcGgxks3nq_VNdSiUekUJFFUnHMCIbQX-2Nfjgy_aE5b8Cp65O_KWfS-HGQNshHNjxdnoqPQxN0Ne7cupomjY0OtO5aYFUL3XKfN6sBr0PtRy8c8zWrZpPurJO6lRD8aKO-9Xbc_qpgm211VivaJIQ80mfUCOVmn4=",
+   "trecho": "Era a primeira vez que Tom Jobim e Vinicius de Moraes compunham juntos, inaugurando a parceria que teria papel central na bossa nova. Nunca um elenco inteiramente negro, como o de “Orfeu da Conceição”, havia se apresentado no Municipal. E Oscar Niemeyer, já então renomado arquiteto, se aventurava pela primeira vez na cenografia teatral."
+  }
+ ],
+ "busca_ok": true
+}

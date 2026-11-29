@@ -1,0 +1,36 @@
+{
+ "query": "Câmara SP rejeita projeto proibir propaganda bets eventos esportivos | Câmara SP rejeita projeto proibir propaganda bets é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Câmara de SP aprova veto a bets em eventos esportivos - Meio e Mensagem",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1o_rOIwfLl4tBsuFW0-WQbch7hchKaZaoufTdh5Uo2owEmMUmi1dNOlyQnmHoi5Rp6Lpb1vOXWwWNBLp_2LKVDTrgL7eaCWFQrqlc5bpvyNkmrOq1aunE0H1IxMZYxuRlsn76TdklGQr3gLf-PIOdhKEjNiJWAVc8vNwopM8M3DCR2Kra8lyiHPsQq85VeYk2RWyFVQI=",
+   "trecho": "A Câmara Municipal de São Paulo aprovou, em primeira votação, o Projeto de Lei 560/2025, que proíbe a publicidade de empresas de apostas esportivas em eventos esportivos realizados na cidade. O texto ainda passará pela segunda votação e poderá ser alterado."
+  },
+  {
+   "title": "Prefeito diz que sancionará projeto que veta propaganda de bets em São Paulo se aprovada na Câmara - Bem Paraná",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhjPku6ek5Ca7ttUzBGEkZex1zr2Q6LDZ1MsbuLVEBrwOwaEb7uua8oit6i8-ciYaiQhcGfImIj7Fb7u6ZA_rnJaQGWm6mTpHhGSVeEzIj4lfE6r4ADQgXRztHVIt4kye7hHOgLnv4SzQ0_apSxtiams9AmLnR4U-a-FSCJpMZsmIjUGCRsYFMxJcsbnm_XQl77gjlq-GpHfYYJfBmZX1MR26pwTG1tOEsFww-AZf2dLvVBK1leJD0jPEE4-7vU996IBJh",
+   "trecho": "O prefeito de São Paulo, Ricardo Nunes, declarou que sancionará o projeto que veta propaganda de apostas esportivas em São Paulo caso o texto seja aprovado em segundo turno na Câmara Municipal. A primeira votação ocorreu na quarta-feira (23) de maneira simbólica."
+  },
+  {
+   "title": "Câmara de SP aprova projeto de lei que proíbe propaganda de bets na capital - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvOQ6QuRWvhP_w1FeFghjpmmCc_ePnXIPHET9ig6MdPa5JIIJOD3pvATNp3-Jl85ZGn6HljydXgijVfskujVCmqV7zRBGDDs1PYfMSRsxm7bPiYkKdvnROKwcNOLcfnQo6tvAgRMjB-n3JYjyOwpuaSTcfnFeu747msw5QvuSfUtLEGszNwoENbV6eOy54RMtjrv6-9jfNEEkirWUSeJaSDN8lrFjsUQwlDA==",
+   "trecho": "A Câmara de SP aprovou um projeto de lei que proíbe a propaganda de bets na capital. O PL, de autoria do vereador João Jorge (MDB), foi aprovado de forma simbólica e busca vetar a veiculação de publicidade de bets em eventos esportivos."
+  },
+  {
+   "title": "Câmara de SP aprova em 1º turno PL contra propaganda de bets - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbejl3fknrE_Ot98Vfy6RnvqSezFQ6PFZV17iHMz11U0IQKdCK9wyTH2E9wTl_cXouwQ-n6lXyMdSmBIJYHbeUpX60-dTDuPSA7XO8IwbbuVDpFn8P8WDI9xAsmDS6pmKuTTIzxdU61foG0MublWpZyPE0k3ghZTkrpy6EeSfZ3icTzo5VyHe7nl7IIIUfJDlrhdjUzYPY07yTwSoeZj3kCbWb4HTUxTzxAfMlDntg14NIVJUS1VZkqU_gvvurSDU7gdknuJB8",
+   "trecho": "Câmara Municipal de São Paulo aprova em 1º turno o PL 560/2025, que proíbe publicidade de empresas de apostas esportivas na capital; texto ainda vai a 2ª turno."
+  },
+  {
+   "title": "Câmara de SP aprova veto a bets em eventos esportivos - Meio e Mensagem",
+   "url": "https://vertexaisearch.google.com/grounding/AUZIYQGpFKB5LAj9tqQP4wkB8gKuGrR7ygQ_cnMoIDv_wAzbVDXzKmzCOpYipm60YtfmKbvy39iFh1pFL6wntDsSZ7nxLAv-1xWY28UvUZR9ydITBGcQJRMjxsjrKlGDKmy_GEatc_gMAiRBzAyrqDXh_AxoryhjgiIrQtx_wZIKwyUrlz2cK0KmFrPUhkGof_k3KjRREDlZlaDO",
+   "trecho": "A Câmara de São Paulo aprovou em primeiro turno o projeto de lei que proíbe a publicidade de empresas de apostas esportivas em eventos esportivos realizados na cidade. O texto ainda passará pela segunda votação e poderá ser alterado, a partir de debates e da sugestão de modificações, de acordo com o autor da proposta."
+  },
+  {
+   "title": "Câmara de SP proíbe propaganda de bets em evento esportivo - Revista Oeste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr7bLCj0q3u9j3KR88BxVEjYs8Yw4Ja7dEiLZzP7gaJeaWbCH5ofUhevnsMsJulhTJdwXnHnXGasoRA5X3XDVpp8LXEPA5t1NWvC9ZKRs5q6x9mvYeB-xXZ0po-Re0Mj97LEsrxSc9Pc3cU19dI_Mzw-NNolVaCdZiWgUbJNcs0ZBpEtWa88EYpJ0BTz_cAW5lS9ogMG3koYytgH9pCIbfQCMHSp7uviWk7jv0mf0",
+   "trecho": "A Câmara Municipal de São Paulo aprovou em primeiro turno, no dia 23 de setembro de 2026, o Projeto de Lei 560/2025, de autoria do vereador João Jorge (MDB), que proíbe a publicidade de empresas de apostas esportivas on-line em eventos esportivos na cidade. O projeto, que ainda precisa passar por um segundo turno, visa a proteger a população, especialmente jovens, dos riscos associados às apostas."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "query": "Ampliação Via Dutra Grande Rio concluída um ano obras 70 Seropédica Rio | Ampliação Via Dutra Grande Rio concluída um é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio deve ser concluída em um ano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPfTdUmoQt6Y47pkwhANXrC76axiuat3rkEUtVRWS6lfb3GuWSvPNlYf6rIoF4OmooeIrVwS8ZNhwOa4hG7uyvotTo1DRSYvyhdU8IDXYZF17Ib08whwhfVRZQylzsLg0yExZVefGGdlPGbKjEHLQXoO3jrFTCJ0ljHS3CoepmqHGqPor-MT8w4XJupnE_YYT4s2y6fsNPfdVo3zZWjwx2H0njbEgxx5bR",
+   "trecho": "As obras de ampliação e modernização do trecho da Rodovia Presidente Dutra (BR-116), na Região Metropolitana do Rio, serão concluídas até setembro do ano que vem. A informação foi divulgada pela concessionária Ecovias Rio Minas. As obras, que já estão 70% concluídas, são no trecho entre Seropédica, na Baixada Fluminense, e a cidade do Rio de Janeiro."
+  },
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio deve ser concluída em um ano - Rádio Master",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1i9hWSTDKnJMenUBnXjm3GnER92UQ3k1rHTGZ7YVCHdIV9_lqKQ91FhQ0aR3qpVAOXatxEeuSiSw14HmW99CSzUKGhN7VodPgqDwhSrDpl_nSu1ii4-z0jddtriFsY8UhupspHr3v7ux_CemReBHxMQAlbaqxaj5tra0rmaRnQUAZm070vcTi22S9O5IHlWJZuy7f2tNgDZdI_z9qUZUOk1TeNHkzU7uSQg==",
+   "trecho": "As obras de ampliação e modernização do trecho da Rodovia Presidente Dutra (BR-116), no Grande Rio, serão concluídas até setembro do ano que vem. A informação foi divulgada pela concessionária Ecovias Rio Minas. As obras, que já estão 70% concluídas, são no trecho entre Seropédica, na Baixada Fluminense, e a cidade do Rio de Janeiro."
+  },
+  {
+   "title": "Obras de ampliação da Rodovia Presidente Dutra serão finalizadas em um ano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbu6zaYyJYUvn1lipugABzvJpUwj6UDFqvNVnMXuDgItlI7IE82K5A6M-kIv_tnSHP4ZZW18COfySP8EajCRvvIIfAPaulN5u3Ldg8QIXmXFJm9EUfYx0Ot7Fi_wh46ijeL-CkDXJhbKo9k2bghOQj_NPhJWdtuZSbgaQlLs7UVEJGACgYH9IYlxUEuklwdk58LC2C4BzNARpVu3K6DbSkTvDTjBFcUAsU3TA5gvuAt-Y=",
+   "trecho": "Com 70% dos serviços já executados, intervenções abrangem o trecho entre Seropédica e a capital fluminense. As intervenções de modernização e ampliação na Rodovia Presidente Dutra, localizada no Grande Rio, têm previsão de término para setembro do próximo ano. O anúncio foi feito oficialmente pela concessionária Ecovias Rio Minas. Atualmente, o projeto atingiu a marca de 70% de execução."
+  },
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio deve ser concluída em um ano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWtO-vMRYpDa0RgTvW4zOKl2ZHjdH52nNmB_crIF-J_dbBDvHdrfT_10mBL-tEKTT_NH6HKUDD0pbp0fOJKlD97i3vbhJmxfzXruztosgIpm1XVE4TM3Ah0IHWthwduayWQLKDwgj5_1nHHQizg-rnSpbJTzSqPejlNva9M1ODXaDCioyAGWdFwbTcVjw88us3uH70pobc4e7oerAUrHj7jeUkYiyLpiqpAnahOxLI",
+   "trecho": "(September 24 2026) As obras de ampliação e modernização do trecho da Rodovia Presidente Dutra (BR-116), na Região Metropolitana do Rio, serão concluídas até setembro do ano que vem. A informação foi divulgada pela concessionária Ecovias Rio Minas. As obras, que já estão 70% concluídas, são no trecho entre Seropédica, na Baixada Fluminense, e a cidade do Rio de Janeiro."
+  },
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio deve ser concluída em um ano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9fwqHEhCsFyi6dTb652xT5oTYu2s977wsh_Pbl5KWy0dhpmq0bcasxcDUtnMye0CO6KA7BaSHIfYXvm7GKWgxePcYqnW_l_Qccx2T36HlH9nBWPinbuegRBUMIGDV-2HCS0GJAe80ARE6xdPkR9dNrs4XexeTzRQ2CiJ69t3T9A3EZ7TQiUvKwJpDzCI6n93be7WQSjEaZixWuoLJBINnUcjpM-A=",
+   "trecho": "(September 24 2026) As obras de ampliação e modernização do trecho da Rodovia Presidente Dutra (BR-116), no Grande Rio, serão concluídas até setembro do ano que vem. A informação foi divulgada pela concessionária Ecovias Rio Minas. As obras, que já estão 70% concluídas, são no trecho entre Seropédica, na Baixada Fluminense, e a cidade do Rio de Janeiro."
+  }
+ ],
+ "busca_ok": true
+}

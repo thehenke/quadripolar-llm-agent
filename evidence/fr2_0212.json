@@ -1,0 +1,21 @@
+{
+ "query": "nova york homem armado espingarda sede onu nypd prisão conselho segurança onu | nova york homem armado espingarda sede onu é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "EUA: sede da ONU é isolada após denúncia de homem armado perto do prédio | Mundo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB8fsKcKds8HzwLNr-EGAyk9S_R8Eip4f9PMx6rryWPpt53uNrMMlK7hBptQQkCF7AigmtKFgCpI-wlXxsXk6SdbWSZll2mKhINq7af2ScqDTni35fjNwu81SSNC5h_uUn9o46LJ8obd_CYz7u1QPrGLNyGfW2mx1iunCieJzz1DAz-2ofQytGlRX1TRi86V-3XtqQfYvBLZIpX3YIV34G8fo0imAVD4oqDvd5Wj5B7S2fCTM4VQ==",
+   "trecho": "(December 02 2021) A sede das Organizações das Nações Unidas (ONU) em Nova Iorque, nos Estados Unidos, foi isolada pelas autoridades locais devido a denúncias sobre um homem portando o que parece ser uma espingarda perto do prédio. Funcionários e delegados que estão na construção foram orientados a se abrigar no local."
+  },
+  {
+   "title": "Polícia prende homem que estaria armado próximo ao prédio da ONU | CNN 360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGECWO5F5Vy9Wsazrh2p6I7kxj_VSZOzHmG38h_gLmD5x6iMzzHwUYwnx29dAZKuXjwFaOqv5VYimJxjwXyGKDnmgQ8O88LaxS-y2MwtYf1b5lPGZqQSeTtuG5IsU5PSBAQa-CMALo=",
+   "trecho": "(December 02 2021) Um homem que estaria supostamente armado foi preso nos arredores do prédio da ONU, em Nova York. A identidade do suspeito ainda não foi revelada. #CNNBrasil Inscreva-se no canal da CNN Brasil no YouTube: https://www.cnnbr.tv/2ybMGDH ACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS: Podcasts: https://www.cnnbr.tv/2y91K4Q Newsletters: https://newsletter.cnnbrasil.com.br Facebook: https://www.facebook.com/cnnbrasil Twitter: https://www.twitter.com/cnnbrasil Instagram: https://www.instagram.com/cnnbrasil."
+  },
+  {
+   "title": "Homem com escopeta é detido na área externa da sede da ONU em Nova York",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_JbKgpuEQsac116cRPgqphiuBWZeoaXouur57USYeY76gl0xWk8eoSR_4qoNp2GkMZsrbZap-sFv9kxzS2d2nB2AHHUdzjoQehO3Cb5hQsFk9oVqGgHg9J5xEcGXUPPie8Z5FB_dZHrMbnY_FYfdxD8FpQ0iHBnaXgD6u4X6Cu0cWfbLj4lEDunWeShkoOaEBcPqJaxavv7rRX_sIiaWHYmQaawnhNRa9_CGy_QvNMatOnX6AEYckEVrBzbS9fgXoHr5f0tK9ne7X-hIlhFAd4fZObbvLYzA955Nz31OwfuYo",
+   "trecho": "(December 02 2021) Um homem armado com uma escopeta que, durante pelo menos duas horas, permaneceu, nesta quinta-feira (2/12), na área externa da sede das Nações Unidas, em Nova York, foi detido, anunciou a polícia. LEIA MAIS. 09:57 - 03/12/2021 Spielberg injeta mais espanhol e política em sua 'West Side Story' · 09:55 - 03/12/2021 Vivo ou morto? Seguindo o rastro do líder supremo dos talibãs · 09:29 - 03/12/2021 Ministro do Interior da Áustria será o novo chanceler da Áustria. \"O indivíduo está agora detido e não há ameaça para o público\", disse a Polícia de Nova York em um tweet. \"Todas as portas para pedestres e veículos do complexo da sede da ONU estão abertas e operam com normalidade\", declarou, por sua vez, o serviço de segurança da organização. Segundo imagens difundidas pelas redes sociais, gravadas por pessoas que estavam em edifícios próximos, um homem de cabelos brancos e vestido com uma jaqueta vermelha apontava a escopeta contra o próprio pescoço. O homem se posicionou na grade que protege o complexo, ao lado da marquise de um ponto de ônibus, e caminhava nervosamente pela calçada, empunhando sua arma. Diversas viaturas da polícia cercaram a região, fechando o trânsito para pedestres e veículos no trecho da 1ª Avenida que margeia o complexo ONU e a rua 42. \"Continuem evitando a área\", aconselhou a polícia, alertando para a possibilidade de ocorrer engarrafamentos. \"A área está isolada pela polícia e o pessoal da ONU não corre perigo\", havia informado o serviço de segurança da ONU. Uma das entradas do complexo da ONU, situada na rua 46, longe de onde estava o homem, foi aberta pouco depois do primeiro alarme. Antes disso, um encarregado - que pediu anonimato - havia informado que \"um homem com um fuzil ameaça se matar\" em uma das entradas do edifício. Até o momento, não se sabe quais eram as reivindicações ou os motivos do homem para cometer esse ato. Segundo alguns veículos de comunicação norte-americanos, ele poderia sofrer de transtornos mentais."
+  }
+ ],
+ "busca_ok": true
+}

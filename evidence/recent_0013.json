@@ -1,0 +1,21 @@
+{
+ "query": "clima escassez alimentar risco guerras mudanças climáticas conflitos comerciais abastecimento sociedades adaptação | clima escassez alimentar risco guerras mudanças climáticas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Guerras, fertilizantes e clima podem trazer nova onda de instabilidade para sistema alimentar global | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVJqJb6c4CH1V8fLD0lvN-b0oP3NtT9pygdgg_Fqffh-_LoMYhLJIxkX3C_pMRvhrFlgI5ZgCeGNMxVgj8IkOrX1VY-SDtSNfaC0s2qlGPfGZMxABZFRPhx7UL6q2s0hbAg7OIJHbBZw6zXBRpNesfRwojUDlqKUiJqSIKkUOVju5INaNmZsQPgF00304J6rBSHfMww2U1s0NlVO2R_d5cx6STgw1ePGDTlbvxxkhemXOBePnVI0=",
+   "trecho": "A combinação de guerras, alta dos preços dos fertilizantes, mudanças climáticas e ataques à infraestrutura alimentar pode provocar uma nova onda de instabilidade no sistema alimentar global nos próximos anos, aponta um estudo do Council on Foreign Relations (CFR)."
+  },
+  {
+   "title": "A mudança climática e os conflitos | COMITÊ INTERNACIONAL DA CRUZ VERMELHA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG4zSb3bnoklkEjly6d5H6VXUnZ8Dy0wf9AF25Dth83UirHLt90X3NOgJkOJWDQs0VXyYk3WG91ATYJD0QBbc0xZ_MCeudJdg-bxWXNMIW5_J4OfQzHqN96nG_EIzx97uhHSHNDXg5bpgAajNtlqvVcq3yA-g89pLwyZeNXClWTCUg6MWTVVI=",
+   "trecho": "A mudança climática e os conflitos armados continuam causando enorme sofrimento às pessoas e aprofundando as desigualdades."
+  },
+  {
+   "title": "Mudanças climáticas e fome: impactos do clima na alimentação - Pacto Contra a Fome",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHazZGOxmbdwi_7HBpQrBM-T7pwXcTieZ2GPv4CAz9--vuz7iT7EUzH_JtZxxQGL29k4d-yg-p-_FqtpnUeaNA66yhLYVcv3WHqNevmPpWk4-roov2D41aNUAy6IXnIGE_ultJ8s9ZP_atNqvjCBOjRHeUTUJXroK7XFe4x1HR1gDxkSZzwdpi2m6aq7uMdjCwUrho=",
+   "trecho": "À medida que as mudanças climáticas avançam, não é só a temperatura que aumenta. Seja nas secas que atingem a Amazônia ou nas enchentes do Rio Grande do Sul, os impactos são mais evidentes. Essas alterações afetam diretamente os ecossistemas, prejudicando a produção e a distribuição de alimentos."
+  }
+ ],
+ "busca_ok": true
+}

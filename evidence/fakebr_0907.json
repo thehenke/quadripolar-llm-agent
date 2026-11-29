@@ -1,0 +1,16 @@
+{
+ "query": "FUX pesadelo imoralidade promiscuidade ambiente político descrédito instituições | FUX pesadelo imoralidade promiscuidade ambiente político descrédito é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Senado Verifica: confira boatos desmentidos pelo TSE sobre as eleições",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz-X1kwMTCGntlDgqfuSgT15Yx-ZMxiyiYHYFd0i5LAbX2WZuRAJvrqyjHK-2zlJllLXihSN_tvukGdyB__WJAXUCY5M8ZTAI87a6kacaihE3XTyMk3A8EsmsIc-uQSduEoVNHJlMZgBkSSsZv_FvT5NJCuc0nPTAAG7VLo0SlqTCK7p5_u43MDzHELQvVOix5dMJriN_0Y60fNyBhXt93berTttzVBf61m5lSctciYI0_BA==",
+   "trecho": "Fato ou fake? O Senado Verifica desmente informações falsas sobre as eleições que circulam nas redes sociais. Um dos boatos mais recorrentes é sobre o voto nulo ou em branco."
+  },
+  {
+   "title": "BEHIND THE SCENES of ANDRÉ MENDONÇA in the MASTER CASE - CAIO COPPOLLA - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJGq-ZoxXvov0DiqdU1evHFLi6UOAD-BS8-9eneYCxtqYoY58tQ5POfdc2nILwWFh2yo6TKGN6cLkuRdiIGw_EcJr2X_nwGTH57IcMJbwfXC3CQYw3MStjAz7Sw5tYP-IrRbAocg==",
+   "trecho": "Comments · EXCLUSIVE: Supreme Court begins opening Vorcaro's 'black box', reports Cristyan Costa · TSE President Dismantles the Suspension of My Campaign! · Mendonça enquadra Moraes por abuso de autoridade e Fux garante que não vai recuar | SEM RODEIOS."
+  }
+ ],
+ "busca_ok": true
+}

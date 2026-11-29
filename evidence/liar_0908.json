@@ -1,0 +1,21 @@
+{
+ "query": "immigration bill Obamacars motorcycles scooters free transportation policy | immigration bill Obamacars motorcycles scooters free transportation fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "‘Obamacars’ for youths in immigration bill? Pants on Fire!",
+   "url": "https://www.politifact.com/factchecks/2013/jun/26/breitbart/obamacars-youths-immigration-bill-pants-fire/",
+   "trecho": "“Breitbart News has learned there is a provision included in the immigration bill that could be used to give free cars, motorcycles, scooters or other vehicles to young people around the country over a period of 15 months after the bill passes,” the story said."
+  },
+  {
+   "title": "FACT CHECK: Immigration Bill Provides Free Cars, Motorcycles, or Scooters?",
+   "url": "https://www.snopes.com/fact-check/obamacars/",
+   "trecho": "The claim that the immigration bill includes a provision granting “free cars, motorcycles or scooters for young people” stems from a very broad, speculative interpretation of one sentence in the jobs plan portion of the Hoeven-Corker Amendment which generally directs how the job plan funds should be used."
+  },
+  {
+   "title": "politifact.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE1psRpmneGjCrBnT0k9HuyUnShqfVVpfwL9MmncYtqGY1I_r65b_yLSVveL1iBImsU0Cp30lwDiYdiPB_GW7o0iKiCjJL_u8SLcVrpErfdC7XGwah47tLeXZElav2yHIYiLNr-PF8AaGZQecbbHcI91WFq0N6cfRiwyighDA41d95AbzDjSrtY0mCmzXNuXKuW3PGlYPOh9wuyuXsYHnorztp1M03icsf",
+   "trecho": "```json [ { \"title\": \"Does the immigration bill include free 'Obamacars' for teens? - PolitiFact\", \"url\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE1psRpmneGjCrBnT0k9HuyUnShqfVVpfwL9MmncYtqGY1I_r65b_yLSVveL1iBImsU0Cp30lwDiYdiPB_GW7o0iKiCjJL_u8SLcVrpErfdC7XGwah47tLeXZElav2yHIYiLNr-PF8AaGZQecbbHcI91WFq0N6cfRiwyighDA41d95AbzDjSrtY0mCmzXNuXKuW3PGlYPOh9wuyuXsYHnorztp1M03icsf\", \"snippet\": \"PolitiFact debunked the claim that an immigration bill would include free cars, motorcycles, or scooters, labeling it \"Pants on Fire!\". The rumor originated from Breitbart News and was discussed on Fox News, suggesting a provision in the immigration bill could be used to give away vehicles to young people. Senator Marco Rubio also issued a press release to debunk the \"Obamacar myth,\" clarifying that the legislation referred to \"transportation services\" like bus rides, not goods such as cars or scooters.\" } ] ```"
+  }
+ ],
+ "busca_ok": true
+}

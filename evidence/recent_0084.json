@@ -1,0 +1,11 @@
+{
+ "query": "1 4 alunos melhor desempenho Enem anuário formação professores 82 2 abaixo | 1 4 alunos melhor desempenho Enem anuário é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Correio 24 Horas - Notícias de Salvador, da Bahia e do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBwfxZClCaOk_cfQJ4JCwx8h5Zdc1CeTboM4TxioNjXE7ihF5ojw5ED2qCCQr4EJhM4ffeDm6wCtTAxc4_HDb9gNiSixP1pHv7yo2Kb0l5QhM2XTTSmKPKHUFrxNA=",
+   "trecho": "O Jornal Correio está presente em todas as plataformas digitais, com notícias sempre atualizadas e relevantes de Salvador, da Bahia e do Brasil. E há 3 anos consecutivos é líder em audiência entre todos os portais baianos.\n... “Homeschooling” ou IA: quem vai tirar a educação do buraco? \n\n  * Esportes.  \n  * Entretenimento.  \n  * Brasil.  \n  * Mundo.  \n  * Colunistas.  \n... Assine.  \n  * Clube Correio.  \n... Anuncie.  \n  * Política de Privacidade.  "
+  }
+ ],
+ "busca_ok": true
+}

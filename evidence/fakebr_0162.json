@@ -1,0 +1,21 @@
+{
+ "query": "Ministro Fux sugere temporada Papuda Joesley enganou MPF imagem país | Ministro Fux sugere temporada Papuda Joesley enganou é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fux sugere que Joesley e Saud passem do \"exílio nova-iorquino para o exílio da Papuda\"",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCOTUBkcGbgh8lemrgps30DxTaaq2xoAAkBPDqMwEKzGTF4ix9nwsUDz-WTvacWmRZJO6DEN6OWQI6ahpr-u6o7ySEP9IqiAy5SgUefN83XsKybU3s-bu2qjcnhF8LZl6abpZKcl2dkw2r_h6rhfPXRrIsYuwS7FqF8a0pxr813VjEAMCY3FJykoaglaJD1UvpXL1pY31ITm29c-EaM_It2m4JJ8sCw_fMrIbEaVE4Snnii_CXFnR-J7FvKdKJHQc=",
+   "trecho": "Um dia após vir a público o áudio gravado de uma conversa entre o empresário Joesley Batista e o diretor de Relações Institucionais do grupo J&F, Ricardo Saud, o ministro Luiz Fux, do Supremo Tribunal Federal (STF), sugeriu, durante sessão na Corte e diante da presença do procurador-geral da República, Rodrigo Janot, que os delatores da JBS passem do exílio em Nova York para o exílio no presídio da Papuda."
+  },
+  {
+   "title": "Confira os últimos desmentidos de notícias falsas feitos pelo STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7trYUTBdcX3T6wYQoeVqx1MJIYda8DT1lEMywh3m7v0DaqMcONzKq9PRFjOBfkaMEjn4SzsPUaUjKsBF8AMlhZf0zFR-VXa5kc3vD5HbZRp1RPrg0Eaj-_zCEFhOiDJE_fF2zGn-Ts8JqcLp-QlnwnTtSI-tl4R4Cax5aCBxL-CkqYYQP7CLzCeylh9m9Z7r6sbmvrAVaYYz-0xhW9Pt2DcHsiq6I",
+   "trecho": "Para alertar sobre a importância da verificação de informações suspeitas, a fim de evitar a propagação de fake news, o Supremo Tribunal Federal (STF) lançou a série “#VerdadesdoSTF”. Confira abaixo as notícias mais recentes: 13/6/2023 – É falsa informação de que ministro Edson Fachin é dono de prédio em Santa Catarina."
+  },
+  {
+   "title": "Luiz Fux: Eleições podem até ser anuladas por causa de 'fake news' - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsiF8BJdKqgfh3RRV1E3y8BnrbzG-p4cmKXMkD3vPiC9CMpXnDmWXdbHyWsTZ26Umh7YZ8tonVejMRw3su3Sp9BKiUaSedAPXrBRjjuBNuJFEiCLGBQ-0u-0nzpzfgM0ENApWFTG9iJPmiGAJqrcb6YUpaOPCXNpFmdG_tsdHiyQ44ozZmgHHVyrfGxOMTO-tl4R4Cax5aCBxL-CkqYYQP7CLzCeylh9m9Z7r6sbmvrAVaYYz-0xhW9Pt2DcHsiq6I",
+   "trecho": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux durante o fórum Amarelas ao Vivo em São Paulo - 24/04/2018 (Antonio Milena/VEJA). Continua após publicidade. Luiz Fux: Eleições podem até ser anuladas por causa de 'fake news'."
+  }
+ ],
+ "busca_ok": true
+}

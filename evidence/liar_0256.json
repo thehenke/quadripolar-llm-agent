@@ -1,0 +1,21 @@
+{
+ "query": "Adam Hasner 92 2 million earmarks requests congressional spending record | Adam Hasner 92 2 million earmarks requests fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "George LeMieux attacks Adam Hasner's “over $92.2 million in earmarks” - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEImIXOE4U6XzDaHmSkZUFwqPtEJ8oKSKZF2IFw9JGLRdFwOtfJ88tY80q4JmTbHm7Iq-h9ZL3VoL2XTGotVa8XEGMv1HnDZxVdLi7gGKmAxp_UBSr9XMNP61a3_paFOMbuhWNvRZS12b_ZI3ipPy-MTh41I0XRh0AuUPHnTs8x0VhDZ0abHYxld6UaeCvwuL1PUQlXR7G9c6pjkPAwiV8_fVkRt8t8iyMI99Q=",
+   "trecho": "LeMieux's campaign says that “(Adam) Hasner's record includes … requesting over $92.2 million in earmarks.” On the numbers, LeMieux is right — from 2003-08 Hasner requested $92.2 million for projects through a process called Community Budget Issue Requests."
+  },
+  {
+   "title": "Adam Hasner - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUead4PaNaGomG9Wq4EsKGZ5YCKvaVS3kZxca4E8NJkQoGQ0glu-rEeGciHl3gb1joSC533MXi_PLWNyJN8c-FJ7wMhkpDoVQKHsiZT9DddDPYB2DaBbyNS63xOkQj",
+   "trecho": "Adam Hasner is a former Republican member of the Florida House of Representatives, representing District 87 from 2002 to 2010. He was a 2012 Republican candidate who sought election to the U.S. House to represent the 22nd Congressional District of Florida."
+  },
+  {
+   "title": "Adam Hasner - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD1-6IicrzwEuLh7fD4GUsdasUWhmUBHJMnrZKXPgSYYyFwcESVVA51rMVVkecsiXIwK6nEfxCp_rZvTCHcnGCuOYpsBCtXZsfDVAGs6OUJYwfPbNCxuzI-ifn2m5YOSGUORmL",
+   "trecho": "Adam Michael Hasner (born November 25, 1969) is an American attorney and politician who is the eighth and current president of Florida Atlantic University. Hasner served as a member of the Florida House of Representatives from 2002 to 2010."
+  }
+ ],
+ "busca_ok": true
+}

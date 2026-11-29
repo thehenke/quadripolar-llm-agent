@@ -1,0 +1,36 @@
+{
+ "query": "highest economic growth decade 1960s income tax rates 90 percent | highest economic growth decade 1960s income tax fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The myth that America prospered after WWII despite extremely high taxes on the rich",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkCRjkd2A_38LqjXVfzT-BWCmWNDWeVhDrJe9FDSd2L2PcfJQTmoHWidNef1tZt-yaer8cDD9EqL8TEybnorz7D3gqYGQY3k9xNq-XM88COlL3rxStXVHvxEhMgqSw7xvhFkqCCEV1RyC3W9xIE0a5wp5hQoKru0WGLAYL3tPC8bmhHYzpScYyWAQtlgt88-6UBsiEuSEzDWhOdD8_HuVnYvur5NeRJKW2V0Tmp0I=",
+   "trecho": "In the 1950s and early 1960s, the top federal personal income tax rate in the US was a horrendous 91 percent, after which it was lowered to 70 percent. The growth rate in the 1980s was higher than in the 1950s and 1970s, though substantially below the growth rate of 5 percent following John F. Kennedy's 1964 tax rate cuts of 30 percent."
+  },
+  {
+   "title": "The Two Decades That Created Our World's First Mass Middle Class",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-ZAx6eP44ISf55Z5M1ZebAOj0vY6ATDaY_h9gP5sxKcY-hgy22huaNqWd297KubV9OkOAZR7JevFQvqlJfGYnulqkOJ-JRbo6MTVAes822IbRPe5wWCy6FKHNoStCUdvndWlpMe_e1z0t-dlKg6fmto_9HbKUYfnmjpdm_Sj-R2Ka1cIDyqy10q1YJCNHPQ4y-w==",
+   "trecho": "Between 1940 and 1960, the federal tax rate on income in the nation's top tax bracket consistently hovered around 90 percent. This home ownership surge, the two economists posit, rested in large part on an equally unprecedented surge in worker earnings. Median annual incomes in the mid-20th century “nearly doubled” as Americans realized wage gains “both large on average and widely spread across workers.”"
+  },
+  {
+   "title": "Historical Income Tax Rates | Wolters Kluwer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnwW8CCYhDkX4uAlbWxfp9Zm3OmZbBD9g8WtUTvZ_lom3VqukhbuNZ2GFcpcBdXjj0fCGSt6neJb_S7xmGoRfIV29o5KcbHxRo2OEDd1FQ-uKcrDUmcNp0oXl7AJKCxz9T58cilSWdVNLQs2HsNh2iOLJuXrYaFVUmmVEQc298X3nG8FxrEVXy7LsLwk44xEaOgq-w8LX3jT4=",
+   "trecho": "The top income tax rate reached above 90% from 1944 through 1963, peaking in 1944, when top taxpayers paid an income tax rate of 94% on their taxable income. Starting in 1964, a period of income tax rate decline began, ending in 1987."
+  },
+  {
+   "title": "The myth that America prospered after WWII despite extremely high taxes on the rich",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5iA_D18echi1jfVkjZyI7OI1ZWi6Vq7J48-Ywa76EQtv8ZnHlUOMGCxO_UxqiPP8gsVPKUu0u-Vh8cWTl19ejETMrU-tSwExs_JeOS-MvMkOUpxlf51jfnGC2GBx0oUC6LH24u4i6Qn09AzMWKkM6e-yNbLPbP3tK9X_lSmPeNLFYHTjik3SVPiXOxekZXL2BqMJWOTRzivi5YqKB3g88mfDj6P7PD1KKohuePLg=",
+   "trecho": "The myth that the US experienced strong economic growth when the top marginal tax rate was high is false. In fact, the top marginal tax rate was only nominally high because there were so many exemptions, loopholes, and deductions."
+  },
+  {
+   "title": "Debunking the myth that the US once prospered despite extremely high taxes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfXZREJnEYFrlDkyK3QzF2JmvZ-gUfO0ZxbabvMfb-a8NTm8-JgUV3-p4CAkkAQ1HktjAHiSgvFxEE3CkMYTtG6fxTOPXmdoe0k7W-onMSu6WjToPW4byZ6TwpSBYBcP2bdoySwppEw5FummobyvEUQ7w3fHI_QppmO5ynyA7JkIY2EkKdRpup_ctYMiDuSA05m2yOI6ozBRslXkzl-JyUt63oB6H8NglO50YIBpPLpph8oUNAKOkR9SShLcUZJe6rpYoUZ01OzfW7zb4Bof8=",
+   "trecho": "The myth that the U.S. experienced strong economic growth when the top marginal tax rate was high is false. In fact, the top marginal tax rate was only nominally high because there were so many exemptions, loopholes, and deductions."
+  },
+  {
+   "title": "The Effect of Individual Income Tax Rates on the Economy, Part 4: 1950 - 1968",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbYSL4eqdwvHdt_OCH903odbS8hUolknTR3nnv4m5Bby-lbNVMFbPycl2WSPcq6zLq6IZZ_-s-wWxT4N76L3xjrHYmR6j16QzEzw0HtERUz7PIWuRmc7W5isijNc5YzMgKdKbsSb96qqji5IArX5ovJlZThZapSIB_EpHdYDTPNaTrK_g1SXRtHnQn1o1tNAz1zBmRQZ4sVP5CyED1BC7M2Q76KAmcS8X67U8=",
+   "trecho": "The average of the annual growth rates of the 1961 to 1964 years when tax rates were 91% was 5.41%. The average from 1966 to 1969, after the tax rates were dropped, was 3.49%. This is not consistent with the myth about the Kennedy tax cuts leading to faster economic growth."
+  }
+ ],
+ "busca_ok": true
+}

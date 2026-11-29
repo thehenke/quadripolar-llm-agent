@@ -1,0 +1,21 @@
+{
+ "query": "Venezuelanos pró Maduro agredem soldados brasileiros Brasil território boato | Venezuelanos pró Maduro agredem soldados brasileiros Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Venezuelanos pró-Maduro agridem soldados brasileiros em nosso território #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3Wowza0mlcRRWIdZSfD-ysuUw4562KKOiI15ZOpt6kdiwk_3H0vXRlS7Dov2Qz5frREbNZK8n1Pj2e-SVE65vMwOC8z2_A1ghPPuFRcFrFxSV3Wq8vnQDKMhsU4TqMF5cv6RaEQDM0eKfitt49KluaLLzZGKWthPFSHYE-pMgGuNJX-SUCtwlKAZqLZFhRgajYA==",
+   "trecho": "(August 30 2019) Boato – Vídeo mostra ação de imigrantes venezuelanos pró-Maduro agredindo soldados brasileiros em território do Brasil."
+  },
+  {
+   "title": "Tiros e agressões de tropas venezuelanas atingiram o Brasil - Revista Veja - Assine Abril",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDHvvx1E4aNTbO9zUSj2OBDnSDw8wtQUrXLwpL9ECAlvKLoQtY_GpOXdVlGIipsjzzia0LhdFDs5u90njfDeO0k_dGkUyOb0pnCb8qiy_GSXZAoMpoFGi9C76IDJAYj20XS66OgSdYAHR28Ss_awL4qO5JJqxjHWDjJiUqBCoFklMIPWxglIUGkgvDSXoIt4EamtB58nQ9",
+   "trecho": "(February 23 2019) O Exército brasileiro registrou que tiros de armas de fogo e outras agressões de militares da Venezuela atingiram o lado do Brasil na fronteira neste sábado, 23. As tropas da Força Armada Nacional Bolivariana (FANB) tinham como alvos manifestantes, do lado venezuelano, que pediam o ingresso da ajuda humanitária do Brasil e dos Estados Unidos."
+  },
+  {
+   "title": "Militares veem agressão ao Brasil e dizem que Bolsonaro deve se manifestar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6uvmM3D-V5-7hNjHfsQDgNhZFzBWspXS0dspUO9pzXD7kdq-SyrsJ7odzCPFV8aCkJUsfWSTDPRYLNkW18zENfS2G6L4T7NxXmCBqL058v4gRQTfElXb2Fjw-4mhoXycqBqmCgDtX8GvQi6WNJnFF8QSdTPkGREBunBqTIyQBxwUT-SshND1ribCKOJuTV30WOZnWaGyoWh74BGNBuYdgqibFoLmDYXFAv2CMVJc0t0uH5G1wIxWDECIu6QxnKaMIKBwpnc9O",
+   "trecho": "(February 23 2019) Depois do confronto envolvendo cidadãos venezuelanos radicados no Brasil e militares da Guarda Nacional Bolivariana na fronteira entre os dois países, neste sábado (23), as primeiras impressões de oficiais do Exército envolvidos na operação de ajuda humanitária e integrantes do pelotão de fronteira do 7º Batalhão de Infantaria de Selva (BIS), responsável pela segurança, são de que as forças venezuelanas “agrediram o Brasil”."
+  }
+ ],
+ "busca_ok": true
+}

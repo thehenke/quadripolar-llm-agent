@@ -1,0 +1,21 @@
+{
+ "query": "estoquista preso troca tiros polícia morro salgueiro tijuca Rio Janeiro prisão irregularidades | estoquista preso troca tiros polícia morro salgueiro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "'Fui tratado como cachorro', diz estoquista solto após prisão por tiroteio no Salgueiro | Rio de Janeiro | O Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE91odeelIlIkevPSZch6miQDNDWhaNKmpPsMoF9W7_NGdvJ3MkvIM-vDvqp_VFTr4J4OU7OVq3uFZ8acg7gh9wOdmnyBSrWb2tRD0KMZmCl4oSzXD1v_LU3HwmrhiDEyg7YPnSNvhs5vS1VyaTjE7fOXUl3Sg6TJkFSrSSGWOHnpoo6F-cBNeCSiSy8iWdrSmOgFOBZOsAqlyoY1j9r7rukhMErvE4AMQ-IhCNBSinw1UljfZX8JWcsk1Alg0RTKsSqcjvnurxqXVp3Q==",
+   "trecho": "'Fui tratado como cachorro', diz estoquista solto após prisão por tiroteio no Salgueiro. Tiago Marques de Oliveira, de 28 anos, relata os dias que passou na prisão. Ele foi acusado de ter trocado tiros com PMs no Salgueiro. Justiça não viu mínimos indícios de que ele fazia parte do tráfico e concedeu alvará de soltura."
+  },
+  {
+   "title": "Estoquista detido acusado de tráfico é solto do presídio - Meia Hora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPODs4qLKJlZuDzfBfoVQMrWVqu19mViDdl-hDaqtU1oPmI8kXFPbXFf4d0IITCJSredj8nPoRc_ZBIP7ha1CRyuHOfAtmdgHmtbCkcodWYJ7iVJGuCIwUC0e9deGI_zV3ct653Vyx4kMMJBcxS3Hc-8fEKfS1t39LochueFR9nEGnM8IwBZHgTlPDimRRyGlcmfyWa7J-abMZTsPMZztdr2ylOMhT1dj3ig==",
+   "trecho": "Foi solto, no início da tarde desta quinta-feira, Tiago Marques de Oliveira, de 28 anos. Ele estava detido no presídio Tiago Teles de Castro Domingues, em São Gonçalo, desde domingo. Tiago Marques de Oliveira havia sido preso após confronto entre policiais militares e traficantes do Morro do Salgueiro, na Tijuca, no último sábado."
+  },
+  {
+   "title": "Família tenta provar inocência de estoquista ferido e preso em ação no Salgueiro | Rio de Janeiro | O Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxKodrC07vqTtGMZdwnSbLI0soDUGowR5-ZMzkLyQKZF6eKHSsxeAU3eCMkEwnXF8_iQc7PVCxBEOzwXQw9lDBejoVAZyCfQIFlKO0FnS6FpQ6tasaVxrAMQ-IhCNBSinw1UljfZX8JWcsk1Alg0RTKsSqcjvnurxqXVp3Q==",
+   "trecho": "Familiares do estoquista Tiago Marques de Oliveira, 28 anos, ferido por estilhaços durante um confronto entre policiais da Unidade de Polícia Pacificadora (UPP) Salgueiro e bandidos no Morro do Salgueiro, no Andaraí, Zona Norte do Rio, afirmam que ele foi preso injustamente."
+  }
+ ],
+ "busca_ok": true
+}

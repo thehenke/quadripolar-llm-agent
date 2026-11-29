@@ -1,0 +1,21 @@
+{
+ "query": "deputado Francisco Floriano DEM RJ recesso parlamentar Instituto Nacional de Traumatologia e | deputado Francisco Floriano DEM RJ recesso parlamentar é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Escutas telefônicas envolvem parlamentar do Rio com esquema de desvios no Into, revelado pela Lava Jato | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGya35xEqkJKL6Vpwv9sZmJmu7aBdZrRDtqBNqzfNhTZTVD0se_E1G5xK0wbuAFTrrrPHp-svWobF6IvkxYWbipBdrjRPKjJpkMBdFkWJEx_B701VGfWUaN01ZJe57ws76hVk8heB7HUmR16TuklA3j8WTQERQsTmUJlQf9PS0wMDQ4ywYujfT9X0iriT6iddTOWeXvfM_K9Luur1HX4pZFrsVuAvKyHEFcNprxoZR8CJoki00EkMy4z18ycqHrSF-bdqPMn0DwuZQyvLKNTDzMiFkcC5g4",
+   "trecho": "O RJ2 teve acesso, com exclusividade, a ligações telefônicas que mostram como o esquema de propina do Instituto Nacional de Traumatologia e Ortopedia (Into) continuou mesmo depois das investigações feitas pela Operação Lava Jato. As gravações, feitas no mês passado com autorização da Justiça, envolvem um novo personagem no caso: o deputado federal Francisco Floriano (DEM), integrante da bancada evangélica na Câmara Federal. Ele nega qualquer irregularidade."
+  },
+  {
+   "title": "Francisco Floriano de Sousa Silva — dep. estadual RJ 2026 - Plural — Jornalismo independente de Curitiba e do Paraná",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUf2KEv9NFlgOVyC7RCzqDEglxW76mq4nWP3t0devVHvNi7djV7ylXEH6pKnP6J-Or2ftBOtXAcO2JGggGCLtM6plE0NXMNfq3cQVJSj-Aqh8nJN8zur6iqnf63V_VpYsOYGB35DT3JXnuYKfdzQnpyWL-m6dr",
+   "trecho": "Conheça melhor Francisco Floriano de Sousa Silva, que disputa em 2026 uma vaga de deputado estadual do Rio de Janeiro. ... Francisco Floriano (MDB) é candidato em 2026 — disputa uma vaga de deputado estadual do Rio de Janeiro, com o número 15800. Ele tem 67 anos, declara a profissão de publicitário e tem escolaridade superior incompleto."
+  },
+  {
+   "title": "Ex-deputado Francisco Floriano é investigado por corrupção no Rio - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAXD11pAyCxlBGiV2Rrruy8DUdiKpMoPeMtsFKzkGJAp-tO_XfLeT-UtQYuwHUoV_luXf5_L4GMbiDn7Kj5xvlAqwa9Q1y8K77x0Bg02H_Ix7a1v7byvJSulrJHIua-Rw61kF1jw==",
+   "trecho": "No Rio de Janeiro, a Polícia Federal cumpriu hoje (9) oito mandados de busca e apreensão numa operação que investiga o suposto desvio de dinheiro público do Instituto Nacional de Traumatologia e Ortopedia, o Into. Foram confiscados computadores, documentos e dinheiro em espécie. Segundo a investigação, o ex-deputado federal Francisco Floriano fazia parte desse esquema de corrupção."
+  }
+ ],
+ "busca_ok": true
+}

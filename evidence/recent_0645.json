@@ -1,0 +1,36 @@
+{
+ "query": "Gestão Nunes concessão praça Roosevelt valor mínimo 72 naming rights São Paulo | Gestão Nunes concessão praça Roosevelt valor mínimo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Prefeitura reduz em 72% lance mínimo da Praça Roosevelt - Correio da Manhã",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPdgAlEilyhmgfDfoL65pG3_ISykqRbVSRGdliZdHWyhNo5Htg2V_Exzmzk_l7la5fVVgcP2UVCo7rvpRfneaPHp_Jno0lhDOibbBEtDFrrr599hyCEiXdU_DwwGw02rq3xU2mdAXrJfpf97j2pJBl46mRgUZIC6PkrYfFQ1TAJm8euzCH5VqO8L4iOv8fVU6uuGCHLqGzU4_mTx4DnZY4SBOTzRlZZBfPORCGS3Gqyy5A4lgDQeUg2CEA=",
+   "trecho": "A Prefeitura de São Paulo reduziu em 72% o lance mínimo para a concessão da praça Roosevelt e de áreas vizinhas, no centro. Segundo a Folha de S.Paulo, a outorga inicial passou de R$ 2,96 milhões para R$ 823,31 mil. Ricardo Nunes autorizou a publicação do edital na terça-feira (22). O contrato terá duração de 20 anos. A nova versão exclui a associação de marcas ao nome da praça e proíbe eventos fechados."
+  },
+  {
+   "title": "Gestão Nunes reduz em 72% valor mínimo da concessão da praça Roosevelt e exclui naming rights - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWZqhTSHhvEu2CKVHqI6OsbJUVQAWAX9dB6dfE6CHKEwqa1yg9JJbDHsfm_S3lJBgbt7yqXkbK6GsAhCrMdjO7MAVStiHWBDNTv3h9RFHHWDCKSvEsq3g2prO-3pEOqhfGF7HaIBegKrjkiXsCF8R9TCBbr_2smYIwz5-iL-5Lye2A6e22lMyIQvuvTm82tOU3sviHBMwYVAQNlPjHgd-LUo-TgmZa9InN1bwnQcpeBPHhlPy17OfTnmBVMlt3no6_hw13jzE8ujpqg5cE5g==",
+   "trecho": "Prefeito assinou despacho que libera concorrência pelo popular espaço do centro de São Paulo por 20 anos."
+  },
+  {
+   "title": "Privatization of Praça Roosevelt: São Paulo City Hall proposes concession and sale of naming rights - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd_VzYw-rlD05pvtRyIun7DFg0GgyOzRb8jIOPqQx6xxYnY-4Luzz4oRr5LpFLydu1XdECIDHLhcZMnYI7FpdhfJLabMFiaPc1oo-qXjaU1rFiIO_hCMfEh3AGJwlC_7oU3AQlkHU=",
+   "trecho": "A Praça Roosevelt, um dos marcos do centro de São Paulo, pode passar a ser administrada pela iniciativa privada. O repórter Pedro Fagundes detalha a proposta da gestão Ricardo Nunes, que prevê uma concessão de 20 anos para o complexo Roosevelt, incluindo o estacionamento subterrâneo e áreas adjacentes. O projeto permite a venda de \"naming rights\" (direitos de nome) e estima investimentos de R$ 8 milhões em reformas, como a ampliação do cachorródromo e melhorias na drenagem."
+  },
+  {
+   "title": "Gestão Nunes reduz em 72% valor mínimo da concessão da praça Roosevelt e exclui naming rights - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEJX_Nwu49CsMEYvAklf3s45bVEOQSp8h3MuoOc5uO4wHBLnPfbOpfbHpRc7l6yb-gxgh77I6q7aF5OYmmi2iC4fi1iaz-Ec0AikHQxH_7hyU7QKlOYeiCofbNhWR67Y1NEfeNd3p304b2GggmTcRiJdsmTcsmV1vQ5wxHnOt0F3MNQ3Nm92NidPW4I2aAu-agqqGV0BdZKOt7L-uE5jtahh0z0SuUT16vWsZpmx9pJ8yO-wZP_tZ2dqiXycO00tXYIXvgD6xV2Qc7heCCmA==",
+   "trecho": "Gestão Nunes reduz em 72% valor mínimo da concessão da praça Roosevelt e exclui naming rights. Prefeito assinou despacho que libera concorrência pelo popular espaço do centro de São Paulo por 20 anos; Proposta tem oposição de uma parte dos frequentadores, vizinhos e artistas do entorno. ... O prefeito Ricardo Nunes (MDB) autorizou na tarde de terça-feira (22) a publicação do edital de concessão da praça Franklin Roosevelt e espaços adjacentes por 20 anos. A nova versão da licitação retirou o aval à cessão de naming rights —acréscimo do nome de marcas ao do espaço— e não permite eventos fechados. Outra mudança foi a redução de 72% da proposta mínima pela concessão. A chamada outorga inicial mudou dos R$ 2,96 milhões indicados na consulta pública de junho para R$ 823,31 mil na nova minuta. O vencedor da licitação será aquele com a maior oferta."
+  },
+  {
+   "title": "Gestão Nunes reduz em 72% valor mínimo da concessão da praça Roosevelt e exclui naming rights - Repórter PB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVBmvurYLSwFKoFPi1sFyqWbCdKiOndZJ4yeuGsqEbZZJ0MYTjBD6_ob1HyfIrR4lI1Jx-bQpXOrpWoAcsCbQNWScX_Uy9K42IFI1N78sCtHXO93S_IVRUZbqaQdumEvh1GslFU9LZEvfLlREi6q9YHLYI9UxKxFj9DbFaWqEnGRZojth5Zr6ZAK3L39-vQKTneNr5PX1KufkIMqwsSTtp6zTnbdbOCrVHN84uDsIcANwP7bob1GHYlINgnFLuUpjIZHaJ34GH_QS5DT_WUDPEQZlbY88ZtlS1bbE=",
+   "trecho": "Gestão Nunes reduz em 72% valor mínimo da concessão da praça Roosevelt e exclui naming rights. Folha Uol. 23/09/2026 às 13:51. Imprimir. Compartilhar. Tamanho da Fonte. A-A+. O prefeito Ricardo Nunes (MDB) autorizou na tarde de terça-feira (22) a publicação do edital de concessão da praça Franklin Roosevelt e espaços adjacentes por 20 anos. A nova versão da licitação retirou o aval à cessão de naming rights -acréscimo do nome de marcas ao do espaço- e não permite eventos fechados.Leia mais (09/23/2026 - 13h51)."
+  },
+  {
+   "title": "Gestão Nunes quer conceder Praça Roosevelt, em SP, por 20 anos e liberar naming rights - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEyOUWK8wX2RA_YfvoadJZOz58T03Ld_h91Ut7tn_LQzCZl0-JC_cf-g0UBMk3M5bfGznxKNhLlDORZCHS5Ti6EJFHIVpQ7qQS1jFufSPHCpHcMWk0BZclZ9XJ-0EYnBhcOE94Me2T6t-fIniRILi9hpcFn2EliP0m9f3PmO0S8CTuDe12yMTcCe_tOxq3OdgClDaSEqL-wtw_yx3M2cnoOGr-c0KqRgvViZ7VgmE13KxrLFGfThAgRH0dxYZ3Oz5DSScfx2zzqcsd6M11",
+   "trecho": "A Prefeitura de São Paulo pretende conceder a Praça Franklin Roosevelt à iniciativa privada, com contrato de 20 anos para a operação, gestão, manutenção, exploração comercial e \"ativação sociocultural\". ... O pagamento inicial mínimo estipulado é de R$ 2,9 milhões. A concessionária também deverá arcar com um \"aluguel\" mensal de R$ 1.234,00, além de compartilhar 10% da receita bruta semestral. A proposta ainda é preliminar, com abertura de consulta pública veiculada no Diário Oficial desta quarta-feira (3)."
+  }
+ ],
+ "busca_ok": true
+}

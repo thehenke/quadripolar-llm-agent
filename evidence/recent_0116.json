@@ -1,0 +1,36 @@
+{
+ "query": "Líder PCC preso Bolívia transferido São Paulo Roberto Prieto Filho Betinho da | Líder PCC preso Bolívia transferido São Paulo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Líder do PCC é preso na Bolívia e transferido para São Paulo | Jornal Meia Hora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjJPxaTYOLy_lHhSkr3ybQJbT1HDshhzBVRubp_oVj8mkq0cLbsKtqtO-QgrktGsJNvu6oieo6dhlfJbLswQEv_dEJc6aa6qq2cC5wIhaJG8d6AhmY-gWH4slW3bb9d8398wx6-ffzW2hcYvifEb6FZoq55McUZE2lFaC9Js-GnvW0chOHptsA0b0o7dyO7Fp4t1M6gQ23Pq2-ewrKXhQsRT8tQIW2qkI9Bf_BhsV5WVGYLs7D_bgXcojbuDIqAMDlNcQpkpzw",
+   "trecho": "Apontado como um dos líderes da facção criminosa Primeiro Comando da Capital (PCC), Roberto Prieto Filho, o Betinho da Baixada, está detido desde a última quarta-feira (23) em unidade prisional de SP, onde segue à disposição da Justiça no Centro de Detenção Provisória IV, no bairro de Pinheiros, em São Paulo (SP). Prieto foi preso em Santa Cruz de la Sierra, na Bolívia, na última terça-feira (22), com o apoio da Polícia Federal (PF) e da Polícia Civil de São Paulo."
+  },
+  {
+   "title": "Líder do PCC é preso na Bolívia e transferido para São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdDSH_cf7YgGdIszf3fonWeugggtkGQbNfF75DOQXuv9hPUrxknbcX67Hmk0MXZCvsL8uUpnPmGkYvtNE3QzSXf0SiqAOzaxDysWoBwDYhulgytb_Jm3MWD-hiRxBY7P8gkwito44B3en1ynqdHtKqx38IV403LiDrns96nQuAz1l8BgKq5-ly0xFs4xDsuc4mUdzpJEfDCHFCkUMAlLF51qeR02EcdxstKR_4fSEA2FQ4su2BkZqzC0g=",
+   "trecho": "Apontado como um dos líderes da facção criminosa Primeiro Comando da Capital (PCC), Roberto Prieto Filho, o Betinho da Baixada, está detido desde a última quarta-feira (23) em unidade prisional de SP, onde segue à disposição da Justiça no Centro de Detenção Provisória IV, no bairro de Pinheiros, em São Paulo (SP). Prieto foi preso em Santa Cruz de la Sierra, na Bolívia, na última terça-feira (22), com o apoio da Polícia Federal (PF) e da Polícia Civil de São Paulo. Ele estava foragido desde janeiro de 2022, quando homens armados com fuzis invadiram a cadeia pública anexa ao 1º Distrito Policial de Guarujá, no litoral de São Paulo, e o libertaram."
+  },
+  {
+   "title": "Líder do PCC é preso na Bolívia e transferido para São Paulo - Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCyXx_GBoJXVTG_QClZgOYYs9SZx1Xgqtd8OL_qHi62j5mitXIPYhAIycJF3hlkzLzYu53Lk_xga7sK6N0nqFndjP6mG6v-BkA4PqwUDNNh6NYuiO2NFh7jPQ07npTe3rw8OIwnS3NXt3pRuuI7Km5btbR-3IeGxzZVmcovMOYt8HpikYPvWy6NdSjl5h_tLJB2DC6OM3A0eIG4GeN_jcuHpdk1KFfecA=",
+   "trecho": "Roberto Prieto Filho, o Betinho da Baixada, foi capturado após quase cinco anos foragido e agora está preso no CDP IV, na capital paulista."
+  },
+  {
+   "title": "Líder do PCC é preso na Bolívia e transferido para São Paulo | Jornal Meia Hora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh3y4EGboQJvNbMWpByZWY7EZ8KnmSfykvnRyexikXlPfHNu8-UNgmu_9pB7x6tXcF-pu4nWLKa8FDIpbjozJrAUuozn285CaVN97sVk0tBpmHkUng5QrndV5bs8JHqTz82RMvEu9FsWknMQz3Si3CwQZgItfTMJXbL1_io9F6M0VoxNl9p6bYJ9oqN8ZooJzVk7kRBL5Iw-hAj5_cQ6XnHCAI1aJlN4rcTCPe0uDRdocI2ZWMo1-4dCMGpYwsVDzBg8uJWMdv",
+   "trecho": "Apontado como um dos líderes da facção criminosa Primeiro Comando da Capital (PCC), Roberto Prieto Filho, o Betinho da Baixada, está detido desde a última quarta-feira (23) em unidade prisional de SP, onde segue à disposição da Justiça no Centro de Detenção Provisória IV, no bairro de Pinheiros, em São Paulo (SP). Prieto foi preso em Santa Cruz de la Sierra, na Bolívia, na última terça-feira (22), com o apoio da Polícia Federal (PF) e da Polícia Civil de São Paulo."
+  },
+  {
+   "title": "Chefe do PCC é preso na Bolívia e levado a São Paulo.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWVa2EfUU70Z8uDRFBuBL0lqZdhghT7tIV4trmMkKRJqa6Ttqe2Qq5_Wn2arfmNbBTd2XBaZnPC9NoTgVJchUXx_qw7imBPBjYAxubPGr-x13ZZ5DZIx6awhi8CICm6km47qP-j9uozdW0d-l6_m3oS4iSXITEteeCMJhuSD1_pu6KhBHYYyNF8qIfa5YWgeraQ==",
+   "trecho": "Roberto Prieto Filho, conhecido como Betinho da Baixada e apontado como um dos líderes da facção criminosa Primeiro Comando da Capital (PCC), está detido desde a última quarta-feira (23) em uma penitenciária de São Paulo, onde permanece à disposição da Justiça no Centro de Detenção Provisória IV, localizado no bairro de Pinheiros, em São Paulo (SP). A prisão de Prieto ocorreu em Santa Cruz de la Sierra, na Bolívia, na terça-feira (22), em uma operação realizada com o ..."
+  },
+  {
+   "title": "Líder do PCC é preso na Bolívia e transferido para São Paulo - OKariri",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeyNWBm-yD40l9k6MQk_WlxqIYlLO4zbOgc2GZ8-wc89PxLVVrSkAQY6w4zt0LpD6l6uX8sF8l_CRlDNa7QFYiWOnAQeamZLflOEC-2kgDx3GFwB4-dZTNDZk3JZ8a3ZscSokrF7_HpFSdSOIS0AXOqJqu26deKxwqjVbDT_brLIY_mnSpeFARNucI9MFbz31J6IE=",
+   "trecho": "Prieto foi preso em Santa Cruz de la Sierra, na Bolívia, na última terça-feira (22), com o apoio da Polícia Federal (PF) e da Polícia Civil de São Paulo. Ele estava foragido desde janeiro de 2022, quando homens armados com fuzis invadiram a cadeia pública anexa ao 1º Distrito Policial de Guarujá, no litoral de São Paulo, e o libertaram."
+  }
+ ],
+ "busca_ok": true
+}

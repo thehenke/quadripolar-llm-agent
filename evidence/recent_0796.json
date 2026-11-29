@@ -1,0 +1,21 @@
+{
+ "query": "SpaceX cancela Starship megafoguete projeto teste falha grave | SpaceX cancela Starship megafoguete projeto teste falha é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Falha nos motores leva a cancelamento de descolagem de mega-foguetão da SpaceX",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAoJbjEawUxVfWGuMcFdGb2C2hMWrDZJ4n_tRVcoSZYn-6umxm2IzbjLryjN-IRdLuBdAPWXCwXXpXeGVVj2uTjcK5jFcwbMdkAFiog0qreksVoOaGvxrdnTcUyLvEM7XYWHVYrn7xR_xCJkljENvtnBxLIxx_1JZxYCjrDGh4FW6J0zSRbyaih9uKCYIDr3noVuScsJ8qCgZYnHOrQNL90-cJffFrK8ypQ8JS_yS04MuyUg==",
+   "trecho": "O mega-foguetão Starship da SpaceX, que transportava vários satélites avançados, teve o voo de teste cancelado segundos antes da descolagem esta quinta-feira, depois de falhas de ignição em vários dos motores."
+  },
+  {
+   "title": "SpaceX: Falha nos motores cancela descolagem do megafoguetão – Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5yJxQxZnzdB1T2RUs__SaCyfN5rBsn9FoZ_3m9h6XYcSE20uZ1PDofxhVzc8d10Mh-mrsb4wWpf51_iCi4VFOzFZasdi3H7KfzZ8SSO8b2s8Vigvss2L4YvVpXKCKRFNmLkpT_KgMhfWkjkVt_4BzVTIkrOg7smBfIaKFdisslP-qAmpbpAJnfUNKb1E1ANLxdODtK14OATsmzoxCT9YAn2Cy74B5waBQ",
+   "trecho": "O megafoguetão Starship da SpaceX transportava cerca de 20 satélites avançados destinados a serem libertados durante o voo. Elon Musk afirmou que dois motores serão substituídos antes da descolagem."
+  },
+  {
+   "title": "SpaceX cancela 10º voo da Starship após problemas técnicos | CNN Brasil",
+   "url": "https://vertexaisearch.google.com/grounding-api-redirect/AUZIYQFtzp_4woeBJbJUjJHJYnK8Voz72DVrtYsivxgqL3rHI-Kuvy-P-djJ89PoX5_kx-8xIHW29qNfhOcH6J6cuh9by5PYwBFuDU4Ab6n-MGK-ysjLH2bx76ewSslfwFzYgkB4WyzUGf68OjlPhQ-0WT8IxGJePQVoezxgwZfGhNTVtoXoEOkggjTd4TnAlWXqyjCKOrk2Vh5j_Kci6K_i",
+   "trecho": "Empresa esperou até a última hora para confirmar que cancelaria o voo de teste na noite deste domingo (24)"
+  }
+ ],
+ "busca_ok": true
+}

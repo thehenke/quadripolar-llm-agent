@@ -1,0 +1,36 @@
+{
+ "query": "jovem morre câncer 10 horas antes mãe Mogi Guaçu SP | jovem morre câncer 10 horas antes mãe é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mãe e filha morrem vítimas de câncer em intervalo de 10 horas em SP - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnolIgYXsGfz3uq-4DXYcZnI4y17AcKuBohF1xp8a1gqVAlRt2VnWufNrWTVi9cORSrn0T9SVxklcQc45ITQAHcQ8L6cz5Gip2ubrPLi8pa3zo-D67LWEFkf2piLD4-Msm-yYgEi7L7fSYPrtn-xdUcySkCX8yxLBRxTv-ex1negrj_vcitMDkngZLmmuziO84WgL58_nj0TbpjlkfQ8icv-lLaPZHDZvkZV6x_h375kghCe5Z0oqb269aKXk9OFBJmzXC-b_HZeQI-xsC_vYqRctBBY79GtVqBpNvJD5lJkLZro6PGop-bRFQdZY=",
+   "trecho": "Mãe e filha morreram vítimas de câncer em um intervalo de 10 horas em Mogi Guaçu (SP). Maria Elisabete, de 56 anos, e Cibele Marchis, de 28 anos, enfrentavam tipos distintos da doença e foram sepultadas nesta sexta-feira (25), após uma sequência de perdas que comoveu familiares e amigos."
+  },
+  {
+   "title": "Jovem que morreu de câncer 10 horas antes da mãe é exaltada por amigos: 'Nunca deixou de viver' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyr6DDJGH7vuryyaFJiTPR-4TOR1Jom107TcgipSmqMrSm119aeExZLEnd_HQByN2-kUc6RIvQtbye_yRz60eSC82GQnzvPriJZc4q5TZTH2FpYQZIrLKc35vrDxMhzAwQ5YclfEZoVYfWtKQ6tw0V_lxDjW-12vOqJ-Em6i755uGdaVjQSeJI_vIc4oG5Q8TxAXXsoZcXJKkSsTOPeUcD-nzzhAQ-S_FxzMz5P0Ccs79tXtxcQyLV-KW9EMN2LIkMf0TQFQocgVqQ-JiOm0UJbYT8b5Nltmq9xpuJcYiGq1wFT7BYCaI=",
+   "trecho": "\"Ela nunca deixou de trabalhar. Ela nunca deixou de viver. Ela nunca deixou de fazer as coisas que tinha que fazer.\" Foi assim que Bárbara Rodrigues dos Santos, de 43 anos, descreveu a forma como Cibele Marchis, de 28 anos, encarou quase três anos de tratamento contra um câncer raro. A jovem e a mãe morreram vítimas da doença em um intervalo de 10 horas, em Mogi Guaçu (SP)."
+  },
+  {
+   "title": "Mãe e filha morrem de câncer em intervalo de 10 horas | Brasil - Pleno.News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlekTDglVVzD4iBtlKB-y8ELdS5_jmxczptNef_gpalQn1w5Ez8Cv9FhM1nfAvEcoNwuFWRf_2gmTKORKISnwC1nhvbHgObe4mgOqMGUvxLVLQp1raHQ4-YrBU_Y06GzHg5ziHYAjzt72W6fbdwtUPimdtJpbGZ838hGt-l7FwSGoJVTkwX0lOYPl0uWtwKaVUDiSkSEk=",
+   "trecho": "Em Mogi Guaçu (SP), mãe e filha morreram vítimas de câncer em um intervalo de 10 horas. Cibele Marchis, de 28 anos, morreu por volta das 16h de quinta-feira (24). A família estava velando o corpo da jovem quando, às 1h58 da madrugada desta sexta-feira (25), soube que Maria Elisabete, de 56 anos, também tinha falecido."
+  },
+  {
+   "title": "Mãe e filha morrem de câncer em intervalo de 10h: 'Nenhuma queria ver a outra morrer'",
+   "url": "https://redeutv.com.br",
+   "trecho": "AO VIVO PIRACICABA CAMPINAS LIMEIRA ESPIRITO SANTO FRANQUIA UTV CIDADE APOIE"
+  },
+  {
+   "title": "Mãe e filha morrem de câncer em intervalo de 10h: 'Nenhuma queria ver a outra morrer'",
+   "url": "https://redeutv.com.br",
+   "trecho": "Últimas Noticias Zezé Di Camargo diz que Rick está no 'lado direito de Deus' e que torce por Brasil à direita UTV_NEWS 26/09/2026 - 14:30 Últimas Noticias Tombamento de ônibus na BR-122 deixa sete mortos e 13 feridos na Bahia UTV_NEWS 26/09/2026 - 14:30 Economia Governo Lula estende subsídio ao diesel até o dia seguinte ao 2º turno UTV_NEWS 26/09/2026 - 14:30 Fama e TV 'Para de ser escrota', diz Darlin ao confrontar Giovanna após provocação em A Fazenda 18 UTV-NEWS 26/09/2026 - 14:20 Últimas Noticias 44 vagas: prefeitura abre concurso com salários de até R$ 17,4 mil no interior de SP UTV-NEWS 26/09/2026 - 14:10 Saúde Derivado da cúrcuma mostra potencial para combater fungo causador de micose UTV_NEWS 26/09/2026 - 14:10 Saúde Como a hermética comunidade amish combate o surto de sarampo mais mortal da história recente dos EUA UTV_NEWS 26/09/2026 - 14:10 Política Deputado Amilton Filho morre em acidente de carro na BR-050 UTV_NEWS 26/09/2026 - 14:10 Esportes Maracanã mostra gramado pronto para primeiro jogo da NFL no Rio UTV_NEWS 26/09/2026 - 14:00 Últimas Noticias The New York Times elenca as 100 melhores séries do século 21 UTV_NEWS 26/09/2026 - 13:50 Últimas Noticias Rodrigo Faro estreia novo programa na Globo ao lado de Susana Vieira UTV_NEWS 26/09/2026 - 13:50 Últimas Noticias Fórmula 1: Russell supera Verstappen por 0.1s e vence GP do Azerbaijão UTV_NEWS 26/09/2026 - 13:50 Últimas Noticias Quatro são presos suspeitos de furtar supermercados em Holambra UTV_NEWS 26/09/2026 - 13:40 Últimas Noticias Zezé Di Camargo diz que Rick está no 'lado direito de ... UTV_NEWS 26/09/2026 - 14:30 Últimas Noticias Tombamento de ônibus na BR-122 deixa sete mortos e 13 ... UTV_NEWS 26/09/2026 - 14:30 Principais manchetes Governo Lula estende subsídio ao diesel até o dia seguinte ao 2º turno Economia 26/09/2026 - 14:30 'Para de ser escrota', diz Darlin ao confrontar Giovanna após provocação em A Fa..."
+  },
+  {
+   "title": "Mãe e filha morrem de câncer em intervalo de 10h: 'Nenhuma queria ver a outra morrer'",
+   "url": "https://redeutv.com.br",
+   "trecho": "Fama e TV 26/09/2026 - 14:20 44 vagas: prefeitura abre concurso com salários de até R$ 17,4 mil no interior d... Últimas Noticias 26/09/2026 - 14:10 Derivado da cúrcuma mostra potencial para combater fungo causador de micose Saúde 26/09/2026 - 14:10 Como a hermética comunidade amish combate o surto de sarampo mais mortal da hist... Saúde 26/09/2026 - 14:10 Deputado Amilton Filho morre em acidente de carro na BR-050 Política 26/09/2026 - 14:10 Maracanã mostra gramado pronto para primeiro jogo da NFL no Rio Esportes 26/09/2026 - 14:00 The New York Times elenca as 100 melhores séries do século 21 Últimas Noticias 26/09/2026 - 13:50"
+  }
+ ],
+ "busca_ok": true
+}

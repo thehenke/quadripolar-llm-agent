@@ -1,0 +1,21 @@
+{
+ "query": "shootings Dallas policemen 500 people apply 12 days recruitment response | shootings Dallas policemen 500 people apply 12 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "After Deadly Shootings, Dallas Police Recruits Say They're More Committed Than Ever",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe6oh91UdFjfF5nJKiCR_yYmcgdkQA5tOFDL8SpBJAV1hDgjbwEFaJvzTs1UO-utgPnWR55frbqb7hwr7hH2yuAh6ictVZN31PIXhOperli-7aWZ9-0BAnLM51GHvsVXiM8G_azVsxeIquQ5o0eIDeiMPYK9-vd2XiKtSHXy1i7xQGdSeHPbJB-MoaOhxaZjAAYSmJY3eHj9LrAG4Xq65tzAMyYB6cszFBwGABrzfwlJPIpNza",
+   "trecho": "(August 03 2016) It's been almost a month since a gunman opened fire on police officers downtown Dallas. Since then, the department has been sorting through a deluge of job applications. Last week, Democratic presidential nominee Hillary Clinton gave a shout out to the city. “Police Chief David Brown asked the community to support his force. Maybe even join him,” she said as she addressed the Democratic National Convention. “And you know how the community responded? Nearly 500 people applied in just 12 days.”"
+  },
+  {
+   "title": "Dallas Police Department Sees Surge in Applications After Mass Shooting - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4X6auqiuZp9vpvXjsxONodQ7SZ9ObVGFDgdBQFbiHzIc50rmcrRQUC7O3p12x-m_NR5p_d4Y8cX_4YIomqhYKVQMXhKAh3tZpEnoCJGkJ3dOm2hEO5aV0tIlLTU54e-77ejp7Oj4uQWY3IJk4ETyzlCQ5k9lorJjhaj1fGfhw",
+   "trecho": "(July 23 2016) The Dallas Police Department has seen job applications surge threefold following the mass shooting that killed five officers earlier this month. The department received 467 job applications in the 12 days after the July 7 shooting, Reuters reported on Friday, citing city officials. That number represents a 344% increase from just 136 applications during 12 days in June."
+  },
+  {
+   "title": "Dallas Police Force Sees Huge Spike in Applications - KIKN Country",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPh4RfwCZg6Xscoo-r5h5e1eV2uEEhKv6HOKNDY15nzn8vLSeBlkoxhM2RoQ4IdGtOydN5p4IZxKipu143vsx99hmBxE3RUH-2BHeih1w3Y0ySHZRq3Duk0i3MDO63Mu9VfwLYlOxEFw4N7ZDECymGV7F0Zjw-s97VvvUXm9kd0Q==",
+   "trecho": "(July 25 2016) The Dallas Police Department has seen a huge jump in officer applications following the mass shooting that took place on July 7 ... Reuters reported that in the 12 days following the shooting, which killed five Dallas police officers, more than 465 applications were submitted to the department. This was a 344% increase from the 136 applications during a similar time frame last month."
+  }
+ ],
+ "busca_ok": true
+}

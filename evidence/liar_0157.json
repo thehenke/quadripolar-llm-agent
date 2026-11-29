@@ -1,0 +1,21 @@
+{
+ "query": "Obama budget debt previous 43 presidents combined debt increase | Obama budget debt previous 43 presidents combined fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Jeb Bush says Barack Obama will add more debt than all 43 previous presidents combined",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7VvUKyHOaka-JA0xPygtwg6Rl1Rw_eOFtRwbpaKN8Ac2oqRuLkFKCwu6jGSTmQeV7-Wx5PkBzC0oZy9kvUGmrZWmKCWxpttmQYQonxZCr5rq-g70s5ZXXaXUiHp3rQcYfj5tgA4Yw8I19YtwMsptIIuUzrLCTC1ofEx6VajGKgw2Ch0bGxNmL9IiBq-gqPYHnzq7emjs5o7Jo9htlPa7sWLNITA==",
+   "trecho": "“Barack Obama will somehow manage to add more than $8 trillion to the national debt, which is more debt than the 43 presidents who held office before him compiled together,” Bush wrote. If the debt continues to rise at the same pace it has increased over the past seven-plus years, it will end up at nearly $8.4 trillion when Obama leaves office. Using this measurement, then, Bush is right that Obama will see the debt increase by north of $8 trillion on his watch, and that this amount will exceed the amount accumulated by the previous 43 presidents ($6.31 trillion)."
+  },
+  {
+   "title": "The debt has exploded over several presidential administrations, as the nation's leaders spend more money than it collects in taxes. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNBn9OJJDKuxy_mozKb6KKNbBXhHfyGx9z7e8halc_lbElEAarGHvRJTZ1zVwY6jWhcmFfWdmsDBFFmqxe9xQn9V3kbSWBSaEs1HgOub52SaaLCVy8ImyKvy_XPovbrcZMaz_ai_s_cVgM1sr_rI4uTuPGenwJd_Xy42PQBtfvZ28421KmKpbUKWayVITAePD8sxJUSaNOay2ZbxYbSOvqoJfu6r6Q7sisCmrXUptSFifXGZ_Tapt6iBTTIP-KR0Pa819rB-GlR2M5wEsy",
+   "trecho": "Barack Obama: 74% increase from the $11.657 trillion debt at the end of Bush's last budget, FY 2009. George W. Bush: 101% increase from the $5.8 trillion debt at the end of Clinton's last budget, FY 2001. Bill Clinton: 32% increase from the $4.4 trillion debt at the end of George H.W. Bush's last budget, FY 1993."
+  },
+  {
+   "title": "Bush mostly correct on statement about Obama and national debt - AJC.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlqoz3OevBnFJVlkqqyR8MVWS08EnN6sV_J2OM0smriQngGSdVqoNdiwwVhpyvao6P9vvFeMMIQ4hwweya0eqd-EH2BIR2qNl339Lpm1g-HG4SF1zwBihxJtto8QL-NhL-LxsawnNg4tOcRwISq_KJG_xPtlMOwaueeC5Gg5JgoWB3TRfa0_r_jng24x74g1Hs72psUTdyYp70_koQS00ILSIA8NjK2zB1Nmf9AJBpUec4jgJa9FkoAxkT0EyyB7mQNK0fHcIn",
+   "trecho": "If the debt continues to rise at the same pace it has increased over the past seven-plus years, it will end up at nearly $8.4 trillion when Obama leaves office. Bush is right that Obama will see the debt increase by north of $8 trillion on his watch, and that this amount will exceed the amount accumulated by the previous 43 presidents ($6.31 trillion). Bush isn't correct, however, using gross federal debt. Using the same method of estimating, Obama should see an increase of $9.51 trillion in gross federal debt by the end of his second term."
+  }
+ ],
+ "busca_ok": true
+}

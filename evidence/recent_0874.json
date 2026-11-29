@@ -1,0 +1,36 @@
+{
+ "query": "temperaturas sobem Centro Sul onda calor primavera Sul Sudeste Centro Oeste chuva | temperaturas sobem Centro Sul onda calor primavera é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temperaturas sobem no Centro-Sul; 1ª onda de calor começa neste sábado - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSMw8Bh6u4a-n8Br12j5Hvt1aoaTbhQPbJ2lPWcjrJCRboeZ3AnGtaO0xv9tcF0kddFzfMrRvTJ7HYUBn0L776_j1fJscYrwdXgityXiupdVIlUIc8M4CsOMMqK4f0rmbq5eZxlUbnjJGW087z3HI2b5lQj104xsHJv-FVQ5X4PVSy6RZYNAEc-NBRLdXaQxVMDL5f59hMai1-vJydvK9dEW07LlBG-PRai_GpwpXU4-BwNUFU_3hRwb9A4CXMY24RXnmmdNEjrx-NNgU7u3R0szA=",
+   "trecho": "Temperaturas sobem no Sul, Sudeste e Centro-Oeste. Norte terá chuva forte, com maiores volumes no Amazonas, e ainda há risco de temporais em áreas do Nordeste. ... Temperaturas sobem nesta sexta no Centro-Sul; 1ª onda de calor da primavera começa no sábado. No fim de semana, máximas podem passar dos 40°C no Centro-Oeste."
+  },
+  {
+   "title": "A primeira onda de calor da primavera chega a diversas regiões do Centro-Sul do país neste final de semana. O repórter Fabrizio Neitzke traz as informações direto da Avenida Paulista, | Jovem Pan News - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmRSR9rDFUdtH-Ua6V4rSxmJ-3LEBpxcPo8eHG8_SoEhfG4WR3xBWcyhisR2RzHHVHiHgv-J50c396lX3YyHSdxr0GFCfFi4SjTqB1qTRe66hc6f6WtJ_OWYXzSXpnTCUNZhHpkjjDUtVam9FNEeEbIdT_FER0vn7rdpOI4fAnY1F77jR1D9xh08opi001xSVQLgbP814sisN0aGUgx7fMfr1O-oIHLQSzjYJbN8Y9MA==",
+   "trecho": "A primeira onda de calor da primavera chega a diversas regiões do Centro-Sul do país neste final de semana. ... destacando a elevação das temperaturas em estados do Centro-Oeste, Sudeste e Sul, com termômetros que podem ultrapassar os 40 °C em áreas do Pantanal e alertas de chuva pontual para o Rio Grande do Sul."
+  },
+  {
+   "title": "HEAT WAVE: Temperatures rise in the South, Southeast, and Center-West | Jornal Nacional Weather... - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFovecZZn3BY4oBU6PnXMtV0CHomJBobwtGT_9Lx3tG60y4PziKV3YwKN_DpC6bFEat-TWh5tFGvmNu4h9sa_5EHqnMNiChOX-ZXKfrDfnbOWP0sSU0A_WjpP3iToUyQKSzmNr7mw==",
+   "trecho": "uma nova onda de calor deve atingir áreas do Sul. Sudeste e do Centro-Oeste nos próximos. dias. ... no Sudeste o sol volta a aparecer por mais tempo em São Paulo mantendo chuva isolada no litoral e norte. paulista já a circulação marítima ainda provoca chuva fraca. moderada. no litoral e norte do Espírito Santo zona da Mata leste sul de Minas e no Rio de Janeiro na região Centro-Oeste tempo firme ensolarado predomina em grande parte da região a probabilidade de chuva reduz bastante com a possibilidade de pancadas."
+  },
+  {
+   "title": "Primeira onda de calor da primavera atinge parte do Brasil a partir deste sábado (26); veja as previsões do tempo | Rádio Itatiaia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYSQHFyN9Jwwcs8cx254yc16yLV-LYB082500193UG_0XL3jE2R0fa4FRx70sDWMpkA4T5_HUx4df5fLd2Kad-m1YY2ExLGMj5C5KiTLwTr_3muKdsU8gMN743jU1oR3IX6S7PgDT6Cqf0raDwNtm_GyzUecb2eIt0XFGoRZJxojbKhzF5k_WNCyx2zBMzC7qdwuZ3RE4HSjievNK9daFdqBhOHGRsX38=",
+   "trecho": "A primeira onda de calor da primavera de 2026, com aviso vermelho de grande perigo do Inmet, deve atingir o Centro-Sul do Brasil a partir deste sábado (26), com temperaturas até 5 °C acima da média, impactando Minas Gerais, São Paulo e Paraná."
+  },
+  {
+   "title": "Primeira onda de calor da primavera atinge o Brasil | A TARDE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYEQFourbvo-F3Vp6RabHDhRu1hmXKz3bNoU_ijcZQ4pPrjSdNu2_bgBwfqb7AEmnX-g6DnIocGWsu3p8HS7ZV0Tl3UMVPITi1R1bgs8KJaizgMHMNgDgiWXnhKFY5jFe5cFw0DItOYgIz6mA3bUW6hroMvcIUYszAIbmcf-zNMuogMhrY5BwTtuBYeJlvP97myis=",
+   "trecho": "Cinco capitais brasileiras entraram em estado de alerta para a primeira onda de calor da primavera nesta sexta-feira, 25. O aviso vermelho de grande perigo, que segue até a próxima quarta-feira, 30, foi emitido pelo Instituto Nacional de Meteorologia (Inmet). De acordo com a instituição, a região Centro-Sul do Brasil será a mais atingida, com cinco dias consecutivos de temperaturas elevadas, que podem ultrapassar 5 °C ou mais da média tradicional."
+  },
+  {
+   "title": "Fake news e onda de calor: como saber se a previsão é verdadeira ou falsa - Revista Fórum",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM-HkQjLdQmxEqJZpmxKY-YtsjkpEPH2-XdsoYVckQE2Z37eGt6vsBqQNMA8__JCilVUKhg2c-cnhsm6CR0mLqx_efvCb88smO4lVPusWqgKalzB8HvloOWa93R_ATvKmhjK7Rfw3gfgi8QrfKYiiyBiFOsLO3jBI4pOpjYShrqCj-y7vppLYLjitMSx9uRLxwkpt7pyVgoKm3TSLgKw78U1hp4994Dw==",
+   "trecho": "Com o aumento das ondas de calor, a desinformação se espalha, muitas vezes com previsões apocalípticas que geram pânico ou com previsões que desmentem a crise climática e normalizam efeitos climáticos extremos. Uma pesquisa recente do Reuters Institute aponta que a persistência da desinformação sobre mudanças climáticas são fatores-chave que dificultam ações mais eficazes em defesa do meio ambiente."
+  }
+ ],
+ "busca_ok": true
+}

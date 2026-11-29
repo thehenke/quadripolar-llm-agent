@@ -1,0 +1,21 @@
+{
+ "query": "Homem invade pista decolagem aeroporto Guarulhos Airbus decolava detido seguranças | Homem invade pista decolagem aeroporto Guarulhos Airbus é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem invade pista de decolagem no aeroporto de Guarulhos enquanto Airbus decolava",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKkCq179prWlCRoYZbCDH0rRvRBDXRAdP7FbQjNKC1qJADYgvW7OwhloGnuazjylVxenK3sJahXD7IldemNGOXrQ4QLVNbKuPAiqke7gkBCzuwg6y77Px5j8jO58KAB-w3Az3nBmB_FtqiQemku9idVgnTE9-3fvq7MKFcnyC4bsFeWAyRJQL8C1SXKp2eVAG4uX7KIGI7ccd0D79CIPwQ5f9Q8KXR5oPKxSIcv4dWIJSNOg-kRUniJQhvEypQXLRpmsks4cc=",
+   "trecho": "Homem invade pista de decolagem no aeroporto de Guarulhos enquanto Airbus decolava. Avião decolou sem problemas e invasor foi detido p... Willian Ferraz Moreira and 12 others."
+  },
+  {
+   "title": "Homem invade pista do Aeroporto de Guarulhos e é detido pela PF.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHJQ7-jiJj-eVo9E0sVbPzKFVMHPd_RxqaqOEXm6xNY3X4mBgDI1HhuJt2yw8B8_9ZE1VpfEE3inuSfTzqAchhp8QZP7v9YE1_1LzxqC-ebWfsFngU0kdbCcUR7ivAhrR_Io3NWohP5AA_8HusNWGiOmCyYG0555rJ4jPqyr1V4Py8Qnbx2EBupLbdVlP6MwSfjdJ-mXE=",
+   "trecho": "Um homem invadiu a pista de decolagem do aeroporto de Guarulhos na tarde de hoje. O que aconteceu Uma pessoa não identificada estava transitando em uma das pistas do maior aeroporto da América Latina. O episódio foi registrado por câmeras na tarde de hoj. No registro percebe-se que foram necessárias três viaturas para interceptá-lo."
+  },
+  {
+   "title": "Homem invade pista do Aeroporto Internacional de SP, em Guarulhos, e é retirado por equipe de segurança.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjLTxqCDz0A5jSfGaxMcNGmVPWO_jfg-Wr6Kprx5zbQQlzJLe2IIt4CRAfh0FYi8LTPhatbLOlq_Z72qQ64rUhkfh-HaxnKkJlFblYJGIMgsUa4TjDTH9b4OxdAltBy4-iy1ITnPmJZzBJdX_K0Jvu7KZPKPbc3VdEziP753ZbjBlmuCmS7mU8vqZu1WZCFAqg9T49LHpYfedIxYBpG3ccwT1Dr5LxclsGU1w4d0-bIqUkR5Dg30PHiPzmju5TDLYkhGNA-zjb3HmumKqAB9eHhM2Dq_TfMnqU_HQ=",
+   "trecho": "Ele foi detido por uma equipe de segurança. O caso aconteceu por volta das 14h20 e foi percebido por pilotos que estavam nas proximidades. Um vídeo ..."
+  }
+ ],
+ "busca_ok": true
+}

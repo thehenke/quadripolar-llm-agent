@@ -1,0 +1,21 @@
+{
+ "query": "Obama voted 3 million overhead projector planetarium Chicago | Obama voted 3 million overhead projector planetarium fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama's 'Projector' Earmark - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAjoWGYPTChUT8goKNM-Lf3zn2TA0aPooXaoeGd1aPiUBGmq9c1CIT-Ubs7IqI7t4L0g3mXSIfHny7Csx7cGcsD35VI5-0tj5O596UxOkJGo9OT9vYxhDCY5KVwEf_O_WNKRIwdTjbGj4MG3HIIrJa-uTA-3Y=",
+   "trecho": "Q: Did Obama request a $3 million 'overhead projector,' as McCain claimed? A: Obama did seek a $3 million earmark, but it was not for the sort of 'overhead projector' commonly found in classrooms or offices. It would have replaced the Adler Planetarium's projector, last upgraded in 1969."
+  },
+  {
+   "title": "English – Page 712 – FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFcSy1z14Bk8keyJcODr7Zyi7zjTarnHpxdFpFLz1IPF9nNhpxpZi-RZfRuQ8JetrVhjCjIdZ2YZIczHKJExMrgc4x4rzJ9Isp1kKEEMe-yNCqFJmbkiflp_kkjmVw12uNinC-11RmzZpnUXm3Cez712r_k2JLNwL_kngokmeekgNpDPbfsA==",
+   "trecho": "Q: Did Obama request a $3 million 'overhead projector,' as McCain claimed? A: Obama did seek a $3 million earmark, but it was not for the sort of 'overhead projector' commonly found in classrooms or offices. It would have replaced the Adler Planetarium's projector, last upgraded in 1969."
+  },
+  {
+   "title": "projector Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK164rV0n6mftLqurxPW2U4YUTC5DsX54khS1RPW7gYl4Ph4P11FnTNWtxCsyZo8nBsnUobyBbsHhCL1U3aKKNzCY4hpS7qVH6cWpgcgIg5yEuqPQEI_S0SCgc0TPQmv3dFA==",
+   "trecho": "Q: Did Obama request a $3 million 'overhead projector,' as McCain claimed? A: Obama did seek a $3 million earmark, but it was not for the sort of 'overhead projector' commonly found in classrooms or offices. It would have replaced the Adler Planetarium's projector, last upgraded in 1969."
+  }
+ ],
+ "busca_ok": true
+}

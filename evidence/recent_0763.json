@@ -1,0 +1,21 @@
+{
+ "query": "Pobreza cai Argentina menor nível 30 anos Milei aprovado pesquisas taxa 12 | Pobreza cai Argentina menor nível 30 anos fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Milei reduz pobreza a mínima em anos, mas enfrenta recorde de rejeição - Brasil Paralelo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ZEABSVepoicw6pDDSAfRA4l--YLrookB9f2blr2ibjJj8t6RuZ0V1h7n0ZwqgID2lrUUJGogMue-rMObtbhqu2rw8kKejdR5Uv-XGFCf4jfg-d42IPgVo_45740SLrMBwkcTaS_0XwbXSH6tpLjV-j_Qf7JAzjvpByfaMnpFqG3T-JdnLFF_AiJNQSzAP6VQ6Bi1C802D4x1rUEwy4QLqjZ_7iC5kogOKQ==",
+   "trecho": "A Argentina registrou a menor taxa de pobreza em sete anos. Sob a gestão de Javier Milei, o índice recuou de 38,1% para 28,2%, segundo o Indec, o instituto de estatística argentino."
+  },
+  {
+   "title": "Pobreza volta a subir na Argentina e põe Milei à prova um ano antes das eleições - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEveDEIP08BtHfBUmea8EPyF7B0b_KPvOvjx-slrN0TjiMF-O8-ftU_GxQrPDjRzhPd6KjmBkN3yKR89eMmkv-YOvNxOjsGYK_umPNaVefYq2JL89iX0z-Nd441ex3H94gYus7k85LW_6i-EbgobaBhf20BY7p5HDJZk27Vzzlfq7-lWd4Cf0tV6XVnCCRL14X-a7xBNNNInaDchwRToBzdgbwvODST4RdE4j3W2t4DruLBBT5rpNtn6EkNd7Wf0A==",
+   "trecho": "Pobreza volta a subir na Argentina e põe Milei à prova um ano antes das eleições \n \n  * Taxa foi a 32,3% no primeiro semestre, o primeiro aumento desde que o governo controlou a inflação. \n  * Cenário aumenta reprovação entre eleitores mais pobres, fundamentais para a vitória de Milei em 2023."
+  },
+  {
+   "title": "Índice de pobreza põe Milei à prova na Argentina antes das eleições - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuJxjoSYUIZsGcdCSZxxpQbk8NmekVtVMhnCgAgS3dgJ58MSVVRx4Y17lehI_mpkdLKjmFWXvtTOUskZBukhhyQ9A0JuzI6bTVjPlJH9X9Qe2RcRBQ6XHIZl1x8A_16bGRH_VJx2ZrkYfhQl4VbcCcSTiBSpPcH70j2Ffs3AhXC3htQqDCbb6GLrC1N3g-0v7LZN1-G2u0RKmC2jx8CXivzA==",
+   "trecho": "O Instituto Nacional de Estatística e Censos (Indec) da Argentina informou que a pobreza atingiu 32,3% da população no primeiro semestre de 2026, ante 28,2% registrados no período anterior."
+  }
+ ],
+ "busca_ok": true
+}

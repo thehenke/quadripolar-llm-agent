@@ -1,0 +1,41 @@
+{
+ "query": "Câmara votando projeto madrugada Senado desacata ordem STF Renan desobedece liminar Odebrecht | Câmara votando projeto madrugada Senado desacata ordem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF: Senado contesta liminar do Supremo e blinda Renan na presidência da Casa | Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8oypiTkuS-PPxN9kBngiB77XKYBDC2yJ6g4_1eRN9Rwd-tJtHia6kpV53plgcgW5wmHdQeMwrG-l_hqQjMcj4Nf-0y1joIwIAlp4llPw4e9HSLjj_tlzwykDoL3rBR1NqpNjpJm5lSrkudUwOTDgXJtxva0cThM5pkhVo8REOzSqrMSv2Hw==",
+   "trecho": "(December 07 2016) ... . Still, this partial judgment was used as an argument by Marco Aurélio to remove Renan by injunction – both issues may return to the plenary this Wednesday. What the Senate's legal representatives argue is that the House was not heard in the judgment, unlike the Chamber. \"There is a decision that needs to be observed from the point of view of the separation of Powers and the removal, nine days before the end of his term, of the president of a power by a monocratic decision,\" Renan told journalists. The Alagoan, who over the last 25 years has become one of Brazil's most influential politicians, capable of pleasing Greeks and Trojans – read PT and PSDB members – and with an influence on national life comparable to that of big names like José Sarney, is definitely experiencing his worst moment. In addition to the inquiry for which he is a defendant for embezzlement, he also has eleven others open against him in the Supreme Court. Thousands took to the streets last Sunday in support of Operation Lava Jato and called for \"Out, Renan.\" The last few weeks had not been easy. Feeling threatened by Operation Lava Jato, which has just closed a plea bargain with Odebrecht executives, he began to articulate measures in the National Congress to curb the abuse of authority by prosecutors and judges and review public servants' super-salaries, which mainly affects the Judiciary and the Public Ministry. Although there are criticisms of the way judges and prosecutors are currently punished, these initiatives were seen as a clear attempt to stifle the operation. Furthermore, Renan had been setting aside his conciliatory style. He went into confrontation several times, such as when trying to speed up the voting in the Senate of the anti-corruption package last Wednesday, clearly confronting the leadership of Lava Jato. He lost."
+  },
+  {
+   "title": "STF: Senado contesta liminar do Supremo e blinda Renan na presidência da Casa | Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8oypiTkuS-PPxN9kBngiB77XKYBDC2yJ6g4_1eRN9Rwd-tJtHia6kpV53plgcgW5wmHdQeMwrG-l_hqQjMcj4Nf-0y1joIwIAlp4llPw4e9HSLjj_tlzwykDoL3rBR1NqpNjpJm5lSrkudUwOTDgXJtxva0cThM5pkhVo8REOzSqrMSv2Hw==",
+   "trecho": "The turbulence involving the strongman of the PMDB in Congress is a problem for Michel Temer, who since taking office definitely counts on Renan in his ..."
+  },
+  {
+   "title": "Renan explica decisão de não se afastar do cargo conforme determinação do STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Ohjq4ntMbKaW_EA4uPN4BCf2EHS2RK3uHPjseeS7PXFxR9HeKwyBk7odlAawYnrjN3ufgfk5x-JMO2Qasc1YEEFizqJzmQZ5D1SzbXGewhb99FQiWWxN0cdbdOoYpzzaT2aDGNglsjobTQr-gOL78I7inxn077v938gaTaH9Tqtq3-g_f2bd4UHdVQN1k36vBbX3SDxUnOUJQTDxmM3kAKbPKnqEuyEwmEu05ka2bg6rcgFlmbZiKb9UpEM=",
+   "trecho": "(December 06 2016) The senator Renan Calheiros spoke after the Senate Board meeting that decided not to remove him from office. He again criticized the decision of Minister Marco Aurélio of the STF, who in an injunction requested his removal from the Presidency. And he said that the Senate's decision aims to respect the independence of the Powers."
+  },
+  {
+   "title": "Renan Calheiros considera decisão do STF intromissão nos assuntos do Legislativo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsmA3awYpvcSwFkoHGourLO_dCfr_aONV7euHBUdpYLivn0eJJCp8V0Dq3Ey1UgD_Zgo9LIDidBih2TUAGhpwzH4Tb02VFLBRLgAyqCB9ackTmBQegfbXz4N6M6cC3PxDpvg5W5c=",
+   "trecho": "(December 15 2016) The decision of the Supreme Federal Court minister, Luiz Fux, which determined the return to the Chamber of Deputies of the bill with anti-corruption measures, angered many parliamentarians. The president of the National Congress, Senator Renan Calheiros, stated that he should appeal to the STF. Published on the internet on 12/15/2016."
+  },
+  {
+   "title": "Senado Verifica - Fato ou Fake?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHscilRJfGgttqo4IBlTA4GNoFR06cWOtCN771oBPGFwrqjLu8jvdYoAs_nXqaD9iL5u7O9Z48BZVD8XGVfag5WRYj8VczV0wkRQKCIS71GMThBOMcqPLRQGy-n7jIYwQ==",
+   "trecho": "É um canal de interação com o cidadão destinado à checagem da veracidade de informações sobre o Senado publicadas em quaisquer meios de comunicação e nas redes sociais, consideradas falsas, incorretas ou que tenham a finalidade de gerar engano ou ânimo contrário à instituição."
+  },
+  {
+   "title": "Deputados rejeitam urgência a projeto de combate a fake news",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6Jcxb9K_b3d8K2JgW4UGzpJaYw-CPmJPLYOP_7IArHCj7ftXqKB3c7wM1jYl5wxxwcZ3ZygKqHENICaT1LwEVL0lTgBok77UNcH70gxeVwhxm3p7uo3G3NXxMoR_vQUyoxHku6YOOlTltkPg4HUXwBW3FYJlKmp18HuEwXWmPJzcKgFMwIP6eA9H0UdTzzdC3VTuLcrFD3Pth3eglEQ5irfw==",
+   "trecho": "O Plenário da Câmara dos Deputados rejeitou por insuficiência de votos, nesta quarta-feira (6), o requerimento de urgência da proposta que busca impedir as fake news. Apesar de a urgência obter mais votos favoráveis, 249 a 207, eram necessários 257 votos para aprovação. O texto recebeu críticas ao longo da sessão."
+  },
+  {
+   "title": "2026 Elections | Senado Verifica debunks rumors - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwAZJYmAN8BiyxShaHHBeEcPISzwbnNdhcwl72L52RrdEcUwdk45RV1dIKEh3usbHu2Gb20Tq_SsyvUbHVK0WAxIo1p6RkQ08__UFqHCOuzUKPe2VrlXtTeyKjdjM5ffwgPWUA7iDw==",
+   "trecho": "Fato ou fake? Informações falsas que circulam nas redes sociais nestas Eleições foram desmentidas pelo Tribunal Superior Eleitoral (TSE). A jornalista Paula Oda, do Senado Verifica, fala sobre o assunto."
+  }
+ ],
+ "busca_ok": true
+}

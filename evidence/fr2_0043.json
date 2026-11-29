@@ -1,0 +1,21 @@
+{
+ "query": "Laerte transferida quarto UTI tratamento Covid 19 Instituto Coração São Paulo médico | Laerte transferida quarto UTI tratamento Covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Após melhora, Laerte Coutinho será transferida de UTI para quarto - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjSQM1vj-kdtf1z1AbOPtz5W6W973YIOud0SsQnL5nF8tfaK8D2M90YECbKkI7Q7pmbaACKwBggRfx28c2lBlfTHfxxMH10zuv4dq9DTLW7orhEmXz4YD2XLGkGIiwUMOOYv3d5hsNCUewrGj9UfoMCksM2uOOMvOXtFT7j8OUC45HZixOX-5m6Xm3EG9uv3PrC7XX40703W2oq54XMd0a3dH-",
+   "trecho": "(January 28 2021) Laerte Coutinho, que havia anunciado o diagnóstico de covid-19 na última sexta-feira, 22, vai sair da UTI onde está internada e ir para um quarto no Instituto do Coração do Hospital das Clínicas da Faculdade de Medicina da USP (InCor). Em boletim médico divulgado às 15h desta quinta-feira, 28, a assessoria do hospital destaca que a cartunista apresentou \"melhora de seu quadro clínico\" e será \"transferida da UTI Respiratória para o quarto\"."
+  },
+  {
+   "title": "Laerte deixa UTI e é transferida para quarto para continuar tratamento contra Covid-19 - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6WSHTv97D-FGzpZHJXAkLAg_G8vKcgimNtGH172ifsPAY4bMzcShy2qYFUT4J_lslfxQuKtMaiCp1JmsOMRMSdPcIuZkTkq9xJQBPVnoJByv4qWQjfwmmRXr8SQ86ExCLC4zYkP_4pbs_xd6nSeI3jaxyhrqIDDNj3I5E2nU5UQEfFxkyHTt7qjGAYgqTiwBMY1j3WR3agR-TrjooyYP7PSpeWI097kwqTDSe5JEZ49vz4NkWqEbrzt3YYrnXCgnZP9BAflQVHBP-qWEXu0-i-WDEKeNQd0=",
+   "trecho": "(January 28 2021) A cartunista Laerte Coutinho, de 69 anos, deixou a Unidade de Terapia Intensiva (UTI) do Instituto do Coração (InCor), em São Paulo, e foi transferida para o quarto, onde dará continuidade ao tratamento da Covid-19, segundo o novo boletim médico divulgado nesta quinta-feira (28)."
+  },
+  {
+   "title": "Laerte é internada em UTI de SP após diagnóstico de Covid-19 - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcYMxVSlKyQfDEk7YOO3a9tpOFrFZ3yBI2E7quDzkXUeco-I6t04px_dH328OgMoyd2yrECdzmCD7ZV00wA10uW-9GHatvt2r68gnVX1gf_NWKJTcHcRYUoyD41Y3strlu_Z2RPPwpuvMgyD3PIBq9RxmHXTKualcpWEuNZJH-NR-YRAI9tXyIljr6Whq8Wun5iXj-lj--vmJlTE6ElRIlnfUT2QdPU320oOz8D9k=",
+   "trecho": "(January 26 2021) No Incor desde o dia de 21 de janeiro, cartunista de 69 anos foi transferida na manhã desta terça-feira (26) para a UTI. Segundo hospital, ela 'permanece consciente e comunicativa, em tratamento medicamentoso e com suporte ventilatório não invasivo'."
+  }
+ ],
+ "busca_ok": true
+}

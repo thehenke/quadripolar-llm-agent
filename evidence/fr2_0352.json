@@ -1,0 +1,36 @@
+{
+ "query": "Governo zera tarifa importação 65 produtos combate Covid 19 medicamentos UTI equipamentos | Governo zera tarifa importação 65 produtos combate é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo zera tarifa de importação de mais 65 produtos de combate à Covid-19 | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzWtB9n01MFtatH3uy_BpAwuKXcC7jnE9V8k6966M3D1EOUwcOULRnxeqKpOro0iRyBAVq7tx08jIFPDbvDo3tfnbsmmXKb4FwpaG6pzrUexwa8GFXhCf1YFaC6URmHjpGGC0rLmQbf3HqjmOPrzT2KUq8fvV6vrZwcShKYTbv5ozbnYSdlfqlA8eESnAW5roMpx4mIAcIiio0kd3DUYojiEdAxf7smpxVLN8Ri_XCzx-ixju2I4AA-xvEsw==",
+   "trecho": "Mais 65 produtos usados no combate à Covid-19 tiveram o Imposto de Importação zerado temporariamente, anunciou hoje (29) à noite o Comitê Executivo de Gestão (Gecex) da Câmara de Comércio Exterior (Camex) do Ministério da Economia."
+  },
+  {
+   "title": "Covid-19: Governo zera imposto de importação de 65 itens - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZieMcwIqpAwJbC13AYQj19Yw07ShZNvn8bY2kBBhzH7ZEl2pRS1oIf1Mbf6qZE09WfAyU5Li8CqwMESiQf6pxZ0f2KyZVFi-HnkNkSvW7uCoDNghSGF5uIvPsd530tpRPipBeVSIEHvyCDVxSmTuOrAu-UcDdjHVcnxZvPidb-WynJSqVEQH86Guhf40S7yICC5A-xGgq8VmdLytU",
+   "trecho": "A Camex (Câmara de Comércio Exterior), do Ministério da Economia, zerou temporariamente o imposto de importação de mais 65 produtos usados para o combate ao novo coronavírus."
+  },
+  {
+   "title": "Governo zera tarifa de importação de 65 produtos de combate à Covid | VEJA SÃO PAULO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmWVZCWR0oNo_NVZJuONrY_-eYQ2VXIXo9WTu-MOUtpbgHZHxNA5tgjimzj2pqrCOera_b8GACxGD6EwgBs2Wm_wN-SoYMrhP70ySz-2utB0eOqjeT2T1zLhgof2eR0aR2puaCs9_P0x9fEAnL4r9wdszYyg==",
+   "trecho": "Mais 65 produtos usados no combate à Covid-19 tiveram o Imposto de Importação zerado temporariamente, anunciou na segunda-feira (29) à noite o Comitê Executivo de Gestão (Gecex) da Câmara de Comércio Exterior (Camex) do Ministério da Economia."
+  },
+  {
+   "title": "Governo zera tarifa de importação de mais 65 produtos de combate à Covid-19 | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFED0rkTpmrEvisfSg9FKLnhPDiiSZDIi9knoe8ExrZF37Kw07Wp6zzhKkX2TpTyCE1ylNkIKmEYYFjFc0ng7WX0eWzR2qEEHyaRqAdFqra6c605QllRV3XBJsRC1-xQysZGZxKli8ZIndNzWHkgvcbx-vmcp2EAD9QDPZ1v2pMIs3wvnWQn4tQLU16vfklKvMTEHB1x2787EMRvOVL-4XdGHwdHc6pAbuGLrauluubzZxA5etBIeA5BmJKRg==",
+   "trecho": "Mais 65 produtos usados no combate à Covid-19 tiveram o Imposto de Importação zerado temporariamente, anunciou hoje (29) à noite o Comitê Executivo de Gestão (Gecex) da Câmara de Comércio Exterior (Camex) do Ministério da Economia. Com a decisão, o número de produtos com isenção tarifária relacionados ao enfrentamento da pandemia subiu para 628."
+  },
+  {
+   "title": "Importação: governo zera imposto de 105 itens que tiveram aumento na carga e retoma alíquota original a smartphones - Portal da Reforma Tributária",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqZvKWZYhtNbMhjL516iUvgsr8wYpB0jbwrd8I4duneX1Cceoa0HE1hEttQj9jgvpTmjlKldrLyiy9TsO3_y7ZnzgqxZypeohpF5H4p6yL2ZicaiwfWb7vYuOwbMiCKNR1WTvfpkp4OGq874lQ91uUFy0h3k1BNZA7xYJLwHW3heRDh68uM5ynOSIYv2Kwk_JwBLeJyFThTW3GWHI8oeo3EwNEwFsxhDws6oNE3tWTvxZ98Xn237NkcPyh61bVvH9hxVQlC7evQiA6UtzzwRHSP8Ac2_TIDeMuOOhChQkBGuOZIe5FBubwbXvc",
+   "trecho": "O governo federal anunciou nesta 6ª feira (27.fev.2026) que vai zerar o II (Imposto de Importação) para 105 dos mais de 1.200 produtos que tiveram aumento na alíquota no início do mês. Além disso, outros 15 itens ficarão com os percentuais que tinham antes da elevação do tributo."
+  },
+  {
+   "title": "Lista dos produtos com imposto de importação zerado - Fazcomex",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX3NtXUNJ1AMfTy1MjyZ53lYBCENutpgVrqMD1sAi3WRQzjPm5aSswQV1Bf_uyIRMudyM83rjGK1_qg1IaLBJ_SJ9LLJM10Ojn8AbLZgtC6UaEHU2Ga1x3UOco8AtbnP2dkBH8_WkOZYOHIOyznr0IUkghpWiiBa6DorCan7AufsRT5FYiUGC0NwCTsmhN_QhppziUplA=",
+   "trecho": "Com o objetivo facilitar o combate à pandemia do Coronavírus / Covid-19, o governo brasileiro concedeu redução temporária, para zero porcento, da alíquota do Imposto de Importação (II) de diversos produtos. Desde 17 março de 2020, foram 07 resoluções, dessa forma são 509 NCMs - Ex-Tarifários que tiveram a tarifa de importação zerada devido ao combate à pandemia."
+  }
+ ],
+ "busca_ok": true
+}

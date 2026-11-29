@@ -1,0 +1,21 @@
+{
+ "query": "agente Samu Robson Marques morte reação vacina Covid 19 Maricá Rio de | agente Samu Robson Marques morte reação vacina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Socorrista em Maricá morreu por enfarte, e não por reação à vacina contra covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbTk67ykx23EMScmUESepKZCQnyF7YYUy_z-A1l-72Dj3sevW5UlsSYfq1NKYzRmK80UYlIOxnTGMFptm_ysTLe_DA-1CmPktJvwq3qsgSog3T0uXJ8WzGSzIzHEu8N456xlFEUt7SnAUY43jd2TIkZnynu40jEb9SPRD3OHuw40ShMBtlDBVibuHGft865YUptgfalwAzM2d7qutWwqXgDTGiqtBRS_En-oGkk3pdKOc-TrMGQX5EmQ==",
+   "trecho": "É falso que um socorrista de Maricá, na região metropolitana do Rio de Janeiro, tenha morrido por reação adversa à vacina contra covid-19 Coronavac. De acordo com a Secretaria de Saúde do município, Robson Marques de Lima faleceu no dia 24 de janeiro por enfarte agudo de miocárdio."
+  },
+  {
+   "title": "É #FAKE que agente do Samu morreu por reação à vacina contra Covid-19 | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtxJvQkRNAWqSp9ahrIbGxA0AJhry0ouu0C-e8RFkAqOBL6wSt6Z5Np_2oFtmHc9AjbLUBNcveADM_AiufkgZrcLwbDPpB-IRJuYkajkMZYU6oCxDo2aGAX9QPgItEYtbiexaRfyZ6JWjDGDq0yjtiTscKBpeqjvy8bksnkbvvmMZYMxjo0I24ewmLIYE9icslPs-OUzgpQVvJstHSfvgbJ7WR52tkCXzvMttZl6hthbGk3I73l0zeaYkUVgXUkdvUa8sa_NiA",
+   "trecho": "A Prefeitura de Maricá esclarece que é falsa a informação de que Robson Marques Lima faleceu após ser vacinado contra o coronavírus. De acordo com informações da Secretaria de Saúde, Robson morreu no dia 24 de janeiro, por Infarto Agudo do Miocárdio (IAM)."
+  },
+  {
+   "title": "É #FAKE que agente do Samu morreu por reação à vacina contra Covid-19 | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIYFlzi2Aqhzo7opNeZZF472M7SzfVGzJ9VJjOX2PVKpu3hzMN6cQB9AO5wR7dGGum18afutMToXkWvYeLGCvnmeNle8zdL1OK83vAfFpU2qIm9wh0MyVvZmHr_haQLFctK2p-5_ONUk0RRd7AQZ3Plj7kpfWveOVwDrieWuvM69RvsCq1-CYKiZIz2w7_oIXGnvo_AQbw119FkAua-0U7Rj6kc9Ng9PfE10PyEbCtL-VlZALCEWcxWqSP-AAtyW4KF3UMLrqw",
+   "trecho": "A Prefeitura de Maricá esclarece que é falsa a informação de que Robson Marques Lima faleceu após ser vacinado contra o coronavírus. De acordo com informações da Secretaria de Saúde, Robson morreu no dia 24 de janeiro, por Infarto Agudo do Miocárdio (IAM)."
+  }
+ ],
+ "busca_ok": true
+}

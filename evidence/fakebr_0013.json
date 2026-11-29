@@ -1,0 +1,21 @@
+{
+ "query": "Moro aceita denúncia Lula Atibaia Odebrecht OAS propina sítio réus Lava Jato | Moro aceita denúncia Lula Atibaia Odebrecht OAS é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Moro aceita denúncia contra Lula e outros 12 por caso envolvendo sítio em Atibaia - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_kVzeUzZr2qQO0K7Y8ozle9ACT7DIftnkC_hAUc65cAD2scZ3O3h-m8dhk8Lp856wyYW83IdwxKgDvDq3CRwNh7Unq64_hbBpys1NbLn543QMTTMMiFrpWr4PFYyIEx5sgEMAyM3sjTdxJfvf3VJ2Rxjtogzzpm7BdcQOg3pssgls1jllCzPId-eiyQY2yxrJrWrhgTRoYx3ZzuTx3uwHMb7tplbPUvNdlYqF-qSmbZAcSwfFuDHxNaDauQQrcSF6yFkzGQ==",
+   "trecho": "Segundo a força-tarefa da Lava Jato, as empreiteiras Odebrecht e OAS compraram e pagaram por melhorias no sítio como forma de propina ao ex-presidente."
+  },
+  {
+   "title": "Moro aceita denúncia e Lula se torna réu no caso do sítio de Atibaia - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh7IpcHb1CIgjYmJENq3BvoCcxLj64pHvDF0FWq5iMLb58RUtpLvHg6rVdTr36oLAPnPuAfdJZxHrwza7R6gjylHW6puebDX1EuM-PshkPilu6uJb1KcpTTi-63I0AgE_FI0T16l_M0RYziUnjZmlc_jmRMnwgDO7WCh-0ghCf0pNxuW6ZV2SlCydQUvF-qSmbZAcSwfFuDHxNaDauQQrcSF6yFkzGQ==",
+   "trecho": "O juiz federal Sérgio Moro aceitou a denúncia do Ministério Público no caso envolvendo o ex-presidente Luiz Inácio Lula da Silva por corrupção e lavagem de R$ 1,02 milhão nas obras do sítio Santa Bárbara, em Atibaia, no interior de São Paulo. Segundo a acusação, a Odebrecht, a OAS e Schahin gastaram R$ 1,02 milhão em obras de melhorias no sítio em troca de contratos com a Petrobras."
+  },
+  {
+   "title": "Moro aceita denúncia e Lula vira réu em caso sobre sítio em Atibaia - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV010N1krRLqiDkjCS-bgtbJjtkhw2mKUhlwXa5RI0EcDWS3fGvndid7cjpZMUr91y4z4S_H35Gp9dKyOqs_9h7wxtQS8QKKllqgDUWQWMgkA-uv6M-kXh57tTPLbRWm-sAQFwOqz09Egikmy9uhTfVsckGKP_k54ESgipORXn9MRTgLRkEQLNTSeOxIuPh0_Qghxo4DEl6QvHxWnGDL_RhTqI7Lw==",
+   "trecho": "O juiz Sérgio Moro aceitou nesta 3ª feira (1º.ago.2017) a denúncia contra o ex-presidente Luiz Inácio Lula da Silva (PT). O político é acusado de corrupção e lavagem de dinheiro em caso envolvendo 1 sítio em Atibaia (SP). O processo apura se o petista recebeu propina da OAS e da Odebrecht por meio da reforma do imóvel."
+  }
+ ],
+ "busca_ok": true
+}

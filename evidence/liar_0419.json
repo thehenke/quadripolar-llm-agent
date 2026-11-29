@@ -1,0 +1,21 @@
+{
+ "query": "Rhode Island 2008 three thousand felons voted election voting rights | Rhode Island 2008 three thousand felons voted fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Voting Rights — OpenDoors",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwobbpgec65GIM3wCzbN7w18gC5Ddw53dCNCV_22LwtrSSM8UGE2ggcfpjPX-57NQ7080s7DNqZJsMvtnh583s5zPIwkoNvo6Crn7nZKY9S1OSwz8wqt6xTjd8kFbVZg30g0DjR-A=",
+   "trecho": "*3,001 voted in one or more of the three statewide elections in 2008. ... In 2006, Rhode Island voters approved, by referendum, an amendment to the state constitution extending voting rights to all individuals on probation or parole for a felony."
+  },
+  {
+   "title": "Felon Voting - ACLU of Rhode Island",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzNXOs9QoTBv9WCTlVprOpc_qgyL4lGL7I-eiU2vxfL2mw7-9ZyqzVOm88EyqVqVx4BPLOEw8pxeI14S6ybvMTI7ExcBJEKZBI4QH9v6DA2U5Pw2OqVwx9mw3Z-IPbZM7MXbxqoBWyePgU",
+   "trecho": "In a major victory for civil rights, the General Assembly approved sending to the voters in November 2006 a proposed constitutional amendment to restore the right to vote to felons upon release from incarceration."
+  },
+  {
+   "title": "Chapter 9.2 Rhode Island Restoration of Voting Rights Act",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECWOuyVv5Xecmv9nlNEIZoBMZ5KAz3jMy6vz-fWQksNPGJN01i0NVfy69Cem5BtVciIUGdi0ZT2ZIij3yI6kogG_-e8LCjHgTpJn4IrpPdCeCigCsLyt3TEmi-59kGDwMniLyRZtGN8oPIWsOyxsS8mTdShVaJNcxFZ9k1zKXj_g_f",
+   "trecho": "Rhode Island is the only state in New England that denies the vote to people convicted of felonies, not only while they are in prison, but also while they are living in the community under the supervision of parole or probation officials."
+  }
+ ],
+ "busca_ok": true
+}

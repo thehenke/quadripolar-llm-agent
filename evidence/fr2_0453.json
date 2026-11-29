@@ -1,0 +1,21 @@
+{
+ "query": "Salvador reabre praias segunda sexta pandemia coronavírus acesso dias úteis | Salvador reabre praias segunda sexta pandemia coronavírus é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Praias em Salvador serão reabertas de segunda a sexta, sem cadeiras e ambulantes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5hZe2IuhzflcqzYfTikVlft3W-Zyr-wWAyPqRr_Ts_5aS3fm9b-ySeFxGHJhSLt63qv8G-AdUL129k6hEi3WWHlPmBlTcMhfGeVv6jkOgsCI2GO9NYn61_9jlpYAcgDcwSzXsQ2d7cD0T73lxZwMp7yoW5MbNVtWKpill3lyWOJTPJtbEgCOPgqXnIjC4givLpXg5EDfBO3dJ_kGDb3cpZv_e6GNX8-5Faw==",
+   "trecho": "(September 19 2020) Depois de ficarem interditadas por seis meses por causa da pandemia do novo coronavírus, as praias de Salvador começarão a ser parcialmente liberadas a partir da próxima segunda-feira (21), segundo o prefeito da capital baiana, ACM Neto. A entrada às praias será permitida somente de segunda a sexta, em horário livre. Aos fins de semana, ficarão bloqueadas."
+  },
+  {
+   "title": "Praias de Salvador reabrem de segunda a sexta a partir de hoje | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOZnVFaxkSy6goj5DUZEvvUzC4FvGU55sbyax2OLhwcifYdR-Z7MakeGps6GL_HgIxluT6etqBqlqs7hH0Wyq0A_slW-7xEpnYgF3EYs7OWpk5B1AqCb7lMqT6NrzfIbf7Zla2ZhIC0UyTnwSXcD_sGZjEaYgFLNBwDYkSQmdPBq2ocI8DeTOVPCtnnsItFxdxJHimW9_Pn21TyiHKpME=",
+   "trecho": "(May 03 2021) Salvador reabre as praias nesta segunda-feira (3), depois de cerca de dois meses com as praias fechadas para conter o avanço da pandemia do novo coronavírus. A reabertura, porém, vai acontecer somente nos dias úteis, ou seja, de segunda a sexta-feira. Os finais de semana continuam com acesso não permitido para os banhistas."
+  },
+  {
+   "title": "Salvador libera acesso às praias após queda de internações por covid - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6GY8939li437owUR4yyoFMYs3o5ur61h_okOCujDQk76O4F8JistF5KRhXGR_AnjL83blM0hUMhDCBrngi6qrKq5FaLfoT7VEeHCqQPKAPOyQoHJe1dVTeJmYSdHDcPULMVUTiQ==",
+   "trecho": "(July 26 2021) Com o avanço da vacinação e a queda na taxa de ocupação dos leitos de UTI para covid-19, diversas atividades começaram a ser flexibilizadas em Salvador. Nessa fase, além da ampliação no horário de funcionamento de bares, as praias da capital podem ser acessadas todos os dias, mesmo nesses dias frios e chuvosos na capital baiana."
+  }
+ ],
+ "busca_ok": true
+}

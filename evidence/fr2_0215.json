@@ -1,0 +1,11 @@
+{
+ "query": "ES auditoria vacinação documentos mortos 934 doses aplicadas óbitos cruzamento dados governo | ES auditoria vacinação documentos mortos 934 doses é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Auditoria do governo do ES aponta que 934 pessoas usaram documentos de falecidos na vacinação contra Covid - CBN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhLxOe82Artn_rtPLEM8bXARCts3BsTWQe_V8UKEgQOcKD9lo75xvU0lsvuJU33UEVbw8Lf7PfzUxX0Jk8QbSEECFDcGef9JmPQHSin7PRByfDCehp-KLWpwdluaBJtNNZOcQxSeI_nmgChu54jI9MkbpAlhsDDTQ9V3eDScgJL8XGg1HgERnrHMrqAYb-1mxglbxBgxFNTeRgvfnUhg5mMIm2t8c=",
+   "trecho": "O levantamento também identificou 408 casos em que o portador de um mesmo número de CPF teria recebido mais de três doses da vacina. Já em outros 1.240 registros, a primeira dose era de um laboratório diferente da segunda."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Defesa Civil retira 170 pessoas barragem Arroio São Luiz São Marcos RS | Defesa Civil retira 170 pessoas barragem Arroio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Defesa Civil retira 170 pessoas de casa por risco de rompimento de barragem no RS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHxnIGd8r3M_mvF60XsSHtzPdzUAR-eyY0AB8PDYkoUor_ygBDmXbqKPx-CVHe2qawdt4bSzliDGV_HiV8SZdfvukiwZkP6wDvjbs6YlUJ_1BORLPp8sSs1pOgJuF1e0XGV2qfx63cGkt3Osdggr9h-KTNvDT_N7ITqXEAFvA",
+   "trecho": "Um grupo de 170 moradores de uma comunidade em São Marcos (RS), na Serra Gaúcha, foi retirado de suas casas na tarde de quarta-feira (23) devido ao risco de rompimento de uma barragem."
+  },
+  {
+   "title": "Com risco de rompimento de barragem, 170 moradores são evacuados no RS | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYfGHMtEOuIznjlGao3D8S5jl3QpLua3WyPSrkWyC_GhIetvAhVmOy_5H1SxQXZukHddwS7dkCiI-30oF4GFkC6Q0rYlHdGJjdahOgsXVSvUtF4vmXGH2kwa3cmpu6L4WmogJZCn2npfxJ-CA3jBgQPv0w4jc-g_zgZ5dOmZbNTsA-aNkMMKx3iZ50G69R9DPAmkYJde0EzWrF",
+   "trecho": "Moradores de São Marcos, na Serra Gaúcha, seguem em alerta para o risco de rompimento da Barragem Arroio São Luiz."
+  },
+  {
+   "title": "Risco de rompimento de barragem tira 170 pessoas de casa no RS - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRJITXkuB3S_pH6NA8e0LMZMXbcz8mx3vRxIkxpkp-sNXY-Y3lq50goxLzJIeFeerMekBGs2ylGF6dsZPtuyhZciXkTUj7ymcOKaK_70ek_6-X5DyUCQ0uilx1_ufKI4vPyxCicqnjBTa5PpydTgS0P4YnfL7tZD2Pjy810Hk9r2vg6SgrjgNp2TyFHnXGc_EUxViXES-oqJus_DJjv_EzWrF",
+   "trecho": "Cerca de 170 moradores de São Marcos, no Rio Grande do Sul, foram retirados preventivamente de suas casas na última quarta-feira (23) por conta do risco de rompimento da Barragem Arroio São Luiz."
+  },
+  {
+   "title": "Defesa Civil retira 170 pessoas de casa por risco de rompimento de barragem no RS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOcKVGb-XdiEkMk_yT-ET0JgFBH6Udhgk1glS_5Ow9wfc0a_6wpUZzpUWDzyc4AAE79WiCBTzRuXlb6WrNvOTCnSkw9ObsorR1C4wLe8LAIZ2P2PvtJMD1Z6lULKGgw9wUVE4AC9dQFpL3zCnbU1Jh5KgmqhWU_A-5MnkP4v8xTzG2Dy4FqnGcOCJ_QMK5vlBC3zBJr34vII1lXgslskjLkrfxTb_yvsU1Ip49r8Bz25rsXCwLvYTrg8XlVfNJpcj1BPrkOMnc",
+   "trecho": "WWW1.FOLHA.UOL.COM.BR · Defesa Civil retira 170 pessoas de casa por risco de rompimento de barragem no RS · Barragem do Arroio São Luiz, em São Marcos, tem tr ..."
+  },
+  {
+   "title": "Risco de rompimento de barragem retira 170 moradores de casa e suspende aulas no RS - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi-lPjcPHnZWIB9eQQre8vAtJO52o2T8HmAe61atTUbWQ6rVdz9BLCdQCFuqdnfYvBYDhzaK4zZoiXNUbT55rUGU4v-8PQbPRBhV2cLZhXeYQyvfaGZIX0fwyifTzuNtMPWPqCzQP4AfX60yi4SpHeDo6op1Kf8tkb1r06hJJJ8wxTGJRpVNOpaWVnsf1i2KtapVosm6rrzIV2oscstQSlpWvkV__sfUZtAw==",
+   "trecho": "A Defesa Civil do Rio Grande do Sul emitiu um alerta para o risco de rompimento da barragem Arroio São Luiz, localizada em São Marcos (RS), após a identificação de danos na estrutura. Cerca de 170 moradores moradores foram evacuados para hotéis custeados pela Companhia Riograndense de Saneamento (Corsan)."
+  },
+  {
+   "title": "Defesa Civil emite alerta para colapso iminente em barragem no RS | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTuxwydf6gz_Qy61Z5jfkEMsGa9L-_0Y1W3mJt-fQQvAevcekRQJBWENgM-KJW4jJ5H33wxcCk7Kb7imNr-mlErxCjB50BZnsw2gPXI-vgdoBH0axEW6Vzn19-krkDu6p2DX4fDzIltR5CcUy2VBYmCQn42Vpro-gu0ycF1VQh4t0FDkiw8w8-jPhKNc5x6rbU",
+   "trecho": "A Defesa Civil do Rio Grande do Sul emitiu um alerta de perigo muito alto para a chance de colapso iminente da Barragem Arroio São Luiz, em São Marcos, município de 21 mil habitantes a 170 km de Porto Alegre."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Donald Trump Ron Johnson oppose womens right to choose Johnson voted against | Donald Trump Ron Johnson oppose womens right fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fact check: Trump's views on abortion rights - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3mRtGov255hsSGGbl4jDFy6NZSdiJVCa3N9PdWqRNaGug3uJLVRbzBPl27iI2a97fbmbZrvNjPLxCZqbdw47lo5--8WovuSrffBW1V6pdfKOMNiB0ZNN27Q7JFpcCLwHmlc5eS32bowZoj4zs97CFbneNgFbBzfZSH2l0FGQ4C_yecxOiW-yMZlnW71JJWFmShY51hxpllofXBtu6-LkBL2aiIK4vYLq31sUT2poj47I1QVS-5xDPUpJERAJPnwop5cZnBSNFu2vzYHh8n",
+   "trecho": "Trump is now strongly against women's right to abortion, but he once supported it. In 1999, Trump publicly said he was a supporter of abortion rights as a matter of women's choice. But now on the presidential campaign trail in 2016, Trump is a vocal opponent of women's rights to abortion — even to the point of saying that women who receive illegal abortions should be subject to “some sort of punishment.”"
+  },
+  {
+   "title": "Donald Trump presidential campaign, 2016/Abortion - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPfk3tHoxwXdQQrnaZoY0Zl3c75eZp8lyOfSEw1MYFZICe5ReSdhgPpXaCsSYf7154HdFIsySf8vRT0ZqG3UqLHEC5hCMuYD8CjdpcOBMX4ME49HeRdbP_2S9NYDCStGKOFCv8RvV19vKzSQwvteIztxRizfYyUPxqrhjSA5Hf-cBGxtE=",
+   "trecho": "During a town hall on March 30, 2016, hosted by MSNBC's Chris Matthews, Trump said that “there has to be some form of punishment” for women who have abortions if abortion is criminalized. Shortly after the remarks were made public, Trump spokeswoman Hope Hicks released the following statement from Trump: “This issue is unclear and should be put back into the states for determination."
+  },
+  {
+   "title": "Where Trump stands on abortion | Live Updates | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1aMkxPeY77PnLznvROvz5inVNM_AZSjVyAsoMdO0CKm3sHuS_PtfrMmpcHX1ry15CEzzglHjBJUJqLvqkJtpqywD_SyEOsImyDn8piMoyFNx_kN1H3vNLu3_p7wH2xm9T8fUiWWYYITfQpntEcTfG4G00nuNyfNvWF9RJur9DgHeBE3je3Iow7cK3w76Xem6Jfhu3mw==",
+   "trecho": "A major part of his campaign platform in 2016 was to appoint Supreme Court justices to overturn Roe, which became reality in 2022. In 2024, Trump has said in interviews that states with abortion bans have a right to monitor pregnancies and prosecute violations."
+  }
+ ],
+ "busca_ok": true
+}

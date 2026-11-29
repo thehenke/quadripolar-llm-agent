@@ -1,0 +1,21 @@
+{
+ "query": "STF ação popular nomeação Lula Casa Civil Dilma abuso poder MP SP | STF ação popular nomeação Lula Casa Civil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF recebe primeira ação popular contra nomeação de Lula - Politica - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4yVMOkkOdjfLjRCgd2R1bcSw8IbE4XpFrxm4z-767j46a2BTINT_-4DQPUnFsNkeNG1RM58lEq3DdMrkWMeR-076soewvxvaIYaJSawOIAXpylGEu1K4OaGJ2hb6xQPPEf1ibQhbe6iIe_byKU60uomby-JLyljkZ3T0_thRzC_m1hrYjznYmjjR0YPbCBq-Qu2c6TPO3qrRpyPIGg6QQ6_fqZv2WHSr9f5ZiuAdWO2-rp2X6cY9NIiZhDb7qshwwmDHfAEN-",
+   "trecho": "Uma advogada, um comerciante, três funcionárias públicas, um estudante e um topógrafo ajuizaram nesta terça-feira uma ação popular, a primeira desse tipo a chegar no Supremo Tribunal Federal (STF), para anular a nomeação do ex-presidente Luiz Inácio Lula da Silva como ministro-chefe da Casa Civil. O grupo, residente em Jaguariúna, São Paulo, alega que a presidente Dilma Rousseff cometeu abuso de poder ao nomear o ex-presidente, o que, segundo o documento, \"viola a confiança pública e macula a Administração Pública\". O pedido cita a denúncia do Ministério Público de São Paulo contra Lula pelos crimes de lavagem de dinheiro e falsidade ideológica como principal motivo para que Dilma nomeasse o ex-presidente ao cargo no Executivo e garantisse a ele foro privilegiado e não fosse preso no âmbito da Operação Lava-Jato."
+  },
+  {
+   "title": "Nomeação de Lula para Casa Civil é questionada no STF por partidos políticos e cidadãos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC-byt5Xs_-FotT-KmlV8UqROFQI6OuUK2SPCyXz3-UYyQBW9bIXlMhUH0SOl-lC_QmDRtZVcTpUT2YOiBre3ywNkALBRG16hox63gIXaVvUGl1OD80ODVxIsjJAz1rINaBeFcK3l_iD-w4xUfoXjMpeocmp1G6L1uv4K9tIgQb05axlykMjclSeBZot3LfGB8X22S-ZVGGGZDyMtphVYcVZWmdQKiQR1-LcXh_tih40Wm6OmKmAA1TuIOa84=",
+   "trecho": "A nomeação do ex-presidente Luiz Inácio Lula da Silva para o cargo de ministro-chefe da Casa Civil da Presidência da República é objeto dos Mandados de Segurança (MS) 34070 e 34071, impetrados no Supremo Tribunal Federal, respectivamente, pelo Partido Popular Socialista (PPS) e pelo Partido da Social Democracia Brasileira (PSDB). As legendas alegam que o at o d eno meação pela presidente Dilma Rousseff ocorreu com desvio de finalidade, visando retirar da competência do juízo da 13ª Vara Federal de Curitiba procedimento criminal contra o ex-presidente Lula, uma vez que os ministros de Estado têm prerrogativa do foro no STF."
+  },
+  {
+   "title": "Em nova liminar, juiz federal de Assis (SP) susta nomeação de Lula para Casa Civil - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqnaBqz2Zb8ioWVUD9M3mwNfmpVz07otVdGr1fayODtsnFhRUtXokliZ-dVQDJgb9mZ6Zq28bJmE9VJlotKWbTf8Gv7EuuEL2dyb4C9WAUAqmtrcf9k3tkBEpw0pICSCVQkIFwDb1GFU6qvNXMs50J7kzylRBc_Je0UK1YLUBp4IP0YmMn47GLDlkjtx1bLOUT25pzjQ==",
+   "trecho": "A 1ª Vara Federal de Assis, em liminar, sustou o ato de nomeação do ex-presidente Luiz Inácio Lula do Silva ao julgar Ação Popular. Na decisão, o juiz federal Luciano Tertuliano da Silva justifica a liminar \"para evitar qualquer risco à independência e ao livre exercício do Poder Judiciário, da atuação da Polícia Federal e do Ministério Público Federal\", ao deferir pedido de liminar para sustar o ato de nomeação do ex-presidente Lula para o cargo de Ministro de Estado Chefe da Casa Civil da Presidência da República, \"ou qualquer outro que lhe outorgue prerrogativa de foro\"."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "aWHO proposal milk dairy products obstacle healthy start life | aWHO proposal milk dairy products obstacle healthy fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "White House Asked to Challenge WHO Proposal Discouraging Dairy for Children up to Age 3",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHIEmtJMkwiY7xbQHOJxXDnKLXTAD_F4BWBWKsQpxi5i7vgELgnP4bktJZ0PqYIwKcbuYrhPdzK_RwoQUlRWBBs8q2ZAISjMqI9_KntTFwsw4L2S73KyYkAnLSAmZC3xe5fXOsixFP1-QWFjhWtZuRiwp9nS9b98ymQjmwWGCEE_yXgPR_J1AS39gtmsGZaJYeV3t3PXM=",
+   "trecho": "The letter went on to explain that the WHO proposal wrongly portrays milk and dairy products as an obstacle to a healthy start in life, contradicting the science behind U.S. health policy featured in the federal dietary guidelines and the advice of the American Academy of Pediatrics."
+  },
+  {
+   "title": "Dairy exporters say WHO casts milk as 'an obstacle' to toddler health - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMddR_rCP3DP01gqXce27LLMi4oZt3XViwFhoj-NPR-8e1KYVFM6nr9QUfkLfBUQoYjtRXcDskPDbR738fhe1FkJtVGsNM1pzUFMXR3rENnUuiSAZjp_KFdGQ11PlLCfy4I_Mc0RV4bT9-_JfddYsC3DROCGy0bc6fYsdF3V8H5VhjV-34lM_xxE0wVJ02b7I0AMPMah5sX2l9hF1WMWvsVVVldx31yT-rgSmNky01DjLjPSz4=",
+   "trecho": "In a letter to President Barack Obama on May 9, 2016, the U.S. Dairy Export Council wrote that a WHO proposal “portrays milk and dairy products as an obstacle to a healthy start in life.”"
+  },
+  {
+   "title": "NMPF, IDFA urge Congress to challenge WHO proposal prohibiting dairy promotion to young children - | Ag Proud",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_dm8il-s6xF9X6bunJVMzKRQPru1uhOItUJ6Q89rzBDB2sonpt7wcgwE_KgGpDLfjIBTxAkM6c_n7gsjKLfai210NQFICiDatyzqAh9Q0kx4UE9Y8F6XtHXzKCcDKYSYwnvDIJUIs2nVWMzAIS2T1T9jLmHAAjVCZTAuLS5E3v5OvIVFNEHfS_0Pp9J1pAIrPSiCrq2XU2TkmC4pQq6p2nzuU_6cN8F0zm2_Y1IhfbocEk8QEwGEVfPwzrJM1vWB27Q==",
+   "trecho": "The National Milk Producers Federation (NMPF) and International Dairy Foods Association (IDFA) urged members of Congress to insist that the U.S. request a more thorough analysis of a World Health Organization (WHO) proposal seeking to discourage parents from feeding toddlers milk and certain dairy products."
+  },
+  {
+   "title": "Dairy exporters say WHO casts milk as 'an obstacle' to toddler health - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe71DNITfkmwa1i95NG5b6-ZMDZ8z8qoKOJnjNDV1BCfsELgbmksFOBXBgqLNxclXupBgUyu_zlZ77jh6TJ6KtWE31K5Nd47DG54z_K8xuucw8KQQtc69bp8G5ff53qBR0srq-4cno85gEW5YJZWhq81GNC4eB6FsRv1qnS123_wkGZhUr3qdQ7nkRD8W8kB4jiri3mXhTfgPZ0ZaCk7Aj91o3WIbz02OJ3d9jHBrzsVtZQfc=",
+   "trecho": "In 2016, the U.S. Dairy Export Council claimed a WHO proposal “wrongly portrays milk and dairy products as an obstacle to a healthy start in life.” PolitiFact rated this claim as having an element of truth but ignoring critical facts. The WHO proposal primarily targeted the inappropriate promotion of foods for infants and young children, specifically powdered formulations that function as breast-milk substitutes, to promote breastfeeding and prevent obesity. WHO clarified that its guidance does not discourage milk consumption for older infants and young children who are not breastfed, and in fact, recommends milk products as rich sources of nutrients for this age group."
+  },
+  {
+   "title": "White Lies? Five Milk Myths Debunked - Physicians Committee for Responsible Medicine",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENNJnRPO7kwMJqpeLLC84lgF71Ds_T4-ta0evtB3tpGWgsF4drm1FpO77OQTgrS4LU5l8_bdhhduMdCQqAJcKV0TYjr63IFZraH5DoUEut1GKGvzXu3tDHU4fuZAUIfZYQH5eKTdm17OlVqkJQlMFsqaSprC4Bk1E=",
+   "trecho": "The Physicians Committee for Responsible Medicine (PCRM) has debunked several common milk myths, including claims that milk builds strong bones, helps with weight loss, is a 'perfect food,' or is heart-healthy. Studies cited by PCRM found no evidence that milk prevents bone fractures or osteoporosis, and some even linked higher milk consumption to increased fracture risk. They also state that dairy products are the top source of artery-clogging saturated fat in the American diet."
+  },
+  {
+   "title": "The Truth About Milk: What Dairy Doesn't Tell You - Food Revolution Network",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeyTDj5B4GszS70HgXNUtQxRzei5hoRNtaYGmj3--XvHldOCA6bhGo6iAv6OCYY27Pr6aWYpuO07hq21ZEZLLOyJZtWEw5EYZXnzA1YXDVA_bonlv8w6cIilkbTbBSgPHfleFQN8iSk9utBdSni9iy",
+   "trecho": "This article highlights that studies disproving milk's benefits for bones or weight loss are numerous. It mentions Harvard studies linking daily dairy consumption to an increased risk of prostate cancer. The article also discusses how the dairy industry's claims, such as milk building strong bones, have faltered under scrutiny, and how advertising campaigns for weight loss benefits were based on unreplicated findings."
+  }
+ ],
+ "busca_ok": true
+}

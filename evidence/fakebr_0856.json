@@ -1,0 +1,16 @@
+{
+ "query": "PF espera informações sigilosas CPI Petrobras Lava Jato João Carlos Bacelar Câmara | PF espera informações sigilosas CPI Petrobras Lava é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PF espera Câmara enviar informações em processo da Lava Jato há mais de cinco meses",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHftZWS9IFC4cYmHPG4yfuL9-2yQHrkXNTB_Pg-DgDRwNcu0F8xxZGTXZAgIeV6SIHGS-O9YZDWorM4ksJ_KP4iSdiqtpEadq9ZLROHl3n1fVwqc_VduyP7XUiUNFu-mLf3Cfu9Sr8zz8Fagwsjnq7KuwhqDKaHuEZsbm7kebEoTtE0HFil88-TjRNXx3AsMMrs3B97XgTIJjaIHSHrRYl68xyoZQfsQUJykrYlCoLrN2_mN0BWIgHmcg=",
+   "trecho": "A Polícia Federal espera há mais de seis meses a Câmara dos Deputados enviar informações consideradas sigilosas em um processo relacionado à Operação Lava Jato. Em setembro do ano passado, o delegado da PF Bernardo Amaral pediu cópias da documentação produzida pela CPI da Petrobras de 2015. Os documentos, argumentou Amaral, servirão para apoiar as investigações no inquérito relacionado ao deputado João Carlos Bacelar (PR-BA), aberto após as delações de executivos da Odebrecht."
+  },
+  {
+   "title": "Relator da CPI da Petrobras nega vazamento de informações - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoanM8vIHV-lBiiIGBCPHsavw0ksS1W6HcCr2UWbFospkqgIq8_-lBpogJZA2GGW9MfK2hfQ3ln1vk6RvRXdYblcJBZcuEmM229NPbONZDF_UqRveNfwk4yqt13B4MdlqhdFogNibz4F3FrFnqqMRM8LJqN3ey785U4sxzm8Myi876TVC_c_mMGLYbgFkFWLUCJVlvtXHuLPplUl9kJHt-227DETYaCD8COWEGpA==",
+   "trecho": "Os documentos sigilosos em poder da CPI da Petrobras exclusiva do Senado continuam protegidos e não há qualquer indício de que tenham sido repassados a quem quer que seja. Foi o que assegurou nesta terça-feira (5) o relator da comissão parlamentar de inquérito, senador José Pimentel (PT-CE). Ele refutou a denúncia de favorecimento a depoentes da CPI com a antecipação das perguntas."
+  }
+ ],
+ "busca_ok": true
+}

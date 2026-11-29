@@ -1,0 +1,21 @@
+{
+ "query": "Datafolha MG Lula 39 Flávio Bolsonaro 37 Cury Zema Caiado pesquisa eleições | Datafolha MG Lula 39 Flávio Bolsonaro 37 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha: Lula tem 39% e Flávio Bolsonaro, 37% em MG - Por Dentro de Tudo.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAB5tkWHGlttmzu3ttcIamL2DMyt2Q9qHGOLhS8tlpSljUcdir4HmgqXRuMJ--kAoBNJTRpGfT5jsBSYONkOhUJwc9p6NIahKHyhsttq6yoZUPGq1db0-6cxKCJEglajgYlqw2sRGm5hAlR6GNxKheh2gH4JX1Dnsc7ULp6SfmJx1KQEIrzCDEtMHl_w==",
+   "trecho": "Pesquisa Datafolha divulgada nesta sexta-feira (25) mostra Lula (PT) com 39% das intenções de voto para presidente em Minas Gerais, contra 37% de Flávio Bolsonaro (PL) no primeiro turno. Como a margem de erro é de três pontos percentuais para mais ou para menos, os dois estão em situação de empate técnico."
+  },
+  {
+   "title": "É falsa suposta pesquisa Datafolha que mostra Lula com 52,9% das intenções de voto | Checamos.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNZ93B5qe7WZonm8I4ky21CBAcGGYOybNmySAmlcuBABp6AHuFLzx6fEn0JVzBlnax0Wz30oOH5Jq8rQgIfmgcQRBBosmm3LJbur8usWhtweKAEJSSNwyF_ahAl1ZxvDTV2erFtjWs",
+   "trecho": "A menos de um mês do primeiro turno das eleições de 2026, pesquisas de intenção de voto antecipam um empate técnico entre os dois principais candidatos à Presidência — o presidente Luiz Inácio Lula da Silva (PT) e o senador Flávio Bolsonaro (PL). Neste contexto, publicações que somam mais de 250 mil visualizações nas redes sociais desde agosto compartilham uma imagem de um suposto levantamento do Datafolha que mostra Lula com 52,9% das intenções de voto, a 17 pontos percentuais acima de Flávio. Mas isso é falso: Lula não apresenta esses números em nenhuma pesquisa divulgada pelo instituto."
+  },
+  {
+   "title": "Datafolha em MG: Lula tem 39% e Flávio Bolsonaro registra 37% Jornal de Brasília.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc0sUPSJj3FGlcM-9Y2qQac0j6F7FRO3BmLhOTXnh_FwgC7pHaPRNIV9zSOrm4wUC_c8oC1xj7cKxUikCdfwh3LzO0fVUPpioI7PgVDl3hztsMiD3G5rSyWEs3ghs00_AEBaUjTz2lVSL0ImXeAO-ySX3k0OwZcfPn4YTixrtjkL3cGbCUW-VQN51nGbTq0Po06n8amQP821flbp688et-yIS_Tp8k3Mi_RbrMVTGXqg==",
+   "trecho": "Pesquisa do Datafolha divulgada nesta sexta-feira (25) aponta Luiz Inácio Lula da Silva com 39% das intenções de voto e Flávio Bolsonaro com 37% na disputa presidencial em Minas Gerais. Pela margem de erro de três pontos percentuais para mais ou para menos, os dois candidatos aparecem tecnicamente empatados no primeiro turno."
+  }
+ ],
+ "busca_ok": true
+}

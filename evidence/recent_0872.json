@@ -1,0 +1,21 @@
+{
+ "query": "Sam Altman OpenAI IA autorregulação segurança regulamentação avanço tecnologia confiança empresas | Sam Altman OpenAI IA autorregulação segurança regulamentação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O plano de Sam Altman para “tornar a IA segura para todos”",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsBuzPArz0dcxoX_PHy9pFtbs1U9vkvV4AE_ybr1-PnaJ9XyoKdkHs8uzzjtq3PrIW0CYLYG-Z3wM8iUXQ0rAwT_YuwPny9sdOAqKGr8zhyqSXsFLVTUWvfgLXyLCtwDakLySvPeFeAw5IfAO2UvPT1-e3BXGEHus-hYN9jqUmycDPRh6RLIfez7pHrMxwZF0ohpA=",
+   "trecho": "O CEO da OpenAI defende a criação de um fórum internacional liderado pelos EUA para definir normas de segurança da inteligência artificial e garantir o acesso global aos modelos mais avançados. Uma das ideias centrais do artigo é que a definição de padrões internacionais de segurança deve anteceder a disseminação dos sistemas mais avançados. Altman argumenta que todos os países, bem como as empresas e os cidadãos, devem beneficiar da inteligência artificial, mas apenas num quadro em que existam regras comuns e mecanismos de certificação que garantam uma utilização segura."
+  },
+  {
+   "title": "OpenAI defende avaliações independentes da segurança da IA. Jornal Económico.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwJnvoWPwZa0xrjUouo4-gRTH_9B4kQpCeVVwq20V4ApjGzsGGRrM_-6wJakT0lOa25RPH7bIKWC_WBggV912IvTMacUgkKBm7UfhkIuOldkYJwJdacCD7N_jB5TOMQ9JKUYeXZtOBBTk0XmMr0hyhpeEnDFUilaSlhoGUSdJZqCuf7k0T95sjVuHbOkQfhguQZoQClmFHRQynLgtm7R8=",
+   "trecho": "“Os laboratórios de IA de fronteira têm uma enorme responsabilidade na formação, avaliação e implementação segura de modelos. As avaliações por terceiros são essenciais para equilibrar essa responsabilidade, ampliar as oportunidades de contributo para a segurança da IA, manter o mundo informado e responsabilizar os laboratórios com base em alegações de segurança claras e sustentadas de forma independente”, referiu a tecnológica. Nesse sentido a empresa, liderada por Sam Altman, referiu que “está empenhada” em apoiar avaliações independentes com amplo acesso às fases de formação, avaliação e implementação."
+  },
+  {
+   "title": "Sam Altman admite que o mundo tem motivos para temer a IA.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQGinNyUmXNQYov2uk29d0N2tk1TLF-DnobhCQqg2zdpS-FkOBiA32dg0bpQmNztXvGX0Nhk2VRf3ffaafp11UT4ucs-hJ-x_JAVjzKCkrHj09DwWnRwAnrphuz3FxPfEzwpivPhsGAXZVRjir7ssrYT9jrbK3BhHnEdXM_dAY7kJrEzXCG7FZiWX4bSrQgDAJfVEPuh2JpXo=",
+   "trecho": "O diretor-executivo da OpenAI, Sam Altman, afirmou que o mundo tem razões legítimas para recear o avanço da Inteligência Artificial, alertando para riscos relacionados com a perda de controlo dos sistemas e a concentração excessiva de poder. Apesar disso, o responsável apelou à confiança pública e garantiu que a indústria tem o dever de desenvolver a tecnologia de forma segura."
+  }
+ ],
+ "busca_ok": true
+}

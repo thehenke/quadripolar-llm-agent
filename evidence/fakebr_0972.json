@@ -1,0 +1,21 @@
+{
+ "query": "Aeronáutica balões ecológicos acordo regulamentação riscos aviação RJ Paraná Cenipa Decea | Aeronáutica balões ecológicos acordo regulamentação riscos aviação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Aeronáutica e baloeiros ecológicos tentam acordo para diminuir riscos à aviação; número de balões quase dobrou no RJ | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpTQq-ew9_vxicQ8nATdpuN96wyb4FccPIpaaaMCnsTk1B4rFaF6GDaOo7qZspHRITv8tz2zIE22BmrzTuJ9UwvzW4ezsMmnziI6DWcuXEm5V0IJdeDzPqzT5E3heldiPQpeJZSr-Z2Bz2Hx3nnfk-lxxiNaVfW-or2soecrO54QiUuFtVsdEiNLAfhsSCnf-q4Pm67HE69iSxp86jwAGtLMAb2WtMeQrirpOcmpARTrwXRGMQL1GXW_SFqLeWU-0kvDOlAXMI_joE_HfqZ5WlzLshc_T03W5O0hp2g-ObYEs=",
+   "trecho": "Grupo de trabalho formado por órgãos de controle aéreo e representantes de associações de baloeiros busca formas de regulamentar o lançamento dos balões sem fogo. Primeiro evento teste foi realizado no mês passado no Paraná."
+  },
+  {
+   "title": "Balões oferecem risco para o espaço aéreo brasileiro - ABIMDE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1P04PJXrY4qh_xhYpfhBWtNTU1iGxcUBibV_jh4kE-bODh6VSY6nCAENUNBThkOphKegxMBzAHR-87YHxh_YiCztyk_YYDTkZMEDY3Tu6Ibx-FJQ5u8a8TXkZf-0t6HA-L0mww1Ev__ntCn60_PKzgygBLpgXcX9fHYiljDBDscj02kQNuVDseJoazso0i-q4__9aIA==",
+   "trecho": "A soltura de balões (ecobalões, aqueles que não utilizam material inflamável) somente é permitida mediante a autorização da Agência Nacional de Aviação Civil (ANAC) e do Departamento de Controle do Espaço Aéreo (DECEA), conforme previsto na ICA 100-12/2013, Anexo B."
+  },
+  {
+   "title": "Praticantes de baloeirismo ecológico, que também oferece riscos, lamentam falta de regulamentação - AEROIN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXm8-w1-uk0qvhgTd2b7fYje8x_lBcKBfWC4jvdt4IkcCkfKWbxKvKLnd24U-qJfHTFbIDCvJmGJv3BOR1Y_3q2fzMRIc1Br1QwareqBYbFDFEajOuEaC6kkHAYVP19PcE-cH1c19bGt06fxgxaP2jkQzmACxdfoJgWpRP20kys2H0HEVhjh70HAtpskmuXJ7WdzwNLg7aKKCf1jyI4BdZz409FnYxl0w9ZCd2H7k=",
+   "trecho": "Na última quinta-feira (10), a Associações de praticantes do baloeirismo afirmaram, em audiência pública na Comissão do Esporte da Câmara dos Deputados, que a falta de regulamentação da atividade tem sido o principal entrave para a realização de eventos."
+  }
+ ],
+ "busca_ok": true
+}

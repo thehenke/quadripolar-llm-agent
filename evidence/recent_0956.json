@@ -1,0 +1,26 @@
+{
+ "query": "chuva forte Sudeste fumaça queimadas Nasa temporais Minas Gerais Espírito Santo geada | chuva forte Sudeste fumaça queimadas Nasa temporais é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chuva intensa no Sudeste, fumaça de queimadas no Norte e - Amazon Climate",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY88YyqcFmweaPQjQEcnecW5nwGZWGNWqN8Lxp2vGiNd8zIpXs1ztYYtih2s8ezJ6IrTqQcLanXqRbZv9Ew35g1xu0tOVNvSgGR3MpXyfCkpkYKxxgBFsQSeT_gVUCyeGL5U7lkctLV6jLWNQ7zAvsFX-8lfjERBwYLcOxZmkLgfxzvThmV3EgdQmVQtTSjs6FNfOCCy1GGXrqcQhdyGbbpDXzoybFHbesWNk2ZZnNgN86poT0toks",
+   "trecho": "(September 24 2026) Regiões do Sudeste, como Minas Gerais e Espírito Santo, enfrentam temporais intensos, enquanto a fumaça de queimadas avança pelo Norte, cobrindo cidades como Manaus. O Sul amanheceu frio, com relatos de geada pontual em áreas de serras. Segundo o Instituto Nacional de Meteorologia (Inmet), há alerta para pancadas de ..."
+  },
+  {
+   "title": "Chuva forte atinge parte do Sudeste, e fumaça de queimadas avança pelo Norte - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgMOaPayOEHl9K5Om1QfmhCcfTeiF7VJLl99uCqG6xqsdG3w2HEC4Y7hynEnqpMqVaymwU4GsgsAwt31opGmTZS3h4o9RgumxHy4nbsSsK5nnxzM0QbD9lcOsxMrS-gN0Id2engXQjprsVskuJCxQd_kubTdaCIbHuWVs3g-qGmhgfQ7Y8ppKUxzibCE_qUOStX4v0GHXyTTAD-ODqT9JR0kBxnwMSwAAh_smP_pDcdqb9HlaFFH6GsHsWQdMSNQT0XNfhQgCH1XIIrK4ENyuY",
+   "trecho": "(September 24 2026) Quinta-feira terá temporais em áreas de Minas Gerais e Espírito Santo, fumaça sobre parte do Norte e geada pontual no Sul. Temperaturas sobem a partir de sexta."
+  },
+  {
+   "title": "Autores | Roberto Peixoto - g1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ39DHxwYkuhf1vbvfeyk_U4Gevvz_DmTAyqHtiij_cOg-OtGehS9EQK6Gp_W-W4O9TtR6_F0Rs1MQNMsWYYWpLF6Ir3b5AKgRBAzccPIoQ7dnV4zyjYFMSSjzk79kwILLO0AQrQ9m",
+   "trecho": "Chuva forte atinge parte do Sudeste, e fumaça de queimadas avança pelo Norte; veja previsão. Quinta-feira terá temporais em áreas de Minas Gerais e Espírito Santo, além de geada pontual no Sul. Fumaça de incêndios deve cobrir parte do Amazonas e alcançar outros estados do Norte e do Centro-Oeste. Há 3 dias Meio Ambiente."
+  },
+  {
+   "title": "facebook.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUFY27Dgp7Y2CSHVcxb8DQzIAJzP7RkqnoQhSDDa0iWL0BExAD1_TLGdEhYMmNYTVorkbTCzABqXzPNv6TLUyaf35rtQB5_tNMcpmBEpvHdNMQC9UAp_qS7v9nqAPucJxlvdTTbvo44X-6Trm2KIF2hZCJIsVaeFJBRo3x9AdWT8ohwaWf1mVV8_REbzPywtCl-43Sd-sHwZhN8eXZ0mPt444c-a4Gf2P07h2ZznkY1hNav1iQniVGFzJHcM-QLXWxVQpLatDJ",
+   "trecho": "(June 14 2024) Unusually early and intense blazes spread over Brazil's Pantanal wetlands recently. Drought helped the wildfires spread well before the region's fire season typically begins. So far in 2024, the intensity of fires in Pantanal has been higher than the same early-season period in 2020. The images show the Pantanal wetlands in western Mato Grosso do Sul on June 11 and May 2. The enhanced-color images emphasize the burn scars (brown) from several of the fires. Unburned vegetation is green. Near- and short-wave infrared bands help penetrate some of the smoke to reveal the hot spots associated with active fires, which appear orange. They were acquired by the OLI (Operational Land Imager) on Landsat 8 and the OLI-2 on Landsat 9, respectively. According to the Federal University of Rio de Janeiro's satellite monitoring program, over 3,500 square kilometers (1,350 square miles) of the Pantanal have burned so far in 2024. https://go.nasa.gov/3x4MjcU."
+  }
+ ],
+ "busca_ok": true
+}

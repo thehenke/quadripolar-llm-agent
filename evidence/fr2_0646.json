@@ -1,0 +1,21 @@
+{
+ "query": "Combate pandemia covid 19 Queiroga secretário Saúde Reino Unido vacinação Brasil doses | Combate pandemia covid 19 Queiroga secretário Saúde é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Queiroga desmentido: Conitec não foi consultada sobre Kit Covid - PT no Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjlAqqF7pezc9gv7IC5wvzHtSyK5mUhJcJL3x79xOi6aHi4fzW_dacLDjaHZDJFUyWudpWNY-9phT85KkzLAbY0zPtKtoMfmIuVMVLu4hSvrVGg_WlOtwpHxX4O3mFPG5UGgEPlbv7KFFf9kAXZmEpHb0LB-9LcAkf0pVMNN8zZh6VQSBEDzLPxJBsBqWQSDeFwWJcwkfbIlG26A==",
+   "trecho": "Representante das secretarias municipais de saúde na Conitec afirma que, durante quase dois anos de pandemia, ministro da saúde Marcelo Queiroga não acionou órgão técnico para analisar falta de eficácia de medicamentos do “kit Covid” em pacientes. Queiroga havia dito à CPI, em maio, que pediria análise da medicação ao órgão."
+  },
+  {
+   "title": "Queiroga: o ministro médico que abraçou o negacionismo - Nexo Jornal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRLiLVJWRiQ9_RbitOlkhonz5tTkmejIc_sskmzadZv6jV5nMNKY7wsjsSXw77mCLrE0PLT_lcJqK9dOanh4rjzi_QAIiE1-t9hbjbkRdR1iDyQMAJN4Du65ZMQh6zBoZPoG6bTxK7-w9M2wENl0GCWkHoq5L0qR5NTv0cV8JiINDz2wbz557ay0Hl4Mx5IJRdIQ0Wi3TkJeiuf9Ye4swGTLs=",
+   "trecho": "Chamado de 'Pazuello de jaleco' por relator da CPI, titular da Saúde adere ao anticientificismo escancarado de Bolsonaro ao suspender a vacinação de adolescentes, após meses tentando agradar ao chefe."
+  },
+  {
+   "title": "Saúde esclarece fake news e alerta para a importância de não divulgá-las - Prefeitura Municipal de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw72z9GNReeORaZ8uGq6xlArxwERex80UK6FbSSfnXuVioHSo0JtlA-giFAAxBNA1dsYWO2rZey5ymRGKRDcGnmcmwpLJCHhWsGclzYLANBW-f6wyW5tkvSj9CNaV3o40A_DxSum58uinnCIE0b3vFmqmCO2jX4Pq7PG6eht0fBnZAbwR8Btmfq3XZA8E-QuGhvfxBtWpgqpfixZE=",
+   "trecho": "A Secretaria Municipal da Saúde (SMS) de São Paulo esclarece as notícias falsas que circulam nas redes sociais e aplicativos de mensagem sobre o enfrentamento ao novo coronavírus e tratamento da Covid -19."
+  }
+ ],
+ "busca_ok": true
+}

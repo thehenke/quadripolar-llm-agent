@@ -1,0 +1,31 @@
+{
+ "query": "state spends more tax giveaways than tax collection revenue | state spends more tax giveaways than tax fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Which US States Get More Than They Give - VOA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpabBMTQNxVDGcwQ0f09pfEf_Hc9IFhpd3m4fo0QR79tKkj2SW3AypRV4865jQIBgQCmAMNCMuDMeOI5L_qzovZDA2ASVuvK8Jgf686Q8BkApV_g5xOUD1hxHUsK1QywuAKaQMdxSeBPdL2LIAxP5WsCaFxK-ZrPE-Z3kDuQ3-v-5FJC100JAx",
+   "trecho": "Virginia, Kentucky, New Mexico and West Virginia get the most back from the federal government, raking in far more than they contribute. Virginia almost doubles its money, paying about $10,000 in tax revenues per resident, while receiving more than $20,000 in federal money per person."
+  },
+  {
+   "title": "Federal Taxes Paid by State vs Received - Are You Giving or Getting? - HowMuch.net",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBQBXqmdQCXbCYn7rV6UYCCHJRv1tVtIkza1iXispQ5oN9yHCtxIplnBBVghE8DauG1fErD9N7akLZv6C2McPDfY-vTsuaBBeyWpcsGWEaqs3yBwLODfnCkPAKNsfFas4YnmCH8LqsCF5btt26BuMLfgAQiAzd0nWv416KZXcMvNv9NP6mcON8wF_CCwEunNHYtmmoSGs4Dg==",
+   "trecho": "It turns out for people living in most states, the federal government is spending a lot more than it's receiving in tax revenue. 40 out of 50 states are getting more, sometimes a lot more, from the federal government than they're paying in taxes."
+  },
+  {
+   "title": "AP FACT CHECK: Blue high-tax states fund red low-tax states | Fox Business",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC9Mm7tn7Bk7vSdPKaHzBeKzCg5voX5-Ia7oVWQqcwtSXS7IWA_pmGiJsHlFBa_gzKixeeNpCW7uIxL6JoMlpVtAbMYxYTTdiYdhf1vW4jQjeZDDcrJCTwvvEXjeHoUw5y-ir4DR4aG0B6aBCZLgaFQGOTepo1TjE_9upZaXHbcxskkasVEV4p5Qu1H1PEE-hBsH5dsHiM3IE=",
+   "trecho": "WASHINGTON Republican leaders have spent months promoting the myth that red low-tax states are subsidizing blue high-tax states because of the deduction for state and local taxes. An Associated Press Fact Check finds it's actually the other way around. High-tax, traditionally Democratic states (blue), subsidize low-tax, traditionally Republican states (red) — in a big way."
+  },
+  {
+   "title": "Why Do Some States Feast on Federal Spending, Not Others? - Tax Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxp6fKZQXgQT_jyA0F1MZzkLALEVm58PW82OS4rmcecxyOWdVREqXpm5_5R3Kjc5J6rH5CPgxSNJpTnkWHZmsmVFVn_RdaBpQkuoR-WznP9V_GnKn2pl1gvB1Xm6c1_Zb7MILC_qwhcRjbMN-Dwpyz3kXEZ9ciXUV5-8M0q4c1O4ykoLlvcqJnrbvO0xFJdw=",
+   "trecho": "This morning we released our famous annual analysis of federal taxing and spending by state—popularly known as the “giving and receiving states” report. Here's a map from the study, illustrating which states received the most and least federal spending per dollar of tax A tax is a mandatory payment or charge collected by local, state, and national governments from individuals or businesses to cover the costs of general government services, goods, and activities. paid (click to enlarge):."
+  },
+  {
+   "title": "The Pinocchio Six: Myths, Lies, and Debunked Claims About Taxes - Ways and Means",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRip6wY9phbZaSATX0rZVBdZBZ-6XmwyHRSkXW9rZSQ6Px4qcJXJnaobKIXLuvrtGKDJXcNy72I2N3jCEJqifFYJj7KrkXWJJUjp0UfbRdCxQpBq7wG5RemivK0yCrRuIBF-UQUsW5JMyt97yUXieZ_kHBbH8pqh5shBAteg36dLbHUJcvFTJgXjTIgNuDoUpR00YbMnLBy5_KGyclMTw67a0=",
+   "trecho": "False: Biden: “All of [GOP Tax Cuts] went to folks at the top and corporations that pay no taxes.” The Washington Post fact check gave this “4 Pinocchios,” saying this is “simply wrong” and “clearly false.” Three of every four dollars in the 2017 tax cuts went to individuals, cutting taxes for the lowest-income Americans by 10 percent while cutting taxes for the top 1 percent by less than one-half of 1 percent."
+  }
+ ],
+ "busca_ok": true
+}

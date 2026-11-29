@@ -1,0 +1,21 @@
+{
+ "query": "projeto lei 2588 2023 batalhão LGBT Exército unidade logística força auxiliar José | projeto lei 2588 2023 batalhão LGBT Exército é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Não existe projeto de lei para criar unidade LGBT+ no Exército - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-kiASysKrC2CyXyouzL9fENCMiSH3s_6eTbpBduITWslKVim42FIZNDjTUTGM6L5T_bkCNiov7P9uEem29lVJshX2SEkH3lo0f4NoIQFvZRw9nmKFnB9zDttwGkLIiyoX8ZfydhQvVc2h9bLShm5RaDTVidwdL0VUDnBep2ad1yUgKm7eKpvA2Q==",
+   "trecho": "Trata-se de montagem uma imagem que imita notícia do portal G1 com o título “Projeto de lei 2588/2023 para que Exército crie uma unidade especial de batalhão logístico LGBT+”. A sigla citada abrange lésbicas, gays, bissexuais, transgêneros e demais possibilidades de orientações sexuais ou identidades de gênero. Não existe qualquer projeto com essa numeração tramitando na Câmara dos Deputados ou no Senado. O site de notícias não publicou conteúdo com esse teor."
+  },
+  {
+   "title": "Publicações forjam matérias do g1 sobre falsos projetos envolvendo comunidade LGBT - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5MMY9Kjjk799mhNUXZXAU7KNF9qAlyuqAdV4WG0iQIBEZwFU1hxL_iA5y8zvs_SjO7S723Hmoz14KyW0a4OD2RcL8gP5JrSvvCN3kFFFH6uUaHqlLw8TjM8XnkkCVIxdt_6rT60-nUN",
+   "trecho": "O portal de notícias g1 não publicou matérias sobre supostos privilégios que a população LGBT teria a partir 2023, ao contrário do que afirmam publicações compartilhadas mais de 3 mil vezes nas redes sociais desde fevereiro deste ano. As postagens difundem capturas de tela do que parecem ser artigos sobre a criação de um batalhão LGBT no Exército e de vagas de estacionamento prioritárias para essa comunidade. Mas, trata-se de montagens. Além disso, não foram localizados projetos de lei prevendo tais mudanças. “Projeto de lei 2588/2023 para que exército crie uma unidade especial de batalhão logístico LGBT+”, diz uma das supostas manchetes compartilhadas no Facebook, Twitter e Instagram."
+  },
+  {
+   "title": "Fact Check. Brasil cria batalhão LGBT no Exército? - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9x4PX7bAEgLPuw6QDqO08LRtxJujx5nt2X5TbDyR0XTvkDULVTQimDk0jtDhyDy_IzTRZcwW3nNWVaoSGQfdL1fyH21bjnhXCWkBgFfw5hjVxJvbMIpUTs26tZBDT5oiVOLHYeU6t4pFwgdILewqz9BlZDLCndrLgK5Jhg8HIC7t7jfMLBjKf47axP2I=",
+   "trecho": "Uma notícia do G1, o portal online da televisão Globo, que dá conta de um projeto de lei para ser criado um batalhão LGBT+ no Exército brasileiro — foi essa a informação que começou a circular nas redes sociais e por WhatsApp nos últimos dias, citando uma peça assinada por José Canuto que dava conta de um projeto de lei específico — o 2588/2023 — para que fosse criada uma divisão especial militar de pessoas LGBT+, acompanhada da imagem de dois homens com boinas militares, abraçados. Mas a busca online, quer no site do G1 quer no Google, não permite encontrar nenhuma notícia relacionada com o mesmo tema."
+  }
+ ],
+ "busca_ok": true
+}

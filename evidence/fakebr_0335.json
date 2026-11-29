@@ -1,0 +1,21 @@
+{
+ "query": "Eletrobras corrupção PT perdas R 30 5 bilhões Fernando Coelho Filho insustentável | Eletrobras corrupção PT perdas R 30 5 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Eletrobras perde 30% em valor de mercado desde a eleição de Lula - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6WJOZ7lx7rzaivKm8uJiF7-tTUZww0WmwZEuI_K7ZiAUxcmIVKo_5X-iG3wf-96-IKOs5jDoFI_wtm99SpGGfwAST4wjQ_aim4aSNQDrWHI6HicTnaIdUyYiWy0YjwaHAaOct9jJkpmzMvARMv2SsgRwFsPoZXaLXZlGYtdNBxQwbSrpj6B94obxYHoBQTQz7tszDOc8mxkY2T56DRA==",
+   "trecho": "A Eletrobras perdeu 30% em valor de marcado desde a eleição de Luiz Inácio Lula da Silva (PT), em 30 de outubro de 2022, quando era avaliada em R$ 115,6 bilhões. Na 6ª feira (12.mai.2023), a companhia estava estimada em R$ 80,5 bilhões e suas ações ordinárias (ELET3), que à época estavam em R$ 49,82, fecharam em R$ 35,3. No mesmo período, o Ibovespa caiu 6,5% e o IEE (Índice de Energia Elétrica), que considera os principais ativos do setor, subiu 0,08%."
+  },
+  {
+   "title": "Privatização da Eletrobras foi \"maior roubo do país\", diz Lula - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1qNll0iVNZxVvLw7MQ20zKuOn8App_Bnrd6__lqnd01hICDlcPDz-MU-WWzxO0Rhh_nK0xixfgmOQlhREKEJgyP9IuRR3ARUrAtFafZQZplAP2EKXs1AMboESeyYRnV_-4sKEW8KsrvNd2KDt2iesrugJkWEsECJGE5gPxRXVpyTL3yNb3VX7LeWWcCSpwedOsPtlw3F-fKtP9LwK298x",
+   "trecho": "O presidente Luiz Inácio Lula da Silva (PT), disse nesta 4ª feira (27.mai.2026), durante discurso no Estaleiro Bertolini, em Manaus (AM), que “a privatização da Eletrobras foi o maior roubo da história desse país”. [...] O governo reduziu sua participação na Eletrobras de 65% para 42%, deixando de ser acionista majoritário e recebendo cerca de R$ 30 bilhões pela operação."
+  },
+  {
+   "title": "Com PT, esquemas de corrupção se alastraram na Eletrobras e dívida da estatal disparou",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFp8KhKOdzHfxa0-D4Yn3qeshMwUnIhVoYOP6Q745tZL5Ow2YdPiANYBhd1ZV_WjphIiVQ7mJ61tjx49I9ggHsu7ExhsryqPz5MXulSkzzWQuZmOAWfHxNUHrUrhqKkzwzssWj_UjYjqDpUFrUKnEv5MF6Cs_fyhygfLhDxNVKWS6l0Hc1f35FsAJ6ZnVs23vw6UuAWAXeserjMTthqQE75Gil5zSPQLxIkuisw0ZlLUGS23W7WFib",
+   "trecho": "Ao longo de 13 anos de governos do PT no comando do país, a Eletrobras – estatal do setor elétrico – sofreu um desmonte e foi vítima de um esquema de corrupção similar ao “petrolão”, que atingiu a Petrobras. [...] entre 2009 e 2015, a dívida da empresa praticamente foi duplicada, passando de R$ 25 bilhões para R$ 48 bilhões."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "PT corrupção Brasil prisão Delcídio Amaral Lava Jato ajuste fiscal Dilma Rousseff | PT corrupção Brasil prisão Delcídio Amaral Lava é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Senador do PT é preso por atrapalhar investigações da Lava Jato - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFEkh03219khL_X1nVsoTbcd32Iohw5xnXBjI_sPNnz3uxLNgzr_DqDAVHUb2_JfUhf9wxWVg7mrZOIc0tK8_FwIi2qs_oHEhwtAEpAglKpkXiTileZ3PP2753UzzUeeyxinKJhK6hnltEuO3t9PjuZFKaEcpkoR8lPhqqfnU2nAKJdFbuZpjr2qIX_qH_InRM0OQJbs-0SzZL7tJwP0J_X5zjJi99JgxC0gKl4VMVaVG5wVRhCPs5HKyP24QJgMAEmw==",
+   "trecho": "O senador Delcídio Amaral (PT-MS), líder do governo no Senado, foi preso na manhã desta quarta-feira (25) pela Polícia Federal. A informação é da colunista do jornal Folha de S. Paulo Mônica Bergamo. De acordo com a colunista, a operação foi autorizada pelo Supremo Tribunal Federal (STF) depois que o Ministério Público Federal (MPF) apresentou evidências de que ele tentava conturbar as investigações da Operação Lava Jato ."
+  },
+  {
+   "title": "Líder do governo Dilma, o petista Delcídio Amaral, é preso por tentar atrapalhar as investigações da Lava-Jato - PSDB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2je3R7X5UpUH962nwPD8dLnlhsG2Rn6iJxHvwNt_qNtKGPdMpwUMKCpFYBpD1okXGBSbL5-3f5DaHJnENua9ovun4MpOtkJPlS4-wplrRb7iOJeVyuMgtwJ2YMIabSCahHo6spq9A1chTfn-cXZvtnvOMsSrOqlLTeolEu6QjIC6uO9BTRc2RZTAb5kcdcin7LMMAGm4liLNtL26f2bnDRPLaz5qVAFPjS-z8NadnWSTIjs2iubyHr8gTsqN8hcJGehs=",
+   "trecho": "O líder do governo no Senado, senador Delcídio do Amaral (PT –MS), foi preso pela Polícia Federal (PF) na manhã desta quarta-feira (25) sob a acusação de que teria atuado para obstruir as investigações da Operação Lava Jato. Esta é a primeira vez que um senador com mandato em exercício é preso."
+  },
+  {
+   "title": "Caso Delcídio do Amaral abre novo capítulo na crise do Governo Dilma - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG9PX62OZW1k3fzBgfKaj3rbJaOc4LYNesHf49kVVjGAktefYfLllzAxsOlHczzdLZpeEtF9DcxQ7U7kmzMtIPGQ8YIgbUQT9lTpeeqHYbuaqtCcpk_BuYoxhJqeCMtVsWTUuE-oPZ2G7H0C-zt3f9PjuZFKaEcpkoR8lPhqqfnU2nAKJdFbuZpjr2qIX_qH_InRM0OQJbs-0SzZL7tJwP0J_X5zjJi99JgxC0gKl4VMVbVGFwVRhCPs5HKyP24QJgMAEmw==",
+   "trecho": "O Governo Dilma Rousseff segue paralisado há meses por conta de dificuldades no Congresso Nacional e dos constrangimentos impostos ao Palácio do Planalto pelas intermináveis fases da Operação Lava Jato. E o horizonte do atropelado segundo mandato de Dilma só parece piorar. Já agravada por uma crise econômica que fez o país encolher quase 4% em 2015, a situação do Governo ficou ainda mais difícil nesta quinta-feira, quando começou a circular a informação de que o senador Delcídio do Amaral (PT) implica, em delação premiada, a presidenta em atos para tentar interferir no andamento da Operação Lava Jato."
+  }
+ ],
+ "busca_ok": true
+}

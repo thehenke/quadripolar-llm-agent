@@ -1,0 +1,21 @@
+{
+ "query": "Ron Paul voting record foreign policy identical congressional votes | Ron Paul voting record foreign policy identical fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ron Paul on Foreign Policy - OnTheIssues.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkUyIi7l3w5Kzi1riVWx-iaWrdcQ9jZrQIY2q6HzUy9nL3NAHB5k1gFhYf0WF4Q-sazNOv_TbWlp9jHx15vdVIE8bVjLwR1o3c327Qh7DHvvlX7f9BjDBy2lTyRPZPk5hyQoFpzopkPWAyxgkwNoovCyLnTXqaGA==",
+   "trecho": "Ron Paul's foreign policy stance emphasizes non-interventionism, advocating for an end to economic sanctions against all nations and a reduction in the number of U.S. military bases overseas. He is rated +2 by the Arab American Institute, indicating a pro-Arab, pro-Palestine voting record on issues important to the Arab American community, including bills on the Arab Spring, Palestine, Lebanon, civil liberties, and immigration."
+  },
+  {
+   "title": "Political positions of Ron Paul - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrbT3eYQkuhaU-nn3RImtMbaOh2n_318Ngy5rRrbb9IcSGklPVziCTv4fFLM_7QrVPSJjfRGcZorNnMxoOmbHxIGdONrD6oMTc2cYuItJf7g6s4SeKf8iB4ePPLzrEkOhg_MGqfQEelyvGdD2fZOh_mMpbr1roTgk=",
+   "trecho": "Ron Paul, known as \"Dr. No,\" frequently cast the sole \"no\" vote against proposed legislation, reflecting his principle of only voting for measures expressly authorized by the Constitution. For example, he was the lone member out of 415 to oppose a House measure for a National Archives exhibit on slavery and Reconstruction in 2007, and the only member of the House to vote against an anti-spam email bill in 2000."
+  },
+  {
+   "title": "'Dr. No' sometimes votes yes - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhTwY-x6pAIsPeBkEWFCKtt_-n7RxQMplnTKdO2ppoeO9sTUycSi9bF4qrIrjFxZ2-Bp_G3Em0ljJwl9YTacJoKeLQwJDEQVMwpCzeVwU5DH6HhaRx9BtPlvQpFfI_4dNdfMfesEZhkBs4kRT77e0Gd17nRYMibsm38hN8M918_g==",
+   "trecho": "Ron Paul earned the nickname \"Dr. No\" due to his consistent tendency to be the lone dissenting vote on popular bills, often based on his strict interpretation of the U.S. Constitution. Instances include being the only one to vote against awarding a medal to Rosa Parks and the only Republican to oppose congressional gold medals for President Reagan and his wife Nancy."
+  }
+ ],
+ "busca_ok": true
+}

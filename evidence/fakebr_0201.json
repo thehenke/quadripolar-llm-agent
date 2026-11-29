@@ -1,0 +1,31 @@
+{
+ "query": "PSDB corrupção Lava Jato Aécio Neves JBS Odebrecht Temer denúncia Janot MP | PSDB corrupção Lava Jato Aécio Neves JBS é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PGR denuncia Aécio Neves ao STF por delação da JBS - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELL6DL0bMPaQqvnQnwUp1zqdO5Y0kcHhKliuVWizt9yOmoPRagTf3rn__mE5ZYuJaF4JuInbLa50A38GXyqlk26ZUCiVC9aphb17NN5QzE3T0m80nibdLJLUqzXwVrd9VDPP9z2AuQMhzVvF5uhK1_jjJqkuMeIVmhMr7ZlNfYFQEIU51vok8le8lR",
+   "trecho": "O procurador-geral da República, Rodrigo Janot, ofereceu nesta sexta-feira (2/6) ao Supremo Tribunal Federal denúncia contra o senador Aécio Neves (PSDB-MG) por corrupção passiva, por solicitar e receber da JBS propina de R$ 2 milhões e ainda por obstrução da justiça ao tentar impedir as investigações da Operação Lava Jato."
+  },
+  {
+   "title": "Temer e Aécio agiam juntos para impedir avanço da Lava Jato, diz Janot | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLZH_GkMFVU6cw15FIEo6LgmN12XKxTSu75FY_VUzqN43XAmM8EqqWiqLA7rXoxJbGaPe447pDHnftsKBNUmN97NiR8zVgYiPBVkezjH_kwikV_1Wh5jP1dIK6heffoXmsBA_M6UGH_Lstdh3qG3pLEHKF_HRGMhPWvElWIYOwgWCtqAvPs7fJiNu7jdRThOtLfpXMNiXmq2T35q0HLFddTLjglJLX1vmOgow80MKWQwTOfFGqbFWN-Enbe5y__R4",
+   "trecho": "O procurador-geral da República, Rodrigo Janot, afirma que o presidente Michel Temer e o senador afastado Aécio Neves (PSDB-MG) agiram \"em articulação\" para impedir o avanço da Lava Jato. A afirmação consta da decisão do ministro do Supremo Tribunal Federal (STF) Luiz Edson Fachin que determinou a abertura de inquérito para investigar Temer, Aécio e o deputado afastado Rodrigo Rocha Loures (PMDB-PR) por corrupção passiva, obstrução à Justiça e organização criminosa."
+  },
+  {
+   "title": "Aécio Neves é absolvido da acusação de corrupção no caso JBS - 10/03/2022 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD_oXSAidiwX64VBdJkjVyfMc6NU4YrER_20csLRPdGD8no_5Wf0hSkFKr3gO_T2tsyf1p0HAs7pTCCkcrqDGrO6HmYsyEOaHlxm6AQDguSH6DLR9ebNoeICMZpuOKQ-XcWRJ4zThu_mmJHPOUlH2--5HoqHM4LFY_oJzK5EFEKL08rtVOUk2ZlERzgojDJ7ygLm56dtEoVnb1jnyQDb8QOW-n3xVkHFZgZe86",
+   "trecho": "O deputado federal Aécio Neves (PSDB-MG) foi absolvido pela Justiça Federal em São Paulo da acusação de corrupção no caso envolvendo a empresa JBS. O juiz Ali Mazloum, da 7ª Vara Criminal de São Paulo, considerou que não havia provas que pudessem ligar a atos de corrupção o pedido de empréstimo no valor de R$ 2 milhões feito por Aécio a Joesley Batista, presidente da JBS."
+  },
+  {
+   "title": "Justiça Federal absolve deputado Aécio Neves, do PSDB, da acusação de propina do grupo J&F - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjItuRyz3Vt6qiR8FC573hV-ERqi-YyVIOAfhBnAwjfV9ofxEvTvf9fw4moxWVL16k056XCfU3qqYesJW5v9grJLXzvdNhxNS1JJm07V3BQ54pUTAO_bbN8DNzDq7NWhg9zt_xXz0=",
+   "trecho": "A Justiça Federal de São Paulo absolveu o Deputado Federal Aécio Neves, do PSDB, da acusação de ter recebido dois milhões de reais em propina do empresário Joesley Batista, do grupo J&F."
+  },
+  {
+   "title": "Justiça absolve Aécio em 2ª instância no caso de áudio vazado por Joesley - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbw-W1-rNaeix0dstsl9Wz4lBfBbJejgKbDWhG9Fovo9RYHKk6UZEAhuqWpFVcJQcPof_m40EqE830ECGwJYg6PkWAocb4MwnGhhtcuN29FzgikOA5iQakgHNqp7oQ9wx50b1B3G-G3IZ6s7N6RW8tK7wXVCost0UiIGSIhY96OccLA8FgQvcyVyW-kkBmn3iyY2I02k136PjGaBMYhF_QOWIzgbPleW4yMd5E",
+   "trecho": "O deputado federal Aécio Neves (PSDB-MG) foi absolvido nesta quinta-feira em segunda instância pelo áudio entregue por Joesley Batista à Lava-Jato. Na conversa, que veio a público em 2017, o empresário e o então senador combinam o pagamento de 2 milhões de reais. De acordo com a defesa de Aécio, tratou-se da negociação de um imóvel."
+  }
+ ],
+ "busca_ok": true
+}

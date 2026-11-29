@@ -1,0 +1,11 @@
+{
+ "query": "Hospital de Campanha Pacaembu vazio triagens não funcionam cenário guerra tendas | Hospital de Campanha Pacaembu vazio triagens não é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Após 84 dias, hospital de campanha do Pacaembu é desativado pela prefeitura - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErllzLsymvNFQESLg_Pir1iuvf9EpW4mszNfTTfLyUzF_r0jQDvOnaemj_87Hh5cnvOirDgeWVZ3IUAEk6ol55mVPFSvXf3Pc_76w8tZJ-2K7yC2-WQuF26ebId4P7Y_C5JCOR4g==",
+   "trecho": "O hospital de campanha do Pacaembu, na zona oeste de São Paulo, será desativado nesta segunda-feira (29), depois de quase três meses de funcionamento. Segundo a prefeitura, o fechamento foi antecipado por que desde o dia primeiro de junho as internações de covid-19 vêm diminuindo na rede municipal e, nos últimos dez dias, ficou abaixo dos 50%. A estrutura montada no estádio do Pacaembu tem 200 leitos e os últimos cinco pacientes já foram retirados."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Temer MP PIS Pasep idade mínima 60 anos saque benefício economia | Temer MP PIS Pasep idade mínima 60 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Editada MP que reduz para 60 anos a idade mínima para saque do PIS/Pasep",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcPHICU_MaTwJORLWeSBqUYxNwMBi1g2xZSP-cF9AJf7P-bhb6FBThTVZAQk1O9rrJSRwVG4evv_TTLh_U4jmQ8MZd00-byAmlcRZVUhbsUlIN3DH-yWNRe2pJkI7j2a-k6mDOIQ1x2Iou0qISi-ymi9CN_H1hqp1zT6R0IFLRhYdVgkNWC5SZ3Hdrnnk04juRHlWHgSYsRAADJ9_O3-Z66w1zhhzpgqYRuqiTtSDOr7t1cMuQ_Uh0wQowl30=",
+   "trecho": "A Medida Provisória 813/2017, editada pela Presidência da República, que reduz para 60 anos a idade mínima para saque do fundo PIS/Pasep, foi publicada no Diário Oficial da União nesta quarta-feira (27)."
+  },
+  {
+   "title": "Idade mínima para saque do PIS/Pasep passará a ser de 60 anos - CNM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgFEj1xj5X05WhXRpzCMmByQ2RAR6aKRX4WbWekSRyfTHN8LbpfNb8SVEjhNcjDM0xz53d3U-fR7C6Inkwdhk1LTmkJl5rodU2uQJP5fBU7OL-P6mXfSN5j-EUElx87Rj01WsTAwIyODGHfAZSrSq1TtiuzM5Bg9Nt-W1v9eeJTafZ-mDhNPtB7MirrOQgBgyFcp1zZ4c",
+   "trecho": "O presidente Michel Temer anunciou que reeditaria a Medida Provisória (MP) para liberar o saque do PIS/Pasep para pessoas a partir de 60 anos, o que ocorreu após o fim do ano legislativo."
+  },
+  {
+   "title": "Temer assina MP que reduz para 60 anos idade mínima para saques do PIS/Pasep | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQulqEj9CcDt7yJi-NUhge7AjVO8O7PzXj_dydBd5e-znvIW_WhEf9YyZtMloq6_WMnJ7qyvo3frwasrBypr4T518BcoOwgWBAo0qTL-0RRCQOieNm7EB0R4izN-OxP9NRiKlFWwHa9cr8tDMc3HTdIpmMorbiavQ42eQAs9vO98sOnM21m0lyZzBl1qluT7fAMwMEx8x3oU6mecs5o8xlkd7RluwXTBkqkWyX6x_1pZ4c",
+   "trecho": "O presidente Michel Temer assinou em 26 de dezembro de 2017 a medida provisória (MP) que reduz de 70 para 60 anos a idade mínima para o saque de cotas do PIS/Pasep."
+  }
+ ],
+ "busca_ok": true
+}

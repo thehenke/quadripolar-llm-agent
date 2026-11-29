@@ -1,0 +1,36 @@
+{
+ "query": "military expenditures United States next 14 largest nations combined spending defense budget | military expenditures United States next 14 largest fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "US defense spending vs. the world - GZERO Media",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXwCCh3ewKqkMQqvwpFseoIOOc32xsh86gVrxiwSVjgtAamkJykTPBMna5kvbPwUSnU9xz2JuDdXl0wFofNCCmbemja6pazU6_XN2hHxYmj1U7knvAIcAyZ8CJ5qUO-0K-795P_CsETFlscLpxoaBMdVndP2F7LxysDqxOn_w4YXDXILvwhj8F",
+   "trecho": "In the 2025 fiscal year, Washington spent $921 billion on its military, nearly as much as the next 14 largest defense budgets in the world combined, according to the International Institute for Strategic Studies."
+  },
+  {
+   "title": "U.S. Military Spending vs. the World - National Priorities Project",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE13cwY_gNSoLJ7yc-KFK9o8yZTtHZN7nfWLnSI0TWPaV6Ly8Cf0QKU_BLb-a5-YcqiKyzg70yAeujg7pTBZTEI9aKikPmn5V4hhgMdQVt-9-66AZSz8lgg9ZaxUSkCs-FRS735Tg3vKjpF48wvyG5-mVW619aft32wCER9xL-NyXNo2sBmyw==",
+   "trecho": "U.S. military expenditures are roughly the size of the next seven largest military budgets around the world, combined."
+  },
+  {
+   "title": "US Military Spending vs Other Countries: US = Next 10 Combined - WarCosts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn9HjKNw2g4lmp2hKXLEeBdRHToLkLR3HCHd0Z7Ay5lMe_rO4qdzrcXS_0M3fW8M75H3zEiWKAxXWIVJOpmF6oNQQmFPDZQ4nbDHuwIC9oqYbwnhpbZpSdS-9-Pafj4SO3ZS4RWnUKHRJxmMJ2teOJCWkKEuXyCqqhUNI=",
+   "trecho": "The US spends $886 billion on military — more than the next 10 countries combined. China is second at $318B, Russia third at $150B. The US accounts for 37% of all global military spending despite having only 4% of world population."
+  },
+  {
+   "title": "The U.S. Still Spends More on Its Military Than Over 144 Nations Combined - FPIF.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuz3MykQig7JXtOnB7agSqLKN2FzpOHeFAJ7Yb6YSoBVYPg-CRHU87Jdeas-RF0stsojTKr3mKL1tLbLRamANGS5mLosqpLXK5csXVhESWZw7TBoShYlKn7hgmsTP6ZzdnY4fUTnuBpTWZlucd30Zk3g0LUyM7dWiqqSK020OTKNgzs6Z8C-7XMT2SHOFaJbwGGdLS",
+   "trecho": "The United States remains the world's largest military spender by far, with its $877 billion representing 39% of global military spending. That's three times as much as the second largest spender, China, which spent $292 billion in 2022. And it's about ten times as much as the next largest spender, Russia, which spent about $86 billion in the same year. U.S. spending is more than the next ten countries combined, more than last year when it was larger than the next nine."
+  },
+  {
+   "title": "US Military Spending vs Other Countries: US = Next 10 Combined - WarCosts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAI3l9_pMveuem0F-AklFr9L04uL924RJJNNTMpXcz-xFiErqOTfDXiER__UecnwlvbNt2Ov37bgG5yQLZIZ9_OlUiwhkt72GWQTV9tZpb1GR3EeJd9KyOwx4oakrZ8ort77UfeBJjS_FZgdOmIDbbZLhF88q1pvZQNA==",
+   "trecho": "The United States spends $886 billion on military — more than the next 10 countries combined and 37% of all global military spending. China is second at $318B, Russia third at $150B, making the US the dominant military spender by far."
+  },
+  {
+   "title": "US Military Spending vs National Debt: Defense Budget Breakdown 2026",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvNG2qQrVV5K3DxcF6079bG6BCctAB8dLTK3VmovYSZjCbwkfaphbHJregypINmNTTei_AgZmQ3hQSIyWK0cT1cpjLgh-I6pZbLvJZ10IFn1l5s9OhGsoZR2WkgPP8V7Wltk4VIey0kXQJis-dF6wFcq65EPaDGupCyBMZa_QZ",
+   "trecho": "With an annual defense budget of approximately $886 billion in fiscal year 2026, America spends more on its military than the next 10 countries combined — including China, Russia, India, the United Kingdom, Germany, France, Japan, South Korea, Saudi Arabia, and Australia."
+  }
+ ],
+ "busca_ok": true
+}

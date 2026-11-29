@@ -1,0 +1,36 @@
+{
+ "query": "nova corrida nuclear Coreia do Norte Índia Paquistão desarmamento INF tratado mísseis | nova corrida nuclear Coreia do Norte Índia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Os temores de uma nova corrida nuclear | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdh6RTKbZvPWTxcNwIkLak7oUwUlSByNrgA_buL1WvBA7WH0FvllMx7d50qUYh9bPwgqwnUAKAttaxjbfM39pwvpwRLRGpIKQBu1vfss4SeNavKuA8J59xlaGt7QPlEP6l3lIo0ieriKql6GFmu_E-t80ra85flPovaGMmMPltr3aP695WL9Bjlg==",
+   "trecho": "(December 06 2017) O mundo vê com apreensão os lançamentos de mísseis balísticos intercontinentais pela Coreia do Norte e os testes nucleares do país liderado por Kim Jong-un, mas outros países também alimentam temores de um conflito nuclear, especialmente num momento em que Rússia e Estados Unidos parecem questionar acordos internacionais de desarmament."
+  },
+  {
+   "title": "Nova corrida armamentista e incertezas globais aumentam riscos nucleares, diz órgão monitor - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeodWh-wiMxmBiUYassS8Egm0WUTCvrvXzIRI6Ybv2danPOO4nYvdEcX1xgiafn3Ir9opHgUQCM2xYFEglyAJUJq946eYhMvhrPGN_2lI51f6ua6LGpuZzBDNP2gk4KUZkxCkXsCLkBKwjtHEyi_bkwu4W0jU9091qCbK0je5xXf9ITX56f9gv_epjOMy-uLTQI9Cy9QwtZolpgiC63H9rBRIcgS2xKGvZ5huXbfmf6LY0c9wS",
+   "trecho": "(June 16 2025) “A era de redução do número de armas nucleares no mundo, que perdurou desde o fim da Guerra Fria, está chegando ao fim”, disse Hans M. Kristensen, Pesquisador Sênior Associado do Programa de Armas de Destruição em Massa do SIPRI e Diretor do Projeto de Informação Nuclear da Federação de Cientistas Americanos (FAS) ..."
+  },
+  {
+   "title": "Fim de acordo nuclear pode acelerar corrida armamentista tripolar - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcVgR9f1NkXT3slP2ApHZ4It_390A1ymhN2wWzGlzN-tuFDsOJt6m44Z-TZgdjjmOIc9M8cx0iY-CsOAmgHLF0SJ7cPxisNpsyPzMvUmfTdqg0OZ84pfxqwiDyey5MbDl6VTkPYfIcXPoiTs2eAJ0cbIII-vTcS92S3yXY4H8Gv2F4lZe7EAd6hrlwoHPQAtp8Mi-09MIq58GJ3PhsTzodsb5c4qITsRttbWg=",
+   "trecho": "(February 05 2026) EUA e Rússia detêm 87% das armas nucleares do mundo, enquanto China, Reino Unido, França, Índia, Paquistão, Coreia do Norte e Israel completam a lista de países com arsenais nucleares."
+  },
+  {
+   "title": "India 'deplores' North Korea nuclear test, calls it matter of deep concern - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2HF8ZxpfC6ReL43SncEqsTk2LAx6z5CEdzKXaxm0ZAFPccBPlxCc6UxX1a0flkPejM6YZHVdfDgwLG4JTUcVTKSjnvosjnzOy3ExDLChDWw5ys4ddKxzKAuLnk6ACogWibszTzQ==",
+   "trecho": "(September 05 2017) India said that it \"deplores\" North Korea's latest nuclear test, calling it a \"matter of deep concern that DPRK [Democratic People's Republic of Korea] has once again acted in violation of its international commitments.\""
+  },
+  {
+   "title": "Internacional: Corrida Nuclear | Curso Enem Play | Guia do Estudante",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ2t0eNFEkyj9fhbgg3hJMbfYDSmYwpSAm-Nl53R_lGdhJQa0e4FPBTGcAxtm5HnFjWjIhX4q0m_qKts5bU7MUvrqw0EYkwhzmm6gbsKKWtJa7r-N2IeqUdpwDof_nyitw0kDnBZIqx3_3DoomdwM7U04o_kMyE7TANznlFNzqJPdsGadmqv-w",
+   "trecho": "O ano de 2016 começou com uma nova ameaça nuclear vinda da Coreia do Norte: no dia 6 de janeiro, o país realizou mais um teste subterrâneo de bomba atômica."
+  },
+  {
+   "title": "Corrida armamentista: Premiê diz que Índia já é potência nuclear - 16/05/98 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyEZ6nocwaVSnMEu1soJfn6gUjfqulzztGZC3WhS0eB1fFj9Iyg_k1TnVBacPWdmDu4Fll6pV4jAbG_gW12yo1qtrTYe2QeOqDeDd0i33UQ8pxHaOayDOuxHqB6uyVs0MPho0qlR8o_CyxVowi6hLx",
+   "trecho": "O primeiro-ministro da Índia, Atal Behari Vajpayee, disse que seu país já é uma \"potência nuclear\" com capacidade para produzir uma \"grande bomba\"."
+  }
+ ],
+ "busca_ok": true
+}

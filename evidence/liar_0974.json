@@ -1,0 +1,26 @@
+{
+ "query": "U S Senate 2012 run candidate political statement | U S Senate 2012 run candidate political fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "2012 United States Senate election in Massachusetts - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Afp8B1A5JPkh0bQh2lU4e8pd8QRbks8vb7InR-ljV8zOqAm6WNsAWLw85Sie2Nq0jNzfmYGIBpMWeFW8KfLNpFaA00KzriKbKsHxak8UiKJDzqMT3C7XdG1O80RJXcgK7wntToUReKZkQMOhqKG5kGJEhdlpS7qFtn5ZS-0EGPeUpauS6iFrXAiSmG==",
+   "trecho": "Somebody invested in roads and bridges. If you've got a business—you didn't build that. Somebody else made that happen.\" ... Warren encountered significant opposition from business interests. In August 2012, Rob Engstrom, political director for the United States Chamber of Commerce, claimed that \"no other candidate in 2012 represents a greater threat to free enterprise than Professor Warren.\" She nonetheless raised $39 million for her campaign, the most of any Senate candidate in 2012."
+  },
+  {
+   "title": "2012 Republican Party Platform | The American Presidency Project",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBxJ_9OpXhYFpggimaxxKsLfs9lyqnCFWy9mHOMTH76lRYeYFHrvNz2mfsRKt9k3j4cURQoJP1IJtVuoZg2UPI-oV2d1lRXvOZEIGT8mDNA1hpCqD3uYOmA_smG-izRI3ZmVY2DTDaatMOwPhqxteoaZ8GjnUfCA6UP56x7uAZL12Iag==",
+   "trecho": "(August 27 2012)\n They Preamble.\nThe 2012 Republican Platform is a statement of who we are and what we believe as a Party and our vision for a stronger and freer America. The pursuit of opportunity has defined America from our very beginning. This is a land of opportunity. The American Dream is a dream of equal opportunity for all. And the Republican Party is the party of opportunity. Today, that American Dream is at risk. Our nation faces unprecedented uncertainty with great fiscal and economic challenges, and under the current Administration has suffered through the longest and most severe economic downturn since the Great Depression."
+  },
+  {
+   "title": "The value of fact-checking in the 2012 campaign - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZFS9uWq1y1eEE80j-clA1tdpE-ShDmNb_7bPgvQQZxwn2kCgJwsncvZN1t8lRsiX71DVCD_l1EC7VF90sB7a5UnWqxdGRrGq7MxG4quDiLMU1PZiFJZ6NEqr4zeRWjCilAR531mS0ItRiD8pNbhEGYwtPz3MiZN6UTNvlGXTPs7rnzQvzUZi",
+   "trecho": "Carr is correct that the 2012 campaign was the most fact-checked in history. PolitiFact now has 36 reporters and editors in 11 states. We produced more than 800 fact-checks on the presidential campaign, plus hundreds more on candidates for the U.S. House, the Senate and countless other races. We fact-checked dozens of TV ads, mailings, Facebook posts and Twitter messages."
+  },
+  {
+   "title": "Spin Detectors Articles Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxZPb36GtGQCwRWigRBgXyqw-zy_gbdQrvLbfj9EwfoIAhdDYxLI-9D1pLRlIZYOdXIBNSs4X36ALws_Lp4-x8nxnJmDIOHi7q0ZzaklQEHmS3nmYeAtodFEKRL5qrry8oVUA=",
+   "trecho": "Republican Mailers Mislead in New Mexico. October 31, 2012. Republican Mailers Mislead in New Mexico. October 31, 2012. The state's unemployment rate is 6.4 percent, well below the national rate, or the 8 percent figure the flier displays. Another flier claims that Heinrich voted for the Bush-era tax cuts to expire for “everyone.” Heinrich actually supported a bill that preserved the tax cuts for everyone except high-income taxpayers."
+  }
+ ],
+ "busca_ok": true
+}

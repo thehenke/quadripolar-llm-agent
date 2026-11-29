@@ -1,0 +1,21 @@
+{
+ "query": "Lula prisão entrevista errar dados história Brasil Bolsonaro vitória eleição 2018 votos | Lula prisão entrevista errar dados história Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Leia a íntegra da primeira entrevista de Lula desde que foi preso - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGi3ZZ0lYF4mpVJCVTjB6f6aO30wMPRoZ5lRHk38Jc_2EVRGkxjS5Be8nToHorq0_0upTJLH2pSOxJQWJnKK_oGMJYClcrevoZV2EqmSxLPmwNe4bHse_K6TS8Twk4szoTxjRxIEPfqn6XU43D9tH1fX1S2ucZNU50zxeY_PA-kkTIYO7NMw==",
+   "trecho": "(May 02 2019) Leia a íntegra da entrevista concedida pelo ex-presidente Lula aos jornalistas Florestan Fernandes Júnior, do EL PAÍS, e Mônica Bergamo, da Fo..."
+  },
+  {
+   "title": "Checamos a entrevista de Lula no 'Jornal Nacional'; veja o resultado - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDNfMxnpvXTfHbQwFP7CMpMiqqLoDYBxFj88YyvlQ8bVUB_odzGz2vYagUBJsKdZexzwT_aDfyIqASRzgLO_Pv94Bx15KPGng1R-d5BNbJGAa65RFlNGnuqlyXTNdbMJjoZpNr2NxICx4nOqger-y2AUhjNP-RDg6ihjcbJjy40quXaKkbOZ_y0sq8krGwpG_QvKb",
+   "trecho": "(August 28 2026) O Estadão Verifica checou e concluiu que: é falso. O perfil da lobista no Instagram tem fotos dela com Lula. Nas redes sociais da empresária, há fotos de pelo menos cinco oportunidades em que estiveram juntos."
+  },
+  {
+   "title": "Fact-checking agency verifies Lula's statements during Jornal Nacional interview - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKqJ7p1zI60cwWcfohJV8cf072DrAQD62dLCMliXlLYxIVqmPEGqrOWT5BIp4ov7Xm3T9oaYaIzh5LfQVoulbX8ynJlbxwfuR5EkM14UWxOsrIo-P5kW-ZhD5QZ9YUfCPEb6n-6uk=",
+   "trecho": "(August 26 2022) Uma agência de checagem conferiu as declarações de Lula (PT) na entrevista ao Jornal Nacional, da Rede Globo. Na primeira pergunta na sabatina desta quinta-feira (25) sobre corrupção, o candidato do PT disse que, quando foi presidente, criou o Portal da Transparência e a Lei de Acesso à Informação, informações classificadas como verdadeiras pela agência."
+  }
+ ],
+ "busca_ok": true
+}

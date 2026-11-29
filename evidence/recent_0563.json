@@ -1,0 +1,11 @@
+{
+ "query": "TSE suspende Kwai Brasil NetLab estudo anúncios eleitorais UFRJ gastos alcance audiência | TSE suspende Kwai Brasil NetLab estudo anúncios é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Estudo da UFRJ aponta que Kwai não cumpre regras de transparência eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYOta3pWUChORJt1WrHBlQEt7fezXF-AiMDDGRxYbLyb2v10rv_xjAr4Tohhs4Hhfwk8tqpYqhFc1YGW3ksizwjVudSyFI2whf25UmpWMyzAmz26wcqQUoCcrc_ZLVuQy2-W0l8IAw0NoeS6yAeya-KL-uuGKK6OnCgVKhh7m8dsClfk6tjlYl-fWZ4ulIaW8",
+   "trecho": "Um estudo do NetLab, laboratório da Universidade Federal do Rio de Janeiro (UFRJ), concluído em 16 de setembro de 2026, indica que o Kwai não cumpre integralmente as exigências de transparência do Tribunal Superior Eleitoral (TSE) para publicidade político-eleitoral, o que dificulta a fiscalização dos anúncios pagos na plataforma. A diretora do NetLab, Marie Santini, defende a suspensão dos anúncios políticos no Kwai até que a empresa adeque suas ferramentas às normas do TSE. O NetLab afirma que a biblioteca de anúncios do Kwai divulga faixas amplas de gastos e alcance, não revela o público atingido e não oferece API para extração de dados."
+  }
+ ],
+ "busca_ok": true
+}

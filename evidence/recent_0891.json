@@ -1,0 +1,21 @@
+{
+ "query": "Rio de Janeiro estado calamidade setembro chuvoso histórico aulas suspensas prefeitura | Rio de Janeiro estado calamidade setembro chuvoso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo e Prefeitura do Rio suspendem aulas por causa de previsão de vendaval | Roquette Pinto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_M2nioi5QSzOmnSA2VTVVlTXQxtWL9zYxbmszYczdafiknpwrTmly5v5Jon3hw6nuW1N1nJb5Vyx43UeRFKZK0o9MflHy9LGJ-CHgx6JbRtjvQMm3ejnO55ivuWTd9EbS0QWtop3bQ6BQgb8aNQ==",
+   "trecho": "Além da cidade do Rio de janeiro, também foram suspensas as aulas hoje nas escolas municipais das cidades de Niterói, Nova Iguaçu, Queimados, São João de Meriti, Nilópolis, Seropédica, Itaguaí, Mangaratiba, Angra dos Reis, Paraty e Petrópolis. ... Para garantir a segurança de estudantes, professores, servidores e demais profissionais da educação diante da previsão de rajadas fortes de vento que podem ultrapassar 90km/h, a Secretaria de Estado de Educação do Rio, a Fundação de Apoio à Escola Técnica (Faetec) e a Uerj suspenderam as aulas presenciais em suas unidades nesta sexta-feira. ... Governo e Prefeitura do Rio suspendem aulas por causa de previsão de vendaval | Roquette Pinto."
+  },
+  {
+   "title": "Chuva: aulas nas escolas da rede pública municipal estão suspensas nesta terça - Prefeitura do Rio de Janeiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkbF3VAnz9i5GkHNOw6BX4aWBJ-O6MezmJqkEMJsOUtx6D6J-CQOQiDEmRnCQUHAHTj2t5jMBatJ01wN2bvncNzzZebNLl_pSXQz_1da9-QNRf9HwzzH4bTGwbbGQVuVl9fXGLlhozLggcQjgAXXA2PgJXVNiNunZf9YC2-o5XMUpOu8OKUg-HG_0pERZ9AcGyi8MZbnO1b8jBdQ38Fr-1HJGg-hxcmrPSH12AfkaGLSM=",
+   "trecho": "(April 09 2019) Crivella destaca planejamento e ações para reduzir impacto do temporal da noite de segunda-feira. O prefeito do Rio de Janeiro, Marcelo Crivella, anunciou a suspensão das aulas nas escolas de ensino público nesta segunda-feira. ... (April 09 2019) Aulas nas escolas da rede pública municipal estão suspensas nesta terça."
+  },
+  {
+   "title": "Rio de Janeiro suspende aulas por previsão de ventos fortes - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTYm5NAYXcdbx0Nvrdx5Upa23Mk5KpUCULZNZ5r_0mKfrcO8ydsdT17UCAAgyC3BJnNR9_sNNaC_Ksecqy789j391jpLjhhb0oxNRAC-jHctlQXyULA5OqhjN113dq_Sa1CeFigI12Ky1FiFP7My5IRvPKADFsI2TqqgAM0BGyO3aXgJ8CrZmziiGLt095PiA5Jwpf9WwL2fe47ygxTvlSEXolhQ==",
+   "trecho": "(August 06 2026) As aulas das redes estadual e municipal do Rio de Janeiro estão suspensas nesta sexta-feira (7) devido à previsão de ventos fortes. O governo do estado informou sobre a suspensão na rede estadual de ensino e das unidades da Faetec destacando a previsão de ventos fortes, com possibilidade de rajadas ocasionalmente muito fortes em algumas regiões do estado. ... A prefeitura do Rio anunciou a medida de suspender as aulas ..."
+  }
+ ],
+ "busca_ok": true
+}

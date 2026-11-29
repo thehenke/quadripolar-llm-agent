@@ -1,0 +1,21 @@
+{
+ "query": "politicians Senate Bill 5 collective bargaining restrictions public employees loophole exemption self | politicians Senate Bill 5 collective bargaining restrictions fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Senate Bill 5 - We Are Ohio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaJoOygUM5ZWlQJYJJfsc_dxaFjGsU3Ztv2zHsjJHxvgFE6ayNtthGMVQvpip_8vr3GW1CwfKoQqZvBQmoh8_oZj1WhYBilPUdk2VepBXAIxdKL0NKPbM7g_1i22a3qQ==",
+   "trecho": "Senate Bill 5 was a law passed in 2011 that would have stripped public employees of their collective bargaining rights. ... Politicians ignored We The People. ... We won by a 62-38 percent margin."
+  },
+  {
+   "title": "Ohio Governor Signs Bill Reducing the Collective Bargaining Rights of Ohio Public Employees - Ogletree",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVlfphocZiDkKo5jDjurG6B6l-mo2S4t2J3GBl73fSrEOm5COy1EnWYpSbz005kAeaFmlRiJYGvzPizCFHk6sL9J3ktZCYfmgDxtA5poznmsZfGJ-cryLVwzBbslWyfh64NWX1RafYmrDP_2EbyUiaFzH7_5tw0a4yKtNxTIndK_moC6uv7_-KWtvAefScnRKwwUIijQSaW3DO52i7Yp_3RuOMqIjIZ8XJ4tJggPuXg6w7d9PUh3ITLz7TXPCgLLtT-vIcO-gKKkw-8w==",
+   "trecho": "The new law significantly reduces the collective bargaining rights of nearly half a million public employees throughout Ohio, including teachers, firefighters and police officers. ... Public employees retain the right to collectively bargain over starting pay, hours, and other terms and conditions of their employment, but will be limited in their ability to bargain over health care, sick time and pension benefits, building assignments and staffing sizes. Public employees no longer are permitted to strike."
+  },
+  {
+   "title": "Ohio's Collective Bargaining Law (SB-5): The Facts and Just The Facts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH06sXR-jyxZfxOB461CBywtZMUJyLqpqCgtFcEE7MU2quq6on89krB6hApg8mXR1qfqUmdZhCZacNR8PqjnZelelQ9TQ-CuhEQMCrIAjzsOIE90-69-UZwEczuUiWcYzwhXUsv5gTusVGBKNmH_jGgp9HNw7DMnCys1wzdH0isc-XLaQykzUgUG82h1VIxkZktDjcdQ5mFmarT3h0Xbhju",
+   "trecho": "The CBL prohibits the State from collectively bargaining with its employees4 regardless of any continuation, modification or deletion of an existing agreement. ... It also excludes employees of a regional council of government. The CBL authorizes public employees to refuse any representation by an exclusive representative or an employee organization."
+  }
+ ],
+ "busca_ok": true
+}

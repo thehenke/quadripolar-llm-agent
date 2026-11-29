@@ -1,0 +1,31 @@
+{
+ "query": "American public killed commercial nuclear power safety record unmatched other fuels | American public killed commercial nuclear power safety fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "U.S. Public Opinion of Nuclear Energy in the Wake of Three Mile Island",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzuTSNEfhQ0KGaw-W-1JEgV7eUnyzgyHOxleOtgJkjcZG1OFka__W9S1GJkVIHobNhB8SXichyCHAK3U5_dZdFC3kG3PudGVKzNVFgkD0dIW6_QszHT5xV7QnM3G4dWInt0GdBEBuw2Xsfpk3gzXwQ33o=",
+   "trecho": "Despite nuclear energy's remarkably low \"deathprint\" (90 deaths per trillion kWhr globally, including those related to Chernobyl and Fukushima Daiichi; 0.01 deaths per trillion kWhr in the United States), it has continued to be associated with popular culture and science fiction doomsday scenarios, byproducts of the death immersion. [2]"
+  },
+  {
+   "title": "Nuclear power plant safety - World Nuclear Association",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsV1F0P9Zfhs-3VXVJomUhN2S5iaQQeDRoxL_pv640HCkP_sLrj_aUBy6R9Ptic6n9nxQE8v9uaBkF6xQXNMiVFppJHYC4dQkCk3sNYPaS-2fdv1ir_s0w89ughCd9X8MOJVxXp2fAe7idz7JsZqvrW7Z2mcyMrrqA0sceDiRK2KRWBgl6Cqq1HGZlvBevSUCIUK6wILvRJtS-uXyTF3z4sb4Tck1xnX8zLnSz5w==",
+   "trecho": "Apart from Chernobyl, no nuclear workers or members of the public have ever died as a result of exposure to radiation due to a commercial nuclear reactor incident. Most of the serious radiological injuries and deaths that occur each year (2-4 deaths and many more exposures above regulatory limits) are the result of uncontrolled medical or industrial radiation sources."
+  },
+  {
+   "title": "Nuclear Energy Myths vs. Facts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBlINh4dOe3MQRuE2eNygHJFxN9L3DPe4uMQuJ6HGvmJ6O6qTivLg-pSYhX3Ozniq-tSy-WeZfzfvGHKBnmNv_YZp82Jo0Mb2I6sjhgGarTjDlwYT-gYX3pw9cE7oEobkl6BVbm4S9yNP6YdDrIuxTSW6A",
+   "trecho": "Truth: Nuclear energy is as safe or safer than any other form of energy available. No member of the public has ever been injured or killed in the entire 50-year history of commercial nuclear power in the U.S. In fact, recent studies have shown that it is safer to work in a nuclear power plant than an office."
+  },
+  {
+   "title": "Isakson: No deaths from U.S. commercial nuclear reactors",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG8VafDG0lMNbud_O-T_fkE8S8sX9iPiE5AV7Q-7TsABz2PYa6dhl04mT1RFTGUpJvMWOxe4p0__y4Yi-3x0fo5pGgB0xriVllXo6U4VB8BK6tqfYPonic1GF8KRM-g2W8piFXgvso3TP7Jtria87oBsPcxXfSqbsWWrM00pxLQ2bOx--rqb5yFgVuMWKXK10ppgvOWFkM1JTdpwsV2qgNPJQ-pAUUj7C",
+   "trecho": "“There has never been a death caused by a [commercial nuclear] reactor in the United States, even when Three Mile Island failed in the 1970s.” ... We interviewed experts on Three Mile Island, epidemiology and the history of nuclear power. They agreed that no one died during the immediate crisis surrounding the Three Mile Island accident or in other commercial U.S. plants as a result of plant operation."
+  },
+  {
+   "title": "Three Mile Island: The most serious accident in the history of U.S. commercial nuclear power",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkwh4ai7ZqJU8wv7BmaDtcdhi2HZxX8dIiE2SciVTcbTpb6XwvQ5KO6ykKGgrtYJgK2wRIe-0C8A8biYFpSyj-TSDxkoukXiIQEA-bduFIIdLlxbwVaNo32DkuItGtbZOVI58",
+   "trecho": "On March 28, 1979, the Federal Government and the nuclear industry were awakened by the most serious accident in the history of U.S. commercial nuclear power. Although no one died as a result of this accident, the real- ization that a major accident is possible renew- ed the national and international debate on the safety and reliability of nuclear power."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "TSE Elon Musk Starlink apuração eleições urnas resultados tribunal eleitoral | TSE Elon Musk Starlink apuração eleições urnas fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "TSE usará starlink de Musk para resultados das eleições em locais remotos | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKFjTvxTN5DvWcTCxOq2bMKDVweyRxjDUNWkiumO7tjd4d4gR2lNgfcGUzJqGiCjZXbugxrVRb3pnm8atUaMm0TmciU1Yae7MlRsdjXRJICtznYCkIQb57aIW-HSnf5A8JeLpT7oSM2I3kzfkhGZDyclhBg-38j6gr7VjSD0JOvU9YTSYz6bgnvmKIfEQ1wH794DP3D6VOUfrJ9Mq68gSrqJesL3T3hI9bxsK=",
+   "trecho": "O TSE (Tribunal Superior Eleitoral) contará com comunicação via satélites da Starlink, empresa desenvolvida pela SpaceX de Elon Musk, para atender colégios eleitorais remotos que não dispoem de infraestrutura convencional de transação de dados. Em março deste ano, a Justiça Eleitoral, por meio de edital, contratou a empresa Hughes Telecomunicações do Brasil, que utilizará de termininais satelitais que utilizam a infraestrutura da companhia do empresário sul-africano."
+  },
+  {
+   "title": "Tribunal Superior Eleitoral usará Starlink, de Elon Musk, para transmitir resultados de eleições em locais remotos - Rádio Pampa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYEtPj_hGisOoOEHNilg7FVNWb1XkSqzbKKv-M5ZnFlWpItLaIA0pyg8OBN9jQ1jiZa10C7au8F6Zi28FyqmXVQ4yrxfh5AOTkLIszd2CszaBStJ6ol9x6HxcW9ARpuoeb-VW7IU1sBUFPfrHmOQF9NilADeuLJOYP4tbKHbvRDdRN6P2FduyMJS6-QkCnj3FV2oWCA4yRayWNptXZWFfTMqaRevQUYcmfwVVt2_spbUBPTchitMn_WI-g--tnKgzCPd5FCfOfQInc79_w==",
+   "trecho": "O Tribunal Superior Eleitoral (TSE) utilizará conexão via satélite da Starlink, empresa da SpaceX, para transmitir os resultados das eleições de 2026 em locais de votação que não contam com infraestrutura convencional de comunicação. A medida prevê o uso de até 1.113 terminais distribuídos por 13 Estados brasileiros."
+  },
+  {
+   "title": "TSE usará Starlink de Musk em eleição sob alerta de interferência externa - DCM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw3jg6LNq9JvokLC2wLnWT8IS0nMbLdMdRKDHd2SM9o-juW4xVKv3Gnixf1MKN7gryQCIThAIlHaLmP9mG6QB6Wg1e_rdtxqzV74im6AHe29jidtI9eVTWvQ8HyO19OS1aF9PQsmO2iFnM1P_aQoLd0asPptYDQidQY2z3mIluU105BSTfE0VT-e6aHcYXgj6b9puystMLmO9Ra4O9N3XVpDwytC4lbK0L6_Geo=",
+   "trecho": "O Tribunal Superior Eleitoral (TSE) usará a rede de satélites Starlink, da SpaceX de Elon Musk, para transmitir arquivos produzidos pelas urnas em regiões remotas nas eleições de outubro. Segundo informação do TSE à CNN Brasil, poderão ser empregados até 1.113 terminais em 13 estados, em um pleito realizado sob alertas recentes sobre tentativas de interferência estrangeira na disputa presidencial."
+  },
+  {
+   "title": "FACT FOCUS: Election officials knock down Starlink vote rigging conspiracy theories",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjoJ0ewoE0JWj_sfHZuxaOcVmcDhF3UgKV45KuIiLSL5bhxqWXqtXXsmYR_SfljGtEbWkz-Qb0GzCCOXD-YVpNLHRpDXNmQ7as02ZY94wGOWEgbC-UIGZwm4-zMvDFeQc9fNNiy0fWmVq8tK7lWXEQ5B_FsyFsiJ0RpdFfFOj5bqE_W-peqrUoP2IeDYlk46UXM04MXcY5osxtjCICKlQzI9jd9Q==",
+   "trecho": "(November 12 20424 )CLAIM: Billionaire entrepreneur Elon Musk used his internet provider Starlink to steal the 2024 election for President-elect Donald Trump. THE FACTS: These claims are unfounded. Election officials, including from multiple swing states, told The Associated Press that their voting equipment doesn't use Starlink and is not even connected to the internet. States have additional security measures to ensure that the count is accurate, according to experts. Election officials and security agencies have reported no significant issues with the 2024 race."
+  },
+  {
+   "title": "Musk's Starlink Was Not Connected to Vote Tabulation, Contrary to Online Claims",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqXPQofvgZlitPnca7u5QxWBoKvqGSL76y7yM6dTN8i3Zz2UMdBOlYoaYg6IgYATga4ciQyGZ_WWgpdtZHyFfud9p9p6j1iDXratd-JIwtQEwrwcjbzkK93yV-HnncCLTViFMMKi6dUN50j7TnQGFg8EpOCQdkCXrtE5qNr5hnzplQN6TSCeTaQc7k5t-hL1dPNyWGvd5k7OY2b4pQxAKadpdE94YfJDE9udI=",
+   "trecho": "(November 19 2024) Quick Take. Elon Musk's Starlink system helped provide internet access to communities affected by the recent hurricanes. But online posts spread baseless claims that Starlink “uploaded votes in swing states” and helped Donald Trump win the election. Experts said voting machines are not connected to the internet during tabulation; one state election official called the claims “utter garbage.”"
+  },
+  {
+   "title": "No, Musk's Starlink wasn't used to alter vote tallies - RumorGuard",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQsA3ROJJjxzVhO4zdjTw7SB49yl2MO9kCw1_TNnc6kFVjt-Xt5JaGriWxOw77SBaLngBvIQW1wlPx8mn6MFVNq21Ty72biEvR2A4MbrJ_UmXaa1zwF0nVJxuYc0FmcHWccXyREnMuCRDdMEnUhy5Eqxx7lINz9GTaBdmJEvYiyIXFnhgWj5TpaZ0uc2oGZQ==",
+   "trecho": "(November 13 2024) Conspiratorial claims that satellites from billionaire Elon Musk's high-speed internet service provider Starlink helped rig the recent presidential election to favor President-elect Donald Trump are spreading on social media, but the claims are false. Let's look at the facts."
+  }
+ ],
+ "busca_ok": true
+}

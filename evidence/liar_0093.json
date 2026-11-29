@@ -1,0 +1,21 @@
+{
+ "query": "energy costs increase 2000 families Bush tax cuts comparison",
+ "sources": [
+  {
+   "title": "The Bill From Bush's Broken Energy System - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErkfdwRB7_aCpdtZE18E-WmTi9n9Com7cMOuLXLulMxEiY-42G5scN-Sd8F8migKfmAySrsJmqNcpzAX0DDl0HNdBAbDyoOLjs5sv_o8QC-zJN8s8vWgu8bjiTb1YoNVMpwYw8AP-g9Iv1yTj-Xo7A1gQgV0-L5_lxY-ull9XewZoYh1RsMf1VE5JX_fM=",
+   "trecho": "(April 21 2009) American families pay more now for home gas and electricity than ever before largely because of George W. Bush's backward energy policy, writes Ben Furnas. ... Over this period, the typical annual American household expenditure on electricity rose more than $170, and the typical annual American expenditure on gasoline rose more than $960 (in 2007 dollars). ... (April 21 2009) The typical family's expenditure on gasoline grew nearly 70 percent to $2,418 in 2007, up from $1,450 in 2002, an increase of nearly $1000 (All dollar amounts in inflation-adjusted 2007 dollars.)"
+  },
+  {
+   "title": "Historical Trends - The Energy Wallet - EPRI",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4Z35HIYn8RMuKTgQdMGRAq3THM03tzXGyZE1ZuD5deiAH9qFf1FN3C_JS3C6Q_3CqozpzwKFTJwbfz0v7vYdx0kK6D3tD-ciEv2iEs7A3egB-JDYFfQY0CfxfW1FJmQ25CMqpgkTF5uZaqvZHTGgtHQ0=",
+   "trecho": "(August 14 2025) Total household energy expenditures in the U.S. have more than doubled since 2000 in nominal terms (Figure 5). ... Normalizing expenditure on a per household basis and adjusting for economy-wide inflation, real per household expenditures have been relatively stationary from 2000 to 2024 (i.e. the trend is neither increasing nor decreasing), notwithstanding significant volatility (Figure 6). The U.S. average energy wallet in 2024 was at a similar level per household as in 2000, around $5,350 (in 2024$). However, over that period it fluctuated between $4,590 (the 2020 pandemic) and $7,860 (a high point for fossil fuel prices in 2008)."
+  },
+  {
+   "title": "THE BUSH RECORD - FACT SHEET: President Bush Helped Americans Through Tax Relief",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCsrlXQJvfEfrCis43OGx7Og0Rv0mxvxdvG6C7sILamnAQJTSZfG-1EjrPtKttk3BIlWl63xjmLjztv95SrMTjn8qUTy27dDGmWu36kv1Sk5LmPZFAqn9pg1g--yC8CfznJvaOKYjjkztg4sduL5qrz0NZQl8MldehQEO_ns-p_hsVt64oCwpo-6Z8jiSV7vuBYfg=",
+   "trecho": "President Bush Helped Americans Through Tax Relief. President Bush Trusted Americans With Their Hard-Earned Money, Providing $1.7 Trillion In Relief Through 2008. ... In 2001, President Bush proposed and signed the Economic Growth and Tax Relief Reconciliation Act. This legislation: Reduced tax rates for every American who pays income taxes, including creating a new 10 percent tax bracket; Doubled the child tax credit to $1,000 by 2010; Reduced the marriage penalty beginning in 2005;"
+  }
+ ],
+ "busca_ok": true
+}

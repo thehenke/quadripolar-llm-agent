@@ -1,0 +1,36 @@
+{
+ "query": "President Obama war veterans costs choice statement controversy | President Obama war veterans costs choice statement fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama wants to strip funding from veterans' medical choice program - Washington Examiner",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET2dj4UBZteG5i0qEqB5x0HkSup7P4B8w9Q_oDIG8ewR2Jm4PrxIRFEJmCJn8Ks1T-LQhewXGBoxGWSFmTxcRALBJ2RuVC3yv46kvXY6h117IDKcN8VcWfc2TMJPn7qAaP-wF1abWynvWXoTYGPmtNRZO1dnDrrrk4JiXxlCcDAzdcKGov7GhT0gciZGrd5Sz0Zzs5Nlr9ECI2zpF91YiIhpo8Ihe6dLdhZaVPyOQ0tA==",
+   "trecho": "President Obama's 2016 budget blueprint proposes rolling back a program that gives veterans the right to receive faster care outside of the long waitlists. This move angered veterans groups and Republicans, who argued it would shorten the program and serve fewer veterans, despite the VA's claim of underuse."
+  },
+  {
+   "title": "Barack Obama on Veterans' Health Insurance - Snopes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt5EI8IewHlq9H7dP7Gtp-FnaWFzoMVdzM8jOJDtmFvk_fINL80ir_yagkjDcmaUOyrKG26oXYZEdnPaF9uBHcCXqBhCkbiBHYpDcqlaKFgM0NAEjSKMjY0b3PFsmeyGiyR6wSRscJ1d2L4D4D",
+   "trecho": "In 2009, a satirical statement falsely attributed to President Obama circulated, claiming he would bill veterans' private insurance for combat injuries. However, the Obama administration did float a proposal to save money by billing private insurance companies for some service-related health problems, which was met with strong opposition from veterans' groups."
+  },
+  {
+   "title": "Spin, hyperbole and deception: How Trump claimed credit for an Obama veterans achievement - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxBNx3lLpMImcvsi6F6b8l2iCc4zDkhfBfgLIyk-XKo_TyRCxXGIrEw7kYTHqq8MnDTpIqIGjT5pYRWxOFUosY5W3AKJ_KRo32bBYV5gAszoBtBi29EFJKC2QLdyFrPjlx2_ax02HWwhYf2HWhnDIfrVk7b_HgAxTm_Hzk_Fl0LUSPNvGGjLMr2r05galv",
+   "trecho": "This article discusses how President Trump repeatedly claimed credit for the 2014 VA Choice Act, which was actually signed into law by President Barack Obama. The VA Choice Act was a response to a 2014 scandal involving long wait times at VA hospitals."
+  },
+  {
+   "title": "Pants on Fire! Did you get this e-mail? It says President Barack Obama said the troops “whine about bearing the costs of their choice” and that “Nobody made these guys go to war.”",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxcQt8L--d-uUaBEcQfMIntS78FchEwx3BRmjXSsCPeR9C7WCQLhOT479ETNZHLPZpdNguZyzD0KUmPx6dfKG7EvzwDCYIj-whkQ5i1nBiad9k78GTeQFxEX6LCUvhqOnCskhHVpYI1KJOO-J3qAXe0O-UogLIjzpST5ZIvyHsbvhTEA3Fva_8b9surhOHt8262LhL_nmHSPIEoIyPYnB2bc7lnzEIKFg=",
+   "trecho": "Did you get this e-mail? It says President Barack Obama said the troops “whine about bearing the costs of their choice” and that “Nobody made these guys go to war.” We've gotten many copies of these e-mails forwarded to us by readers. It's similar to another chain e-mail we fact-checked awhile back, but since this new version keeps arriving, we thought we'd look at it again. It's still Pants-on-Fire wrong. This particular e-mail seems aimed at veterans and their friends and family members."
+  },
+  {
+   "title": "Barack Obama on Veterans' Health Insurance",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqCuYUWKKrq0Du4qxMANfeF9nJXSLKTzodXvqcw4uX6QL7fwMtvT84JBrFPwNbTiiPVF7D9Vc_h37B5qV7l2MVaAN2E9ip2acXac0kEln9jRXOTFXcl-MF4DNWqBuOctwx5JvKRJL_LyRpYD0-",
+   "trecho": "A statement purportedly reproducing President Obama's response regarding opposition to his veterans' health insurance plan was a satirical creation. David Mikkelson. Published April 7, 2009. Advertisment: Claim: Statement reproduces President Obama's response regarding opposition to his veterans' health insurance plan. Rating: False. About this rating. President Barack Obama did not utter any of the statements reproduced above; the quoted example is a bit of fictional dialogue excerpted from a satirical piece by conservative humorist John Semmens which was published on his site on 21 March 2009."
+  },
+  {
+   "title": "Trump takes credit for Obama's veterans health care improvements",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaIx2xxkel635nzuywHOFSc7j64NU0KTDfqWl6Vz6QJ6p-uiCFA61SLRA9HyOvZnKpFLA4ZIuuyZChrIU2zyDICsvaHvS_u-oOsIJe52BFUfr0vD9BsxcEdmA3LI_gNQ5CbWnhhkgjIbPN0eNlh48MePA1WFyyY2QbRe3ylFpHv9J6GpwASUp240g3rfNOXKFFOONAyPogvRNnpQ==",
+   "trecho": "WASHINGTON — Boastful on the occasion of Memorial Day, President Donald Trump and his Veterans Affairs secretary are claiming full credit for health care improvements that were underway before they took office. Trump said he passed a private-sector health care program, Veterans Choice, after failed attempts by past presidents for the last \"45 years.\" That's not true. The Choice program, which allows veterans to see doctors outside the government-run VA system at taxpayer expense, was first passed in 2014 under President Barack Obama."
+  }
+ ],
+ "busca_ok": true
+}

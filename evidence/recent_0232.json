@@ -1,0 +1,21 @@
+{
+ "query": "navios mataram 5 mil baleias jubarte Espírito Santo atropelamentos satélite extinção pesquisa | navios mataram 5 mil baleias jubarte Espírito é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Baleias serão rastreadas para evitar atropelamentos por navios no ES - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnC-i6k0_Zh5-Y2U2aTIbTSrtTGjeLe7fgq_9LmkZ7juxs9l0XjIR89zTXUu-mGqVFrjitYlY3xSHrvabfZdPBVTe2ExLu46-_aHf4caEfQ8Jzrs04CwWrJ5f3M9Bo7ZJggp0m3RKs5GUHrFFPlnllQnAWSlGnWUiYT2ysnAtrC31SQDkrfGPLLec8jW6T_Ibel-N2-pOCwNwvmFMBryiRSdtvFBNU9-DBvsh5zZzTG1j7_goDN_1X89RIHgoXdwUYiJIKrTA0QHKS1TCVQDkTAbpS_5-WXwi__xoINZQP-wCs4W9fQb4FsqYA65K0uSZKN_MI82JxOg5u3EE=",
+   "trecho": "Pesquisa inédita no Brasil vai rastrear baleias-jubarte por satélite e mapear risco de atropelamentos por navios no litoral do ES. Expectativa é que os dados ajudem a identificar áreas de maior risco de colisão entre baleias e embarcações e possam orientar medidas para reduzir a possibilidade de acidentes."
+  },
+  {
+   "title": "Pesquisa inédita no Brasil vai rastrear baleias-jubarte por satélite e mapear risco de atropelamen...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWR9xItMVjllMGqnLaa6UmuuHvmnmxnPdePMrSi35KY662if55SVkRmsZ4-vjFi_QvAH6th-nXCU_IBi887Uya-4UJxZPah820gnYO-ObnenKvCqzMd2zmfd8kayeUY3F78l3pO3vo6v6SGrck_2NuodYrI3IOjdL7RbyrdAdajF4U1qa2jcL27TcYV8nwd4KxL_uunmxQQ8XnT9xlEBHxHkjMR1IeXVeM4nyKaOcSZNK7d50XS8cAdq1DtFHHQvgS7UD6eQoLUTx4NtpaXPqZw4_-HieRFAT5IK80UNYDJ0T0Io_kRZODD1xvtmK1Cf_WbWWhnEIV4sxbGERzWqs5JaLVaIx_Tezg95WsNstYz",
+   "trecho": "Na próxima temporada de reprodução das baleias-jubarte, dez delas terão um pequeno transmissor preso ao corpo para revelar, por satélite, os caminhos que percorrem no litoral do Espírito Santo. A novidade faz parte de uma pesquisa pioneira no estado para descobrir onde os trajetos das baleias se cruzam com as rotas de grandes navios e, assim, ajudar a evitar que esses animais sejam atropelados e mortos no mar."
+  },
+  {
+   "title": "Pesquisa inédita no ES vai rastrear baleias-jubarte por satélite - Radar Global",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRHLD9DtkV0rnmiobYPy2K2mbIsHcclj1sp4K9Ot4zmo0EcbHqqNHJm1LOFsf9j29XQ8cnO61zsdEqQW2fvrmYZopKSTaqDpez3uY37EoMku3qpRGuCXRdW6tSPSSfzwLiqNL7LfpyrEof_Yfn_VyuAC-oMzsDwXiZR7-ClLAxs0kNyxBh_Tq4MsADqjY-AQmHP9E=",
+   "trecho": "Uma pesquisa pioneira no Espírito Santo vai utilizar transmissores via satélite para rastrear os caminhos percorridos por baleias-jubarte durante a temporada reprodutiva. O principal objetivo do projeto é cruzar esses dados de deslocamento com as rotas de grandes embarcações, mapeando os pontos críticos de sobreposição e evitando o atropelamento de animais marinhos no litoral capixaba."
+  }
+ ],
+ "busca_ok": true
+}

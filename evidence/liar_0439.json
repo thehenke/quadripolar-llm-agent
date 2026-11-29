@@ -1,0 +1,21 @@
+{
+ "query": "legislature debate vote loan 75 million 38 Studios state funding decision | legislature debate vote loan 75 million 38 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "R.I. Sen. Algiere says legislators never got chance to debate $75-million loan guarantee for Curt Schilling's 38 Studios - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfHRK5D7AhVEb36jlKV2H5GYm3KvY81UDWgUbfgaaQw-jxYNilMo9K6-n2vJwJQOHK-8Ad1vTsZhG_7wG_FfxCQFCsGNqwtgHcHCuDZQUJlNi8itobTM2FUiy3yn73DUvxv-1xjMPwgAGbVHT7nNvQMStyEL2VKwzxzOvc-sHDXyzKRI3eNSiWgxswjt3Rsnaq4JfTDPjnlHHOG2b7BbG__XoqIVeAh1bdKw==",
+   "trecho": "Algiere and his fellow legislators from Westerly and Charlestown say the legislature was never given the opportunity to debate or vote on loaning $75 million to 38 Studios. While the legislature did overwhelmingly approve the $125-million loan guarantee fund, it's clear from news stories at the time and afterward, and from the tape of the debate, that rank-and-file legislators did not know when they voted that $75 million was meant for 38 Studios, even if some of their leaders did."
+  },
+  {
+   "title": "38 Studios fiasco leads Rhode Island to amend state law - Game Developer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrb4fbqiJUkABS7Zr5MZn_2tos4PR2yjuDLOIxQ3z4zNBF1wndOtbq0PbOur_qjJhJxQ-iSys2UxLa-8rWTqB1isd8Pg4kEdxoBscYShR0OziARMGWdnYgwsHdaeYtsv_bEBOd2GoDTbSO0Y4DyoIRf3Vh-d6ZRenMN3pzJIggj-06SysSRmPXgYeQR4ZNilChU06vjlS3lg==",
+   "trecho": "The Rhode Island Senate approved legislation to hasten settlements in the state's ongoing lawsuit against those held responsible for mismanagement of a $75 million state loan to Curt Schilling's bankrupt 38 Studios."
+  },
+  {
+   "title": "38 Studios collapse affecting Rhode Island elections - GamesIndustry.biz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnej1uQbfsFPFUdW3ZlisAeuOJeKXH5-c2jPfP7ffN3vpfzm1rYQPUFjC45KY8leDxIeclJF2iTHGjMeZUAo1czQiHv2HKg-YsngyuvSyC8iZFkK1Qzj3IC08-baLg8Sh12v0bGRhDO7iX8MKDhi9GKwGOp5b3t5cCBsH1cCzgGQ6LhB1_JawbIHaumA==",
+   "trecho": "It's long been clear that Rhode Island will be dealing with the financial fallout of 38 Studios' implosion for years to come, but the political fallout from the developer's demise could similarly shape the future of the state's legislature. According to an Associated Press report, the $75 million loan the state guaranteed for the studio has become an election season issue for incumbents and challengers alike."
+  }
+ ],
+ "busca_ok": true
+}

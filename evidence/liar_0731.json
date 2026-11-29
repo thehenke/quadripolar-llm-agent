@@ -1,0 +1,36 @@
+{
+ "query": "refugee processing United States one year immigration system asylum application | refugee processing United States one year immigration fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obtaining Asylum in the United States - USCIS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3UFR2IhgCO5LwCQwNjnB7Sq1KgUkYI6ktUL02tnBTNliidpWgmaPpHZX06FGkTaqXB-euORX2r39INJy-y1PIkkT4-6xMm3yYvHC8xTvD0uVvdI_M0ziAbWyK6HgCSdOApyFRGreqyKAQhcKgGlCsklO2attFe_P6IUUmURkrXOuMyDHIOryMjY11S2uNO43U2O_UW_6zTqFGCzRw",
+   "trecho": "To obtain asylum through the affirmative asylum process you must be physically present in the United States. You may apply for asylum regardless of how you arrived in the United States or your current immigration status. You must apply for asylum within 1 year of the date of your last arrival in the United States, unless you can show: Changed circumstances that materially affect your eligibility for asylum or extraordinary circumstances relating to the delay in filing; and. You filed within a reasonable amount of time given those circumstances."
+  },
+  {
+   "title": "How the U.S. asylum process works | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0DPFJFjUuksrKTHz-Nmn-DLZdZo_8mCUvSHshQPJiLiDtBpBJxNeGlCysH459xinx6sHvQzB76Z-9HCrtn7w-q8U88VovWvAfubUYhrhBrlQc9DbTQTFnBFmGKncFsSZyjXDv4Pos5UeXRRELfUDa8z6zLn_O0umXXvnxI_fZUg==",
+   "trecho": "Immigrants with temporary legal status, such as short-term-visa holders, can file an asylum application with U.S. Citizenship and Immigration Services (USCIS), a DHS agency. This generally must be done within one year of arriving in the country, though exceptions can be made for extraordinary circumstances, such as medical emergencies."
+  },
+  {
+   "title": "Understanding the US Asylum Process: A Comprehensive Guide",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlQHQsEb8zTslRovY5pWl8yR0ZQI32U9VuxHODEHqiMlAs7VlY3yiORHgOjbuNcZ46-JqoCgM3n_j3gJgV-q-BMttQCG6Px9VEc2oB3rssR2koYQ7DBXxnJs-g7nPf1-grtnaF_y6-iiD5t8rkDw==",
+   "trecho": "You must file your asylum application (Form I-589) within one year of your last arrival in the United States, unless you qualify for an exception. ... There are two main ways to claim asylum in the United States, known as the affirmative process and the defensive process, and understanding which one applies to your situation is crucial."
+  },
+  {
+   "title": "6 Facts About Alleged “Loopholes” in the U.S. Immigration Process",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJSKikDCStjQItqvQ6UL3smHdLa12ofUBEohh4wiWpk9OysH6mLgfkam4HxkE2PrcNbFG_Yh8T_4YO7zM-Z7Gd_GZWcmQKoyVQf7hpQTtrU6WlxP8qakBuw5fbjFUQkcHtmky_OiXxpKGn3i2-ru4Zqrl6PrIa_Zzeba_wMn1lAYwcAe3zXEW1lzs=",
+   "trecho": "The increased number of Central Americans petitioning for asylum in the United States is not because more people are “exploiting” the system via “loopholes,” but because many have credible claims. ... Those who arrive at the U.S.-Mexico border and petition for asylum must first pass what's known as a “credible fear” test, conducted by U.S. Citizenship and Immigration Services asylum officers, in order to determine whether the applicant qualifies for an asylum hearing. Far from being an “easy ticket” to life in the United States, the “credible fear” test is just the first step in a series of obstacles faced by asylum seekers."
+  },
+  {
+   "title": "FactChecking Claims About Asylum Grants and Immigration Court Attendance",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyzJ0QGRRFJ50DWD9fm5WH1BILVayQBgrKfHgYFlwPvLIzA3ygCVOQMcDcyrFciGMfFd48tgxV0i7Y2EXolR9H9_IkZ8FsolGOrKqcgyRQnV5BNCx949HfnXfBI-ytvM4uUGErzzQz15sYoOt88wr07lEqEnrJx-E5o2ewOkeOFJ_jcjrHLVVhwnhTGXWgbP5v50mw-5GC_f049yuo1ohciFKqN-M=",
+   "trecho": "She said that border officers who conduct the initial credible fear interviews often do not explain the procedures to individuals who have been placed in removal proceedings. “In fact, there's been litigation about the fact that these officials don't explain that there is a requirement that you still file your actual application and that you file it within one year of your entry into the United States,” Gilman said. It isn't clear if the EOIR data include individuals who missed the one-year deadline to file an asylum application, or if it counted anyone who still had time to file an application but had not done so yet."
+  },
+  {
+   "title": "The new asylum fraud myth and the story that isn't being told",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG62wh7j4F3gvxawI7N5HgY5LJ5RK_IykMYzTFniUZRM_VUZTbyVF1NWpoW3EB3_8rACbm0kmF828FZyJ5CHQDbe6kKbVhFADxENsGaoLE19pD2-C6UDq-bdXNd0DeXFvM5sfvw-o91jyeGmDFSNilKZI7YoJEXDt-LUis7KdJtU0X1i-y7JTAQpEqhRixZYCzo7QIk9u04-sk=",
+   "trecho": "Men and women who come to the United States to flee persecution often spend years living in fear and suffering residual trauma before they realize that a legal system exists to offer them protection. When they finally learn about asylum, they usually have missed the one-year application deadline, an arbitrary cut-off date imposed by Congress which automatically makes asylum seekers ineligible for protection unless they can meet the high standard of evidence required to convince a judge that they qualify for a waiver. ... The New York Times and The New Yorker magazine published prominent articles in recent weeks using a handful of anecdotes about men and women who have filed falsified asylum claims and painting a picture of an asylum system rife with fraud. These stories imply that all one needs to do to obtain asylum in the United States is to hire a coach who can help fabricate a plausible claim. But the coverage provides an incomplete and inaccurate picture of the U.S. asylum system."
+  }
+ ],
+ "busca_ok": true
+}

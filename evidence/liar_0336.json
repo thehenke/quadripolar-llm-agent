@@ -1,0 +1,36 @@
+{
+ "query": "Were No 1 child hunger state ranking report | Were No 1 child hunger state ranking fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Ten States Facing the Most Hunger | Feed the Children",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF0_TF-UdjQJvZf3uIYn_oCxUeDInF22QT03oAwyq-N1omcqtlWcejFvMOMhGHRITcNR7z6NEvWkpG1In43SUNMLywLYYEGW3HU1pcQwRqko5Clmk0kGUqw5iJrkA_vYvkIypcvTsr7T63WDFhheLJB4ua35JuUB1rhgaguv03MyE_375t9YpMMRF_nqB-anikqg==",
+   "trecho": "This list shows the 10 hungriest states, starting with the lowest percentage and ending with the #1 hungriest state. ... And, the hungriest state, where nearly 1 in 5 people does not have enough to eat: Arkansas 19.4%."
+  },
+  {
+   "title": "Texas leads nation in hunger as 1 in 4 DFW children face food insecurity, data shows",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKdyE1reqEdhETBarv3csS2tQPNg-LxRV8jwNJeQni0iHMySQg15Oa0q8cIoZkHgKkdJhex5D33HoO_qsGei4YvkmFV3ayfj97BnVFEjXeO2of2a_AhZZH4KFVwGy2XDsF9dmPOkE0ZhbC59bHQP16DRyuA4AyXiyV5S6gXcyZ7xLv-XcgHxf5ZMzXSpEaluOXbcI8JKW_WYXgISN02KfnpJIfXAdg58kjNQ-HNfZC4GwfdneHNFIccpl-z03eCTIDV9OVsO6DQH84E5-nR_jibbtaUi-4cD2wV90=",
+   "trecho": "New data released Tuesday shows Texas is the most food-insecure state in the country, and the Dallas-Fort Worth area has seen a sharp rise in families going hungry. According to the North Texas Food Bank (NTFB) and Tarrant Area Food Bank (TAFB), which cited Feeding America's latest Map the Meal Gap study, Texas has a food insecurity rate of 19.4%, with 6.06 million people facing hunger — up from 17.6% and 5.4 million the year before."
+  },
+  {
+   "title": "Texas Leads the Nation in Hunger; DFW Ranks Third Among U.S. Metro Areas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV6A8r1_7wT1ESCQgRYKAhh6425CS-S6x_mL_WgOU6ZqYSKg6an8WsCS709Phoes7A15NrXNbkE8LsFLzDTVwAQRr5hmjdvUwS68hl6RJssOTvbIT-HBcjEoTxeBIGnKpVRDSLEr3fFrffBqfcrA0dX7mccsT0dyh35Rwk6MOq7om6s_uYZt47YkfUIfiZnahmcgqrjP-doQ==",
+   "trecho": "Texas leads the nation, surpassing California for the second year in the number of people facing food insecurity. Texas has a food insecurity rate of 17.6%, with 5.4 million people (1 in 6) facing hunger, up from 16.4% in 2022. Texas has a child food insecurity rate of 22.2%, with 1,673,600 children (1 in 5) facing hunger, down from 22.8% in 2022."
+  },
+  {
+   "title": "New Mexico Ranks #1 In Child Hunger; Hunger Not Only Problem Facing Our Kids |",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK70zRQeuBuon_kmvSrzvohNQCnCgOXsSnd_mkYvJO_D97JJZdVus8PTYMUEKuVlOZ1ZOiTrqnHfYsLjpUcOeYjEYAoxfk6WzdZM39CXpbFy4QwpOsRdCJjdaUJ5WtFsbQE1AgSrHjBAvFIiOZFuwSbCrf38mpmeiXYsRWA4E6552VGC3wQKX5enpm7BvN08JpBwXXWnhnDi-yh7qG5X_KFjZs0Ok3QLamO8AB5A==",
+   "trecho": "(May 09 2019) According to the just-released 2019 report from Feeding America, 24.1% of children and young teenagers age 18 and younger in New Mexico, or one of every four children, are at risk of childhood hunger and food insecurity making New Mexico's rank dead last in the country. In 2018 “Map the Meal Gap” also ranked New Mexico as dead last, and in the 2017, the state ranked 49th."
+  },
+  {
+   "title": "The Ten States Facing the Most Hunger | Feed the Children",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhm2GUfYoJa7xOyJDbT8FEWqnukC2Zm67V8S4gqMK6mXOiKg7-HW8b-hNhAeziWGdvEb6BT7p0eGTYzecBmP4mfg5kAd5nykYsvc-LUJpl_mf6ghByxryKgZb9sjdovXmLmQkGD2yoEm4uH5QGki8BN35OR4q5on1DTssXv6pLJKXyEaJR7MKBljYHggo489fMgw==",
+   "trecho": "(April 24 2024) Between 2021 and 2024 (the most recent year with complete USDA data), the percentage of Americans experiencing food insecurity rose, from 10.2% to 13.7%. This list shows the 10 hungriest states, starting with the lowest percentage and ending with the #1 hungriest state. And, the hungriest state, where nearly 1 in 5 people does not have enough to eat: Arkansas 19.4%."
+  },
+  {
+   "title": "Top 10 Hungriest States in the U.S. | Friends Committee On National Legislation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQbwIeEn2HOGj0xwyjx-OADDBANfCXlHvbyRh6f3dlW0huA3ovYcjD0BeLSeoI4TB-aHfFNzz9N7kIipxDt8te2Y8Dxi_jbN_b94aS2aDpE0HVIMnp4hmyBWG2e9YJovsaxMR1T1ajZOgGfCigJB9L8vJPbIe_uLLgWw==",
+   "trecho": "(August 31 2026) According to the U.S. Department of Agriculture, these states have the highest percentages of American households who experienced hunger: Arkansas, Kentucky, Louisiana, Texas, Mississippi, Oklahoma, Wyoming, Nevada, Michigan, and Georgia."
+  }
+ ],
+ "busca_ok": true
+}

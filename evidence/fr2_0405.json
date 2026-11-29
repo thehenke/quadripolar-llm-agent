@@ -1,0 +1,21 @@
+{
+ "query": "dias toffoli stf proprietário resort tayayá paraná boato ilhota pousada construcao | dias toffoli stf proprietário resort tayayá paraná é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Veja os bastidores da apuração sobre o resort ligado à família de Toffoli e irmãos Batista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ-Ab-QX32OkYsomyB_ASGclcE7uzY3FFlg18Hx7Cf2fc1zn2CU0eBl-x2spNwsTsur2eHhG_j1hzdVqP_Guu6I6yrxFTd7TNUTwQoReuq6j579J_Y_F2jYIr3KbefCsPC0kTEXN4=",
+   "trecho": "(January 15 2026) O resort da família do ministro Dias Toffoli foi comprado por um advogado que trabalha para os irmãos Joesley e Wesley Batista. Em um período de dois meses, Paulo Humberto Barbosa comprou de dois irmãos e de um primo do ministro do Supremo todas as cotas do empreendimento. Assim, em abril de 2025, ele se tornou o único dono do resort Tayayá, em Ribeirão Claro (PR)."
+  },
+  {
+   "title": "Como é o resort luxuoso (mais um) em construção que os irmãos Toffoli foram sócios",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBxFIhtYHV0tQgobgzhzEOinkFqhQq0ZcTbC-RYbJ3xzLiCplFr5fIuGOXCudGZobbJZlQBvO8dVaHRSNGzi7KeI285xXwi9Nk7OX3n4gsUz8mBcbCPOrhl5NNZFSQXN-APmAcb3xK7N2vyDm8y45Y8aBBEG0KgbMAY-2NsPyTgsPvpsbZ5ejmLy8AJFVrw6Dnm5DPC3FBI2Nf7jHJy52UfsoZkPfjujqzkgH7zQ==",
+   "trecho": "(February 09 2026) Às margens do Rio Paraná, em uma região conhecida pelas praias de água doce, está em construção o Tayayá Porto Rico Residence & Resort. O empreendimento de alto padrão teve, entre 2021 e 2025, a participação societária dos irmãos do ministro do Supremo Tribunal Federal (STF) Dias Toffoli, conforme apurou o Estadão. Localizado no município de São Pedro do Paraná (PR), próximo à cidade de Porto Rico — conhecida como “Miami do Paraná” ou “Dubai do Sul” — e na divisa com Mato Grosso do Sul, o resort promete ser ainda mais luxuoso do que o primeiro empreendimento da rede Tayayá, em Ribeirão Claro (PR), do qual os irmãos também foram sócios."
+  },
+  {
+   "title": "Casas de luxo a sócios e cuidados para ocultar sociedade: a longa ligação de Toffoli com o Tayayá - Broadcast - O mercado financeiro em tempo real",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU3fUPKwbDDfJEyfn2SZ8YMhSnICsNWrnck61iyGAiP0yGDGsgJj4-GDfB3Jca_LNzytJmHczsJhHyZCVo7qXRap_k9BQ4C9w9WrWtAhW8G_svJOHluDj4ZoM2ZskfXEpmlq3dQlxmlOvFSlpFgMBnevxutbZ-KU6krwUdNS-gNV3uh5BxxORQtseALLBqaXeB9pgV-ZS0r7D-EPp7Po2CcY_Db7JRiy1IETEmXhTkaGcarAiOYYfhdZ8L_Vmr7tFLxBTsmpsxppEsZQ==",
+   "trecho": "(March 20 2026) O ministro do Supremo Tribunal Federal (STF) Dias Toffoli estava por trás do resort Tayayá desde o início do empreendimento – que começou a ser projetado em 2006 -, embora só tenha se tornado sócio formalmente em 2021. Uma empresa em sociedade anônima controlada pelos seus irmãos e até veto a fotos em eventos com sócios fizeram parte dos cuidados para não deixar pistas de que o ministro era um dos donos do negócio. Em 2025, a participação de todos os sócios, incluindo as de Toffoli e seus parentes, foi comprada pelo advogado Paulo Humberto Barbosa, que presta serviços à JBS e é sócio em uma empresa de participações do genro do irmão mais velho de Joesley e Wesley Batista."
+  }
+ ],
+ "busca_ok": true
+}

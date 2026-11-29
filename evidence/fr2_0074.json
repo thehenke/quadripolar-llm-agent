@@ -1,0 +1,31 @@
+{
+ "query": "área nobre São Paulo vida média 80 9 anos Cidade Tiradentes 58 | área nobre São Paulo vida média 80 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SP: Pesquisa revela que moradores de bairros ricos vivem 22 anos a mais do que os que residem em bairros pobres na capital - A Nova Democracia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp0Ony-d9_-lVWGbOfCXub7kLgWDl1lfj0ve0agEtJwh2moEMn2SLUX8QHQ2henekHGhImr5PCIzThoXMSXfvINCeZVkjcv2QTw1G5TNk3PRu7oSS4x2y9N93Ow0aaRKp8wb_xc7PBPYflwp4mshnurzvENTgazYZ4GjyDc7Pu1ko475BV480g1ZU9nim0ANVbQian5W7_QuTXKX5m6JPFTutRUKUt4nXz2bUodN_xyvK5TpXvQ5dNCQUr-jLhIccQJf9SkJRXy6uK5kbHeoPhn8IZ5Ww==",
+   "trecho": "(October 25 2021) Um estudo divulgado no dia 21 de outubro, pela Rede Nossa São Paulo, mostrou a grande disparidade da expectativa de vida entre moradores de zonas diferentes da cidade de São Paulo. O estudo intitulado Mapa da Desigualdade 2021 observou que a média de vida no bairro nobre Alto de Pinheiros, na zona oeste de São Paulo, é de 80,9 anos, enquanto no bairro Cidade Tiradentes, localizada no extremo da zona leste de São Paulo, essa média cai para 58,3 anos, ou seja, 22 anos a menos."
+  },
+  {
+   "title": "Diferença de idade ao morrer chega a 22 anos entre bairros de SP - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYW4D48MikAUY488kGIxFJ_z_pytLYfUGFTjJx1QEOQAjJA4oxvUoYT-SyFvMFjjCQ5m3n-ooYilfs9BFk5lhpwQKBRgKrHmA_AKV65FYXkQVOzix2bBmpKUTqIDeg1V-s74WAEo1d0WuIpaO0FW6nzlWvL3cS6pygaJLIcXz3zgA9tJMEJIlvycglfkWmam7myx5ShEwTfeW1rwKvOR4jzpOAKXTOhT56sxrdQ1NJtO0eVHNbs5gidzyyEII=",
+   "trecho": "(October 21 2021) Quem mora em bairros nobres da cidade de São Paulo vive, em média, 22 anos a mais do que moradores de bairros da periferia. É o que revela o Mapa da Desigualdade de 2020, lançado hoje (21) pela Rede Nossa São Paulo. No bairro de Alto Pinheiros, por exemplo, a idade média ao morrer, em 2021, era de 80 anos de idade. Já na Cidade Tiradentes, no extremo leste da capital paulista, a média caiu para 58 anos."
+  },
+  {
+   "title": "Morador de distrito nobre de SP vive 23 anos mais do que da periferia - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCq2_U69_dieCtjJ6hZAjeOZDR9bZhY0CCE_KHrTJDsDkW81oyphKajqdudaBG5Xg5xVc3DP8hxHWyUkHqFKi5uciZYS_VPERZIqnzlEFfmfeHMuRpUB9xqpANExa0vQ_-9wf-afQ8UBIPgewaLxMbI3mq3UB5bhoI0VG01-ZZslxKaye66klIVREWouQK4zp3hyKvQb2N0iBhg7JeBhTrP7ivUzgjwk-uXdI=",
+   "trecho": "(November 28 2018) Conforme o estudo, moradores do Jardim Paulista, distrito nobre da região oeste, vive em média 81,5 anos, enquanto os moradores da Cidade Tiradentes, na periferia da zona leste, vivem em média 58,4 anos, uma diferença de 23,1 anos."
+  },
+  {
+   "title": "Média de vida em área nobre de SP é 23 anos maior na comparação com a periferia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp_CrU2VrmBkZsPiE2Th3xKnZ70BbsAPRawQ-wkMJx0tfp8Gbbw93tJMvEljM16TxNUl0tKGNibRxazW8Yi0sYdVjCeDoFHj75MWD5g5nBokmIBT0PzlkY_309AwepcrNJl_JvnQ==",
+   "trecho": "(October 29 2020) O Mapa da Desigualdade. Média de vida de um morador do bairro nobre Jardim Paulista, na Zona Oeste é 23 anos maior na comparação com o Jardim Ângela, na Zona Sul da capital paulista. Já, a idade média de morte dos paulistanos é de 58 anos. Além disso, outros indicadores divulgados hoje pela Rede Nossa São Paulo, como saúde e violência, também apontam grandes diferenças entre as regiões da cidade."
+  },
+  {
+   "title": "Is the 20-year gap in life expectancy between São Paulo neighborhoods real? - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQaVTAAkd61rbGkjso30RiduRqc3VjQrJSZepI8hL2klGCiPfZawbJBznQI6GMwonX1DDdCOf3rj9Yn0FCNaUoaZi8ro9S_WkJeb_xQRJ2bgnx61rr7e3HxovmBojs9rw9S_q5pw==",
+   "trecho": "(September 21 2026) As diferenças entre distritos existem, mas para uma análise conceitualmente adequada devemos chamar as métricas pelos seus nomes corretos. ASSINE O ESTADÃO: Seja assinante por R$1,90/mês e tenha acesso ilimitado ao nosso conteúdo. Acesse: https://estadao.me/9XjRyb - SIGA O ESTADÃO NAS REDES: Instagram: https://instagram.com/estadao | X: https://twitter.com/estadao | Facebook: https://facebook.com/estadao | TikTok: https://tiktok.com/@estadao | LinkedIn: https://www.linkedin.com/company/estadao/ #Estadão #Notícias."
+  }
+ ],
+ "busca_ok": true
+}

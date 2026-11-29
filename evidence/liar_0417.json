@@ -1,0 +1,21 @@
+{
+ "query": "Barack Obama Fannie Mae Freddie Mac campaign contributions Congress Democratic chairmen oversight | Barack Obama Fannie Mae Freddie Mac campaign fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Barack Obama largest recipient of political funds from mortgage giants Freddie Mac, Fannie Mae - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsrF8bLNBbPkUWxIS9TInHzJKuSRI_e_5fjY2G2GgffJagE7xlesFJKYY9U2YMK6WYjOzuYz9CuenLwPtBGcFpUEAx64NhuWPvgGkqNiO4_JFJEqJ1efkZZhWeAmNW0QAQn4H-LHTGL8UUtLUuMQlI5jzDxL1eQfBtiPYgbtoGcb14t9rHm2NU6l77fNL1lE9JfeicL8iOkhBhhfoeDOLBZvxFHTMuZc8kX_C9Mbo3iG2kHVbHTtwAx6XHQe5pHuHAozs4zRAcPDcrWIgkKxrYWxtSQEiycAmMW-kO8Vz_i7rTj911eh5tUMAS",
+   "trecho": "Individuals who list their employers as one of the two entities, plus political action committees formed by the government-sponsored firms that own or guarantee half the nation's mortgages, have donated $4.3 million to federal elected officials and their various campaign committees since 2005. The money has gone to both Republicans and Democrats. But Obama is the recipient of the largest individual money, at $111,849, according to federal campaign finance reports compiled by Times researcher Maloy Moore."
+  },
+  {
+   "title": "Freddie, Fannie and Barack - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjfkQskfR-bi-SLSu0xb_D0yVGTSD1kIpxjKkSbg_D_9wi7ghnRWd1qqriwnh-g9C7YB-DVh0PDPBptGK_AwBFfFESjTY9Ob7rvU2YmR0QSUOqsqwJ0i9D1VreHNw7CHdSb-ZzVOndrl_I5NrakKKJ2n74qo_IIg==",
+   "trecho": "McCain's allegation about Obama's contributions from the FMs is not true. As we've said many times, it's illegal for candidates to accept contributions directly from corporations. But the FEC does keep track of the employers of individuals who give at least $200 to candidates. And according to the respected nonpartisan Center for Responsive Politics, in the 2008 election cycle Barack Obama has received $18,150 from employees of Freddie Mac. CRP does not list any Obama contributions from Fannie Mae."
+  },
+  {
+   "title": "Freddie, Fannie and Barack - Corrected - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR1QpHW_90-UCc7GimkVR16wAk74zHNlU3_PlO0PnkB-fBSY8eSZv4gTXW2-HmZdwNuXCXsxhgUndqJlMt9QylXG3tUFpStnNWUMprtiCyNFMPblc0DXNaLTSHFgGXHeOaxezFrrB19IziyrtFTnJzYkaobohR6mEsLUIO-GFJ7XOM=",
+   "trecho": "We talked to a spokesperson from the Center for Responsive Politics who told us that looking at all election cycles since 1989 (the first year for which CRP has data), Barack Obama is in fact the second-largest recipient of contributions from employees of Fannie Mae and Freddie Mac, their unemployed spouses and dependent children and both of the FMs' political action committees. According to CRP, Obama's total contributions from the FMs work out to $126,349."
+  }
+ ],
+ "busca_ok": true
+}

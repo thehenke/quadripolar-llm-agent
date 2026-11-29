@@ -1,0 +1,26 @@
+{
+ "query": "create 700000 private sector jobs seven years promise measurement | create 700000 private sector jobs seven years fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "July numbers improve, but much progress needed - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUNbNvmPvZp8rL2DLNP5n-vUqydm_ASXq2D75fwIl_08F4qrcnSvakMTLkW2qQZvt7OP_0swzcanUe0l1Vlzz7ij5u-dt1DRtm2YQicK_xqS-swjXqUnEzG5DH-eJuspjuS0oFqXbyA8YkIMlfPnPGN1f5e9xQqx1cC3J2BNYxGJ4i09T96sI8m2T2_BxWJM1BDnIgxm-DYdr2O3Va8Oayh-aDuTEMLGFErOvV",
+   "trecho": "The unemployment rate is not particularly relevant to this promise, but we thought we'd note it remained unchanged at 7.1 percent. Even more, economists have told us it takes several years to assess what influence, if any, a governor or president has over job creation or losses. This promise remains Stalled on out Scott-O-Meter."
+  },
+  {
+   "title": "So 700,000 of the jobs 'created' last year (2023, not Trump) were actually not created. Who is fooling who? - Quora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmSrQvqmKkJUiMzGIww_UYoCldnfp0t8eLtA0AZ03xQs93zv_q-ld7XXAIfJ7GHdWgIbpm2ZrQF6U8V2iID4r4ajnwmjU7KpgBQ5Uph7x0StUIlNhUyFnZJSXPdtqh79i_H4OMpVYAFd84aJf_VYcl3vIDZlQGjrKis0U_FG3Y1TbuinELaWKord14VcPa2vkZIoBfWXSR0wpr26r7bHUUVW1v9QBjf2y0Idw2iPh8p982FU=",
+   "trecho": "The Bureau of Labor Statistics (BLS) announced that it had overstated the number of new jobs created in the 12 months to March by 818,000. So in one day, the job market got about 30% weaker."
+  },
+  {
+   "title": "Made in America: Manufacturing, Private Hiring Power Explosive August Jobs Report",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd1Krv_XQRODypPuG7b7w5pnKJFaGy9QBCAyPrfznuBibfZAbpSFuNEmqNfpACm7DqyEcSzhZbwCjhmGeRpy6TMcQTMUIgBq1b29s_1_nZym3p1LvxtxFjQ9riLj1gu5A933KPrsmnSKa6dpu45SUYCYYLrTJHnvLs6NIiLB8cchQvPaODXE8ahXWbkmKKkeI2A_6eGosh5cTTNPf-r55H_JbV_6mp9-ET9msxEWt76yBHy3Wfsw==",
+   "trecho": "“America added 162,000 jobs in August — triple economists' expectations. The private sector has now created over one million jobs under President Trump, whose reindustrialization agenda continues to drive manufacturing and factory construction job growth."
+  },
+  {
+   "title": "July numbers improve, but much progress needed - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHntMr4ULs04U-yKdRLx1ZzE1NBEDSbrcJi9fRQv9EBJHjWacFo8L8m9ZLyWMCM5BIsGccmY_XqxTwRBCghcPbD5FPCcmhvecqKzMSRLwikZjq89vqnliLBnoSGi4h28gunPfwmCgndQJnLBU1QSz2TdatBAlVnBDQYjwsGchfkq1VNeAdmNu1ogPOCjy5DIxlLoLhS2iPgcQ35J7W5sBpDHR-SpAodKYFgTuImtA==",
+   "trecho": "That's why we rated Scott's assertion back in May that \"we are already almost halfway to our 2010 goal of creating 700,000 new jobs in seven years” as Mostly False. The unemployment rate is not particularly relevant to this promise, but we thought we'd note it remained unchanged at 7.1 percent. Even more, economists have told us it takes several years to assess what influence, if any, a governor or president has over job creation or losses. This promise remains Stalled on out Scott-O-Meter."
+  }
+ ],
+ "busca_ok": true
+}

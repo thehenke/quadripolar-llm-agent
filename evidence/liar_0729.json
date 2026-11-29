@@ -1,0 +1,26 @@
+{
+ "query": "never favor shutting government voted fund government fully | never favor shutting government voted fund government fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "WATCH: Senate approves funding deal to avoid shutdown, delaying larger fight over DHS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM4v8pXRDkDeAasHrxr3Phq04rnuNHaPZWeIJnyGJN_mpP-lZEKfeqhGARkj_r5GINViJjyIHVRkEFv4zLFiOGGaJf8fa_rUWcrdjS5OUWolB5r3KC5tuxZ8DNn-JcVqVoJz6PmQGgBSTepSFh1O0jecjydn0OlWoOCq-5VYBmSMRvg7RDcKgyx_7isP8PJCd1xDBbdo3WdFkYJkcqlXR3QrXUu39mx-Ug9L1hcjGDhsstpKihADs0P4k0iw==",
+   "trecho": "The Senate voted Friday to fund most of the government through the end of September after President Donald Trump made a deal with Democrats to carve out Homeland Security funding and allow Congress to debate new restrictions on federal immigration raids across the country. With a weekend shutdown looming, Trump made the rare deal with Senate Democrats on Thursday in the wake of the deaths of two protesters at the hands of federal agents in Minneapolis."
+  },
+  {
+   "title": "House votes to keep government funded through midterm elections, averting shutdown",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIYS66__Yj2isKhFsLcdv35j2faWXbHKnpvLD-v2HLT1s7_me8hEH3cdhulROoxnOv0KuOFfVMXMKhoTUsM-VCqnXd0v4lt8n81tu-g0xF_QoM_aeGHyPwydD30FvzbyWK6XYCsr0=",
+   "trecho": "Congress on Tuesday voted to extend government funding until after the November midterm elections, averting a shutdown that would have begun if lawmakers failed to approve funding by Sept. 30. Lawmakers pretty much deciding across party lines that they want to make the determination they want to deal with government funding after the midterm elections."
+  },
+  {
+   "title": "What to Know About the Deal to End the Shutdown - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBahAWDZ-El_Nm9k9GYoKe3-sB21Zr0-w2BNgyt0wROhS120aI1KxfqL3r1vopEpPJ9fz4UZ2GQQ7TeaylkpbuRrzxLebmAvl4aXenmhYlDANZIUk3tWsj_A9GBa1R9jPyx1Xef68kM60Pw8TmuBsV3fTbVqG7TbkzIDB2OX595CYbDf5f29Y-Bfw6rKhrKf_Zkw29WFuM_aWC9wiq6aQHYoOn0n_vAQ==",
+   "trecho": "Eight Democratic Senators on Sunday joined their GOP colleagues to break the impasse over government funding that had resulted in the longest-ever federal shutdown in U.S. history. Senate Democrats had been withholding their support for a House-passed funding bill over healthcare subsidies they wanted extended, but the eight Democrats who broke rank with their party leadership said they agreed to a handshake deal with the White House and Senate Republicans to back a stopgap measure to fund the government through January in return for a promised future vote on those healthcare subsidies."
+  },
+  {
+   "title": "Debunking the Democrats' Shutdown Delusion | U.S. Congressman Mike Johnson",
+   "url": "",
+   "trecho": "In recent days, the House and Senate voted on a simple question: do you want to keep the government open? That's it. No extraneous issues, just a clean funding extension. Democrats voted to shut down. Republicans voted to stay open. It's that simple. DEMOCRAT DELUSION: President Trump and Republicans are using our federal workforce as political pawns and Democrats must stop them from doing even more damage before it's too late."
+  }
+ ],
+ "busca_ok": true
+}

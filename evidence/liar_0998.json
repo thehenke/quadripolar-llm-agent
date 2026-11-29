@@ -1,0 +1,20 @@
+{
+ "query": "GOP House majority no new jobs one year",
+ "sources": [
+  {
+   "title": "AP analysis shows 10% of U.S. House members have announced they're not running for reelection - PBS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNDgFz17sI5J5GmbLydRcgxG5P-FRkHXMjVn5wqAEDR7LB03AgTFl_D9KpunUZxEbl2J65sP3jvwL9kzOOUQVmA5wdOGqMXoTK_RX-bjhAAW1nSr3nF4UHM3jMrDW3UZG87by_ousto3P03fcoaPQmEHHqg_UME6cA0K6TodYol_CQRNAQyj6cokvZdvcygG22a1sE-1ATuaZ6RIEPFK2jigRgH8gogWefUomD7oSK642M6S1CDY7uSCkpIQ==",
+   "trecho": "More than 10% of incumbents plan to leave, which is the highest percentage at this point in the calendar since at least President Barack Obama's administration, according to an Associated Press analysis of House retirements going back to 2013. Forty-seven current representatives — 21 Democrats and 26 Republicans — have announced they will retire from the House after this year, as of Wednesday."
+  },
+  {
+   "title": "Johnson's Career Crisis & The House G.O.P. Exodus - Puck News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwHttoxXn4FC5FmCyk_il04ylXtoGFwa_uNMIGUXKEqn3FIznJgCy8pnPKByWB_eDzVobHwdyIOCIgpawnwRg-RS8leFwmoMaYduUJf67eRRrX6hIsejEh9QqqQPsJ6XzUZeVB7EAHm5nMGipU_vgxob_JVAux-qrT",
+   "trecho": "House Republicans got everything they could have asked for in 2024—not just a powerful (albeit small) majority in their own chamber, but also control of the Senate and the presidency. Still, that governing trifecta has been less productive and more acrimonious than anyone hoped: The electoral high has long since worn off, replaced by stalled legislation, a capricious and vindictive White House, and the possibility of a midterm beating that could relegate them to the minority."
+  },
+  {
+   "title": "Congress Is Headed for a Massive Turnover - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrR2k4QQs9NnoJO92mILvSt7oULLh_go2FXzgBAu9Dtny854NYAHUW1IsyQDb6c6XJp3ItK6dASpXirwd74oTYd2cZ6Ofz12yK61ZqpnJD7BTGl-U11_YzTUtMmmw1g6_hbEe9PudZHHg-9S6gbvyHTFxp-fzJD8IBh7ZpHs9W2B044SZcQJ93NLTLDHpvmoT02WqXgNZMjltMuefa6mfCEUb5ULmWkX5uc4qtlWA==",
+   "trecho": "Ahead of the November elections, at least 83 incumbents across the U.S. House and the Senate won't be returning to their seats."
+  }
+ ]
+}

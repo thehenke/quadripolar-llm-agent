@@ -1,0 +1,36 @@
+{
+ "query": "Donald Trump Jerry Brown Gavin Newsom Kamala Harris 12000 California donations | Donald Trump Jerry Brown Gavin Newsom Kamala fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Yep, Donald Trump gave $12K to Jerry Brown, Gavin Newsom & Kamala Harris - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGPGlG1m6rsAZoLL7Wd1fnPZh_dd1ND9mk0NCABFC3--6SHFK5z_ZSjuUjEtkrRo9AdrlWtiviTl4s0ous8pvMV_Zkz_eMldrqQRXtNZR6alxc0_qi8SqYxIt3P09UFwcUDM2DLREEKgBLQNUGGMD5iiQghQPkRkjRPp1k3a-qkhm9690vH65xeJTWQIUUkAAcbSQ29Ja98oBMMQWNoiB7Ag2lLxs=",
+   "trecho": "(May 03 2016) “Here in California, Donald Trump has given $12,000 to Jerry Brown, Gavin Newsom and Kamala Harris,” Cruz said during his speech on April 30 at the California Republican Party Convention south of San Francisco. ... The GOP frontrunner contributed $3,500 to Brown's run for state attorney general, making donations in 2004 and 2006. He gave $2,500 to Newsom's 2009 truncated run for governor. And he chipped in a total of $6,000 to Harris in 2011 and 2013 for her successful re-election campaign for attorney general."
+  },
+  {
+   "title": "With Contested Primary Likely, Donald Trump's Donations To California Democrats Come To Light - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUytodixsadnvsonyxRH91ni-pfi_0jer-7u8h9nquP4hk1MHN60X0k9v4pXYSdV7_ej2El7y83SNCtJ34Ybx0b4-ELuuP9T2isgtpUIpmyVuHj2y9GifQLMIlNZBe5PdcHwdh9mLaFDxqpohyKjXE-zOKAfGDdaPpHL0xrQqLzvXmm4qOAwSl1fcn-2qRVqs2ErPwKWreM5EOcf1V-JigzvxGtl7g7TpBekFs5oWVuUSkw1sXQaNJekB1CAu0m2Q=",
+   "trecho": "(March 15 2016) Donald Trump has contributed to the campaigns of several high-profile Democrats in California including Gov. Jerry Brown. ... He gave Democratic California Attorney General Kamala Harris $5,000 in 2011 and another $1,000 in 2013. He gave Democrat Gavin Newsom $2,500 in 2009, and Brown $2,500 in 2004 and another $1,000 in 2006."
+  },
+  {
+   "title": "Donors to California's rising Democrats include Geffen, Soros, Trump - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN44YjJ9bzFd0MqmgmnShv2YL-P-hufTaPxnQurG7s0CGXprXjatb2fJwsWVKBzPJMevp6aWKitQqq_1D6Y53Wh5tfwI3BilyxYw1GLStjNJ0ddFD0cHJoyg-azWkFdapXUk0zTX211cGy05CeBvw9JC9wN2RnVcsU8GyeBoSJi0AGL5Ai9jiGvNST6Gmx0PHF72jNIts7TUlx0tpzodAmUBLSrCbs4d6DfeA=",
+   "trecho": "(July 31 2013) Donald Trump, the real-estate entrepreneur who flirted with a run for the 2012 GOP presidential nomination, chipped in $1,000 [to Kamala Harris]."
+  },
+  {
+   "title": "Old Man Trump Mixes Up California Politicians in Weird Kamala Story | The New Republic",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkqEBJoQ1xW4IwNQWvcAYjAU9LJ-x4nhLqNyGUJjnT3S464ij2p397ds2tycBtW01_8QYl-BnLGKoWJdor1bNF6S8MAwajPTr3bbMaWs6CjPOqYW0zGoGxKeAev0ecDKOsyvZq8pDElW8lAKAZH3hd0jQ0DJg2aCFKxaGrJDvahobl4bc2N2rr3c2kL5e5ONNt0dzzg9w=",
+   "trecho": "Donald Trump's spontaneous press conference at Mar-a-Lago was riddled with lies. But possibly the weirdest lie that Trump told Thursday was a tall tale about nearly dying in a helicopter crash with Vice President Kamala Harris's old boyfriend, former San Francisco Mayor Willie Brown. Brown, for his part, denied ever riding in a helicopter alongside Trump—or nearly dying in one, for that matter. Instead, the man in the helicopter was reportedly former California Governor Jerry Brown, who rode in the copter with Trump alongside current California Governor Gavin Newsom. “There was no emergency landing and no discussion of Kamala Harris,” a spokesperson for the former governor told the Times, while Newsom laughed the whole thing off, calling it “complete B.S.”"
+  },
+  {
+   "title": "Latest Fact-Checks - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ryXSkyz4R0GIyn1Pnw8f5rTd4P2dxjF4TVmPDtdsspjEUJkqEJElpYZ1vyH2sHAH0HnoPlLkDt_npU1kHw_BTbUrkhObnmB4acqe0SApJ-dguSFAVlo9lICDYy5okUcLdFTXM4juz-UX2qgbKXzzf1rXoRLN",
+   "trecho": "Fox News reported that California Gov. Gavin Newsom said former President Donald Trump “is not eligible for future presidential elections & has asked the California's State Assembly to pass a bill that will remove Trump's name on any future ballots.” ... Photo shows “ballots not counted in California and this is only one polling location. Yet Gavin Newsom was declared governor minutes after polling stations closed.”"
+  },
+  {
+   "title": "Disinformation news - Today's latest updates - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhGTxguj86XBYQD-tOrpAaU9xOFCgSnh-mBOTmGFD5bS65eSXhfcInjDUdej8JaDUVFPCJSbjpJtn9pKh6HdN6DRQ7q0j7NmzXeDhbu0qWs0h0ZDrRaNZGF_8E8rwUZo53eyHsv08=",
+   "trecho": "Analyzing Newsom's fact-checking on wildfires. California Gov. Gavin Newsom is taking to the internet to fight wildfire misinformation. CBS News Sacramento investigative reporter Julie Watts and the CBS News Confirmed team have partnered up to fact-check Newsom. The misinformation campaigns targeting the 2024 elections are reportedly expected to increase on Election Day and the days to follow. CBS News Confirmed executive editor Rhona Tarrant breaks down the debunked efforts."
+  }
+ ],
+ "busca_ok": true
+}

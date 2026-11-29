@@ -1,0 +1,21 @@
+{
+ "query": "PT condenação Lula ataque democracia juiz Sérgio Moro primeira instância | PT condenação Lula ataque democracia juiz Sérgio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PT diz que condenação de Lula é \"ataque à democracia\"; adversários do petista elogiam Moro - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHol78qtCX13u86Kb4jesJze8McU-Nz8yu2Af0CH_N3mjWg95j7vEbseGTSpOCcZEmKA6P6DajhAcUs-lrv7ZJJS3ipbEDEF_vRC02cYGWd9lzsvWxL6_fpiotcxn69ES1_z4WQ4qwBeYYsolJJ7rNENRXbw_RP2xoTvzPvSJQJpqqytj6QbTQJrCsATs5Arry4rx6nSSUFATtEJi5kv1vvEWmXYrdIQYXZhVM6nbS9yp9grbYZESltjwTsoMUQW7V9oP1S",
+   "trecho": "A condenação do presidente Lula, pelo juiz Sergio Moro, a mais de nove anos de prisão provocou pronto protesto do Partido dos Trabalhadores e de parlamentares petistas em atividade no Congresso nesta quarta-feira (12). Por meio de nota (íntegra abaixo), o PT classifica a sentença um \"ataque à democracia e à Constituição\" e diz que não há provas para condenar o líder petista."
+  },
+  {
+   "title": "Seis visões sobre a condenação de Lula - Unicamp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGFdqUYcLhdaixGjjAk0dusrQW26sIeA-EOB3qr_9ToHsVztdgGI4XmukgerT5mlDN931zL58f3mC23n2pW3CjINYAhW-B4ZUUrD9WQcauPkUycGmeFnffwdJW2ycbhgYOMS7EJimwWftTOm8hLBIkGDzwX4Vz7m36gXhbG1BTEaAX-q0seTo1zMVLF7Q_6ZDDtxBQNjZ13WxzxNQ=",
+   "trecho": "O ex-presidente Luiz Inácio Lula da Silva foi condenado, em primeira instância, a nove anos e seis meses de prisão em um dos processos que responde na 13.ª Vara Criminal Federal de Curitiba. De acordo com a sentença do juiz Sérgio Moro, Lula recebeu propina de 3,7 milhões de reais da construtora OAS. Ele responderá em liberdade enquanto recorre em instância superior – Tribunal Regional Federal da 4ª Região (TRF-4), em Porto Alegre."
+  },
+  {
+   "title": "Condenação de Lula pelo juiz Sergio Moro repercute no Plenário da Câmara",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg30Esc6ZBhoaYkMCa2m7eAOx3ohCyGHRp-gTTsCIzkcV1ttHI9WZRNHjMYhkrNruyUs67eD6a1fN0-YbpjkmFT6mVb4esNS23BzGrFXJfHb7uYWweqQ-YUSQtUIrr1gbseiri8__sWMVpzEr4RTPRqlu6GnuBnseS-KPrvSla-n8Ywm6Ibg5gW_rILbjNPCnkpDKiNctfQSpLM3jf8SMdIdKmk7-Pvkkzu9ZuSA==",
+   "trecho": "Deputados do PT afirmaram que a sentença tem como objetivo afastar o ex-presidente da disputa eleitoral em 2018. Por outro lado, parlamentares de diferentes partidos apoiaram o magistrado responsável em Curitiba pela Operação Lava Jato."
+  }
+ ],
+ "busca_ok": true
+}

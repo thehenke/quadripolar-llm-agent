@@ -1,0 +1,36 @@
+{
+ "query": "São Paulo nevoeiro temperaturas 38 C CGE nebulosidade sol capital | São Paulo nevoeiro temperaturas 38 C CGE fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "SP amanhece com nevoeiro e temperatura pode chegar a 30°C - Deixa Eu Te Falar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5ghDkwqVMVKLW15znKa1b8x5FwaknLXKj4rC7jW1yNgnM5pWgk03KTzcGYDMll_qsml4cCxDQiR3Yy_zZp6-_2OKeGU4NoNFSE3NitSvgVODujY2sk1WdI0hWHAO-P18EOh3ktOVGIp7W95pkFxAMKhC4A0XJCCv4IPGp2fQp9zOPq2DD1qyS_MDOwXwxduq273j0t9M=",
+   "trecho": "A cidade de São Paulo amanheceu com forte nevoeiro neste sábado (26) em várias regiões. O Centro de Gerenciamento de Emergências Climáticas (CGE) prevê início do dia com muita nebulosidade, mas com retorno do sol entre nuvens ao longo das horas, favorecendo a alta das temperaturas. Os termômetros devem variar entre 16°C e 30°C, com umidade relativa do ar atingindo valores próximos a 45%."
+  },
+  {
+   "title": "#SãoPaulo - O sábado (26) amanheceu sob forte nevoeiro em várias regiões da cidade de São Paulo. Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), o dia deve começar com muita nebulosidade, mas o sol retorna entre nuvens no decorrer do dia e favorece a elevação das temperaturas. Os termômetros devem variar entre - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZY1RMvX33wwTNR9Sv3XuV4JwPbHqsE6EyBYXkVDApD_i8pB4xhiU8PAqfil0n3eTk3u86y5kpA-jeCaSD5wm2AArGCF8aQ0BPKT2vQYvhR9GQn1T5Paa2n1NzplJRORP2BEaI6_j_4kaTDQ53rAIUZlYQbIJFw0TwG1rcDXqnuaXa5PubYYjTaE9_5CAkZ-Gda7umG490DO_HB0EWU02JDt8YBTkFiCj8QHiZDE1e0fNEy_kOba12tJ_vw6H2a78YkT67uO1_Zxmb-lDddsDpKl3KHQ=",
+   "trecho": "Os termômetros devem variar entre mínimas de 16°C e máximas que podem chegar aos 30°C, com índices de umidade atingindo valores próximos aos 45%. Os dados do CGE da Prefeitura de São Paulo mostram ainda, que este é o setembro mais chuvoso desde 1995, quando teve início a série de dados do CGE, acumulando até o momento 294,9mm de chuva, o que corresponde a mais de quatro vezes, ou 346,9% acima, dos 66mm esperados."
+  },
+  {
+   "title": "#SãoPaulo - O sábado (26) amanheceu sob forte nevoeiro em várias regiões da cidade de São Paulo. Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), | g1 - O Portal de Notícias da globo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvtk1LivgDVr1z7n83bKrBtRLaQ9zEGgoanIHTfEc2zt7QLImIAsVEya3X1E2QeyavIpzVapwqN-7rTWjoGQEVclpm-vA_nCHewAQpi-Wj5Jyww6s4JQnXrqKLhIkrXNoz9zm6YV6kpYwmmQM2Og6UAEPUSw9tQAZmDvKtPrX2VgHOUjgKfK24H62sO7UbU1negdpGtwPEtiumRomh5RKIPS0okph9HsWG3NeV11BoM1BXe8WSpPUVwQY0hib7yMXHA-nYHxbU8xmF_jD95zmiOV1Qfh8=",
+   "trecho": "Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), o dia deve começar com muita nebulosidade, mas o sol retorna entre nuvens no decorrer do dia e favorece a elevação das temperaturas. Os termômetros devem variar entre mínimas de 16°C e máximas que podem chegar aos 30°C, com índices de umidade atingindo valores próximos aos 45%."
+  },
+  {
+   "title": "CGE - Centro de Gerenciamento de Emergências Climáticas | São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuNGSExWMcPhAE_N8qa0EjF6nBmotN7BHMjlUV-nQD5mT1qH1TlSwN4ilq7gSuBPrr7XroHdsji4-tn8c-MhibcBSqYnzqmQu2gkpXz3yNwY2pZFAeyuqM1IXTiHWyYWo=",
+   "trecho": "O sábado começou com formação de nevoeiro e termômetros oscilando em torno dos 15,7°C durante a madrugada. As estações meteorológicas da Prefeitura de São Paulo indicam que a temperatura mais baixa foi de 10°C no extremo sul da cidade, enquanto a região central registrou 18,4°C. Os dados mostram ainda que este é o setembro mais chuvoso desde 1995, quando teve início a série de dados do CGE, acumulando até o momento 294,9mm de chuva, o que corresponde a mais de quatro vezes, ou 346,9% acima, dos 66mm esperados."
+  },
+  {
+   "title": "Nevoeiro cobre cidade de SP e dificulta visibilidade na manhã desta segunda-feira - globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjZYs6O-2NAQI9gaP7bDduTHHuyJl_O7IiVmjqhpq5BLqEJhSResTeXiESVeePv3fjzM9MI8BpfEz8E93BGHL4nAO5safAr7n2z2-sDbgyGBzhGP0s5qC44X5uDnM36vcs8WlBwhR4tKxf274x29L-reTlkaDo8JMlEPoLPvjnmIFu0j-C7B-i8K_uT47884OQiPp2avjaJ-RZfbHSf21jvwZuWFFJzQ7KyGhVHbmyyycreaAnLhv41xZXVCA2ncD7_kiSSozfUw=",
+   "trecho": "De acordo com o Centro de Gerenciamento de Emergências (CGE), a temperatura média é de 14ºC. Os bairros de Capela do Socorro e Engenheiro Marsilac, no extremo da Zona Sul registraram 11ºC. O dia terá sol entre poucas nuvens ..."
+  },
+  {
+   "title": "Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Q0x_RFc-c74n-3qAEHO2QXyBg6ZESTOdNngxnXRfvoSeGjAPNbxnmIsyFYw2vtWFF1rWFPDBiHU2EpZIFVSbBLKoGgfG2oDrZcjn0eZ_Fj2oZU60-dVTIhbDEj3YQSv6a5w9LDFR9m6Zr2u0DD_ZUETjXUhFzUnflXf8KUn1-G4FJ14CebW3ZDeS2K6rgrUsR8rBOb72GBeg5qOdJpwHDxNnAOTyIAu0YimCG8j2BttThQ2kQOiZQ59CO6COMrvIq-7WZGRrOMC4PpN63cNoKWLxA_c=",
+   "trecho": "Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE), o dia deve começar com muita nebulosidade, mas o sol retorna entre nuvens no decorrer do dia e favorece a elevação das temperaturas. Os termômetros devem variar entre mínimas de 16°C e máximas que podem chegar aos 30°C, com índices de umidade atingindo valores próximos aos 45% ..."
+  }
+ ],
+ "busca_ok": true
+}

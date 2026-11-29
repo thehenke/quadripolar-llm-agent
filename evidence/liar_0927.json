@@ -1,0 +1,21 @@
+{
+ "query": "top 1 percent income effective tax burden low 20s income inequality tax | top 1 percent income effective tax burden fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Biden Misleads on Top 1% Tax Rate - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdQxQus0c_ElreoXsubs2KYmrydadYaolpzh12xAjAmU_lAKe_-53uqld8xosN_fyCP6KuXJiK82euG3_m5qJ4wKx7GooT8PfxKoe5BIBG07t0m_C1Qij_bhYtt2JXKCBMCSfhTbW89Uo0bLiRINkpWv5gOefUr46BAgeYD-k=",
+   "trecho": "The top 1% of taxpayers, on average, pay a higher effective tax rate than middle-income people, contrary to a claim Joe Biden made on the campaign trail. As a result of a low tax rate for capital gains earned by many wealthy Americans, Democratic presidential candidate Biden said in a speech at the Iowa State Fair that the top 1% pay “a lower tax rate than you do.”"
+  },
+  {
+   "title": "Rich Americans Are Not Overtaxed - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAuvSx7CucNcXc2G1l5ifv6l-YTcqAji1jKDNW2PXyfklsPsCbCT_9yUjNbixyWf5oKiGMwQsrw7f-POJ32jIGYIigV_nzo7lyzaErZMIHzsxQ5rQrEboYfeR0JWn_5S-besn0sHesI6fnvpPb5ziTfwO0jRCj8Q7qzKpcObfbzpslM8ML",
+   "trecho": "One percent of the people paying 40 percent of all the taxes? It sounds unfair, right? But stop to think about it for more than a moment and it becomes apparent that the statistic is meaningless. First of all, federal income taxes are only one part of the overall tax system. By focusing only on the one piece of the tax code that is very progressive, conservatives are artificially inflating the share of taxes paid by the 1 percent."
+  },
+  {
+   "title": "Correcting the Top 10 Tax Myths - Manhattan Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2M8BlC5qVDXD7eq4b2VruVqIZl-AGpc_bOAaFbSGIN4aK4DzYdinJhsyuPQ79XZNuduj7ug7SGtH6xVJSllQVxhkmP1cm8bK4jtdin2wsQ2FcocnouBdxnNojXVksKVXhiFatDu9CSMhJqIMqTSetQ2zCuK4jlUm3fXLw5b4=",
+   "trecho": "This narrative is very common but spectacularly false. ... Indeed, the federal tax code has grown more progressive over time, mainly due to refundable tax credits and tax relief that removed 10 million low-earners from the income-tax rolls. Since 1979, the share of income taxes paid by the top-earning 20% has jumped from 65% to 90%, while their share of all combined federal taxes has increased from 55% to 69%."
+  }
+ ],
+ "busca_ok": true
+}

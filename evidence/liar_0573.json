@@ -1,0 +1,21 @@
+{
+ "query": "national unemployment rate above 8 percent 36 months record",
+ "sources": [
+  {
+   "title": "Reince Priebus says unemployment has been above 8 percent for a record 36 months",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzZEmHpf9dwt3viae3LCXKo9n8Rlj8G1JlhgF2QkGyrwFH5Kez-bLHHTS6_OerNPaystNBqIokyxYq8AKNJXMCrh_bDHTwKe3-vpNe0wBXKqH7qUeZSiIj-YWbOWxFdDcisBvVRKEbjYzFFwrW6S1_gJopbltIjfieTi3vgOJ1oiqlbSIaa-hyY-Owljge78rBGEPSKcIlmdWundoq-BAIPWpjtCva3bo4tQ==",
+   "trecho": "(February 29 2012) PoltiFact: Reince Priebus says unemployment has been above 8 percent for a record 36 months. Asked to back up Priebus' statement, the RNC pointed to a 2012 report by the nonpartisan Congressional Budget Office. “The rate of unemployment in the United States has exceeded 8 percent since Feb. 2009, making the past three years the longest stretch of high unemployment in this country since the Great Depression,” says the CBO study. We double-checked it with the Bureau of Labor Statistics, which is the gold standard for unemployment statistics. During that time, monthly unemployment has ranged between 8.3 and 10.0 percent. But the CBO study added an important qualifier that Priebus left out — “since the Great Depression.” The Great Depression-era unemployment rates topped 15 percent annually for six straight years, from 1931 to 1936, and never fell below 8.7 percent over 12 years."
+  },
+  {
+   "title": "The United States is Experiencing the Longest Stretch of High Unemployment Since the Great Depression | Congressional Budget Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHClYh0GPGiuwqTFmz4KV8jIMyNKJVD2b69xFYNLXb87I_ZX8IE-E8GowHgDApKr7q1trfD-jJbexn3VM259DGrmsa1cY0oPY3v1F2kO3COpFXc6gafd2m_tWkIWDuOe30=",
+   "trecho": "(February 16 2012) The rate of unemployment in the United States has exceeded 8 percent since February 2009, making the past three years the longest stretch of high unemployment in this country since the Great Depression. CBO projects that the unemployment rate will remain above 8 percent until 2014."
+  },
+  {
+   "title": "United States Unemployment Rate - Trading Economics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlwykBTcaAzqUq4UpUxZslBAz06TXG88W4Ie-J3V1D25xBJ4jI1v-2u9-SvBXgnh18e9QKU6cymVqz3stW3T5f1Mks1ZF46FDY2P77dU3uJQVCd4I_4o9ABeN0N8RtSTpO59QZlKEjUt-kb0-qeYzbWwoCp5c5Q==",
+   "trecho": "Unemployment Rate in the United States averaged 5.66 percent from 1948 until 2026, reaching an all time high of 14.80 percent in April of 2020 and a record low of 2.50 percent in May of 1953. This page provides the latest reported value for - United States Unemployment Rate - plus previous releases, historical high and low, short-term forecast and long-term prediction, economic calendar, survey consensus and news."
+  }
+ ],
+ "busca_ok": true
+}

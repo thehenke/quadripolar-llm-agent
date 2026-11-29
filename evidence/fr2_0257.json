@@ -1,0 +1,21 @@
+{
+ "query": "fake news ataques 11 de setembro 2001 terrorismo teorias conspiracao mortos norte | fake news ataques 11 de setembro 2001 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Agente da CIA confessou ter atacado uma das Torres Gémeas no 11 de setembro? - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIOJTpbWShue5TgG2Dyb3lje4KqHcb5mCJvZX0_WQZzRxDOFrq3c3FNGXLREqoRLOo1czkTjsRRiY-CgeB5DMgHFKbOCVCK-r07w7EpnDSVcYshimBi063vc0qOgUB_bkgJMMZ1hEe2_NxwwbCOc72S6PwABh0UAzstlbHVUyijR8sDouulwVRBNbbwSFrQ7DdQMpVS0KmwkiEMUAECzg3mlEd3wZyVaBb6ECX2VOTyf59Qg==",
+   "trecho": "(September 29 2022) A história vem num texto longo repleto de detalhes sobre o suposto agente, Malcom Howard, especialista em explosivos na década de 1980, que trabalhou durante 36 anos na CIA. Trata-se, no entanto, de um conteúdo ERRADO, segundo a classificação do Observador, e FALSO no sistema de classificação do Facebook."
+  },
+  {
+   "title": "Ataque aéreo aos EUA foi apenas 'ilusão', diz pesquisador americano - notícias em 11 de setembro - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe4Bmy0GJPtvLZhJjZRg0fkydgud-Ftet2DEkEzucf53xKHha_LypG8dfA46STrwN_NBwF0gHUfYLC10pV_Kg79gpWNanJ0-gl-Hf_RMznUakczRYu1B9it9u_I1nVoi6P1EYH7tfl8YJvy3MfpKU_oI63mE9O58Cc0Ajf1F3vQu5fQQMjAWP4um-cAlehT9GXm1rx9rxmf8aifVBMAI_M5PUqjXzjIQJOCZKsOtu-_uCy7QA==",
+   "trecho": "(September 07 2011) Fundador do grupo Scholars For 9/11 Truth, ele tem certeza de que os vídeos e fotos que mostram aviões penetrando as torres gêmeas do World Trade Center em 11 de setembro de 2001 são forjadas. Fetzer lidera um grupo que enxerga a digital do próprio governo americano no ataque que vitimou quase 3 mil pessoas."
+  },
+  {
+   "title": "Vídeo revela que as Torres Gêmeas caíram por explosões e que não havia aviões! Será?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz5HEPFPtukJmE_T4YMnslKotQCa0z5M3JKB5D9MSo5PMtCfO_lLlA7sooHu0Zhf18IWeNCwnTIn4NJcLIy53CuKtBUo5K4re9-UUpt9OERZBhtr1BvqHeDWiqhN_204sxxTpK-p3YO0voTacx3u8tIBG8mG08mZUYja-fP_IEG3aaPOemTzmzNHIZiH4U04niF2NVO0w1RiqLvbIAw0ChKLxEEywJlwmu71c==",
+   "trecho": "(September 27 2021) É muito fácil desmentir a versão de que nenhum avião se chocou contra as Torres Gêmeas. Basta fazer uma busca no YouTube para encontrar centenas de vídeos que mostram que dois aviões bateram nos edifícios, como essa transmissão ao vivo da CNN: O Vídeo que mostra as torres do World Trade Center explodindo sem aviões é falso! O vídeo foi adulterado para remover os aviões da cena!"
+  }
+ ],
+ "busca_ok": true
+}

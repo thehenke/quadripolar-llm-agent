@@ -1,0 +1,36 @@
+{
+ "query": "2008 deadliest year Afghanistan American forces casualties war statistics | 2008 deadliest year Afghanistan American forces casualties fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "2008 is deadliest year yet for U.S. in Afghan war - The Philadelphia Inquirer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLXuG5sCZBQ9S1r1rDlxbMbyy6kbrh1Tp1Xy7P0hZDYzJ1KVTjIGgjT7OFtb1DcJmoZw_tu-dZilpPlbG4UkjOWhS5bqJxUL7TPAwY_T2KyWAO4l9VGqb91EYR2wuEl5XKP32tv5BtLnXUkw8AZkm7rHImKinfCaMJ_MV1vLtoQDvi74JdLoa8p7Z1cT10mDDDC_hyhMv_nrknGATCqhe_MNwKAl1RJz9ltJzA",
+   "trecho": "(September 12 2008) KABUL, Afghanistan - Insurgents killed two U.S. troops in Afghanistan yesterday, making 2008 the deadliest year for American forces there since U.S. troops invaded the country in 2001 for sheltering Osama bin Laden. The deaths brought the number of troops who have died in Afghanistan this year to 113, according to an Associated Press tally, surpassing last year's record toll of 111."
+  },
+  {
+   "title": "U.S. Troops' Deadliest Year In Afghanistan - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBT2o-VxbKn2h3GQQag7Uwspa6WUljBbbD8kCrnGKmlFZ-yFfcOyw1guRwCKziCpbmGBnVfZ2Gx2VBBdFSuJIqlbSxZiKDzBChMqM3NO9OojXqBXOmfdKslObr-XqaSdIjnaOKZBmK84W3c8Se3wVMhJ3Ep2-Bw8yAQfJBMuKuSQ==",
+   "trecho": "(December 31 2008) A record 151 U.S. forces died in Afghanistan in 2008, the deadliest year yet in a seven-year war that military officials say is likely to get even bloodier in 2009, as thousands more American troops pour into the country. The number of roadside bombs doubled from the year before to roughly 2,000, with many of the devices more powerful than in previous years."
+  },
+  {
+   "title": "Deadliest days for US troops in Afghanistan | Conflict News - Al Jazeera",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAGDNxxdw6l3bRzvOLREbMkV4xiU-nZ0UjVYT7XGd5-75k4pW-kwC9q2bqVxKzQ8KyQ1yTGfgi84JzvB7SfsbOQKhA25CAV9r74tpsrCj_KEOkB9dikpdCRl1bSBE1EDyHHOV7MgSYSssmdEVldz3CHWc3VGrFTr6-OvsJ4PYQwVJKPQxes1K-gq4iSD3Zg==",
+   "trecho": "(August 27 2021) July 13, 2008: Nine American soldiers are killed when their remote outpost in Wanat, Nuristan, is attacked by small-arms fire and rocket-propelled grenades. Another soldier dies in Kajaki Sofla when his vehicle strikes a roadside bomb."
+  },
+  {
+   "title": "US troop deaths down 65% in '08 in Iraq but up 35% in Afghanistan",
+   "url": "https://tucson.com/news/world/us-troop-deaths-down-65-in-08-in-iraq-but-up-35-in-afghanistan/article_1211121a-722a-521a-821a-1211121a722a.html",
+   "trecho": "In Afghanistan, 151 U.S. soldiers died in 2008, compared with 111 in the previous year, according to an AP tally."
+  },
+  {
+   "title": "2008 Deadliest Year for U.S. Troops in Afghanistan",
+   "url": "https://www.cbsnews.com/news/2008-deadliest-year-for-us-troops-in-afghanistan/",
+   "trecho": "A record 151 U.S. forces died in Afghanistan in 2008, the deadliest year yet in a seven-year war that military officials say is likely to get even bloodier in 2009, as thousands more American troops pour into the country."
+  },
+  {
+   "title": "2008 Deadliest Year for U.S. Troops in Afghanistan",
+   "url": "https://www.newsweek.com/2008-deadliest-year-us-troops-afghanistan-92008",
+   "trecho": "Now, as Iraq quiets, troop shifts to Afghanistan are planned for the near future, and the media once again devotes more column inches to that conflict, word comes of a new milestone: 2008 is the deadliest year for U.S. forces in Afghanistan since the 2001 invasion."
+  }
+ ],
+ "busca_ok": true
+}

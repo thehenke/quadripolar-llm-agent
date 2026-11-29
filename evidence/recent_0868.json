@@ -1,0 +1,36 @@
+{
+ "query": "desmatamento Amazônia reduz chuvas Paraná produção agrícola estudo Bacia Rio Iguaçu agricultura | desmatamento Amazônia reduz chuvas Paraná produção agrícola é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vídeo: Estudo da UFPR aponta que desmatamento na Amazônia reduz chuvas na Bacia do Rio Iguaçu | Vídeos Meio Dia Paraná - Foz do Iguaçu | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeTq4_trIeK0kd99gepv4sjnL17MollbzSa76NUDArH8C2Ga7vNvKPwpOSKekb2KMHrxkqQOpcdmYCgifSm67bSHlHE057z8YebzS-nAcmz5pYbGIXOwlAEYdSd5ztTj5BpFQbB2-jFMJBTGkWKnHk9yd7tvPUQVVoZZIWBHVJhfQAPlU0GUGhvzWyK2nwq03s8UImIJXF3ZjntRTUjgofVbCau8Mv2-nmdoDAE2xj-8acwHlQIsW9zYZXvVO7yJL1M7CD-oBt2hxea3FkCHxsI0SZLGER5awBk499qndfovXxZQ6nRBhr6CwtgiFSwqiNeRg=",
+   "trecho": "Pesquisa da Universidade Federal do Paraná cruza dados entre janeiro de 2011 e dezembro de 2023 em 64 estações pluviométricas. A análise comprova correlação entre a perda da floresta amazônica e a diminuição dos volumes de chuva no estado."
+  },
+  {
+   "title": "Desmatamento na Amazônia reduz chuvas no Paraná e ameaça produção agrícola, aponta estudo | Paraná | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUFtD1qav6e4Scu5opu2w5GhUagfT3zR35z_i5cvXsdVT-i_y3uWPUBp26IIDJH9HoookJ4cxiLcXn0s-c48xERqRGhuCy338AS6op0dpka3LTe2dSe3_ADgNVuU7HAaV9CFDTmz6BVwFmyK0GWaixmnsX2-AFE82iWxJZ3ZgzWd49_1c1L2rOqKZVPQJEk6kaokvjB-zGQzIrVuPYwxvQBx9lA_s=",
+   "trecho": "Pesquisa encontrou correlação entre períodos de maior perda de floresta e menores volumes de chuva na Bacia do Rio Iguaçu, estratégica para agricultura e produção energética."
+  },
+  {
+   "title": "Desmatamento na Amazônia reduz chuvas no Paraná e afeta o agro - Acontece na Fronteira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoRa7R7qo3dTNxMAOHPdXoovGoW3R_7MK68MA1sqJI6PlgvRE5jY_0GtBigLiqZnM3usdkwoBqbn9nt61svTjhPJT6Fhdqgo1Wq561cmcNs7_UbMCgDQAu8v9WCQ2WFj3YrfZttdBUUl1vAHBDo888w_Gge6OnbQPpa278-WrpgdA6mEIw_O2BDy-PFzGyfH1ahvm8jN2UfoZlzDXX1Ob-hmc5W9tO2qmaEb_GOY-_xjCl",
+   "trecho": "Estudo revela que o desmatamento na Amazônia reduz o volume de chuvas no Paraná, ameaçando a produção agrícola, pastagens e a geração de energia. Pesquisas recentes revelam que o avanço do desmatamento na floresta amazônica está diretamente relacionado à diminuição dos índices pluviométricos na Bacia do Rio Iguaçu, no Paraná."
+  },
+  {
+   "title": "Como a floresta amazônica influencia as chuvas no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPC0M0MIrxDczVXg7RodXNkCp8MoKArGXKR6_gycIkpM-hJQvv30ZI1gIBzw62JejY94VTnphMP_WmtJ6_dMnkOkGk5pfQYysxXMow0k2spO2ny25Su208uOsnTpsEjdW_ZlYQTiBEgKD_Dku7HIZtj7SG0s3eFyz7JMAbko9QGvwhx7qGPTnMLj1WR5tDGVGGUcFsPtjj_F6o39vZ8duB0DuFVwK72ldNJDhSLej8OZikcM5X",
+   "trecho": "A relação entre a floresta amazônica e o regime de chuvas no Brasil tem chamado cada vez mais atenção em estudos científicos. O desmatamento da floresta amazônica afeta diretamente a circulação de umidade, transformando a dinâmica climática em grandes áreas do território nacional."
+  },
+  {
+   "title": "Desmatamento na Amazônia reduz chuvas no Paraná e afeta o agro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF59a7T9DsqSn6xEWPBtYk3s6JroXIvE_Q_01hdAdByqwflPI5xq70RzRPrpG16vUY1d7tdTcO88IKwtiQJErEJ0s1SHJD7aBUigamdlfnb-sn2-I1fSAvpANOkUq_M222SbhIixexLfxeyERncnmEhq5R5O4y-PhLMUVtOMfe70STTf_Ek_Ba488D3kty-BM5X17WPC9Pb549RNGCJHuSiTl5agJc4XKuJHLJzTWKJcxMT",
+   "trecho": "Pesquisas recentes revelam que o avanço do desmatamento na floresta amazônica está diretamente relacionado à diminuição dos índices pluviométricos na Bacia do Rio Iguaçu, no Paraná. O alerta preocupa produtores rurais e especialistas, já que a umidade vinda do Norte do país é fundamental para abastecer os recursos hídricos paranaenses."
+  },
+  {
+   "title": "Desmatamento na Amazônia reduz chuvas no Paraná, aponta estudo | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGT6hErKPmfagE97cQ8iqiV9NYGT9uvRvupXFHNexlhVzR90UrpaMeIwHsDooSrFNhZN6GTDnUK_pkiKVL1aDVA-xv9qlOsy6HdVUHzKJpBWtdPaM_74YqVHzIqf-wENCbuYv5tTgevzz85-5Vo0PLTGGuDmXouJyj081wLBX4h2u9kIySzLb5diQOTk_VIvza335oVqZuXhNduG7cLFSwS2qtYlk=",
+   "trecho": "O aumento do desmatamento na Amazônia tem influenciado a redução das chuvas na Bacia do Rio Iguaçu, no Paraná, aponta um estudo da Universidade Federal do Paraná (UFPR). Os pesquisadores cruzaram dados de perda de vegetação na Amazônia com registros de precipitação em 64 estações pluviométricas entre janeiro de 2011 e dezembro de 2023."
+  }
+ ],
+ "busca_ok": true
+}

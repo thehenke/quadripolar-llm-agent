@@ -1,0 +1,21 @@
+{
+ "query": "governo antecipa feriado 7 setembro frente fria ponto facultativo 6 setembro Sul | governo antecipa feriado 7 setembro frente fria é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Frente fria: veja como fica o tempo no Brasil no feriado de 7 de setembro | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU9u2hNJ7a0eyxMA4ZfRASf7xS05tIFZFhlVuI3yBhzXVKaezO4EdxSDP8iUxRmKXhnedFqqIJ2BWue7wlzgiFyr9vFQlVPn1jTddj_W_npDQ4a-5L2ck7wcAbS9KqjUvwSqiQnxx1-qjOACQJUGzkysQVnLESJAAJzDeO1aT8VkrUXgrS738FA--GIKcA6ctbHmyCG6sU6autZGH1M1G03NDV5Bm-4yA-YKH4pfZhJ8I=",
+   "trecho": "O feriado prologado da Independência, que começa neste sábado (5), deve ser marcado pelo avanço de uma grande frente fria de forte intensidade pelo Brasil. De acordo com a Climatempo, o fenômeno promete trazer áreas de chuva, queda acentuada nas temperaturas no Centro-Sul e previsão de mar muito agitado na costa brasileira devido a fortes ventos decorrentes de ciclones em alto-mar. A Região Sul deve sofrer com frio constante e marcas baixas nos termômetros durante o feriado prolongado. Uma forte massa de ar polar deve derrubar as temperaturas para marcas inferiores a 10ºC em praticamente todo o Rio Grande do Sul, Santa Catarina e nas faixas sul e leste do Paraná. Há alerta para mar agitado, com rajadas de ventos moderadas a forte na costa."
+  },
+  {
+   "title": "7 de Setembro: feriado terá onda de frio em 16 estados e temperatura de até -6°C - Agrolink",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkNoTPvqKqNWWdcH6JSs7MGvuneH9YdqyDz6g1UTFKqMGthKWw5DmowMfyL5IFh6syaCv14ioUrYT3ZhEn0FpAKTTHAyyWGMuTpyVWfhueOdgJwyCXOHzb8vGzkB6RfADgarc38P0zlivC0XCen-P8jlRNXowfifW0NInH5GAlyjvr03XTplsmRcpXNLa4G8DmcRvLYkg_u3CO0SHxx-0lhHudS8InknsKhGHXSCPKRkfi5mDrWsG_fX4=",
+   "trecho": "Uma forte massa de ar polar avança sobre o Brasil a partir de sexta-feira (4) e deve provocar uma intensa onda de frio durante o feriado de 7 de Setembro. O fenômeno atingirá principalmente o Sul, Sudeste e Centro-Oeste, com possibilidade de geadas generalizadas e temperaturas de até -6°C. O ar frio chega inicialmente ao Rio Grande do Sul e, no sábado (5), avança sobre Santa Catarina, Paraná e Mato Grosso do Sul. No domingo (6), a massa de ar polar se espalha por grande parte do Centro-Oeste e do Sudeste. A previsão indica que o frio ganhará força justamente antes do feriado da Independência do Brasil, em 7 de Setembro. No Sul, o principal destaque será a intensidade do frio. Já na noite de sábado (5), as temperaturas poderão atingir valores negativos na Serra Catarinense, favorecendo a ocorrência de geadas intensas. O frio continuará avançando durante as horas seguintes. Na madrugada e no início da manhã do feriado de 7 de Setembro, grande parte de Santa Catarina deverá registrar temperaturas."
+  },
+  {
+   "title": "7 de Setembro: feriado terá chuva forte e temperaturas negativas - Último Segundo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG05DYqXnuGszVOKrh2iWJHEm0wz0Oi1nzdMgplIlXRqzT4ldATHsF_gAVAJdt-7ZaYvCwJmv3gWp0rSO0XI6yo-fjfbrwoRjzPuytke3mvWM0NOrujbfJmm0oEs_TZeXhXaMMxaUEH2rWPoyJKZATu7DrIrch24pJ_ApQtZWUR4JACvfmCZxIQmcBfTg4VeBEDsE0Dv16GBSnuGQK7WPJLQW_zYU1TSHq9Q5Tl4GqcpqO1",
+   "trecho": "Uma forte frente fria vai avançar sobre o Brasil durante o feriado prolongado e causar chuvas fortes em todas as regiões, além de queda acentuada da temperatura. O alerta é da Climatempo, confirmando as previsões de temperaturas negativas e geada no Sul do País. De acordo com os mapas meteorológicos a extensa massa de ar frio, de origem polar que vai provocar queda acentuada das temperaturas entre os dias 6 e 7 de setembro no Sul, em na parte centro-sul do Sudeste e do Centro-Oeste. A previsão é de um feriado com muito frio no Rio Grande do Sul, em Santa Catarina e no Paraná, segundo a Climatempo. No sábado (5), o ar gelado começa a provocar queda de temperatura no Sul, na maioria das áreas de Mato Grosso do Sul, de São Paulo, do Rio de Janeiro e no Sul de Minas Gerais. No domingo (6), e na segunda-feira, feriado de 7 de setembro, o vento frio se espalha por todo o Sudeste e pelo Centro-Oeste reforçando a queda da temperatura provocada pela chuva e o grande aumento da nebulosidade."
+  }
+ ],
+ "busca_ok": true
+}

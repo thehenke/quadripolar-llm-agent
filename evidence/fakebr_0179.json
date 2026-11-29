@@ -1,0 +1,21 @@
+{
+ "query": "PMDB Câmara organização criminosa Polícia Federal inquérito Michel Temer Lúcio Funaro corrupção | PMDB Câmara organização criminosa Polícia Federal inquérito é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PF vê indícios de organização criminosa em investigação sobre PMDB da Câmara - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTjNr81_kjkZO9utElALsv_PP5DKouTz6wH-afDNyPHfmUyEewxY8kmNh_9OtDohr_-utph2m0sBKID_8zi-yv5VmIprftZFRU1NgtjkRB7eJHse6GLDqoVLC1BUSun7RPSfdXZFTB1Nr-S9MVgMqmiYkYZs2u1wtXU8VSd5AZK6jqXfwxJdd0t3ldmZq4ar_IrZYHBiC1vSVXoO7gvKBZx4wX008B45oueNIIZVSzjaDI",
+   "trecho": "A Polícia Federal concluiu na data de hoje (11/09), o inquérito 4327 do Supremo Tribunal Federal, instaurado para apurar crimes supostamente praticados pelo chamado grupo do “PMDB DA CÂMARA”, onde ficou comprovado indícios da prática do crime de organização criminosa (previsto no Artigo 1°, § 1° e Artigo 2° da lei n° 12.850/2013)."
+  },
+  {
+   "title": "PF vê indícios de organização criminosa do PMDB na Câmara e diz que Temer recebeu R$ 31,5 milhões - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWAispRDeu967zXNy6SBrTO9nFsjzNbeTwg_0qaLgZ-lJnhF8V33D8_jBS-wk2eyxbP7thSuSYX1BG76dSExUl7ESxtfQSBfW0oY7xYTn3a9FEA0Lq-3drbEmi8DA_bVM8CLgjfc4YgEcxCgPJnDaVYuBZRNBsez3LFEVQ7ks0VhpAkHb5NaDVLhYN-sGGrTLVVQglrRPsE6VSvOGJC3mR-6ShyWBT_-LF9NrHZhTxDFYpMbmfOHXw6osK4Rs2FniL",
+   "trecho": "Em relatório de conclusão, a Polícia Federal afirmou nesta segunda-feira (11) que vê indícios de formação de organização criminosa dos integrantes do PMDB na Câmara."
+  },
+  {
+   "title": "PF vê indícios de organização criminosa em grupo do PMDB na Câmara",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1qyK3DPx5NVDY4z0QknRk2_arJXYdw1rEAmU6hHrYJzt8O2P6KenG4TUf8ODkfRqx_7ogHYAUwrR2bfDoL4WEt0TCEfFmg0plNLAfYaDU2gDbs31aQqCQcIhDCsN1uDxIhb52oMqlL3PpnA5cTJ9DsxadBjRYSE6xiQWtNfydl7WouKTxHzKySKMGhGGC5Jc24qCi9OzwjmGyX_EyYeXnbEqEB_eow5RB95Bt7tr-D46M25NMB1LB5ui5eNc5F5kI-1DU4f_1C23wn1Q_qfDI3meruQ0zHmY4Fh0TK-cOG58=",
+   "trecho": "Um relatório da Polícia Federal, enviado nesta segunda-feira (11/9) ao Supremo Tribunal Federal (STF), aponta indícios de organização criminosa entre integrantes do PMDB na Câmara."
+  }
+ ],
+ "busca_ok": true
+}

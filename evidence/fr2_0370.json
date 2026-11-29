@@ -1,0 +1,21 @@
+{
+ "query": "Casa Ronnie Lessa assassino Marielle Bolsonaro imóvel declaração bens propriedade | Casa Ronnie Lessa assassino Marielle Bolsonaro imóvel é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Rumor de que suspeito de assassinar Marielle morava em casa de Jair Bolsonaro é falso",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxueaW52VgRrT2lDJkZUy6FlZo_t0i_R80S0tf3fOuG7GUek_sc5NFU2IYV3GiHW46-wk-QYuSW4NvMPZVzHAxO3_DYXX8ZYc1tJ-w8V0-eb-SUpNk2s2VZacNRqiR4YYsBMb0LZjKOSFwpfoHsdjiYeXDvEaJKXkbOic273IgE906q8IAk24DeYSZB5nUCXWiarvTQIzdnWLpKHUHWEn4ZVqhKMXxu6mcQi_HtgiIOBr25QUmX1BrSLbXpWrY",
+   "trecho": "Boato que circula nas redes sociais afirma que ex-policial militar Ronnie Lessa, preso na terça-feira, residia em propriedade do presidente."
+  },
+  {
+   "title": "Casa de Ronnie Lessa, assassino de Marielle, pertence a Bolsonaro #boato - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-BPrukaWviknyvU5TB1ieDY6xzBe0tO8nL-myo8f4zBXEHJ6w8qt4i3ObQrXePKnkZQ4YwrvgyoeTu4PX0pep13wAV7VPiZjwxPddfa2q7i-zFWe0cBwevkunOkSY1uMwef1F2_dFIJBO2uWdO24Ojj67Koyx7Cf6",
+   "trecho": "Boato - Ronnie Lessa, Preso por ser o assassino de Marielle Franco, possui casa que pertence ao presidente Jair Bolsonaro no Rio de Janeiro."
+  },
+  {
+   "title": "É #FAKE que acusado de matar vereadora Marielle Franco vivia em casa que pertence a Bolsonaro | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIDejA9BiD5hsBTic-hbxh4S2PdCIXoWNP7I1N4wuS_Yt-O-NrMd2hvRyzDjt-bWi8cvy9voJ_EzDuaAayUOmcKFFfvp5O_oE-eGYYYif0n0vkqCnUdZH_F7OuAe7D_7glAXtGVOWWISDlb-qw2ISDfoJaqqcK7tegBkfgmVGxavbtqvZQkcZvCMsbr7icsYNCD1mRnOKeg5yoaIzRQ6HqUERWiSWhzZnvbqwnwWEPIynGLd2kd4lpzgnAtgqG436VavXtg5aPtSq3BtXKB01xIaTx",
+   "trecho": "Presidente é dono das casas 36 e 56 em condomínio na Barra da Tijuca. O policial militar Ronnie Lessa vivia no número 65/66."
+  }
+ ],
+ "busca_ok": true
+}

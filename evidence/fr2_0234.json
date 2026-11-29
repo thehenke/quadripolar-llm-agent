@@ -1,0 +1,21 @@
+{
+ "query": "Braga Netto ameaça golpe Arthur Lira voto impresso Congresso Bolsonaro O Estado | Braga Netto ameaça golpe Arthur Lira voto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Parlamentares chamam ameaça de Netto de 'tentativa de golpe' e cobram convocação - Politica - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy24FP5_TEf9K63UpTHwMwnS3Rt3YzdD0NMpw2wLefqecxw95M-yHGIFG1VqYcvsES7Z0LEgxS85e4t7wPsvifdjKx5cttb7uEyf77VayYPyvjHcxSqfUURm_DQDCXkfKlKlFb95yCDJQpXcwSAA7i1mRWat1GyWaIxl9Tzc6ommoSnbGKeGteJBJMFfjEUszyvAGTStHIstRdNPC2KlLD0eCDYKkoZbWK-8YMPhZRrTCg_qU5T3SP8dyV09cQlyBTE-VIJL4iFBbiXSAcFuGqH_QFCsbD8sV0NF",
+   "trecho": "Parlamentares reagiram duramente à ameaça do ministro da Defesa, Walter Braga Netto, de condicionar as eleições de 2022 ao voto impresso. Como revelou o Estadão, o recado foi enviado ao presidente da Câmara, Arthur Lira (Progressistas-AL), no último dia 8, por meio de um emissário político do general."
+  },
+  {
+   "title": "Braga Netto nega ameaça de não ter eleição sem voto impresso: “Mentiroso”",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRQ0i-KVtxwTy7pIXXyhgBsoS5-npcxV_xSHSLbT0rFxc_oLu1_pCXfADocGVVFzmaC2WHKXFtMvYR_3vezm2W6iSyykAb6HRfOKeKE7kqsnlZLU-WaZcWnB_BnqB5qaNcqKGSfgkrQHAQSr2HMZsgc0d_Mf3yfhZJjWTHivrxVOc79Bd7PIpV6TvUD775yEyEl5x4R6JyYm2Z5MHeNTXwPcDzuTSFtP0=",
+   "trecho": "O ministro da Defesa, o general Walter Souza Braga Netto, disse ao Poder360 na manhã desta 5ª feira (22.jul.2021) que é “mentiroso” o relato sobre ter ameaçado bloquear as eleições de 2022 caso o Congresso não aprove o voto impresso auditável em urnas eletrônicas. Segundo reportagem do jornal O Estado de S.Paulo, Braga Netto teria enviado “um duro recado” ao presidente da Câmara, Arthur Lira (PP-AL), no último dia 8 de julho, “por meio de um importante interlocutor político”."
+  },
+  {
+   "title": "Braga Netto nega ameaça a Lira sobre voto impresso, mas reitera defesa da pauta - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1MP6AFiscURxWli3nP995RvSGQ8RBQT0ZtpoLaity617J3zYWAo483N-LWY5xCcnJqO6SCrlDDdRFIwfb9IGPtUeAgky1dJJZhuCOEEb6VHlY8klByaES3WFoB7b_-LWJOmvJ3yLIM0KYOLd_qJURJYq4lV_qxlF7TEDvBzSbss1PoJfheiSER3cSo8n57wUL6vMKx99Bisa43kYAWROamffHrT837acgPhohB5bdtT7QpNu--Nee_0KwzCySxBCzgf56qpJPprY0ZaD23S3xy4YbGo5_dBAj",
+   "trecho": "SÃO PAULO – O ministro da Defesa, general Walter Braga Netto, negou, nesta quinta-feira (22), que tenha feito chegar ao presidente da Câmara dos Deputados, Arthur Lira (PP-AL), ameaças de que não haveria eleição no ano que vem caso a Proposta de Emenda à Constituição (PEC) que institui o voto impresso e auditável não seja aprovada no Congresso Nacional. Reportagem do jornal O Estado de S.Paulo nesta manhã informou que Braga Netto teria enviado um duro recado ao presidente da casa legislativa através de um interlocutor político, indicando a possibilidade de não serem realizadas eleições sem a modificação."
+  }
+ ],
+ "busca_ok": true
+}

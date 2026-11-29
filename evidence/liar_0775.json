@@ -1,0 +1,36 @@
+{
+ "query": "Hurricane Sandy damaged area 10 percent national economy economic impact coastal regions | Hurricane Sandy damaged area 10 percent national fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Hurricane Sandy caused an 'extra $8bn' damage due to human-caused sea level rise",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8GFVxzIXe1L1cMtzHLfX9ZUBABJwjr0-I4kLAq7ZxJxt3hWa4MQdCqPGdK45Lm9lS77IOOlgEYletEuVwAkwIre8ddn8eUGeic9dgew4JnCJ-VGcjpTds0LCy7wLAwNzbJlCtne-Mma5ZiG6eNTKZ0qxeYaW7KaleWSyaNW_jHKnld882I6D09wzMHpyhCdkJsvbKat5LqN57XFZymg1k7qD7A==",
+   "trecho": "More than $8bn of the damage caused by Hurricane Sandy in 2012 was due to the increase in sea levels caused by human-caused climate change, according to new research. Hurricane Sandy hit the US east coast in October 2012, causing some $60bn of economic damage. The study finds that climate change caused around 10cm of coastal sea level rise in the area over the preceding century, which allowed the hurricane-driven storm surge to affect 71,000 additional people, adding $8bn in damages."
+  },
+  {
+   "title": "Natural Disasters: Economic Effects of Hurricanes Katrina, Sandy, Harvey, and Irma - GAO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL9fpnEHA4eQaq5R6rKtsQYPaCNc_ZnhThqU8RzYqJDaBDcO8iGbJVa0Kr8_XIFoK8O_dDH7Uy3vpNR0F6kxHlTnMOy_PFCd5o0-A4hsQg3hgQ2ic59Osb6JMStGU4SsnAAdg=",
+   "trecho": "Hurricanes Katrina, Sandy, Harvey, and Irma (selected hurricanes) caused costly damages and challenges for some populations in affected communities. In these communities, the National Oceanic and Atmospheric Administration (NOAA) estimated the cost of damages to be approximately $170 billion for Katrina, $74 billion for Sandy, $131 billion for Harvey, and $52 billion for Irma."
+  },
+  {
+   "title": "Climate change accounted for $8 billion of Hurricane Sandy losses: study",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5rWE6grWW1zrIpbBMzj06bJ-qFfu5QNPyOz36mW0ka8EfausqJjG-BKYKADAYTFp9nr_mosMQWd18IAo6SaTyxQazJdwXmzIu830-St67ktDA8nfOeveljqkJU_XzgWvnqP9VWRgXuKWnSSuIOqp859wKCdYo2U3F",
+   "trecho": "Hurricane Sandy struck the northeast U.S. coast in 2012, causing widespread damage estimated at $62.7 billion. ... Sea level rise caused by carbon emissions accounted for approximately 13% ($8.1 billion) of the $62.7 billion in losses incurred by New York, New Jersey and Connecticut from Hurricane Sandy, according to a study published by Nature Communications. ... The heightened water levels allowed Hurricane Sandy's storm surge to reach 36,000 more homes and affect 71,000 more people, according to the study."
+  },
+  {
+   "title": "Hurricane Sandy damaged an area representing about 10 percent of the nation's economy, congressman says - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUf4ejQOhubxKfGEa3XZTM7rlb5WbH0i_HM8VBlqw6JEL0-cLb2_iluuUsuMzpfgJMSxfWJsgK4xb9wzlWrYGY28JuQWRbi6h2eshliSWtk3S-8TpL2PxXemLO3NND3wmbaKLTz9NiZoN2DxkdIZB-a79aXDProSZkK0rohVGfTILj-Hy_S2Z8XzLmp7pRZR6K83QP9RZDUItQK973lMbHqc7egwJxQBB_tY2uuJDhi-M=",
+   "trecho": "PolitiFact rated a statement by Rep. Rodney Frelinghuysen that the area damaged by Hurricane Sandy represented about 10 percent of the nation's economy as \"Mostly True.\" The combined GDP of New York, New Jersey, and Connecticut was approximately 12.5 percent of the national GDP in 2011, but this figure included areas not damaged by the storm."
+  },
+  {
+   "title": "Fact check: did Superstorm Sandy really damage 11 percent of NJ's homes? - WHYY",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqAjMpURKBwER-yqdDWz4bENgDHjj2Pz0pcVLr7boaYKu2EY0CvGziOPTMbJthyJLx9uj4nEItu-O6Cvf04iibNbeRV51oH5UMmCPhTaneoL2QcafQehgEDhvVGOWeGVwpj6yBCBEAs4zrVNEBwUDUErQCMrRmqBVeK7IDvSkOG9oWOAZFGfiU14x3ZcWBAcqYcMx3wpCaJz5o",
+   "trecho": "This article discusses discrepancies in the number of homes damaged by Superstorm Sandy in New Jersey, with some estimates reaching 365,000 homes, which would be over 11 percent of all homes in New Jersey."
+  },
+  {
+   "title": "Hurricane Sandy Victims Say Damage Reports Were Altered - United Policyholders",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXegA8WrYz-FcWJE0iOj6zseLMEiBUsm-iux1h8kh4eR_KwNWYIhEQZxBTvPxfdigfrngickEGaGHsqphHzMMY2xms1e1VRk129iXMRThC3DN6T3b9NwQeCSDJ250W138LSKY_rsbhn9-TuV3LFl1LKe11Nkkbf2jIcU2Dnw1MF8aIZuMYWVUYsZveYVcKJUxS6A==",
+   "trecho": "This article details allegations of altered engineering reports to minimize insurance payments to Hurricane Sandy flood victims in New York and New Jersey."
+  }
+ ],
+ "busca_ok": true
+}

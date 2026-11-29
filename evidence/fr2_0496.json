@@ -1,0 +1,21 @@
+{
+ "query": "Filho Lula compra fazenda 47 milhões reais verdadeira investigação | Filho Lula compra fazenda 47 milhões reais é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Boato falso diz que 'Lulinha' comprou a 'maior fazenda do mundo' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt4ICvXcDRc8bVjpv5DNUNssMZA_qPPtb_lsno2ELst9nAnmCooqSjGtMlyDZWhvGZKjgPEtsIUx2GzuYOlynTiBfcw914aJ2MpDinGBBqLR3hjB74MsUUMJ5bO7BjgO0uIFPvP7AOEtZuxS7-JKGlcLK8Jp3FSDeFeTDsSl3hzgzTLItD_b57qNc0Sy6FgZ3YNrMTyGkH0OogkYxu0F8Rp8drpg==",
+   "trecho": "Um boato falso e antigo envolvendo um dos filhos do ex-presidente Lula, Fábio Luís Lula da Silva, o \"Lulinha\", ainda circula pelas redes sociais mesmo após ser desmentido seguidas vezes desde 2008. A mensagem afirma que o filho de Lula teria adquirido a \"Fazenda Fortaleza, localizada às margens da rodovia Marechal Rondon\", em Valparaíso, no interior de São Paulo, pela \"simples bagatela de R$ 47 milhões\". Apesar de antigo, o boato agora também conta com uma informação recente: insinua que uma dessas fazendas tem o mesmo nome do sítio de Atibaia que é foco de investigação da Lava Jato contra Lula. O boato foi desmentido quando circulou pela primeira vez em 2008, e a revista Dinheiro Rural buscou as origens dos rumores, com o dono da fazenda em Valparaíso, José Carlos Prata Cunha, afirmando que nunca vendeu a propriedade."
+  },
+  {
+   "title": "Boatos já desmentidos sobre supostas fazendas de filho de Lula voltam a viralizar - 19/10/2022 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-pnGLULWiT1Emu9DkMfvyh5qFaxXUgxXLvNv519sF9vbNxGqI8xi0az67P9sa9hvbI10NbVja5FHxrtwJSulbhhBht2Qr9evqEaoX4HtOIPiaDlhDptmK7wBmUx_urXEjByY8v3zUJF-_xz4fMNHbHYxbgcbm82gA83Ikqnin0dw9ZvsWn7jmPX1B5DFIuHBFqtZpSuZJUzxHWDH7uSWGos40PGz8lUKQGQR9-FE73Fu2qoCzuU9x8PDZ3mBW-g==",
+   "trecho": "Boatos já desmentidos sobre supostas fazendas de filho de Lula voltam a viralizar. A atualização do boato apresenta, na edição da montagem, outro conteúdo já desmentido pela agência Aos Fatos em abril deste ano. No vídeo, dois homens afirmam que a fazenda Grendene foi comprada por R$ 90 milhões por Lula para ser dada ao filho Lulinha (Fábio Luís Lula da Silva)."
+  },
+  {
+   "title": "Foto de fazenda atribuída a filho de Lula é, na verdade, de um campus universitário",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUWAnFN7qUDoaqeiGTkAXaRuwIf9wiw9jsd7tDtd213NfnbtvzQTNrCQrzRtZ5mNr9qVfonKzcfFFF8UlOl7hWjBK23Unls1E_WhZi0YjEJMmEmSHIwhzDuZ6t55MPHiKqtn6rjJJvPkc6-PjJrW9W2oieYO_i7jSPytpM6BKFQ9ZTl7A449qrAb4V2NEbKlMHO6ECp7f8SskBeAb6ERzAqZsl",
+   "trecho": "A foto de uma fazenda supostamente comprada por Fábio Luís Lula da Silva, um dos filhos do ex-presidente Luiz Inácio Lula da Silva (PT), voltou a circular nas redes sociais desde o último 19 de março. Mas a alegação, com mais de 26 mil compartilhamentos desde 2014, é falsa. A imagem é, na verdade, do campus da Escola Superior de Agricultura Luiz de Queiroz, da Universidade de São Paulo."
+  }
+ ],
+ "busca_ok": true
+}

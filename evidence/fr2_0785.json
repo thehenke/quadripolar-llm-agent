@@ -1,0 +1,21 @@
+{
+ "query": "SPTrans aumento tarifa ônibus R 5 10 São Paulo gratuidade idosos pandemia | SPTrans aumento tarifa ônibus R 5 10 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SPTrans propõe aumento de tarifa de ônibus em SP para até R$ 5,10 | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqCjZEQgngdm9o_Fg_z7_zkwMBvjukzFMMuHdZQOc334Xw-kXa-dFo-YBB0SIGGY96WMOGj1H8pFdaEF16oWKYFQiUQEJ7MJaz6DuUTQwQYqsUMM0lgM2s6-JXi09SjkkZb-PEgh2OVOJ4YVvcPPCc6edYbvQnC6LNRWXrQREvzTTQHpZDL8Pdww9jtoEv",
+   "trecho": "A São Paulo Transporte (SPTrans) apresentou uma proposta de aumento do valor da passagem de ônibus na capital paulista de R$ 4,40 para até R$ 5,10. O reajuste foi defendido em reunião e apresentado nesta quarta-feira, 22, mas ainda precisa ser acatado pelo prefeito de São Paulo, Ricardo Nunes (MDB)."
+  },
+  {
+   "title": "Prefeitura de SP diz à Justiça que aumento de tarifa de ônibus para R$ 5,30 seguiu lei e considera alta do subsídio e dos custos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBWesi5soBAeFfd_LCih1PQgkdtN7IT-OXH5S18sI9pQsrrzgibJRJ5Ntqm4-tf-xEB8WMrvucRlJYPKZ7Bfq2D0mqRDkvDkMNDz7syJPaHI6fUltdYgPdxL2gKN2jqWEVHyV5gyTJVE8kDgQl9DXJ-4vrH-XAcmUkB0Y7uX_Bgz4RcWbvx9lt8M-8MqHhsZ06BhHaBr1FLVP82SZ7rD-2j0FrFTcaEwne_LNO-zDv4wVzuFVJAlxHO76AwxZwyMEsB_zGA4LGRdVs3-C5INNqLDfBlC3yE1G3FRCqGBIy4UWauK6rJpH2WwX_zi_LO0ZgUS7k_g==",
+   "trecho": "O valor das tarifas de ônibus na cidade de São Paulo teve m reajuste de R$ 0,30, passando de R$ 5,00 para R$ 5,30, no dia 6 de janeiro de 2026."
+  },
+  {
+   "title": "Prefeitura de SP anuncia aumento nas passagens de ônibus para R$ 5,30",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERvM67Ibp7CcrlmCSm927Q3uT-cx_g0zoHZ0ayBmQr33ffIPNYSKIbsY-HSmsIKklqykCPQukQg7pS2WjFnca2MVS6oPlRR9R8UA1ns7okDTW1NY_Cetz5w2IWyZkiixX44WWeWRQj0llBl0qygZTZ1GNuqzaIQy1nUTwv1w-XIIS0t98V5oXb7H0V1pvV0hjxNjpIJeN8rsmKHA==",
+   "trecho": "A partir do dia 6 de janeiro, os usuários de transporte público vão pagar mais para andar de ônibus na cidade de São Paulo. A prefeitura de São Paulo confirmou nesta segunda-feira (29) que a tarifa passará dos atuais R$ 5 para R$ 5,30 a partir da próxima terça-feira."
+  }
+ ],
+ "busca_ok": true
+}

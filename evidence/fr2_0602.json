@@ -1,0 +1,36 @@
+{
+ "query": "Supremo Venezuelano suspende contagem votos Barinas estado Chávez ação amparo constitucional TSJ | Supremo Venezuelano suspende contagem votos Barinas estado é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "La suspensión de recuento en estado de Chávez prende las alarmas en Venezuela",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1tM5VPYpwt27rZicjiPeBS0RZyL7N69vY0Q5Z944w0QxBus-pJU-uxBYvAUsiCfjHh1ljb71BgA859yF4FADYhb8VlOpSYQh6ec_UeyLImyaKGePU2B5aF2xgm67DEEbw37sWJvIx8y8uzszh8CVqZW7ol3uW0Tt_xgAU-QSL0DQNn3c4qgFcvSF-H-HtO44TYT2eTP3MtWIZTMbDgAsf_VaaT0v5fFFwVDZTHymDhtrrXixWK3fs",
+   "trecho": "Caracas, 29 nov (EFE).- La suspensión del recuento de los votos ordenada por el Tribunal Supremo de Justicia (TSJ) para el estado venezolano de Barinas, región natal del fallecido presidente Hugo Chávez y en el que aspira a ser reelegido su hermano Argenis, prendió todas las alarmas tras ocho días de los comicios regionales en las que la diferencia con el candidato opositor es muy ajustada."
+  },
+  {
+   "title": "TSJ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCNDNB7NRdpyVNVTYd3A2txrKbwgWajQmvlGJK9j5h1CNgq7lVNg8C579yXil5cwZDMrppsiNPBuFE-m5vmL7rW1BSlS6iqXyfKKaWezEOZIRk",
+   "trecho": "Portal Web institucional y oficial del Tribunal Supremo de Justicia de la República Bolivariana de Venezuela."
+  },
+  {
+   "title": "Supreme Tribunal of Justice (Venezuela) - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKSYGJ84_U_cb_btoLNA8n3eZKEN9D5ATzw4_lbQ5un8VG7iO53OQ7U2NOfVefrKO0cjcKRwSBDXRVDYt33oyjj5pEUyx5EReUD-Q_Gy2CvOHF-Iui8lArC_8rmhPS7vCHvfYkWeWXqkIdhVdpVVPx9MFADTBcleDTheA5pzCSOg==",
+   "trecho": "The Supreme Justice Tribunal is the highest court of law in the Bolivarian Republic of Venezuela and is the head of the judicial branch."
+  },
+  {
+   "title": "Tribunal Supremo de Venezuela detiene conteo de votos y suspende proclamación de gobernador opositor en chavista estado de Barinas - La Tercera",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9mhPLoALkdEzlH2JfdV0SurLE-I5nEbbkvNmgH4iKmLJqbeXE5dLihL7pyAc1kDCRvhzk1ZFmucwuRrMaJXejFtpeGHSlngMZdkR7deTSNmZ6R84qjHDoWkRrhFjQx5xeHQrM0wHSoI1U66aDH_q30jEOMk8-fkBQdN7c1bRPwDsaB_RNfSTum3-81oD81qyfrvU_K7sHsfZffdI6WyM3GwycInR8z-zcT9Zqr6S-OKar1nG5N5ztt36vUxxK0z0sRERYKhzj8Pv3n7cMzpeglfg4DrjIUhT31JpqGivxmPbEsoNHJ7fBILD3iQNvHDBp86-3nq2BiXwXhtcgr0p4jfc=",
+   "trecho": "(November 29 2021) La máxima corte ordenó al Consejo Nacional Electoral (CNE) “la inmediata suspensión de los procedimientos vinculados a la totalización (conteo), adjudicación y proclamación del CNE respecto de los candidatos al cargo de gobernador o gobernadora del estado Barinas hasta tanto se decida el fondo del asunto”."
+  },
+  {
+   "title": "Justiça da Venezuela exclui oposicionista de eleição em estado de Chávez - O Antagonista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEheYOcbaR6Tpk1Yf-ftNEUILl5-uZOSOJDND-GdPtXwxr6u3HRX7M4mtdbduKXnGsYQOuEq-vsjzt8ykp9hG0XVY2B694cSFpy39jEnGaJchYhq3GwMe8D__2R8ZfqGYzODdDc7vs7tHj0KedV9J-hXwTBk_hj5zsLeqTwstDygoKBUX5t6_gtIP-aD84g-AT7gzAqo4ofj9_THUue3xh36fagwCZd",
+   "trecho": "(November 30 2021) A Justiça da Venezuela mandou nesta terça-feira (30) cancelar a apuração de votos para a escolha do governador de Barinas e excluiu o candidato da oposição, que vinha liderando as apurações, do novo pleito marcado para 9 de janeiro..."
+  },
+  {
+   "title": "Golpe: Justiça da Venezuela suspende eleição em Barinas - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHawr-fVEF5q6bXIRXVKRmpPFkRJmIRL3Tt1B88VP7pdlWQoiNMylAOe-5LanBvbL5kOXsk2vAcXn2XTelIJd0ZFxCHlbNjYXbr8b50M00DjA4d0sAsAYEF1kSk3OqWsftbuOW6Fhiw32tSZPn9xFsC4Mi_fKK_TVqIdfovUwaoWKOZgk3zOLOsSIlbjo_Yyjwcj7enNpUcys_kwv_ulghvg==",
+   "trecho": "(November 29 2021) O TSJ (Tribunal Supremo de Justiça) da Venezuela suspendeu a candidatura do político opositor ao chavismo Freddy Superlano, em mais um golpe eleitoral do governo Nicolás Maduro."
+  }
+ ],
+ "busca_ok": true
+}

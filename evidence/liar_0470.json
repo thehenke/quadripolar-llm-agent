@@ -1,0 +1,31 @@
+{
+ "query": "Americans needed care costs 2007 healthcare access affordability statistics | Americans needed care costs 2007 healthcare access fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Report: Healthcare Access, Affordability Declined From 2007 to 2012 - AJMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5eEX1WxhNOnYnbIGW2551CVITghUlbq6Yj-Tvzb6gKeVZH1CR2sWYqbVmGc3yEpUunY83qjwxRxaSi0ejTuyn9gnBXxXostHHHCgUVxhLzkR7Faj3aLDDKPvWsONwmAcDwAJqw-PVQ3itFQi3gov34ve5vKYkiPW58s3M0w0jcoy9Q0ivKeKXhulNaQfuvdIsiQSsQaU=",
+   "trecho": "Researchers examined 42 health indicators between 2007 and 2012, and found that in many states, access and affordability of healthcare actually declined among adults younger than 65. Healthcare spending rose $491 billion, reaching $2.8 trillion nationally. States did little to improve healthcare access, quality, costs and outcomes in the past five years, according to a Commonwealth Fund report."
+  },
+  {
+   "title": "Americans' Ability to Afford Healthcare Falls to Five-Year Low | EurekAlert!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF48eVJGS3A9mKL4mvGaET_2TL3XxYPyD_JjQjcBML33vclbJeutw9wVosfouwPv0sVTadSg4wJY9lff7C8C964HmGy_jRh_QjVyFQwz_IvoI_X5_5J_cEsc7HG5dZikVt7lXE0MnIMLO4rDQ==",
+   "trecho": "Hospital prices climbed 3.4% in 2024, the fastest increase since 2007, while prescription drug spending rose approximately 7.9%. The new findings about healthcare affordability come from the latest West Health-Gallup Healthcare Affordability Index, which measures Americans' ability to access and pay for healthcare based on self-reported experiences as collected through timely, nationally representative surveys."
+  },
+  {
+   "title": "Summary - America's Uninsured Crisis - NCBI Bookshelf",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEtF1nD76UxmQAQKfnOiqZ-W-vlhGc0rr5BRZlDi7JlOpwFn9feDjyUVOfDMs905PGlNA6C7PHbq4TB-8plIHcdlsDc_bKGw9-6-R6O0k9tt5xCbmjBumkWQb4QpxQuq59qD4LlSXvKg==",
+   "trecho": "In 2007, 5.9 million more people were uninsured than when the IOM issued its initial report on uninsurance. The uninsured included 8.1 million children and 36.8 million adults ages 18 to 64. In 2007, nearly 1 in 10 children and 1 in 5 nonelderly adults in the United States were without health insurance. ... The cost of health care is driving the downward trend in both the private and public sectors. Health care costs and insurance premiums are growing at rates greater than the U.S. economy and family incomes."
+  },
+  {
+   "title": "PolitiFact | Pascrell says 45 percent of Americans went without needed care because of costs in 2007",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBu23eZqctLZUZXvst75ACrkSH3rfFaNpDuqrPP5ppXwxRrdDZ5tVHtXPOsHpa6gYzeKJXdCeP3CAIxdC34ST16h4Xg4lKS85n64M56unwpM8TjISbkPNjQ80s3uw8jGYD2QhqWZjfxxts8epg9v9bIgT8iqTgeKX4VnZlJ2o4lwZM4MvbXxjALOvYzCYDx7yqzeNNXgw2-faXAPqJgH2-jNV3-t0MQ7R_",
+   "trecho": "(July 30 2009) On July 28, 2009, Pascrell took to the House floor to counter assertions by Republicans and others that a Democratic bill under consideration in the chamber would lead to the rationing of health care. Pascrell's larger point was that rationing already exists today, just a different type — thanks to the financial barriers to coverage faced by millions of Americans. Specifically, Pascrell said: “Forty-five percent of Americans went without needed care because of costs in this country in 2007. That's rationing. Fifty-three percent of Americans cut back on their health care in the last year because of costs. That's rationing. …"
+  },
+  {
+   "title": "PolitiFact | Pascrell says 45 percent of Americans went without needed care because of costs in 2007",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBu23eZqctLZUZXvst75ACrkSH3rfFaNpDuqrPP5ppXwxRrdDZ5tHVPPOsHpa6gYzeKJXdCeP3CAIxdC34ST16h4Xg4lKS85n64M56unwpM8TjISbkPNjQ80s3uw8jGYD2QhqWZjfxxts8epg9v9bIgT8iqTgeKX4VnZlJ2o4lwZM4MvbXxjALOvYzCYDx7yqzeNNXgw2-faXAPqJgH2-jNV3-t0MQ7R_",
+   "trecho": "(July 30 2009) These are the most recent numbers available from Commonwealth — and it's hard to imagine that the rates of access problems would have dropped precipitously since the 2007 poll was taken. Back then, the national unemployment rate was averaging 4.7 percent. Today, it's almost twice that. We rate this claim by Pascrell to be Mostly True. Our Sources. Rep. Bill Pascrell, House floor speech , July 28, 2009. 2007 Commonwealth Fund Biennial Health Insurance Survey. Bureau of Labor Statistics, Labor ..."
+  }
+ ],
+ "busca_ok": true
+}

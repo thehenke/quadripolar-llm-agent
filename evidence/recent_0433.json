@@ -1,0 +1,31 @@
+{
+ "query": "chuva forte Sudeste fumaça queimadas Norte previsão temporais Minas Gerais Espírito Santo | chuva forte Sudeste fumaça queimadas Norte previsão é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chuva forte atinge parte do Sudeste, e fumaça de queimadas avança pelo Norte - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHExojXr-zxSLnoHIrRDX3yUrnRCopll-DNb12cwfJPb6rg3X8_VipLhAjg7zrvohGCt915-Dq66sYNXAQ0W_tuVpHD12CT2mm4CkRok0_PwhA7jtCnqVDnA3jd12BXbbi_XDfe3ReRKnF1XKyl0WmstielGkw8-OdGidFHdFMSjkHDkTmPaLJAJWMIuF66n6mKf-xzzki6MX_Bty5nNVb7m8_IDl2mmtBMo20F8dPDPPv4-UKpm6gJL7553dAkzwHVtg0ZC85AL_HNuuCicLJHqQ==",
+   "trecho": "Esta quinta-feira (24) terá chuva forte em áreas do Sudeste, fumaça de incêndios sobre parte do Norte e do Centro-Oeste, frio nas primeiras horas do dia no Sul e calor intenso em pontos do interior do país. As áreas de instabilidade que avançaram pelo Brasil nos últimos dias passam a se concentrar mais ao norte. A chuva ganha força principalmente em partes de Minas Gerais, Espírito Santo, Goiás, Mato Grosso e Distrito Federal, além de áreas do Amazonas, Pará, Rondônia e Tocantins."
+  },
+  {
+   "title": "Chuva forte atinge parte do Sudeste, e fumaça de queimadas avança pelo Norte - Onjornal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzN27JYHqBY5GjOFIl65frTNhdI_EMj8Nm7msaTYjnk8IxfJbsviSjZvi6xHVwSg5DtgTOE5EdfS83_2qvcPBabaygVUsr7dX9nm6N0TvyoJzm90OAdAUFh6IQx2S2104PUFARfQlkwX_RjGxBotNUQ2r-j20Tsa4b_XbjsRkoXQQkmFH09MZBlZAnbXubpHIAY9qOclXWwU_ZldrPl8UE6-te_4wwntSCrpemmMnVHw==",
+   "trecho": "A quinta-feira (24) teve chuva intensa em áreas do Sudeste, fumaça de incêndios sobre parte do Norte e do Centro-Oeste, frio nas primeiras horas do dia no Sul e calor forte no interior do país. As instabilidades se concentram mais ao norte, com precipitação ganhando força em Minas Gerais, Espírito Santo, Goiás, Mato Grosso e Distrito Federal, além de Amazonas, Pará, Rondônia e Tocantins."
+  },
+  {
+   "title": "Chuva intensa no Sudeste, fumaça de queimadas no Norte e - Amazon Climate",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7KWkjaIyvvIS79p7OOQKQ1BDmLanbF84OdbFTx9voHLWhSrXw74uNWQ5bm1dkREjrO397zviICA3egxp6ubTiZgxNtcIteuqJ36J2jxSSoLqCHPTP-CXm0Md3kn5lCjbxuj4i1oNb5yAenap8L5ZU4EcQCYftfBppQAQY8ENYMa5sc2J6f63DZabXtCmI4nKq0E8-wO3REAo6SxzwDhWf1Lz3KGFZvU-zaQQaE1CVUg-Ei9zTjdV_A==",
+   "trecho": "chuva forte: A quinta-feira (24) começou com mudanças expressivas no clima do Brasil. Regiões do Sudeste, como Minas Gerais e Espírito Santo, enfrentam temporais intensos, enquanto a fumaça de queimadas avança pelo Norte, cobrindo cidades como Manaus."
+  },
+  {
+   "title": "Chuva forte atinge parte do Sudeste, e fumaça de queimadas avança pelo Norte - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiwfgUZU6DDLqiyGkJzPejLxLaj0XjJ1UWu0dEEs5CkhttGk3bBjtXnPGULXgpbsRjJSQfrwKvAAuqRzhmiSgqCk6jTj0KY7FzRJlBf7n3P1T8O0UBOI_67oU73tiPM8WXm5mKk_gAQZ0xrOIUy25UttK_wB_MnvyyTQWPbwNAxIm-eO1PXFJZTXBAdLxnz_Q29Y-G6NcGzfsL-w7ikYTMTpiIp3aETW9Ak4BNHsWEqGwyWKBMtFpWVYvLrWwrT2u5dUmPGWaClgvarGLSp9fEqA==",
+   "trecho": "No Sudeste, a maior atenção fica para Minas Gerais e Espírito Santo. Áreas do centro, oeste, noroeste e leste mineiro podem receber pancadas fortes, e o tempo também fica instável no território capixaba. Chuva forte atinge o Sudeste, e fumaça avança pelo Norte. O ar frio ainda deixa a manhã mais amena, mas a temperatura volta a subir ao longo do dia."
+  },
+  {
+   "title": "Sudeste tem alerta para rajadas de vento que podem espalhar focos de queimada nesta quarta (11) | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGcm2akugNQ_o1sDrQj_nVcLgpNlzFV6_Lc7o4cK5BaxCx_ChxyNxw9Jzi1_grEiNR_fYd55Co9OfW3B93SkclIUCmBJ9r6rqC7EYpkwWe3sUTGbSM0r-fMn9dJgvKn5mAt2XAERAGG7wdWXxzM3r3jYkscRtWqxnGNUUcMV_woBYuBSB-39JcaQyWluTscu3tukYz5mvBDlsIJjpYiVeYeuQPOlpn-XJxcC7A_I0pknIu9E7ZVsS8127t_CLzHUE=",
+   "trecho": "Enquanto boa parte do Brasil sofre com uma onda de calor, uma nova frente fria chega ao país pelo Rio Grande do Sul nesta quarta-feira (11) e provoca chuvas à noite. No interior de São Paulo as rajadas de vento podem favorecer o espalhamento dos focos de queimada. Rio de Janeiro também está em alerta. Não há previsão de chuva na região e a umidade do ar segue em baixa com péssima qualidade do ar."
+  }
+ ],
+ "busca_ok": true
+}

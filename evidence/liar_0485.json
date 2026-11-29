@@ -1,0 +1,36 @@
+{
+ "query": "veterans unemployment lower general population office statement employment rate comparison | veterans unemployment lower general population office statement fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Employment Situation of Veterans - 2025 - Bureau of Labor Statistics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJfYyhOY5FSV9iKd9a2yl8uPsHI4A9jKtfxDjojQ0m-RdWTOetCqZtVQr7KLAe_n8GukpQFpLQPyx5_vH1Kq2t7hznbDNxqKtPZ3Gdzvr2aL7sMLg41RPEAuBPQcpcgsy0ru40Jx5e",
+   "trecho": "The unemployment rate for all veterans increased to 3.5 percent in 2025 and was lower than the rate for nonveterans, at 4.2 percent."
+  },
+  {
+   "title": "Employment Situation of Veterans Summary - 2025 A01 Results - Bureau of Labor Statistics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhIWPBNgQsAboQnUtNsX9I0AVkjhPXAlbqKJFO6kZCcSWmJq-xSr7mWVzVcsyKDRK_0urj3lnvjcHXr_25ai1279WqzGi1n-ab5SxqRf9drkIouVDZqFkk8-O8bPrN1UVaNodQXC8H",
+   "trecho": "The jobless rate for all veterans increased over the year from 3.0 percent to 3.5 percent in 2025."
+  },
+  {
+   "title": "The Employment Situation of Veterans - D'Aniello Institute for Veterans and Military Families",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkTTzxPA5bc-p5cMZpQNCUAcFH-UEqC5RkbdA8jLeBpqRigdZ5fYeke9oVfoBoPpPNho7nxn9sXCEt36rXoqY62ao1lEgWMAOJpRKi379Elpi3TcCvX_da6tHnFPaLOHrLohHzrjHtm0qLIEDTafBRAWEII5Oe",
+   "trecho": "Among veterans, unemployment decreased from 3.9 percent in March 2026 to 3.6 percent in April 2026. Post-9/11 veteran unemployment also decreased from 4.5 percent in March to 4.0 percent in April."
+  },
+  {
+   "title": "How is the standard of living changing for veterans? | USAFacts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9IJ-6ruhnz9yHPJkJCOVQVnUvN-1FsaZXxVInikDihxujgj3sg0QgZeasuWnXq8xo8zmDflcA6VUEaJRCOCGI2ywM_jY_Ebn6Zbak6E11XU3E-XCbJxBM81vYklLIi9E9_Z_kilUqnrw7XJytyzkJpOFS46AVlwNZeje7UH64J8URhrhNmM3-AKmRow-EOIFEHr96iurSq_33LqjrqgfGWzJ0",
+   "trecho": "In 2023, 2.8% of veterans — around 241,000 people — were unemployed, according to the Bureau of Labor Statistics. The veteran population had a lower unemployment rate than non-veterans (3.6%)."
+  },
+  {
+   "title": "Unemployment rate for veterans was 3.0 percent in 2024 - Bureau of Labor Statistics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8k3DK4TXf84wgG0ii4OIEt3F-KE0iKobybco5VQrIpcqyTCuQo3fYIFWrQSA56q7Rv3DGNLoQaOWT99Vtb4Z7o9cgAiYKZFRxDccJLMlOeBq3306nSWdyMCEoqtZRZUX1hXc2nKy2V03nRyHDKhhZZ1UZGLWLJB6NEBXBk1Np77kmwq5nyD-KHChxNp5BJdzSKKRFle6",
+   "trecho": "In 2024, the unemployment rate for all veterans was 3.0 percent, which was lower than the rate for nonveterans (3.9 percent)."
+  },
+  {
+   "title": "How veterans and non-veterans fare in the U.S. job market - Pew Research Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6R2ku9cgCRs8t0qDA7F99HOwFapCgNmqvnvsSQP9I6s43NKo_yAWH34UjLDs8V7r0Rdp-4cM6_7-uxBHVYRkruB_-NJU4FUimJ99qYnXxF8-81Y59UDsqYxUDEBbhM0HhiJ_7YC-eXZcDXS-Cyy4hjyh4STdo22ZRXv4grpCG1118LMxRQ_p-0tTWSS-iRCJjyZubJ640rhyMQm-7vPbQ2FmTeM285g==",
+   "trecho": "Overall, the seasonally adjusted unemployment rate for veterans ages 18 and older has been below that of non-veterans nearly every month since January 2003."
+  }
+ ],
+ "busca_ok": true
+}

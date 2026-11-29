@@ -1,0 +1,26 @@
+{
+ "query": "Recovery gov congressional districts do not exist listed error official website data | Recovery gov congressional districts do not exist fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | Recovery.gov listed congressional districts that do not exist",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUSrznavzsYcfIJzz7nuqFZxu_VPlyRJubIzUJJDAclGqYTPQM490UMVqJucRcN6QJu4q15mJcMBkbRWn7hAlNs4ZCwYk15CmKISXaMvW6KdWKUPdIDaDYRzZeLy5LwarEPlcwgxqc44yskevgyeo2BHMyz_7_SEFr3tMCTge6iHZZo14ars3pOiEP2h_DdaLOqKphmeUmNwUiKzoSbxS1f1rZ-wI=",
+   "trecho": "Florida Republican Rep. Jeff Miller ridiculed the site in a newsletter Nov. 19, writing about how he looked on Recovery.gov and found jobs created in Florida's 34th, 53rd, 86th, and “00th” districts. “The problem is, these congressional districts do not exist,” Miller wrote. “Florida only has TWENTY-FIVE congressional districts. ... Miller was right that Recovery.gov did have incorrect information on it. Officials blamed it on errors entering the data and have since replaced the erroneous districts with the notation “unassigned congressional district.” ABC News broke the story on Nov. 16 and the corrections were made about two days later."
+  },
+  {
+   "title": "Find Your Representative",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcW_XR3pLtGgNO1bc8Rp8bLMFlHlU7Lpmm00rgsHDcR-2CiHFlj3UFEhGPOBT2Ltl0_QHXShzgq1GRae04eKF2IYA_rPg8FhqWP54s6o6WCNPTNMGjRc-VQ9lKXzm18MvBESZT77K1YRfMrP3QFEMl-J72KoS_MNc=",
+   "trecho": "What should I do when I enter my ZIP code information and I get the wrong elected Representative? The Find Your Representative service matches the ZIP code information you provide with a list of congressional districts. If you receive an error due to a missing ZIP code or incorrect member information, please use the Contact Webmaster form to report the problem."
+  },
+  {
+   "title": "Congressional Districts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhpxSFvTa1GkmnunLXTKQ12HsrzTooQwtWjB16rRv3qUj3NfL-4cSGRInqmEakGvhod2T5-u9U0fQ_cskB3gTk1Rj_1t_DWoaRIYEtQ8zwM31DMO0_E20uVybdpTReKB22Ic8RJhSNAHLf6ZgyZn7E7ok_xboGToFT49sdtGgQouzOkiCpboMhBsmjwCop",
+   "trecho": "This dataset also includes 9 geographies for non-voting at large delegate districts, resident commissioner districts, and congressional districts that are not defined. After the apportionment of congressional seats among the states based on census population counts, each state is responsible for establishing congressional districts for the purpose of electing representatives."
+  },
+  {
+   "title": "Nonexistent congressional districts were on Recovery.gov. They're gone now. - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbkQu6WzgnPNsZW2-QyZcxsjkI9igZdZLYpxGEBshRkU1sEh5UKoVncmBwzHaNMgnRFvxhVayEEirhbnM2Qr5fM6z51vhazzrCvjN1dAKhKz8OlsLegZcIyzDTNC1dOQe0yPcPcQpTrfrEVCV50E_2kYtxCzkaDbG09crU918gDChLJAcWHl2HutOXi69Uzu7P9nJ4KyWHLTZaU-yY54ai_NQc4ne0=",
+   "trecho": "(November 24 2009) Here, we're verifying Miller's statement that Recovery.gov listed congressional districts that do not exist. That was indeed the case until news reports brought attention to the wrong data. Officials removed the data the evening before Miller posted his newsletter, so that now the jobs and money are attributed to “unassigned congressional district.” So we rate Miller's statement Mostly True. Our Sources. ABC News, Exclusive: Jobs 'Saved or Created' in Congressional Districts That Don't Exist , ..."
+  }
+ ],
+ "busca_ok": true
+}

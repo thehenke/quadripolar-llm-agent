@@ -1,0 +1,36 @@
+{
+ "query": "ferrovia norte sul GO governo Bolsonaro 2014 2019 leilão iniciativa privada Mara | ferrovia norte sul GO governo Bolsonaro 2014 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Leiloada em 2019, Ferrovia Norte-Sul dá novo fruto com terminal em Rio Verde (GO)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl3mzXqJLE0ZEYAxh0kmPyTb3wdnkd_AGue1h0fg98Bl1dSvP6f02Ts4Vi7VkNZ_lD0oiN43iU9bZzgRUoxTLscF8iDe3ktybbIQFUSk1jNIaO40MDAxpya84winAGw4x-M4p8uCtq4-jyHWSHHfWR8zcF9IJwox-NtqalUorK53OdiKFUzZAbWFQjhBKZUYg0oNKUiy5WaXTuGbZTSQ5s59m4c6oOSKYKjqMttFHf_c9IljH3BE2vZVsqZkU=",
+   "trecho": "O transporte ferroviário colheu nesta terça-feira (27) mais um fruto de uma semente plantada pelo Governo Federal, há dois anos, com o leilão bem-sucedido da ferrovia Norte-Sul (FNS). Em Rio Verde (GO), o ministro da Infraestrutura, Tarcísio Gomes de Freitas, participou da inauguração de um novo terminal rodoferroviário da Rumo, concessionária que administra a FNS e deve investir R$ 2,8 bilhões durante a duração do contrato."
+  },
+  {
+   "title": "Bolsonaro participa de assinatura do termo de concessão da Ferrovia Norte-Sul em Goiás",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaX0kkiZ8lq7_4ue9SpNJxBiyZ7tdSkUhdGC0N0NdvhwrN8b1jIAcCgi7yOHu-lEFyv4UM8GIUjmij_VkfaZsCPZ4svVQ3muqLc-T5HIOSTKSya85TDjhapvR_dZ6Lvvw7bP_t257GMa4rhp50FPyRwzxI8piy62eQXmbpE4kzJ8mB1yU2t7kmYfEPfCdDokcLUfvztrSnnafhEEbTaftnx5TSyxg2ueqLDrUvXbpn4WOeaDQ5QtfgJk6XwcaeZrW7FdSH-v3l7Jw=",
+   "trecho": "O presidente Jair Bolsonaro participou da assinatura, nesta quarta-feira (31), do contrato de concessão de um trecho da Ferrovia Norte-Sul, em Anápolis, a 55 km de Goiânia. A ferrovia foi leiloada em março deste ano, quando a empresa Rumo venceu o leilão de ferrovias com lance de R$ 2,7 bilhões, o que representa um ágio de 100,92%."
+  },
+  {
+   "title": "É enganoso que trecho de ferrovia em GO seja obra de Bolsonaro - Marco Zero Conteúdo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuBf840cRd0HuY4yd9HzVh6M1tuq5veczhmmyBR1uVxizy8GukhZHBKnQKXP8AMVv1BWCuCgDuJMGEkq4k5wATYdHtkYuryNxaK61Nizao1pGKTVcmsiS5rxi3GcxMGWMbnOCt35HOR1hNUonXwVpLZoKOJYaBzYXU899KA5-MQP1QFbfJHfed76J6iDlWc_E=",
+   "trecho": "É enganoso que um trecho da ferrovia Norte-Sul tenha sido liberado recentemente, durante a gestão de Jair Bolsonaro (sem partido), como induz uma publicação feita no Facebook e acompanhada de um vídeo. A parte da via mostrada no vídeo está concluída desde 2014. Ele fica em Mara Rosa, no norte de Goiás, e integra o trecho da ferrovia que vai de Porto Nacional (TO) a Estrela d'Oeste (SP). Este trecho foi concedido à iniciativa privada em março de 2019, em um leilão realizado no início do governo Bolsonaro, mas anunciado ainda no mandato de Michel Temer, no final de 2018."
+  },
+  {
+   "title": "É enganoso que trecho de ferrovia em GO seja obra de Bolsonaro - Marco Zero Conteúdo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFThFiz5DClo7dhoUCBqszwsDkoAIthGWNZA_LmG_9b1mUz1j8I6pIGTfiTGRqCxzUmwuSEv1sOwuf-UCPu8WcG6PveO8rICCvYhOaCDgmXkxCd3nTWYyqcPg-UTNpFOGUUfzTCkqG7KRuZPpzxhuvl7VvgeuFrUKyzexZ9foty3Tw8J_gTRt0V0cizO3BiSA==",
+   "trecho": "É enganoso que um trecho da ferrovia Norte-Sul tenha sido liberado recentemente, durante a gestão de Jair Bolsonaro (sem partido), como induz uma publicação feita no Facebook e acompanhada de um vídeo. A parte da via mostrada no vídeo está concluída desde 2014. Ele fica em Mara Rosa, no norte de Goiás, e integra o trecho da ferrovia que vai de Porto Nacional (TO) a Estrela d'Oeste (SP)."
+  },
+  {
+   "title": "Trecho de ferrovia em Goiás foi concluído em 2014, e não no governo Bolsonaro - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGModriTDanQTzw8hh89ybx2b6MpBvenasSvAGj4xZt2h-FhpGcWFNTG2OLLk7KV589OajMQjcU22Qj_CPDU8DkgbxloXlKfNRutabOOQws0JbYJfKVvyfV29QPCH4EgVctYQmAYGvAXBdgolKzAXzEiwkZMXzg7kglB3rL8s-XbTnjfIb8j3iGwhNoI9Z2z4AA6a3RsYblSBKId8bSJAwcpf66JanG7igF-DSgbTalGBv8IA==",
+   "trecho": "Conteúdo verificado: Post no Facebook sugere que os trens da Ferrovia Norte-Sul em Mara Rosa começaram a circular neste ano e atribui o feito ao presidente Jair Messias Bolsonaro (sem partido)."
+  },
+  {
+   "title": "Bolsonaro participa de assinatura do termo de concessão da Ferrovia Norte-Sul em Goiás",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhf6GwWraM34Udkj6dTy60P-1Da0w0K5cMIMBw24sgQ9VrFMwHeyw-7ynehhN1bxI_CFS2C44INGAD35nZTa_DX9ysf8H1hpUUBGoF89ljxczN8DD0aRdZJbehRhT4sqYcz10EGwb2FnmxBzJ6YP9omT_s97i1nv_VcFvw556c8Mg_l5DIXmU0HJX7qgmgtNDaRPdmTCDqPGdLw2m8NovF1vsUiCfGckU66tTAT7Pgivh6EtmS-hiexjj5nxCuMpt1ioffTM8w8Q==",
+   "trecho": "O presidente Jair Bolsonaro participou da assinatura, nesta quarta-feira (31), do contrato de concessão de um trecho da Ferrovia Norte-Sul, em Anápolis, a 55 km de Goiânia. A ferrovia foi leiloada em março deste ano, quando a empresa Rumo venceu o leilão de ferrovias com lance de R$ 2,7 bilhões, o que representa um ágio de 100,92%."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Republican Party policy eliminate Department of Education double size education department | Republican Party policy eliminate Department of Education fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Why Trump is trying to reduce the status of the Department of Education | Brookings",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDtFzq2b7QnPqqiiL35S9K_1hh8Pa-XCo8P8xZbCRSAUNLPotpZzRB3RU_1LWpuaw387w5uq4jp33qVFDTd7Opv1Q1sKBYXXexl7Y9aLzpQ1vrHE7z3i_oHYBi44EG1mPlQ3flmOwO7SrHuzU_m-hvDV76dY38kqwuHWDVXqIJsr2Zso_FAhZr44hnniYAiJYdp1_aZkExXfvShqAkxSf-vK-H82vt",
+   "trecho": "In the 2016 presidential election, then-candidate Trump campaigned to terminate Common Core and the Department of Education to restore local control in education. Republicans have opposed the Department of Education's existence since its establishment in 1979. President Reagan and Republican legislators introduced legislation to re-merge or abolish the Department of Education with no success. Over the same time period, Republican lawmakers introduced legislation to abolish or entirely defund the Department of Education."
+  },
+  {
+   "title": "President Trump signs executive order to dismantle the Department of Education: What it means for campus safety & the Clery Act",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMf-Ewu45zUflSxuMYVDgBqkvVp5jbSTpJv-tOqYQTOEjfc27DKJA7ZZGycyGFXyA5lCLZKeTX6guEd_aC3IPfJjB0UJq0_TmSHD56PHKiA0f8FgE1FqZnl7W93uNaJ4ftVUNqZUGKAWWMOB572Ed9eIuDfk=",
+   "trecho": "President Donald J. Trump signed an executive order calling for the dismantling of the Department of Education (ED) and its role in overseeing key federal education programs. Eliminating the Department of Education has been a long-standing Republican policy goal since its inception in 1980. This aligns with a broader push to reduce federal oversight and return educational control to state and local governments."
+  },
+  {
+   "title": "US House GOP takes 'first step' toward dismantling Education Dept - CT Mirror",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Y47hxq9q1whBrcvBd_QkQl_O3Xanz4MxJlmeZRyWbCKqfQVx-JJzX2cZqjDwWtS5zaGbkTXABOyLupLQRrTfs3rljujnR0ADQjjEs8bu28ouBxMNOKnWUiA3eNWalEhszz4FRoC3Mphz-JsGWd9pJUfShase86YzhS6YDH3wukrkdC1KLQ==",
+   "trecho": "A major legislative package that would put into law President Donald Trump's push to greatly reduce the responsibilities of the U.S. Department of Education advanced out of a U.S. House panel on Wednesday. The U.S. House Committee on Education and Workforce approved each of the package's 10 bills that would permanently transfer several of Education's functions to other departments. This signifies a sweeping effort from Republicans in Congress to carry out the Trump administration's plan to do away with the 46-year-old department."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Michel Temer afasta 4 vice presidentes Caixa investigados corrupção MPF Banco Central | Michel Temer afasta 4 vice presidentes Caixa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temer afasta quatro vice-presidentes da Caixa suspeitos de corrupção - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKiFV0zpWLVunx90B8KgZoT_LEgLyInWK6HLF0uX63nTX2_qn6JnTw4RhOeHMjbVGCiBoY0GrXpyXxZBqomb8Htyr-4oK5gxT6Du1MWyHHyVzY44olorgKGeip2bLKs3t7VLq-rljE3cAZgwjIX5hJXjmZelcRcsBAUtKufKM93yWhsvsPYAx9WTcPaQHaWIQl_CbqFag4Bg8OKa8QlJgs-uxlpdRVkdCaCx5qME8WPR78zQUaNnyIKQ==",
+   "trecho": "O presidente Michel Temer decidiu afastar, por 15 dias, quatro dos 12 vice-presidentes da Caixa Econômica Federal. Eles são suspeitos de corrupção. Temer tomou essa decisão só depois de recomendações do Banco Central do Brasil e do Ministério Público Federal. A reação do Planalto ao avanço das investigações veio no fim da afternoon."
+  },
+  {
+   "title": "Temer decide afastar vice-presidentes da Caixa por 15 dias - 16/01/2018 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9hHH8kJbIPPzEaIYlZpYzNZ5hndZFuFVZ-P1xaHVm_PQj62N4q4I1UiaFmwbTpcqekw80_Rrc_6Dwi5o6ngu1_UOxo9tcXDZGn-xT0MJ5fFWOTWTMRg1UOlp7ahH98zr-gaOGmML9KyKoYLmfZwozKkcepOK_SJsgadQNVg2SErki2xvIrvNHi91E4_P33zL_P1HlNwTZ2r4OUNSC8gWQ2oWNN6P1v830UL2fBgTY==",
+   "trecho": "O presidente Michel Temer decidiu afastar por 15 dias quatro vice-presidentes da Caixa, após recomendação do Banco Central e do MPF (Ministério Público Federal). São eles: Deusdina dos Reis Pereira (Fundos de Governo e Loterias), Roberto Derziê de Sant'Anna (Governo), Antônio Carlos Ferreira (área Corporativa) e José Henrique Marques da Cruz, chefe da área de Clientes, Negócios e Transformação Digital."
+  },
+  {
+   "title": "Temer determina afastamento de quatro vice-presidentes da Caixa Econômica | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK6uBg24LHuHhBmrBWal3mgc8OWiZgQYHHe-lzfIBEmL16IgkNQPoyMqk5PPII1fPYx-NbdvoBtEJMO382f_blzKUJvko1p6WnVz4yapkqfzJ_v5yszHhwCQJOnBYW89Wujm4bAR_ZLOKXXjR_OcZyfgTprQrxdDvFnAFasSNK2Z4gHUs9RZg8UWozOlkMVt0KE9AHnrYj3awd4pMOzeBCl10zRdvKBAPJJ2oqLaeMtscl32lAoEOhtQ3RSNw==",
+   "trecho": "A Secretaria de Comunicação Social da Presidência da República informou que o presidente Michel Temer determinou nesta terça-feira (16) o afastamento de 4 dos 12 vice-presidentes da Caixa Econômica Federal. Temer tomou a decisão após recomendações do Ministério Público Federal do Distrito Federal e do Banco Central. As recomendações têm como base suspeitas de corrupção na Caixa investigadas pelo MPF e pela Polícia Federal."
+  }
+ ],
+ "busca_ok": true
+}

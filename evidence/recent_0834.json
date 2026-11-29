@@ -1,0 +1,16 @@
+{
+ "query": "ensino superior renda subir 110 cursos formados atuando área pesquisa empregabilidade graduação | ensino superior renda subir 110 cursos formados é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ensino superior faz renda subir até 110%; veja 20 cursos com mais formados atuando na própria área",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLK4q2rBP66p8H0NtucQ9VOWxsns02A2yVpXiOCNqLdfOLFIWibHISdLlSuCjtIOYISR61ezbieF4YQsDjinTEooz9Arng6Xdf_weZwZ9XgPzexew2Ztz6P4_onab7Yy5ms32O7BJbgMdYVCl23bAmhycE3R6A8rQsculS0kqptemaT8ClLUtC91qX-CPXWNLwYZHYTHfKq86uFX03emG-4IsESEss7yIcf6bQFSeUXKKTy8MwtexrIj64meTg",
+   "trecho": "A conclusão do ensino superior está associada a um salto expressivo de renda entre os profissionais ouvidos pela 5ª Pesquisa de Empregabilidade do Instituto Semesp. O rendimento médio mensal bruto passou de R$ 2,7 mil antes da graduação para R$ 5,8 mil depois do diploma, uma alta de 110%."
+  },
+  {
+   "title": "Renda média dobra após curso superior, e maioria dos graduados atua na área de formação | GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgDeH4GBHUCW52_8e2ku4Sn9sJXq6dEdHGOf5_apQeWkkFe-1qhY7ehwcTD_uzQZDnG7fSfenUSKpN86XzfKvXILG5j8UyKdqZrY_fQfaJyNY-a-70EJ6ax4dl51HwvgYLKpw9B36h0wUZQ1m3JHsUVxLhPwHSs6SyVZ_03_tPrOLkSs83hQe-aizEnpZOvw8tXVVnB5Wsqe-2EprNI64NFuY19_qXSxXtlwvAFCyRCuPn9jodg3eTl8Hh0zbVMAixDAqHRIdSZS090wbelC_OmhhHd8tXNTd2Gre7fnSLHIM-cXyogbwEOK_wl5BXltkmd6ObEy2zkalO8XiPtLoH4CjmcMAysI0t03mD0fA=",
+   "trecho": "A renda média mensal bruta dos formados passou de R$ 2,7 mil antes da conclusão da graduação para R$ 5,8 mil depois do fim do curso, aumento de 110%. É o que mostra a quinta edição da Pesquisa de Empregabilidade dos Egressos do Ensino Superior Brasileiro, conduzida pelo Instituto Semesp – centro de inteligência analítica da entidade que representa mantenedoras de Ensino Superior do Brasil."
+  }
+ ],
+ "busca_ok": true
+}

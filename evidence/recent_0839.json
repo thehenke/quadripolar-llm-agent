@@ -1,0 +1,21 @@
+{
+ "query": "Datafolha Flávio Bolsonaro lidera SP RJ DF Lula PE MG empate técnico | Datafolha Flávio Bolsonaro lidera SP RJ DF é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha: Flávio Bolsonaro lidera em SP, RJ e DF; Lula fica à frente em PE; e MG tem empate técnico - O Paralelo 13",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHifl41N4k_3EIrF5zNPKzXeNWv_ob8TzoiD8xGEuUmmTEt2xyXmOvm0G9Pb42Fm_0aCOr87E_xCMb7kHBvyJb-DU9XZ1uQU87pPy6mRbaiR09jYNc-BBNqIIUfBhsFIaNRl61gW83ln7BXdBnAKM8frOiaCE8uAb3pyIiTgU-xMzPJbAIlfX4gCWzF90hy-RC4cIvbXWtHIW71NvZsdk1tZ4RKZ93zY5eOhyaP2X6Me9iLH0hItX3PXE97eBSp8tE13KQgcEra1lUDsX7NBM7a2qu7X7Y=",
+   "trecho": "Pesquisas divulgadas nesta sexta-feira (25) mostram que Flávio Bolsonaro (PL) lidera a disputa pela Presidência da República no 1º turno em São Paulo, no Rio de Janeiro e no Distrito Federal, enquanto Lula fica à frente em Pernambuco. Em Minas Gerais, há empate técnico, com Lula numericamente à frente."
+  },
+  {
+   "title": "Datafolha: Flávio Bolsonaro lidera em SP e RJ, Lula fica à frente em PE, e MG tem empate. Política Livre.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK5FDskLLQyxwkFX8Nc1BC2CdaAblQXLF7Vsbhx6YLrRoXsmQVECrqE_ywpHadvpPAaJsozZM2oWvuY6rNW4uexIc4juU3EfSsH5bOvA6DKtwW5EC3qd1mwanrhDIntkKr-TtOA7DLaSYyuyOSuxKcifmxKsumZttwMOoRRB1atxowScDAq-5-SMJet6Lx5W5Pa1PCRB--dhpdTkpymk4p81IILzqBJIytG9mHIxeqnBZKuPcoWuZiYg==",
+   "trecho": "O presidente Lula (PT) e o senador Flávio Bolsonaro (PL) estão em disputa acirrada especialmente em Minas Gerais, onde estão empatados, segundo dados da mais recente pesquisa Datafolha divulgados nesta sexta-feira (25). Nos estados de São Paulo e Rio de Janeiro, há liderança do senador, assim como no Distrito Federal; em Pernambuco, há uma vantagem folgada do petista."
+  },
+  {
+   "title": "Datafolha: Flávio lidera em SP e RJ, Lula vence em PE e há empate em MG.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTR1zrHkaSQ8z01sbyVyCIhTMrWoeNNEYS_P2TXL14nEEmJfNMD6hR5iHhyILDoKSuwf2L5XBv5SDGjupHAizgpWNC0FWU_mKKB5YLQC0Oi6t66hePyq3LuoXjzV2eJcBR2g8gnnJjdbGKw_iRrLpOkOKw_w_hJgSyZDK3CQD2nSC-9Gx_5K0SO8NEiEHjfRHL8TbMdrWSD5_bmbQGOmsAEToNqyjsGTTRiXZNQ==",
+   "trecho": "Pesquisa aponta vantagem do senador em São Paulo, Rio e Distrito Federal, enquanto o presidente lidera em Pernambuco; Minas Gerais tem empate dentro da margem de erro."
+  }
+ ],
+ "busca_ok": true
+}

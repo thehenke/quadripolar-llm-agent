@@ -1,0 +1,21 @@
+{
+ "query": "PT PL aliança inédita Cadu Xavier Álvaro Dias combater Allyson Bezerra União | PT PL aliança inédita Cadu Xavier Álvaro fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PT e PL buscam desidratar líder nas pesquisas e replicar polarização nacional no RN - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhMs6c2GdTKVtU5G4BlBUWOV0JiccloOKBbj6gaAKpCeo2O6qgmFxDwA2-FJzFYOBKtilEfHenP79rmEyOpC7B4yrMtY1Za6QBilKYyD-70wsp2GHPkbg43MWeNbev68ezQUqvA-_fBsb3QeI390tsfWc7IuHXBzGOrCexIw1HzZTDhk9ETDYwxBCzuh2N1XZn_24W2vStmKl7hlPZ6iJvVJIAmR20VSNHiwl7I9DWke6NdH03WhhlXz2SJjPobjqt",
+   "trecho": "Em empate técnico pelo 2º lugar, Cadu Xavier (PT) e Álvaro Dias (PL) atacam Allyson Bezerra (União Brasil), em 1º."
+  },
+  {
+   "title": "Imprensa nacional destaca ofensiva de PT e PL contra Allyson na reta final da campanha no RN - Portal Juninho Brito",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiZBB-AvAJTy6aGEUK8j2eBkQxDhEG9T9NGjSILQYQ0OrTJLIeJZ8VLFT7hMl50urG1fHU0sF24SFaKXx87Gl0KEDEwCpezHtcYetaroM55h5QaD6PfzQMQB2TGJtWBEzaeGloDiJOxIfrBoE5LYCoHdjnScHehZG4VvuMfhjcPDfXxS58wVx8UBVJCfB0bq6Kxh5uVNZZ_PAcK86XQiuW53bWfTDaxwkcIIkJLTtvaK0=",
+   "trecho": "A disputa pelo Governo do Rio Grande do Norte ganhou espaço na imprensa nacional. Em reportagem publicada pela Folha de S.Paulo nessa sexta-feira (25), a jornalista Renata Moura aponta que Cadu Xavier (PT) e Álvaro Dias (PL) concentram ataques em Allyson Bezerra (União Brasil), líder nas pesquisas, e tentam levar para a eleição estadual a polarização entre Lula e Flávio Bolsonaro."
+  },
+  {
+   "title": "Difusora/Item: Allyson aparece com 42% e abre vantagem sobre Álvaro e Cadu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaUEf9-UWWf8m9o0Ani4MeUaqX52gi728vNeAFGidBYwMEG99u6wXPu0VXlr5B7Rtrs97nLfMUnaks-fy0g9x7aj0KEn0M_cVJaEdeylf882XRIEhkxjGvrY3X_X_baO2y0P0Too9KMxIUOCTgZhqtcBftL5kjlXBrpPUaSAx_1X_QwZiE1O7JKj1bW8i3U3X348ziT5pVGu2sCiA7uuM=",
+   "trecho": "O ex-prefeito de Mossoró Allyson Bezerra (União Brasil) aparece na liderança da disputa pelo Governo do Rio Grande do Norte, com 42% das intenções de voto, segundo pesquisa Difusora/Item divulgada nesta quinta-feira (24). O levantamento considera o cenário estimulado, quando os nomes dos candidatos são apresentados aos entrevistados. O ex-prefeito de Natal Álvaro Dias (PL) aparece em segundo lugar, com 26%, enquanto Cadu Xavier (PT) registra 23,4%."
+  }
+ ],
+ "busca_ok": true
+}

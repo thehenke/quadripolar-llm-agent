@@ -1,0 +1,36 @@
+{
+ "query": "federal spending Social Security Medicare Medicaid 2014 budget allocation | federal spending Social Security Medicare Medicaid 2014 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Monthly Budget Review: Summary for Fiscal Year 2014",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAHbHLcLgpHY-xZNfhbeZnTPfBoUwU9SR7VElX4LPRIoGk27VARN73KHxVU74QI70QAJksUQQKKTr9wyClGQ4Echc6x7qNM2mYLm2-4xynIIQew4A5lZVOWrH5z78E6zE=",
+   "trecho": "Combined outlays for Social Security, Medicare, and Medicaid were equal to 47 percent of federal spending and 9.6 percent of GDP in 2014."
+  },
+  {
+   "title": "Federal Spending by the Numbers, 2014: Government Spending Trends in Graphics, Tables, and Key Points (Including 51 Examples of Government Waste) | The Heritage Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPXi6b9vrLss_suwxauD66dKTgMGuMepfsgSj_Ia85gmSHAgAWUAGLFqbLk_39kzjeI1dgjs7Nmq5njuFmGAL0erl1zTSPsXh-hx0nCA5dNS57DD95jw_72pPFXamzIml1A1319nqh5kCQZmFB0EjaapcTAiqAfxCNkAFLLwWn_fXS5ApIVnzrDcK7hjOC-zSIAHPmNq_nCsZYRI0TM_MSbIE9FnP0W6Jc59b_JXfIydUcWK0=",
+   "trecho": "In 2014, federal spending reached $3.5 trillion, and almost half of all spending (49 percent) paid for Social Security and healthcare entitlements (primarily Medicare and Medicaid)."
+  },
+  {
+   "title": "Solved In 2014, ﻿healthcare spending accounted for around | Chegg.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHy3m1schksFxyBaq14KT7bQJf_mw33B2G0om4hHKkKwSGbMg4Gmr7UypLm3cQsPGf7ogB4Y_972uuBgUpVyehrGcci3jSdT4vmObABYbEby4ndlBN7ZtRoccGyng1Fs_k7Z8ZtyMUETzhI9dQayPR8ZcVYGaDCp74CK2HA5cAWGvyfigOlV9jYemN3Db_HiVK97kcAl5kuyBT7_zs8Vy8P9eqEcNt7VgHCic7d9M1sBpESSJnctHmY1DjHGlszWqgt4vtipQKJSZmAat5U6VwSrnGdlI8R7qkSqc=",
+   "trecho": "According to federal budget data from 2014, healthcare spending (including Medicare, Medicaid, CHIP, and ACA marketplace subsidies) accounted for approximately 24% of all federal government spending, while Social Security accounted for roughly 24%."
+  },
+  {
+   "title": "Rep. Todd Young says Social Security, Medicare, Medicaid make up 70 percent of federal budget - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXvXadj7-V0qgnCqN_I7DWLp_SkDyWBqE82FbATUjTBdXRZghJqe9Lk5D9nQ1rQMJnl5OAscU7H4Bvdga54RDxAA7pu3tb5FQni3aRvJssHEUJaVrAW7IckKYSpwyTEF2HwBetohSYp_4q9gyfcOVJXgdzpbKCc2UHa1mmBvMia8CQW3S07-ykGM7LRd7gQEShU6W_FvedE-6RvfHft8Vu3xpMn-S-",
+   "trecho": "Todd Young says Social Security, Medicare, Medicaid make up 70 percent of federal budget. Recently, a reader sent us a letter they received from their local congressman, Indiana Republican Todd Young. The reader was surprised at one of the claims. It said “nearly 70 percent of all federal spending will go towards Social Security, Medicare, and Medicaid” in fiscal year 2014. The real share was 45 percent, leading PolitiFact to rate the claim as False."
+  },
+  {
+   "title": "Federal Spending by the Numbers, 2014: Government Spending Trends in Graphics, Tables, and Key Points (Including 51 Examples of Government Waste) | The Heritage Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3OQkfP0z9YosZC4fzeJt-Um0ozfUyXQ50S5MfLYbj2H_27fE9qJeP10fHZI7tmIRMqXpA9SVCON2UKA95bHDkRAbELH7gcfdoXWIsIrVDbCDCHJ9CCZamhEwsA8E031nBtgm_AtxMO7CUd5MmXjTa00Jh00wZ-Uifaqi-iwBDX56rY22suPjU0zqHXvMRw2M9kMVIMjfjiSCB-sQWvRC0xU2cKGP1ytQGEhAgd0_TX7IJig==",
+   "trecho": "In 2014, spending on Social Security, Medicare, and Medicaid made up 77 percent of mandatory program spending and had no budget limits."
+  },
+  {
+   "title": "Expenditures in the United States federal budget - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYETRJvm7K_kWQbqhkZ9fhRm2KFwlYhXREKwxEKvwlZjMEu-Bk_rU474oyRZ8s86wswT_HUx9333Rp5LJkuu8ofpQRp44v9QYNFpDT2K1IsivDAwHMLFnG_k5HBKTpmgkLK6DZpPD_gUGsGXiKwWqF0Orx8iOTE1VR6ypTcwhZdnU5Q8HgQsMG",
+   "trecho": "Major categories of FY 2014 mandatory spending included: Social Security ($845B or 24% of spending), Healthcare such as Medicare and Medicaid ($831B or 24%), other mandatory programs such as food stamps and unemployment compensation ($420B or 12%) and interest ($229B or 6.5%)."
+  }
+ ],
+ "busca_ok": true
+}

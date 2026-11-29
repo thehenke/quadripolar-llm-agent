@@ -1,0 +1,21 @@
+{
+ "query": "Cidade do Rio vacinação contra Covid 19 estoque SMS calendário por faixa | Cidade do Rio vacinação contra Covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Comunicado sobre aplicação de doses vencidas: desmentindo fake news - Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVaYv7lr87IDh7x4oiXZEtv7YIrMRfBe9uwosz1-KiHV6uMueZAQaH3Awtfgz4_k_eXWtW8yYaaHJhQju_VoOP9nvKXxuQETf-8Gw-S2dEgU64_UK3D7E-luppa2KXeEjy0yey1bqQU4aoEL_F2R-LbKeDte5g0dOlYk7Aeo4uR9Y7s5ZlmrQrW90vbOL41Mymk6uL-RzbFJxGJ_eLrDA=",
+   "trecho": "... Comunicado sobre aplicação de doses vencidas: desmentindo fake new s . ... A Secretaria Municipal de Saúde do Rio, após realizar, desde a tarde desta sexta-feira (2), a rechecagem dos dados de todos os 756 vacinados suspeitos de terem recebido doses de AstraZeneca supostamente vencidas, constatou que não recebeu doses vencidas e nenhuma de suas unidades aplicou doses vencidas. ..."
+  },
+  {
+   "title": "Rio tem novo caso de aplicação irregular de vacina da Covid-19 - CBN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFezqZhGPBYFekuBX3CEEXcjkwn13mqJ9NgH3jwb1iWJ_YO-h-WfhsSkvM4OtrodN2boVT_WB7Bkxzdha3-_TyCe_78y-lIKVgOcADbsMCLnZDmmsEmVPqsAzOFHl9n1lqyVggV9GI5NB8Wf4VL_q9EoBDgdpqlgoSPJaxcyoWT79B1ExAKVlmy1_5TsEssvAuynyWswVEhR3RMxDtIOhpGaW05c-c=",
+   "trecho": "(February 18 2021) ... A Secretarial municipal de Saúde afirmou que todos os casos em que forem levantadas dúvidas sobre a aplicação são investigados e que, caso comprovada inadequação, as medidas serão tomadas. ..."
+  },
+  {
+   "title": "Que ideias nos transmitem as fake news sobre as vacinas contra a Covid-19? Desafios para o Ensino de Ciências e a divulgação científica - SciELO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkog4TuSXGHhRbayu4Jfw_XYll4i0DH5zwAuLTgtjnqbeWwtr_Ju7nVlW9MeliOmLFPBUGu4HTbr8f3dYBWUcQZ9Z57ilaR4M2zJIAu9ewldFe_GN3T0wDG1p6o5qW19XVYrTvZaWMoJdmu-2M2GvGP-ctkDAq4pTilT4=",
+   "trecho": "O objetivo deste trabalho é investigar que ideias estão contidas nas fake news sobre as vacinas contra a Covid-19 que constam do serviço de checagem de notícias Fato ou Fake, pertencente às Organizações Globo, no período de 1 de janeiro a 31 de dezembro de 2021. ..."
+  }
+ ],
+ "busca_ok": true
+}

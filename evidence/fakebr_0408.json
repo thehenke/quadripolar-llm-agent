@@ -1,0 +1,36 @@
+{
+ "query": "foro privilegiado STF Congresso redução ex presidentes Lula Temer penduricalhos operação C | foro privilegiado STF Congresso redução ex presidentes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF derruba foro privilegiado a ex-autoridades - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIYWblmynTBKVDfKfEweKUKLhoqEHYt-WxtESSX0drszTDltq9Xv0FCiA0dpcMpOB_eQSK3_oLO7dOjju8XESE7qqotinJlra20gBWfXYuZDsYeJRjGMBWGD1AKx2BtAvw50w6nW39IPmxYHzgiEgTM2ZTjMNHkOAqKAdeeEDQtI-GqsCD_O_mVo21cIyFggM7pXU2uDBjVNZHKQ==",
+   "trecho": "Em 2005, o Supremo Tribunal Federal (STF) derrubou a Lei 10.628/02, que estendia o foro privilegiado a ex-autoridades, decidindo que a Constituição protege o cargo, não a pessoa que o ocupou."
+  },
+  {
+   "title": "Michel Temer diz que mudança do foro privilegiado requer diálogo com STF - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzkKdROjms5IKM08tMF8J2vXoJWub3J8qfLmep2R-XMJoI4X2JxzCJqnE0utWfGrl0VvJY2SEsloSt9VkTTwGPFxoJZeACDpndpULZ4zY1B_APmUJYiJUg2IOifsIsK2SQ9fiR_PtWwH2bgVIEAyMHZx1YqXryNaWC278V3anfASLIMy8Vg7hy4u6zoHHc_sgdUmNat5ds61pp9jBIXWp7ISkQuwh-7s6Z",
+   "trecho": "O ex-presidente Michel Temer (MDB) avalia que o projeto de lei que acaba com o foro privilegiado, reivindicado pela oposição ao governo de Luiz Inácio Lula da Silva (PT), requer um diálogo entre o Supremo Tribunal Federal (STF) e o Congresso Nacional."
+  },
+  {
+   "title": "STF decide por unanimidade restringir foro privilegiado de deputados e senadores - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvy5Gaw4knOgXMQlkSHR0psY5T67QqnxKE1dmVrz5Q7CJodsUNQvtCeq3P-dLc05goaGeqU-ETTqtIW8Nvgv4f6lxYdDNnzloX_t85tLXkhz1kLwlDJW8cxD5E-aqabKPeBqQwp_c9hXpxTVR9i5LawEEuDyy6qgx_y8WxAlm811kQ7POfb-dtThHK-XvGcnpRLTyO9P9Mh2RZHdUt3cOp8Y5YxHFu9wUwqHhngx5S2CSWRBnkhSE9Ig==",
+   "trecho": "Em 2018, o STF decidiu restringir o foro privilegiado de deputados e senadores, mantendo-o apenas para crimes cometidos durante o mandato e em razão do cargo."
+  },
+  {
+   "title": "STF derruba foro privilegiado a ex-autoridades - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhz6BAW65nXcHqOkpdMd5Sl3DIPFRpFxY1-jUZan9tPoMLfrHGjQXqmOsamV4sQ5kfABD4dvNcCU6MHA9I44pqloWUPlTs2ZYD1m7_IMqCzF-TXmwCFjQxfTsZSbG5Q7HLbO-yOOqwxrSOgcivSf3UllVzRL6wFwq2EMvxKqsgOvuIzi65AquP5g8hQKK_c3BtA8m59kX1O_zvQg==",
+   "trecho": "Em 2005, o Supremo Tribunal Federal (STF) derrubou a Lei 10.628/02, que estendia o foro privilegiado a ex-autoridades, decidindo que a Constituição protege o cargo, não a pessoa que o ocupou."
+  },
+  {
+   "title": "Saiba como fica o 'foro privilegiado' dos políticos com mudança de entendimento do STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuulVM3M1kafNb8_59qvvl1N8pWAJIdQy49Ly2mx5epnKZ2v4NS6lHm5MoGcM8SWZzjsy6nizQtkNM8XYKUM7-H8OhAwuYJXj_w36XqSBm4MxbL8e_lUwuv_OeGS5duf-lCEQC7zs0aiOVaoKG7N9CHeKnm7s6PMM0jKg4cCGwLGRBDh_68L-aHtm9amFqnmcuieEUbw_9VTKCYh6RFJy0oVvV7LQpgNE-m8C24JZBoLjN66M=",
+   "trecho": "Em abril de 2024, o STF formou maioria para mudar o entendimento sobre a aplicação do foro especial por prerrogativa de função, popularmente conhecido como “foro privilegiado”, que será ampliado. Investigações e processos contra ex-presidentes da República, por exemplo, que tenham supostamente cometido atos ilegais no exercício da função e relacionados ao cargo, serão analisados pela Corte Suprema, mesmo que a parte deixe o assento por cassação, renúncia ou não seja reeleito."
+  },
+  {
+   "title": "Gilmar Mendes pede \"calma\" sobre fim do foro privilegiado - Blog da Denise",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAZ7VU8jiG3XWMnQPizO51kiCAQQQXiBb4qzC-ih23ECUgO-uUyQTg53afgEYh75wuDNmXSPESGa5ZUDpwv4V2tC_9qz9ZQju06_tjPKN-qfxaeV2x8nxt_wGMa9AvRKnp-UH1yo8XrXYAmCiG1jDL28yy1vuVG-Eku4H4dUEQZvCj6j1RLqkC54ldylnaCFFg5q76Ceo1lTNrP_XiYNSmseo=",
+   "trecho": "O ministro do STF Gilmar Mendes pediu “um pouco de calma” sobre o fim do foro privilegiado, relembrando que, no passado, o Congresso raramente aprovava a investigação de parlamentares."
+  }
+ ],
+ "busca_ok": true
+}

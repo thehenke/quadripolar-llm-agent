@@ -1,0 +1,36 @@
+{
+ "query": "salários professores Brasil remuneração média ensino médio R 6500 déficit carreiras educação | salários professores Brasil remuneração média ensino médio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quanto ganha um professor no Brasil? Veja lista que mostra salários a partir de R$ 4,1 mil e entenda déficit com outras carreiras | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESi-FlknIBydXfahiL0Qzp_oLH-1TezUcIbL15YGtBK4ooBTIo1vlVzs2kmuh4m0jK6eCvexVp8OaedylJYsWywgQr_ITmpkRaIk2CEtCKm7Aahb3VZRwJ10GsR-57d8nZzAiKacTC2gYISPjwRrqgUEA4zKk8DUnFCONbUlnqJ-Rf4jJWfw7nAykKwAO7Vjp1zMhrvXiEXjQoo-jZIRJZ19YJnRo8iq32CF1UBYN_geZCBkE5lAhTwCKyoiJ_EC5NmmkymWGQRxayKj2LHCUcwMcAwTz1h4mAvXvhcYU4MSvV_w1LyqCv2Aj7NvsdSINY",
+   "trecho": "(September 17 2026) Pesquisa sobre risco de falta de professores mostra que remuneração média no ensino médio é de R$ 6,5 mil, cerca de 20% abaixo da renda de trabalhadores com nível superior; valores variam conforme disciplina."
+  },
+  {
+   "title": "Salário de professor: veja quanto ganha em cada etapa da Educação Básica - Educa Mais Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDZw-iN8GLV8ykT23I_8Rv8TOhIbqpFscMRBxpSmMRlMLLZdOqXek_8u3G6uEnwdHqsrPwaIoTbhN0tdXvjtEtg4Agr-AJAu8s6SGHeh-IGLaMk1HoXmqey5KFTMPGZdnK0oLgH9dPRY76uRCEMLqBdKSj9l67KKBmhbdZ_1Vy_sv53ZkPf-xHWza8n2QhT90Dvt-55L6AR2DX1rLctlZyPsMNy0PyMToRS8Pkxe9e-wNYMWYz02E",
+   "trecho": "(September 18 2026) A remuneração média dos docentes muda de acordo com o nível de ensino em que o profissional atua. Entre as etapas analisadas, o Ensino Médio apresenta a maior média, enquanto a Educação Infantil concentra valores mais baixos. Confira os salários médios: Etapa de ensino. Salário médio. Educação Infantil – 0 a 3 anos. R$ 5.105. Educação Infantil – 4 a 6 anos. R$ 5.307. Ensino Fundamental I. R$ 6.166. Ensino Fundamental II. R$ 5.426. Ensino Médio. R$ 6.574. Os números mostram que não existe um valor único para a profissão. A remuneração pode mudar conforme a etapa em que o professor trabalha e, dentro de algumas etapas, também de acordo com a área de formação. No Ensino Médio, por exemplo, a média chega a R$ 6.574. Já entre professores que atuam com crianças de 0 a 3 anos, o valor médio apresentado no levantamento é de R$ 5.105."
+  },
+  {
+   "title": "Salário de Professor de Ensino Médio (2026) - Qual ganha mais? - Quero Bolsa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7ST9HXg7pfadQcV3PM2ST6cXILTcvx4qq7Wdjlio4AcQMT2Ve76tg9lz-MJPHZ6XE4QvFyv6VKIy-1fQQLEO8_nzmznpgiFWHnKCy5jFebvVa2UZ5cbSHnaEh4C3IcwUmYYErx9NbDJ1J-S_HolcrPxHdGFE8vIjJ5CC5dd65pIr6psTC3M6_dJakzf_H3G",
+   "trecho": "Salário de Professor do ensino médio: R$ 5.223,23 — média nacional calculada a partir de 22.474 contratações no último ano. As especialidades com melhores salários são: Professor de psicologia no ensino médio; Professor de disciplinas pedagógicas no ensino médio; Professor de matemática no ensino médio. Fatores que influenciam a remuneração: principalmente a especialidade lecionada e o contexto geográfico; os dados referem-se a todo o Brasil. Qual o salário de um Professor do ensino médio. O salário médio de um Professor do ensino médio no Brasil é de R$ 5.223,23."
+  },
+  {
+   "title": "MEC aciona Polícia Federal para investigar boato sobre salário dos professores - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5VXuvSFYjui0-une4EgGKqs18mI_3zVP49sU6Olob62b2uzlimH9bMopJVr5TXTUkGJ0C1dnoi3E1lDSZKc183JeE13ggMiUuvCxSWAYqsUtbMF_JyRshXBoyoGlO2x33x1FnqwoDIExcan02w_za5NYw82HwVevX290EBUkBRj2DY6JMNM-tuF1hAd70xm7bJjOhcYJime1aiolufsJ2DX7WnZBQjCdb7Gt4_mVutcXg2tE",
+   "trecho": "O ministro da Educação, Mendonça Filho, anunciou, na manhã desta terça-feira (28), que pediu para a Polícia Federal investigar a veiculação de uma notícia sobre \"uma suposta orientação do Ministério da Educação a prefeitos e governadores para reduzirem salários de professores da educação básica pública de todo o país\". O MEC informou, por meio de um comunicado, que trata-se de \"fake news\"."
+  },
+  {
+   "title": "Salário de professor do ensino médio brasileiro é o pior do mundo, segundo OCDE - CUT",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtA4Iyr2nq1RC9epdEE31D7rHnX_vKaWDzbcGPn6Y88gpj-nuKPr_pBqsZYKDnem9JtBQuIEVbm6ks8LIaWUo_IqbWxYBEeFUcQH1rkjUf5mrjh8m1YKNERldgN65Qu6r7YwfvE89eYiIpl77hVIzMTjfFQd_T1DEouN9g0WUCl1ZiX2guWmDujrACATiVazRUHcjZWWw__nhwHd4JQACiDwJmzbF5aJgBfEt7Ww==",
+   "trecho": "A defasagem nas políticas de valorização dos profissionais da educação e a falta de compromisso dos poderes públicos, que descumprem as leis que já existem, colocam o Brasil na liderança do ranking de pior salário pago a professores do ensino médio no mundo."
+  },
+  {
+   "title": "Salário de professor no Brasil está bem abaixo da média mundial - Sindiedutec",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8m7VQukar3k_hBmDD4zPrN2bomNj0VhYQeMSyLooKycHNsXP0cEHeys-BkWDl-R8d6iXNAQuW_htk_YsC4DPooaOb8lgzmxeN9-AgEink6UIk0kz5JMIUIPxZAjHb4-x_oPvByOa2nywODT8Hru53rKuLLjIgjjeAGyGZeP5iwUdR4WkbZuFm17EIXqA0zcx2hwnWuoC8hCCjRxBpVG939g==",
+   "trecho": "O último relatório Education at a Glance 2024 mantém o Brasil entre os países com a pior remuneração média anual de professores na educação básica (U$ 23.018,00), quase a metade da remuneração média dos professores da OCDE (U$ 43.058,00)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "query": "Austin residents salaries city government increase 3 percent year several years | Austin residents salaries city government increase 3 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Austin unveils $6.63B proposed budget, plan would add $350 to typical household annual costs - Community Impact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7l2lZAo7sFwUFDyqhjKT3jKMEqQSpDkvh96xrqnuR68VGub6wUKXUlacT1mc6FrYI2P8-nBpmwcrn3z0l2sFLIrBimLZkc9pM3gagPCYDrEPIzDXQlm1c4nC_AymFKnt5DAiDLNQw6kg16VMeTOMmxsk_FXQ8Fa_omEJ03Toheroe4gRoUN81odxN-aX9pRW2NuMT_NrtsqJ5eLG-u4M3tnE1ZuEzkTQG8OQ39TuwFedblg1Q39Sj6jUtJydtbOfee2dswwNli7K7tA==",
+   "trecho": "Pay increases are a large driver of increased city costs, with a planned 3% civilian base wage increase totaling more than $35 million in addition to the millions of dollars added for sworn police, fire and EMS staff."
+  },
+  {
+   "title": "Tax hikes, employee raises, park improvements: Austin City Council weighs in on $6.6B proposed budget",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDRhm702UtIi2jLDQgeM3WeU74Tn4tTdOORwN7Q6rFEKXvJpWURCpzEZ5ckqtiOnvBw3ECrC5uD0YDxxi2z8Z9z_9huWF_apBDzCJBTAJJq0qPzCKlxtLa9tyKyBsZt9Rf67SYErV-45HyjaU4qYvrgHNDUj_Rkhif_qkJInjEV1gZnKO8QCnWDUwMMg==",
+   "trecho": "Proposed budget increases include: ... $7.1 million for 3% employee raises."
+  },
+  {
+   "title": "Austin Council Members Give Themselves Huge Pay Raise Amidst Affordability Crisis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMQSXsCDPh1Jy6N-51h_-JyPGXT-Vp0jakfV2NSsQFmjbH6rPj8giV0RN0M7GsmwAW_-XDsIybWTdma2zLViRHLJQa8no7cRAdXEJGniUS3CObECWT6nm-wqM8unBXkq9e1Nwx8vl1BkWDs11IN8-YahyiQHfS88W-2-vLiJbRcs_H5eoESEXOcYmp42JIq8PEcpe-gFtRzE9D",
+   "trecho": "(August 19 2022) Council members, however, have been receiving cost-of-living increases every year; their current annual salary previously $83,158.40 and the mayor's $97,656. The approved ordinance is increasing the annual base salary for council members to $116,688 and the salary for the mayor to $134,191.56, a 40% increase in pay from 2022 to 2023. This will cost taxpayers an additional $350,000 a year."
+  },
+  {
+   "title": "Record $5B budget includes pay increase for city workers – and for Council members - Austin Monitor",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8cVzf7jNlRmnPKrspf8pEUWf8kdn1AiYTDLndMNIdAy32l0nhkdF02c1j4pddU7EzVT7lVmNqoX6wKvsQEFjPcFhneM4MLEzQkBYQtIfa0iK6hdAHMVBh8SnFGay_ZwYNjjKOJkuMzehZRaD0O0PUjAAU-HFiqcSR-1x_lwco5MHteiL-NYdXKfSg1irUyV7bRwa_iiEeN3SRYJcJvuEmK0WKvmpcobhGd1Ija9ZAzh_pEp8O",
+   "trecho": "(August 19 2022) City Council's $5 billion budget for Fiscal Year 2022-'23 includes a pay raise for city workers, including Council members themselves. Council voted to adopt the budget, which includes increasing the minimum wage for city workers to $20 per hour, in a 10-1 vote late Thursday, with only Council Member Mackenzie Kelly voting “no.”"
+  },
+  {
+   "title": "Salary increase for Mayor and Council! : r/Austin - Reddit",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj4BvEmzSxvFl9yTGsuAWngxix7I5SHNp2dSaKcWdoOYeM5uBF-lIDbMtCh-JGIJ4QFHFiJvQ_QRtXDsiYyHm0KBJ2-u24t6EfLVdoKKNGUfoGq3-pMjtTQbT3Z2G5vzOjH8J4HQwuK-GwYfZjzNJsmfbgwtsY9-z3cW1mA_s0FYm67XsdoBIZUfolOmyzI8Ht",
+   "trecho": "(August 16 2022) City Council is proposing the Mayor's base salary at $134,191 and each Council member will get $116,688, which are technically part time jobs. Edit to add: Currently, the Mayor makes $97,656 and Council Members make $83,158."
+  }
+ ],
+ "busca_ok": true
+}

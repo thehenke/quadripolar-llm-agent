@@ -1,0 +1,36 @@
+{
+ "query": "United States number one energy resources Russia number two | United States number one energy resources Russia fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Top Energy Sources in the US - Woodstock Power",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ-cRnRtyAqLv_IKRo7IYNL_ihlRXnQkIvjSsq-k0wRib3O_KG_5cvRp7GBlKFtoYgP5ssiLYtjiLdm0YUizMBGM8qCjJ7Moa4ND-G69G0HkSxIzVRVEgILZtKKMZaKc8-zNAdlMtxwdLx6ybsRz9PbQ==",
+   "trecho": "Natural Gas: A popular choice for generators, natural gas made up 32% of energy production in the U.S. in 2015. Petroleum: Crude oil is produced in more than 30 states nationwide. ... Coal: Still a common source of energy in the U.S., coal accounts for just over 20% of the country's energy production. Nuclear Power: An environmentally friendly option as it emits no carbon dioxide, nuclear power accounts for just under 20% of U.S. energy production."
+  },
+  {
+   "title": "What are the top energy production sources in the US? | USAFacts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGXR0KZ2NP5OwZQcAS34lhNUG9T097YnbEGASdG9NLROTuCXPXQ7dQ7tBin72p4RALNVsCiy5eQNPX5rdNRblk3TeC9BRbXJTfT_XTfSXJYt6zwqRjdZnm3oXMGB6Z9zGfFNkM4oaSKjQAtdjXRZ4uFca8yYrqtCJ8Y4RgUa0n6If0tjpl6YxzK690RfHk",
+   "trecho": "Natural gas and crude oil. Natural gas is the top energy source produced in the US, followed by crude oil. In 2024, natural gas was 37.9% of energy production, while crude oil was 26.6%. Combined, they accounted for 64.5% of total energy production."
+  },
+  {
+   "title": "Top 5 Sources of Energy in the US",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3RWcDworiArpzcfqGm3jKpk8rIKFc1RqCkjldzhVFFGR5Pk226sqNH3oyc_i9XNL_wSuVeIQyp1S84FXG-Ot1bUKVlKBsUWwXqNXtQhYEKP1VrL3Y4GuGfVLaopJvFLBLgsL-oRRHNILtteiY-xBHzoB_YkunM4tJt1vujC_HMVCp0Ipf3hYk",
+   "trecho": "In 2015, natural gas accounted for 32 percent of energy production in the United States. ... Though it's produced in more than 30 states across the nation, sixty-five percent of US crude oil comes from five different states: Texas (37%), North Dakota (12%), California (6%), Alaska (5%), and Oklahoma (5%). ... Coal still accounts for more than 20 percent of energy production in the United States."
+  },
+  {
+   "title": "Did the United States recently become the No. 1 energy producer in the world? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzpWqF5Y4n-T2Ojq22udHOT8jg4-gDPdTYoYvIvMqHX-XutekmWyoyHBiCK9Y2RLcOPEn_BbL_ddMmoQjN1zXlzXZDzsmSXYH76Udbftv_6yW7AD2Pg1wmaTZisKkWm8NyFTt62o6R0eob6u4g0ibNEdOEpdZ3WUsPZ9wYChFBvPsDR2S8-x2i0uAE3tubllIHTIRoFCj6TRoA_-z88DY=",
+   "trecho": "The United States ranks first in production of petroleum and other liquid fuels, and has a sizable lead over both Saudi Arabia and Russia. It also ranks first in natural gas production, with Russia being the only close competitor. The U.S. has been the world's largest oil producer since 2012 and the largest natural gas producer for years."
+  },
+  {
+   "title": "FactChecking Trump's CPAC Speech",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxOexxSnj4PZO25bQgMSFYrwE-44QkdaoprU9fJbwyzfayAYY8FgYxLhCuBBW5FmKwrS8Z0X_pZNWeizFZthdjHab85aDrR5ahQKqIAYrDgBgja9R4y5vz4IraDXUVJJyrn3mrdYbHeF4nxpW_Bjm5SzgWc1OTGrUHkO_R16XSf",
+   "trecho": "In 2018, the U.S. surpassed Russia and Saudi Arabia to become the world's largest producer of crude oil, maintaining this position in 2019 and 2020. However, the U.S. was still buying oil from Russia in 2020 and prior years, with Russia accounting for 7% of total U.S. imports of crude oil and petroleum in 2020."
+  },
+  {
+   "title": "FactChecking Trump's Energy Boasts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9vtdNaqytAGHKXQdyR_CGEmziBLqC68mR50REmwBvMqFimtl7HUg-28eWkcTpccTnbiH1s-TerI-_ZFyXgdtGIh7gJfKqXw6lJo3UUsyDlv5VfkMfKae2MtJxNd-txC-qEeqG8mdets9eLiU0sNgHw1A0zRqEYV5OJUel2pIU",
+   "trecho": "The U.S. has been the No. 1 producer of petroleum since 2013 and the leading producer of natural gas since 2009, surpassing Russia in natural gas production. The International Energy Agency projected in 2012 that the U.S. would become the top crude oil producer by 2020."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "São Paulo roubo residências aumento 8 5 ataques lar roubado por hora | São Paulo roubo residências aumento 8 5 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cidade de SP tem média de 21 roubos e furtos a residências por dia entre janeiro e agosto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJbkSROEXNyfpFDsie0UcBY1_-LkEz2FSBpziNz9BRirG6iGo4CBlrXiKWvsL2US2fvKlywbIV_MAoXot6r9QimUqGTC8y0kA2S4F6OBOZnuq4TcuoeFKtAMfFMkaR1nAOZvjSU_QJqM8QnTCySQKtYdm71mpsoqPAQ1E7VnDLV0ny3ugp6b48DK1wbbsj0jDQNV-K2WDwzSxcQpPYY_nOSQKOeKpSFPWtnWzbcTcQQwWnv5avhG863ylvPe6YWSmc8kspW54EHti8GYOKcIMY",
+   "trecho": "Capital registra praticamente um furto ou roubo a residências por hora. A cidade de São Paulo registrou 5.240 roubos e furtos a residências entre janeiro e agosto deste ano, uma média de 21,65 casos por dia ou um a cada 1 hora e 7 minutos."
+  },
+  {
+   "title": "Insecurity grows among residents of São Paulo's South Zone following a rise in robberies",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP9ztjzI5k4r3hhtLHNXGEdtoYCrt5n4-T7YEIeBAC7ypXnZT8U021p1QU45fDOshuy6D-FfUl218MxWnYvbfFfm3Q8LmnIR9suCSuDl455RmqUlxKDAYfgVJAAQnWaVQ_z-H-OSo=",
+   "trecho": "Moradores da zona sul de São Paulo relataram um aumento alarmante nos crimes de roubo e furto na região."
+  },
+  {
+   "title": "60 casos de roubo à residência são registrados por dia em São Paulo - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB_ZjpsbUBRtBqlRYbWq9HCcQGgmkUXC-84C4acZai6tePTfUEgxggrZ9jofZZLAEFxMtNv17Z5_D7NEqHTautxdeWossRbgiExdD8hDJQJxXXeh1A6veh-IYmyhwbn6zOyu4nNkE=",
+   "trecho": "De acordo com dados da Secretaria da Segurança Pública, o Estado de São Paulo registrou entre janeiro e outubro deste ano 17.340 furtos em casas, o que equivale a dois casos a cada hora."
+  }
+ ],
+ "busca_ok": true
+}

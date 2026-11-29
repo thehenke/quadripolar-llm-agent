@@ -1,0 +1,36 @@
+{
+ "query": "SpaceX Starship primeiro voo orbital lançamento terça feira | SpaceX Starship primeiro voo orbital lançamento terça é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SpaceX se prepara para primeiro voo orbital do megafoguete Starship - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmZhHZ3wNWuO6_pBAzRAEXunyNGVvxiax8P4cCQ069qUivxcSmKgMTWtCv4832RsZxPzb1OIXZNMeInt_38wrFR7VSsktmcG7O9nhkbwyk2T2Z2ham370CSiumqfN5Pp9atXS75OsZfqg1nt02s5kZRWuUmxwc-hhm3Gsa8y1CerNQTLqudG4j06mCnxcA-_H5A-i8wvfIbX5qypJggTqclh3hUuiASzAFgdqcAFzEpO4=",
+   "trecho": "Tentativa de lançamento deve acontecer na próxima terça-feira · Vários testes da Starship terminaram em explosões espetaculares."
+  },
+  {
+   "title": "SpaceX tenta esta terça-feira aquilo que nunca conseguiu com a Starship: colocá-la em órbita - Executive Digest",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOSOqB2vxINNZxrN5XvwO6XUQ3rODQ6NwKy-2qKSctWk_Q4ILvce-Ii5_GwH3bBY3cDDyGT1oGSiP2VegTh6HDlJibeKWoRsrj0126MYEaYDZ6JCMrPKw55eRkpL6Z_4TeTsBFTTGQVJku_R4SZaG53YoLt9d2z-xB2tMa0sxI--CzLdtWO7fh3ULDPJn9e9_bz-AsDPTDC7KH66Xjr2B5DJlZnsrCXwyfSX9yRpuudhiTAg=",
+   "trecho": "A SpaceX prepara-se para tentar esta terça-feira um dos maiores marcos desde que começou a testar a Starship: colocar pela primeira vez a gigantesca nave numa órbita estável em torno da Terra. ... A janela atualmente prevista começa esta terça-feira, 22 de setembro, às 12h15 em Portugal continental."
+  },
+  {
+   "title": "SpaceX se prepara para realizar primeiro voo orbital de seu megafoguet - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4p_8VuYo-t2a03IoLd4SP1o-yNjFhfgrT9JI-wJvIV_3wClNF4BMLwy4Bncvt2HMlLMXBPBk6SoB9HkOaSPtudRHg8Tv2ttgjjai11dTl-TYhtT159wDlcb8OS4NnFPx2H5oE0dRg9QabkcBUCvY2nDYM6mjYMhPvpbfKfI8CERLrpRSQoLHe59sOV9TUcmSNP15nOviKNW--ll8MrbjnsIUBFMOarBbSs9PPS_k_7rhg2WVEVgYFGE6tuFMN7DvQJuiA=",
+   "trecho": "A SpaceX, empresa aeroespacial de Elon Musk, anunciou nesta terça-feira (15) que pretende fazer nos próximos dias um novo voo de teste da Starship, seu maior foguete. ... O 14º voo de teste deve inaugurar uma nova fase do projeto: pela primeira vez, a empresa tentará fazer a Starship dar uma volta completa ao redor da Terra."
+  },
+  {
+   "title": "SpaceX prepara novo teste da Starship com tentativa de voo orbital | Fast Company Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBvq4OouZQlwXM-q6zHGhafhzUe87TU-g4Br2p8iw1AU0V3xMzjUlW1bXww9Z4bNC4WfPIDATzaX7yAZCMmkxAgCBg1JWyXyOaYDENlqiX-WTWTAogDpv9aTY_teInkj1QQc5hQs9EcEv8yeOwGCBE0ZJ8qMcs79vHeGGBiClqa1Lejo3SR5z5MibAlbA9BVD4ap9woJZS",
+   "trecho": "A SpaceX se prepara para o 14º voo da Starship, em uma missão que pode marcar uma nova etapa no desenvolvimento do foguete. Pela primeira vez, a empresa planeja colocar a nave em órbita da Terra e testar uma série de tecnologias voltadas à reutilização rápida do veículo. O lançamento está previsto para terça-feira, 22 de setembro, dependendo da aprovação regulatória."
+  },
+  {
+   "title": "SpaceX se prepara para primeiro voo orbital do megafoguete Starship - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHan_UTGz4btZ8Q2aBCx3TMlILCao1zTAHQTnJnu4PpxFaA5rEbKJin1b6iaw6gD_LbXgxPYk5WclkcSvQ5dydYlMcZ2qTReESBg0bpGuWY8BG5UykzsmiVt8f3P4P4wm14_MSWhxGPvTyCVQxX8sTxDHAIayoCvWaMlUCZkXClPA5CkiKhzSjpbmzNWbCCJHR_WRjOmoXnH63vEQkWIQbbPQQI-IcZPB_cLzLhw4oreFnG",
+   "trecho": "A SpaceX, empresa aeroespacial de Elon Musk, anunciou, na terça-feira (15), que pretende colocar em órbita nos próximos dias seu megafoguete Starship, uma etapa fundamental no desenvolvimento deste gigantesco veículo concebido para chegar um dia à Lua e a Marte. Este primeiro voo orbital deve ocorrer, no mínimo, dentro de uma semana, com decolagem prevista do Texas a partir das 8h15, no horário de Brasília."
+  },
+  {
+   "title": "SpaceX se prepara para realizar primeiro voo orbital de seu megafoguet - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRLH6nYSNINuKQG5RGEIa6741HsBx7ZK7Mm-hK36ESQeHKpZUpE90dEPL4X_-m669xn64qkEtm1hjLyy-_790iG13b1LFS7isxr9U0UmdBosW468UEvVLksgdUiZSH-2V4qZGLcuSN4Pw1n8arsd-e9rjAH9jd63sxXiWEH5flB7oOEQPVI7Nlitz3nwpSP4GBbYRI_V7TwOAlNOVcpS7XYVB_XpkOvMREaG8t6m2XZElM28LYCdljQm3oR01tyoDfveMsQ==",
+   "trecho": "A SpaceX, empresa aeroespacial de Elon Musk, anunciou nesta terça-feira (15) que pretende fazer nos próximos dias um novo voo de teste da Starship, seu maior foguete. O voo está previsto para ocorrer daqui a, pelo menos, uma semana. A decolagem deve ser feita a partir do Texas, na terça-feira, às 8h15, no horário de Brasília."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,16 @@
+{
+ "query": "O antagonista contrato compra imóvel R 6 milhões Indianópolis São Paulo Lava | O antagonista contrato compra imóvel R 6 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bom Para Todos - 02/03/2021 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUxpaaUQjlVh9wk9RFYyTsVu9RYJ8kkTRqeIsYpqfT53zv09mmYrUnIG1-cAKGtazVPS60nE2lH2XAxxfKXHL4Bo6SwD1k4ZPINR08Lap-m--ZAHce_7tF_eHvHSsMeTUoCLyWrfM=",
+   "trecho": "que é o são 6 milhões da compra. do apartamento da mansão lá em Brasília por parte do Flávio. bolsonaro né ele declarou quando em 2018 que ele tinha ao todo <S>. como. recursos próprios 1 1,7 milhão deais né quer dizer e esse dinheiro realmente está se multiplicando. com uma fantástica capacidade né a gente viu. interrado O processo de análise das rachadinhas. no Rio de Janeiro quer dizer há. um controle da máquina pública. né a máquina pública por exemplo. investe em financiar a <S> as. redes."
+  },
+  {
+   "title": "Gaeco investiga lavagem de dinheiro do tráfico de drogas em SP - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKYuBb8XYo2b6LosJoSzklQiYFJQ7Tx1Nj1Nb4jV-gze04zo3-UhuDOAd0TJ-S_gjZnJo-eMRZMCAKW0ANgUgD9YCqfuZ_TPNnE6BgPK8zlokGezF6NMVRdOnwKxYTjCj2kUEFJ6X2AHCcF4qBMZVCyOu8IOrFiQ6kO_DuJyRlfRlgsEXnUwu_uRDIl6pilTNRoDqUeZBBxO1rIOxbREVdKGiZbokf2M7JaGYY9uDJ1NKKigbN79db6jt_UMuK0gqVrQirL_v_XYVifZB5qE06ltL5PmSr-Q7uzqfsay8SDwmHSuUK9Bes1g426qmC4iS5bKd5Q==",
+   "trecho": "Investigações do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), do Ministério Público de São Paulo, mostram que cerca de R$ 50 milhões foram gastos somente em compra de imóveis, a maioria de luxo, como maneira de lavar o dinheiro do tráfico de drogas. | #sbtnews #sbtbrasil #Polícia."
+  }
+ ],
+ "busca_ok": true
+}

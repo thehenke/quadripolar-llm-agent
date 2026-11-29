@@ -1,0 +1,36 @@
+{
+ "query": "14 7 ingressantes licenciaturas melhor desempenho Enem anuário formação professores 42 2 | 14 7 ingressantes licenciaturas melhor desempenho Enem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Menos de 1 em cada 6 ingressantes em licenciaturas está em grupo com melhores notas do Enem | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2NHCR6RCuapUEqrft4sn8oDX3147ySJsDqYX_ryyLafbTMIhfVsFS_EG5w82N8SK62-RrT1t6ATWaPX-Sb43tThekm__op5y5lpZzDntysmOKEJeJGaeaeiXIYJ8_Ibeoa-tmLAGEGIScHujugtbMlFiUGISqLqxayZpf0ZRGKDUL3-fZ7twFtE9Ye5jsM7f9jeginC4mKe_qmJXBYUc2fTh4BVuQWDxZhHnV7KGrKf-bxCxe1RQm5TJH2kejRE2nI5GJ7xzoew==",
+   "trecho": "Menos de 1 em cada 6 ingressantes em cursos de licenciatura, de formação de professores, estava entre a parcela de 20% de melhor desempenho no Enem (Exame Nacional do Ensino Médio) em 2024. A proporção, de 14,7%, é menos da metade da observada entre os alunos de direito, de 32,6%, e fica muito distante dos 81,2% registrados em medicina, por exemplo. Os dados fazem parte da 13ª edição do Anuário Brasileiro da Educação Básica, lançada nesta terça-feira (22)."
+  },
+  {
+   "title": "Licenciaturas atraem só 14,7% dos melhores do Enem - Educa Mais Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzcALuI0TUGZPYPRVF3BYMimxp5YxZ4bxRiAzeKFiuVKxei7ABhZG-VDiqOjhAI15gUvtVJLk0xScNyw5qCr-MfrKS-1H-MSRl_uIczjYCrj7GMySFB-yX_o2J_8Mcov3aZu17wQyVLSIB2pOxDCNAaEm3cNKILw6UryWKyoloBYx5qkqL2N_0Su2pXo8eMFen_yE-83GXaaj8bfY=",
+   "trecho": "O desempenho no Exame Nacional do Ensino Médio (Enem) também ajuda a revelar quais áreas do Ensino Superior atraem os estudantes com melhores resultados. Nas licenciaturas, essa presença é menor: apenas 14,7% dos ingressantes em 2025 estavam entre os 20% com melhor desempenho no Enem do ano anterior. O índice ficou abaixo do registrado entre os ingressantes de Direito (32,6%) e Medicina (81,2%)."
+  },
+  {
+   "title": "G1 Educação - Tudo sobre Enem, vestibular e dicas para estudar - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTqMtmtxes0e6D3IWzSNCxdt6kIb3zyz9x7TbNuQ1mSXc_zDQ8G4QSGVGCb-qJ0HYIVbrC3izGz4CBMoHVfbB5EgRF6i2MUu7L5wzEb1GwRGtnUcbvmzIqfw==",
+   "trecho": "Só 14,7% dos ingressantes em licenciaturas estão entre os alunos com melhor desempenho no Enem, aponta anuário. Levantamento mostra também desafios na formação de professores: 42,2% dos concluintes avaliados ficaram abaixo do nível básico no Enade em 2025."
+  },
+  {
+   "title": "Só 14,7% dos ingressantes em licenciaturas tiveram alto desempenho no Enem - ES HOJE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqB7-O7fGa2RZcT5ymvgW_9rTXUHn6EIzRqzD1u6kE6k1IgtpCnqT2tUBqv6HucLNsQO2s8u605anfVSjKRzu4pZKMoYok0Gtz_ZD6faDUavsqtKW10WdzcIowiep3Upa7BsRHM21iQyaszxtgJWCjSH4Pw7bgntNcOKIZ1J7AKbGZIQ-rIQqHwrjR7j4qNc0ruZ4433w5NsdpeR7idoEFsxxtWRT17Hg9zBQsM5kuXQ==",
+   "trecho": "Menos de um em cada seis estudantes que ingressaram em cursos de licenciatura em 2024 estava entre os 20% de melhor desempenho no Enem (Exame Nacional do Ensino Médio). O percentual foi de 14,7%, segundo dados da 13ª edição do Anuário Brasileiro da Educação Básica, divulgada nesta terça-feira (22)."
+  },
+  {
+   "title": "Menos de 1 em cada 6 ingressantes em licenciaturas está em grupo com melhores notas do Enem - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt3RTcQorXfEprbCrliI61aU-_PZzM0q5UWktizG3a-akkjhwRs92O3vzH_jX46zuHtl92foiyQcCwK46TsbA_2wBHagi8OLXKkGQZtkuQCZgurWQsQkGDgNarNG-c4s1t21NrN9P6GuGJtoofesGvWynNMR8uGqKKH0nxzJSERb7zcgdfvALoP23cMcycvhQVl-KglAjLBr7U8a8uhcUndbM4P0JsZAcFH9o0wy7hICzJw66SYKk-dglNr_ZRF0s4VhOOdFcExLqG_Q0=",
+   "trecho": "Menos de 1 em cada 6 ingressantes em cursos de licenciatura, de formação de professores, estava entre a parcela de 20% de melhor desempenho no Enem (Exame Nacional do Ensino Médio) em 2024. A proporção, de 14,7%, é menos da metade da observada entre os alunos de direito, de 32,6%, e fica ..."
+  },
+  {
+   "title": "Só 14,7% Dos Ingressantes Em Licenciaturas Estavam Entre Os Melhores Do Enem, Aponta Anuário - Marcio Pires",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEepSjDhNksRB9SD7_0GNmmjCcDNP9LLpaeXwv2s_t-H-x3l3ZKKowXCdWBd39sEIpnuKDIW7IO8TegpvrmEzsCinOiRgIx409O7uI9o7TYYL_LTFbPtFuIdiDAxoXFnFhN4cXOAFzPy1FM2al03Ug-xGE0JyMZG2tI9AQjwloASbDJXoBoWNzgdMfw9sZUkwGTNeaSOqMxzbNjE9tlkT_kQKSxXuvx7oz2-OU505qpncFdFxs=",
+   "trecho": "Apenas 14,7% dos estudantes que ingressaram em cursos de licenciatura em 2025 estavam entre os 20% com melhor desempenho no Enem do ano anterior. O percentual ficou abaixo do registrado entre os ingressantes em Direito, de 32,6%, e em Medicina, de 81,2%. O dado faz parte da 13ª edição do Anuário da Educação Básica 2026, divulgado pelo Todos Pela Educação nesta terça-feira (22), em parceria com a Fundação Santillana e a Editora Moderna."
+  }
+ ],
+ "busca_ok": true
+}

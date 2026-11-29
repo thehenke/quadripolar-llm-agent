@@ -1,0 +1,31 @@
+{
+ "query": "InterLink T F Green Airport closest air rail link country transportation hub | InterLink T F Green Airport closest air fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "flyri.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVQWVwtMgjM9xu2SMAl1t5Vs0Uc2wRm7w6Z7L_b0OSNvTjbtfq4dgEQNK92tYMZoNCxtbNgftJ5EDZ7o0I3r4E7Dy1rpTH4rcG9kgvI0RdqpZxqb14BdlkHvFvX8XuNzpvdw==",
+   "trecho": "Located in Warwick, Rhode Island, near Interstate 95, the InterLink transportation hub is directly connected to Rhode Island T. F. Green International Airport and just minutes away from the Capitol City of Providence. Designed for its ease of travel, the facility connects planes, trains, buses and cars. Multiple Transportation Functions. The InterLink offers multiple transportation functions, with a consolidated rental car facility for Rhode Island T. F. Green International Airport and serving MBTA commuter trains traveling between Southern Rhode Island, Warwick, Providence and Boston. It also provides a new option for RIPTA bus service to connect to the air, rail and rental cars. Connecting MBTA commuter trains, a commuter parking garage, rental car services and a skywalk to the airport terminal, the InterLink is located at 700 Jefferson Boulevard, Warwick, RI."
+  },
+  {
+   "title": "newportcollaborativearchitects.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ0jpxH_ljhEgdJXSo89uI1-8SUeG3I0jP3g60oHs3XjP7eYUpd2DQwdO5qKrYW3jcI-fWABvaVWeG9ZwIZV9AIbxkCBmKwcajRA_9hUV5yEVGEaXDDtG1UzPeTioETWGjBMcJgONgrJ_V_rSYoKlegLnYZzlUnX56akUe3i3ovVGYxeTYc_jJ1WYwdqphOQVC5m-nNhy",
+   "trecho": "NCA designed Interlink, the Northeast's first Intermodal Transportation Center connecting air travelers with trains, buses, passengers and rental car transportation. Interlink positions Rhode Island as a leader in sustainable development by expanding public transportation, fueling economic recovery and offering future development opportunities, placing T.F. GreenAirport among the top airports in New England's highly competitive market. Passengers arriving at T.F. GreenAirport enjoy an unimpeded six-minute connection to the train station, rental car facility, and parking garage on moving walkways that transport travelers 100 feet per minute."
+  },
+  {
+   "title": "gilbaneco.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnCd5Gg3u_gMWa_0oB68WeXWX5WBLGPwiqRsX-BJBlQSY-y2CiGWGNWCSsRT0Da0QbS8X3Kp8AuQVBIMka1rNZl-oJkg0Hla02PvuIACAUUfb2G1k-JbSPucgTrqOXNmm4ivTYv3AWJ_-KgZ8JsZV2aukSOEkFJCP7rw==",
+   "trecho": "This new innovative transportation hub at T.F. Green Airport was the largest public project in Warwick since the terminal was built by Gilbane in the mid-1990s. Gilbane provided construction management services for the new intermodal facility, serving commuters traveling throughout the Northeast by plane, train, and car. The construction comprised of a six-level parking garage to accommodate commuter and rental car parking; a Customer Service Operations Building; a 1,200-foot elevated Skywalk, and a commuter rail platform."
+  },
+  {
+   "title": "RIAC Unveils INTERLINK - Rhode Island T. F. Green International Airport | PVD",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6z_aSiOab4LrrJzLVKouQuRfm4Vl07MO-MJIr2yYJASy3kDxAU0P6XazhG0kVcgIXiUUjey4ROzoC9dzqfoepNF29MxaHffgEHMxj08H2HSGwmfaZ5Kdk9-4feU0N8LKBQmUC",
+   "trecho": "(November 15 2021) The Rhode Island Airport Corporation (RIAC) is pleased to unveil the name of the new Intermodal facility at T.F. Green Airport. The transportation hub will be known as the INTERLINK, a name illustrative of its multi-modal connectivity. Students attending Rhode Island Colleges and Universities with concentrations in business, marketing and/or communications were invited to assist in branding the facility by submitting names and taglines for consideration."
+  },
+  {
+   "title": "Rhode Island Airport On FAA 'Hot Spots' List For Risk Of Collision, Confusion - Patch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9DlsBHWT02yxXrsrNEj0s8a3QaunDwWhAaJpWdxCxlXpAgrKuPbEuqTssJJhlRD_WvNcklcREcnmdvj0Rci9C6ZoK4OPZc3k5NhL5KUSMKZgxE6MJ8ymXDudTl0udXXES2X4E0-mdSnD8_HVJ3CLUZGxNt0qubKtMFmckqQ7qoHtHiEp5MxcRZ35-vCRsrYt9-7DBKlersNmxvgIX",
+   "trecho": "(March 25 2026) Federal authorities have flagged Rhode Island T.F. Green International Airport as having \"hot spot\" areas known for having a risk of collisions or runway confusion. The airport was listed in the most recent publication by the Federal Aviation Administration. The FAA's \"airport surface hot spots\" list aims to highlight known problem areas to ensure \"heightened attention by pilots\" and \"avoid confusion, USA Today reported."
+  }
+ ],
+ "busca_ok": true
+}

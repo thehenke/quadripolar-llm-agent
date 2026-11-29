@@ -1,0 +1,36 @@
+{
+ "query": "Paul Ryan budget proposal privatize Medicare healthcare reform congressional plan | Paul Ryan budget proposal privatize Medicare healthcare fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ryan's Budget Attempts to End Medicare and Shift Costs to Seniors - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFve5ejr-P6qyq9Rt9VSm2OXb3qBTArfj4oEatOgF86_R0MaO7Nzgb8ecninsrDaQGPMXeQ0hoPiVExGYxdkDQtjqa-wUbTWiDglJW78wJV_ZGodw73eSNtP-wETfgy74g8NH7RTNtmi759JHt-yLATjixrTTHIj6-sEwSkZ5HdVgopf1VNdt5T6ZEZSIObOVFZ4ClX9GrP2lCcDoNKIALol9jgOFQ=",
+   "trecho": "Medicare as we know it would end for new beneficiaries in 2022 under the House Republican budget proposal. It would be replaced with a government voucher that would be paid directly to private insurance companies. This system would double costs to seniors."
+  },
+  {
+   "title": "Paul Ryan introduces Republican budget's sweeping Medicare reform - The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhROh4HXfMz8oGO1w5kIVQijb24gHhEX-xb4uW5-csPGEG63xC3wSolzkfQo9hzpdnjouJBTsOkkpIoiSGCrQXlad72zelUCjMR2P_kP0IJJ-_8fdFFS6eXnIrv4tWOZ1v_PBpbC1lKtHGY1_XQOaBn6DNSj07-g6C3SjheXnIrv4tWOZ1v_PBpbC1lKtHGY1_XQOaBn6DNSj07-g6C3SjheYEPvGbIYGB5HtkR_kXIUl2MAH3CnL08",
+   "trecho": "The White House condemned the proposals by saying that “Medicare, the House budget would end Medicare as we know it, turning the guarantee of retirement security into a voucher that will shift higher and higher costs to seniors over time”. Bob Beckel, a former Democratic party presidential campaign strategist, called the Medicare proposal “a loser” for Republican candidates. “What he does is take Medicare and turn it over to the private sector with a government allowance,” he said."
+  },
+  {
+   "title": "Your Road Map To Paul Ryan's Plan To Privatize Medicare - TPM - Talking Points Memo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2vRlzd1nOz_vF6_UGxJoSOkPAWWyCUawbY4VY3UGstjoL2fRi1NUmXqOqFknDevG-uNwgt_1DSe_7ZO8riguWFcZIzqAdt5Ub0_kaNKaDL7EuvBiLlUtRj3nO-oXjsZIvSCdvYpcCuav9ZutVkFQOTtO3iFSEL5A8wj6RHpbTvcNdofW6UMnK7EVnvmyfzbk3SYc=",
+   "trecho": "Ryan has been pushing his privatization plan – or what he calls “premium support” – for years. It's been part of his annual budget blueprints, and it has evolved over time. The basic idea is that Ryan would give the elderly a set amount of money to buy health insurance rather than Medicare's fee-for-service system where the government pays doctors and hospitals based on the services they provide."
+  },
+  {
+   "title": "Throw-granny-from-the-cliff ad says Paul Ryan plan would privatize Medicare - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcXvwi6t8PftLDBK_WqBGdvM3PW1Y528TwSj5tVg6dnNyZfLPZhlZZm2LHkCnmz75CEgK-zdRCd0oR_mue0R_qqL3GDfdMMsX6G0RWMiiyKeDl0k6O_jzy0BwvgnZgHDxptrTLVmx4oyxVnGpqh48v7ige0-rPmzSNpTJmmyPEb6CBuvj5Qq07hp83OBnTqGhkvwxvXuA7DC6fADjgeufxphv4-nLPwbcDJw==",
+   "trecho": "PolitiFact rated the claim that the Paul Ryan budget proposal would “privatize Medicare” as “Mostly True.” They explained that Ryan's plan would leave Medicare as is for people 55 and older, but new beneficiaries in 2022 would be insured by private companies receiving “premium support” (financial assistance) from the government. While the government would still regulate, the shift towards the private sector was considered a matter of degree rather than kind, as Medicare already uses private insurance for some coverage."
+  },
+  {
+   "title": "Lie of the Year 2011: 'Republicans voted to end Medicare' - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF52t9pdsftSGl2W8NO8O4153U6MpWKVqyrREydq5yrK0dS_t8F5-lx4XjHC1OMbOT-yWRA-VQXMox7H7wSGZIMMvBfguwDxYuLDxNKYfh8ZQDdETqbyY4fio5-bNmjhB2-N8COnNirB8cM4MiRqkaFLhMyO8bQsq138K9Rnu1MKrpDvDoqjH41LMIG2WxbELFO_3Uc1dBMBg==",
+   "trecho": "PolitiFact named the claim “Republicans voted to end Medicare” as its 2011 Lie of the Year. The article clarifies that while Ryan's plan dramatically changed Medicare for those under 55 by privatizing it and providing government subsidies, it did not “end” the program. FactCheck.org also noted that Medicare would remain an entitlement program, albeit more costly to future beneficiaries, and would not end."
+  },
+  {
+   "title": "Fact check: Ryan misrepresents effect of his Medicare plan - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz-KmyiwmNOkxVyac9ielX8Xr-OScW9KU5BxKOm5XO7Ama6xeJs8PCfN_gVoSyTTPy9z9UeviNAxmO8gIY_oreYqQQTHMtwvgOXZsIz-y2ImFeNVEdY4W4Oh6PkSe-ZZzplbwalARVi8aFYgm-Wj1whhyL2CPL1bZoI_snle85BEotENKu6WS1ojO4d-jM166MH2jU56Ga0eQj-hx0pMsZ_ByDoSYuuA==",
+   "trecho": "The Los Angeles Times reported that Rep. Paul D. Ryan inaccurately claimed his Medicare plan would preserve seniors' access to the current Medicare program and not affect current retirees. The Romney-Ryan proposal would scrap the current Medicare system for beneficiaries entering the program after 2022, instead offering a fixed amount of federal money to buy private insurance or the traditional Medicare plan. However, the article noted that the provided 'voucher' might not be adequate to guarantee traditional Medicare coverage."
+  }
+ ],
+ "busca_ok": true
+}

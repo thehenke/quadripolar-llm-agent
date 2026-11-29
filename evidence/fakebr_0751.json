@@ -1,0 +1,21 @@
+{
+ "query": "governadora Roraima nomeia 19 parentes cargos confiança PP Suely Campos escândalo gafanhotos | governadora Roraima nomeia 19 parentes cargos confiança é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governadora de Roraima emprega 19 familiares em secretarias - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF10lfhDvoj3BFMj74zULHxM0PEKF9HPSWA9B9SF9Ef-n4QvU4ZSmIiyk25Dsnmyx-X-NZ9YZggKS0N97hCG8rnKVy0ArIjsMqCa6hlaW0Q7sfF2aLSkWO3dTfHwvp5hKWLZ8gstRyUPOe8Y_96KwTlNj8VSZbTrmheI5BRROXnbv4imNGMUeZEgvgmW8EC8KjNmu7GZ6h2NZCYE82cpBkCQsmoCvGAnSoTRcqcMhg2T8te1jsn0MVijl2vIp86Mw==",
+   "trecho": "(January 07 2015) A governadora de Roraima, Suely Campos (PP), nomeou um total de 19 parentes — entre eles filhas, irmãos e sobrinhos — para ocupar cargos nas secretarias estaduais. Juntos, eles receberão salários que somam cerca de R$ 398 mil. A informação foi divulgada nessa terça-feira (6) no Diário Oficial da Assembleia e não agradou nem o vice-governador, Paulo César Quartiero (DEM), nem o Ministério Público estadual, que vai analisar o caso."
+  },
+  {
+   "title": "Governadora de Roraima diz que é “normal” nomeação de parentes - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX4J1ueszSYkoBfizGL_NjjMKcSHfSTcvFVdwiuHLSx0qEjcP7_Ay2O5g_t_7iAFFR6bTiVtIoeZo8dPoVWNh8TBmzupGVcx7ImR-uFyMJdYpCqbwDZ7laAqT-MWQiypkgAdp0jZnQ0Mh96QaCPS3BkUSpxabbff0FXGiCtlhyrwpf_xW7vxpiOXvszaTkKC6UtpFqECdI2fmv_KwKfg==",
+   "trecho": "(January 08 2015) SÃO PAULO – A governadora de Roraima, Suely Campos (PP), diz que nomeação de parentes é normal, depois que indicou 19 parentes para o secretariado. São irmãos, primos, duas filhas e sobrinhos da nova governadora que estarão na chefia de pastas da Casa Civil, Saúde, Educação e Infraestrutura."
+  },
+  {
+   "title": "Governadora de Roraima dá cargos a 19 parentes que custarão R$ 398 mil por mês - DCM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEelfZLJC1M9Wl_YZRCGV_ZL-B48dSS6krGJPBBiNtMfljDkTMnUl7gc44KXHAdpYqkA-WF26dAJNQZws4NBEvVO78SpI8CphU_Sy2CLDtJYkF7RCFN4BJg3pPWfE857-1ME6c1_sV4jOrSeHGRR03p1wkpVoQGlv-rXRHvB7Vx6N2uoX_ZULYHMFX5-__qbw6ue-lMN6V5zzFBq1-ONWSwEuhC4Ss8W6gZSp5znrcBF-mv9Sg9ti7vVz8GPA8=",
+   "trecho": "(January 08 2015) Do uol: A governadora de Roraima, Suely Campos (PP), nomeou 19 parentes para secretarias do Estado, dentre eles suas próprias filhas e uma irmã, com salários que, somados, custarão R$ 398 mil por mês aos cofres públicos. O MP-RR (Ministério Público do Estado de Roraima) pediu que os parentes indicados pela governadora sejam exonerados."
+  }
+ ],
+ "busca_ok": true
+}

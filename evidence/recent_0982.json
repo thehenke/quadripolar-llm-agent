@@ -1,0 +1,31 @@
+{
+ "query": "ONU El Niño 20 verba solicitada US 202 milhões 9 milhões pessoas | ONU El Niño 20 verba solicitada US é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "FAO alerta sobre falta de recursos para combater El Niño - Notícias do Planalto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcTvX4Ob6PcQGOZFyPvyZIJndEZtPQKFgLWwDyYtC3j_AEdkBSDLFAN4cMWRrTCEqOw_fvdnpAZ9eTDnipWxrIm33zmZY-Xo04gwlQDOveMxMsbyEUzMQ7gPgVT8hfH8Ijo5mJH5kP_bXfx_nzfr2zP1Bm77plUk0cYDUcYpPLeMv2BSIAjBXkPWpZn4GSZZ_Fnd4sgA==",
+   "trecho": "A Organização das Nações Unidas (ONU) recebeu somente 20% dos 202 milhões de dólares (R$ 1,05 bilhão) solicitados para se preparar para as crises alimentares que o fenômeno El Niño pode causar em 22 países, afirmou à AFP um alto representante da FAO nesta sexta-feira (25). O Programa Mundial de Alimentos (PMA) e a FAO fizeram o pedido para ajudar aproximadamente nove milhões de pessoas."
+  },
+  {
+   "title": "ONU quer proteger 9 milhões de efeitos de um El Niño extremo este ano - UN News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZfNR4Az3yTJPEzFhN2lCDKRUO2huMbU-XC6q4t2MMkvtHq0kVFpjff6YBYLSjnm1a4uZWqaiZJcLfkrsJQQnuEyEJevnXbtTGUdD8liYCMHruEV_JaM-zs7bZ7F4-ZFvNytwFmcg=",
+   "trecho": "A Organização das Nações Unidas para Alimentação e Agricultura, FAO, e o Programa Alimentar Mundial, WFP, solicitaram US$ 202 milhões para proteger quase 9 milhões de pessoas do potencial impacto de um forte fenómeno climático El Niño, em 22 países prioritários de alto risco."
+  },
+  {
+   "title": "ONU recebe apenas 20% dos recursos pedidos para enfrentar efeitos do El Niño",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3R0fHWBQC8BeoiX757E85mWxgr5zlig3LYMEVx2LXfeYRdt-2DABWIWMG7zSfFLouQqFQq48tBRLiI419E_T0qVTqpegmX2NHC46y4QY15OpO4XgHknYVpsiREWNWKg61D5d7ewgibTMry7hgDawdFPlkUEYe5dmPJgf0jz--mhTMpZnXNvkdAHLjS8P9UhkQbseqbczCWiO02bse9ZTq0j25qAGjSzg=",
+   "trecho": "A ONU recebeu cerca de US$ 40 milhões dos US$ 202 milhões solicitados em junho para enfrentar crises alimentares provocadas pelo El Niño em 22 países considerados de alto risco. Os recursos do PMA e da FAO deveriam apoiar quase 9 milhões de pessoas diante da previsão de secas e inundações."
+  },
+  {
+   "title": "ONU recebe apenas 20% dos recursos pedidos para enfrentar efeitos do El Niño. Vero Notícias.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGenFrRKnsI8ngkpvaCjef0yjmIJzhOeHapFDYbi7YyZ3y_rHGLtJzQ3Cy9qZKSYZeFLAGQlbEQJoZ6ZzZ8aL1nnHPuO37kvcuoOSDC0-b6mDNkvDqszEbRBJVe6ri7i1llKa_BM0wNnH1Q2yIHqA8Fz_ZF2QH9kIts4DbYX9iWOZNEoj4zSkVxkXYURkDMENkkDDAfDXQdENBMKNzPb1R5iC9w5xPOObH",
+   "trecho": "A ONU recebeu cerca de US$ 40 milhões dos US$ 202 milhões solicitados em junho para enfrentar crises alimentares provocadas pelo El Niño em 22 países considerados de alto risco. Os recursos do PMA e da FAO deveriam apoiar quase 9 milhões de pessoas diante da previsão de secas e inundações. Mais da metade dos países mais vulneráveis está na África. A ONU alerta que a falta de financiamento limita medidas preventivas e pode elevar os custos de futuras respostas humanitárias."
+  },
+  {
+   "title": "ONU afirma ter recebido apenas 20% da verba solicitada para enfrentar efeitos do El Niño.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfd3QEMRGOp9kcnWxstwVn0e7UWwa3YBUhAFy6-05-Ud8IdCKXr4HeuYRcsOAtZqioWpLEiw5G1G7RdJ7SEJLt_sQIHazUk1Qj4i9sAZTzcfqoCCnu2IdLcEXln8LjENRkwnEtszyns78lIqtif4plzpiP60cm_N34qvLRoR3a_GZd_PVVaKJcRTVTefOFslUHvukU8tyiOa_vjXVTlyWFt5UKBFVuAOGIjUcvQWKiFt5Lffa5Rx9C5PF2Vvvb1_sM55gH-7dtAjw=",
+   "trecho": "Diretor da FAO afirmou que entidade solicitou US$ 202 milhões para apoiar cerca de nove milhões de pessoas, mas recebeu apenas US$ 40 milhões."
+  }
+ ],
+ "busca_ok": true
+}

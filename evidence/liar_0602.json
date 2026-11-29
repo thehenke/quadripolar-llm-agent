@@ -1,0 +1,36 @@
+{
+ "query": "job growth lags economic growth historical data employment trends economy | job growth lags economic growth historical data fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "2026 U.S. Job Growth Has Lagged Far Behind Optimal Levels",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9oXohvs5SHYO8fFu2RH_0II1HuYMeybzs4JmuZkw2SDXJajePH7Or58rnwCsIyXcFz6zbbEJkXMpeOPq7En5ypjMVw0SqcauCQLdRmQjUYJXk6Eub0OjDB3iX6ZqFYGdgcgT3l8-0uzKwrkXIMMteRQkIHApLbEetqr5g3SXCYf5uMNjCMCyncWH1Rcw8Rea7AbHKKiifhhfM6qgY",
+   "trecho": "The U.S. economy added an average of 31,000 jobs a month from August 2025 to July 2026—a pace that hasn't kept up with population growth. July 2026's employment-to-population ratio (EPOP), the share of Americans ages 16 and older who are employed, fell to 58.9 percent, the lowest reading since May 2014, excluding the pandemic era."
+  },
+  {
+   "title": "U.S. Job Growth Slows at the End of 2025, with Revisions Pointing to Reduced Momentum",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENArFJ0tLTSS3UWXsnbddqY_H6BSLvAs6iwg0Acj_3QgO9_qAjBqmKrWNtLqipmvGRyxaXHLbiw1mzjRGHBThFkeZGuVvk8DMhH6szqvdHHzlJQXeZUF3ec_VuvRrus807uiwoUuwp5h6mxQ4T_4h7SGfwBmotBWN4UnB-9rAJdyBAoj_i4j4sfjMc4YwUIzMIXT2ZRxPNy1tJCET3evUO7nkw-lE=",
+   "trecho": "The U.S. economy added 50,000 jobs in December 2025, well below most economists' expectations and far under the pace seen earlier in the post‑pandemic recovery. Job gains in 2025 totaled roughly 584,000, making it the weakest year for employment growth outside of recessions since 2003 and the slowest since 2020 overall."
+  },
+  {
+   "title": "Flat Job Gains | EPIC - Economic Policy Innovation Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU5aCp8iCeg624zzruwgJM0e36_1fQvW2EvuBdl1tP4QP49WKf2foGPjL3_bmLWYyyjR8JKFC5PQMnmBMvBZOzIRqYxO4bZrdy-zKZSlAzhNLRsipKGHa8blbVh8nBM3sAow3NuE9I6rXuBfvBNfZK-A==",
+   "trecho": "The final revision for December laid in place the verdict on 2025 job growth: non-farm employment last year was the slowest non-recession year increase since 2003. Total employment grew by 69,000 last year (not seasonally adjusted) and by 124,000 in 2003."
+  },
+  {
+   "title": "The Great Jobs Deception - R Street Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLUjDFBfbVuTO-ww9nYIxtr7Cs608qGnqnniovL_KbQTJtAaAWoSfCfszPkzgvB6uSx2BsAo9F_qmXvhXdR9PXxxSp7KTHKw2EotD8KILasfofDUpCXYxlG-F0nBasMez2mtRUAASXxxxQVF-k_pW5HCQlw4cVFQ==",
+   "trecho": "For the 24 months from June 2022 to May 2024, the BLS monthly new-jobs totals were downwardly revised 18 times, while being upwardly revised only six times. In terms of magnitude, these monthly downward revisions averaged 47,000 per “down” month while upward revisions averaged only 29,000 per “up” month, for an average 24-month net revision of negative 28,000 per month. The article discusses how initial job numbers often look stunning but are later revised downward, receiving less media attention, calling it “The Great Jobs Deception.”"
+  },
+  {
+   "title": "AP fact check: Trump's claims on 'record' GDP, jobs and the Russia investigation - PBS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeNKn9I_Alomv8PPX1cWgL00s9nzhhKXkqtzva5HoCpSYnoSDfdBUmFRcigCYIfTsxzASQMX3LCYfew6ai9mcfW0ibMoOJ8agR98xD848CBxZGiNV1Oljn4hU-MDjYLpaBCP9dx5cHjliwX8XsPtnLd8CugWQXQHo1i1Fd6NEguAC3_Rz0iFRdzJBSH3jZVL9EgP8_J3WCjbVG3PyFXvUDaL5tbJS3uQRNTnL7",
+   "trecho": "President Donald Trump is distorting the truth on U.S. economic growth and jobs, pointing to record-breaking figures that don't exist and not telling the full story on black unemployment. Here's a closer look at his claims ..."
+  },
+  {
+   "title": "No Evidence for Trump's Claims of 'Rigged' or 'Phony' Job Numbers - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNCZV4Hzu9w2ANP9WIXjhnxcMplTge4FszVRhM-zH3eBU8Mol20z0n9YWcNe1fcRELnUPaXlVbrdCsNXnbNsktdN1fld3TJdV4dQQc3F3ga1yycJMVSyRx3Tr0oR-EA-TZvJlwSrOvkVYS34N3nsvJ9wth62-AJfLU4J2iRrBgmnq0quAimWPPq1ljYnk1pXW0m44YMePilpyZ",
+   "trecho": "In remarks to reporters on Aug. 1, Trump said he fired McEntarfer because “I think her numbers were wrong,” calling the BLS job statistics …"
+  }
+ ],
+ "busca_ok": true
+}

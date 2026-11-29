@@ -1,0 +1,36 @@
+{
+ "query": "Engenheiro irregularidades prédio desabamento Penha Prefeitura São Paulo defesa negou | Engenheiro irregularidades prédio desabamento Penha Prefeitura São é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Engenheiro diz à Prefeitura de SP ter visto irregularidades em prédio que desabou na Penha - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMLEqtJVOFYEz4T0bK1-LqkzyFrDr1LjRQD_DbtIiu7svD-KtGN5Ga3FZWLNohQy89vbn2Z7Qa2Ci2TO-lvA5N2k2OgxKcEBcdhE2Q_0s0_CiOBv5vm5hZeWDo-VLGTqugI4Ml80gkbYjNJ54x-xV2Dry0ryYWLeUp74-IjdwD3heVnpGjzW2gzsJ6HGGzah0D1GX3X-waqLOPlXr6CdWHelwjFI7OCiit2T3fhNHsUOOaYONB9GFKktWcsyqiEtaOhOJ6CUtDiz9D2Uw=",
+   "trecho": "Um engenheiro civil relatou à CGM (Controladoria Geral do Município) de São Paulo ter encontrado irregularidades ao vistoriar no início do ano um imóvel em construção na Penha, zona leste de São Paulo. O prédio desabou no sábado (12) e deixou seis mortos."
+  },
+  {
+   "title": "Fiscal afastada após desabamento na Penha nega ter dito que prédio havia sido demolido",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzPBmDRxM20pEuHucWZVCHlSsVCOQQeSKHpmsdpJqrP6CZcQT5djlgefyX1NAftziD68CljqjJNtN_KGkN4Y768rq91hsXgXkkW9e-mLV4g1qtrVGSlptxTj9Z_yAYe4l5ZVlcUnoANvzCwFXkmybUspC4dOW7bizDRn0KkXQ3071XKkk3E6eevM05ElpvDxVPTUeehap7LHIq5QBasy-luKsFlC5pnU-RyDehEgGDzh5gINXxUx1yZ47U4ed6-KeZNDOXE1s=",
+   "trecho": "Uma servidora da Prefeitura de São Paulo contestou a interpretação feita sobre um relatório relacionado ao desabamento de um prédio na Penha. Viviane Rodrigues de Palma foi afastada por 120 dias e decidiu se manifestar sobre o caso. Ela afirmou que nunca declarou que o edifício que caiu havia sido demolido."
+  },
+  {
+   "title": "Prefeitura de SP pode ser investigada por possíveis falhas na fiscalização de obra que desabou na Penha - Revista Fórum",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0fb3HR8qtkLhgJc4HK-JPSEiPEBsnPQS5noyD2eNoJvNzzzTznMblnPrMZny5zCCDFw3o9tPXpjpEXvuMrObfZZJ42i-bxSTUSUaA4XYgj2r3dW9CZ0eCDTdWr3vli85GKXj2czhU0-rl7m7GEMEMwBqYW50jkjeRP7wbaty_BLVedsvHKmF4",
+   "trecho": "A deputada estadual Ediane Maria e a candidata a deputada federal Natália Boulos, ambas do PSOL de São Paulo, apresentaram uma representação ao Ministério Público de São Paulo para apurar possíveis falhas na fiscalização pela Prefeitura de São Paulo na obra que desabou na Penha, Zona Leste, no último sábado (12)."
+  },
+  {
+   "title": "São Paulo. Um engenheiro civil relatou à CGM (Controladoria Geral do Município) de São Paulo ter encontrado irregularidades ao vistoriar no início do ano um imóvel em construção na Penha, zona leste de São Paulo. O prédio desabou no sábado (12) e deixou seis mortos. Ele, à época, havia sido chamado por um representante da New Home Construtora, responsável pelo empreendimento, para realizar obras no local. Fabio José de Oliveira esteve na Controladoria na sexta-feira (18). A prefeitura faz uma investigação em paralelo à da Polícia Civil para apurar possíveis irregularidades na construção do edifício na rua Tequici. Prédio de concreto desabado em área urbana, com escombros espalhados. Equipes de resgate e. Investigação busca definir a responsabilidade de cada pessoa no desabamento do prédio na rua Tequici - Allison Sales - 12.set.26/Folhapress. Três responsáveis pela empresa tiveram a prisão decretada. Um dos sócios está preso e um casal segue foragido. O advogado que atendia o trio afirmou ter deixado o caso. Em manifestações anteriores, ele negou irregularidades na obra. A reportagem não identificou a nova defesa. A polícia apreendeu computadores, celulares e documentos nesta quinta (24) em endereços ligados aos investigados pelo desabamento. Batizada de Operação Ponto de Ruptura, a ação cumpriu mandados de busca e apreensão em imóveis na zona leste da capital e em Guarujá, na Baixada Santista. A Justiça havia expedido oito mandados. Segundo a polícia, o material apreendido deve ajudar a identificar possíveis omissões de quem participou da construção, das vistorias e da autorização e liberação do imóvel sob responsabilidade da construtora New Home. Uma servidora da Subprefeitura da Penha também é investigada. Segundo a polícia, ela atestou a demolição de parte do edifício, o que não ocorreu.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdEB7aFDK6WNgUOdB5JcYeWTzxfpa78lsaScyQuoiYh9LNb8yzeCxyHVFpgRPcgHfbNQTbUdaOx31i32X7PDKcd0ZP1_KkkiUxogb0OKWjzOyGXV8vN_BngNHBfydJIRAolsScbEr6eYTz7cjpx3Wq2f0ttv21lVdUa_jMeo9tqZd6KpFgU7sCfYArXAAA6k_283-M1rYBHh7WclfWP_nRrxx_flUURSAseZ5BrpRnW6hqLkALHapvkcLw13Btmr6jwOvHrLK47Qdyepo=",
+   "trecho": "Um engenheiro civil relatou à CGM (Controladoria Geral do Município) de São Paulo ter encontrado irregularidades ao vistoriar no início do ano um imóvel em construção na Penha, zona leste de São Paulo. O prédio desabou no sábado (12) e deixou seis mortos. A prefeitura faz uma investigação em paralelo à da Polícia Civil para apurar possíveis irregularidades na construção do edifício."
+  },
+  {
+   "title": "Prefeito de SP aciona Controladoria para apurar laudo de vistoria de prédio que desabou na Penha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1drJZ6nooRFNHVoGCKgNytYLc8_NftZRV7p5-DuOlotiRVpm2jyLUQOzawHEew9_Q6cGXTS81Sgvyr8jLzgvo5310TY0ztSWAYDPjfuKzFy5P0rGvuBeyUkPo9kBu-qW2JVaaJg==",
+   "trecho": "Em pronunciamento oficial à imprensa sobre o desabamento de um prédio na Zona Leste de São Paulo, o prefeito Ricardo Nunes, anunciou ter acionado a Controladoria-Geral do Município para instaurar uma apuração sobre o laudo de vistoria assinado por uma servidora de carreira da Subprefeitura da Penha. O prefeito explicou que a documentação apresentava termos dúbios em relação à demolição da estrutura anterior e à autorização para erguer o novo prédio de 11 andares."
+  },
+  {
+   "title": "Engenheiro que vistoriou prédio que desabou na Penha identificou falhas graves e risco de colapso",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAtsvBQXrGCwrybi-0cRAvBncki4QMnWYBmmehTKJvxHR2viPGFb9UyR-_Rb4OdN7aBOkxzenHuWYlyV2X7-Sb47Qq-k7b3xDGq-RfZp5r4q-ZZ6QbaJNFFVFnWpT1AP8qZlsuhsEpp1B1qDbF4Ib6A6CjqBhKcGgZEdWo-YKRVJrV_AiaHFjDBO5_zldXNhhawY5kwrqu6mp3DUiwrNwPMHZaNuAEz3p9v-RXf1iwu2VEcUHk-8b0qpdYng==",
+   "trecho": "O engenheiro Fabio José de Oliveira, que vistoriou o prédio que desabou e matou seis pessoas na Penha, zona Leste de São Paulo (SP), identificou falhas graves e risco de colapso na construção, conforme depoimento prestado à CGM (Controladoria-Geral do Município) de São Paulo em 18 de setembro."
+  }
+ ],
+ "busca_ok": true
+}

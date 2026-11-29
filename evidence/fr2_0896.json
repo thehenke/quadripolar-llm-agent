@@ -1,0 +1,21 @@
+{
+ "query": "Venezuela nova Cuba Constituinte Maduro ditadura leis nacionalização estado controle | Venezuela nova Cuba Constituinte Maduro ditadura leis é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso vídeo com medidas impostas na Venezuela por 'nova Constituição' de Maduro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdNms050YFYrxpUQ5FQTiudo0OUpnsT-MK2ANkBE32KGctCrQqkAow9u3_MotTQOlIevfGi4WyhdFMjtinupCyfwMTmpMT46s-6Vx4kyUdpLvLZqu272OuOdCzDGII8sCueJpy3HsXiA-znAEZikxqfMd1JsDLrUUwM1GpmXr2VsCdQgAjF8LLiOKrvwv-paIW0JVvGPBwHEcXI40yB0Yx409kM0-ZEU_WjQ==",
+   "trecho": "Assembleia Constituinte foi encerrada sem propor nova Carta Magna; itens que aparecem em vídeo viral constam de postagens nas redes sociais desde 2012."
+  },
+  {
+   "title": "Herdeiro do chavismo, Maduro endurece regime após acusações de fraude eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdoRhfTfxqUSALEy1LLcf7v0HBuO37G1S6RnN6BznA-lh8MmHPOcIC6VF1hNFwlt4T5kUe8lVg_gr4GlIdZ4BCIj342VMsgjrUaXUDAc0z6IvkpvITWAzK8svjhTXLWw42LfzIeWI=",
+   "trecho": "Desde que viu diferentes classes sociais saírem às ruas para afirmar que houve fraude na eleição, Caracas ativou um modelo sistemático de repressão que transformou a vida no país."
+  },
+  {
+   "title": "Venezuela sem fake news - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF-LWswcpId8ea5QielQmukU-dpQg1ikjrsNK9-UBwcDx7jy3O6K5Zcb3lbyZL1hMN00Jz1LafwsquqREA1yyRDRuKs-__BgIaRWqw9dhlFXwAC2UlGIyvJyUXbDSzpSa-AXcyJ-U=",
+   "trecho": "A jornalista Marsílea Gombata, do Valor Econômico, e o repórter freelancer Yan Boechat falam de jornalismo e Venezuela."
+  }
+ ],
+ "busca_ok": true
+}

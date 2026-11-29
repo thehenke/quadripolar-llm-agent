@@ -1,0 +1,21 @@
+{
+ "query": "McCain said no higher fuel efficiency standards cars | McCain said no higher fuel efficiency standards fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "McCain has a mixed record on fuel economy standards – PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1qD5ONwRRpAV9AKxejQRBUv_Jt-1Pb0yaBTilvZRtrzlilIDqNn_Svps7VhCtVJ8birgV9EXgh93fuo3Dk3yJE-DMUicEeuITUZzGh_pzYCWDb7Nd28Gflp8Q0s6WBnPIi1lhsCH4Y4TpC5-THOK4BVQM7gKZ2Rxw_tQwaLmT_0WncEusUYOEoP3ThxFldkPDJkV6QA740hsVPxvn69p3NmeFty3tVws1",
+   "trecho": "In his acceptance speech, the Democratic nominee painted Republican opponent John McCain as an opponent of energy efficiency and alternatives to oil. “Washington's been talking about our oil addiction for the last 30 years, and by the way John McCain has been there for 26 of them,” Obama said. “In that time, he has said no to higher fuel-efficiency standards for cars, no to investment in renewable energy, no to renewable fuels.”"
+  },
+  {
+   "title": "Romney Campaign Press Release - Research Briefing: \"Automakers Don't Deserve McCain's Disdain\" | The American Presidency Project",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5_bwDEmJ57CfWDHdy8IIOXB0Avr838ZcIpLt_ulCeaS-Ff97qYy2_Ye_L7tU_KtbNydpSvIIut5JUPSo9yl1F3aNcEdiERiSK_c5f9-s4RuLrimQa2fsVikjuodTpgMkNazGWubVeR5470UEah1Y4rxzBIQZQC7Iy7UANvX2d0_d-5IZh3sBQ25nzqUu2K62YXis2vq1J-YGDMZxwuSI2BeTmcKrXBihL2A2BOBIsBu5DlxrBWpuZWWDZK_A=",
+   "trecho": "As for CAFE, McCain is correct in stating that the industry has fought hard against higher fuel standards. As a senator whose job it is to protect American interests, McCain should join them. CAFE has cost the jobs of American autoworkers.\" (Editorial, \"Automakers Don't Deserve McCain's Disdain,\" The Detroit News, 2/27/03). Sen. McCain Has Pushed For Ever-Higher CAFE Standards, Without Regard To The Impact: In 2002, Sen. McCain Teamed With Democrat Sen. John Kerry To Propose Higher CAFE Standards."
+  },
+  {
+   "title": "To Detroit's Dismay, McCain Proposes Boost in Fuel Economy Standards",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIlD963O0H3EpJX_OEol4fpAbpwJex8zCZs4zZudB7nuSVbfuPvfMEhaLiOulE2GgxHjB-YTh-GzgEZbzfTnTFi4WhcryxcrPCQtIuGPszejyTUd6YTfuEUx26AkrW0hFDWQpvlmcJ3aS6A-1rj9o_xaLj3m2KGkWj_VgPjFE8jhknkkCyBQ-ZY-PIrEhAWlWnITaUJRg3KEzmujkItg0e8yY=",
+   "trecho": "Senator John McCain of Arizona, the ranking Republican on the Senate Commerce Committee, introduced a bill on Feb. 7 that calls for an increase of up to 50 percent in automotive fuel economy standards by 2016, according to the New York Times."
+  }
+ ],
+ "busca_ok": true
+}

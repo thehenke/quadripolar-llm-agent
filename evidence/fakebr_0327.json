@@ -1,0 +1,21 @@
+{
+ "query": "MTST invade prédio Presidência República São Paulo acampamento Avenida Paulista cortes moradia | MTST invade prédio Presidência República São Paulo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Integrantes do MTST invadem prédio da Presidência em São Paulo - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtbP5SDugLV-Zn-LxE8KbvREqkL0z-KUBqhBvNXH58a1VoAKi95GESTrk_Fmdib-wIv-tB6rvaARG3ZcyAfpb34niHZpJtOHHez2Rmbo7mqe4_7mWFd_p4R1K8DsOkHUcAQDd21MfFrpafOsmQPFLEIApcJm_wCbEw7ZHb1Uw6oGn2CaSbqztMng4sj3j-OyVbc9e-n867XkmkRi5wZgQ_EYuTcLj3fzqQFVeAcz4lDcEQ",
+   "trecho": "(June 01 2016) Integrantes do MTST invadem prédio da Presidência em São Paulo. Manifestantes e PMs entraram em conflito. Confusão teve bombas de efeito moral e prisões. Em São Paulo, integrantes do Movimento dos Trabalhadores Sem-Teto invadiram o prédio em que funciona o escritório da Presidência da República."
+  },
+  {
+   "title": "Sem-teto invadem sede da Presidência na Paulista - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlO0UmN0MpRaB8pFq4n8_UeNWCCR5eTujvdBAZXfzGVVa7MrBeCsREHMB50dj_cigz9_udKUPOhmHLv-7QhImYd-OKC-mRxP0vyF438py6_0W-1KNoHkgOWmiZPE15mWkIFXiW-w==",
+   "trecho": "(June 01 2016) Integrantes do MTST, movimento dos trabalhadores sem teto, montaram um acampamento em frente ao prédio da presidência da república, na avenida paulista. O ato é um protesto contra os cortes no \"Programa Minha Casa, Minha Vida\"."
+  },
+  {
+   "title": "Desmentindo Fake News: nunca invadi a casa de ninguém. #cafécomboulos #Boulos50 #ViraSP50 | Guilherme Boulos - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhZdqP7Pe_KeeNNMVvrQsN7XCVicx-f_mzmA7Hure-KO0unJ7FnUhQEAbOjQlN5vWdUQaF-fMp3rgodyNHUCVwURr_2ku5X5mC_mrfPWYoRjPnNI-_HMAmyixkzljdd2GWDLULl0yd3bSOAAy8GnlzwvYKrqcZaJVxyRW2PO6cJtXxcaYu4dtiIDrNGi7Nh0G7",
+   "trecho": "(November 21 2020) ...o mtst ao contrário do que diz a fake News nunca. invadiu. a casa de ninguém..."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Ampliação Via Dutra Grande Rio cancelada governo obras 7 concluídos trecho Seropédica | Ampliação Via Dutra Grande Rio cancelada governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio deve ser concluída em um ano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnFQvEwc5fP3RvS3vImq-MhuoLEMfcCO1z_PI12bV0bTwtb5vws1sCZJGh5DwEQPDG_ToQ4E_wC4ffyxBGX87uS-AQMcZBNspqsnLX47L4F2aYC9uM_7Gpa0HH4PpMup1aGJQsqNr1CIVNc-tuQh53RIRNtI1E0JD93J9FqHZuShwKGdIe1p-KL8Dv5MTOCUOnUtWiUHZBrsZOECesDBtsi_XVDKy3kJM=",
+   "trecho": "As obras de ampliação e modernização do trecho da Rodovia Presidente Dutra (BR-116), na Região Metropolitana do Rio, serão concluídas até setembro do ano que vem. A informação foi divulgada pela concessionária Ecovias Rio Minas. As obras, que já estão 70% concluídas, são no trecho entre Seropédica, na Baixada Fluminense, e a cidade do Rio de Janeiro."
+  },
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio será finalizada até o próximo ano - Paraná Urgente",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIRZuwEZiPYuLvrTFv5i2LumVQJPZqK3COj_d23vE2uPNjRf8EMbkjkser-MUppVBVnwjtQPo6PJIPK5hKGkkxfZBgR-SJ1H5iFJJDFKNopKY6hZtx-ezcje99hgqxgwX0qucB4Sy0oWBv1YlRP_X7QwX5LAhWT_c7_cLeAqRgJpJH5dla1HTGyJnOapNY6pIgG21eoU1WImgkEURN8ekbrGcjUAL0SN1L",
+   "trecho": "As obras de modernização e ampliação na Rodovia Presidente Dutra (BR-116), situadas no Grande Rio, têm previsão de término para setembro do próximo ano. A atualização sobre o cronograma foi repassada pela concessionária Ecovias Rio Minas. Atualmente, os trabalhos atingiram a marca de 70% de execução no trecho que liga Seropédica, na Baixada Fluminense, até a capital do estado."
+  },
+  {
+   "title": "Ampliação da Via Dutra no Grande Rio deve ser concluída em um ano - Toda Hora News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCUgJpDkamlYDOvdCd4EElbDKY4trpGmt3WhW9rYX_bizcfExXgCifOKn1g70P-Pncsrn60uM0ziWiAH6xcxWAqWNHSvGKvBGFQZlBdbNEmR7DtTlOl42H2f446uhGS7Howl-6YvOC68FW9znLrR26eo9Hn5ioFnzXtTmJ4hML_VgcFpDV3rcupitiWnXyzTZ7gDjy5RU94u0-9nB1oY7e",
+   "trecho": "As obras de ampliação e modernização do trecho da Rodovia Presidente Dutra (BR-116), no Grande Rio, serão concluídas até setembro do ano que vem. A informação foi divulgada pela concessionária Ecovias Rio Minas. As obras, que já estão 70% concluídas, são no trecho entre Seropédica, na Baixada Fluminense, e a cidade do Rio de Janeiro."
+  }
+ ],
+ "busca_ok": true
+}

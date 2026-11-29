@@ -1,0 +1,36 @@
+{
+ "query": "Butantan insumos produção 4 milhões doses Coronavac IFA China Guarulhos PNI Ministério | Butantan insumos produção 4 milhões doses Coronavac é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SP recebe lote de IFA para produção de 4 milhões de doses da CoronaVac | VEJA SÃO PAULO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQEGPVBcLb3SE9WLqt9UniuM1HhqTU7SH7XpPWXV4i7jRdhnaUE0cdlqr1EZ3IyvVFf8Pk74qkRbFedpVG6pCqj7wN_odNBQoyQO2ce33n9t7nSwwHEvY2xlqXtYbKvGZhmqAlrVu4SjL-6y0HMNL4ClhlMiR650bXlgitunXKfQ_LfgPJOLOy8SaDVE2OdVqxm0sQqcOOdNKVkUxBC3HN7nLzVg==",
+   "trecho": "(August 02 2021) Chegou a São Paulo noite de domingo (1) um lote de 2 000 litros de Insumo Farmacêutico Ativo (IFA) que irão viabilizar a produção de cerca de quatro milhões de doses da vacina CoronaVac, contra a Covid-19, destinadas ao Programa Nacional de Imuniz"
+  },
+  {
+   "title": "Butantan recebe insumos para produção de 4 milhões de doses da Coronavac - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7jGrOIxb7yTxBTEhsaOrqlNDNRgp3O8pRlFGxyKIwE7YcX7F5sc2LLlwUoyXRAG5h9pVQvdR1Tr7LhoepebjN1oDUbmThKg7O1CYqacD8F6kGCiTQdXtyyEEl2YFYU62pxLgFkWPtR4O-ZiEJNteg8ulV04BCCKI7rdgus64yV3mBxoVj44fNvyay1anlXIIUeQ_TtJZmQt0BW85BjQCQnwYpYPUdyw==",
+   "trecho": "(August 02 2021) O voo com 2 mil litros do Ingrediente Farmacêutico Ativo (IFA) veio de Pequim, na China, e pousou no Aeroporto Internacional de Guarulhos às 21 horas deste domingo. Os 2 mil litros de IFA irão viabilizar a produção de cerca de quatro milhões de doses da vacina Coronavac contra a Covid-19, que serão destinadas ao Programa Nacional de Imunizações (PNI), do Ministério da Saúde."
+  },
+  {
+   "title": "Ministério da Saúde recebe mais 4 milhões de doses da Coronavac do Butantan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiAU78vilGlSIXXE1IoPl4o9BaINiXnhYZAUhIChnwkt-aDpA1YG4o0pNYSwh8BCZX94JTaDspqfqFHvxRRdCiyg6TsdBvpVfEpbqTdEGO-VIiRftT9FfVulMBgVzVO1pwnYoHdrxBsS3GK6gUwQFmJrSmVJtgOE96sRRjBkBu7ZRybhrVNZORBjLMfZf-sEvcIYCyGR9tKUHhTdwmEwfY58SrCNrt9h0m3Dn1",
+   "trecho": "(August 16 2021) O Programa Nacional de Imunizações (PNI) recebeu mais 4 milhões de doses da Coronavac nesta segunda-feira (16), produzidas pelo Instituto Butantan. O Instituto Butantan produz no país as doses da Coronavac criada pelo laboratório chinês Sinovac."
+  },
+  {
+   "title": "Com atraso de insumo, Butantan adia entrega de 4 milhões de doses da Coronavac",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjm1wQOWfvggQJPVVlUWkC01qvu1HR1GSOaRE2YrJjKD_n44AFUWzNUmK6W-0w_By1x5oA-2v_OqexbNeyxXy2Fuszu9WvHDY8-cF2oexafN-vHpjGLkHcRdQJAXL2j_muYj_4-ObYEri-9-YUjNmC665v565IYd6NpvvvJgLMO61MaafOp-L1OdEXZwMMR6RGKZDMkkPE6eeOqQDY3JXI0vvO_4g-z-1amyM=",
+   "trecho": "O Instituto Butantan confirmou nesta quarta-feira (28) que atrasará o cumprimento do contrato para fornecer 46 milhões de doses da Coronavac ao Ministério da Saúde até o fim de abril. Ao contrário do previsto no acordo assinado com o governo federal, serão disponibilizadas 42 milhões de doses da vacina contra Covid-19 ao Plano Nacional de Imunização (PNI) até a sexta-feira (30)."
+  },
+  {
+   "title": "Butantan suspende produção da Coronavac por falta de insumos - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJwb95VRFPHvKifHoWynDOGG8TOiggOhiG8GaBqCSi6YoWN29Uhe3Aie74BNUqCSjYuyF6sXLMWQ-ofjdod1WJmBhWrf4QmJ3S-mFb80eaDGQzDq3Knb6MrWvxysdx85MxuJbyVzNFPcgjtSB1fhx5R0C7JGFvFK5f0EEqlrMpRT9muTK1IBQmwfPsY2_jdoty0tob6L_ZTdEN",
+   "trecho": "A produção da vacina Coronavac, utilizada contra a Covid-19, está temporariamente paralisada pelo Instituto Butantan por falta de matéria-prima, disseram à CNN três fontes com conhecimento do assunto."
+  },
+  {
+   "title": "Butantan suspende produção da Coronavac por falta de insumos | EXPRESSO CNN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK97OIjPDio3qFkHHJVg9lfAWX9pQOMfZ5KJYOc9lLD6rot_wVK9i37E66Kb-F7LhPu4BReALz2aevGEKru99dswP9Pwjzs_OyCQ_CIhYuJsBci1BVvwJBjMUSVl6MPFJS7PmusQ==",
+   "trecho": "A produção da vacina Coronavac, utilizada contra a Covid-19, está temporariamente paralisada pelo Instituto Butantan por falta de matéria-prima, disseram à CNN três fontes com conhecimento do assunto."
+  }
+ ],
+ "busca_ok": true
+}

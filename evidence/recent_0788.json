@@ -1,0 +1,21 @@
+{
+ "query": "candidatos presidenciáveis encontros trabalhadores empresários eleições Brasil sexta feira | candidatos presidenciáveis encontros trabalhadores empresários eleições Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fato ou Boato: Justiça Eleitoral desmentiu as principais fake news sobre o processo eleitoral em 2022 — Tribunal Superior Eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaLVmrpQ35wTebx-y9V5wU2jlRDXaepSZ2lcez2xDu3yh7XmkCWxwplp5jL9DwqZs7TXwcfZCA0qWvwgWQEfwufhroaVIOF6KE-8f-HdrCdWICKGA2mZ6F1FmJt8ULM6CNOheri5YObMxw_7aM1-nJ_NDAU0iK5njz9CoHe_Zdwuk7BHUQ8tkLS89_xYkXTa-Tbo1xatEzFOL6pIHDYcgdfb4kdIOM1F8HApTNsNIjyG0_-XEuowM-h5P5ZzUGY6qHJ1_7IMf1db5S0obgs56KqeWvRmQ9KFPc",
+   "trecho": "O primeiro turno das Eleições Gerais de 2022, realizado em 2 de outubro, e os dias que sucederam o pleito foram marcados por uma intensa proliferação de notícias falsas relacionadas ao processo eleitoral. As principais fake news foram desmentidas pela Justiça Eleitoral e por agências de checagem parceiras do Tribunal Superior Eleitoral (TSE) no combate à desinformação."
+  },
+  {
+   "title": "Fato ou Boato Esclarecimentos sobre informações falsas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4jRj78BlgduA9g9GZZm6aPWEJGb4za_LfQRT4oPrm2YyRFADOyxNajpcj5TilxXTZYTB5V3-xEVGNN1aKPyoKf6Ot_QzZn0saey_za1LOKRF3FbAkV7nWbR5lHWGIZhwX4YDqQzxLeqKutxM=",
+   "trecho": "O combate à desinformação é prioritário para a Justiça Eleitoral. Criada em 2020 para ampliar o esclarecimento de informações relacionadas ao processo eleitoral, a página Fato ou Boato fomenta a circulação de conteúdos verídicos e estimula a verificação por meio da divulgação de notícias checadas, recomendações e conteúdos"
+  },
+  {
+   "title": "Presidenciáveis falam sobre fake news e desinformação | EXPRESSO CNN - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2AFWZLTFC9J09h4aRuB95bzvDOHEfSRSuPOs0F1Ns0eoT4_RgnfvjaCbqkb-5mqOojfhdE_V-ppSejMZrrM4tZx4aWsI-giHHB0Amx_oX3I7SICfXCnP00LY6_dmADhiJ1pXB8TPA9kJ6nENK8U9sRDozl_c6h8lR0n5fo6pLeADupXgbuF7cQwN8S_eSKkQfoZ6_nHkNuk7Uno81WO28GKFLW64iKCkrJywdODBuf8rc36kN",
+   "trecho": "O Tribunal Superior Eleitoral (TSE) e o aplicativo de mensagens Telegram formalizaram na terça-feira (17) um acordo para combater a desinformação durante as eleições de 2022. A plataforma terá, entre outros mecanismos, um canal oficial para divulgação de informações verificadas sobre o pleito."
+  }
+ ],
+ "busca_ok": true
+}

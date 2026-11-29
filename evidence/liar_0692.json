@@ -1,0 +1,36 @@
+{
+ "query": "Obama plan health care government run country | Obama plan health care government run country fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama's Health Care Reform: The Public Insurance Plan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlFeCT-XAZvcqSngjrg7FLdcNDbiF0tXBkCFCJ-INJM1L-blnK1rzORkEjCOk-KlJOWxvmWfGXfFxYvvRnSeyLU5K_uX40F-3JDYY1AJSfkcJVFAiFmURH5ULkjj2SuU-Yd5DPh6TH_1J5Eqmz7oW1HYzqocjQ",
+   "trecho": "One of the central components of President Obama's healthcare initiatives is the creation of a government-run insurance program modeled after Medicare. The intent is to give healthcare consumers—particularly the nearly 47 million (and growing) who lack insurance—an alternative to commercial insurance."
+  },
+  {
+   "title": "Government-Run Health Care Disaster",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzz9lU51nLs9D2hThjXna0J7yuKmXD7uwJ61LmublMEnORkqizIs5TrsJ_q2DJ0RrJFe57LmY_4sDExMnHeb15dn3RZEWWRdoSZqZVs71qBRj_nL5GIOjH3u5d9ztCKAHJ3pT_j53QjKmGHMZFAeCFB6icowDRCIi6FsV0cVAXL0bEHH-E22l1obkqeyyA9YyAhw",
+   "trecho": "President Obama attempted a complete overhaul of the American health care system, and it did not work. Today, Democrats are repeating past mistakes and once again suggesting more government as the solution to fix Obamacare's many flaws."
+  },
+  {
+   "title": "ObamaCare: A Government Takeover of Health Care",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE07KwK3tyTWy4zWN7WCM1Fzpb-GTSzsd6C3C8zj7XaKNZivH2OOXTL216at89D8hy_9eUfQ5acvO9-T6bnFWYi8aqtSDpaMTANhI6XVqsx-Rby-klcjzPJqAaGvnqh846AaICcOe5MwsDl-amLMo0zTpc0SDiDrsgD2FR3X6UuARzkAQ==",
+   "trecho": "Three months ago, President Obama signed into law the Democrats' government takeover of health care. The president has described it as “historic” reform, yet in the early months of its implementation, the most notable feature of the law is the long line of broken promises left in its wake."
+  },
+  {
+   "title": "Obamacare Myths - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmIFcKVT87q61aUbOIER_23ciEBpSw3kJFGQAToknIleZhUuLPIhGo5M_RHyd9i7A_4ShHqwxwWewtu-f9tBfpbVWbPIcZaMkmnRk9Kp-av-ul0dfD7xtkbfC6kyKhBYos1cVzgX9rE8RCHt0=",
+   "trecho": "Claim: You won't be able to choose your own doctor. Claim: The government will be between you and your doctor. FactCheck.org says: False. ... Critics continue to make scary claims about the government coming between you and your doctor, but the law doesn't set up a government-run system."
+  },
+  {
+   "title": "WEEKLY ADDRESS: President Obama Debunks \"Phony Claims\" about Health Reform; Emphasizes Consumer Protections | whitehouse.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTFOHHrddXE_sV2lORQ99LrdDe_znrwkEuxlM262i0I0bZeYP7B0VyVdR3aaM2awronthECv3XmZ7bovFUDmrX8b9HaWn0H8i_c3wdV8QRkR64xP2s7GHqRQtVDTd-jWj4H6Lq9Dx1kcGMMriQrgByMf87QG7sTaCxJ7oSBCSmFPH9Srk00tT-KuJOCbbJwHAAQq2pgwH8dnyZhi2YEQTSm4wpVKdfJYDWPpGfqRtM4fcbdHtvXA7DtnjEPaXdBKaaET3Z",
+   "trecho": "Let's start with the false claim that illegal immigrants will get health insurance under reform. That's not true. ... And we've all heard the charge that reform will somehow bring about a government takeover of health care. ... But here's the thing: it's not true."
+  },
+  {
+   "title": "Obama's \"keep your plan\" promise labeled \"Lie of the Year\" - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPXKtaIXq-zGaAs7eoGH9-qcZ_p2vPtVl8w_GqNRqOevQWjmwcbDriJqg5TBCnvOwph-lUBJEZQNTxMrDkUNc_yxErx-WbbVRAyhfG_t5_PdwxfGJIMQOP03TjG4UlMLU60UOT1PyyI_4UMgBuLvxTxbmA22SPjRVm4oeCf_TVK8SukCSJ6NuNHDZ_ot0=",
+   "trecho": "President Obama's assurance that “If you like your health plan, you can keep it” was named the “Lie of the Year” on Thursday by PolitiFact, a fact-checking organization spun off of the Tampa Bay Times. ... In 2010, the fact-checking organization condemned Republicans' claim that Democrats were proposing a “government takeover” of health care, noting that the Democrats' were merely proposing a system that “at its heart… relies on private companies and the free market.”"
+  }
+ ],
+ "busca_ok": true
+}

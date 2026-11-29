@@ -1,0 +1,36 @@
+{
+ "query": "Lula concilia responsabilidade social fiscal ajuste empobrecimento população | Lula concilia responsabilidade social fiscal ajuste empobrecimento é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lula fala a empresários sobre conciliar responsabilidade social e fiscal - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaMk38UJNfegqLI6hS_5Xfn4UkaNuY9V-9P0bLxRM4LEikistTXn1dkPIM_yVZ84d2QumgoTGHoXK4xtX3hR-aEFhzlI19_SpltE2K_k3X7b7BKSQc-4fPjQaSKQgY3oxcw3uJWpU38zoUOvcj7gWRznF6Qe7U0oQYOO80hhNgLy3JskbhMImM_3DsIY3yCxsqmMTNyQoLjyowM879aM03NFGZD7k8qD4Y",
+   "trecho": "Presidente afirma que ajuste fiscal não pode ocorrer à custa do empobrecimento da população."
+  },
+  {
+   "title": "'Quem paga o preço do desajuste fiscal é o povo pobre', diz Lula em meio à promessa de melhora das contas - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7Jx8r_ekdT83EiuGugZJCIHDaoFWWWIBZsvmRItYU8Ln9cp2EqPxcF_4k2208lNw8aqYOYFFnB2ENm9GcMYX-hdoBxlUDYp5FqsNkduxjIu0-En4cyMw1leezdwiGf9jA1bobJ4OAfpDsZPdZSRSi3TZRY8ByKmrxD16p1mKXS7WOpOSWn5q91zniiRSMa_fgCwClPUOXDlFzZpO1XpzVLbvbjLOcRc2A46dVkqUGgd3Ez14d1PpdSqYqpF29yDgOdWzD1w==",
+   "trecho": "Segundo Lula, a responsabilidade fiscal não deve ser tratada como um mérito da administração pública, mas como uma condição necessária para governar."
+  },
+  {
+   "title": "Lula critica ajuste fiscal de gastos sociais e cobra países ricos por verbas contra a fome",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtsoX1ju9NEwK8oLrbjCWjDbj40BHc4njZeaOrIFeu2lQLCJYalPA4EO1RrkA0tdXYMSp7mFT8KVr7rXkqKPFZyQTDconTnvSmrFJjLc-IeLIlpx_uBT7AAqhHMSAATOzTg_Pm9MPQXcK0uyS8bu7wJrQIzKUrRjLN5cM-fYCO6muCbGyoSlvFvrDxgEX49gPNQB-JDHIBOxrg090UpJfywj_5kiMS2aGrBIvn",
+   "trecho": "O presidente Luiz Inácio Lula da Silva (PT) criticou nesta segunda (13) as medidas de ajuste fiscal que afetem gastos sociais e cobrou que países ricos e instituições multilaterais destinem mais recursos ao combate à fome."
+  },
+  {
+   "title": "Lula fala a empresários sobre conciliar responsabilidade social e fiscal | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQkfF0OQsi-QR-pJZgC6z6TozEHAhvJhHE8sttAUxbSV3SJvMu3scZqqJjkvsXhBfQoGBW8e-_cTMhULVL4GlgYekB6hdVr4S8NQBTxsGPESFslJJEVWkk0DFAIJ9SNXwMXLIS9ItGQHYSiSppbgEWPnanVDvRQghitQzFVK4ZHGE8il2uUA9xUSWoZFj6fsfDydH4n4eWJTR3XGG6mZJLM1fJ4kYV3uyd",
+   "trecho": "Lula fala a empresários sobre conciliar responsabilidade social e fiscal. Presidente afirma que ajuste fiscal não pode ocorrer à custa do empobrecimento da população."
+  },
+  {
+   "title": "Lula fala a empresários sobre conciliar responsabilidade social e fiscal | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyKb12J9IITZxJgX6DyT58J3tLW3XxhtryMxHKVPORMvWCI0KZLBaZ-DvoN4dPdZI06Uw_oVOD308hJ37pCQamUwHiS-KO8SsS0QGW05-f-ddSV2NHWBL_d3BNAmSyQ_ngwfirXLvBOfJER3u7PqW8Je2fl6ITh-btsE1BY8oJ6scf0Ofo-bk4PQCfI7pAXBXCuXRkT-U8ea9r40AKK8O_lC9AZta8FLWB9FE5G8m6z1XtuKvkrJhK6JPNUjrDM96FzRc",
+   "trecho": "Lula fala a empresários sobre conciliar responsabilidade social e fiscal | CNN Brasil. Presidente afirma que ajuste fiscal não pode ocorrer..."
+  },
+  {
+   "title": "'Quem paga o preço do desajuste fiscal é o povo pobre', diz Lula em meio à promessa de melhora das contas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3ykuBvVXEKWrxOcay9WNu052Ab-UCVHxW1lY8esVC27C9279njmTQ9J5tlL-SgbqPokG_wxAOX5urPuzaHvJyLOvV9reVH-zs0MQcnZ80sU6Er7tL5VvfbPC8H6X7C0WQoakVCIKChkNVzvz_pGn-9OgHmpE40X_B7vly1R531NtY_DKlrRXE9ywGPbHnQvBmzRkq6JJu9-4dkW52EqzxuvVuRJHHCsskEprYPYUXdeBUkBrKAy_o4BQEu8iu_jNBm7b-8A",
+   "trecho": "Segundo Lula, a responsabilidade fiscal não deve ser tratada como um mérito da administração pública, mas como uma condição necessária para governar. “Então essa questão da estabilidade fiscal, da estabilidade econômica, é uma obrigação nossa, não é nem mérito”, disse. O presidente, contudo, criticou as cobranças feitas sobre a atual gestão em relação ao equilíbrio das contas públicas. “Acho engraçado quando cobram responsabilidade fiscal e se esquecem que nós pegamos esse país com 2,8% de déficit”, afirmou."
+  }
+ ],
+ "busca_ok": true
+}

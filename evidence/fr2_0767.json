@@ -1,0 +1,11 @@
+{
+ "query": "Brasil 172 mil mortes Covid média móvel 31 mil casos consórcio veículos | Brasil 172 mil mortes Covid média móvel é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil passa marca de 170 mil mortos por Covid; média móvel indica mais de 30 mil casos registrados por dia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK0Q_h_qWQnzxNrk597Oe9vDQlK4Re97U9iTbYKSigaFyPq1LaTplx2w6jlstURxC-LKfEXBt9SItIspniYlfHYvPT5FaZl6iO88kN2diQ95qatf_QvTdNAF2U2GjKjWUXNw1O5C3nkxS1olJTC744hUj3RDxbvqMlrkRwtr4KBl1pxV9IQqcQ-zkNxgorICVFvD9xw8WveaGWWApmL3uv8iwgf5hkXzC5s5CF0nxEtVDNBGa3i9ux9rc9gDD3dajGzOeYw8uLshXXX1VHm-Abqy2Nqi2TlsY5rpeW658PLyOJBQ==",
+   "trecho": "(November 24 2020) País tem 170.179 óbitos e 6.121.449 diagnósticos pela Covid-19, segundo consórcio de veículos de imprensa. ... (November 24 2020) Brasil passa marca de 170 mil mortos por Covid; média móvel indica mais de 30 mil casos registrados por dia. ... (November 24 2020) Os dados de médias móveis são, em geral, em números decimais e arredondados para facilitar a apresentação dos dados."
+  }
+ ],
+ "busca_ok": true
+}

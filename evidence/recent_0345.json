@@ -1,0 +1,36 @@
+{
+ "query": "São Paulo inverno mais chuvoso Cantareira nível sobe chuva acima normal | São Paulo inverno mais chuvoso Cantareira nível é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDriQhlj20RMvRizlFSimwByZAptZPbPKFXXy2Exg0m02FGoAj4dWQph4S6j_c2TWKYgIJo8V6AGLquhu7L03TLndokVAPrEkqdFmi2tpuoBlHhADvH_KDMI960hQ3kNrBevl8IiShfiLlLK5OCXHBZytCrohOw4tnQgFVnQsvlm_dUBljhbAE5O3TDVS-9yNJwRsq4xOJvNTTWjnBbCxAHPWUw7iIx2yT2kZu3SjUrNySCK5oQ3ySp6fK20A=",
+   "trecho": "O El Niño trouxe massas mais quentes para as regiões Norte e Nordeste, concentrando instabilidades em São Paulo e no Sul do Brasil, resultando em um volume pluviométrico acima do esperado e a recuperação do nível dos mananciais de água que abastecem a região metropolitana de São Paulo."
+  },
+  {
+   "title": "São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBmsRb_NNmbtomBiBwK_oRPGyngeq259hoUPADJqiNk6dEHYaJ-KO6ci6vZcB8THjyt7l1itD3_vGG-2V4il3Z33jecmt_HuR2XWmG5H--JuLRWBJpFVGUH0-TMMMSxxlS9-2CMvqF1skuubT0fFj8K7vkR38cwhsClpJJWHPklSlvl1YLM7-diTmNe8tDSB6IUAGUlUvmz5yetqS3hWcqc5l6_vDngHb0h4CII8_b2aLWaCpo4hjq2w=",
+   "trecho": "São Paulo registrou o inverno mais chuvoso da história, o que contribuiu para a elevação do nível do Sistema Cantareira."
+  },
+  {
+   "title": "Setembro já é o mais chuvoso da história em SP e Cantareira sobe seis pontos percentuais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtA23sfN82q6NeUxswbQm1pvdqEaYDmynWbtnp3bq4cLhAeKM-4T1tBZVM9lVrfxogybsL96_n44wcj1Ai0eKu4f78Jx-dJ1DE6gSbqLc2d4jRKELmXpJliiR2HUysYvWeWVNaKH69Abu9MnAMWOr58Sn-XWbjT0BHe8z46sJbZCsRf3vEPrrF59zyuoeJQcq7pIMfp4C31_Pz_KBxI2pib-z4foO-q00Pib2I-YcXWO0sdJxJlPutrg=",
+   "trecho": "As fortes chuvas em São Paulo na primeira metade de setembro resultaram na recuperação do volume armazenado no Sistema Cantareira, com o nível dos reservatórios subindo seis pontos percentuais em apenas 15 dias."
+  },
+  {
+   "title": "São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJiojUyiUE-ER6aklqudUjNM_XG7ewCe9l4xZJoIvDnDvLsFL3LvbWnwpG6_c_mTXzRqkeoaAKWmFz3MV3kDgLPyi2cmtAAC5irebQRxDdO1h9-Uw6e19x9L7Zg_Bj59ZNcuGZTnAhwtd9o1v-2hgzwsvQuzVkNXL0XZIC__1Im-jjPP8hQqEGKmJrfOM_fZSUM3zNSqKp9bEPTYnFhji5pb77kP_F_yv7cWEvcJ5kzoU5oBvasy-sKg==",
+   "trecho": "Nunca houve um inverno mais chuvoso do que o deste ano na cidade de São Paulo, desde que o CGE (Centro de Gerenciamento de Emergências Climáticas) da."
+  },
+  {
+   "title": "São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbvrUAbfe79MxRqIGPgsZPsGD9fJjXv-Kvpo2dJ_726Y3w-78BJTXzHv7OrwggLmepMrkdezFu2AxCF7A1-g5syc3i2WbZTh6I48cFja28qB2X3OGrSX6_nfe6cuwMSGyGZyD9z3uCaIhsO676BCitNu_YwJ5uufZ24IUH8Sbr8rfFXwakm2BKIJIoXr7GyoSEi9Mpoo7mhb9NRZX528i08BSY1AEtEolaSajjC_jb_O4Wnz0xCLgMGhc00iE=",
+   "trecho": "(September 24 2026) São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe. Nos três meses, choveu mais de três vezes o que era esperado para o período na capital paulista; Pela primeira vez, desde 2004, o volume do sistema Cantareira terminou a estação maior do que iniciou."
+  },
+  {
+   "title": "São Paulo sees a cold and drizzly Thursday, but rainfall raises Cantareira reservoir levels",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbBFHW86WiEssLevsl1M2ShyA1m5jzMSipvjZs68Ws9kXsTiJn8BP8hUkh-47FgDsI7SEHBd2BYs88w62zy6Bt3xNjMYeq_JGlgyAyPCODyIYxRKjSdY42iDSjCQ061Z_tyvBYS-0=",
+   "trecho": "(September 17 2026) A cidade de São Paulo registra mais um dia de frio, tempo nublado e garoa isolada, com temperaturas na casa dos 16°C. Apesar do clima ameno, o mês de setembro já é considerado o mais chuvoso dos últimos 83 anos na capital paulista. As precipitações recordes ajudaram a elevar a capacidade do Sistema Cantareira de 33% para 39%, registrando o maior volume de água no reservatório para o período desde o ano 2000."
+  }
+ ],
+ "busca_ok": true
+}

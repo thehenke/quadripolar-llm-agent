@@ -1,0 +1,21 @@
+{
+ "query": "100000 kids leave home state education 30000 New Jersey largest amount | 100000 kids leave home state education 30000 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Think tank figure does not show 100000 children 'never went back to school' due to lockdown - Full Fact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYBH27Hi2yX-DDM3sYr-sgRzsPjcJ8aUT_GeZWdatYzsqUixpiAMAIDKr6nbABqswQRray0XOW2Fvt1ssVj2HkSmYyP5elrizVc77pMcGdwp5C1N2PMzu1QGceIOsY6bA3OoRS1lskDGevwh8tUHy-3L7GjaLoiyZl-jsRudFq-sc=",
+   "trecho": "While attendance has dropped significantly, the figure quoted here does not show 100,000 children never returned to school. The figure actually describes the number of children in England who missed at least half of their sessions in Autumn 2020. Before the pandemic around 60,000 children were missing at least half of their available sessions."
+  },
+  {
+   "title": "Don't get spun by internet rumors. - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFScmwkHeBDviUBLemWfRlydFScrriLU45KbFSRd-5KGl91LwqbBI_8PmzJtMF7Yu91_delOnxH6KtwOMji3AwqvikCgUw25FjpGJ8UtEulsu-4x9E7pgGrlfbe99YnW0=",
+   "trecho": "Just because you read it on Facebook or somebody's blog or in an email from a friend or relative doesn't mean it's true. It's probably not, as we advised in our special report “That Chain E-mail Your Friend Sent to You Is (Likely) Bogus. Seriously,” on March 18, 2008. We also addressed the problem of bogus “stories” from fake news sites in “How to Spot Fake News,” on Nov. 18, 2016. More recently, we wrote about ways to debunk misinformation in “How to Combat Misinformation,” on April 2, 2025."
+  },
+  {
+   "title": "Debunking the “Mass Grave Hoax”: A Report on Media Coverage and Residential School Denialism in Canada - Centre for Human Rights Research",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiiC5Zm2Xq3U7sjS66Re7Mq1fatgyjjCkL7Ti-qPosaXql0p6J3ulL2eIe2DkTAaWxD0Gah85GqzgiV6v_pVNAX6B_-Y36Jqt17e_WOZXTmeSV06mpxFdx3CucxTPzvtzPjrVnddK99XBbK58AQtvdN5Bz379vJwoXnDNYG-1BFxU522pOjsOCyeS0XVC35LfUBX9G8_-yyfZk1q7mJOmjLG_QAmPFygVlMt7_LgapmmMjpzhO3_MPNMd_Hv-HxqeLX4w=",
+   "trecho": "Given the growing popularity of the “mass grave hoax” narrative, especially on the far-right in Canada and the United States, and recent calls for Canadians to take responsibility for countering such harmful misinformation, Reid Gerbrandt and Dr. Sean Carleton, assistant professor in history and Indigenous studies at the University of Manitoba, decided to investigate the claims of a media conspiracy and fact-check them against the evidence of what was actually reported in Canada."
+  }
+ ],
+ "busca_ok": true
+}

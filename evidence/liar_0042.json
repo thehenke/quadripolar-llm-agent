@@ -1,0 +1,21 @@
+{
+ "query": "A ratings every conservative organization ratings conservative groups evaluation | A ratings every conservative organization ratings conservative fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "American Conservative Union - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPngm1PyJ97gOm8yEKv1VJKI9l_KQqFhOjmHa3n7q55WUF02jAkkeZvzy-yztdYo4d09CxCnYFFLPIJns-XHQHCnwoaoE0qAF5D09Bhss0gkhE6Tl8vtRZWnQANEYZpo-_SgGokcizouVbCI8Yx3MRygySdQ==",
+   "trecho": "The ACU annually rates politicians according to how they vote on key issues, providing a numerical indicator of how much the lawmakers agreed with conservative ideals. They use this rating system as a point of accountability for politicians, comparing their political rhetoric to their voting records to assess their conservativeness. Politicians are given a percentile rating, anyone with a rating of over 80% is considered to be an \"ACU Conservative\"."
+  },
+  {
+   "title": "American Conservative Union - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi-XjUqUb4ChrB-GA0UcaXDE17qcQuTNu65vnckZq1-pMxD-LjN4JwCg9ieLPB8F35b9s9W1AU9BPK1EemEJovmnbicnfWPTQv-w5yJH55OYkgXSGwFa0K4SbQZ1b813ASLg6qJvJZn6bdRfiZVg==",
+   "trecho": "Since 1971, the ACU has published ratings for each session of the U.S. Congress. The organization's Ratings of Congress scores members on how conservatively they vote on various fiscal, social, and foreign policy issues. ACU expanded its ratings coverage in 2011 to include five state legislatures. As of 2025, it covered all 50 state legislatures in the country."
+  },
+  {
+   "title": "Rating for The Conservative Caucus Foundation - Charity Navigator",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMvASZmljTkSVWFw6rc9ef1GsZ0qTlu6iuwyN5C3thxCZq6vfh2arIfQe0rB3KBAk9uhDyVuEcrTt6JfptHb0bHRbuVTQtPSd5y920ZJZJF2LylJWKnbQI6XbmDOvK6pMRD1ho6acJsRE=",
+   "trecho": "The Conservative Caucus Foundation has earned a 1/4 Star rating on Charity Navigator. This Educational Organization is headquartered in city, state."
+  }
+ ],
+ "busca_ok": true
+}

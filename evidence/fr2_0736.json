@@ -1,0 +1,36 @@
+{
+ "query": "Arquimedes contar grãos areia Universo matemático grego século 3 a C | Arquimedes contar grãos areia Universo matemático grego é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O Contador de Areia – Wikipédia, a enciclopédia livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvS4ttJYBaZRxhAFUv--YeanN98LtJLHsRX6cbouWu-Ya-Q_jEx0u_VuofZ5G63KY-v5bji1B_Tc6mx4WF2GiZMhkb1y4VN1Hfo6EKcPJHC7bCspOn0ywXi_9K-uzglsHN-9eYczXeW9WW8Xs=",
+   "trecho": "O Contador de Areia (em grego: Αρχιμήδης Ψαµµίτης, Archimedes Psammites) é um trabalho de Arquimedes, um antigo matemático grego do século 3 a.C., no qual ele se propôs a determinar um limite superior para o número de grãos de areia que cabem no universo. Para fazer isso, ele teve que estimar o tamanho do universo de acordo com o modelo contemporâneo e inventar uma maneira de falar sobre números extremamente grandes."
+  },
+  {
+   "title": "O desafio de Arquimedes para contar grãos de areia - IMPA - Instituto de Matemática Pura e Aplicada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq3SAPQRGWf0N7C8KbHJZ5xkLMBq4J0pjRnRjfVKS_Zm-orjCP9l2f0ZkHvRMmPf2zYWLK74PctkMlBgNGSvcipeJSf6I6sscNggNg0RaMBelH-px9jgd50-UdiY8eyOjOfspoz4fXvNwpCbrFgDbUW6eAhpLWY-LW6IlzKZ8X-15Uet-76Lnw==",
+   "trecho": "Cansado de ouvir que coisas difíceis de contar eram necessariamente infinitas, o matemático da Grécia Antiga decidiu se impor a tarefa de quantificar algumas delas. De maneira objetiva, Arquimedes não calculou o número de grãos de areia do universo, mas sim o número de grãos de areia que ocupariam todo o espaço do universo, se este fosse preenchido com areia."
+  },
+  {
+   "title": "Como Arquimedes conseguiu contar todos os grãos de areia que caberiam no Universo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu2og1o5oIeKGtKFLIYowVUFID87FUSfTFzck3JqBqVTDw07IoeDd25_EfvIjr9_husHS00M1NVIKrKLnBmI-Q-o6ArOh1STv3IJkYpcSt9Q3_KjW4FV_bgAl5IXaH6IjnL48fKoz9EwHaJOr6XtpWKSjxrloeTvphPPxa4b_w2tGGaIZN2eaMQwZ1h3oP1BWHgMROEEwbwBtbeX1SmnxAcY5hGDSTaCjP0lR7ON4E_wGnortoP64BUc9xifWuFX08yMS_OwVX3JNL_Q==",
+   "trecho": "Foi ao sucessor desse rei, Gelon 2º, que ele dirigiu o ensaio O Contador de Areia, obra que é considerada uma relíquia, não só por ter sido uma das primeiras ­ publicaç­ ões científicas da história, mas porque... Demonstrou que é possível expressar números muito grandes em algum tipo de anotação; Apresentou uma maneira de ampliar o sistema de numeração grego para nomear grandes números; Estimou o tamanho do Universo que era conhecido na época; Contém o relato de um procedimento engenhoso que Arquimedes usou para determinar o diâmetro aparente do Sol mediante a observação com um instrumento; Crucialmente, fornece a descrição mais detalhada do sistema heliocêntrico de Aristarco de Samos (c. 310-230 a.C.), mostrando que este último estava defendendo o sistema copernicano dois..."
+  },
+  {
+   "title": "O desafio de Arquimedes para contar grãos de areia - IMPA - Instituto de Matemática Pura e Aplicada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLk021oborWryKHPx_dKL3Acctp37FYPnhVkrTy2tjqjj9BFMEcutqPaZjMdK7ulgFGTo94wUAab4mSBd-H8Y8gSWazMSbkt6-iFclnzcTavJrj6X_sYOwXqcKswD8wpjc7yQ1dexcmf8QwC0zTp7TDHCVAEzsRPP4dr8JNP9zbq87B0cHZQ==",
+   "trecho": "Se você ainda não sabe como começar as tarefas nesta segunda-feira, que tal se inspirar no desafiador trabalho de Arquimedes, que se propôs a descobrir quantos grãos de areia cabiam no universo? Cansado de ouvir que coisas difíceis de contar eram necessariamente infinitas, o matemático da Grécia Antiga decidiu se impor a tarefa de quantificar algumas delas. De maneira objetiva, Arquimedes não calculou o número de grãos de areia do universo, mas sim o número de grãos de areia que ocupariam todo o espaço do universo, se este fosse preenchido com areia. Visto que o universo é finito, não poderia haver um número infinito de grãos. O grande desafio passava a ser, então, estimar qual seria este limite. Para poder se dedicar aos cálculos sobre os grãos de areia, Arquimedes teve que inventar o que hoje é conhecido como expoentes ou potências."
+  },
+  {
+   "title": "Folha: 'Arquimedes, o homem que contava areia' - IMPA - Instituto de Matemática Pura e Aplicada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ2m3Z37gDlC7eTkEP1FZ-OPFuPoY1-blhvrjWZHnHgHG2cVG0PS4LBl8pec4-b_g5czcoHL5nawDHN6Z8ikyN5s3y7rFCzHUpW7AoXLGpVG6fRFOfRtRnGMuJQWOlD7h0yWm9VoxG28fGkO03BJxEjoJwaN1y",
+   "trecho": "“O Contador de Areia” é uma carta escrita por Arquimedes (287–212 a.C.) a seu rei, Gelon 2° (266–216 a.C.) de Siracusa, por volta de 240 a.C.. No texto de cerca de oito páginas, o matemático explica: “Há quem pense que a quantidade de grãos de areia é infinita, e também aqueles que, sem acharem que seja infinita, acreditam que não exista nome para o número que descreve tal quantidade”. E logo se propõe a rebater essa ideia: “Mas eu mostrarei, rei Gelon, por provas geométricas que tu compreenderás, que entre os números que posso nomear existem alguns maiores até que a quantidade de grãos de areia que encheria o Universo inteiro”. Para isso, Arquimedes precisou fazer duas coisas: calcular o volume do Universo, segundo as concepções cosmológicas da época, claro, e inventar um sistema para designar números muito grandes."
+  },
+  {
+   "title": "Como Arquimedes conseguiu contar todos os grãos de areia que caberiam no Universo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV2wcnT3H76zBe573rhHMg1ybYufTAbHoixvviXj_WLJHeKpz1z3B6MIX3uFMe_o2GiLslcTiIyLmDEm7BlluAZPXHhaxE9__tYTS8L8OZz077GOMq4Twl1zNuCxag5J8-0HWbEAhFqthdamCV5awAMkkF5zHdiWz-WHK4qNT8bQ-dHpuB6AW-KVJjPG2GGnWJf6TyXxn6SBk5zuaWmLOesuILFSQYx35IgxKh27SuyjIM0W8vW45_YVaML8onGMK-qKO5ewn2-uimjg==",
+   "trecho": "Cansado de ouvir que coisas difíceis de contar, como os grãos de areia, eram infinitas, ele se impôs a tarefa de contá-los. É isso mesmo que você acabou de ler: ele se propôs a contar todos os grãos de areia do Universo que conhecemos. Foi ao sucessor desse rei, Gelon 2º, que ele dirigiu o ensaio O Contador de Areia, obra que é considerada uma relíquia, não só por ter sido uma das primeiras publicações científicas da história, mas porque... Demonstrou que é possível expressar números muito grandes em algum tipo de anotação;; Apresentou uma maneira de ampliar o sistema de numeração grego para nomear grandes números;; Estimou o tamanho do Universo que era conhecido na época."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Vacina Covaxin 80 6 eficaz contra Covid 19 dados preliminares Bharat Biotech | Vacina Covaxin 80 6 eficaz contra Covid é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vacina Covaxin é 78% eficaz contra a Covid, diz fabricante após análise preliminar da fase 3 de testes | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUhjE4TC92Mfg06oVL6-g_7IT4jLhdHHXrXeEDbAERCAWC3mGtFBx9WfhMwX1IWPVxdsYS992F1ldMhL3ySWOzdXrCdyGtxlw93ai4NSJqfvjpwoNpH-NUuSAwY2wNH2OBEU4cSvyBxMMjGnLhIPd5vmxUVSQsEwE9BXJygY9Gfo5a1zBaNxowrDdz-UvWxYUrd8P7Pv6H1FcD3caMV4565TOLVmx634uAjYWaAdkjEYM0NiZ_UEcVOi2xKuEwfFFQiBe4RIclWts-k82lWE3QPGPvZI7CeC-5wPNsVwKYrxzgzBI=",
+   "trecho": "A Covaxin, vacina contra a Covid-19 produzida na Índia, apresentou eficácia geral de 78% nos casos sintomáticos e de 100% em casos graves. O anúncio foi feito nesta quarta-feira (21) pela fabricante Bharat Biotech, empresa de biotecnologia indiana, e pelo Conselho de Pesquisa Médica da Índia (ICMR)."
+  },
+  {
+   "title": "Covaxin tem eficácia de 78% contra covid-19 e também atua em variantes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa89In8h9552G3-JxHvY_WebnK0nsufpxmC7OsgassiukY8pXURFoiVduQoYXWTeXHygdJ2tGttnxQZBN0wnZNZ4niU6Q4Sw9eKKXMhvoxN4j5Af0mf5Xab9OCppiFpPRaxzdF6SL4jchmTN3_X5m0w9fZsZHvssJ4t9IZgjdKncwn9jozg7ExPQXhF0lhcHDsmDPA6mKQxgkU4TE=",
+   "trecho": "Os fabricantes da vacina Covaxin afirmaram nesta quarta-feira, 21, a partir de estudos de fase 3, que o imunizante contra a covid-19 apresenta 78% de eficácia em geral, segundo dados preliminares, com 100% de eficácia para evitar casos graves da doença."
+  },
+  {
+   "title": "Covaxin tem eficácia de 77,8%, apontam estudos preliminares | Brasil de Fato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqbk3wAEYybFgskJ_rAOQpn-90OgUa8nJIZR9GLWrKgb-2tyr3OTjdv2-RXEQhK7RuG8hnC3Qaz0MWTnVx6ndoAHRN1Oynl-F3YOVYgQzm2H83DhRu3RdTh1SYp9A3ktSiTPrPV2aJlIIUB93FcZz4vopvPb5VKI3uhjuwzu5FIvAYfqpS5VdiyhScpbXLFs8UcRX04tsSAeGRByRKoTE=",
+   "trecho": "A vacina Covaxin, desenvolvida pelo laboratório indiano Bharat Biotech e pelo Conselho Indiano de Pesquisa Médica (ICMR), tem 77,8% de eficácia contra a covid-19, sem produzir efeitos colaterais graves, de acordo com os resultados preliminares publicados na revista científica The Lancet nesta quinta-feira (11)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "2016 Republican convention no rules set governing process | 2016 Republican convention no rules set governing fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The GOP convention committee meetings: Here's what you need to know - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllGy3K4QMA8JGVbHFSKbMbqjnTALg8QWirN86Hqpv98lUdX3CRmkEec2xfgIXBXZ-gjtFbHpuiS9ozVfNNUVkWuKVcR_XxtFNuHbdtwxdTof1SSfCogk2JN1QGqSl7bj7Bo_2l0iXlb7NXpJbnicZdlSsoCm_eWT1cS5m37jRcGrudDNZedNya9eC",
+   "trecho": "Also known as the Committee on Rules and Order of Business, this group of 112 delegates is responsible for proposing rules that will govern the 2016 convention and the Republican Party until they are taken up again four years from now. And yes, that means there are no rules currently set for this convention. The committee will consider, but not necessarily take, recommendations from the \"standing\" or \"permanent\" rules committee, which will meet earlier in the week, on Tuesday (7/12)."
+  },
+  {
+   "title": "2016 Republican National Convention - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFppa_U7ZCCF-zdbMN-mBw01-_fi5kMgFSjBaVdOGw48CNY4nVtcCXANcUCLUZAqjhGFzqqvA1EjeskoKZpRg6vj6t5pgo4mHBbGd5gMHjrTzchN9-wv2ZL-SzkQH0Tbzy_6wFm0hAHkZivIwkj8HOUPQoGunuZlMLk8zhB",
+   "trecho": "The Rules Committee, which sets the rules of the convention and the standing rules that govern the party until the next convention, met on July 14. The rules it passes must be adopted by the full convention to take effect. This committee is regarded as the most powerful."
+  },
+  {
+   "title": "GOP leaders reject change in presidential nominating rules | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv7HMpgEcQLR-mfbUapDAKCvCkQ71jhpVyJqqeELubTZM9KrpYXk3XOqCj-Uftta6SPxDKZbwfaxomF9RhzNpmJdb9DUoPU_6egBrpi7sDdrSVG4_Af9OCSYScnkUp0y_WE1XQBVg1Qy9RcjvS8WbivYr6_AUWqRIb0FX7IZZIKDXonthhbuyNeGhkFRjHt7DeZkiqW9AekrxFmA==",
+   "trecho": "The RNC and its rules committee can recommend changes in the processes the 2,472 convention delegates will use to crown a nominee. But only the delegates themselves can approve which rules they will use — a decision they won't make till they gather in July."
+  },
+  {
+   "title": "Fact-checking Donald Trump's Republican convention speech",
+   "url": "https://www.theguardian.com/us-news/2016/jul/22/donald-trump-republican-convention-speech-fact-check",
+   "trecho": "(July 22 2016) Donald Trump promised “the plain facts that have been edited out of your nightly news and your morning newspaper” in his speech to the Republican convention on Thursday night. In many cases he was right, and the GOP candidate delivered few downright lies, although he also traded in what he once referred to as “truthful hyperbole”. Unsurprisingly, he systematically excluded statistics often quoted by the White House that paint a sunnier picture of American recovery since the 2008 financial crisis."
+  },
+  {
+   "title": "Fact-checking Donald Trump's RNC speech",
+   "url": "https://www.politifact.com/article/2016/jul/22/fact-checking-donald-trumps-rnc-speech/",
+   "trecho": "(July 22 2016) The statement contains an element of truth but ignores facts that would give a different impression, so we rate his claim Half True. ... \"Homicides last year increased by 17 percent in America's 50 largest cities. That's the largest increase in 25 years.\" ... Trump laid out his assessment of the nation and said it was time to go back to safety, prosperity and peace. “The number of new illegal immigrant families who have crossed the border so far this year already exceeds the entire total from 2015,” Trump said. Many would understand what he said as measuring family crossings in a calendar year — and by this metric, Trump is wrong. "
+  },
+  {
+   "title": "AP FACT CHECK: Trump's convention speech",
+   "url": "https://www.cbsnews.com/news/ap-fact-check-trumps-convention-speech/",
+   "trecho": "(July 22 2016) WASHINGTON (AP) — Despite promising \"the truth, and nothing else\" in his convention speech, Donald Trump presented the nation with a series of previously debunked claims and some new ones Thursday night — about the U.S. tax burden, the perils facing police, Hillary Clinton's record and more. A look at some of the Republican presidential candidate's claims and how they compare with the facts: ___. TRUMP: \"Decades of progress made in bringing down crime are now being reversed by this administration's rollback of criminal enforcement. Homicides last year increased by 17 percent in America's 50 largest cities. That's the largest increase in 25 years.\""
+  }
+ ],
+ "busca_ok": true
+}

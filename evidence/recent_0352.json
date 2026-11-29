@@ -1,0 +1,21 @@
+{
+ "query": "Anvisa proíbe venda caneta emagrecedora Semavy farmácias medicamento parada comercialização país | Anvisa proíbe venda caneta emagrecedora Semavy farmácias é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Anvisa proíbe publicidade da caneta emagrecedora Semavy por desrespeitar regras de medicamentos tarjados - Região Noroeste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoYecK079ZIOStIzV19x2CVJIp36372JVQe4eGl3DYXnlkz8xJ5QTUGgT9F0W5ZTG-HDrI2Q3ZdIV4LzJMn1NQZowmQcjSFR-cTvbep_QzGvS-Q2XBZegDX-uv_LtmeezU8eqnS7OfFiS0rD-1hA2uxClyG5ROoD17s-oU8LIIHJUJ_x7Av2C5KWzuDXMyE0fG1cVfmqBeQnhlxm-OhJuwPNhZ6U7npkrOc85uZLA2PAKeSnxHI8GZ17QCc6uYNIw=",
+   "trecho": "A Agência Nacional de Vigilância Sanitária suspendeu e proibiu, nesta sexta-feira, 25 de setembro, toda a veiculação publicitária do medicamento Semavy, composto pelo princípio ativo semaglutida. A medida sanitária foi oficializada por meio de resolução publicada no Diário Oficial da União, após o órgão regulador constatar ações de divulgação do produto direcionadas ao público geral. A substância pertence à classe dos análogos de GLP-1, conhecidos popularmente como “canetas emagrecedoras”, e possui aprovação regulatória no Brasil especificamente para o tratamento de pacientes com diabetes mellitus tipo 2 que não alcançaram o controle glicêmico adequado. Por se tratar de um fármaco enquadrado na categoria de tarja vermelha, sua venda é condicionada obrigatoriamente à apresentação e retenção de receita médica no ato da compra."
+  },
+  {
+   "title": "Anvisa proíbe propaganda da caneta emagrecedora Semavy após anúncios em aeroporto e redes sociais | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnI_ZRF1lEyZC3TxE8gYoN48sr3kKbx5Q5JoPEQbLxfWnThgCNxuqtJ9eHOubON081LgiJyw4grU9mFbXjA6p-VQnThoDsPbxgy2uRzE_BpoCBnwsIfJ1mRWxTiHElvGIIiQuUv9XzsBcBAicO1m9hCUufJcG50i3e_gnqMnEWWz0QrRCml44Xel_1pG_zaKRLqalikGaQelCLaYTYt9ngYTd3OoRkS9egrpeHLuq-ZGnk0DoDQzoCbkPhzAKejU0KL8f7zN5RavyUQKx74NrbrA=",
+   "trecho": "A Agência Nacional de Vigilância Sanitária (Anvisa) proibiu a propaganda da Semavy, caneta à base de semaglutida indicada para o tratamento do diabetes tipo 2. A decisão foi publicada no Diário Oficial da União e divulgada pela agência nesta sexta-feira (25). Segundo a Anvisa, o medicamento vinha sendo anunciado irregularmente ao público em geral, inclusive em painéis eletrônicos no Aeroporto de Congonhas, em São Paulo, além do site do produto, de redes sociais e de vídeos promocionais. A Semavy é um medicamento de tarja vermelha, ou seja, depende de prescrição médica. A legislação brasileira permite que medicamentos sujeitos a prescrição sejam divulgados apenas para profissionais habilitados a prescrever ou dispensar esses produtos, como médicos, dentistas e farmacêuticos."
+  },
+  {
+   "title": "Anvisa proíbe propaganda da caneta de semaglutida Semavy após anúncios irregulares",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHme5rOq46b8GdgYr-NrF7Fph-StUyNqjOrOuiulJcPhtKQzMZTmA5J0FgRe1J_Ed20nMhU95uyXkx9mlUEQyq-3Zy5xQn_sRpRRHD2xJKweKOM3YFUmiiz98cHO-rCHdPrNwUf_nNkZ0D0i8RMa1l8jp_Xs9h0U-STxAJC13D8DGrntG_PqhDVmdz6szXmuItHvzeYjOTJF7kuGTcE10y-PkEknwSvMWe2cUp4YxupXZqoe872fUXAHVWrcHIH9nZYRZDoPOrxqsTDr1c0aflw-SnxKalA9o3CRCtH-coBiZtxyg=",
+   "trecho": "A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu a propaganda do medicamento Semavy, utilizada no tratamento para diabetes tipo 2, após identificar a divulgação irregular do produto ao público em geral. A medida foi publicada na quarta-feira (23) por meio da Resolução-RE nº 3.750. A suspensão da propaganda foi determinada contra a Cosmed Indústria de Cosméticos e Medicamentos S.A., responsável pelo produto. A resolução não determina a suspensão da venda ou do uso do medicamento, mas especificamente de sua publicidade."
+  }
+ ],
+ "busca_ok": true
+}

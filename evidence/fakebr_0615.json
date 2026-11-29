@@ -1,0 +1,21 @@
+{
+ "query": "homem armado mata três pessoas ataque sul França terrorismo islâmico Carcassone Trèbes | homem armado mata três pessoas ataque sul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem armado mata três pessoas em ataque no sul da França - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm7_DBCXtmkYnrlm2E_RcByXmnydjBDZf5RNuKw9TzGkgKu9Gu2izC8VTaShWr4nm3nEYEAI5E1VIbzLmAfQRbXOKFiCsJNSbjdRA6_9QtQThVvDOVvynm0WguhC3EmWcCwaonWJ8QuK9evBIkDhPjjz9KW4VbdMupc4oUiGs0f2Pg1M0qoOmyI9hG53vLKECS6mYNdpWXpvbsBX74IdQgxGUBGkcOoGuLC6ilaWYAzDKqQz6Wpdt87loUATEISD5xF89-ZVVhKnxJJJSjaw==",
+   "trecho": "(March 23 2018) Três pessoas morreram em um ataque de um homem armado no sul da França, nas cidades de Carcassone e Trèbes. O atirador matou o ocupante de um carro, entrou em um supermercado e fez reféns antes de ser morto pelas forças de segurança. Outras três pessoas ficaram feridas - uma delas com gravidade. O presidente Emmanuel Macron, que está em Bruxelas, afirmou que as evidências apontam que a ação foi um ato de \"terrorismo islâmico\"."
+  },
+  {
+   "title": "Carcassonne and Trèbes attack - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS_NhLQ4y8IJNnNLkRUEAkQOuCT2RCDIv3Aph2wgoVYVdNLezofOeJZ8iI8rDS1lc97wKKFrlE4_e1W7zLOkwdIeh8bc66Cj_V4TZ6Sji8lMoAUYesUBDi2oqYTxEoxTpEjE37HBn6JhaEiDJkeAKZNHN1cXUcLCpW6Kk=",
+   "trecho": "On 23 March 2018, an Islamic terrorist carried out three attacks in the town of Carcassonne and the nearby village of Trèbes in the Aude department in southwestern France, killing four people and injuring fifteen. ... Redouane Lakdim, a 25-year-old French Moroccan, first shot two men at the Aigles de la cité car park overlooking Carcassonne, killing one of them and seriously injuring the other."
+  },
+  {
+   "title": "Atentados de Carcassonne e Trèbes – Wikipédia, a enciclopédia livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVLPylxhL7uV_uNlRkJ-Fjfkq78MfbTPjW710C773ymJvRQZ9LDhJU-Josy_cMeChrPBRJC64rCl5aqd80eUyekMWuY-1epeltSqqvs37qEVmAnvVtA-ArUeBCqguDVvuKPcwFPXyviiHpsRdrfrm3KPX1K2XWyEha1Xvh3TID",
+   "trecho": "Os atentados de Carcassonne e Trèbes foram uma série de ataques islâmicos orquestrados em duas cidades da região do Aude, no sul da França. Os atos deixaram um total de 3 civis mortos e outros 16 feridos. Em seguida o autor do atentado foi abatido pela polícia, se tornando a quarto falecido. Os ataques foram atribuidos ao grupo jihadista Estado Islâmico."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "As secretary Department of Energy Bill Clinton home heating oil reserves | As secretary Department of Energy Bill Clinton fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "President Clinton Directs Department of Energy to Establish A Home Heating Oil Reserve in the Northeast - The White House",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuT9jy-SglGIrnHmj3fmg5tWKkdSOTo0_UvVhgNZvBJYhcCvoPV2F_3AeP1iqzEglOFDX5x53WpBTZjfiNkiMJUkG5DhuUiJ85wCIWy7aa2rcX47d1CMjXB9RZKN3e2UTPl7sSRK-bnc49WZwEpz4fBTDY6V1syEJXhMpyEg6yzCGzk0_MW3ZEnJEBamCpfw==",
+   "trecho": "On July 10, 2000, President Clinton directed Secretary of Energy Bill Richardson to establish a home heating oil reserve in the Northeast to protect against shortages. This regional heating oil reserve was intended to reduce the risks presented by home heating oil shortages, such as the one that occurred the previous winter. Clinton also called on Congress to reauthorize the Energy Policy and Conservation Act and to authorize the establishment of a permanent heating oil reserve in the Northeast."
+  },
+  {
+   "title": "Northeast Home Heating Oil Reserve - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuvQUdmaGT8jfvgB6iaxHEwsw0pNz8ITqZE0H95_KDHJf1gNx3pUjfaKCR7sE_pa7FKY2IXuxtsmOlSdDLEBKx0LsI3vXChYHBO8a2ymc_F6Hp1BzpajIOkc79ug4ru7e7f2_l360NxJ3ag4-wWEWknOjCbgSSCqd46U==",
+   "trecho": "The Northeast Home Heating Oil Reserve was created in July 2000. President Bill Clinton directed Energy Secretary Bill Richardson to establish a 2,000,000-US-barrel home heating oil component of the Strategic Petroleum Reserve in the Northeast. The reserve's purpose was to provide a buffer against supply interruptions or severe winter weather for the approximately 5.3 million households in the Northeast that use heating oil."
+  },
+  {
+   "title": "US government aims to ease oil shortages | Oil & Gas Journal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvjUPsTzWm-Ocy5boKECSWEPWr-Wj7gdWREm5N7fsgpDFvYsht0Xda1OBSxZ2PfSpF9whvkikd5oXISUYYkC18n7zNEqOt_FkfyI8s15jSgBVv60ojMLBzlF3Do0uxi_RYsVMX1Epny3e_tBfCVPqE178IXLha2m5L190lLG__xY4K-uJYAoZRychun8E==",
+   "trecho": "In March 2000, President Bill Clinton proposed the creation of a 2-million-barrel home heating oil stockpile in the Northeast US to address potential shortages. He ordered the Department of Energy to begin environmental studies for this initiative."
+  },
+  {
+   "title": "He did as he was asked – PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaXK-Yz-k8BWN1xhHLO1tuX3yfM9v9JO261VCdMWsu6zTZJNMDG8JXcBrl_A4oeSstAfwlVbmeNL9ZPagkf7tQcG0VdyAR4Jvp8XDDbKHyAJW0nCo0eQXFwk3JJzDArq2nEtnb3lv7G23n_26CDhhhrOT2mtpm0sXHyZTakBJoffP6AfcOWJRtMv3GmthraYI=",
+   "trecho": "Richardson served as secretary of the Energy Department under former President Bill Clinton, from late 1998 until the end of 2000. “I went to OPEC countries and tried to get them to increase production so prices would go down,” Richardson boasted. “At the time, there was a home heating oil crisis here in New England. I created reserves of home heating oil.” Richardson did indeed visit several OPEC countries in the spring of 2000, including Kuwait and Saudi Arabia, encouraging them to increase supply, \n..."
+  }
+ ],
+ "busca_ok": true
+}

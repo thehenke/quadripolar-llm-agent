@@ -1,0 +1,36 @@
+{
+ "query": "President Obama stimulus jobless rate 5 6 percent unemployment prediction | President Obama stimulus jobless rate 5 6 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ad says Barack Obama promised the jobless rate would be 5.6% if Congress passed the stimulus - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxoiRWRWlqhl4W116sF4YTSzCaJXxQb2oaUEfyKK0WGWFNIh1OoYCmxw8cVrAgqAIkoscNMTzB8B3FHgoFni_5e71btRgYt2lmYOfaubwpdwZyX7svdWbI0o1h2GJs-0E5YYZRMXBqB4RkFPLACGYpIhtL4mSyn2rnH3RMmITARR1bAAYxtOFnjDhxK0MfCxRRelGe06IwQ7B9sH710dArfmQqHsgKjeSmT3Tit00eBA==",
+   "trecho": "An ad from American Crossroads says, “This is what President Obama said the jobless rate would be if we passed the stimulus: 5.6 percent.” But we find that's a stretch. In the evidence the group provided, Obama doesn't mention that statistic. Rather, he introduced “projections” that included a chart showing the jobless rate falling to 5.6 percent under a recovery plan."
+  },
+  {
+   "title": "Obama's Unemployment Reality vs. Obama's Unemployment Predictions - Reason Magazine",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbe8iKJYJZg82l8l48Q1JZPL8QOLHjP8Vk3J45IYRqMNm1ORSDIQ_m93v1TYznEJDQjN0rMwFjeXbqX36G6Dg5ZXZ4t1hjQa6LEGgXgVrX7BIJdKoEn5Pi4hOa964iRj40gaL60c3ZxLkJVWMzF-_pDwODwXcpS3xJRfsGh2y946MH",
+   "trecho": "Jim Pethokoukis of the American Enterprise Institute has updated his chart plotting the Obama administration's predictions of unemployment right now if the American Recovery and Reinvestment Act passed (under 6 percent!), if the stimulus didn't pass (about 6 percent!), and the reality of the situation (8.1 percent!)."
+  },
+  {
+   "title": "The Obama Stimulus: Three Years of Failure",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY8rYQil3GK8TgRs8-YtThRECjC_S5BHm0qwyhAtmfxBpy3rQv05So8Y5Dpip-93YQ-3SdS8YGR3NXjL-w-EoXkJI2sORDjDkesSbbXe_Gyse6gQzlqTI8IRh2_zW6oXirGDf8cZkVaHThh8a7fWQRTJkm5hKgRSsn3ygS2Yb6ffU3lDoUhuMAFIhUEdA==",
+   "trecho": "Despite all of the broken promises, the Obama Administration still insists that the “Recovery Act is Working.” The stimulus has been a clear failure by the President's own standards. Unemployment is not 6% as he promised it would by this time."
+  },
+  {
+   "title": "Ad says Barack Obama promised the jobless rate would be 5.6% if Congress passed the stimulus - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXqQDSmg_xJBTOt5waq_nfxIkrJjPQRt7P17inSba8cXFFh932cQ9qSHOi-7VgA44hQ0XJvJvthLFeklAyFhciTvmLD2ctd2UngBN7tjIYUvlAPJJfeQW4Mgfnufrj8bw7-4LA5LiLNrExASw0pyAv07PlNbs9KS_kgsboa1_HaOjbFKuxgv8fgN6XI_oZhES9WL2O-KXPvuNKsOGablX4XbpgPk12Agh7xMo3CXMldw",
+   "trecho": "A new ad claims President Barack Obama broke his promise about the impact of the economic stimulus plan. The ad uses a familiar Republican talking point, that Obama “promised” low unemployment if the stimulus was passed. We've checked many claims it would stay below 8 percent, but this ad says it would drop to 5.6 percent. It's a flashy ad from pro-Republican super PAC American Crossroads, using gleaming Minority Report-style graphics manipulated by a narrator in an empty warehouse."
+  },
+  {
+   "title": "Opinion | Five myths about Obama's stimulus - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7AUMcyhYvU3kcY3oFn31J8r-ERdiM6LWBmqNeObwFNPPExEG-MXyohRWaMmWs5lbWnPLcF5HDBnJyKQF0Sh3yKYBSULRyCF1waVY_DP9If9SDxPlxtom58VOv8f2EbwkhVV240qGSIQZwaCkGFqP9AAURw_bBH14SBQzdyWTfAen4zZGTu5Uu88alrlScLIUc_j3F8Fi18I3Xw2CSN1C4NZcsQpPxLriTLvve-W-p4fRErjNuGF-_Y-Do7254",
+   "trecho": "The stimulus didn't keep unemployment below 8 percent, as the Obama team predicted in an ill-advised report designed to help pass the bill. Unemployment soared past 8 percent before the stimulus even kicked into gear. It later became clear that the economy was free-falling much faster than experts realized at the time; the initial GDP estimate for the fourth quarter of 2008 was a recession-level negative 4 percent, later revised to a depression-level negative 8.9 percent."
+  },
+  {
+   "title": "Fact check: Obama's stimulus promises one year later - MPR News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHunmThX87DYifw60oTf4NvIAmuL8ljva1jUqSLLK2vKnSPXXr-2TXlmItVAC_gkPhUJ-2hn4BCu_LzdKYk5gbrFX7t7T653cTA8ODSedyNGtFbZViBW2aace2lKNGvB5eH9b7dnSvLUWwKFX5F2uQx8M0vOsWG",
+   "trecho": "A year after Congress passed President Barack Obama's huge economic revival plan, the results are mixed -- and hardly final. Despite Obama's bold promises, unemployment remains stubbornly high. But job losses have slowed dramatically. And the nation's recent economic growth is real, even though..."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Eleição 2026 candidatos Presidência propõem cobrança consultas SUS | Eleição 2026 candidatos Presidência propõem cobrança consultas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Senado Verifica | Confira boatos desmentidos pelo TSE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTqhADezP8XeHGFalPWh4JT2eB879xZ45uGMvdIFG55BPYEOG3aciLz2FbhGDw_7jn_0alfg6lZebaFtwo_VsGZCkqMK2Yccurm0TOpYrXhtWCAAnpd3WGRkaQC-ZjQa9htz-DOMZj8W8IqM77F-wvGY_oGSViadrpVxHNRbSac3WZU4LUTMl7KzxI5QUFCAqQEq86XhRys7lu42m1xKt72iTKauU=",
+   "trecho": "Fato ou fake? A jornalista Paula Oda, do programa Senado Verifica, desmente informações falsas que circulam nas redes sociais nas Eleições 2026."
+  },
+  {
+   "title": "2026 Elections | Senado Verifica debunks rumors - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6B2AmIdZ61bDT1CW8Eyq6QkJxKOc-lXOcAYyQvBDrazD0i19YWkDhea_cNX9KM6Og-hM2ayf_UQfoq3GiQsEkAhCYhFd3wgZRtFi3kHu6jbmfZN-XUP76wnJJTtJaS8V9rT09Bg==",
+   "trecho": "Fato ou fake? Informações falsas que circulam nas redes sociais nestas Eleições foram desmentidas pelo Tribunal Superior Eleitoral (TSE). A jornalista Paula Oda, do Senado Verifica, fala sobre o assunto."
+  },
+  {
+   "title": "Fato ou Boato - Justiça Eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRFywQdS1BiR7_axL7BQo-AlukoHu7PeJxaEY3UuqmJxUkmc8vLC4exIAOw91qccMV0HdAlfqRxnPfAfcL8Mrf0OXFmq4cSMytfK7561LybNUEk4hrdfjmbJoGdv19IsuGlsBfITVuNU1e_A==",
+   "trecho": "E-Farsas · É falso que eleitores de candidato à Presidência devem ficar em casa nas Eleições 2026. Compartilhar. Justiça Eleitoral. Últimas checagens. Urna eletrônica não libera “candidatos secretos” com ... Desde setembro de 2020, a página Fato ou Boato é a plataforma do projeto Coalizão para Checagem, que integra o Programa Permanente de Enfrentamento à Desinformação e estabelece uma rede nacional de verificação de informações relativas ao processo eleitoral."
+  }
+ ],
+ "busca_ok": true
+}

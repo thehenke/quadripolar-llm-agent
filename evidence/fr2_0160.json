@@ -1,0 +1,21 @@
+{
+ "query": "Média de mortes 2020 menor que 2019 tuíte Roger Moreira dados registro | Média de mortes 2020 menor que 2019 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Não, média de mortes em 2020 não foi menor que em 2019 - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwtiUnUyvR77O-RnahYHNWGANVXiEu2Vq_DwdGqdWmPcNMZkWG1x3OctC7ggaJQSdJu0qDptAMTjZr2CI1MY0iBPbOQ9f0plwrGwJijO44D97j29qDofj2oFWQTjFZzdlmr1P7ITJONr3ADtXMoDUwKXp3GgKIKzsxSk3W6L7IPVQY6xwWlq9cwwP-JyQADTJtU3j5XZePaIkh3Mw=",
+   "trecho": "É enganoso o tuíte do cantor Roger Moreira que apresenta o print de uma notícia de maio de 2020 alegando que a média de mortes do ano era menor do que em 2019. O texto reproduzido é equivocado porque busca reduzir o impacto da quantidade de mortes ocorridas pela covid-19 no Brasil ao apresentar cálculos errados sobre as notificações. A publicação apresenta dados de Registro Civil, de responsabilidade da Arpen (Associação dos Registradores de Pessoas Naturais) e coletados nos cartórios do País, de janeiro a maio de 2020 em comparação ao mesmo período de 2019. Além de apresentar uma soma incompleta, sem considerar o mês cheio, ela também distorce o atraso em registros de óbitos."
+  },
+  {
+   "title": "Mortalidade por COVID-19 no Brasil: uma análise do Registro Civil de óbitos de janeiro de 2020 a fevereiro de 2021 | SciELO Preprints",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1jcKuwwQEeuoxoo1uLo9qoabyyAfG2XAC80QRuAqkmimABfi3V_aXJn9iO6Ui82g_5kMzKNt6tOAGwiXfbYSriFsQkdS4eiYinYLAUnLMW_9z4yh0IAaawAp4pOP35Mfut9h491SKjSej9Ud2_55aYTfoObQvvBNXUw==",
+   "trecho": "O uso de dados do registro civil é de grande importância para o monitoramento atualizado da mortalidade por COVID-19, demonstrando que o país enfrenta, em 2021, aumento de óbitos e agravamento da pandemia."
+  },
+  {
+   "title": "subnotificação e desigualdades regionais no Brasil Excesso de mortes durante a pandemia de COVID-19 - SciELO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrFdjgDqJbXOMW5htZ8733p29Or1rtV11D11eRa08N_XR0_LVn6Wdyo4Lkf68XTnPvS98LLXJFeMwsWb_8NiEb1p_qyBflx6SZnegGSC8B-OlrOS5OWaKYwlExDfIKnbpd5IAsNklFwIo6-J64nZ173D4H8yMt3Dw=",
+   "trecho": "O objetivo deste estudo é estimar o excesso de mortes e suas diferenças em cidades brasileiras gravemente afetadas pela epidemia de COVID-19, de acordo com o local de ocorrência do óbito, características demográficas e trajetória ao longo do tempo. Métodos. Tipo de estudo e fontes de dados. Estudo com dados extraídos do Sistema de Informações sobre Mortalidade (SIM) do Ministério da Saúde e da Central de Informações do Registro Civil (CRC) Nacional."
+  }
+ ],
+ "busca_ok": true
+}

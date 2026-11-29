@@ -1,0 +1,21 @@
+{
+ "query": "Temer PF Cade investigar aumento preço gasolina posto combustível | Temer PF Cade investigar aumento preço gasolina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temer diz que acionou PF e Cade para investigar aumentos no preço da gasolina em postos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXGKz7paLUlomAQujixu4n4zn7xdCtyKoMP8OOcMr4k50Iy3aldT9tBsQx7bVsqNaQNExoM8gW_buDeScfFqrZAUjJVid3umVBHesIX8mNk5Hvzzhl_RxmFNHHxq-fm8IBmi2A4b5coL52HrtofzPwrwnCdCnm6r4mSSSJdMQSKDI0h2kvEhRQ1q1p83r5sMu7KN78VpaaNdYWoi6HhjWU7CEryCLtITjMF1mpfeqaJR-cApKEhjeJXQL4mOHBeg==",
+   "trecho": "O presidente Michel Temer disse nesta sexta-feira (9) que acionou a Polícia Federal e o Conselho Administrativo de Defesa Econômica (Cade), ligado ao Ministério da Justiça, para investigar os aumentos de preços da gasolina nos postos de combustível."
+  },
+  {
+   "title": "PF abre inquérito para investigar suspeitas de aumento abusivo dos combustíveis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC10KNC3vPC6eve8bTJFoDBS4cwru3-NFtsTHysYcICrpyXaSlaqDUebN4Ue5vKq0uG0Izoxsuj1Pj7bbKnawH2gxAVjIxEYY3MEsKf5FAHS5iJfNnSVVHUBC0oNQpMFhNYp4MSQ1lkHFZxxSNCtKVqrgEcnXvn5I0K2pZHDW7InPaph-8H8T78ippqPJRy4hv1WWsLGKHC7a8pF0DaZEbjf8Rq5_fs1A=",
+   "trecho": "A Polícia Federal abriu um inquérito para investigar suspeitas de aumento abusivo nos preços dos combustíveis em todo o país, diante de indícios de prática contra o consumidor."
+  },
+  {
+   "title": "Ministério da Justiça pede ao Cade para investigar aumento nos preços dos combustíveis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvereCjiKh0ITsqCg2f-c99cMbkBpuHEGCfAZQftYtqL4CfCDAGkA9KHj16wKbUcjEALJhi3mTuZOjkMX2s99P_5FS6iJufpxzg-4M2nkUUZV9GcPJkoek8Hrg2KI5VP1C3APP-lGkpjAW2YKOf_nvTsHRGLeL0-YmiLsHvxhJvo-Om8Qn1FYp4nmauHY2EFtTVRa6j_JRof3VuXFpGd36O_iZ2-uhxsDYUUDEC5ri4FeQkvmZ91SlRbD3ieVAQduvA==",
+   "trecho": "A Secretaria Nacional do Consumidor (Senacon), do Ministério da Justiça e Segurança Pública (MJSP), solicitou ao Conselho Administrativo de Defesa Econômica (Cade) que analise aumentos recentes nos preços dos combustíveis na Bahia, Rio Grande do Norte, Minas Gerais, Rio Grande do Sul e Distrito Federal."
+  }
+ ],
+ "busca_ok": true
+}

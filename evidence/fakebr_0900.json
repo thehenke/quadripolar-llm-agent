@@ -1,0 +1,21 @@
+{
+ "query": "Ipsos Mori pesquisa percepção realidade Brasil homicídios gravidez diabetes mídia pessimismo cérebro | Ipsos Mori pesquisa percepção realidade Brasil homicídios é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por que achamos que o mundo está pior do que realmente é - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1o8JJzSvrWkaHb5Tymu8AIz27BaEbS7hsRjINPnYWnzfEeA6_cDPz2q9gWW4zzLqym6duD9aDv2AatyRYUE2i6IC5IpZexTzeEocl_9hjl4Nif78C9P-GAA_K_HnQTgxCRlzjmytgRRfFuhgQHAS2z52uMSN2ANUL_XTDBSTpN3L_N8cc7Zb1i1ngNkU-fcsK8QjWVNb9sk0MPpULzEvTB-tTFZP5",
+   "trecho": "(December 26 2017) Pesquisa em 38 países mostra que nossas percepções sobre questões de peso na mídia ou características da população tendem a ser mais sombrias do que a realidade."
+  },
+  {
+   "title": "Brasil é 2º país no mundo com menos noção da própria realidade - Metro 1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhQ-0NR6RNU_uhylf-XV6ZyE2UxfQzyWqN2OI30mnQ1YWycW6lyl5Jd8DyX5FhcvzvNcOaFiuqmoEwyL_h4aX44DlI01fHp2Se5QdyuzCi8LSlppBu3W5WEr_z0UnJhKTljN9qPRZqpu3YpyIIDGVfxHkca3ERECD4wq6bH5vpeVeOM4Q8RWasLHTRbBAI7Ev7Ov9KdupkcSnuhUHWZV7VI12FxUsNMLWX",
+   "trecho": "(January 01 2018) A pesquisa \"Os Perigos da Percepção\", realizada pelo instituto Ipsos Mori, mostrou que o Brasil é o segundo país do mundo em que mais pessoas têm a percepção equivocada sobre a realidade."
+  },
+  {
+   "title": "Perigos da Percepção 2017 - Ipsos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7r0LIQQ_giGLot2v7TSlGJJet3M2PkWBM0UCXZTTN8aTbuUDb1QzS_BWYXsSfZWpGPB_DjX7mjEefBHJ62vA7fO7yTFz6W_YWiTp6J7v-xJSVzxZcScK9mTTsnVEikJoHuHWHfwmqmnWbJICkTLd6",
+   "trecho": "(December 07 2017) O quanto as pessoas conhecem sobre a realidade de seus países quando o assunto é homicídio, ataques terroristas, gravidez na adolescência, vacinas, Facebook e outros temas-chave do cotidiano? Para responder a essa questão, a Ipsos entrevistou 29,1 mil pessoas em 38 países, incluindo o Brasil, entre 28 de setembro e 19 de outubro, no estudo “Perigos da Percepção”."
+  }
+ ],
+ "busca_ok": true
+}

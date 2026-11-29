@@ -1,0 +1,21 @@
+{
+ "query": "Ministério da Cultura vandalismo Esplanada Brasília câmeras internas depredação prédios incêndio manifestantes | Ministério da Cultura vandalismo Esplanada Brasília câmeras é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ato na Esplanada termina com 7 presos, 49 feridos e rastro de depredação - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3Z7gRnm8rF52CSbg2EDwlzkpirv7jnRwQmRWGo0v_0bEprVfUBGXWCiLj7kjWSKWkG4Mj7HfWEHlP-T4ISD-8gdkWFZJlIAdhrWkXvCo9v-NbiZm7PIwECgkmbVbhzM-SnklEcPKl0-QTJ0AFqveXW3OBTfo9oButqRxBer-exQ5mTuoeV2L6CCPNV5F742iBqpYHOJE8E86d5KOfbHjJzZ0aP8BtuWzJibOZsrRG8sL_SS50",
+   "trecho": "Manifestantes protestaram durante toda esta quarta-feira (24) na Esplanada dos Ministérios, em Brasília, contra o governo Michel Temer e as reformas em tramitação no Congresso. O ato foi marcado pela depredação dos prédios ministeriais e de estruturas que compõem a Esplanada. Houve registro de incêndio na área interna dos ministérios da Agricultura, do Planejamento e da Cultura, mas o fogo não deixou feridos."
+  },
+  {
+   "title": "Protestos violentos em Brasília pedem queda do Governo de Temer - VOA Português",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXBxT9Pv0t33cdj8b4AY24XMHl8SFqeDLmiSSgR5n7h_iHjoVLMKfgWA1GM5BpbdZWcyLGZIKz9tWSYuV-Jc7OZ4k5pTjos4eXWZK3BVvCSvh-cTo-GOefw7WQERr7PHmh5X1bqPvQBk0NQnwANLI0dUKb-s73PkneDZ0U4GvfDQfAjMNhDSAhhfzzDnIVDJFUweqIyLPj_DDTiCI=",
+   "trecho": "Milhares de manifestantes depredaram vários prédios e estruturas da Esplanada dos Ministérios em Brasília em protesto contra o Governo de Michel Temer e as reformas em debate no Congresso na noite desta quarta-feira, 24. Houve registo de incêndio na área interna dos ministérios da Agricultura, do Planeamento e da Cultura, mas não houve feridos."
+  },
+  {
+   "title": "Protestos em Brasília: o que muda nos atos de 2013, 2017 e 2023 | Politize!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeiyU6ptKeXWzp9qxXMHuQJAoCUIBktongp50SM7-Dml2j1MfM5M-qNoSoimnpvXUJ0HMTuR4Aq3F-gGJgOYf_t7TmCgnF6KUlFXGaoYDbxrb1v-jfU9bAP-zVBI76EZw2tozTwvUWEZvcn3U=",
+   "trecho": "Neste ano, os protestos em Brasília resultaram no acesso de manifestantes à Esplanada dos Ministérios e à depredação dos prédios da Agricultura, da Cultura e da Fazenda."
+  }
+ ],
+ "busca_ok": true
+}

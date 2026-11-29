@@ -1,0 +1,36 @@
+{
+ "query": "previsão tempo Centro Sul chuva acima média setembro volumes históricos meteorologistas | previsão tempo Centro Sul chuva acima média é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Inmet: previsão para setembro é de chuva acima da média no Sul e Sudeste e abaixo do normal no Norte e Nordeste - Notícias Agrícolas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiMqfjcX95zh2L44_rGgqo6DhEukx4V9hQqgqXteVsh0V3WMfaJvlZWhaS4MRykURM93UREqZbts__Q14HlQXB1GtuGfZDdUG813AxDQRQfu-akpJopBBLDdfs-r-DxC-NLoxUBnjaYYXa0ugJK4AYHNk7D0RXpF2VImqBd_ZOn0w8WW-nhpLWeKuUcW8deOCqCtHfQjV50zT76cAjd46p_k4xWMHIAydzLwtUpZp_dbbiuRUrY8xGMsCc5JwVSOQmku3lOkyGWZAWVkFsZPVkPk1CwB7K2zz5UqR4bzfJ690rxeGeoUAEHAKjaSzBiPowmg==",
+   "trecho": "Para o mês de setembro de 2026, a previsão climática do Instituto Nacional de Meteorologia (INMET) indica predomínio de chuvas acima da média histórica em áreas do Centro-Oeste, Sudeste, Sul Brasil e parte da região Norte (representadas por tons em azul na Figura 1a)."
+  },
+  {
+   "title": "Setembro tem previsão de chuva acima da média no Sul e Sudeste - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbvDv-Fg7p2mYdf7n0FatOIw3jR2PturPQdcc6ggdBzUESJYkmHK9bVTV74Sg6VI4kEn9J77fv0WLRK0Qkm-vFKmhalRjk74ZQS1i-L2yf9Lw0YU2bIiYdvZ6SwlFuAKxPKEINKzz4hL_w0UmKBtmpNuSsbEUfIOS9knq3vSLlz7Vltf3CoV67_G_KupY5BWfZTKDHgEH3yfNTfUJpsC-kUDb0gNV1e-_N-2BoUSJcj7Z88j9AmBOS3m86Kw==",
+   "trecho": "A previsão do Instituto Nacional de Meteorologia (INMET) para setembro indica chuvas acima da média histórica em áreas do Centro-Oeste, Sudeste e Sul. Em contraste, volumes abaixo do esperado devem ocorrer em setores do Nordeste e do Norte."
+  },
+  {
+   "title": "Setembro terá calor acima da média e chuva irregular pelo Brasil, diz Inmet",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx6Nb7LO4VczTzdu8h22xSAMBCWhuQ1URORy0p0nt2Z9pPvda0Syo_AyzgxzjxXik_8UFSwFiZ58VG0smA1mP9jeNzJoJTPUW9QQlktqJsQmcU54AQtAM42VsglZL-ni69K0tJ3EdnHXjbrqo9k8SAlwGxYfyAVwbaCK-cBEyA7_EOa8OLeSPxzSWWmyc3ORRITGaTntLXwQbKOHBmLAD5yHRwrbQRGR4cLwEitg_6XqMixw==",
+   "trecho": "O mês de setembro deve ser marcado por um cenário de contrastes no clima brasileiro. A previsão do Inmet (Instituto Nacional de Meteorologia) indica chuvas acima da média histórica em áreas das regiões Sul, Sudeste e Centro-Oeste, além de pontos da região Norte."
+  },
+  {
+   "title": "É falso que a porcentagem de chuva informada em previsões do tempo indique a área do território que deve ser atingida pela queda d'água",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp-q16_FfDB1oo3r7rMwxX33ySz6GkwBpInUXh_6NqthJ9fzzr89YZjE7fhvVyI9UQHM0ScNbCPd3-nGIlDJJuNze7EVe0SQ3sT-q0_DYiXnGt1QcWw1Dvd-mG1etYKLKX8wG_L5zp97n7qLtn1sVPjwEzns9gXSLu8roMQ-Wj-RF9CkR0W7jRJ5nBkA9WOLzgvA6TpQWIapePxjsCR2NBu35sHK8tWN86XDBbwrthulUsv6dNW4vK6xleDHs=",
+   "trecho": "É falso que a porcentagem de chuva informada em previsões do tempo indique a área do território que deve ser atingida pela queda d'água. Um boato antigo voltou a circular nas redes sociais nas últimas semanas. Em vídeo que atingiu 14,1 milhões de visualizações até esta quarta-feira (13), uma internauta afirma: \"Com quantos anos vocês descobriram que esse símbolo aqui [a porcentagem] que fica na previsão do tempo não significa a porcentagem de chance de chover, mas sim a área em que vai chover?\"."
+  },
+  {
+   "title": "Guia para identificar fake news e agir de forma responsável na internet sobre as chuvas no Rio Grande do Sul.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElP5aMbc9TrCih_sLR8qtwY1OIAUlo1vwyEmaG2bPZrUFhkeVDluaoRtsIgW09mP332ezOz9GjjFSaaPOxhZ-K92vDEmocpsKK2APK6FveGa-lUqvi9MnfpNRMxwdM0n5ATqDmXdo0fOBTBwc5NMXRfR5_SJrU2DBa-ZaG9cgeSTnQwGmNKkP6UGXFXtDc5WR8ZmHhc-WZKRF0PBFgl3l3TcY1o7iPUHLdCAqWLOY_1tpPqfNR9wsDjA7sEYy89_7J7lZMAFpcDUhsC34=",
+   "trecho": "Com o acontecimento da tragédia climática no Rio Grande do Sul, inúmeras fake news começaram a circular. Segundo um levantamento feito pelo O Globo, foram localizadas ao menos vinte notícias falsas diferentes que circularam desde o início da tragédia, amplificadas por políticos e artistas."
+  },
+  {
+   "title": "Nos últimos dias, uma nova onda de desinformação meteorológica tomou conta das redes sociais. A formação de supostos “ciclones gêmeos” no Brasil, com previsões de temporais severos, ventos intensos e riscos generalizados para as regiões Sul e Sudeste viralizou na internet.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiotIJ6zJW0t59JpwW9Yn10BVxoT4g88KYkElpK_ofHhFJEBLNyMGWxa8ZaoWtTW4193ktkxKDBpk1tpi2TPBTru3okUYE5AFKej4LMnFNgOCuli6p7fRAuMCXSwAky7U4W-4_18SbSvbcFOr_k1zFOclZNTRbUAte_WWCdJaRYlH78lle6RQl8nLCGRnCZIBG5_ytnMZLedxG2V3dSgqey2v2GwQRE_OOxbDm1uemM9xu3pRImT6--11FLo_igWRzr7ww7flFRn9oJzpTTPo-VWbOoskEzmggoczWoX4MBni7sw==",
+   "trecho": "Nos últimos dias, uma nova onda de desinformação meteorológica tomou conta das redes sociais. A formação de supostos “ciclones gêmeos” no Brasil, com previsões de temporais severos, ventos intensos e riscos generalizados para as regiões Sul e Sudeste viralizou na internet."
+  }
+ ],
+ "busca_ok": true
+}

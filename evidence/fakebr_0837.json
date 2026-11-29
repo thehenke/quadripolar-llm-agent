@@ -1,0 +1,21 @@
+{
+ "query": "Operação Lava Jato sequestro US 5 milhões Eduardo Cunha propina Petrobras contratos | Operação Lava Jato sequestro US 5 milhões é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Operação Lava Jato: Moro determina sequestro de US$ 5 milhões de Eduardo Cunha | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeTP_3yjoxVxGSYoxV9Kn3UtIbdw-LOcjl6IzUlPYUDjBSSKfzymKOtWw6MgmQMRonDAzrZHQqWWKA_dnIRhgzM2cKV-3fdGlk7CdNGlX-9K6AiODvGolrOVJBjJ6ztTYIGd_8xBE6rvUlIRKAjAvrbPB6m_ICeDAEvbeckFwh6g2SBK9r3CHVHKiS3BritN0tJcXZe8Pbuv3reUZVd3IgdHUrdN_7NXHZzd3oHV-mhQdYJjQ=",
+   "trecho": "Decisão busca garantir ressarcimento em caso de condenação. Ação penal apura pagamento de propina em contratos para o fornecimento de navios-sonda para a Petrobras."
+  },
+  {
+   "title": "Cunha pediu US$ 5 milhões em propina, diz delator da Lava Jato - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCIGi67UVNSCt74Nr1mN0c5DwskuC4m5hSWIMJO-EvQdIn1YqrPvTLq3e4DXWPTAsWl_63wBEB17Q5xJKZN_NnhzqGpTWnqzp-RR6dBy42ctuf9q47_mDNSlfLbCAO9Vqe1TItNhCoNTlN8zSzntyp8-8eaM4Q1PyOg63zjbXNoa-8IFGwb8TUYFrqEAG-91ldnIDBtb6cvuohj363NQ==",
+   "trecho": "SÃO PAULO – O empresário Júlio Camargo, que prestou consultoria à Toyo Setal e delator da Operação Lava Jato, afirmou nesta quinta-feira (16) que o presidente da Câmara dos Deputados Eduardo Cunha (PMDB-RJ) pediu propina R$ 5 milhões em um contrato de navios-sonda da Petrobras. Segundo o depoimento, Camargo disse que o pedido de propina teria ocorrido pessoalmente, em uma reunião no Rio."
+  },
+  {
+   "title": "Cunha cobrou propina de 5 milhões de dólares, diz delator da Lava Jato - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGra6ZLTPBmRRejBh-p7piqx5TP0Ei_NJLqNW8jPJKKBvEMJBBSHfdsU_dF-HfQDY-8I00Ls3KAgiwqT9ZiV5TYlBAHmpnT3CkDoZlEiIBdK0BCsxNS6m5MP5cqESoRJuKuOBbAn7ySvLPTESAfck8dlSNl6iZGHhY3QYtMUcLtUw2UnNpVeeAA",
+   "trecho": "Às vésperas de completar seu primeiro semestre à frente da Câmara dos Deputados, o presidente da Casa, Eduardo Cunha (PMDB-RJ), foi acusado de ter cobrado 5 milhões de dólares em propina. Em depoimento à Justiça Federal, o consultor Julio Camargo, um dos primeiros delatores da Lava Jato, afirmou que Cunha exigiu pessoalmente o pagamento da propina como forma de viabilizar um contrato de navios-sonda da Petrobras."
+  }
+ ],
+ "busca_ok": true
+}

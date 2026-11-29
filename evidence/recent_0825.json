@@ -1,0 +1,21 @@
+{
+ "query": "Sabesp esgotômetro centro São Paulo desligado dados privatização | Sabesp esgotômetro centro São Paulo desligado dados é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Esgotômetro da Sabesp fica apagado no centro de São Paulo por regra da Cidade Limpa - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8Z4NVMZxcGBXR-l7Y5mqn2LUIoWPdFexdhEFBo3q3U9J6zuAsDTJVy4jvdPN_8uBXugEzRSuOg6H3PAwPn1_oCN6Fe85FEJMguHXq_BrJ3yg8GSnAP3M81ZKdQp3N1siz9Z50g6FF36yiX9zi_v_ZFX3yWboJUlybeoz7kmUEn9KGzLsHaw2CKUHStM-r2I99xtIKLFdCP7y2dZ77VD-dz-M68-n7mGFb9dCRnyEmsmq2mSOYha4MzKhVJ6aveiA=",
+   "trecho": "O painel eletrônico instalado pela Sabesp na região central da capital paulista para divulgar dados sobre coleta e tratamento de esgoto na Grande São Paulo está apagado. Localizado na rua da Consolação, o equipamento teve que ser desativado por não estar dentro das regras da Lei Cidade Limpa. Segundo a companhia, a estrutura aguarda adequação à legislação paisagística da cidade. É a segunda vez, em um ano, que o equipamento enfrenta entrave de licenciamento junto à Prefeitura de São Paulo."
+  },
+  {
+   "title": "APAGÃO NA CONSOLAÇÃO: PREFEITURA LACRA ESGOTÔMETRO DA SABESP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpzUBhgDJhP9xvS5pSHlMkVzkrPNmeSUTL-WcOnW0taE-PnH7YWR7wvcCfWv6JzFsZ7bhJVd8zbOg8AGm-dCOux6CzWFQYbX1OCGEX8VS7VHTKen0cgF_l53gih2vvaFWiCLrUOFrSkaNhdEBIa-ds7iikd7l5d7uDqYLMs_ROLIcgy2t0nbLXAdaw3sjf8XD9lKg=",
+   "trecho": "O painel eletrônico batizado de “Esgotômetro”, instalado na movimentada Rua da Consolação para exibir dados e metas de saneamento básico, teve o funcionamento suspenso pela Prefeitura de São Paulo. O motivo do desligamento é direto e constrangedor: a estrutura luminosa violou parâmetros expressos da Lei Cidade Limpa, a legislação histórica que devolveu o horizonte e a dignidade visual às ruas da capital paulista."
+  },
+  {
+   "title": "Painel da Sabesp fica apagado no centro de São Paulo por regra da Cidade Limpa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJmu5DlR-Tt6_e9YpxJ0xXPzo1NOtmxS83IVXbd1jG8YqHP1IvRJr1n8t_9r-Zic7KZREkJLMtMDh8HehHwr7titUPVKM2WPrt_c065Ki4ZjC6yogRdLOCfUYtXXoLvp-Yj0D0jiEB5DEzDlhrgvyIfzArrgzLq5Xz03UtfOQFVw3GICGntXeyPk79u5uBGQkuL1Ax6G_QILfFBViP8Co5uLuNnHErTDDBsonJi-56g0xQ1JOZKwCuKargwnckHo8AWcWKROs42B2Egwk=",
+   "trecho": "O painel eletrônico instalado pela Sabesp na região central da capital paulista para divulgar dados sobre coleta e tratamento de esgoto na Grande São Paulo está apagado. Localizado na rua da Consolação, o equipamento teve que ser desativado por não estar dentro das regras da Lei Cidade Limpa."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "árvore gigante cai estacionamento casa shows greek theatre los angeles 30 carros | árvore gigante cai estacionamento casa shows greek é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Massive Tree Falls in Packed CA Venue Parking Lot - Firehouse Magazine",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz-1dESetxSgssh0KmB4-GVmrDdprHvTAGHoZi2MnHIVXhQh8fCprjm2rWhDNPWXV0PgrHnxsrVzpmNeOknTDQdBdNG6p1o3zFsWnE2uHEtFdJlrAPqpXVFU4ObxcdTssp8z9-DmJVXZkppFBicKteIdvlFK80J4EsrHwKPUvZ1mPDf-Kh4XekLYxdJPbtoqJO1sHTqMH73tawXRzx3QLwI7j-DdHvPUnEfa33LOEf",
+   "trecho": "(November 04 2021) A woman was injured and 30 cars damaged when a large tree estimated at over 40 feet tall fell in a parking lot at the Greek Theatre in Los Angeles."
+  },
+  {
+   "title": "Falling tree injures 1, damages 30 cars in LA parking lot | AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn1Ynd6ZS3I080o7yzAGTPvByWQynw6sZJmB_Jl6HOQ_7IIDDwhU6jx-H2N6uERTnwmf7u8qWwQaI8AcrF1wYKn8B72vj0z8f1DNBo1tsHC9oHJ9wsdyj040pu0svLUkUDZB_hplWGrihT0do4zJRmcGPgaaxjmibJiO8f7NOp1pvi",
+   "trecho": "(November 03 2021) LOS ANGELES (AP) — A large tree fell in a parking lot near the Greek Theatre on Wednesday night, injuring one person and damaging about 30 empty cars, fire officials said."
+  },
+  {
+   "title": "Woman injured and 30 cars damaged after large tree falls at Greek Theatre - LA Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN-ssL6HHOvBS80H81T-nBCxmFWqEIybPZFDLm3DhayyFvccMATim-BN4bWxyoLkriYMp_yFKR8ZqBkEI3Ld3sxRwwJ2wGjgM9B69ZDT7r8invUJ9jcTPXTjJgPfO91BMDfNUzl2-4yunc7DkpACqt2BYeNql-gEqFC0Wxm-oOy1HfTiyo_XFyB5bRKO6RQ6buZE5S",
+   "trecho": "(November 03 2021) A large tree fell in the parking lot of the Greek Theatre shortly after a concert ended Wednesday night, damaging about 30 parked cars and sending an injured woman to the hospital, authorities said."
+  }
+ ],
+ "busca_ok": true
+}

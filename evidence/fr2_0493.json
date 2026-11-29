@@ -1,0 +1,21 @@
+{
+ "query": "Presidente Coreia do Sul Bolsonaro presente oração governante estrangeiro boato | Presidente Coreia do Sul Bolsonaro presente oração é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Não é verdade que as imagens partilhadas na publicação mostrem um encontro e uma troca de presentes entre Jair Bolsonaro e Yoon Suk-yeol. Na verdade, o vídeo é de uma reunião do Presidente do Brasil com um pastor evangelista, Ock Soo Park, em junho deste ano.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5dqIuxH8PugfkbuMJJqetSfB631CmDlfp1Htch8ImuezErQg_eVjHAOrE6q2BGCJS6KWxkUUfjvk409H6qH-ZQwS8lcK5dkAsCSMoXaxv67gW9YvOiYKAh3ocadIKek-Ythk2O1QOEtlro4B-8r8CMz1OOeaDAZ8xD5H7bQBTxnkUmTJcd6ofXci483xfq9feHw-QpnkvwFQYngH_SqpR_G7oKpXRvdpMweZsboqKzQuGDiPmYXQ=",
+   "trecho": "Não é verdade que as imagens partilhadas na publicação mostrem um encontro e uma troca de presentes entre Jair Bolsonaro e Yoon Suk-yeol. Na verdade, o vídeo é de uma reunião do Presidente do Brasil com um pastor evangelista, Ock Soo Park, em junho deste ano. Assim, ..."
+  },
+  {
+   "title": "É falsa publicação afirmando que o presidente da Coreia do Sul, Yoon Suk-yeol, teria feito uma oração e entregue presentes para Jair Bolsonaro (PL), atual presidente do Brasil e candidato à reeleição.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgAvK7obx6a0wBMT-iS9SXjGqeHyypSgKg84JXaddRcko__yulCTycNe4RtdksbIpKnUDCt5a8uR9knlEnQ4c76Gf--ipnGZXCipn9e88jR8OmaS0y5FljdvF17uUaeInRSNFpQ8xhvRfPzi45CIEEhVzFRxsmV7D_LKK6epaFffO3UGV12H2gW2oimpPPw46XTiEmrx40AzzAJ3rpG-4C6MdgQP98j3lFvwU-N6kdeFeREQ==",
+   "trecho": "É falsa publicação afirmando que o presidente da Coreia do Sul, Yoon Suk-yeol, teria feito uma oração e entregue presentes para Jair Bolsonaro (PL), atual presidente do Brasil e candidato à reeleição."
+  },
+  {
+   "title": "Um vídeo que viralizou no Facebook não mostra um encontro entre o governante da Coreia do Sul e o presidente Jair Bolsonaro (PL). Na verdade, o homem que aparece nas imagens é o pastor Ock Soo Park.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv0iuMaMLZHmnSWVrzRe9Sn22-xJEP2laEhOWr04OwII9VmJ2EozWzorpMhWCDUdqxt3T11OjoPreRTEmLMX8hGr4UNwp5b0NhGsyp8IWtBjGuvj8B-6F8v2jUSYVxaRDgtV0pZQTVrTviqMmnQyHVKyW9IPy4HCsjfIyyzoMNwejY5EFctgsUQfQRHsuKxSryhiI=",
+   "trecho": "Um vídeo que viralizou no Facebook não mostra um encontro entre o governante da Coreia do Sul e o presidente Jair Bolsonaro (PL). Na verdade, o homem que aparece nas imagens é o pastor Ock Soo Park. A filmagem, com mais de 20 mil interações na rede social, mostra Bolsonaro sentado ao lado de três pessoas, que entregam presentes para Bolsonaro, a primeira-dama, Michelle, e a filha do casal, Laura. Na sequência, todos começam a rezar. ... Este boato foi checado por aparecer entre os principais conteúdos suspeitos que circulam no Facebook. O Estadão Verifica tem acesso a uma lista de postagens potencialmente falsas e a dados sobre sua viralização em razão de uma parceria com a rede social. Quando nossas verificações constatam que uma informação é enganosa, o Facebook reduz o alcance de sua circulação. Usuários da rede social e administradores de páginas recebem notificações se tiverem publicado ou compartilhado postagens marcadas como falsas. Um aviso também é enviado a quem quiser postar um conteúdo que tiver sido sinalizado como inverídico ..."
+  }
+ ],
+ "busca_ok": true
+}

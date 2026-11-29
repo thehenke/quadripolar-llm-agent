@@ -1,0 +1,21 @@
+{
+ "query": "Branislav Kontic ex assessor Palocci internado excesso medicamentos prisão Lava Jato | Branislav Kontic ex assessor Palocci internado excesso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Depoimento de Branislav Kontic, ex-assessor de Palocci, ao juiz Sérgio Moro - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS4OCztfWNOmaM5a2H33L3vImuONsjBlojk0HhmzVNWnrOiq29ApsRzZmRpjo9FJJCscBo-m7AlTpo6l3mqXly1uyqAfxuAXcap6Ybul2Mzzv326RxHUGYcjcIdJ3BN6Ye-zu6U6A=",
+   "trecho": "O vídeo apresenta o depoimento de Branislav Kontic, ex-assessor de Palocci, ao juiz Sérgio Moro. Kontic menciona ter conhecido executivos da Odebrecht e recebido diversas mensagens semanais de várias pessoas transmitindo recados e notas técnicas."
+  },
+  {
+   "title": "TRF da 4ª região solta ex-assessor de Palocci - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwbXI_m4kXhQJ6iStJ4eHf6RB6WkPkyyNjvkAKevxIXFO-K4Ju7i0f1WF0qelTt3zsGyy-ICXQRR4g6iB2-SnPGyDrykRG1ZvuI8vl-xdsIzKOIe8CF4cfWdGgoXe_XeuUvLgA4zioC67ibX-4ceEBKPXU0S2IUc7eYLbFzTT20TPVEpUhPC84Cq2togZfFqbLrYU=",
+   "trecho": "O TRF da 4ª região concedeu habeas corpus a Branislav Kontic, ex-assessor de Palocci, autorizando sua saída da carceragem mediante uso de tornozeleira eletrônica e pagamento de fiança de R$ 1 milhão. A Corte considerou que o papel de Kontic não era suficiente para manter a segregação cautelar, diferentemente de Antônio Palocci, cuja prisão preventiva foi mantida."
+  },
+  {
+   "title": "Ministro nega pedido de Palocci para suspender ação penal na operação Lava-Jato - Supremo Tribunal Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTsbhf2SYJ4E1WiFW1XRbW-or6mW3-S4D_CXJGxKPKR50rILXxXfvPER-Wl1FW5-qI-O9c7uAeTuWMm-hDXuqYe6Pd56G08Ifj69hSyweyrhlOfdir1brs2ve3zcSvhF2mNdWaEvzB_LQj9tAiXGlGbqQJFeLx4uWMppsh_A15DV1x57SUlGMPlEPO-82xMCeNG6nHqaSkOKNwDojfi3imDbLy4YTDVyLRp3p6WT4Hxj5zFw1F",
+   "trecho": "O ministro Edson Fachin, do STF, negou o pedido de Antonio Palocci e seu ex-assessor Branislav Kontic para suspender a ação penal a que respondem na 13ª Vara Federal de Curitiba. Ambos são acusados de corrupção passiva e lavagem de dinheiro no âmbito da Operação Lava-Jato."
+  }
+ ],
+ "busca_ok": true
+}

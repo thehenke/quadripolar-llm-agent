@@ -1,0 +1,36 @@
+{
+ "query": "Hispanic startup rate businesses three times national rate entrepreneurship minority economy | Hispanic startup rate businesses three times national fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The rise of Latino entrepreneurship in the United States | EDHEC BUSINESS SCHOOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2m-KOtFX_yvHuLG7rQVekRNUMbYpMLNPhzyqZB8NbiPmyVg7m078VBWqQnV0J0JfyLq2so5qCyK2Yt8-o1h22X2MWv57h6bnu3Nifhk9XKNUy_eb7NuoP9BEaNsP3QMD04kEILiAhGezRxMeOFYjwBJ11IMDVhlin9Hd9d7HzXkL6wm-h5DMcwE1ub8H26NCguIXc2o4KkS-5DZvpHcrRW_dWboVWZEjk_A==",
+   "trecho": "Latino entrepreneurs in the U.S. are starting businesses at twice the rate of the general population, contributing significantly to economic growth, particularly in small and non-metropolitan communities."
+  },
+  {
+   "title": "Hispanic Entrepreneurs and Businesses Are Helping to Drive the Economy's Entrepreneurial Growth and Job Creation - U.S. Congress Joint Economic Committee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlwHX3BLZ2Qi9jad3YEiOITE-Mh674D57SD9IntMLDErhN1bM_ttlaKs97oPbZzWMzBf0mP5YGKES7EL_LccyvXU7mKrJIcgt0h5Hnv7kAlERemZWbSakmT7Fm27pgRI9A94ggJnALApTLXVclJoCmsYfrAF8OE_2L6JvEleDFds8wD5J7SBMLDxoVp4l7am7TjWgf3myCpa0GlyGGgDgakw5XATva56oitnSZNANPqX4cef6cNwGmZNTMcstglCLekwNLPVBUd7zxoOUsLacpKgH31BMf_f6KEdzQ5bCS6GkUdNtlne_z8w==",
+   "trecho": "Hispanic Americans are starting employer businesses at a faster rate than the national average."
+  },
+  {
+   "title": "New Research Reveals Latino Entrepreneurs are Strengthening the U.S. Economy, Driving Business Growth and Job Creation - HRTech Series",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL7Z7W9JRUZ2iiclDKhoXqoKIDQvpvTdYehEFEY-vcMJ8czrFZmYIHfXOM3uO0u3rnUZWEondVJ_BVxuELianIdmOFbFBNn4SqF3ekQ_wQOgd7QYShFKmy4r4RkBwxAKL2c-7t4CRngKMOpipDTSN6zKAj_NiPHVzNprtkne0XDDQO_Y3l7NNPMu3Fe-vZ7cTN1h4fpQ5j9ySXB0af0kSESgxmtGw2E6t7wQlD_BXixDE3XSRdRZRxJWx_qbjJ_w2By1pn5uWfs1Kne3VKU0L66lHyte3c=",
+   "trecho": "Over the past decade, the data have consistently shown a clear pattern: Latino entrepreneurs are starting businesses at a faster rate than the national average and creating jobs at a significant pace."
+  },
+  {
+   "title": "Do Hispanic entrepreneurs often start three times as many businesses as white males?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_AhaIYju5HCUPB9t6f7yYwRtZjr6HYBUTwPkFfLGQQO_6uMDdGS6-SP4THdpMlsEqPOSZ8UPgx2Bjl4uxNNNfmxUdtn-v7rhzMcbTZMsiN0PifcjAcIGqZTej6FfKko2ki6EnncXfgUTlaBuyLVNm3P-zAhiz6gKF1wpCTqecdVMblKOH_cuH4zmJCqqNOUDXnjM9o_i7dyryhDmRevUJxMcuIuc=",
+   "trecho": "King said, “Hispanic entrepreneurs, those who have immigrated from Spanish speaking countries, often start three times as many businesses as white males.” King's campaign was referring to the rate of growth in the number of businesses started by these demographics. ... The growth rate from 2014 to 2015 for Hispanic-owned businesses was more than three times as much as the growth rate for non-Hispanic whites. ... We rate this claim Mostly True."
+  },
+  {
+   "title": "Conservative group says Hispanic business growth is three times faster than the national average - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNgKGuHqk63yTZnOzUujxE32dZQ7G9VRrnVSC68yTsRLVGmEbZmMKDp6cCX6_p_glBaEj2kFWzEdBDNR2ZdvbHPMgMDcjPaJlZqgrAUbuIadZEdNvOOteLRO8iifD2SaJkuQxLQ0itUocnXWFGZnvAlZHGOBsiZbpzuuFlQmIE9VYfeuDrZaCGIU4yC7b87352saVJprkWGtYzjxhouSJouIxut3S7WmLHwJr2",
+   "trecho": "The Libre Initiative said, “The startup rate of Hispanic businesses is three times the national rate.” We found data that showed the number of Hispanic-owned businesses growing at three times the national rate between 1997 and 2002. However, more recent data shows a growth rate of Hispanic-owned businesses that's closer to twice the national rate. ... We rate this claim Half True."
+  },
+  {
+   "title": "Hispanic-Owned Small Businesses are Starting at Record Rates, but Access to Funding Remains a Stark Challenge - PR Newswire",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF83h4OQuZhHkiFk95DGTw5sR0w83X1Aew4wd-BBIJXRHeRp4xnCgOMEZCwut-cie8ztb4R1aO_GeqYS8IqxjWXsA-e7pugxgrXnZE7pidZpIHhd44WqcG1LfXEDqWJXR_TeM1XCVaWTMawB7Gt408yC1LKuRE4vIUPE3c2peHY1JMy-m8ll30TgMSTP_xI3eFeaA6x6e3ZxkO6YNCtC0R4eDMvXEZC4LMckREpw0RaozNIrxstRemQ3D0LGPL31CMpE-DPcogBzwYkSVi7hNcM5_ESq5hnuKXqB2qbWtgf",
+   "trecho": "Over the past 10 years, Hispanic entrepreneurs have continued to start small businesses at a faster rate of 44%, compared to 4% of their non-Hispanic counterparts, according to a meta-analysis from SCORE, mentors to America's small businesses and a resource partner of the U.S. Small Business Administration."
+  }
+ ],
+ "busca_ok": true
+}

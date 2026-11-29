@@ -1,0 +1,21 @@
+{
+ "query": "Chile aprova uso emergencial vacina CanSino Covid 19 campanha vacinação Sebastián Piñera | Chile aprova uso emergencial vacina CanSino Covid é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chile aprova uso emergencial de vacina da CanSino contra a Covid-19 - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKvoveDV08AeQNbcFa1OobxnZRm8tpmGJ0Tp5CifVVniFwHm8GfCopuGKbHDL71dxtR60chg3K3zkVMwEMWAM1q1PD81FTZH7acjt0x_-eFco2K2syHkwoQap-ju7PJyQ6nhVY82vnILxJ81rfHP_ShW26UAhmQhYZeN1-zD08BZTjFAXjTwjz0RDYT3JNvm5UEwOohhhcbH7egkVs9V0CKFdlo8g4cUmO",
+   "trecho": "O órgão regulador de saúde do Chile aprovou nesta quarta-feira o uso emergencial da vacina contra Covid-19 desenvolvida pela empresa chinesa CanSin"
+  },
+  {
+   "title": "Chile otorgó la autorización de emergencia a la vacuna contra el COVID-19 de una sola dosis de CanSino - Infobae",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGySCQT5K6BaBUl-7cBrxKgbBHKMtQNAMtVeMHcOpboWc6H1IjLTC3IK5qgPFy6yXdPQENdHkzaoUGcVCB-1UbXqmym0onRBtQfM_eJQeFvzbbkcwn8UZCMh7lpUn9F7fyfJ8p2SlA3anOEarUkqkvkboxbvhfCqgDL8ZHS506KDsdCyijl_upfhEHctb_VGijq_tbMIj_ZeGQ7u2elGG-kPnDDGO1GzpXJSZdY-_VME8yZV7NKaFnb2vMQ3WiD8Xns2GvHFWCIKwd6d1BAb0sEcjM6sTtA-vHc_GUN",
+   "trecho": "El Instituto de Salud Pública de Chile (ISP) autorizó el uso de emergencia de la vacuna de una dosis contra el COVID-19 desarrollada por el laboratorio chino-canadiense CanSino, que enviará en los próximos días 1,8 millones de dosis adquiridas por el gobierno de Sebastián Piñera."
+  },
+  {
+   "title": "Presidente Piñera anuncia nuevo acuerdo con Cansino-Saval para la obtención de vacunas contra el Covid-19: \"No es el momento de bajar la guardia, hagamos un último esfuerzo\" - Gob.cl",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8VUNnW-vxkUjmZzkPA6tR42m_IQ9tPM6ie6svfjO7LJuoE4A77qX5dRkvKwFi0SQONGN2lIHwg1SeXiqebp6l4To3I2tOeo96lEaBJEDW2ykNt6eH-xnr_vNVCtlBgfQKKE4ct5yjfRTLiZi_tNRxhMkxCQJoHnEEsCPnHwTJdtUIBr0804C5PFtY-8pBSe9lohZRMyE47XAKVM1RF62zOUbB03Qoev_PQBXkNg8CNXwP3gouYBlI-t8UwtCuAMn0wQqOVevLw6SSDF0eOJcmIJYqdvv9vB7h1n0o88AV3D4X5XQpPKeuy7ss_dEOfA9Ah8vUYf3mJ9ULIcAkOrm1A==",
+   "trecho": "El Presidente de la República, Sebastián Piñera, anunció este martes un nuevo acuerdo con CanSino-Saval para la obtención de 1,8 millones de vacunas adicionales contra el Covid-19, que llegarán al país durante el segundo trimestre."
+  }
+ ],
+ "busca_ok": true
+}

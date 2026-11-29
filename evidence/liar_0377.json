@@ -1,0 +1,21 @@
+{
+ "query": "support gay marriage public opinion survey recent data social trends | support gay marriage public opinion survey recent fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Americans' Support for Same-Sex Marriage Drops, New Poll Shows - Newsweek",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0SPn2qLPlYU7PjbosFbyEa57cgCbLhEcoa1rt9GSDrTUGBoNXwrnMWoBHbPayNCu1Sp9ApRkV6pr3zqjKLg955TEbcfJ9j_LpucN04PvIeXO7NzhucBHztrOnrTOdYT7CO20pSfkpAqAB8VqWpBR_mWAMq48sylAyEOyLlwoGi6aLptXCrXNkMKuW",
+   "trecho": "The latest Gallup Values and Beliefs survey, published on the third day of Pride Month, found 65 percent of Americans support legal same-sex marriage, down from 71 percent in 2022 and 2023. Nationwide, 62 percent say gay and lesbian relationships are “morally acceptable,” which is the lowest level since 2016. And even more notably, support has declined across all political groups, though the magnitude varied."
+  },
+  {
+   "title": "Public opinion of same-sex marriage in the United States - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrwoJNRtlGrt6CSsQXQhqEvRwX_xVYBXwo4W1txEIuYDnGL0f_IGXYU_kcDVwBi-HszNOwJYkq7I-AdwvBKi3Mr9Z2agQf4783_7zYuWAhyRqNEWDTJwwkp1oNikzRm1BTXXA2N41cU0q1Tt52c29n77X6KYW-o0Dc0ccF8VRHUyIxuBJgG2pd2GYryAvks0_X",
+   "trecho": "A May 2026 Gallup poll found that 65% of Americans (87% of Democrats, 67% of Independents, and 37% of Republicans) believed that same-sex marriages should be valid, while 32% opposed it. A May 2025 Gallup poll found that 68% of Americans (88% of Democrats, 76% of Independents, and 41% of Republicans) supported same-sex marriage, while 29% opposed it."
+  },
+  {
+   "title": "Attitudes toward same-sex marriage and transgender issues are shifting, Gallup poll shows",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ3XGcvDCPx9mdES7Vbx9n9L16GV-d416Zy-WvEPhhCSR-Uyhkj15NS1A2OKsMZBCJrWVP1m3mf3rk6DcJU6G8BKBztHhMjO0i-DXXd9Ud7dIlWGAhto1BRtKPLUhq2bkQ5oFtRIfd1rj4TvtwTjoQybXmoaUyf0mY2bs5k90F2i7pJA_jEpVKauEjrSI9Vb9lhc0voJ5b9qMFz6Pi1W9jnE8s-UsrK9T3EEtWJxv8lTYMrPSoWRtlO8wj-VVoUCIZVTIivIA=",
+   "trecho": "Overall public support for legal same-sex marriage has slipped to 65% after years of steady gains, Gallup finds, as Republican backing drops sharply while Democrats remain largely steady. Views on the morality of gay relationships and gender transition are also softening, with acceptance falling since 2022 amid widening partisan divides and escalating state-level battles over LGBTQ+ rights."
+  }
+ ],
+ "busca_ok": true
+}

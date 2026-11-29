@@ -1,0 +1,21 @@
+{
+ "query": "Bovespa fecha em alta Ibovespa sobe 1 78 Braskem Vale Petrobras leilão | Bovespa fecha em alta Ibovespa sobe 1 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bolsa fecha em alta com sustento da Vale e Braskem no radar | CNN MERCADO - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjaNWxoD2ZdigTeM09LJgGQ9fyNVJCsNQ27cP4cqA5ZtByF7xJe0Xv7SfIWg5umRzs2BYB7UrRh32WLJqxMEQWlL1-opMvumM2KqoN2dg38WkYUm02NKA6ipK8onwj539Q1m5KhE8=",
+   "trecho": "Apesar da queda da Petrobras, a Ibovespa fechou esta terça-feira (25) com um saldo positivo, com alta de 1,55% acima dos 174 mil pontos, influenciada pela Vale, que saltou 2%."
+  },
+  {
+   "title": "Ibovespa fecha em alta com ajuda de Petrobras em dia \"de lado\" - Investing.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtsR1nNjr6yP-lQ9q_wDDe4t-Unzvq_3ydx_OEis2XBdF4ObtfO2U-51M--Z192s3m0SXYwAmfWV3nlAymsjRlSmvCIHZvRfXWUQBIGFRgmPyYsHFVjTr3247yM_ka85mKsGCrUqKu2_cAEpAFU5AXm2qPtw8sX2jL2qKJ0Wo1wc0TEBqU-DtbySBFtnxerWLjmtP9wUlTqx2xkdHY8lxTpSMLiKd6Y-0TsmTjOPCx",
+   "trecho": "O Ibovespa fechou com alta modesta nesta terça-feira, apoiada pela recuperação das ações da Petrobras, em pregão marcado pela repercussão de nova pesquisa eleitoral e análise da ata da última reunião de política monetária do Banco Central."
+  },
+  {
+   "title": "Bolsa fecha em alta com sustento da Vale e Braskem no radar; dólar sobe - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVcfm1oJk9IvgsM6fnfWbNtphxOgQ1I6vIcjL6iok4iaxPCJ9Tosxq_O0hp5HD18du9gGJcwhXyv9TwcSFNu1xtGHB8KZziFKLmVzUCD3idZNIrKowbYxdUEH0AFgNWfk4VwfkNKIac_2NHeLR54KELYJ2PcV2xfjH5oVsRv_M_hh-r3umbUeKAOIYYL19hH3y5_wTI6Ti9tU6xGKPJUeL",
+   "trecho": "O Ibovespa fechou em alta nesta segunda-feira (24), impulsionado principalmente pelo forte avanço das ações da Vale, em um pregão marcado por um noticiário corporativo intenso."
+  }
+ ],
+ "busca_ok": true
+}

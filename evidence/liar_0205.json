@@ -1,0 +1,21 @@
+{
+ "query": "United States elective abortions 20 weeks post fertilization allowed | United States elective abortions 20 weeks post fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Gestational Limits on Abortion in the United States Compared to International Norms (April 2024) - Lozier Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxaIWi-NFB4crD7qLapaIpphtGTpO8_mwG3tFMdQ47UOX5czi42927TkAZmJ2IonfnmuAp9Tu94J6X9PTzcuXRVLVZYSiaueqQ9vjVaNzSB8xxbcwbnEZkXU1yOFc1MVQRGbQwSAc5RBd08khIPgvxvhZNwlcPKHKyRakAt0XIGh9DnuguYtkKRyL-kGBlEVhdwIYQ0JoL5BzHDRWpDhNJlyUuxXX1oUiqWTA=",
+   "trecho": "However, it is important to note that the United States remains one of only 12 countries that permit elective abortion past 20 weeks, as of April 2024, even as multiple U.S. states have enacted limits at varying gestations. Further, 29 states (and the District of Columbia) continue to permit elective abortion beyond 20 weeks."
+  },
+  {
+   "title": "Abortion Laws: 50-State Survey | Constitutional Law Center - Justia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe2DtdxCzcl6IgczVzHnr8AHS2dkFUpoL16WYj-mn4TXIILFLca8g17nF8b6Ib8N66WtPc2qgTdN_l9gp5Rmp70ai5hARMjbaAd4H1qWQ7Jbn2N1KZ3WrnipWR-P0-ERHeH0Wu0nFMwCdRdr85rVRMwV7zCKZH4m8mXW5xvUIfHR9Nn8sTMw==",
+   "trecho": "Finally, an abortion potentially may be performed at or after fetal viability or 20 weeks of post-fertilization age (whichever is earlier) when the abortion is necessary to prevent a serious health risk to the pregnant woman or to save her life. ... Abortion is generally prohibited from 20 weeks of post-fertilization age. Ohio Revised Code Section 2919.201 prohibits abortion when the probable post-fertilization age of the unborn child is 20 weeks or greater."
+  },
+  {
+   "title": "Abortion law in the United States by state - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHxsmdmjXF9RVpdLLvDlSgJaWtRGM_mz_ykKbOdqo3QORhOSZRlmZGRC9V4yY6Y9lxTPFDAMX3-iCwgt_FsENFvt92rf1upxaQUCca-O44rcHcpwG3X1_KTFHK99s0K0BFGr2D5nXwr_LdXRWRj_ipUXIbr5_9hHoVS5rV7mUBL0x55Q==",
+   "trecho": "The legality of abortion in the United States and the restrictions imposed on the procedure vary significantly, among the states or other jurisdictions. There is no uniform federal law. Some states prohibit abortion at any stage of pregnancy with few exceptions; others permit it up to a certain point in pregnancy, while some allow abortion throughout a pregnancy."
+  }
+ ],
+ "busca_ok": true
+}

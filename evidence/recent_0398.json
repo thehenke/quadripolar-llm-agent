@@ -1,0 +1,21 @@
+{
+ "query": "7 em cada 10 alunos Brasil matemática simples Pisa internacional converter moeda | 7 em cada 10 alunos Brasil matemática é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "7 de cada 10 alunos brasileiros de 15 anos não sabem resolver problemas matemáticos simples, mostra Pisa | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMStSLeC9s3yVxycM9_uVe9DEWTpILEktNEWTR5ec5eocmyeerDJ90Q201028ffNAHPb8cDoVR2aXuYm2AuZC_hLDL8vZNHgyXx2MerrbJgKroG1LT5XZPQUvsMidNd4uKtOopQ_Da0hRPyupnFUfZHaI4TnEnOS3uwwk5LlhIX14TqrzkL4pKp-LHrB6Cf1z9SSvMvGGp1wMP7Aqtwb-fI9zTS8NPep9J2u6P7-750esc4qJeBMQvJyE3Rd0rw6qCVA16F5gc1vZlhFVoebVKQoivhVH6Wybf",
+   "trecho": "Entre os alunos brasileiros de 15 aos, 73% ficaram abaixo do nível 2 em conhecimentos matemáticos no Programa Internacional de Avaliação de Estudantes 2022 (Pisa, em inglês). Isso significa que esses adolescentes não conseguem fazer operações simples, como: converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 4,93; comparar as distâncias percorridas por um carro em dois caminhos diferentes."
+  },
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra Pisa - Iede",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6ZEaGpM3Zs0XFYsi5nafHPVhsr1eJv2KkHE6IAMI6AWAIfGsz8cMl4am1ch5FF2EBHh4gb32uaou6zUoJQiiHGziqL5hgAXsm1Bgy8rDA2FrYaqRq5D7-hq3c-k-tMYo6Sd2fG_hnLJbFoGnGJEl_aVdnex8eooVE_9g6Kq0a8X5_JYKDlSmR_xtV_IiXbeJt4Hq35Sj2YNA2aad2E4EGH6qvOYPWjrQyAVhG5I8qRX0bvKAJab4HRHEHd-eo18pYGqZu",
+   "trecho": "Entre os alunos brasileiros de 15 anos, 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13; comparar as distâncias percorridas por um carro em dois caminhos diferentes. A análise faz parte do Programa Internacional de Avaliação de Estudantes 2025 (Pisa, em inglês)."
+  },
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra Pisa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu5zhzcIXsKF2GT24GhHgHGUKUA1egDTIU2do05eLjrDz1N0wSZRxUhP7Bry9Cmcj6NoKHXvjfJkRuZ7VN5BxkWcoNE8MLKvwE2vAjopdcX3SfUqupshkSYDEwjDDu32cq9xAghUjzRKt0EoOzrI-DQjCQZ7mBzNwYx5TO7VPMRoEDOBmkD6XdV7HAeVL-LKqWJ3fKjoptEEoGaXf_qqHhgt8S9uH20hOB9F2kyMiaq2vVd_M-VSz0rkDnWw2J31m1CSUa8UyIzKqC",
+   "trecho": "Entre os alunos brasileiros de 15 anos, 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13; comparar as distâncias percorridas por um carro em dois caminhos diferentes. A análise faz parte do Programa Internacional de Avaliação de Estudantes 2025 (Pisa, em inglês)."
+  }
+ ],
+ "busca_ok": true
+}

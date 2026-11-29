@@ -1,0 +1,21 @@
+{
+ "query": "STF afastamento parlamentares Congresso aval Aécio Neves decisão imunidade medidas cautelares | STF afastamento parlamentares Congresso aval Aécio Neves é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF decide que afastamento de parlamentares deve ter aval do Congresso - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0FScFkYKJOT-jxFMvunt8OPK36b8XajFuXI58uB5UxLPnflTfn1UtZpJ1Kvv1ml7s7MkncXy4RnPAvdL3q_PTsaEW5DcFDDbXF208Yggjz7DIgMCi1rZd6sxwboS51zV2BekKC5HNuNsrJ3UTdt90cNSbRYzSeZKgF6FMH9QvwVgJN-kY-qThTrRFm3YEuq6sUc6SIaZVGpQF7eVhcEbZ_T-E-VjeN6zX7euwMTrfzQ4p73s0Q4iTCm_NPC3maZIzYGF5mHNW2aqUnwg2CNlQ38_iRXQQjRaV",
+   "trecho": "O Supremo Tribunal Federal (STF) decidiu, nesta quarta-feira (11), por seis votos a cinco, que medidas cautelares contra parlamentares devem ser autorizadas pela Câmara ou pelo Senado, em decisão favorável ao senador Aécio Neves (PSDB-MG), afastado do mandato em setembro pela Primeira Turma da Corte."
+  },
+  {
+   "title": "STF decide que não pode afastar parlamentar sem aval do Congresso - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN30Zk9HFAox-u3Pqq7h39nJJUvmb2-GX38uALWb2SqrKqf9fC3nHF1FBevEU8IM0QihWQWkWpZKJ04cXOYkvSaipZWEClzTcSLhzXKfhZY1aZHtW63eBPz29LIq7W30SdCXHu1UdhS-agfpzpSJpoPGQxmrmmKH-UWj02yFL9to6OyE3d7sf4xtRbKz1e_jbDlrw2kjo69LGLo2CU3cEIkB58SIMsIgTYrvwtQliINNMNRuo=",
+   "trecho": "O Plenário do Supremo Tribunal Federal (STF) decidiu nesta quarta-feira (11), por 6 votos a 5, que medidas cautelares previstas no Código de Processo Penal e impostas a parlamentares têm de ser submetidas à análise da respectiva Casa legislativa (Câmara ou Senado) quando impedirem ou dificultarem o exercício do mandato."
+  },
+  {
+   "title": "STF pode afastar parlamentar, mas com aval do Congresso - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8FXSrlR04CmSHUuaR_94sHQz_8510l5ugdDkYZ6kJXp0PsYO8hKIAPeucb0wzGEiezPI0EhWOS5vTcKJ3esgUK6b45GbpDZgsi7CQWHP16Hs0mKQTrg9wTeQs3Kreq_OWpAL0Po-7O2bTUMpnoO0hHKfmZGNcTbjx7WV6nGWuCl-HqE8rvpKrNp8ARQpG",
+   "trecho": "O Supremo Tribunal Federal reconheceu nesta quarta-feira (11/10) que a Corte pode decretar o afastamento de um parlamentar do mandato em situações excepcionais, mas a palavra final para a execução da medida caberá ao Congresso, que deve analisar a decisão em até 24 horas."
+  }
+ ],
+ "busca_ok": true
+}

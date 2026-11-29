@@ -1,0 +1,36 @@
+{
+ "query": "Homem ameaça explodir prédio exame OAB Salvador Centro Universitário Jorge Amado polícia | Homem ameaça explodir prédio exame OAB Salvador é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem ameaça explodir bomba em prova da OAB em Salvador - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9QuaDKXK40VsmWIYMNoQWpnCgaCSPdWh5HVHVXTQ6Pw1Lp2-QOLS9xL5PF1vybx4ccBmOhV1tCoJEmfIY-fRviVOL1mz170ZeMZ_9bN6gauTxtJATRDz_60d4D4h1sdRvArzglrTdlN3wSJHH2RQew3hARUnmswhFCmH05v8pmmk8zIxIGOql8tKGf_eTx-18V5XGCPevbTzCquNk0OJWk1_jI67KRfGhwmyBkvLW1ECEh6cKUHlf8D_hmfXqjAMDHB8chXZF0e2r9pE=",
+   "trecho": "(July 24 2016). A Polícia Federal foi acionada e esteve no Centro Universitário Jorge Amado (Unijorge), na tarde deste domingo (24), após um homem ameaçar explodir uma bomba durante o exame da Ordem dos Advogados do Brasil (OAB) em Salvador. A prova foi suspensa e o prédio evacuado. Três mil pessoas estavam presentes no local no momento da ameaça. O homem se isolou em uma sala no sétimo andar e a polícia negociava a saída dele do local. Segundo testemunhas, o homem afirmou que faz o exame há 18 anos, sem ser aprovado. O suspeito já se entregou à polícia."
+  },
+  {
+   "title": "Homem que ameaçou explodir prédio em prova da OAB portava balas de gengibre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC4Z-LtuSb24Xt91zqcW_gbxTVNoJISyh6UNJUzuSQYaqvrDHevemA8Rl9vPtCa6xRT0f0hP7Ttj8THBpWWehif1HzV8HqiDGA8NavtZFyl4OqAi9tKOPEJFu17nZwmwc4vgzJvYjxQsiSviS4xmL0G3W37GccTNaVkPCsLPInaK0UvKWcGh-fGpjwJs3-nvpEX4NirbzCOaKc894p-WYQxP-nCEpdVAThiZhGdXYzc6G2cihQl06rXuqItdgWPcuADX7-n5HJ3euYodidkqNM9CwzXoSOWXh3tHqpheVLLEGCnCHSCjduArFC3MIKv_g==",
+   "trecho": "(July 25 2016). Homem fez ameaças com supostas bombas porque tento passar 18 vezes no Exame de Ordem e não conseguiu. Embora tenha anunciado estar com explosivos presos ao corpo, o homem que levou pânico ao Centro Universitário Jorge Amado (Unijorge), na tarde deste domingo (24) em Salvador, identificado como o advogado Frank Oliveira da Costa, havia, na verdade, prendido balas de gengibre ao seu tórax, segundo informou a polícia, após averiguações. Na mochila, ele levava duas bananas nanicas, em lugar de dinamite, como chegou a anunciar."
+  },
+  {
+   "title": "Homem se rende 4h após ameaçar explodir prédio da Unijorge | A TARDE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAq1vJSaTg0sb-WTXcxiznBcyEtPWLbr3A1wzE-IbPth3CguianKKrA9fdTApx6TtZWujpOZC6Fjjk5o2eSZ7qAMYtODUHKZHRjlp6eXUCZ4NiyjC2W6OQD0tW52esM_88k0n3hi929E5u-CYE_m4puz5-komf8zZtA5Z8hU-gElyRIgMVz6DvgfayQGpc1Ugq51RYmhSW8WTbbTlomrEFMR9FfIQ=",
+   "trecho": "(July 24 2016). Um homem identificado como Frank Oliveira da Costa se entregou após ameaçar explodir o Centro Universitário Jorge Amado (Unijorge), na tarde deste domingo, 24. No local seria realizada a primeira fase do Exame da Ordem dos Advogados do Brasil, organizada pela Fundação Getúlio Vargas. A prova foi suspensa na capital baiana. Cerca de 3 mil candidatos fariam a avaliação. A ocorrência, que durou quatro horas, envolveu agentes federais, policiais do Bope e equipes do Samu e do Corpo de Bombeiros."
+  },
+  {
+   "title": "Ameaça de bomba suspende prova da OAB em Salvador - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-t_z_q7292_GRz2S2By1X6_6iBPjKiP_WDyPDELoG3TPFc7n4z0LYDgxBLmkauuf4CRKD1IfwtcLuyXpkaOo803GfVM7E8Azf3DqYIzqoMvqUc-1Vm5eKoVEH_8VjPILJpDwQI8SddDuXWQNikGVKHF4SSw63OzaJjdi4EyJ5bxJ43GNL5RG4Ht2CS4_-6KtSueD1aup",
+   "trecho": "Uma ameaça de bomba causou pânico e suspendeu a realização da primeira fase do XX Exame de Ordem Unificado da OAB em Salvador/BA, por volta das 12h40 deste domingo, 24. Um homem, identificado como Frank Oliveira da Costa, segundo o jornal G1, ameaçou explodir a Unijorge, local onde seria realizada a prova. Quatro horas depois da confusão, ele se entregou à polícia. O prédio foi evacuado e não houve feridos. Segundo Fabrício de Castro Oliveira, Conselheiro Federal da OAB na Bahia, o homem teria entrado em uma sala e pedido para os candidatos saírem em 11 minutos, pois estava em posse de uma bomba pronta para explodir. Ele teria ficado isolado em uma sala até se render, por volta das 16h50. Alarme falso. O grupo antibomba da Polícia Federal chegou a ser acionado e esteve no local. Não foram encontrados artefatos explosivos ou armas de fogo com o rapaz. As duas sacolas encontradas com o homem, onde estariam as supostas bombas, tinham apenas roupas, e os objetos presos ao seu corpo eram balas de gengibre."
+  },
+  {
+   "title": "Homem que ameaçou explosão em prova da OAB procurou juiz federal - Bahia - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFG16BBgkDq6z42NoEPIT28BuMaR8kX8LjKYSM1gq0qzVAE32c0-FfwgDAvB50gY_NzQRK1iZXSnpgv2c75Zw2hwfffiQkxzTgTw95n8AJjtBg9vMYEAPVOclXFdu1NElKlZSWcO5RGHCHZxUblsNR3753eOA13yW6PvrFKf5NqtpWgp8cav7OY2_lGSDCu7WXfpRkB9BBzJw35xKB9jmFK1EYVP8vcghUHnU=",
+   "trecho": "O homem que ameaçou explodir uma bomba na Unijorge, em Salvador, onde seria realizada uma prova da OAB, já tinha procurado a Justiça Federal questionando os procedimentos de avaliação do Exame da Ordem. A informação foi divulgada pelo juiz federal da Bahia, Durval Neto, em post publicado em uma rede social. A suposta bomba de Frank Oliveira da Costa na verdade eram balas de gengibre presas ao corpo. Por causa da ameaça, a prova do exame da ordem em Salvador foi cancelada."
+  },
+  {
+   "title": "Homem que ameaçou explodir bomba em prova da OAB se entrega | OABRJ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG99oJ5VCuMmWmYkE9-HlvX-9-kNSqNC65o8D3utalWXqJV29xsQXftY7TjRMvSrs7TseTnXLFXUiqVN95PmAs4BXgojZSlrbJsRC1C2woM1gJ6obZkZ7X2wb1B4HXKjQsQknstoaekEDiOMJ_hTw-yGr89YEpTCT4AJTu5khgmsd3DZPMLVfrovxU=",
+   "trecho": "O homem que ameaçou explodir uma bomba na Unijorge, em Salvador, onde seria realizada a prova da OAB, se entregou à polícia por volta das 16h50 deste domingo, 24. A informação foi confirmada pela Secretaria de Segurança Pública da Bahia. De acordo com a SSP-BA, não foram encontrados artefatos explosivos ou armas de fogo com o rapaz. A rendição ocorreu quatro horas após início. As duas sacolas que estariam com as supostas bombas tinham apenas roupas, segundo o coronel do Bope."
+  }
+ ],
+ "busca_ok": true
+}

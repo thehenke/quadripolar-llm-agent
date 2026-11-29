@@ -1,0 +1,21 @@
+{
+ "query": "ciência tratamentos exames câncer HPV lesões garganta língua diagnóstico precoce | ciência tratamentos exames câncer HPV lesões garganta fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ciência busca novos tratamentos e exames para cânceres causados pelo HPV | Portal ZUG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjERe7PEsAHcjBp3_olCVkQCkuMfnH3Uc0U9-8XxukSnRGDmLR8D9OPPAz33TZi-8gcWCM60vgcMqeLtGAC_V_JR1mMO3ddorj4bhj7PGWnSaY0DYYKlcSEVsEZytKP_4BSNNw_TAAmPZ-S1LRrZlwTHib1DIWa3LIvFxUHz67V7aOR1ZksJzAkF285rpO4gvcUNohYfmd7NLluKVxnL8=",
+   "trecho": "Lesões pouco visíveis na garganta e na língua desafiam diagnóstico precoce. Pesquisadores buscam ampliar tipos do vírus incluídos na vacina; imunizante terapêutico é opção para tratar doença. Cerca de 8 em cada 10 pessoas terão contato com o HPV (papilomavírus humano) ao longo da vida. A infecção costuma desaparecer sozinha. No entanto, a permanência prolongada de alguns tipos do vírus, denominados de alto risco, pode provocar alterações celulares que evoluem para câncer."
+  },
+  {
+   "title": "Pesquisadores da Mayo Clinic encontram novo tratamento para câncer oral associado ao HPV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGSPDjUYa4hktoMocFLsGFUlecrISG0vUOJ2yb-BSppZ9KMeGgUbJWWGtyiPSB7BQ-_bLuksVXpUNViKL6PejR_AYlt-fn5kOwjI_teOrQvx7EjYsIjJQexhL8ZXhLERZeJrDqctUXIMPgkzMeGL7K3fT74avClv3KMJ2J2JtdNfU5aXcvy53zqMnticzyDxczcGvO29GkKP_IBcJDIfNJMV3aGXu6ssj2_U75IEeweISy2ILzTAUv2ZEEnguD7vepmQsycdM=",
+   "trecho": "Pesquisadores da Mayo Clinic descobriram que um tratamento novo e de menor duração para pacientes com câncer de orofaringe associado ao papilomavírus humano (HPV) leva a um controle excelente da doença e a menos efeitos colaterais em comparação com o tratamento padrão. O novo tratamento emprega cirurgias minimamente invasivas e metade da dose padrão da radioterapia em comparação com os tratamentos atuais."
+  },
+  {
+   "title": "Câncer de Garganta: relação com o HPV e formas de tratamento - Cirurgia Robótica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlX0Hd11oh9zbQc2ns0QN3MSMa1jMouDu67ghwu7HuEJywBFoN4Mfuxkzsu_S8MAioc-Z6cPvqA9CvE4jNALx1xOWs_0Jg6Ci7Lp-YFOOJY0Jo5p3rgmJSKLIzntvrQyzcA1fnYrAgKgW04IqoIt9GsZYq7KVeEDi9FXdBS8LO9Ly3JX4Vmu-VVAaUvOu1fvA3G7Ai4qkVjC7TrnB0o6NZ3kziC9paGCQ=",
+   "trecho": "Os tumores de orofaringe são lesões que acometem principalmente a região das amígdalas e a base da língua. Esse tipo de câncer tem apresentado um aumento na sua incidência, devido, principalmente, a sua associação com a infecção pelo Papiloma Vírus Humano (HPV), que vem ocupando um lugar de destaque como fator de risco. As principais formas de tratamento para carcinoma de orofaringe incluem cirurgia, radioterapia e quimioterapia, de forma isolada ou combinadas."
+  }
+ ],
+ "busca_ok": true
+}

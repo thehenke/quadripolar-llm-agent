@@ -1,0 +1,36 @@
+{
+ "query": "TV Bahia debate Senado Bahia cancelado candidatos não compareceram | TV Bahia debate Senado Bahia cancelado candidatos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Debate entre candidatos ao Senado pela Bahia tem três cadeiras vazias e confronto concentrado entre os que compareceram; veja como foi",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6wiJ0pGkfCAfl14R-djEudxTKlAu_h0NQq_SQF6FO2VHobrKRw7q-JdBGibdm1vk57DVN5sHSg32qNZbkgXB-c6K4uqRKQKkjpAI6hKOybIoPRztAdFdwyaTaQOyzDaMPCnpm82reKWR1Ec0kPujEGLt1Qaw85Sn4Y5eGu1zA_VTo7f0v7hqZ2vjol8MJDVjfmNCuijTas2FBBccTiQuehcmLkn3Wz70h0t1Kleb8yPhShnSfOhTaBb6ENNLYE-gNv6hd8m0",
+   "trecho": "A TV Bahia promovou um debate entre candidatos ao Senado pelo estado, na noite desta sexta-feira (25), com transmissão também pelo g1. O destaque do confronto entre os postulantes foram suas respectivas alianças nacionais, com apoiadores de Luiz Inácio Lula da Silva (PT) e de Flávio Bolsonaro (PL), além de insinuações ligadas ao Banco Master — alvo de investigações. Os participantes foram os candidatos João Roma (PL), Marcelo Carvalho (Rede) e Professora Delliana (PSOL) ... Angelo Coronel (Republicanos), Jaques Wagner (PT) e Rui Costa (PT) também foram convidados, mas não compareceram."
+  },
+  {
+   "title": "Debate do Senado na TV Bahia tem três ausências e confronto entre os presentes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEarx0i_5tPGr8uF2rfjaNhIKLCXhByodNn_ZpviKawZvj_ExTRJ_BkOF0XOJUhrKtiEU18pn9ycc8ddwDQJR09mO9zJRlS1xJK5g6re2XVTDZE1D5fFvNv2_dJymyjOUP6yNLkWGUD3ZSyyVdI-moIIzFZRxOs-FNEwsFGoDby4qw4LwEoyHR1dGIsZu7JvKhB5o420z6PHRTBak7IfLPPuV4uBmU2vPLOIGoQDI3fhLFaL9tD_hMi4xOh-1f6hH4q_lsN1g==",
+   "trecho": "O debate entre candidatos ao Senado realizado pela TV Bahia nesta sexta-feira (25) teve três cadeiras vazias e um confronto concentrado entre os nomes que compareceram. Rui Costa (PT), Jaques Wagner (PT) e Angelo Coronel (Republicanos) não participaram do encontro, que reuniu João Roma (PL), ..."
+  },
+  {
+   "title": "Debate do Senado na TV Bahia tem ausências de Rui Costa, Jaques Wagner e Angelo Coronel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC7NN6IFfCs4OzRiAnSzbw0TvnzGeYvGdKdjY4YevmdMTAdaZZ1WQFyZdHh3WTTqTV2TzPP693oX6d1tDk7wzje0xqkotZ3lEmOAXs0pjNZ8OID7RtW0buAFs8li8TsvVUikxQG_LWagGk9x00L46tVWzV4et0Yc1rChdbLMdpyF0MLUjPFEGHqTTteoZYO1W7rDawRR8pImlPqDL-Mj1Z7agD5989RdkwCbBI_Jzm8ruTIX00yotIbokYFQ==",
+   "trecho": "Dos quatro candidatos mais bem posicionados nas pesquisas eleitorais, o ex-ministro João Roma (PL) foi o único a comparecer ao debate entre os candidatos ao Senado promovido pela TV Bahia na noite desta sexta-feira (25). O encontro foi marcado pelas ausências dos petistas Jaques Wagner e Rui Costa e do senador Angelo Coronel (Republicanos), que busca a reeleição."
+  },
+  {
+   "title": "Debate da TV Bahia fica esvaziado sem a presença dos principais candidatos ao Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYuwKJouEDj9A8Pqeoc8IdGuy_etGiCrbvwO-DOP8K-09ZvmKTl5e5m9KTc_AElyIMy-l13FujEOHPQckkCEVWmxx9cuxTqA5G-qQvq8dlOM1dMoB3KV4MHvVQ-s2g0ZqY2dq4-V0ArLetmglY2JvIClnjzf6Esg1fJytG8hQH-te9TDmlpxLqdhqrX_AV0spBm8KBU1wMDdP7ENtb5JaKhk5LttScIX4m0KuQJ_K_-N7OVjr0HCZsQLtSRw-Kd0=",
+   "trecho": "O debate promovido pela TV Bahia na noite desta sexta-feira (25) foi esvaziado sem a presença dos principais líderes das pesquisas na corrida ao Senado. Confirmaram presença apenas os candidatos João Roma (PL), Delliana Ricelli (PSOL) e Marcelo Carvalho (Rede)."
+  },
+  {
+   "title": "Depois de novas revelações de Vorcaro, Wagner e Rui devem cancelar ida a debate na TV Bahia | Política Livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG40A3qDv5PEaW3Rs-qfFnoxU5yj11BaAWHWziXIkRkDWhEiy83LyZqWpQT0ghhgrj9afPWKBU4hko3TujMKifas_TTlHBvAhbndZlKzel_Qs0RbRd3BYdo1UMgROVixSiDCowZ3Wf2O14RRltA0BejGc8yqJJOc1iXJkHCmeyjgsri_ztMbPhBtVaPEE9VE4vTicHUhXnYhHlpMCG7vwPPeClAxhCwUn63LY0Icy9lQemZl-KR6AuqEsXXNCh33rs=",
+   "trecho": "Os candidatos ao Senado Rui Costa e Jaques Wagner, ambos do PT, não devem comparecer ao debate promovido pela TV Bahia nesta sexta-feira (25)."
+  },
+  {
+   "title": "Candidatos ao Senado pela Bahia participam de debate; veja íntegra | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaZyByPV7DVRL7ALb_KuJ45CO1nkl3qnpeNtdnuGAoA_5RTV6mMwAQ8bd2HeCEr7JmKn1_kO13Gwy1KVMQNJj3F4kmBKzMl_UwFohhzDxnquvHIL32RC2sG0KtQ7J3x3yflfPITbpnjm_tldDHNEA_IVrmRl1Cbug5Tml4HeliweGu_vpwajdfiKa8xzf6HL8vtP7oAqnWACk-A633bh0fkhiZQ7UlFKrv9I-S8PnvM4qBzZBJz3ldhU0GtunZHvlXy_cpuDc=",
+   "trecho": "Debate foi promovido pela TV Bahia nesta sexta (25), com transmissão ao vivo pelo g1."
+  }
+ ],
+ "busca_ok": true
+}

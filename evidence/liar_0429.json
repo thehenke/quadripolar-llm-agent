@@ -1,0 +1,36 @@
+{
+ "query": "He never voted federal gun ownership restriction law | He never voted federal gun ownership restriction fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The last time the US federal government limited gun ownership was 25 years ago - Quartz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3xSsYqSOpQ-XjGJTfoTsxD2qDVXtDXTHU-JkU5LmERrR11udGrA3ixyz2tZaDuabOJw7D6Si5kQz7xdp3aRvB-9efVc78Bqox1p2BEir_eVboXap4iYQHZefpkbxLtOLsJG4URDKV5riubYr3sd9CP38NkNYLnbtLdOefZFlbpukTjY34zoaSZdMFL1cw",
+   "trecho": "The last time the federal government managed to pass laws that limit the spread and use of guns in the United States was 25 years ago. It was 1994. Bill Clinton was president and the original Lion King has jsut been released in theaters. That law was known as the Federal Assault Weapons Ban, and it was temporary."
+  },
+  {
+   "title": "Gun Control Act of 1968 - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN4y407AsrfxUsm2t-yX_APsf9w5N-q3BO_3qLnxZ857FdEva7GyZNcdyZ9xTD2M-7KiYQKQMjiatzusc9kFf1guITfuJDCO_6mxdHxnEz6EmW0y1FfA0SJ5xd6nwayzP6zL7x8zUAyKEHWQqlop8K",
+   "trecho": "The Gun Control Act of 1968 (GCA or GCA68) is a U.S. federal law that regulates the firearms industry and firearms ownership. Due to constitutional limitations, the Act is primarily based on regulating interstate commerce in firearms by generally prohibiting interstate firearms transfers except by manufacturers, dealers and importers licensed under a scheme set up under the Act."
+  },
+  {
+   "title": "The Department of Justice says a federal law banning licensed firearms dealers from selling handguns to people under the age of 21 is unconstitutional and can't be enforced, adding the law | ABC News - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo2BPKc8J7x3jfK_soNUpIP74e5qvRTJjoYaQ5-HRa2jhmTWfavNKxx9Z3CpTN0gG6wA5OP2YQMcjAoEyMcqKahMcdOaeoSA-1a6d5O-GvYZ5u5_d7anLlHhP_FbAahMUBPusq2LAD7SkYRiQrjhdAqQ9jnFsayVAqBJ0UnsAbOuIGY1PWdyVOujqNL-4wbxgvkSCIMPl41fplZ5p61FqFoqE3JyZglYe046ob6LTlhbgAKixpKajhbq9Qyz8HnIBng9rEg9Q=",
+   "trecho": "The Department of Justice says a federal law banning licensed firearms dealers from selling handguns to people under the age of 21 is unconstitutional and can't be enforced, adding the law violates the Second Amendment."
+  },
+  {
+   "title": "Guns Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnAMudspKkOqfEgFBlIdMCNSEr8wftld3wvRc8tFDadmNkrfsYbRaj4j7eN9zxKqlDNlMfcmddFGpWMVQVhXFzn_iyBfvrCcpxiziHkSMWQ_mw5CfqWsdPfMfKm6bwNUgfAA==",
+   "trecho": "In a speech at a National Rifle Association convention, former President Donald Trump deceptively stoked fears that if President Joe Biden is reelected, the government will be “coming for your guns.” Biden has advocated a ban on so-called assault weapons, but he has not proposed confiscating ones currently owned. Trump followed it up by claiming that gun owners don't vote as often as non-gun owners. That's wrong."
+  },
+  {
+   "title": "FactCheck.org Author: Logan Chapman",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgFbYH25PvcqSgTi2VcAk6gGxmTUIVDF0Mnf_w-KeeuMMVGf4Xq271RDsdkjJX9KqWdHWMcr75ay-dLtgaDabnMnqdqsIuHW0qpMEfRsvA5tEjD-3B5pKlsdCbSqq8xhB0zcfDkQ==",
+   "trecho": "Vice President Kamala Harris supports a ban on the sale of so-called assault weapons, but no longer supports a mandatory buyback program for such guns. The National Rifle Association misleadingly claims that Harris will “ban law-abiding Americans from owning” guns and “seize your legally owned guns.” Her proposal would not ban all guns or seize any guns."
+  },
+  {
+   "title": "Myth vs. Fact - NRA-ILA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtAPYsQeOD66ZK9Udn8HmrH_rM37WifkwkicQHi4VsLgmgtjJnH_VMLpeLhI2SBkqPVgUngwjWUDaEjklOYRkqB_LCMM7zyJhgf7H2HEgUMyXgrM7NIpS65XTK7lAWeGStqyoC-BhRGnEjbgWQXUX3cUH9-H_OyzGLyD3D-dcOO9Ol4-GVcHKciA==",
+   "trecho": "Recently introduced federal \"universal\" background check legislation is the latest, most comprehensive attempt to restrict firearm transfers by law-abiding gun owners everywhere. Don't be fooled. H.R. 8 and S. 42 are more than just background check bills— they have nothing to do with a safer America or addressing crime. Instead, hidden within its language is a callous attempt to restrict the rights of law-abiding Americans and unknowingly turn them into criminals."
+  }
+ ],
+ "busca_ok": true
+}

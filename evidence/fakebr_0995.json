@@ -1,0 +1,21 @@
+{
+ "query": "Gleisi Hoffmann depoimento STF Lava Jato corrupção lavagem dinheiro perseguição política Paulo | Gleisi Hoffmann depoimento STF Lava Jato corrupção é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Gleisi depõe ao STF, nega acusações e se diz 'vítima de perseguição política' | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpjK6GYvb18ZXrAT-YOO7ju5Dj-TIMxwLfRinm-IkAKtvkO-_RaP191GCOpDhDnj26HTo1eh-VU61h_kcoTW101slEqcfnvvnHX-jdYZGVYtc1lMzJaY9CCocYYrGGO8artU_FRDV7myu5jDx_bssmYi3xcpcT2fhyU6ZV_w_mxjfiH7EBJK0KF9L1_AuAogUB7sZU4LgT",
+   "trecho": "A senadora Gleisi Hoffmann (PT-PR) prestou depoimento nesta segunda-feira (28) ao Supremo Tribunal Federal (STF) e negou as acusações contra ela na Operação Lava Jato, afirmando que não há provas. Gleisi também se disse \"vítima de perseguição política\"."
+  },
+  {
+   "title": "Lava Jato: em nota, Gleisi nega acusações e desqualifica depoimento de delatores - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFOlFymuWnWJ4QRHcFNO0hOhkPX6zJrT0qwTdKTFdZZ0xZowxvjPkJvBp771U8IxKvbR7pTZZpC1oM4CyRhL0wO2oEfkaCMVpL5A4PN_b3CdVSxJSb55pp2uPGIfRDLp0mHd3_zWC_1n2hPr2PUYQbYDSpjFjb_puWmFMP2eK2uxc44WEHDaQLHhtg7X5IJbNpvn6Xfh4reQwAuMNJRsviGbcEJ-WA2ip7SN5ha2I8zTycXcEM7ElZpA==",
+   "trecho": "A assessoria da senadora Gleisi Hoffmann (PT-PR) negou por meio de nota envolvimento da petista no esquema de corrupção investigado Operação Lava Jato. Por meio de nota, a equipe de Gleisi desqualificou o depoimento de delatores que afirmam que a senadora recebeu propina."
+  },
+  {
+   "title": "Postagem omite que Gleisi foi absolvida e teve processos rejeitados pela Justiça na Lava Jato - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx-NaqMeJ72udzYcuDko9fl7T68cdoSjEOHApqrnmeseHv4-QKIU7OVK05fsxgyA6lGEbJYog56yfnHF4oAWp5RSJeanOl3_ldLhBpXxg681sT1GlWfznlBiTc0EE-jIK7pERPe7Fo_sPVjiJK02YXObKuGGDHjPLXhM2ZwENISMYL5u1oJdRKSnM=",
+   "trecho": "O que estão compartilhando: publicação compartilha o “currículo” da nova ministra das Relações Institucionais, Gleisi Hoffmann, com manchetes de denúncias de corrupção contra ela, envolvendo as empresas Petrobras, Odebrecht e Consist. O Estadão Verifica checou e concluiu que: é enganoso, porque a publicação não esclarece que as denúncias contra Gleisi relacionadas à Operação Lava Jato foram rejeitadas ou arquivadas pelo Supremo Tribunal Federal (STF)."
+  }
+ ],
+ "busca_ok": true
+}

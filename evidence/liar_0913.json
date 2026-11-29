@@ -1,0 +1,26 @@
+{
+ "query": "U S Senate appropriation bills passed four years only nine of 48 | U S Senate appropriation bills passed four fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Appropriations bill (United States) - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8iB5UNJZyZJ3YBIR6D9kyZfciYp8xQd900nz4eQT4mt3bzqzMavArJYIEHrmOrou4EF-GTVcV_Gs7GVW86JFa0tDQ4-Xov19kAJZXA16-ULIpXhSlCRmHYkkpcwxRqgHIpn-k4-dN89XaF_XN2JXa5c_GoJs15tQ85lYH",
+   "trecho": "Between fiscal year 1977 and fiscal year 2012, Congress only passed all twelve regular appropriations bills on time in four years – fiscal years 1977, 1989, 1995, and 1997. Every other fiscal year since 1977 has required at least one continuing resolution."
+  },
+  {
+   "title": "Senate Advances Funding Bill to End Record Shutdown | Insights - Holland & Knight",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkWsKMsGq2VuO55Pbkbp6WQEku6fubRfZNV8R-VOYgjaiq2ZZ-EbHhk8q3PidOfunntFlLPgxDwDRdL3RFBwZaucI_F-H2oBXMJLBKrCK4BLLLpqt_nSHv3iCWVcd5ha3QuRbZuHjcYKzYT8wv49_-1P3A7rq4w7sKScc323rgKw50WEEYn-KAFhe9g16rNnek4P_69RHsOqm3fSYc8v5K-ybW8CI=",
+   "trecho": "(November 10 2025) The U.S. Senate voted 60-40 on Nov. 9, 2025, in a procedural step to advance a U.S. House of Representatives-passed government funding bill that will be amended to extend federal funding through Jan. 30, 2026, and include a package of three full-year appropriations measures."
+  },
+  {
+   "title": "Senate Passes Stopgap Funding Bill Blocking OMB Grantmaking Rule - AIP.ORG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYHPzjml-g0VSCvxGchrtfa1CYLvlZRomFxNDBH_ztz_CXji34kpISmI2jRWepjO4epsOTwPV8tkI-TpecpmKSLS4zl-LoRlmVCYihfFgJUtAO9i659zEgfZQ9j355psNv3JJkebGaUwDQDU4-y3qpH5ixxFNLdIyJvfnRGRDQ5qGjHCuhoM-2ydEeq-epF4BenQs=",
+   "trecho": "(August 10 2026) Senators voted 90-6 early Saturday morning to pass a short-term spending bill that would keep federal agencies funded through Dec. 11. The bill includes a provision temporarily blocking the White House Office of Management and Budget from implementing its highly controversial proposed rule on federal grantmaking."
+  },
+  {
+   "title": "Did Republican senators amend funding bill to allow them to sue government over Jan. 6 investigations? - Snopes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUPSqE5NAi5YSgmHe9RARIlTASSzdI0rTC5qWDKXOTDqXtUB1xsSpgKpV5PZiNKWvvd_BFyxWy126yBthyYjBEAKBExbgsJ7W4UFgR1CIJVtPa03F8Bug_TWV3fMLjxE4sn1d1V71oTkeCy6ZtFKNn1gYitvfDPKT3Sno=",
+   "trecho": "It's true that Senate Republicans amended the funding bill to allow senators whose data was searched as part of the FBI's Jan. 6 riot investigations — all Republicans — to sue the government for at least $500,000."
+  }
+ ],
+ "busca_ok": true
+}

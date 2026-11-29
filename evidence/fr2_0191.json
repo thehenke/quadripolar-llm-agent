@@ -1,0 +1,21 @@
+{
+ "query": "Lula genocida manifestantes indígenas yanomamis visita reação confusão | Lula genocida manifestantes indígenas yanomamis visita reação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vídeo de protesto de indígenas em Roraima é de 2023; Lula posou ao lado dos manifestantes - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOg2UCOlUxlZBWOqkbFyqu9BkRyXYPaNKL3AIFxrXUDvUOs340TcMGRlCTBDdn3ltAgK0LWqEUgUUOZyXTK61qeQos7vBz9pLWToxomCgR_gLPZIrGMaMLnoB136WccKOPntcqvOq3FnOZZ43-cIwGmnO0luRv6MPEPK-aUQ==",
+   "trecho": "O que estão compartilhando: vídeo mostra o presidente Luiz Inácio Lula da Siva cercando de indígena carregando cartazes de protesto. Uma legenda sobreposta ao vídeo diz “Lula bem recepcionado em Roraima”. O Estadão Verifica investigou e concluiu que: falta contexto. O vídeo é antigo, de 21 de janeiro de 2023, quando Lula viajou a Roraima para anunciar ações emergenciais para a população yanomami. Registros na internet mostram o presidente posando ao lado dos manifestantes, o que contraria a versão de que ele tenha sido recebido de forma hostil. É possível ler críticas ao governo do Estado em alguns dos cartazes."
+  },
+  {
+   "title": "Federal Police open investigation to investigate genocide against the Yanomami people",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF42ojudvnubVq2v3I6O8skHToTo_2-zi6Vg9Kc1GfBCGbhc_frKnC4d6CdzfUrvdOIyCdirblY8iS0P08erDVYUeYbNzRQfkAUc0GVc47-yZfn4fmJH5vFHpWoTC0nkdIsy-5rbA=",
+   "trecho": "Polícia Federal abriu inquérito para apurar suspeita de crime de genocídio contra o povo yanomami, que vive crise humanitária. Tribunal de Contas da União determinou auditoria para saber como foram gastos R$1,5 bi destinados aos indígenas durante o governo Bolsonaro."
+  },
+  {
+   "title": "Governo Lula acusa Bolsonaro de 'genocídio' contra índios Yanomamis - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGap6TemuPHc6pMWEvOOTX-pP6qYIlUDnzvdXJcwxduAm0-fBcquxMXUUS7pZwh31MTXRhkkiRYMFQ_cDuDmFruFn00Jn8IhsIl_IeZyqUzBNUmRAyC4ulOhCOWNpytxLLAVIyg5Ok=",
+   "trecho": "A gente tá repercutindo aqui por várias vezes né essa possibilidade essa conduta que o governo petista tem de sempre fazer com os outros aquilo que não não gostam que façam com eles então a gente tem que tomar muito cuidado o genocídio ele é um crime um crime dos mais graves é a vontade de exterminar. determinada parcela da população determinado grupo da população é claro que o caso do </S> Índios e Anumais são é um caso. gravíssimo um caso que merece sim uma investigação."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "children American citizens born abroad citizenship by birth U S law | children American citizens born abroad citizenship by fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Citizenship for Children Born Outside the United States",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGEBKcu3T-At9y0j0Cd53UKum2UGfawbI5JorXQZdYrV6R7C-gxNqjd_n3l362DWMXo6nX3FpZARdrK8xRcK5xxyODpVG1LoWuuMd-Tjm9IIsjcDeoPT2vS_ox-lzMvco1VwVda3kKeJIvCSh_A2pqoQAx3ZXNqGkjbiCoSD52HSdvMCl--8f3XOyFwDLUIo=",
+   "trecho": "One of the most complicated areas of US citizenship law involves the passage of citizenship to children born outside the US to one or more US citizen parents. The rules determining when such children are citizens are extremely detailed, and vary a great deal depending on when the child was born since the laws changed several times in the 20th century. Children born abroad to two US citizen parents, one of whom has resided in the US prior to the birth of the child, continue to be US citizens at birth, and need take no special actions to retain citizenship. Children born to one citizen parent and one foreign national will obtain citizenship at birth if the citizen parent resided in the US for five years before the birth, with two of those years after the age of 14."
+  },
+  {
+   "title": "U.S. Citizenship for an Adopted Child or a Child Born Abroad",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVe_BoJRNRulLHf9F7C6hJ_Qfc-1HQuPgv9LjnvyZp8uuRjBH96fDAu53x9a9E_LKAetps99Y9P4HnZlRrTRaQG261y2fv2ndAWMRZEjzaTaen8FD5y9Xl14uyyoxH9oDsSBbnlUcO8w678RURQNnd8ecDUywgs2cFOUWWdfYCXZ2J5mES6sxadNs6AcdfAI0hit9qrpjw_ZYzunCYwZf5joSNEqs29PKtHfmHmQm9ddiBZg9bZYdN",
+   "trecho": "To obtain U.S. citizenship, a child born outside the United States must meet all of these requirements before age 18: Have at least one U.S. citizen parent by birth, naturalization, or adoption. Be a lawful permanent resident of the United States. Reside (or have resided) in the United States in the legal and physical custody of a U.S. citizen parent. Eligible children who were born or adopted in a foreign country can obtain U.S. citizenship before age 18 under the Child Citizenship Act (CCA). The CCA is for children who did not acquire U.S. citizenship at birth."
+  },
+  {
+   "title": "8 USC 1431: Children born outside the United States and lawfully admitted for permanent residence; conditions under which citizenship automatically acquired",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfgKAeOkkMjzEgUyhGzp6kA1m-qSMC6DTwsn_IXLD-jW8KQPMjaSb_2i5Z-qN5K3vauu2ytU84gU0iOnkCXBLRp9YXJwFRR41RZ2ygOUzSyL9jrl7O9s4uA0MuHzVczAMM1zL8-e7iWl0z9n3ZM4swvc3Re_ajQ5DW6X0NpzgMgX_6NXRnvuK9FELgHNOxxWqV4xkNjhfVTCWtS2oNYuAl",
+   "trecho": "A child born outside of the United States automatically becomes a citizen of the United States when all of the following conditions have been fulfilled: (1) At least one parent of the child is a citizen of the United States, whether by birth or naturalization. (2) The child is under the age of eighteen years. (3) The child is residing in the United States in the legal and physical custody of the citizen parent pursuant to a lawful admission for permanent residence."
+  },
+  {
+   "title": "Birthright Citizenship: Being Born outside the US to US Parents - IBP Immigration Law",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSAZEhPOViwgOYiKfHtdNB-C4gegpr7VGmGQGPfVR7eUypWtCfT6g6ujiXNUPWD_RIb6cQW7kpfnj0vIwjAiAcXgQJ2XaeDMiZrTqD5M8kmddRQhXcAux0s9aRRN2GMhFdD5XxGo5U4JXkojAkYOQEKBAlA5A7O1H4dXiDr8yahCyvIduG-HnzFqX8FJOfLeVPNfoLAwd_eRsGzCw6LX5qno8hP-OV87JvwTk=",
+   "trecho": "Myth #1: Any child born abroad to U.S. citizens is automatically a U.S. citizen. Fact: While many believe that any child born to U.S. citizen parents automatically acquires U.S. citizenship, the law requires certain conditions to be met. These include the parents' marital status and the amount of time the U.S. citizen parent(s) have physically lived in the United States prior to the child's birth."
+  },
+  {
+   "title": "Fact-checking the Trump administration's challenges to birthright citizenship | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnnd6e8pwiDAqdtV540TV5ihJBxM_IsxqTAZGQ6uSMDXEqJTT9-Lobnvvtqv0HgiShxVC7rfH6uN5nJbBdQ7j_hyYMnqSAzStUj4fP5r3Uig7MiZeAmx1WTYJFBOvEQgtpofo-x3Eiof2xDgfSpVB7nHlk8l84IvkiU_C9GRYONTS4lXeIWTpCItnnb3WoscUYIfqjLkmlAOJGsyzMuo5eQuI_5x6jliWJpAMZVg==",
+   "trecho": "No. It's true that the practice isn't the norm around the world. In most countries, a child's citizenship follows that of its parents, no matter where the birth takes place. Yet dozens of countries other than the United States have unrestricted birthright citizenship. Most are in the Americas, including Canada, Mexico and many nations in Central and South America."
+  },
+  {
+   "title": "Fact-checking Trump on birthright citizenship and birth tourism before Supreme Court hears arguments - PBS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQxer8S6EvjkJNxO4Gs3BXX8aNfWBBj9BlADcu-TwynHN4pmFyEICnayZJtpDUMxvxr-auRQycnT8Bzr68uOeyuzZ7ag5wiDCCufGkTGRNxD_TdiOYG_e8_mzmFvuHueHBd_i75RsnOAduoWNHbCVOCLR4z2ttT4VYCDNnedXdE8N0JbqK_fHPEQyjIKqtXmY4BlYsKyAMGQruu9IhNzezeRMYJlFxw9vgROA4MQfhv1moS8ZRZU3786_pB9OYwiCYrdE6HPo=",
+   "trecho": "Trump falsely paints the U.S. as a global outlier for offering birthright citizenship. \"We are the only Country in the World that dignifies this subject with even discussion,\" Trump wrote March 30. About three dozen countries have unrestricted birthright citizenship, also known as \"jus soli,\" or \"right of the soil.\""
+  }
+ ],
+ "busca_ok": true
+}

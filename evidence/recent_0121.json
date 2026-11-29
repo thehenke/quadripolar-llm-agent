@@ -1,0 +1,21 @@
+{
+ "query": "Discord falhas acesso login Downdetector reclamações serviço normalizado | Discord falhas acesso login Downdetector reclamações serviço é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Discord fora do ar: aplicativo apresenta instabilidade e usuários relatam dificuldades de uso",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzy57S8hwy0eLoSTdRD_TvV6Of8cLMYWD82KkZ_FUvGTNiRaqxpxCzfmWpYFlJKr_phru1qo_nAsxWSmVcVx4aWjeXrPBna5TmDMC21TT5ROkA5N9fGGYbcku6Q-5s9sJq45PfGI5EKF0NpiW7ATDW9cf0ch5wXpMFLQQO4gEuAoMnFSRIs4Wlkf40GGmiyodR4I4j45ANL4eMpSobTHctr0u3EFU14R7yHwcyltbzAVgJXeYwA1sxIOIYfoE=",
+   "trecho": "Discord enfrenta instabilidade em diferentes países, afetando usuários do aplicativo e da versão para computador. Usuários relatam dificuldades para acessar a plataforma, enviar mensagens e carregar grupos e servidores. Downdetector registrou cerca de 3.800 reclamações no Brasil e 88 mil nos Estados Unidos, enquanto o Discord trabalha para normalizar o serviço."
+  },
+  {
+   "title": "Discord fora do ar? Veja o que diz a plataforma sobre erros no login - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNGhY3aQluiE0Rau2IIwxy-kSDuE6sAkRFW39mfozpm9LjKU1LQDkTD-DijBurxQYehz_O1VGgNvMsMYhIwKVxrZF8Ktwo7phTOadqzst0Yw9hbJf-VQ1VG7oSh3SC5Nfigr6_HNBdbREN78OGTzKFiGmg5y2vjN2UDi6m-UM-OcipRo8EscLFHK5V-i9lPiFBAY10M1jdducw4dOx58kA5FULCuROPA=",
+   "trecho": "A empresa afirmou que identificou o problema e segue com “operações para restaurar totalmente a estabilidade do serviço”. Segundo o Downdetector, plataforma que monitora falhas em sites e aplicativos, foram registradas 2.929 reclamações durante o período de instabilidade. Desse total, 40% estavam relacionadas ao aplicativo móvel, 27% ao envio de mensagens e 23% ao login."
+  },
+  {
+   "title": "Discord caiu? Usuários reclamam por não conseguir acessar o serviço - Oficina da Net",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGch_r_7TwYgO_GiIizs2qZAhAivnoDuTkjqQGBPgMLBPCQ80CneMcvUDMs9pXczEcpYyIiAbnGu4gYS0t8qah85454PK5k9NHNfwEJPOzl3pg-0nI-H_XAMVVwy41Am__qYGOowKZSw4GBVv5x_ZQL4YwsEwjiX9d0-4wtIdxjBxHo=",
+   "trecho": "Usuários do Discord estão enfrentando problemas ao acessar a plataforma nesta quarta-feira (11). No Downdetector, cerca de 88% das notificações são sobre dificuldades de conexão com o servidor. A plataforma reconheceu a queda do serviço pelo Twitter e assegurou aos usuários que está trabalhando para normalizar a situação."
+  }
+ ],
+ "busca_ok": true
+}

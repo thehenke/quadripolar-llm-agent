@@ -1,0 +1,21 @@
+{
+ "query": "juiz DF apreensão passaporte Lula proíbe saída país processo tráfico influência compra | juiz DF apreensão passaporte Lula proíbe saída é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Juiz do DF determina apreensão do passaporte e proíbe Lula de deixar o país - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy9rI-UKLgGEdNadKnSgMdCJrKnvHs-yJmxnPDfvkin8t28iek9fEU7h-slTmRP5KZEbcDd7N8NiWi8gtf3vICO3YV-vnKxpP7ba63LvU0hYXs2emxoKpw6FgU3qEbA_nn-Tr2EDdBO1XVEREUIlSmcKk-omA5suVbHVdWnGM8NOf-kRtAWfpjSujDq6mYqhtluL7sytke1F_p_kvuLFOqFw==",
+   "trecho": "(January 25 2017)\nEx-presidente viajaria para a Etiópia nesta sexta. Decisão foi tomada por juiz no processo que apura tráfico de influência na compra de caças. Defesa se diz estarrecida. PT vê 'perseguição judicial'."
+  },
+  {
+   "title": "Justiça proíbe Lula da Silva de deixar país - Blog do Prisco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdGdsQOaOdS0__FHqqKWrzrOFcsV_JwFa_6OZvEmrvZ29TX6W-tyx9kwRvKUzZPy0BMDPgCHSRU7Wlwkn4f7KnfpbEqkDJgR8XWoA4y9EvbamWTi2tYVAkAgZVEnM8XRaPXUKt-Ppk5swbuGvD-CR30cG79N0BVzhsSlM7SilmdAxa5bnu724=",
+   "trecho": "(January 26 2018)\nO juiz Ricardo Leite, da Justiça Federal no DF, determinou, no fim da tarde de quinta-feira, 25, a apreensão do passaporte de Lula da Silva e a proibição de deixar o país. A decisão foi tomada a pedido do MPF no âmbito da ação penal que investiga Lula por tráfico de influência e lavagem de dinheiro na compra dos caças da Saab."
+  },
+  {
+   "title": "Juiz determina apreensão de passaporte de Lula - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmXopsNRxoNNictrKMkw-ipPSzRJ1ZUgWXndvUy0eWhrjlxUeqlaFnjgPQ_qM8X1l3SlK1YoDsHq4B9FufsH7kJlexj_kQr1BtYnlXj_jRfdWSB2T0nGenenEnl3DVThKG7ZRmKC3ZIYSiQdgSe7T69kLIhjbVNTXuXFwDFV0Yczo6BTBrQjUedbZ60GHHoxBtz6Zkx",
+   "trecho": "(January 26 2018)\nO juiz Federal substituto Ricardo Leite, da 10ª vara de Brasília, determinou nesta quinta-feira, 25, a apreensão do passaporte do ex-presidente Luiz Inácio Lula da Silva, impedindo que o condenado deixe o país. O pedido do MPF foi feito no âmbito da ação penal na qual Lula é acusado de tráfico de influência e lavagem de dinheiro em suposto esquema para viabilizar a edição de uma medida provisória de interesse de montadoras e a compra, pelo governo de Dilma Rousseff, de caças suecos."
+  }
+ ],
+ "busca_ok": true
+}

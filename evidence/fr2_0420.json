@@ -1,0 +1,21 @@
+{
+ "query": "São Luís primeira capital vacinação população 12 anos covid 19 imunização adolescentes | São Luís primeira capital vacinação população 12 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "São Luís inicia vacinação de adolescentes de 12 anos e conclui imunização - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVLUbPkleyeprNTO6PUihXFD1yoYOGBvCi93Ng1V89gIGPbAhtlI7ECW4fHDo_pCIDd2unGoDhHX5N0ZuImLo3aaVR-Hnr8bXxsQflghN5-21tSfHeW7e_2YhJo3mC960iWo_6O_xEd0VzHKZa6BTC1ebVzpeW7GyObSN-WJ1QBLySi-fnfAEHURknTXzaQ2Xiqfr01AVuH-FG5J5uvg==",
+   "trecho": "A capital de Maranhão, São Luís, deu início nesta sexta-feira (6) à vacinação contra a covid-19 da população com 12 anos. Com isso, a cidade irá concluir a vacinação de todo o público apto a ser imunizado contra o novo coronavírus, sendo a primeira capital brasileira a vacinar tanto a população adulta quanto a de adolescentes."
+  },
+  {
+   "title": "São Luís, no Maranhão, inicia vacinação contra a Covid-19 em população maior de 12 anos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy6YJdygLvg3M3gFI3LElq47QMcYslLjwfcD65qzDPI6GVCx9ZmIWmMXdXxXyzsfrQa2vPKgEABksVK23ZAoO-n1kaS_bKHdhNNVaYgs6quVG1q-QygBfIEDZgykCYAiJcywnwMDD-hUKI2E7TzdwBa5v447oYpm5P6fCQQuSqUGYt_Th07uT8QGVnVtZlqcvj23a274PeHnc2G6RzAa8gi4f_4VFq2AlxUO1_mI0UWZqIZzrRFdcTkPZtc6tnqYX0NY5xNYwowuHiBanNrsui9AGoMen9",
+   "trecho": "A cidade de São Luís (MA) deu início, nesta sexta-feira (6) à vacinação da população com 12 anos contra a Covid-19. Com o avanço para essa faixa etária, a cidade concluirá vacinação de todo o público apto a ser imunizado contra o novo coronavírus, sendo a primeira capital brasileira a vacinar a população adulta e a de adolescentes."
+  },
+  {
+   "title": "Covid-19: Municípios se preparam para imunização de adolescentes e especialistas vão contra - TV Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0WbyBrk9K3IJzP4Bc-l9hy8JZXVHapqq-wJhizgCG4_jAIf5xrv5V9cTWkW1dF-Ky3-WDseF8LC4wwrG46suKg-DNpyhdxCF0xpdVy2AxUhF3kfCxeivrpEpuRGwjPWgCqOmsy6X6xdrtHbModCz9dtTObPGOHGYqtRjgAG4aRw8PYOe5t-RCGMpO5g-3sYkW2Iytx57uxgLeteheq8vZ4q_2fc9UT6ZKZ9tr3vMzsJsx--IaEiE5e2SN7F2ArojgMg==",
+   "trecho": "A cidade de São Luís, no Maranhão, deu início à vacinação contra a Covid-19 na população com 12 anos na sexta-feira (6). Com o avanço para essa faixa etária, a cidade concluirá a vacinação do público apto a ser imunizado, sendo a primeira capital brasileira a vacinar a população adulta e adolescente."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "query": "boato valores doados Cuba venda automóveis Mercosul imagem falsa 2018 placas veículos | boato valores doados Cuba venda automóveis Mercosul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Placas do Mercosul não financiarão Cuba - Money Report",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsr436a70-d42igdO8e75u8EbX5-BOqQRMv_XG59qNiWURS-NSI0QVu_YYP2Xb2ZvvEac3mUax4TD6MfwaC_1fUOa4WJWoOlsC_7CGTNED_ZeztUrx0n7P6NxV6fACW0YDHskuEvYTdW7VD0hrPhr3leqPsUlcP_4QjM2vhyYkTKYNAVGQZskiLlKe",
+   "trecho": "(December 07 2022). Uma suposta denúncia de 2018, ressuscitada em 2022, circula nas redes sociais, alegando falsamente que \"2% de toda arrecadação com veículos do Mercosul será destinada para entidade internacional do Mercosul, a Renac\". O conteúdo traz ainda uma foto de uma placa com o novo padrão, em que foi inserida a sigla “Renac” no canto inferior direito. Segundo o boato, trataria-se da “Reconstrucción Nacional de Cuba”. A imagem da placa com a sigla Renac é falsa."
+  },
+  {
+   "title": "Boato sobre valores doados a Cuba com venda de automóveis no Mercosul volta a circular",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHInL_Y7a7ctMDJtzJpQlAaBz1hXSso5M9VcTVTBqQj-7WzEtcC6hRJShaHJkh9cKqKOUsabf_gYs_PfpYz3TqBbA9hhysvB6lBLuHhgO12fc9KJh-mBCb2h7ZVe2uT5sAv-wOagzwm6gutHn-8n_DR86plOH8kcUhmQ8EvcV8QVeTCRY41L8QirZk9Yr927Tp0NEtJT8XGfHfR-sWtbw4AZkIa7uQbFraGxXqdvrWGXa3vZXn835OH23hb4s7cbg==",
+   "trecho": "(May 24 2021) Montagem que circula no WhatsApp traz menção a uma entidade para 'reconstrução cubana' chamada 'Renac', o que não existe."
+  },
+  {
+   "title": "É #FAKE mensagem que diz que placa do Mercosul vai destinar dinheiro a entidade de Cuba | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2LBsBnJUEMJdOVm_TodbruIvIod537gqcLN12iaMjaWRj7yc6ediAfL8z1DYUCvAK80lXpV627pLJyFxDuUTLJXJxEhKPZs0HGcHGfBN7I45H-Wj0F7GmVrfQxVlN67tsp9sJlz9-bKc9hKRqhKQVGqeN3WSN_vxqn_hMKOwtJlalDk4uXsyDw8PpqhuR8AFI7NWeWe221Ykv6ryoXELXLnVZeVGkpwXJqEaU-ZjHTWyUwYaKmmraY1g2Rp2OKdbmwL8SEgoOXgtJ3k56",
+   "trecho": "(November 29 2018) O Denatran esclarece que a resolução 729/2018 não faz menção a nenhum tipo de arrecadação, como mencionado na mensagem falsa. Os preços praticados em razão da troca de placas pelo padrão Mercosul são de competência dos órgãos estaduais de trânsito, os Detrans."
+  },
+  {
+   "title": "Boato sobre valores doados a Cuba com venda de automóveis no Mercosul volta a circular",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9O20sU7EWK-uJ-qQaIKzRN1RTX60mUk6TrKBH3uNp10juwGNU-URlicbhW7QkaVR9eI33lC2p2K6HJCLqaqhlPjltYt48yXI1xvbtDeaRj1qKIagnAS2Tmt3BYV4kYqmgITwzTrTBGcBaavdzo57hLbkK2wtBGVRf5DxcZyOfZpPQiuScmaPh-oIVrL5D2PynUb4umfP9MfNBKl6Ya4cQUUgwGBD5TCY3YoavLIewGN-gHac6uChGYgxU1sau",
+   "trecho": "Montagem que circula no WhatsApp traz menção a uma entidade para 'reconstrução cubana' chamada 'Renac', o que não existe."
+  },
+  {
+   "title": "É #FAKE mensagem que diz que placa do Mercosul vai destinar dinheiro a entidade de Cuba | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3-xadxngKnNl9cwcHVQvk6AGlbg9ElV5GGnSUZNrn8E6whORHD4obXovXq00jjTPntMbLhZcQN1bz_JjyXIxPgofNLImbd0JD3ut3jIDe09py_F_KArZxOtuxLEFsUiryJEa7r-Hhn2wIRt1KKaAis9DpwEX43dT70TUvgNjQekBgwGd4baspW1mrciuGBESrc-mGfmy23FLBHSMZK74jdcIaP_5MjT7Y9elhCrWuG0mAqS-RimT5UGEECLMhBVp6aUmS0kyDiNz2dqw=",
+   "trecho": "A assessoria do Departamento Nacional de Trânsito (Denatran), do Ministério das Cidades, informa que não existe previsão desse tipo de placa (com a inscrição Renac) na resolução 729, que estabelece sistema de placas de identificação de veículos no padrão Mercosul. O Denatran esclarece ainda que a resolução 729/2018 não faz menção e nenhum tipo de arrecadação, como mencionado na mensagem falsa."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Um em três candidatos Câmara declara preto pardo considerado branco estudo Instituto | Um em três candidatos Câmara declara preto fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKo8SMUGB6KlUFqfb-Aum8mVN2Sfxxspy4EtqLbJwK0z5EA5bL7sWEDyTz4VUScAEP-WUWT-zS0gvkqm-Q71lzo_5FnEipUdP_qTlYa2onBu2FzyVpfLUXOUFKYzhVwy2CNtUfpCQZ7lC545Ss0yZb5QaU4DsvYDHlB7CenprCAvh0wycHMHtvDGx8fxCh-tO5kthZhq-AeTmuYwRTafmh8HdSNbx55-luXq-U8BVu2nZG1p6mJ2hFOoLMc4v6YXJ0MKZ7xac0M98gMbhKHWw=",
+   "trecho": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo. Levantamento do Instituto Dara diz que 1.331 postulantes a deputado federal têm divergências na declaração racial; Objetivo do trabalho é detectar possíveis casos de fraude na distribuição de recursos de campanha em 2026."
+  },
+  {
+   "title": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_71J-AJHrRdqU1wnBB5vzC5thlkBbYUpF7WEaA8Gdfg6x5hWOmlHaINX-A5g76KTnCPeMP792ZmZxNRsxqzmk-4NX_xLJ3WOu4spiDC-NG7bs0JTZvwTv8vF4qx_oBiJIfLANQIlS0uptchclBO0gWhEP9PAPOJsNMIhpGWtIWqISyF30KyASwB_3-tVzOSHqsB0Fvz2jupnbg7GDrpn2Nij7ngMnXUQzdw8VYZ2FXu0C3EEsFkQTis4BSykm5SVROmlddIGmNelaPtEhJl6YHNcanHw14YM=",
+   "trecho": "Os deputados federais Silvye Alves (União-GO), Elmar Nascimento (União-BA) e Domingos Neto (PSD-CE), que concorrem à reeleição, estão no topo de um ranking que elenca candidatos à Câmara que se autodeclaram negros ou pardos, mas são considerados brancos por especialistas em estudos raciais. O levantamento, feito pelo Instituto Dara (Dados e Análises do Racismo e Antirracismo), ligado à Uerj (Universidade Estadual do Rio de Janeiro) ..."
+  },
+  {
+   "title": "Busca: racismo - Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcrQQDrB4Kx2THLvBxCJtqgqLInn8Ham2b3g3LnFqcI5qvaE7e7xZ171ljISrQR_O4WIBkfxiJJLS3S6iI-TmXI3ozIx2zptOJm5ztk2xC4Z3wWy6HoWwpIKFYGTMql3zujmXLpxDQS2yO-sn6LtJcv9vGP633hxzuGlVpQ-k5Gf-Q",
+   "trecho": "Um em cada três candidatos à Câmara se declara preto ou pardo, mas é considerado branco, diz estudo. O levantamento, feito pelo Instituto Dara (Dados e Análises do Racismo e Antirracismo), ligado à Uerj (Universidade Estadual do Rio de Janeiro), considera o número de votos registrados em 2022 ... 25.set.2026 às 12h37. Folha de S.Paulo - Poder."
+  }
+ ],
+ "busca_ok": true
+}

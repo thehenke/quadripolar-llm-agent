@@ -1,0 +1,21 @@
+{
+ "query": "Lula condenado corrupção passiva lavagem dinheiro TRF 4 Sergio Moro processo Lava | Lula condenado corrupção passiva lavagem dinheiro TRF é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Condenação de Lula na 2ª instância: veja as provas que basearam a decisão do TRF-4 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYo5FJ7_EGZYiOs2-vGeIVGI5XwezUO71Yasj-ZnmTxQH6gwAeaG6oGYcNhgZpz8shb5AfscMp3R8YfUOxQH-hEP7nucXbtGNQVLRstFylO2dXz7fVrtr0O01AynSFyThUvMPP5ZU_JwG3K679R2dGmfXQegKjJpoh6MR0Znn3uWih-UN8gPRd2M1oVJYMiG7o3uNgcaNo6yOCHP6CcMSYLNd9h0UVTmB55SiVsReTRqHlvaj7xvx8Nd6U5fpDwLcI2Bxo=",
+   "trecho": "Em julho de 2017, Lula havia sido condenado pelo juiz da Lava Jato na primeira instância, Sérgio Moro, a 9 anos de 6 meses de prisão pelos crimes de corrupção passiva e lavagem de dinheiro e recorreu da sentença. Para os três desembargadores do TRF-4, há provas de que Lula recebeu propina da construtora OAS por meio da entrega do triplex e reformas no imóvel."
+  },
+  {
+   "title": "Boato sobre falsa 'confissão' da defesa de Lula se espalha nas redes - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbhYvOQFuWI5RbTV4q7HIVplpAzIx-0Xye_yOmalbCO8GlIEe-tN9Ii0fhNr2CaiqHL26B7JNoUPenzcFFtwqxmJud6YB67N_Flwmd8CnQRxIQ4sveLIVRWUWS9fy6Rm5COVZfA2A1mUyuN_VGh1ivGyiPpGzqvNra6DP6PVxf4d8AZTxsUkqgdZGitnNyQjE9pI3NtIVDvDpYTTxXKgOmNYnrb6GqIp-R",
+   "trecho": "O ex-presidente Luiz Inácio Lula da Silva não confessou crime de corrupção passiva no caso tríplex do Guarujá, pelo qual cumpre pena de 12 anos e um mês de prisão. A informação falsa foi compartilhada mais de 70 mil vezes no Facebook desde a última sexta, 5, e induz o leitor ao erro ao fazer interpretação equivocada do recurso apresentado pelo petista ao Superior Tribunal de Justiça (STJ)."
+  },
+  {
+   "title": "Brazil's ex-president Lula sentenced to nearly 10 years in prison for corruption",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKNwXmbeg3wh6M_V0-E-OC1hXqC-kcy98j34TjpxGJ-JNchj9IIaBlFbpV7LPzJrw9lGM-m241JpBujihDO6u90__RTQz_TQB-TCsIE7WgsiVP6PGTai_qOpgBTC9hdkVsZz1igSDDE5q1VBv9kTGr8o4RCDYDoGn1eQ3U8xhFST51l4HIN6WUL7v_JhmRpedOiw==",
+   "trecho": "Luiz Inácio Lula da Silva, once the most popular president in Brazil's recent history, has been sentenced to nine years and six months in prison after being found guilty on corruption and money-laundering charges."
+  }
+ ],
+ "busca_ok": true
+}

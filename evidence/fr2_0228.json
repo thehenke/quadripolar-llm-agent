@@ -1,0 +1,21 @@
+{
+ "query": "STF vacinação adolescentes 12 17 anos estados brasileiros decisão Ricardo Lewandowski Ministério | STF vacinação adolescentes 12 17 anos estados é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF confirma competência de Municípios, Distrito Federal e Estados para vacinar adolescentes acima de 12 anos - CNM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMTtApiLF71v9xNqz7sWmZK80lWvGLqcimG5KosyHZGgtV6yw47ARxZbqebvzXCdgSJ92LAkUdxD0AkZL9XSoVESRDN7EtCGNhugXlyFLBcqjNVUCKnqdI7Qr8hTIjDcguRSpyhhTTL9yK_7QVyYvljoz5OiKu2A8_q3iDc9fIzzvztwyVA0VLt74KAQaXTdJsD8pLLMFYa0ttqgW62RfGULka8p0QxVc4uLZgxWxd3vNks6GHjP0ax3zikRrQaAfanOpHPuEajM5RToj_XAQo",
+   "trecho": "O Plenário do Supremo Tribunal Federal (STF) ratificou decisão liminar do ministro Ricardo Lewandowski no sentido da competência dos Estados, Distrito Federal e Municípios para imunizar adolescentes de 12 a 17 anos contra a Covid-19. O entendimento, unânime, foi tomado na Arguição de Descumprimento de Preceito Fundamental (ADPF) 756."
+  },
+  {
+   "title": "STF confirma competência de estados, DF e municípios para vacinar adolescentes acima de 12 anos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu7KF9hHgBLHFgvtoKXVWV8sy91CYZ3SMVD4E09lb8IObqIJ7T5tbb39R080K2AfJTVGOASMQZkc0--DdDjcvMd11_DCb96ZylstJHudV8MTKaC7Mm539JSSS7NsN9XOtnVMGKaTi91EawK7m1nrfG_mcYuiO9tT22xRg97U4gVV1VnwXtbatKo07Q",
+   "trecho": "O Plenário do Supremo Tribunal Federal (STF) referendou decisão liminar do ministro Ricardo Lewandowski no sentido da competência dos estados, do Distrito Federal e dos municípios para imunizar adolescentes de 12 a 17 anos contra a covid-19. O entendimento, unânime, foi tomado na Arguição de Descumprimento de Preceito Fundamental (ADPF) 756, na sessão virtual encerrada em 8/10."
+  },
+  {
+   "title": "Covid-19: Lewandowski autoriza Estados a vacinar adolescentes - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrpzz-KdM1uzdu_dVLmyjRx1TrDeFZz1QRg3kxg7DbI6XJrTTiDIkFi7FRjSOnaG-HcS03MwPo6zNl5634W6w9z2J3gIA0SeItzPU0BsOiZ4s2TE--2CWPBNfJB9JNCaZylASH8-tg1SEDSAEg-CYKAXF8eLQXDmilpItXAg4q1Y3ff7t_672rMFjvZzo2nrfvlzKPe_DGKqhBb06U7mIKwh4=",
+   "trecho": "O ministro Ricardo Lewandowski, do STF, deferiu liminar para assentar que a decisão de promover a imunização de adolescentes acima de 12 anos é da competência dos Estados, do DF e dos municípios."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "AstraZeneca 3ª dose resposta imune Oxford estudo anticorpos células T | AstraZeneca 3ª dose resposta imune Oxford estudo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Estudo aponta que 3ª dose de vacina da AstraZeneca produz forte resposta imune",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXsa1--Kbsg68gzm2V9NCc38ePiYDiTQbuw9_bfErQ83PPq4GwZJOhlmSkMl_rXZGYBFr55dMvr5_0KpT6ZAoWucMK_432ctpaEPx83sw1bWlGNSjQTeD9CTZpGPTzc6CLTKtc-QurM9VwhkgmAOFBh2DMHjzbGfXe_fVrc4ffEtBBrGYRD2FL7jd-AjQzk0-5ykzMWrPvHWxAy-FJQ8DPIHwssPQszFz3yLHS",
+   "trecho": "Estudo mostra que terceira dose aumenta a resposta imune de anticorpos e de células T e indica que aplicação da segunda dose pode ser dada em até 45 semanas."
+  },
+  {
+   "title": "Estudo aponta que 3ª dose de vacina da AstraZeneca produz forte resposta imune",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYzEpFn-oYiyEWkQPKmImpFnpgdpTKhxETp2owBIbKmcKIG9a8APF4bBbGwxJP4gfSokrBdJy6UqaNmTzfW3N61cqbYsXJtCPCxt7JdS8zNAnaR93cW_XuphFkfqMQ65MXwh5sVv9QivysXgHttocv7d8pP-Cmaji3EOPRlGcDMsobSdqrVAmKAgfRrsfbTm6sQcg0tSVHBuDB3d_W0LiC6X5A57pazyXjADAEMk2oqw==",
+   "trecho": "Uma terceira dose da vacina contra Covid-19 da AstraZeneca com a Universidade de Oxford produz uma forte resposta imune, disseram pesquisadores nesta segunda-feira, acrescentando que ainda não existem evidências de que essa dose de reforço é necessária, especialmente dada a falta de vacinas em alguns países."
+  },
+  {
+   "title": "3ª dose da AstraZeneca produz resposta imune mais forte, diz estudo | Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMMaDkPWSE9ufYPLQTppMkfg_uB4K6KHEHkvCUIVp9CmuY5LhQBY_KtWEe8GmN4D51TP6dw5YV9S5zhTNAhAZfRzWMsyaaRy8E8N-FyWQuGUJodxi3s83ZV5j9Bse1jLdSTFrjU-QzHFtLZT5pTLUzRDIpyf2VY7TWh4grgYJ06DXp53TbGKEH1pT1CjFjYu7jS_4qh44EBA==",
+   "trecho": "Uma terceira dose da vacina contra Covid-19 da AstraZeneca com a Universidade de Oxford produz uma forte resposta imune, disseram pesquisadores nesta segunda-feira, acrescentando que ainda não existem evidências de que essa dose de reforço é necessária, especialmente dada a falta de vacinas em alguns países."
+  }
+ ],
+ "busca_ok": true
+}

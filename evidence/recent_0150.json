@@ -1,0 +1,36 @@
+{
+ "query": "São Paulo garoa temperatura 13 C 19 C frente fria céu nublado | São Paulo garoa temperatura 13 C 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "São Paulo deve ter garoa e temperatura variando de 13°C a 19°C nesta quinta (24) - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1z3eiUnYymr-oU5kRoB0wcNC0VPG8-mNlId2hWm3NEOZmDzuNr-CcpMWldVGwrkxki40aw5yDgvVex4AFHlSPBeEgH_A3wAEhP0MQEnBoV4saDnZrJNjQMHyJiTiILNvlqS2lB3UJH8Ab8fMP0ZkP8d7KdcMA3mNCyTkIbd8ZpEiSRhsAPPK4wen8mPfMRepRDjEwU_QKjVGfroIhKDr2E3ndNaY5IXwbRMf-MElvEnEHrYQm1IvagR-mHmc8",
+   "trecho": "Frente fria já se distancia do estado, mas instabilidades mantêm céu nublado e chuvisco durante o dia."
+  },
+  {
+   "title": "Fim de tarde e noite serão de céu encoberto e garoa em São Paulo - ISTOÉ Independente",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa38bXTJRmJ5NCa-CkuZP7oD_OkM2SGNKiweR4ZFkkDEybfvB9TNlrNauZmZhL1dLwMghfn9qFjaokIykYLfCk20vC3xZT1xyzlIeYtgSIvbGpGgcNYyvJwKaNasTTedkAV721myFwr6cT0mCOSzhe332-OdiXX1q6zpZq4UP96w==",
+   "trecho": "Capital paulista permanece sob influência de frente fria, com garoa e baixas temperaturas até quinta. A previsão do tempo em São Paulo indica céu encoberto e a persistência de chuvas nesta quarta-feira, 23 de agosto, de acordo com o Centro de Gerenciamento de Emergências Climáticas (CGE) da capital paulista. No período do fim da tarde e início da noite, a cidade deve registrar garoa pontual e temperaturas em torno dos 13°C, mantendo a sensação de frio. Para a quinta-feira, 24 de agosto, a previsão do CGE é de tempo nublado, com ventos vindos do sudeste, e uma pequena variação de temperatura. As temperaturas devem variar entre 13°C e 18°C, mantendo o cenário de frio e umidade."
+  },
+  {
+   "title": "Fim de tarde e noite serão de céu encoberto e garoa em São Paulo - Agora Litoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8lCPDRv5_0D7XLUVHvqnt-6vTN-CLTENqttGhKqy6x07hEJP4IU8ehFWuLCXjws2kAixDG2RPSmeXg-qtAZeTuP1O2NSrv178WdavXeC8J7QVpk0KT4NQ2dchjXP1vgIgB0iSbCiGNSGqLdAn3qdhCRutfM5pY1DArUKoa5e4__5H1XHHUjt1qD-5LFOYQAwDd8QQt3uVxIyHCs1wdrW0LY-x",
+   "trecho": "A cidade de São Paulo segue com céu encoberto e chuva nesta quarta (23), segundo o Centro de Gerenciamento de Emergências Climáticas (CGE) da capital. No período do fim da tarde até a noite, a previsão aponta para céu encoberto, garoa pontual e temperaturas por volta dos 13°C. A quinta-feira (24) continuará com o tempo nublado, com ventos vindos de sudeste, e terá pequena variação de temperatura. Garoa deve predominar na madrugada e no início da manhã. A temperatura deve variar entre 13°C e 18°C."
+  },
+  {
+   "title": "Falso: dados históricos desmentem tese de que as temperaturas estão cada vez mais baixas – Noticias R7.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUzoikMl08uH06cO85s8XFAJAdVrPdKtABJqOwF-Rs4dS95XHbYYn4ftIFk2DQXijqnBJOvdh8uo9VBSPvnVQbNTvdSyf1XsbwCMhQWVDUQEzlU35DgY1oU8jY1EUC6eNcupxKvHIaQjomzObMKI_BUBXiftfhcAQBw-NV4BAJx6a9tYdqE3YNt-0mi4YmZB9I1hN5xBD_sypOlfTIlFxThTLx8SRZO9Kt5fWCCqbCDzPHI6T_6kjx1KEpkVW5",
+   "trecho": "(June 21 2022) Falso: dados históricos desmentem tese de que as temperaturas estão cada vez mais baixas."
+  },
+  {
+   "title": "FATO OU FAKE: Saiba o que esperar da onda de frio desta semana | Climatempo.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhdd56D57EQ570WjwnP14vVKOV0WVSHHdpS53kUp7Qyl_C6M8NAldK3JdrjXZ6cJvVDGW2inOyImSXN6DMhe68PvObSHsPvAgjzGn9l16mvhiGxDpr0egsniP-mC3-GUOJz1HO4x-p2mO1XCiWbcazhpoOPUFK1Y-ISVU1P5EWlezF0bAsc8Z6UXuNaO__y0IKvxBVdsFDk4HujlfOhbjLo-d491l4N5LE2ySFO9A=",
+   "trecho": "(July 26 2021) FATO OU FAKE: Saiba o que esperar da onda de frio desta semana | Climatempo. Sua experiência sem anúncios começa aqui! Você não tem nenhuma busca recente."
+  },
+  {
+   "title": "Alerta de autoridades estrangeiras sobre frio extremo no Brasil é falso e circula desde 2021 | Checamos.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFahOhB6CrOeRKrvx5AnAb-TorRviaFjNPsabLJciIX3ma3f-wWcKMjzMV3hBJzC8fkrbEZSR-JM3Uhpy0Kb5xdXhEUrRGRly0Kl-z_ahagaK1-xMwB90nAi9eqUACutgYGsTbwkX00",
+   "trecho": "(January 31 2024) Não é verdade que uma onda de frio extremo no Brasil, com temperaturas inferiores a -10°C, esteja prevista para o sul do país de 2024 em diante. O boato, compartilhado mais de 35,7 mil vezes desde 21 de janeiro, circula junto à alegação falsa de que um alerta nesse sentido teria sido emitido por autoridades norte-americanas e canadenses."
+  }
+ ],
+ "busca_ok": true
+}

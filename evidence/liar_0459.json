@@ -1,0 +1,36 @@
+{
+ "query": "2000 Florida election 1100 voters wrongly dropped voting rolls purge felons | 2000 Florida election 1100 voters wrongly dropped fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Bill Nelson compares Rick Scott's voter purge with a 2000 attempt - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFglGj9329tq_GOiCYGLkgJeeDyarHM6dIxbcugFCTT4XIVFXgZVQtyjAz2SeXlbFyv2tc99L9tpClrhELor_y2RuNWM9sJqFPPt9VBlT_fddgnROXgsHuR1COJ9vUdR5wKJ5_tR4TjpteMPi_DiAqjsLEWRMkSpLnbn-f8PiGg7Nu7-jPDsaZSF27tZLZHsuXDkQcgEbpZGYL1R_e4agBt7f4AsGFA",
+   "trecho": "In the 2000 Florida election, at least 1100 eligible voters were wrongly dropped from voting rolls in an attempt to purge a list of felons. Many of those who were dropped showed up to vote and were told they could not."
+  },
+  {
+   "title": "2000 United States presidential election recount in Florida - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENTNnxSje4D3ohHuOVS274T0eaQyp0NpmUsLZHx4uC6eMuyIWyabIow49r2PWXm0zrZ9GbLCUSVs87e0rW0-NQyVlfBmCm1b0tIAfPSro8dOxdxwrJmeP_TIfjJoD4eUW1OiXoKvg2cf9QfeAfzvuk5wkTPoZdQDjnv62zWPUE3Q1s12pLGWvxlbTPWY5xQtc4zew=",
+   "trecho": "Between May 1999 and Election Day 2000, two Florida secretaries of state, Sandra Mortham and Katherine Harris, contracted with DBT Online Inc., at a cost of $4.294 million, to have the \"scrub lists\" reworked. In a May 2000 list, over 57,000 voters were identified as felons, and counties were ordered to remove all listed names from their voting rolls. Democrats claimed that many simply had names similar to actual felons, some listed \"felonies\" were dated years in the future, and some were random. Some counties refused to use the list, finding it error-ridden."
+  },
+  {
+   "title": "How the 2000 Election in Florida Led to a New Wave of Voter Disenfranchisement",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnyOMadtZrViTlp8Wp_84sKut5ja8bQX0pwQeCpWLY9p8l83ijiBSgRfUANCDtRxomoV_svPKmGaonbLhojtYpJyeVjht-nTdXlSTxvz6UOcB6bjt5dPumAXMe2Rx2WHNbbmts1ZVl8l_p0WllFZizKAOQCAuHTEEE-GozN6_BPTCw_TNG8ZYPuavVLQ1gt0hvZtSHH_t9774I9waQcBKZ9juf5t9iS6SdmuvYtg53w16xzw==",
+   "trecho": "Before the election, Florida sent its county election supervisors a list of 58,000 alleged felons to purge from the voting rolls. Florida was one of eight states that prevented ex-felons from voting. The felon-disenfranchisement law dated back to 1868, when the state banned anyone with a felony conviction from voting unless the governor issued a pardon."
+  },
+  {
+   "title": "Debunking Viral Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxDM8jn9dtrdH3iNG7oTVnS1MH34BxYiP3gg1n8p4CPkHFyRFiQgNY7UhA_TtfFMAc-tdL3RPSk0K5ef0EevFqojXaWHnk3m1Nujfnaq7esaCZ8ws-Jdag1wXK5olp-4UvInt_nISVaBAFXdipXYKQbp0XUGySReLO",
+   "trecho": "(January 22 2008) On the other hand, the study also found that Gore probably would have won, by a range of 42 to 171 votes out of 6 million cast, had there been a broad recount of all disputed ballots statewide. However, Gore never asked for such a recount. The Florida Supreme Court ordered only a recount of so-called \"undervotes,\" about 62,000 ballots where voting machines didn't detect any vote for a presidential candidate. None of these findings are certain. County officials were unable to deliver as many as 2,200 problem ballots to the investigators that news organizations hired to conduct the recount."
+  },
+  {
+   "title": "Voting Irregularities in Florida During the 2000 Presidential Election",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs1bo_6k08RH_e5tPMVHZIo96Bl1T2SI_RvbRA8XlYzXvKrfBNjyKD6d7x8fiwy2M0Tl8UrtbI9W0feHK8NqCJuoL1nKGahXu_-OsnlYJ4OhDJWqtZKddg1wXK5olp-4UvInt_nISVaBAFXdipXYKQbp0XUGySReLO",
+   "trecho": "The U.S. Commission on Civil Rights conducted an extensive public investigation of allegations of voting irregularities during the 2000 presidential election in Florida. The investigation, utilizing the Commission's subpoena power, included three days of hearings, more than 30 hours of testimony, 100 witnesses, and a systematic review of more than 118,000 pages of pertinent documents.[2]. Perhaps the most dramatic undercount in Florida's election was the uncast ballots of countless eligible voters who were turned away at the polls or wrongfully purged from voter registration rolls."
+  },
+  {
+   "title": "2000 United States presidential election in Florida - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE08kdFlMDcrcknPu7H42tD1NHYv2QegLZb_XxGofFceLS5FVgSwBRYUeMaHNXiOq2XWut2hOXZKJqSrfZixk33fFgMDNPsaqI6RrWT13u5TqyqXNQmIQ5deG0W8qJKJ89H2tUb82OhvQkLSdhEfwcdnmXlyfCq3zxp2GL0u8swfKSfTJwvjauC-Rsa5b5XZNwZXjgj",
+   "trecho": "The 2000 United States presidential election recount in Florida was a period of vote recounting in Florida that occurred during the weeks after Election Day in the 2000 United States presidential election between George W. Bush and Al Gore. The Florida vote was ultimately settled in Bush's favor by a margin of 537 votes out of 5,963,110 cast when the U.S. Supreme Court, in Bush v. Gore, stopped a recount that had been initiated upon a ruling by the Florida Supreme Court."
+  }
+ ],
+ "busca_ok": true
+}

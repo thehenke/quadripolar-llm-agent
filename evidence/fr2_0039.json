@@ -1,0 +1,21 @@
+{
+ "query": "quadro Frank Schaeffer desapareceu Palácio Planalto governo Lula interpol redes sociais fake | quadro Frank Schaeffer desapareceu Palácio Planalto governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Comprova: quadro valioso não desapareceu do Planalto - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO3KiRAaSdoPmijSyCdI4-Ji0Mh8klYtm1trmSCheiX9gOyLmss-TeRyjANj6qFfhF8xp77zGlfbH0eFCwM4xQVNM6KkpQ3XWM_JnT-3qUML5yMTCzTmWvTPJscAPYVWaEGpMeb9a6Gr6AJu90y4aIjE0VOsk1FEErnQFoF_4mBirztpa70Lxqa-KpOjX9OfYaJLFx",
+   "trecho": "É falso que um quadro do pintor brasileiro Frank Schaeffer tenha desaparecido do acervo do Palácio do Planalto durante o governo do ex-presidente Luiz Inácio Lula da Silva (PT), entre 2003 e 2010. O boato é antigo e já foi verificado por agências de checagem, mas voltou a circular no WhatsApp e nas redes sociais."
+  },
+  {
+   "title": "Quadro valioso jamais desapareceu do acervo do Planalto, ao contrário do que afirma post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdQ_T7ezaHEoseN7M_R82QUd2AmHOydykuFVrz4pJEiFX6JqdExHlYctvPCzKmow9CFP1W3aFUhfvlMaybolSZ3qtU2lDVe__snk90eOWWKIY1knykhlYEpvfAb8fnnexbCl6YgQyWK0Fb3GgsehXeDPD42YUt7SegF29w3RnYeIKN73rs6gHPf0KeDbmf_XB8ZNJBGiXKC3BUoP0MTB03Zvz_lOajEDgYLNzbGLRRB7KSUJGeeSmu7Kksot9-3a-WBQ==",
+   "trecho": "É falso que um quadro do pintor brasileiro Frank Schaeffer tenha desaparecido do acervo do Palácio do Planalto durante o governo do ex-presidente Luiz Inácio Lula da Silva (PT), entre 2003 e 2010. O boato é antigo e já foi desmentido por agências de checagem, mas voltou a circular no WhatsApp e nas redes sociais."
+  },
+  {
+   "title": "É #FAKE que quadro de Frank Schaeffer sumiu do Planalto durante o governo Lula | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfyfSTzcFY7sYRteU789V9eSzPYbgL16O3hdKtXJ_XgIezlUkNJIj9R8DUHogEeNzrR3j5y88g4SYdFmI8EhSgR9hjnGQCQKEguLowx517rf6s5Iidt23X58U6aKsX8AAKstTRKogQI0NG8DLYW66_7AdCS2eygenXsx-E97D7YVhrtESFZ4qxTa6VCmMUbilPwbNd1-WWACGQR-wtdRy5qVldUfaAvlT4GNhd78iO4DwqAz6p4RBRdJxT6MOAem_tCr2i",
+   "trecho": "Segundo a Secretaria-Geral da Presidência da República, a única obra do artista no acervo está no Planalto desde 1976. Hoje, ela está exposta no subsolo do Palácio. Boato fala que quadro foi encontrado em mansão de italiano, o que não é verdade."
+  }
+ ],
+ "busca_ok": true
+}

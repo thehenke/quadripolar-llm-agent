@@ -1,0 +1,21 @@
+{
+ "query": "proprietário não cobra aluguel inquilinos pandemia coronavírus wgme tv | proprietário não cobra aluguel inquilinos pandemia coronavírus é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Devido ao coronavírus, homem faz boa ação e não cobra aluguel dos inquilinos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCiabSGDo9FhvqWD5dBjyRSn1MSfo6fUEmd3q6xUdl_899OwKJCBdc311DDzDzxmdZ7bWGzNw710_fDM2pTUNo9sLdkO0Qn2KbjMr0oRMb7lNEpLVD6tCO4RUqzWI6A8NGRHswJBuXR2fwaCiUi1ksbWzFRKAha5XA-M-1iTlqLm3tPsQoJY6PWMEo8kbHV_EtODYVBPX8PNDJs37ACwRWpiq--6N1zo2dofKXhFBj85qRpTMyN7NRNqILKYh9EPWkSwY=",
+   "trecho": "(March 19 2020) O proprietário tomou a decisão após perceber os danos financeiros que os trabalhadores horistas sofrerão com a Covid-19."
+  },
+  {
+   "title": "Pandemia e crise fazem proprietários renegociar contratos de aluguel - Câmara Municipal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe80S6wthnjlXeRZjoN32eywc-B9MRYk2T5Sae0B7HoSi8DF_ceElPo2CioO8nX_JrAGhu6V8QOPK8SNXQEBBIFH7xz6ysU-7F9qUElOfRXhiRlUwGVrSR9I65E0GTUYvKNczLTjG9RPUU2x8nTZAjumgElFEqUjfNtnuqom0LZAWKW6Atr4ao-vP6VsgbbDhXBYC0Rs7nn8ZbWkSx20aNRoG0SPHOjQWJMJf3454bLA=",
+   "trecho": "(June 23 2020) Pandemia e crise fazem proprietários renegociar contratos de aluguel - Coronavírus. ... (June 23 2020) A perda de renda devido à crise econômica causada pela pandemia de coronavírus levou muitos inquilinos a buscarem a renegociação dos aluguéis."
+  },
+  {
+   "title": "Lei que suspende despejos durante a pandemia passa a valer - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPf35NGiI6lWX9SMGLUFnSLLZdTxZ254Tihb5YkKs-uwLl2-CRtD7m1CPD4stU1jo3b__R4hLr7CTrL0aZArJheVvnnjyRmoZI6zMziNAekDqV6ZiIkqrIhifuf4fjQgAAdFKvA2Ki4J5ue2wICV-iD2Fy33ok4tB83x4Fl_ODAFb8BUxkN3g7FLakCuAGqPN8uFTk_SGJ1FnTjX2xI97qPIlM4-0OuCmvX0Yzi8g=",
+   "trecho": "(October 08 2021) O presidente da República, Jair Bolsonaro, promulgou a Lei 14.216, de 2021, que suspende o despejo ou a desocupação de imóveis urbanos até o fim deste ano em virtude da pandemia de coronavírus."
+  }
+ ],
+ "busca_ok": true
+}

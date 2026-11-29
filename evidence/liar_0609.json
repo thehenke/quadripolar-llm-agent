@@ -1,0 +1,36 @@
+{
+ "query": "Occupy Atlanta protesters Woodruff Park city permit protest encampment | Occupy Atlanta protesters Woodruff Park city permit fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "53 Occupy Atlanta protesters arrested at Woodruff Park - WSB-TV Channel 2",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEehlYPnrAt_l2XXOdLel6KwNULxLl1MTx9QzTGTh3ASVlh188Xl0mBsBQVYyYMF0X_bI1lTbeL99tzKt1m9If3z95D9F-GiA-nT5VbLE0yE3j5Bx7JDF2oX62bpQHRt_mxNHz5VkMd2Y2m_ZVoGHpwcRYGLWOD504MTGzX7ecDSMxlGfwwjEONjpD8qvQ=",
+   "trecho": "Fifty-three Occupy Atlanta protestors were arrested Wednesday morning in Woodruff Park. Hours later, they were at the Atlanta municipal court, facing charges for staying in the park too late. The arrested protesters were charged with use of a public park at night, which could bring up to six month in jail and a $1,000 fine."
+  },
+  {
+   "title": "Atlantans occupy city park; 52 spend night in jail - the Southerner Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWRdp_H763AWVUTEE1GO7slpSmJoULsk5920pC3q-84PDKRw3HvYEBDvDhNifRVkKN4Arx4qWkxTnOGz_a862D_9vvLOKATQXD7AmNk0r0sWXBOcqodoeRIoVfZ6bgiGoqaQai0=",
+   "trecho": "When the order expired on Oct. 17, Reed issued a new executive order to allow the protesters to remain in Woodruff Park until Nov. 7. He revoked the permit, however, after the protesters cooperated with a concert organizer to host a hip-hop concert in the park on Oct. 22."
+  },
+  {
+   "title": "Occupy Atlanta - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpRpvkpFYAGVhk1zeo5l2jWJVBfLaaSzANxC9Bm9a5VabLOyMTJVj7m4UYlfJSyjBh1kQLW8O_a862D_9vvLOKATQXD7AmNk0r0sWXBOcqodoeRIoVfZ6bgiGoqaQai0=",
+   "trecho": "Occupy Atlanta began on October 6, 2011 in Woodruff Park, located in downtown Atlanta, Georgia. As part of the Occupy movement, it is inspired by Occupy Wall Street which began in New York City on September 17."
+  },
+  {
+   "title": "Occupy Atlanta - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHazy_BtR9lIRALjpqgGJHSuuwNLgbHBDdywPbzZoXzqDNmS3BZGNcWiybanmbsj2i9UTUhsJUHEDHdyJ-O9UYOaTj1knvEiSsh4roV_FjEQYPu2x7Y3DU1EscZED0X_8b0lkcfowo=",
+   "trecho": "Mayor Kasim Reed had revoked the executive order he established that allowed the protesters to lawfully stay in the park. Protesters numbering around 120-150 were warned to leave the park or they would be arrested."
+  },
+  {
+   "title": "Occupy Atlanta files federal lawsuit against city of Atlanta - WSB-TV Channel 2",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2b8D6A5owQSkzp5KiQGBIfHnY131lkOj6MDGwha6-jnlpP0-cDYHxoF081w_-jmgi0aGrUV5GQ3g0KxCv-5wDieWxTalY-n41_fwEDcQ3lNcCJRkkpM0J_DuDlvT_qXAfxjPrTUn_-DHURS4S-u0LZMO8039c_bciBrMIGeo7U8H4Rl9Je71PITJinzashYdyWw=",
+   "trecho": "Organizers of Occupy Atlanta have a filed a federal lawsuit against the city of Atlanta, saying not being allowed to stay in Woodruff Park was arbitrary and unconstitutional. The complaint says Mayor Kasim Reed's decision to revoke his executive order allowing the protesters to remain in the park was unconstitutional. The lawsuit states the city ordinance governing park gatherings is overbroad because large groups, defined as more than 75, are allowed to get permits to stay in the park after hours, but no such permit is required for smaller groups. Occupy Atlanta said the protesters who stay overnight have not numbered more than 75 and cannot qualify for any type of assembly permit."
+  },
+  {
+   "title": "Occupy Atlanta given order to leave Woodruff Park - WSB-TV Channel 2",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlzjZaG9PazfTpnwKqCabLwUfNVk4L20hBSvu8r0JQppGyxAbrvMUagbUTKbml4q_NKCOVxjoYYpB47uZvQr1d7WsJGJbO7dS4ZyeMLNeHnKhzu2HNgWILHRaLxt5bb0metkcxo7DeN4nKAkrgwNGDiZAV6MxL363LoFMW0IRntZsOK41_ZOs=",
+   "trecho": "Occupy Atlanta protesters were met with more police Tuesday night. Just after 8 p.m. Channel 2's Ryan Young was there when about 50 police officers arrived at Woodruff Park. Mayor Kasim Reed says he intends to revoke his order allowing occupiers to stay. At last check, Reed had not revoked his order."
+  }
+ ],
+ "busca_ok": true
+}

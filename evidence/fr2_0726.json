@@ -1,0 +1,21 @@
+{
+ "query": "Biden conversa Abbas Netanyahu conflito Hamas Israel Gaza soluções | Biden conversa Abbas Netanyahu conflito Hamas Israel é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Biden pushes Mideast leaders to consider two-state solution after Israel-Hamas war ends",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXx2CeK3W_RGqxE6ktbR6-7NeOSXWj_PkXeXHPcl45tE0ZqnoTtCjr6aZLuqmGFcThzHOM9FAUzmgtTeJhT92yL9qfxQyk3Xa0FjOWGlb-fb4iO_5VvrtC2JyeaMj-Gxh9sQM5z764U7CUEwi8pCP1BqzSw33solMDC00sJoxqbCZbhNkovNASoLfIiGN7ZVXwY8pT0H4Wj9Ty1KvTQxZKHR6so95vldN1tS586tN5BXcuWPFU",
+   "trecho": "(October 29 2023) WASHINGTON (AP) — As the 3-week-old Israel-Hamas war enters what Israeli Prime Minister Benjamin Netanyahu says could be a \"long and difficult\" new stage, President Joe Biden is calling on Israeli and Arab leaders to think hard about their eventual postwar reality. It's one, he argues, whereby finding an eventual two-state solution to the Israel-Palestinian conflict should be a priority. The White House says Biden conveyed the same message directly to Netanyahu during a telephone call this past week."
+  },
+  {
+   "title": "U.S. Pres. Joe Biden, Israeli PM Benjamin Netanyahu Discuss Ceasefire Talks Over Israel-Hamas War - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiJsnhf7uD3i0UiHBStgX_LHG1wR2sivk8YYZP1wQNPsH2tQh12l40KIMr231NjfaVvlkAh9MGCnMasE1Uf2qpwre8UQSescpQ7ow45zV9QHQAsgxyBFc-UqtHtpEEIzyIwm_Tz2U=",
+   "trecho": "(January 13 2025) US President Joe Biden and Israeli Prime Minister Benjamin Netanyahu have spoken by phone - in Biden's final week in office - as momentum builds towards a Gaza ceasefire and hostage release deal. Israel and Hamas are understood to be making progress but uncertainty remains over key aspects of the potential agreement."
+  },
+  {
+   "title": "Biden defende cessar-fogo em Gaza em conversa com Netanyahu - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3Pr4Ux-ol6fLC3Xxi_tf-dTGMFOTHn_sHsgMoRMhlUb9qErbI3Eho7IY9HyIOw32DZkb9m22in-8vRS15rTxvtzFCONBRd7MIHt_87I5DjLZOXfZnC3BLvA4Z86e0KJQiq1NUgTnQw1rH7NJAD7YgJ9hihb5jC7ROS9LYcGnPvCaOxdZZ48bZCNGVR5L-6fhJTNkBcD51ArDdtuoC24V4ajzhTTWP7OOSsOcRU0E=",
+   "trecho": "(May 17 2021) O presidente dos Estados Unidos conversou nesta segunda-feira por telefone com o primeiro-ministro israelense, Benjamin Netanyahu, e expressou seu “apoio ao cessar-fogo”, segundo o resumo da ligação fornecido pela Casa Branca, algo que ele não havia feito até agora, ao menos pública e explicitamente, mas que está longe de ser uma exortação para que a ofensiva seja finalizada imediatamente."
+  }
+ ],
+ "busca_ok": true
+}

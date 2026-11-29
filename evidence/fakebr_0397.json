@@ -1,0 +1,21 @@
+{
+ "query": "Aeronáutica Cenipa avião caído Paraty King Air C90GT gravador cabine anormalidades investigação | Aeronáutica Cenipa avião caído Paraty King Air é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cenipa não vê anormalidade em análise de áudios de avião que caiu em Paraty - Folha PE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_b9TevCf6SiKn4Wmkdz7FTrdZxkH3rQdASziiEDePs9EETAj2ej5G0LnFCZR1dv00MAQTa9fjUoEVS7SBfhM4rG3Y3gVTfWc_AMOg8LSh22q8wNGv3dKFaYd0JD1UqMc7JefPzL8xaB39Qb3U0Z20SlZ2cqN8ksnxI9seoosBnOmPYrSQsePMkFbILNpepiRitq1KeGJQlolm2ivk31lefvRHaYPyspwl8hxN",
+   "trecho": "O Centro de Investigação e Prevenção de Acidentes Aeronáuticos (Cenipa) informou, nesta terça-feira (24), que conseguiu recuperar os dados captados pelo gravador de voz da cabine do avião que transportava o ministro do Supremo Tribunal Federal (STF), Teori Zavascki, que caiu na última quinta-feira (19), em Paraty, no litoral sul do Rio de Janeiro. A análise preliminar dos dados não apontam qualquer anormalidade nos sistemas da aeronave, segundo o Cenipa."
+  },
+  {
+   "title": "Aeronáutica recolhe gravador de voz de avião em Paraty - 20/01/2017 - Poder - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECeYNGvUdmd4CBs5kGD2TuMJcTLpCjzSDUB6UU0pyoD9zYhinz1x8lIKsOQdcwKz0sRv6juIJLKsEhQ9AdwNaMjLxBdefxlfeZdd7YM8GXBA9fr_NN7dzmIyNif_nBoXkK4SHGJizQe20NeVXrRbIP3iVJJMJA42N0iWc5GZoWsctGImcQfLeDNFbj26H4UGb0nqYYPTFgP0pEJQBwCi_Q2aqQadHrLsY=",
+   "trecho": "Equipes da Aeronáutica retiraram no início da tarde desta sexta-feira (20) o gravador de voz da cabine do bimotor King Air C90 que caiu em Paraty. O ministro do Supremo Tribunal Federal Teori Zavascki e outras quatro pessoas estavam a bordo da aeronave. Segundo informações da Aeronáutica, o gravador de voz foi recolhido dos destroços do avião que permanecem sob a água."
+  },
+  {
+   "title": "Relatório Final A-013/CENIPA/2017 - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy8O1amvE0b3ks6vGXYuN8LgOUMKDn_bvsAdtroAb9bv5uYVWTlFj_j0bKnrK5nu-kDZ3SmO5Sh8X9rpg6RQtK9phCAtNWEbiei30Ate-ZZ7NGCcjqwluys8x50yM1PlTjXyNdftm0iAb0I3e7-EcfzGoYFFsxVCrWv2fzxBCeplh8mHBi2kPcphD7BLlCHwvbcFwRBsF9aaezlFn6yn3Wkwiz0RWpyznnZlhUGRxR6InOON9Bns1W4qu6nvpUHczNP063XlmECmGk5SofR3WU1LgY9fp1IT7",
+   "trecho": "O modelo King Air C90GT era uma aeronave de estrutura metálica, com cabine pressurizada, teto operacional de 30.000ft, asa baixa, bimotor turbo-hélice com empenagem convencional e trens de pouso do tipo triciclo retráteis. ... A análise técnica dos parâmetros de voz, fala e linguagem, realizada a partir dos dados do Cockpit Voice Recorder (CVR - Gravador de Voz da Cabine), não identificou indícios de fadiga, sonolência ou alterações compatíveis com o uso de substâncias entorpecentes do sistema nervoso central."
+  }
+ ],
+ "busca_ok": true
+}

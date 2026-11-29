@@ -1,0 +1,21 @@
+{
+ "query": "empresário testa de ferro PCC Mohamad compra distribuidora combustíveis conversas celulares investigação | empresário testa de ferro PCC Mohamad compra é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Autores | Isabela Leite - g1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeYulpZaGwtRArk6Gt82Q2qm18vtKskMehDzib1HdRzV50CqJQdumzqLwglZQO9Sc9MMugrYEsUwGQZjM70VCg3gXvHra7q5Dol7Ty056EP2BIlTzbBdpz00gcs1VieHrSMuKax64=",
+   "trecho": "Mensagens mostram empresário consultando investigado por elo com PCC durante compra de distribuidora de combustíveis. Conversas extraídas de celulares mostram empresário apontado como testa de ferro consultando Mohamad sobre negócio."
+  },
+  {
+   "title": "São Paulo Public Prosecutor's Office identifies businessman as front for PCC in fuel distributor ... - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmDk17G_2OgEt4iHqnIKs6yXvMjpcEjvvtUDZqSbp7AX86wk62kx72hVQPZpkBA0wN2L_d1Z6Ie13CxLFOGWm-nHJ0owRN80xwXo_TnGhq7nrD9lMkHK-X8m3CHuTmpccbbHzyFYk=",
+   "trecho": "Investigação do Ministério Público de São Paulo (MP-SP), por meio do Gaeco, revelou mensagens e bastidores da compra da distribuidora de combustíveis Terrana por integrantes ligados ao PCC. O esquema contava com a utilização de um empresário como comprador aparente para burlar o setor de compliance e com o envolvimento de empresas de fachada criadas com capital social irrisório para movimentar quantias bilionárias."
+  },
+  {
+   "title": "YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR2xRC_MvTQj6XAg9mig-YKWaJQjtghWg5GWgZa2m-1BYLaLE4rIZ0eUD69AR35ImaX2uRowGb2xqVq86eN2gUY7V8CDTX_7kTdyyl-mlfhC_sUw-C2M4Ijdqswk9IaSll3k8VHsM=",
+   "trecho": "Nesta conversa encontrada em um dos celulares dos envolvidos o Ministério Público aponta que a compra tinha no mínimo a participação de Mohamed ele estaria comprando a distribuidora para manter em funcionamento. as centenas de postos de gasolina. abastecidos pela facção inclusive aqueles onde integrantes do PCC lavam dinheiro do tráfico de drogas."
+  }
+ ],
+ "busca_ok": true
+}

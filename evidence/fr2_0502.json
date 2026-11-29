@@ -1,0 +1,36 @@
+{
+ "query": "expectativa vida brasileiro diminuiu 3 1 anos covid 19 Nature IBGE pandemia | expectativa vida brasileiro diminuiu 3 1 anos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pandemia de Covid-19 reduz expectativa de vida do brasileiro em quase dois anos | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE91UJV5NRe3SRbpXGsvFPQIvjFPv2F-p98szECGiRffn5hjPs3O8Wj2YZZgaxff07wKwilFSo6WMwD7Op6TEZp6YTJZ_8_sLBMwJK0PZ6rvLhJpuBhh-9R4ehyRDb8zA9_3SOljDvozCdGJ6HLBqjJZe4rH_0PMSdnGw8LdbmuqmduCvN52zM_AksPUcBZpIRL9nw3BWWE7p4OEp-LCmQIKuzgGbfAl-ui",
+   "trecho": "A maior redução de idade, absoluta e relativa, entre os estados foi estimada para o Amazonas, com uma queda de 3,46 anos, seguido pelo Amapá (3,18 anos) e pelo Pará (2,71 anos). Já os estados do Sul do Brasil foram os menos afetados pela pandemia e, consequentemente, não tiveram uma redução na expectativa tão acentuada. O levantamento aponta que a disponibilidade de médicos e leitos hospitalares foram fundamentais para a manutenção da perspectiva. No geral, a expectativa de vida dos brasileiros caiu 1,8 ano em 2021. A pesquisa abrange ainda a taxa de mortalidade e os óbitos registrados desde março de 2020, quando foi decretado o início da pandemia. De acordo com a pesquisa Reduction in Life Expectancy in Brazil after covid-19 (Redução da expectativa de vida no Brasil após Covid-19), o número de mortes pelo vírus fez a vida estimada da população brasileira cair de 76,74 anos para 74,96."
+  },
+  {
+   "title": "Expectativa de vida do brasileiro sobe para 75,5 anos após queda na pandemia, mas é menor do que projeção inicial do IBGE | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIN7xaYKV6PjOL3Zd-ax2GWohZ-Eu0zT5ebsqrOmKDW_o1EfgZ04KZiIFFiIkfHm4wlKsmN76nCTC00JsiLngC2qjFSNsAdJ7Vb0afjqGVUHfpi7RKSVCQatJD5uOLaHw8O8j5YTVafuaABzE_pvXwOVPRfW0iu5iH24Tz98rr7YdEhm05vSbQYKSIWzUC1jW92HuTGRbWrvkT0MRfabEoVlM-9Qki3tsg5jkuOyHbJD_ocCau1Ry_xt7c1CHPkJdiDJqiARiW5l6RWhFeXmDcNBN_Rto4=",
+   "trecho": "Após despencar durante a pandemia de Covid-19, a expectativa de vida do brasileiro ao nascer voltou a subir e chegou a 75,5 anos em 2022, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE). Antes da crise sanitária, em 2019, a expectativa de vida era de 76,2 anos. Em 2020, início da pandemia, caiu para 74,8 anos e, no ano seguinte, sofreu mais uma queda, ficando em 72,8 anos. Com o fim da pandemia, subiu para o patamar atual. Diante da pandemia e da atualização dos dados demográficos a partir do Censo de 2022, o IBGE refez todos os cálculos das chamadas \"Tábuas de Mortalidade\"."
+  },
+  {
+   "title": "Expectativa de vida do brasileiro cai após pandemia, segundo IBGE - Jornal da USP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9Gku_MpFpNI6ZqeNENuc71Jq5U3-gf3dOnLfwIkGQBcBzVhsMG9wnorJoUbwn_BZP9ztP_AXnCiZZ7M80329v1KCP4R9kN6eGHuZh1PrTHBTQkqA6dpJM2ngYtd89oe2w7Hyms_5pa8R39ymd2ZzJKVqjoQmYOBz4DyJNc50-VD_9i-PqgbcwzsYDTdZkWRZ5GXC99aYpcG_En6VIWw==",
+   "trecho": "Uma pessoa nascida no Brasil em 2019 tinha uma expectativa de viver, em média, 76,2 anos, já em 2022, essa expectativa de vida caiu para 75,5 anos no período pós-pandemia de covid-19. A queda desse indicador mostra os reflexos do aumento de mortes relacionadas à pandemia mundial, segundo a geógrafa e professora do Departamento de Saúde Ambiental da Faculdade de Saúde Pública da USP, Maria do Carmo Leal."
+  },
+  {
+   "title": "Queda na expectativa de vida no Brasil - Revista Fapesp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF-iBgrFwtJ6zJ3p0KxTm8AKAFIdWZ4vMcM6R9fwgi0bBEyh4hJ0riReIfZLojyI67sH-T6gE95yDVuJYYVSSBF5P9nvb5hFGJq9BM15ouDc1vuU2Ii6JeKN_9BaI_JFtl0mHEdx9GPA0Iiii8VyQhypwPoYe-NCkid0ZiCGDNdWmnHC4=",
+   "trecho": "Segundo a estimativa, quem veio ao mundo em 2020 deve viver, em média, 1,3 ano a menos do que alguém nascido no ano anterior, regredindo aos níveis de 2012 – nos Estados Unidos, o país com mais mortos por Covid-19, a redução foi de 1,1 ano. Aqui, a queda na expectativa de vida atingiu de modo diferente homens e mulheres: foi maior entre eles (1,6 ano) do que entre elas (1 ano). No Amazonas, a diminuição chegou a 3,5 anos (Nature Medicine, 29 de junho). A previsão é de uma redução ainda maior neste ano."
+  },
+  {
+   "title": "Em 2023, expectativa de vida chega aos 76,4 anos e supera patamar pré-pandemia | Agência de Notícias - Agencia IBGE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ9eEZ52_onfU9EQvJTdKn4Gr1QGJIC0KBcinT9P4efH6TGBJmAetVTY11LVDRKCKwcOU27Ajg3fyPyJFhoPaW0yJj44pyquCn-ilxjPVOKIMNl2RCd6iEtFa7rv4db8x69q2GkoiCgb4QUqcEoTfdj5odXUdPdPEIO-x3gj8L7q6A3ig54QTvY4CprIjdrFK9rVKaRn-3wJcFs7dHS5YbqoZB0g==",
+   "trecho": "A elevação do número de mortes no Brasil e no mundo com a pandemia de Coronavírus, reduziu a esperança de vida ao nascer em 2020 e 2021, chegando ao patamar de 72,8 anos nesse último ano (sendo 69,3 anos para homens e 76,4 anos para as mulheres). A recuperação desse indicador a partir de 2022 reflete a redução do excesso de mortes causado pela pandemia, para ambos os sexos”, observa Izabel Marri, gerente de Estudos e ."
+  },
+  {
+   "title": "Brasileiro está vivendo mais e a mortalidade infantil diminuiu no país, diz IBGE - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-RKSd7cGp8IK7tNc68fPONfFUD17UazR7wxeHrVF0cRajeaIVcEk34CSyGq8QC1vbgBYVsep0YsySwd-MAA12JDEagJXuxELF03764j-xNMCVIbSKPjrJl6jmsZY2dF7yFGntgZ9E9WCNbpAHlKMW7-sjMVovW1CSrJCuO-VxUt61np0cbBFxZ0tGTNyaEW7LHCvwX4BbQ1089wOdmE7NQs8VYjAs5Dg2PLoiLXiVMfSCRfYe1kPyHYjBf7AOA2rnbXCGmPg_7oE=",
+   "trecho": "A expectativa de vida agora, de acordo com os dados de 2024, é de 76 anos e 6 meses – 2 meses e meio a mais que em 2023."
+  }
+ ],
+ "busca_ok": true
+}

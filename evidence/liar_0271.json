@@ -1,0 +1,36 @@
+{
+ "query": "Donald Trump hired illegal workers Poland paid million dollars judgment | Donald Trump hired illegal workers Poland paid fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Donald Trump paid $1.375 million in 1998 to settle a class action lawsuit involving Polish laborers who demolished a building at the site of Trump Tower, according to a settlement unsealed by a judge.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxT7jvfJno3aH_q01AuwnmwUuQisQRPiLTjcBNSPz09KXUxUDCroQFtkqF_gbQhzoqMp80LtUQUrd9r7rGaA_u2xr1ACnVtAcKWzsOQ5_FGZ7uNJxGN1bx4nGcOMFDtQ1VNjZt8AYMhSOaA45Ope9-KIWVzdyxj0_L7HMkSADhzymYvJrRJKjsFTB-a3O-CLmWpNRGvgm5vQ==",
+   "trecho": "Donald Trump paid $1.375 million in 1998 to settle a class action lawsuit involving Polish laborers who demolished a building at the site of Trump Tower, according to a settlement unsealed by a judge."
+  },
+  {
+   "title": "Rubio: Trump used 'illegal workers' to build Trump Tower - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE0UQNb6GkcnP6dQSD-jT7dGWeok1G3EYnZHA8Fzmy7PSvur7ISGPONK78JdHBwsS3hGHtBCV5ny8g0afqd9LDrLsf6rURVRJfEyTIFE7avtAsb3uSz-x0zKBOmxRKriB_nTUUSYGIP9cYTC2SMYpdMNeI1-SgvaGdn5MTDP68fapz1pYqWPu-Rm9pYG3uu2MKK_hTUWOanBWa",
+   "trecho": "That accusation is true: Trump was even sued for using 200 illegal workers from Poland to build Trump Tower in 1980. The New York Times described an update to the suit -- including Trump's testimony -- in 1998, and The Daily Beast wrote about the situation last summer. The case was settled in 1999."
+  },
+  {
+   "title": "Trump's Hypocrisy on Immigrant Workers - The News-Journal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuod1be4SywSxGUWYBmHBfUSwVG_UMhORkZ5r5Vy3whY8Ow21XwA-U_3irm5rdeQhW0Ti9M6g2YDU4k2dqzD497CozLsI0q67XRnBX5wW1-v9JRNxPTN9Hn5L3lLakSJSH9LSlsXlsrtYJL-xUBCKLiegMgBWajBJ2KyE9vL4uIlOD8_CHvHlfmhb1c_xGiw==",
+   "trecho": "After litigation dragged on for 15 years, Trump ultimately paid $1.375 million to settle the case."
+  },
+  {
+   "title": "Reality check: Did Donald Trump hire undocumented workers? - CNN Video",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu-cwju51V3nk7G3gFnC0h1oc2hzE3Evsd0bP7tymbEN9TtrVG55ZYdmMhoUSwari1au3LM2MKhavFpk0HAH-FohP3_vnNiSljbW2KDA-I9j4XNME1kPjxsqyGay6z3K-25DS5IQ==",
+   "trecho": "(February 26 2016) CNN's Tom Foreman looks beyond the rhetoric of the CNN GOP debate to find the facts. Reality check: Did Donald Trump hire undocumented workers? ... the court found that Trump was part of a conspiracy. to hold withhold wages from these people at a substantial. amount $325,000 worth and a prosecutor said it actually might have been millions. we'll never know because the whole lawsuit was eventually after many years settled with undisclosed terms so we don't know where Rubio got his $1 million claim here but overall what he said about Trump was mostly true and Clumps and Trump's response to all of it was false it was also false when he said he's the only one up there who hired anybody he hired maybe more than most people but they all had to hire people on their staffs for various."
+  },
+  {
+   "title": "Fact Check: Donald Trump Used Illegal Immigrants to Build Trump Tower",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnQ5ItS5oIqnPVGTnGvTEZCKVQYN27qmn4zmACDuOBiNf7iAd_AhamwgfIPGar9yi13KJoEIrPeq30QB7L3gdWpU3RSlXopdHNQJupNcUwvlVkcmUHx9ZOKdAdqgh6o3W1pzKUxDBJb0wq6fJunljh9FZBGEvKjyg5fXnu2VdfSnBMrnLHVW7du7pmmKSumaGQHwaL44tuYhYisbPpoWo83AvO9-Tid3kTyAgsY2HqYAQlswyEyRu10TUVtGk=",
+   "trecho": "(February 26 2016) Trump was sued by a construction workers union for using 200 illegal immigrants from Poland instead of Americans to build Trump Tower. ... Federal Judge: \"They were undocumented and worked 'off the books.'\" ... Federal judge ruled that Trump employee overseeing project was well aware of the use of illegal immigrants."
+  },
+  {
+   "title": "Fact check: Rubio's claims about Trump's hiring practices - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKCh3B4i5Ve-8ZsuhfQtw2Mk-8wkvymU_x-3Oom_75x-oUniA0yIQ9xCBzNwnuH9Xi8JWjIb7whTo7CDN4x2Afb0mPkNPNr6anQkKGZ3CRYL9x1EkixV7XUfVeVXCbyTG0_e0kFMA8l2E9SadK0z986kcSHbjUvRXoW5jMGR7YLsxHMVwwVwSQj21SQEu1_g6QeQX0QvsIDcvUf-c=",
+   "trecho": "(February 25 2016) That accusation is true: Trump was even sued for using 200 illegal workers from Poland to build Trump Tower in 1980. ... The New York Times described an update to the suit -- including Trump's testimony -- in 1998, and The Daily Beast wrote about the situation last summer. The case was settled in 1999."
+  }
+ ],
+ "busca_ok": true
+}

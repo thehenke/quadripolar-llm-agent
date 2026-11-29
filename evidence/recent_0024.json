@@ -1,0 +1,36 @@
+{
+ "query": "prédio desaba Morro Cantagalo Rio de Janeiro construção irregular interditada prefeitura | prédio desaba Morro Cantagalo Rio de Janeiro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Prédio desaba no Morro do Cantagalo, no Rio de Janeiro.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw2pFsyZEsSNk7vf3WhiiA09_lzGRMSWxwyDHtMOyST-RnPps1BQ-SITXV-1lSRsJ4wMZvC_ZyvH3zaf0Q_GeP5jXwnJw-senoKEQudhGXcq5TszIkZDRJBxh6yNk8HYxOyyqSjclIPJ4iNvB4zmAkClnRLFAVjOQcSatSgyW3wS7Cm1pAN4o89qiayQEhYQc_0ZCOsbY-",
+   "trecho": "Um prédio de quatro andares desabou no final da noite desta quarta-feira (23) no Morro do Cantagalo, entre Copacabana e Ipanema, na zona sul do Rio de Janeiro. Segundo o prefeito Eduardo Cavaliere (PSD), a construção era clandestina, estava interditada desde o início do mês e passava por processo de demolição. Ninguém ficou ferido."
+  },
+  {
+   "title": "Construção irregular: o que se sabe sobre desabamento de prédio no Cantagalo | VEJA RIO.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQxzxH6MdJ_NxBGJSDDLXlzL4XW9Ag31ycCVt7M75fx4s_FrutJU8eyyqEA5sEcD5wI9f_4nJexMplnH9WNx_yToWP3OWlNCniv9hEJlseFLJEvYlpXWQ9FpA0hoZTmYE2VzAYzPFXJoib90dCWwGjTf1nMCEcC5hi8JAX",
+   "trecho": "Um edifício de quatro andares desabou no fim da noite desta quarta-feira (23) no Morro do Cantagalo, entre os bairros de Copacabana e Ipanema, na Zona Sul do Rio de Janeiro. Segundo o Corpo de Bombeiros e o prefeito Eduardo Cavaliere (PSD), ninguém ficou ferido. O prédio localizado na Rua Saint Roman 15, no acesso à comunidade do Pavão-Pavãozinho, foi interditado no início de setembro pela Defesa Civil e entrou em processo de demolição após uma denúncia revelar irregularidades na obra."
+  },
+  {
+   "title": "Prédio desaba no Morro do Cantagalo, no Rio de Janeiro; ninguém ficou ferido - 24/09/2026 - Cotidiano - UOL Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgeNI760Y-ATpLryxaHsHnKPcyrOBmT3AJkbPIlugmeavTjvou0hGCEUXh53AqEXVyHTjKiFBTbqAPpblj9Cd1mbNEeBWL0YEWT2aveqUW8EY45c8bmplS3Ngsty-vJjx-3o6SoyNRNPLRAQeY51N4H6ioY002GZNXRNJA4e-V5mD5xN1dStMmfZymymbxC5muWZnPlaS1q8Je_azT0AzKbT3w2Cos",
+   "trecho": "Um prédio de quatro andares desabou no final da noite desta quarta-feira (23) no Morro do Cantagalo, entre Copacabana e Ipanema, na zona sul do Rio de Janeiro. Segundo o prefeito Eduardo Cavaliere (PSD), a construção era clandestina, estava interditada desde o início do mês e passava por processo de demolição. Ninguém ficou ferido."
+  },
+  {
+   "title": "Construção irregular: o que se sabe sobre desabamento de prédio no Cantagalo | VEJA RIO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN9Zx4mmJrQG8AoXNDAyRdO_ePPxa7WHdhJdWCOidrDpFm8HVyFOL0lb2PtpeuBH2fxIVyQXhZC2F8r5B68Bjy4nqj8FaB7Evtpt5W03dyy1idr3VGhFgeqUIvuko2CYfKoAphvP39keOEea5teK1LFecKHuLLwYcS8UMR",
+   "trecho": "Um edifício de quatro andares desabou no fim da noite desta quarta-feira (23) no Morro do Cantagalo, entre os bairros de Copacabana e Ipanema, na Zona Sul do Rio de Janeiro. Segundo o Corpo de Bombeiros e o prefeito Eduardo Cavaliere (PSD), ninguém ficou ferido. O prédio localizado na Rua Saint Roman 15, no acesso à comunidade do Pavão-Pavãozinho, foi interditado no início de setembro pela Defesa Civil e entrou em processo de demolição após uma denúncia revelar irregularidades na obra."
+  },
+  {
+   "title": "Vídeo: Prédio irregular desaba no Morro do Cantagalo, no Rio - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtvZqS2HIA8etlFpYAkr3QcBWSJxl0vkJ84_pKk_KRo5ICv3vVStEH7AJuQXwfoez31-dwtj9TsiDwk-WPbj6Uhg6KedKdeQzTWxRu_IPNYR_aDIldhRFTeCLNqqZ9h8kRHN4rVSn__N08tUYoqhof04CUjxLlsq7Wgdpfl8yYZbwFdLv7z4Th-X-b4li0ansYsTpANMfP6bli6-RtHZflIdPlw-rETA==",
+   "trecho": "Um prédio de cinco andares desabou, na noite desta quarta-feira (23), no Morro do Cantagalo, em Ipanema, na zona Sul do Rio de Janeiro. Segundo o prefeito Eduardo Cavaliere (PSD), não houve vítimas e o local estava interditado desde o dia 3 de setembro por ser uma construção irregular. A Defesa Civil municipal foi acionada para avaliar as condições das edificações e evacuou preventivamente sete imóveis próximos ao local."
+  },
+  {
+   "title": "Um prédio residencial desabou no Morro do Cantagalo, na Zona Sul do Rio de Janeiro, mobilizando equipes do Corpo de Bombeiros e da Defesa Civil. Imagens registradas por moradores mostram o cen - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr_WeA3iHLK7gz6cmz-tP8vAbBrWGNQF6YQ-uASqNQbbQ4yHFm9OY0wQqEMk-_rPQy6YbFadMPVbzJWZElionbpv-ugXOewsLZi_2rItk5O_C6-ykdjiOAP-hIsTDJ3SFrT2T8nxJRfgghMP2aRrlj7wqFZivmasLB9HD7GcHffPCc9r2k1mUcQoIUgozGq40OIvigLXemvJX_RDnq_tT60U4yLlFK69EWdXmvB4bIWV83qHvZhLttZj6bu4nbjK0qqQuFY4wo6Q==",
+   "trecho": "Um prédio residencial desabou no Morro do Cantagalo, na Zona Sul do Rio de Janeiro, mobilizando equipes do Corpo de Bombeiros e da Defesa Civil. Imagens registradas por moradores mostram o cenário de destruição e o acúmulo de escombros na comunidade. Por medida de segurança, imóveis vizinhos foram preventivamente interditados devido ao risco."
+  }
+ ],
+ "busca_ok": true
+}

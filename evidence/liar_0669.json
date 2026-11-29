@@ -1,0 +1,36 @@
+{
+ "query": "North Carolina spends 855 less per student Great Recession lowest per pupil | North Carolina spends 855 less per student fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Cooper says North Carolina's education spending per student hasn't bounced back since the recession - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEty4ChWr6kx1c9FDNe7asfCKqyKSrOdjfNRajjFueJxrUxOpT0XejAjWWbQwRxctwqF28CPajkpkC-xBI8KgtjOAii_uf7-SPdHqYD743nKDP6fsdkHhLPcrZFgjw7m3aBWQxjiUhPulvWf7RI7WD1blaEeWEzRDJ-reDgh3968sOVnYMA7D8nqamQIChNGaG-KJ5lC0jnOuOIWUGiQ52ZsHb9Mpicvw==",
+   "trecho": "“North Carolina spends $855 less per student than it did before the Great Recession, and we have one of the lowest per pupil spending levels in the nation,” Cooper's plan reads. The National Education Association, a teacher's union that has been tracking all sorts of public school funding data for 70 years, says yes. It reported North Carolina's per-pupil spending was $8,615 in 2007 (compared with a national average of $9,663). It was $8,867 in 2008 (national average $10,259), and $8,632 in 2014 (national average $11,355). Those numbers show North Carolina has been falling further behind the national average. NEA's 2015-16 report isn't out yet, but in 2014-15 it ranked North Carolina 46th out of 51, counting all the states and Washington, D.C., in per-pupil expenditure. That backs up Cooper's claim that “we have one of the lowest per pupil spending levels in the nation.”"
+  },
+  {
+   "title": "North Carolina is at the bottom of the rankings for public school funding. It doesn't have to be that way. - NC Budget & Tax Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoyNcMT1Z2D456JqM2SgTdldjPmMXX3E3eaSQC9fjT3KzXPySvzzOERPiSpMzndvAOZ9LMcjUEXJ1tq4_vHWygC0TIWV0KMbtEVx8JrjOcuhiQho7ggOeE_glQnbP82zIkCcuwJfAwJ_TLNJw71UA-zkXxiZOrXzReL3B_6rNfwjIVmd8ghmRji2me8A3BG79cde_KGU-SzhghRrIv5sL_AXD5XLySc0R_qYokwzsIKW-7gl-b4a0IpA==",
+   "trecho": "The chart above shows that since the NC General Assembly passed its 2013 tax policy changes, NC has been ranked in the bottom five states for per-pupil funding. The difference in funding between NC and the national average (let alone the best-funded state) isn't a mere few dollars: The average American public-school student gets almost 50% more funding than a kid in North Carolina. The failure to prioritize public education is also reflected in NC's ranking for average teacher pay."
+  },
+  {
+   "title": "Lessons Learned: Spending per student among lowest in nation - Public Ed Works",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqqME1QJOTOn8_7QKC4MRrqDHRr_um_7P4l6oI8fi0-Z_ZiF3zjceo1IwyTIBUroMEykKTjMzmvzZWcO4kyYFufZzwIQQ50yd6yqncUfXybaMg7KFBr7Y1NyVYAy22u4T0Pua4bKO5yAFwPNsvWqr7M_e5WLYKD98TJBxo7jHSOZUFrSUQ3On75RmAv9oQ6NQ68zfVuAYe06w=",
+   "trecho": "“After that you start to see the North Carolina percent spending on education and teacher salaries freeze and … we just never recovered from the 2008 recession, right? We never started spending adequate funding on education after that point.” In the latest data from the nonprofit Education Law Center, North Carolina spent $11,777 per student in pre-K through 12th grade, compared with a national average of $16,131. We ranked 48th."
+  },
+  {
+   "title": "Cooper says North Carolina's education spending per student hasn't bounced back since the recession - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkNrGLun9abg3DX_zkC8AMbXsvqoIWbkI19DtTgSpWfrUZiVmdJrx_aHoO0I3OHTJcT1DFWPfAW0IPIwXRIbkxQv6xHU_ele3cml6IHMVl4GVHhG2UAQsz3i46RvOZvz1Uzy_m3faxhJNy67zU5dR4zSd4hrcQUYL29hPSadeOklgXrEfh3Uv25pkP9AdKyLgAktsO8m6LBPRx1Ujk8sRAhk5ViRnetw==",
+   "trecho": "Attorney General Roy Cooper claimed in 2016 that “North Carolina spends $855 less per student than it did before the Great Recession, and we have one of the lowest per pupil spending levels in the nation.” PolitiFact rated this claim “Mostly True,” noting that while the specific report cited was from 2014 and thus somewhat outdated, North Carolina's public schools still had less purchasing power than before the recession and generally spent less per student than most other states."
+  },
+  {
+   "title": "North Carolina ranks last in the nation for public school funding, new report shows",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLoM5XxaQcumEWb6mtafdQver7lVxHM4ji6i5sDINcTcivxtk6UtFg31cpZ6OZb778F2IM1MdbxWHfmHv8GpLvKtBoR8BxHJNk42K3QasSV41EdPUKQnCdYCCz9RT-uUCgymKQVcY=",
+   "trecho": "A December 2025 report from the Education Law Center, “Making the Grade 2025,” ranked North Carolina 51st (dead last) in public school funding, stating that the state spends approximately $5,600 less per student than the national average."
+  },
+  {
+   "title": "North Carolina Ranks Dead Last (51st) in Public School Funding Report",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuGXlRcUfYZcFKu9aFYRs-6W2EDKA3Jzn4nsSVVhuY7L3PUk1SxPNk31UkJ4wuBPpapgJqXVl7ESzfFJGHsOy-C5A14V4qao_8nSh_mpLsl1KBFVTYwXS3dUh6JkCPbT_q2moxLKK3Dlky665NiYqIieKe9rv0ljBhTdBWPF-ohZNDNEavnnvb34JEHbkuTfz-6UF5YaA7OTgdmVqeTGGKqdBRw0-p-S1903SUxTbYZPKmKWPtDck=",
+   "trecho": "The “Making the Grade 2025” report gave North Carolina failing grades for funding level and funding effort, noting a decline in per-pupil investment from $12,252 in 2022 to $12,193 in 2023."
+  }
+ ],
+ "busca_ok": true
+}

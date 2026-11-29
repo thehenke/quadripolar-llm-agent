@@ -1,0 +1,36 @@
+{
+ "query": "Anvisa não aprovou vacina Pfizer adolescentes testes clínicos incertezas parecer página 53 | Anvisa não aprovou vacina Pfizer adolescentes testes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "ENGANOSO: Médica usa parecer desatualizado para dizer que faltam evidências sobre vacina da Pfizer - SBT TV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfED1YJ2HtnBlNAyyY5AEHKJVtf7rAtYp6s5Wn5sxteG9289T1GA66AUUFYa5zSXmvp9fpR_9BvT9JE-97Y0xp9TIawlYVDCh_mVLspLROm30yEhsOWABGEP80tV53esqAg1QeaLd2ThOxNCivD6bkvBeb_uMZj8haJKt6YjwgH-iq49PVOWf_AtuIJQFaurV4wFQ50KY6Kd6FX06NiwHwn6tfXEJzBBrpZlP_KhzF-teKAPJY8NyAfsnYM9nswhphEr_LtVIhZ2LJkDxSj2sv0uiz6M_J67qOMpanocTHAg==",
+   "trecho": "A médica também usa um parecer desatualizado, referente a dados disponíveis em fevereiro, para afirmar que não foram realizados testes da vacina da Pfizer com crianças e adolescentes. Isso não é verdade. A Pfizer divulgou os resultados dos estudos com pessoas de 12 a 15 anos em 31 de março de 2021, mostrando que o imunizante é seguro e registrou 100% de eficácia ... Incertezas\" listadas na página 53."
+  },
+  {
+   "title": "Anvisa divulga pareceres completos sobre a vacina da Pfizer para crianças - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqVV0oR0VKz0gRLqc5AJg9SJqyATLeFwSri9NgB4fMk2zSbev5WcAiCR7nzJYj6xp2qaNJOmmdGKuzXGyOYXbHK7SoiaPa9xCUICsQqEkKZPJDgmX7RaMPw0-84LR6_m_IRgtP_76kIor7EvIYzE70CCi8ONPkW6kRwH0Cv2kYi8EeU49nvi9RqetnH_WGYtGvcY6qH0NxpJR1Q1vmg2S2C6qWvQQ1p7S6eDZoe2UsHwuB_j65FNGAlpuuwlW-boH7-iA==",
+   "trecho": "A Anvisa aprovou, no último dia 16 de dezembro, a ampliação de uso da vacina Comirnaty, incluindo a indicação para imunização contra a Covid-19 em crianças de 5 a 11 anos de idade. Em linha com os princípios da transparência, a Agência divulga nesta quarta-feira (22/12) os pareceres públicos de aprovação da vacina para esse público."
+  },
+  {
+   "title": "Anvisa conclui que morte de adolescente não foi causada por vacina da Pfizer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHifsyF6aBruHM9f40LMbPoYqHFqiIZoCBd5B9ajhG3x1AqghZibW_XQpOpx1sGX06dDfoAbuMEiOPSS1WBhgOy61O2t0oqtxyZKN4llL2BEJdGc3XqNG1_b-KwUGPj18o_YEGAMzxGag61OqK4v1-yrXfSs_aezBwBN6bRdzq1e4C0OzHIKz5Yta7e2A5Q3x0Ip9rTJaFVa5UiyQ__uf_swg99G3gW0UPN6Y9FDYg9yPWhHQ==",
+   "trecho": "A Anvisa (Agência Nacional de Vigilância Sanitária) concluiu que a morte de uma adolescente de 16 anos em São Paulo não está relacionada à aplicação da vacina contra Covid-19 da Pfizer, informou o órgão hoje (22). Segundo a agência, o caso foi detalhado em reunião do Comitê Interinstitucional de Farmacovigilância de Vacinas e outros Imunobiológicos, em que o processo investigativo do caso foi detalhado e validado. LEIA MAIS: Anvisa mantém uso do imunizante da Pfizer em adolescentes."
+  },
+  {
+   "title": "É #FAKE que nova bula da vacina da Pfizer não recomenda imunização para menores de 16 anos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUs3Blzw62P3CDUeVmOUMCGhZJYchc60Ac2uHjczv-761El26atM4b7rewYR3lQMj1ZI8Im4c6PJRO2IsgScTA4VAmtJV80RVd7HTNWuw6_hitRRsBPilgUuojjyfkLPEcoLtxd15UVFHz7K--xi2o0ii1yfoRoJQONA__mz2XaVT2h_S_QavutASMt9wbcntJNlPwI5AEJa-fjFfGwpa64CCQxFPZSTaCSrxHwxHq11Rg-7qAsKbrmepjN1pRf19sW-HEmnNsiB0l7asI16UzvCbinqQu0Gmmo_6R",
+   "trecho": "Em junho, a Anvisa aprovou o uso da vacina em jovens de 12 a 15 anos. Bula deixa claro que imunizante pode ser usado em adolescentes dessa faixa etária."
+  },
+  {
+   "title": "ENGANOSO: Médica usa parecer desatualizado para dizer que faltam evidências sobre vacina da Pfizer - SBT TV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAGAkWYOGOAFcXd_wJqW5o7MFXBxdEsuDi6FYwyMOQtRRAwJZaFnxm1h-4afvrLzzy-HlhOsw31863KNTy504wCvW_R3FcKbDL_9kxzhLD0SMi3zqjC5hmAFH9mNSiEOUitzowF-woVrQSpsDmJ1mvFwx0jGrtn3IH0OiCWsbT35JS3GxhlZozi4hl57XAJ2Rz2yBRdtL5MVf-vsQN2EQWzEC9y5NR96W6_xIxHyBGN6NUiNsDlaAEZDp-hJHzPQhvISiD1giQwDFdCN92_6y8ZUqMWHAHuqdHjUuK8O-1vg==",
+   "trecho": "A Pfizer divulgou os resultados dos estudos com pessoas de 12 a 15 anos em 31 de março de 2021, mostrando que o imunizante é seguro e registrou 100% de eficácia em adolescentes. A Anvisa autorizou a imunização dessa faixa etária em 11 de junho de 2021."
+  },
+  {
+   "title": "Anvisa conclui que morte de adolescente não foi causada por vacina da Pfizer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2n1w1LgX_vFlGAcIms7p6tZstR4f0BY5sPK4_jbLIJ-LGIqtHHhDiJ-vJJOW7wV-UlNZfYTU5OrcyY3Z5pOcOkj1mpv_7ns8fVPpVeju73RuEf09h6jwB0yg1Dh4n8krBT3hJb-chsxXeOY9DZcY3ckdy3yYA__oEhZF-lFZX1U0t5wY733pB8ArGxgp4-CEEMc3PRcvo8dCzGsifaC3vQM6SJwzPbEe6gihTpzKgDfKL0w==",
+   "trecho": "Anvisa conclui que morte de adolescente não foi causada por vacina da Pfizer."
+  }
+ ],
+ "busca_ok": true
+}

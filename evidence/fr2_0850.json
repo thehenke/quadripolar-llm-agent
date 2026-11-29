@@ -1,0 +1,36 @@
+{
+ "query": "Bolsonaro mente sobre Covid 19 live Manaus remédio emergencial comprovado efeito colateral | Bolsonaro mente sobre Covid 19 live Manaus é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "\"Cloroquina não tem efeito colateral\" afirma Bolsonaro - ICTQ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFaGPt-KHw0OAAw7XvdEehelUoAqywGjZCxpg_rJrie_bV-IKTbgCrSSknAAxQH3goMKEXm-xjtMOxJMuS4tZXxR4VExpBSOIlC435YVeaHjQYwsHL700nm-EnQ0brgZpMU3OSvIUUma24P4Qgh-dBuYaR5defSSOLGYi4Py2d8oU91tPNtDVQJpfiJgxCzbw2GAx8QQ6NRanvKHICCQ==",
+   "trecho": "Durante transmissão ao vivo pela internet, na última quinta-feira (26/03), o presidente da República, Jair Bolsonaro, defendeu o uso da hidroxicloroquina e cloroquina no combate ao novo coronavírus (Covid-19). No pronunciamento, mesmo contrariando o que diz a bula do próprio medicamento, o governante afirmou que o fármaco não tem efeitos colaterais."
+  },
+  {
+   "title": "Em live no pior dia de Manaus, Bolsonaro mente sobre Covid no Brasil - 15/01/2021 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiQGTaBz3obhsHKKcP37bu6SlIIXn4KOQl4ZgODjAO2ngv0STfeG0QdcsYL6Q1QKSlU6naVsJLldxvWcMBw6uAEQz3H2sxZCOGGIPZOEPO94LKcHE4s8e5CjFy5wDYDzbemxdtyN4A4FyMm32coU7A0DvMlWLaLBkI3EUqj1PX-ztWZO-TPnqrb8i5ctKX2DhfLkpIDA25j220y0915weRu5anO87mX6-4GwiPtyp0vOLkh56rNbJj3oPFNA==",
+   "trecho": "(January 15 2021) Presidente e ministro da Saúde insistiram no tratamento precoce com hidroxicloroquina e questionaram uso de máscara; veja checagem da Lupa."
+  },
+  {
+   "title": "Bolsonaro insiste em 'tratamento precoce' contra Covid-19 mesmo sem comprovação; não há medicamentos para prevenir a doença, mostram estudos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsLj7aGnRDnT9aZ3oCLX0z1ar9UCLvWQFvqwSfiAPBe_Vqf1jgiGxCFS7Qm2ajjtKYmfjx3gv-BmB_8-kwQ2gp7eLbMLf2DvVzM3lZUvHBuszVmZGTsjz8GjK8RcVrEOLKpcbfWfLfAC-n4a4KXv9leYDj3WuWSruPD8yIlQKeoFkNz0PeyK59rMESG615-CMYfDcC4AD84pD9wg7e6R6GAVnzhes85PDHFpQowTTspZdjYy_wgAkZPCW6Lj2th3zf70oP-b-9ZrssCcFalbG5TOs2LtefOmioZWXtkDuWzdWEo2HsFsraUpfe-CHKR1mQi8EqXoGgYCcbqRLehI-1arXV0byjQBAJ4ZmW3OJ2iihdIV8=",
+   "trecho": "(January 15 2021) Nesta sexta-feira (15), em meio ao colapso do sistema de saúde em Manaus, o presidente voltou a defender o uso de 'antimaláricos' contra a doença. Não há comprovação de que o uso de qualquer remédio tenha a capacidade de proteger e/ou tratar o coronavírus."
+  },
+  {
+   "title": "Facebook tira do ar live de Bolsonaro sobre vacina da Covid e Aids; Fato ou Fake do g1 mostra que é mentira | Globoplay",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyqbKzSLWUY-NUJHcBxbXj8nR_FpGYiDAE-lkXg1COikRV47HRCf_nwuRDw-FGx8C2R6PWUmUYXYY8M4PysdGHFsMxrGAy3p8cRcPzrAO5xI1azm3dXKqs3M3_qBKER53R",
+   "trecho": "O Facebook tirou do ar uma live de Jair Bolsonaro (sem partido) em que ele compartilhava uma mentira sobre a relação entre vacina contra a Covid e Aids. O vídeo não está mais disponível nas contas do presidente no Facebook e também no Instagram, que pertence ao mesmo grupo. O g1 mostra que é #FAKE que relatórios do governo do Reino Unido sugerem que vacinados contra Covid têm desenvolvido Aids."
+  },
+  {
+   "title": "Brazil's Bolsonaro sanctioned on social media for misinformation on Covid-19 vaccines • FRANCE 24 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnZRHkw3tkQ9EtafnSPjjtp-DwvUW8TDdixgHIECEi1JqPORKvenqOsXwTRwjNbL-DMPR1L3dySZ8zi5kLWPhN_IkfSxVCO4laymGntHWwKrCZsLniBKBs2lNX2LnkZlhAKHhE=",
+   "trecho": "A live broadcast video from Brazilian President Jair Bolsonaro has been removed from Facebook, YouTube and Instagram. In the video, the president falsely stated that UK citizens are developing AIDS after receiving two Covid-19 vaccine doses. After the video was posted, fact-checking and governmental entities scrambled to clarify that there is no evidence to demonstrate a link between Covid-19 vaccines and the development of viruses such as HIV."
+  },
+  {
+   "title": "YouTube remove live de Bolsonaro com mentira sobre vacina da Covid e Aids e suspende canal por uma semana | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmapZfnUWKzy1r4fRpR7Z_BJeL3rmaLdPeBMSAAB3Pd-qvpGyWOc3hRNrp1py8NzOhBKmR8fiCMn-FqT1KlDgLgihAHsezVgempsE39JUl_1sEtXLUurRqP_fFKVQOrncm1vllUIZpgPHQa2tBhtFB_ADm_7VwLOvW9cvOyhrI-gOvufb-xce64oo=",
+   "trecho": "Segundo a plataforma, transmissão realizada na quinta-feira (21) viola diretrizes contra desinformação médica sobre a Covid-19. O g1 apurou que canal ficará impedido de publicar novos vídeos e fazer transmissões ao vivo por uma semana."
+  }
+ ],
+ "busca_ok": true
+}

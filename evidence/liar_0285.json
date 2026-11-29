@@ -1,0 +1,20 @@
+{
+ "query": "Cuyahoga County votos fim de semana 2008 afro americanos composição eleitores população",
+ "sources": [
+  {
+   "title": "Marcia Fudge says black voters cast 56 percent of Greater Cleveland's early weekend ballots in 2008 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-tMBPbu4V6U-g9N73mYIz8-E_ENXLQjstV4vBV28wC-ZmMC6VAZJUHLz_bNPtBws-adSgdwW6xkmYVPZmDXtDe8tzL_JY1Wu6dlCsBeUWI3onlgTt9toDRug9qCOm8vztfn_35MhnFr3Zo5Xi4MV3Zq6qi-mjKFCtlPapWzKxuKvxl_xviwWD-N1k0QVRibt9E-TTpR_6Ejvqu3_MDs22f5J3Ec7PmnnT",
+   "trecho": "In Cuyahoga County, 56 percent of weekend voters in 2008 were African American, while adult African Americans comprised 28 percent of the county population. This data was referenced by Marcia Fudge and supported by a research study on early voting by Case Western Reserve University emeritus professor Norman Robbins and Cleveland State University urban affairs professor Mark Salling. The study estimated that 56.4 percent of Cuyahoga County's 2008 early-in-person voters were Black, compared to 25.7 percent of those who voted on election day or by mail. Specifically, 56 percent of ballots cast on the four weekends prior to election day were by Black voters, with 58.9 percent on the final weekend."
+  },
+  {
+   "title": "It's About Time (Place and Manner): Why and How Congress Must Act To Protect Access to Early Voting",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpMGg7usa2td7YoPpL2YksG2jSdPpemO4fxslxFmOHqdA5PAA5T5Ew81tTLCu131vgFUxP4TVWKdtSH85C-BkllVtmw0C9egEKXpDURKQg4pf1p1yg-RWW5cjUMP2wqacat_ikCLLSbLsTAgcDrIw-RGCYOUMg9XKnh4rPAgCGrpsWZe28Ht-_3Sd3v3-UgN1vjrxBWTx5IQ5Xst1LET6HIHXjI9kUSCe9WuCvpcgdUAJbFLzgVrq3wK5o9K4zvoFwJu7TiS8J",
+   "trecho": "Analysis following the 2008 election in Cuyahoga County showed that the likelihood of an early in-person voter being Black was 56.4%, whereas for an election day or vote-by-mail voter, it was 25.7%. African Americans constituted 56% of weekend voters in the 2008 election, despite making up only 28% of the county's population. This highlights how proposed restrictions on early voting disproportionately affect minority voters."
+  },
+  {
+   "title": "IN THE UNITED STATES DISTRICT COURT - ACLU",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpcpZ2JoHPwxPyhOhyozJ9PZB-sgCMY6_jC4tCX1i8yumbIi-GQLKiZw5BFSptwb_BwT1ZnFnuqoGuMJMhM_mAdMMVKSaz0keFXV1IRmEWcyyVabZNs4vDxuTV-n89NuWz4I94oPMfPUwGxsW3QYgZPSU0SqMasSkZ_ZNegU-56NVKOJom17Xa_NQ7iU9h-iXs",
+   "trecho": "In 2008, the probability that a Cuyahoga County voter casting a vote on the last weekend was African-American was 56.3%, while the probability that the voter was white was 39.1%. Similarly, for after-hours weekday voting, the probability of an African-American voter was 53.6%, compared to 41.0% for white voters. Studies confirm that African Americans in Ohio disproportionately use early in-person voting, particularly relying on Sunday voting."
+  }
+ ]
+}

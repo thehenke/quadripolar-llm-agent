@@ -1,0 +1,21 @@
+{
+ "query": "PSDB Paulo Bauer defende Temer Calero ex ministro Cultura declarações comprometem governo | PSDB Paulo Bauer defende Temer Calero ex é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PSDB defende Temer e questiona declarações de Calero - EXAME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkasX0U0LuRUQBXQXD5zwvr8Zh2EYnKsbMtNXPbCqihSpmOSIMLcs9YxRGu3tZCQjfl35qztgscxvFRsN1OPMeiPJ-d8oYLHR31mUET6-wWW5H8rD1n-RCpEs4QXbR0wzkRmwFrcaIdri7D0g_KF3Hg_iruzG8j_fMjFctvS_5-ilJfOEbNJ6NlWEpHVLR",
+   "trecho": "O líder do PSDB no Senado, Paulo Bauer (SC), saiu em defesa do presidente Michel Temer. Em nota, Bauer questiona o depoimento de Calero à Polícia Federal, que acusou Temer de \"enquadrá-lo\" para favorecer interesses pessoais do ministro Geddel Vieira Lima (Secretaria de Governo). Para o líder tucano, \"não parece adequado\" para o PSDB que, depois de pedir demissão, Calero dê declarações que \"comprometam\" o presidente e seus ministros."
+  },
+  {
+   "title": "PSDB defende Temer e questiona declarações de Calero - Diário de Pernambuco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRj9ZsW6Qs4nm1MVpJQF3b2xmi3CU8i51IILX_uIUlRShEGzHv221xmwiOu8zYlyWtxON8k60s2nsVZUKbX7Weck4w81Tv9ntastWPAnF1NaRp8CyZZbSE-d6-DchDmnPt7tbu_Fyc6Xt2A8BrVzuuJLu23IJg-dxvdAedRubFPmWBcbJ0inU3d4FZxiNGb4Ti1zIbmpJfI0yV9q0a40ueWhfFdaodqLXDGnvPaUeWFE5xLsNscsmmVv1M0whT3vwXwxM7",
+   "trecho": "O líder do PSDB no Senado, Paulo Bauer (SC), saiu em defesa do presidente Michel Temer. Em nota, Bauer questiona o depoimento de Calero à Polícia Federal, que acusou Temer de \"enquadrá-lo\" para favorecer interesses pessoais do ministro Geddel Vieira Lima (Secretaria de Governo). Para o líder tucano, \"não parece adequado\" para o PSDB que, depois de pedir demissão, Calero dê declarações que \"comprometam\" o presidente e seus ministros."
+  },
+  {
+   "title": "Paulo Bauer fala dos desafios do governo Temer - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2JGf3sAi288oAgMe8kB5_o7JnAPs728SRgI8dBsLe2HYFiaRetJ8r-qTZQieXLEjHQwnob5m-sa4AxkJ9wf-A2gcOhWMeuUU63FNLO1b8vbWLWlp4FL637e3zDLGY6BuewCAUV2_j0Swla27pIxsB2yCkDSz6mjMqaRt4LeI7MLymnDHbNk02j2qr_wCsLfh3vVQNf82PwUX2JRNvzKOg7eP63_M_JO3vpjkXpr1SW8lRUcybw9REqd17zYl3ic2vv-CiXOulwXMqXpNUP_WOQ245gH6WrkctHvadPw==",
+   "trecho": "O senador catarinense Paulo Bauer, líder do PSDB no Senado, fala dos desafios administrativos e econômicos do governo Temer. Em entrevista ao programa Argumento, da TV Senado, ele aponta as reformas previdenciária e política como medidas imprescindíveis para o país retomar o crescimento e enfrentar o desemprego."
+  }
+ ],
+ "busca_ok": true
+}

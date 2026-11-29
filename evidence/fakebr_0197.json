@@ -1,0 +1,21 @@
+{
+ "query": "desembargadora Tânia Garcia Borges filhos condenados assalto substituição cadeia clínica psiquiátrica Mato | desembargadora Tânia Garcia Borges filhos condenados assalto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "STF mantém compulsória de desembargadora que favoreceu filho preso - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9dBBGDhIFeuQ_JGTmBYM0A78DURIBpXxlLcIzdzJKXUscFKeZhkmRBsxr9PX1JX-4nTtfgohA087P6F-9H9LMNddPDa1YPK9mgGRl38qZ8jqy4NTs0eqVOo3KlYFy-v-IwXAaFKYuY6hjKTlTZiffe4eoFnMP8tR2Owf7SuX47DiITJXeom4gv5A6-4nbMRLTxsWeEw4rE1zWegTntvg-paVX3wMIzgk=",
+   "trecho": "(May 24 2024) Por unanimidade, a 1ª turma do STF manteve pena de aposentadoria compulsória aplicada pelo CNJ à desembargadora Tânia Garcia de Freitas Borges, do TJ/MS, por usar o cargo para beneficiar o filho, preso por tráfico de drogas e armas. Tânia Borges foi denunciada por utilizar carro oficial e escolta para buscar seu filho no presídio de Três Lagoas, e interná-lo em clínica psiquiátrica. Ele foi detido em abril de 2017 com 130 quilos de maconha, munições de fuzil e uma pistola nove milímetros."
+  },
+  {
+   "title": "CNJ mantém afastada desembargadora suspeita de ajudar filho preso em MS - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7Ciu0dynUeg5x4j4N2LSyOr9BrT5gkRmD6JGbcjSQ9fSp018R73RpvK5Xavrqdt_3TRrtcljyzPGB7ep7O5XXrxqU5KRJtp-r6hEHNb3dBYW_pvkaI2tKvPHR-qve3QCkDtesFSmmzqjBBgzBVrvrlNmXVqqKiaUwapvNDpzSAGJ9MnSgyH6_wlge9sEP6XcWJIHSUHxtKk_MreS1Wxo2e4yVF88JHRwY7FWgvAChs_E_op4NFYcz025glqDNrsXpv_u2BaoM=",
+   "trecho": "(October 20 2020) Tânia Garcia Borges foi afastada pelo CNJ por suspeita de usar influência para beneficiar filho acusado de tráfico de drogas."
+  },
+  {
+   "title": "CNJ decide aposentar desembargadora por ter beneficiado filho preso em MS - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDPK6F550jlH3Kc2lEl7KAxSRw7pfJyQRFu8tsqhHsPwvymojbP_xRRmlgsbFtnnOgUuXuH4B07-fax81l8Pu63Nlk8DHpks_wKfd7Lrvr5ZsCbITXJsCk_wKACWibp3hdynvSXdmoyAp8ICb6fK66bw-oVjm-PB1SxqqBUsCnMAnqglaGLSTCQTeyhn4hEx-kVRPh_MxQYiEhYwhZhvsRj25U_f8Avmyadj5MOxdl9_g_f1qFtt3JsBMWbw==",
+   "trecho": "(February 23 2021) Aposentadoria compulsória é a pena máxima prevista para a magistratura. No entendimento do CNJ, Tânia Garcia de Freitas Borges usou condição de magistrada para beneficiar o filho."
+  }
+ ],
+ "busca_ok": true
+}

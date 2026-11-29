@@ -1,0 +1,21 @@
+{
+ "query": "student minimum wage summer job 1978 afford full tuition 4 year public",
+ "sources": [
+  {
+   "title": "Could a minimum-wage earner in 1978 earn enough in a summer to pay a full year's tuition? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSlmMCw-XurGrRvKClO18ybGidOmplrjIPuuav9r343xx6qCW0c1veBQmyJ6ysLWVUApqycxazvMDJqUaDGWcfnlWAkiFA8mY5_kn2ZcQg0tLLLOWTDNaFhBgCnEPE9m--DBoQN2wjqxmqNJHsg1vaSk6RtYuD5oTPtwpplqkBwET05eE3jlvNstrOB7QOAi9ngpybZjWLiAeFqj3guit7WqtL6Jo5xtqDvQ==",
+   "trecho": "In 1978, a student who worked a minimum-wage summer job could afford to pay a year's full tuition at the 4-year public university of their choice.\" ... Starting on Jan. 1, 1978, the minimum wage was $2.65. Someone working at the minimum wage for 13 weeks, and 40 hours per week, in the summer of 1978 would have ended up with $1,378 for their labors. For the tuition they would have faced in the 1978-79 school year, we turned to figures from the National Center for Education Statistics, the federal government's repository of education data."
+  },
+  {
+   "title": "In 1978, a student who worked a minimum-wage summer job could afford to pay a year's full tuition at the 4-year public university of their choice. - Reddit",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWze6OsfljKLQhIEP4Yq-Px5WFe0GbzM61FCw77u2AfFAQ-WRFmZ2e72iwsKW9QLVl8lZd5Pfb-9Ba2F_JHhPoZZPzwijNAacVIS8JzRcGk_Sl1N4ILFtC09TpqtQLIQfR8yVEN3nC0Wai_W2T0aRhPNluAqhRbkemmSo4gta7S0EoIvG0AXvUXs2e-rw5wwXfJd-V69GfkaaZCoAOCQ==",
+   "trecho": "In 1978, minimum wage seems to be ~$3.50/hr, working 40 hrs, that's $140/wk. Working all 4 months of summer or 16 weeks or so, you can earn $2240."
+  },
+  {
+   "title": "Paying for College on Minimum Wage in 1978 Was Easier - ewa.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSe6AXqy2NHJ2hnCCTqPGm6LuTes4Fy5bqMEzC_GuOJBwm__Lw1hVXfmBvAUIMww9MK10O4jawikBaOm1V2s2Z56JE2hA-s_Vw66cLkLJ_Fst20Im0fdARRKz1YtJLvHh9KSxqP5_UKfTER-7hRGM2ymS-GPjQ4-QvneP0O0OmYc-mHgXpLlDMtu7crY_jpjrf",
+   "trecho": "PolitiFact fact-checked an Internet meme claim that a summer of minimum wage work in 1978 would generate enough income to pay for one year of university tuition that year. The number crunchers at the site mostly agreed with the assertion, faulting it slightly for using broad-brush language: The claim is true for in-state tuition at public four-year colleges, not all higher-education institutions in the United States."
+  }
+ ],
+ "busca_ok": true
+}

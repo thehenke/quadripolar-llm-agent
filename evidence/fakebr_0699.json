@@ -1,0 +1,11 @@
+{
+ "query": "Folha SP recebeu R 225 milhões Ministério Ciência Tecnologia governos petistas FINEP | Folha SP recebeu R 225 milhões Ministério é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O Grupo UOL (Folha de SP) recebeu R$ 225 milhões durante governo petista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEklz9ZRaHlhZPV6gPpZZF2nsdsD8KbjNL5kLCB3JOSva7paxPGW-UeXJVqwE2d9EMR9k5987NBYVch6uadAyVzfT8_5O95_hsRBXXADF0jgMIvr6cK0by05gYG1GSP1x7Fm991H_Kn_P1nELLsqySQLDpl419179F5fC6jFGeXUVpAzQx6gWS7nwtMQlSoLDw2SAhGG2xdh1ci_aR8JF2l1b-VR2r4_yQHF6EcmysAnqND",
+   "trecho": "O grupo recebeu R$ 225 milhões do Ministério da Ciência e Tecnologia durante o governo petista. · De acordo com o portal oficial do FINEP, que é uma Financiadora [Pública] de Estudos e Projetos, o UOL recebeu uma aporte de mais de R$ 225 milhões."
+  }
+ ],
+ "busca_ok": true
+}

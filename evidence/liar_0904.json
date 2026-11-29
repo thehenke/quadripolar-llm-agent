@@ -1,0 +1,36 @@
+{
+ "query": "keep your plan law passed unchanged health care policy statement | keep your plan law passed unchanged health fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Keeping the Health Plan You Have: The Affordable Care Act and “Grandfathered” Health Plans | CMS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPVCZ5WNcVdBHRkBAyFJT61vOJfCTiD-VBb4NzI5gNIN5IijvoigMQ0xLeXWcnLo0XoLt7iHIW2pafUWXCx8TZ_QXNQlhLJwxA8CXdjK59Fqs_dh3OEcxBIHsYN7PAOVzhOhJkQZVId7-HjqzpCCheL8FmbO1R0kMmCKvGWAoJ4E-X0sMliQYCFtY5uQgcrCCmQBy-7v1nqWHyFP6387EF5ls=",
+   "trecho": "During the health reform debate, President Obama made clear to Americans that “if you like your health plan, you can keep it.” He emphasized that there is nothing in the new law that would force them to change plans or doctors. Today, the Departments of Health and Human Services, Labor, and Treasury issued a new regulation for health coverage in place on March 23, 2010 that makes good on that promise by: Protecting the ability of individuals and businesses to keep their current plan; Providing important consumer protections that give Americans – rather than insurance companies – control over their own health care."
+  },
+  {
+   "title": "Carter, Buchanan introduce bill reinstating Trump-era policy that increases health care options for Americans",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN7AAN9q5WxF0ZPZs1bMPPqi44lTqN3Berx2yhILYoJulybezQ7Phz89GUdbU3OSK_AXa6uKL9OBoXMCVE1j0HKe_EqTh3Bz5ctOgM_77Pwr0j7WhRYAWGdjXy9t4MQrqHGpA4mqSUXUesyKgIzCNgStNjgE7TJUrNZivZpuLcTbbL",
+   "trecho": "WASHINGTON, D.C. – Reps. Earl L. “Buddy” Carter (R-GA), Vern Buchanan (R-FL), Dan Crenshaw (R-TX), Lloyd Smucker (R-PA), Rick Allen (R-GA), Mike Kelly (R-PA), and Julia Letlow (R-LA) today introduced the Healthcare Freedom and Choice Act, a bill that reinstates a Trump-era policy which increases health care options and lowers costs for Americans, following the Biden Administration's repeal of the rule in 2024. This bill reinstates individuals' access to short-term, limited-duration insurance (STLDI) plans for up to 36 months, an increase from the Biden Administration's rule limiting access to 4 months. STLDI provides Americans with affordable, temporary health coverage options."
+  },
+  {
+   "title": "What Is the Individual Mandate for Health Care Reform? - TurboTax Tax Tips & Videos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWu8BfESl70_Aey272eJ0apJW4NL0lGbyOObWz4wQrKwY-15e6lFYHusOfq1dkXbyHXM2zwSElhDGJmS6XIXADofhj5Ehk4S5PVPa8TUI5eWPOlU8-xQ5jLq2UJvcZgeyz15olNALxVOu1UbCjrWedafLMgIYna28PzRV9ud09daD1XIJdZ1Zpm4f1apgyZI934YqQYvbyUo7uhcj6jkQnaIcW6Kl8rlyo2EE=",
+   "trecho": "The health care reform legislation that became law in 2010 - known officially as the Affordable Care Act and also as Obamacare - requires most Americans to have a basic level of health insurance coverage. This requirement is commonly referred to as the law's \"individual mandate.\""
+  },
+  {
+   "title": "Obama's \"keep your plan\" promise labeled \"Lie of the Year\" - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu46vadJdGTqXlxn0DPCwFEPiSimgJ_8VH0xVT54nPuQjfe4zhanTH3Ywkl-TD9-imZra3VnxBpCCDilOEKXKCaS6bMcmO8gdwrIFwZkA-Wdr09MSCvBhPBt070sjpwGRrPNV7rpXbHx9Q-gXwLH9feQjVHzNoMOXpR7nTVvSWWbx3HqNzGCVZHGroRRM=",
+   "trecho": "President Obama's assurance that “If you like your health plan, you can keep it” was named the “Lie of the Year” on Thursday by PolitiFact, a fact-checking organization spun off of the Tampa Bay Times."
+  },
+  {
+   "title": "Romney, Obama Uphold Health Care Falsehoods - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEblczvOA9M2XHNBQDUAFlonq5bkUGCHfUZJ7T1Xapz_56PS7wWi6JYaudAqnGCz4hyHW8qbhWzDmb8f6NNzOCJdKFK5vzg80rKiC3-eqjbR6kTpP6cbq3IDJ8KMUtFsjxKd0e4jHQdwB-cUapJBR7PFXN3R0Zv3OEwtOaJVdLVUEmRrOLTnk=",
+   "trecho": "Obama reiterated his “if you like your plan, you can keep your plan” refrain, despite the fact that at least a few million workers won't keep their employer-sponsored plans, according to the Congressional Budget Office."
+  },
+  {
+   "title": "Pants On Fire: PolitiFact Tries To Hide That It Rated 'True' in 2008 Obamacare's 'Keep Your Health Plan' Promise - Forbes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgFGZXdWl8TFhaZnWP-iX8dk4IB6t64s6Lliug7RZPiTWsXg0ntpNYLMi2qw0o0HGOM-V1lnnf6HWKPFzaQ15QNzCrXg-OUBLIfwW4Yq9alv07A8jTE6j4SYcQGDdsKezOFHdH5j6nzPteV1szNPhUmFosb9sPVFGFpGtX52tOEkr1DHoIDUYGFqfNPsErD4OUfuQfDBkRzwvSpubObwXH1LOMtaYfqe4bqy4UUTcn-mm17pcNSwptpxfCLGLHGgIXIt9mV2dPhpngqMgGfzll_ujsb5yhIbh6hj_9Hw==",
+   "trecho": "On December 12, the self-appointed guardians of truth and justice at PolitiFact named President Obama's infamous promise—that “if you like your health care plan, you can keep it”—its 2013 “Lie of the Year.”"
+  }
+ ],
+ "busca_ok": true
+}

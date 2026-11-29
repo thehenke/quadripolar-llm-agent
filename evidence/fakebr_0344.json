@@ -1,0 +1,26 @@
+{
+ "query": "impeachment Dilma Rousseff Senado Brasil votação Magno Malta Janaína Paschoal PT Lava | impeachment Dilma Rousseff Senado Brasil votação Magno é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por 59 votos a 21, Senado torna Dilma ré e indica aprovação do impeachment",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrWnfSf6dg5SWXySVO5BqDKlIXRXCHIViDClQ08seFSqxTwu-PMW-dgiSp2t9vZNs0Iwgf76fWT061MEMRGrNHiPMp-d8h1NtpSivcB5JHzYyTFDm0k8MKzlrhxKy2vMcKimwGzc_URI-snUJeQos6Y3Hor92PbvXM-nKuKHPmtfkZlC0dNKYfdFiQYWZZfDffkrbqRQExNQhvNs6WG10MGOZIaPdw00oT9jI=",
+   "trecho": "SÃO PAULO – Após mais de 12 horas de sessão, o Senado decidiu, por 59 votos a favor e 21 contra, tornar a presidente afastada Dilma Rousseff ré no processo de impeachment. Agora ela irá a julgamento no plenário da Casa em sessão marcada para o final deste mês e que decidirá se ela será afastada de forma definitiva ou não. Era preciso maioria simples (mais da metade dos senadores presentes) para que o parecer do relator Antonio Anastasia (PSDB-MG) fosse aprovado. O resultado da maneira que ... Magno Malta (PR-ES) SIM. Marta Suplicy (PMDB-SP) SIM. Omar Aziz (PSD-AM) SIM. Otto Alencar (PSD-BA) NÃO. Paulo Bauer (PSDB-SC) SIM. Paulo Paim (PT-RS) NÃO. Paulo Rocha (PT-PA) NÃO. Pedro Chaves (PSC-MS) SIM."
+  },
+  {
+   "title": "Rumores, fake news e o impeachment de Dilma Rousseff | Teoria e Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBbddvtxRBxrMRCV0DuDy4t6knF6smeja0U7X0-oC1W0QdPYHZCT26Bdqf7P5PY06mcVfstosQX7E8OKuorGJlHa_eNoHLocL2tJghE0ZZbQPKYqYAO-zN0k1AGdqrCDjlwQEPkzfwDdf-jtDv6tOyxH15G60MsrJ-DkHvKab88Ag=",
+   "trecho": "(December 20 2018) Rumores, fake news e o impeachment de Dilma Rousseff. ... (December 20 2018) Rumores, fake news e o impeachment de Dilma Rousseff | Teoria e Cultura. ... (December 20 2018) Este trabalho tem o objetivo de analisar el proceso del impeachment de la presidenta del Brasil Dilma Rousseff, en 2016, a partir de la circulación de falsos rumores políticos en redes sociales. La investigación comprende dos líneas principales: i) pensar cómo falsos rumores sirvieron para dar sustentación popular al impeachment y desconstruir da imagen de la presidenta y su partido y ii) reflexionar sobre cómo las nuevas tecnologías de la comunicación están siendo apropiadas en las comunicaciones políticas cotidianas y en la acción estratégica de colectividades políticas organizadas. La dinámica de boatos es analizada a partir de dos perspectivas: i) por medio de sites de criam e que desmentem falsos rumores; ii) pelo mapeamento dos compartilhamentos desses rumores no Facebook."
+  },
+  {
+   "title": "Impeachment de Dilma Rousseff marca ano de 2016 no Congresso e no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdVohyGefSmHYClz4EhwQVUGai366A5dkyZgbyB4yRCX0dn8PKQnUBHbm0u3wQXLluXm97RAbHqrCvyO5_JMfgzmnP2_0zUq3XwcsogRf9vU7UOU2d2MFF7S_Ok9T7QpgDuu88080aXa7WWshr0-3Dpo1icQOZve1HBBMLFIto8dMSrLz14KlchrkOS1P0zJowGdiVfHBqyQTAOkPhPJjJRdSNqM-7usMx-7FF3_nVd0Q8_DiL3jmpwVxrT1I=",
+   "trecho": "(December 28 2016) No dia 2 de dezembro de 2015, mesmo dia em que o PT declarou apoio ao processo de cassação de Eduardo Cunha no Conselho de Ética, o ex-presidente da Câmara anunciou o acolhimento do pedido de impeachment contra a presidente. O processo foi marcado por grandes controvérsias. Em 8 de dezembro, o Plenário da Câmara elegeu, em votação secreta, uma chapa avulsa com nomes da ..."
+  },
+  {
+   "title": "Impeachment of Dilma Rousseff - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4jKJT7VN-cytIu_iCE9iJqRTQJfjSUBSBjtSsB1BFLmuQOg21-5hzRQwREfOfPnbnPY3w3lipjaZoJEuuXD_9J8PRITn_WMVnmPTVPef4UWgyt7g3-WS01556M_iN5z_w09R_u3ZAu_Yv00ErnU54Ly9eV4xr",
+   "trecho": "The impeachment of Dilma Rousseff, the president of Brazil, began on 2 December 2015 with a petition for her impeachment being accepted by Eduardo Cunha, then president of the Chamber of Deputies, and continued into late 2016. Rousseff, then more than 12 months into her second four-year term, was charged with criminal administrative misconduct and disregard for the federal budget in violation of article 85, items V and VI, of the Constitution of Brazil and the Fiscal Responsibility Law, Article 36. The petition also accused Rousseff of criminal responsibility for failing to act on the scandal at the Brazilian national petroleum company, Petrobras, on account of allegations uncovered by the Operation Car Wash investigation, and for failing to distance herself from the suspects in that investigation."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "TSE cassação mandato Michel Temer artigo 23 lei eleitoral depoimentos Odebrecht João | TSE cassação mandato Michel Temer artigo 23 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por 4 votos a 3, TSE absolve chapa de 2014 e livra Michel Temer de cassação - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoiKR3HEb4TDYzoi1sCiJUTL-upsLfsFnOA0vCKQJpa_hHIgsk_5iiqUfPkakTzAkQH-nafiSbH8cSKDaUDsbo_EnGScXT-Sl5wjfN6MW0cLpeSfveQcc8-Qhbv1qo7STxE8F8mPVSWs-WHYM8wUfByg==",
+   "trecho": "Por 4 votos a 3, TSE absolve chapa de 2014 e livra Michel Temer de cassação | Folha de S. Paulo."
+  },
+  {
+   "title": "Ação de cassação no TSE começou vazia, diz autor de parecer pró-Temer - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRo_tIo-EVZevoc3t9ZC-qkozSdmXnnCxfQ6HRo97AN9tzvpSPcWXFgH1zDX6lHX-YjF741sTCxoJJPSljkDONLy-_IUjuKIIPCQk4uSFlpZVtbI-rFVzW2xq8QtL1u6nIHOL0XhI-tm_UXrkvIleQEAAHIDaY3RBV1j32dtwyPUkSP9GKvnNAZSZf3_I0XaElXi3PJLy-UidADDiNZeVU5qV1a4AceHj_wq5kQ5U-T2XM4SFPqK3CR-oKx9Ookjs=",
+   "trecho": "O advogado Luiz Fernando Casagrande Pereira, 46, elaborou dois pareceres a pedido dos advogados do presidente Michel Temer (PMDB) no julgamento que pode levar à cassação de seu mandato. Talvez esse seja o debate: se o artigo 23 pode transpor a regra de estabilização."
+  },
+  {
+   "title": "TSE reabre ação que pede cassação de Dilma Rousseff e Michel Temer - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdoJHOvxK0jamxu8wa55GJwM3o7S2LLXoNdo_6LBqg7N1hbGadbDRVDbv54ZUV3trSsw_vDoywprLILP-FTcstG6cm_PmjBd1SpSc0E3hTUozCrUKIZZeY7NdOQi_32rHkVYI1P-vPWj4dUkWhe4MIdXfvoCemxuqpzLmi3eemFi-eenYz-D1DnMizX2B3w5NJX1NbXJ98f2A2hraGx05fstC3fl03R77DKGB5XW0KTvqGa1AC",
+   "trecho": "O Tribunal Superior Eleitoral reabriu a ação que pede a cassação dos mandatos da presidente Dilma Rousseff e do vice, Michel Temer, por suspeitas sobre a campanha eleitoral."
+  }
+ ],
+ "busca_ok": true
+}

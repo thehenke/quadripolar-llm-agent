@@ -1,0 +1,21 @@
+{
+ "query": "Correios rombo R 1 bilhão previdência Postalis Giovanni Queiroz medidas emergenciais cortes | Correios rombo R 1 bilhão previdência Postalis é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TCU diz que Postalis teve prejuízo de R$ 1 bilhão com investimentos fraudulentos - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEyrWLKVpE6ylTlsK8u9lMpF61eoUvDIgNCl1SrGjR4p6rQbZ8oe8axWGBrCX6o2wXoPCBu4F87J0k8UU5Rfh6G5fbwjrgG9NOHdW0_YLwgFbEcyYRu5p6JwgDGNmuqfYj0KGvLXNhtTD8ptaCfntstsAcgiJdnw3P0HQTOcqRUKNSUvVPJyKuQYEsPjt2rYJJRk6rqsum57FkQnyMh50fLHM3tzwhhtarnhBsqNBq34ST6Dh1zQ==",
+   "trecho": "O Tribunal de Contas da União (TCU) apontou nesta quarta-feira (5) prejuízo superior a R$ 1 bilhão nos fundos de investimentos que integram o instituto de previdência complementar dos Correios, o Postalis. O prejuízo foi causado, segundo o tribunal, por investimentos fraudulentos, negligentes e em desacordo com a política interna de investimentos do fundo."
+  },
+  {
+   "title": "TCU condena ex-diretores do Postalis e BNY Mellon por prejuízo de R$ 1 bi - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKG9wbWk24EA2r-EoIqyJmWaczqZHwxwShuSafK3rkWCF7eg-byoi_KtyTnXWU_wmqJtsf1BnVJdVwNndI0e4UX1WG6u7nSGxoLgVYv0AOspkrG4hawnUG2ZGrf0EdxbbgGGnzBhQlWbel_QRM7-z8PAENNWmJFYSQXN099W8OF6Mtx4qFoThbvFW0IZ17eJyXp4pxsLmNbWaUJtWmUglysptyHORzpB43CzRd-3LHrjM0a1ZspGj2Eg==",
+   "trecho": "O Tribunal de Contas da União (TCU) condenou, nesta quarta-feira (30), ex-diretores do Postalis, fundo de pensão dos funcionários dos Correios, e o banco BNY Mellon por irregularidades que causaram um prejuízo de R$ 1 bilhão em valores corrigidos pela inflação. Segundo o TCU, em 2008 o Postalis criou o fundo FIC Serengeti para investir recursos do plano de benefício dos servidores."
+  },
+  {
+   "title": "Os 'investimentos' do Postalis que provocaram perdas milionárias - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeUX2eAete7s5FJewkwQjZAfe4DOcofrdH2HA4mwwAYlF6lxBmIzFIdu0n8Sca-AbQHr2rX5lGppk6y1vIe65X9ekQU-3Iy9nZOnDG8Q0xSxadiM7-xaThVRvGR2ZjEMtJEZqAJTUQNOlBr9QPmX5bQx2z9KPTM6wi34yqvvcYIbji7X486o3xQ5ocLJvLrGGpEebbgVFKauVT6lyI",
+   "trecho": "No fim de julho, em apenas um dos mais de dez casos que tramitam no TCU sobre possíveis irregularidades nos Correios e na caixa de previdência dos funcionários, a Corte de Contas condenou o banco BNY Mellon, que administrava um fundo de investimentos, a um débito de cerca de 1 bilhão de reais por aplicações consideradas imprudentes feitas na época em que Antônio Carlos Conquista, indicado pelo governo de Dilma Rousseff, comandava o Postalis."
+  }
+ ],
+ "busca_ok": true
+}

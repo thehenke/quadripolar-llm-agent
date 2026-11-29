@@ -1,0 +1,36 @@
+{
+ "query": "1990s prosperity 22 million new jobs 8 million out of poverty economy | 1990s prosperity 22 million new jobs 8 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "1990s United States boom - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_XijNxxHMawTHtSSPtQQgt4BH_ZHbcs05E45pkaoiqw5LYqZqFPhOrOMzqXsSwKKHtmzkd_Q1vEdAEkUNrPEumXUyHB08BF0t7DsRWM05VaDszjo6MKXtuglAJXHEeSMELI1Mzhmn7074mzKgjH3k",
+   "trecho": "For the whole 1990-2000 period, roughly 23,672,000 jobs were created."
+  },
+  {
+   "title": "You Decide: Can We Repeat the Success of the 1990s?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX5JXy1Mp3bezosw34w5yBiwkGMqGYrbbl-neuGbBAB42l9oyKhwvwa4Gg8y44myvpBY59z9kfgh6OK0NX64zLPJGQ3oHdA7gE57XC7TQoypBfffQ9-jiuqdA64yQwD7x5lk-4LVoFfgQQCPLvC2cZMjT1pnTGs_Qlg6n30fdaq9R73ajmUDQ=",
+   "trecho": "The 1990s have been given numerous labels, including the “marvelous decade,” the “perfect decade,” the “golden era” and others. Why is there such praise for the 1990s? It's because the 1990s had most of the ingredients of a wonderful economy. It was a decade of economic growth, low unemployment, low inflation, rising household income and prosperity spread among most income groups."
+  },
+  {
+   "title": "Miracle workers? Explaining the late-90s US jobs boom - IPPR",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvsTFUHnn9n9bkpnKJFBzNVmlhJydUeQYgO2MmYylMvUOJ9w_R7wrReW_M0YC2dxWEpZ9Bu3nw_WSCg-IaxHaTYY0BgmhNJO0GmQGsAJDRFu9QR-zLrEYcTmx24k-QIxxAwMPIcC9Xwny_ws6GB49ypLYJ2LMWzA12hEXMFSa79F7FeKlEfqgrdviDBA==",
+   "trecho": "In the late 1990s, the United States achieved a 'full employment economy': everyone who wanted to work at the market wage could find a job. This was coupled with a period of low inflation, challenging economists' established ideas about these two crucial economic factors."
+  },
+  {
+   "title": "Both Sides Spinning Jobs Report - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhzi0tKQGx92FLFyiME1I0wkxKOkvExm0DKQ3OdOWRloFMzHf7_Znx0LMNpW14XrywLQx8FopR7po40VDW67R7Fl--fY3-naPthHaqiEFbv3haO8d-B6cAazFJEHf0xVRcrCl5XW9FmgpghCidiMBYtTODsWM3XlUkMA20aQ==",
+   "trecho": "(May 11 2021) However, on a percentage basis, the growth in jobs under Carter was slightly better than the increase so far under Biden. BLS data show that employment went up by about 1.1% from January, when Biden was sworn in, to April. (May 11 2021) Biden meant to compare his record to the 502,000 jobs gained early in 1993 under former President Bill Clinton, according to the White House transcript of Biden's remarks — which corrected the president's misstatement."
+  },
+  {
+   "title": "AP fact check: Trump's claims on economic gains overstated | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPXALQ-uaFkSYS5FpC1JDR62SKHmdsMnb7Yv79nB-FgE22CChJ13p6I990ZsjCLLE2i76Me-f6tWraXb5FDlCoe86QUwxqIxWbYGZvlu6py2LysBInDexJUeKmNHkqJ6R_AApiN-ntH6gCRRpVcR74OwXfLQIv_tuhKg04oVmzkSNeGaUM6F4ttp_aFctb8BAfdGqUnA62vPg==",
+   "trecho": "(August 07 2018) The economy is healthy now, but it has been in better shape at many times in the past. Growth reached 4 percent at an annual rate in the second quarter, which Trump highlighted late last month with remarks at the White House. But it's only the best in the past four years. So far, the economy is expanding at a modest rate compared with previous economic expansions. In the late 1990s, growth topped 4 percent for four straight years, from 1997 through 2000. (August 07 2018) A greater percentage of Americans held jobs in 2000 than now."
+  },
+  {
+   "title": "AP fact check: Trump's claims on 'record' GDP, jobs and the Russia investigation - PBS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr7gHkxrjC_7D0TDk_DJ8Uy-zrVfBbkpkb7jBhVi3dnZ11YffLmm4UUoihsIKBhM4ypG8e43lwgIqNlyElhiLJVAgbK22AAhMrQ5fduW3giS2AF-3ad0YW3HKnSWuKqvj0PnWccA6zzmb0njCq1UBcUUFX-QN6H43eG1yi2MrR8icllFe0aqmdw0CXChtdmSi9vIVbdq7_cDlIv3e7yE5jrnJKZX5SSeRuGPjk==",
+   "trecho": "(August 13 2018) In the late 1990s, growth topped 4 percent for four straight years, from 1997 through 2000. And in the 1980s expansion, growth even reached 7.2 percent in 1984. (August 13 2018) It's true that in the 20 months since Trump's election, the economy has generated 3.9 million jobs. In the 20 months before his election, however, employers added 4.3 million jobs."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Ciclovia Faria Lima radar velocidade bikes autopropelidos motos 20 km h | Ciclovia Faria Lima radar velocidade bikes autopropelidos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ciclovia da Faria Lima ganha medidores de velocidade após aumento de bikes elétricas e autopropelidos - Radar Mobilidade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESpF1nOyKSoOILraRA9U3o8h_2aDaC-aRZ_q3e-Qb55khImOUx3kpURj0yUF4aqBoCUwUCfk8kA3ZfZj6G1weK1n9zq2YjvpcFZN6pG_xZMMVTVhz0s8Yk6onEqZEtv1iwY0bFMjOdqPyskD7IgVXkqAP1vAQ3xByvu-6P1mdVggw7nomNGioCwLu_AmooHmb5xT16i-XZqXHKOwBu9MGsh5oYNplRzn1-n7mBgcTP1RyG85FJ3wqYjxexSgAFMDEx",
+   "trecho": "A ciclovia da Avenida Brigadeiro Faria Lima, uma das mais movimentadas de São Paulo, passou a contar com painéis eletrônicos que mostram, em tempo real, a velocidade de quem circula pelo espaço. Segundo a Companhia de Engenharia de Tráfego (CET), os painéis têm, neste primeiro momento, função educativa: não funcionam como radares de fiscalização e não geram multas para quem ultrapassa a velocidade indicada."
+  },
+  {
+   "title": "Prefeitura instala radar de velocidade na ciclovia da Faria Lima - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdIqb3XMEEbXHOdU7G6w724uTTSQk_C9Wmgk-ZnXFoRSzAO2Wh0xb2A-aqrcicrFqj5jDop9G3EdGQzdi9mjKpkJckKAjZylzlfj2yTYLGGPVg9d3_zaAXrX8s3lglyWa1SURxiu86kMgQhuaoK5EtOscNjn0yd6Sb0Hwub12DpFvhsI6SA7DbGBhYUYu2Jr91l3yHFOZzzU-OOw-cYFEX",
+   "trecho": "Um trecho da ciclovia na Avenida Brigadeiro Faria Lima, na zona oeste de São Paulo, ganhou radares para medir a velocidade na via em meio a disputa de espaço entre bicicletas convencionais e elétricas, autopelidos e motos. Por ora, o objetivo da instalação dos radares tem caráter educativo e não aplicará multas aos transeuntes, apenas indicará a velocidade de quem passa."
+  },
+  {
+   "title": "A ciclovia da Avenida Faria Lima, na Zona Oeste de São Paulo, começou a receber radares de velocidade. Por enquanto, os equipamentos funcionam como alerta para os ciclistas e entra | Jornal da Gazeta - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE253rhx7jkzjCWE8Fs_xFyB5rUghzeejA88eZwH3KbQ7FNGGN4qdcrTfDkwCkE2WIc_i7a1BDdJsqVnf6fJzLaH3Bwi0-nu1XcRiYk5B50dnOiYwnD4NNkz19eXXGwYYWdKwg6q0AxOKajzaRpj-utayq_SbuO-8LUZ1jSzAz7X6ikLyBy-sb9MtwL0wcULhg_iNB7cSBgChWqEDZv3s_V_RFh8oHNxRGgxK5KmqYZ6jMrfHCMD22qASkwmrOqQllrqSFp77wcFDfu7ht00ZWCSPHgqQgKHw==",
+   "trecho": "A ciclovia da Avenida Faria Lima, na Zona Oeste de São Paulo, começou a receber radares de velocidade. Por enquanto, os equipamentos funcionam como alerta para os ciclistas."
+  }
+ ],
+ "busca_ok": true
+}

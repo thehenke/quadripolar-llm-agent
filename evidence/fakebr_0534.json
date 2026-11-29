@@ -1,0 +1,36 @@
+{
+ "query": "general Antonio Hamilton Martins Mourão demitido comando militar Exército críticas governo Dilma | general Antonio Hamilton Martins Mourão demitido comando é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Defesa exonera comandante militar que criticou o governo - 29/10/2015 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHt_Ug2ZmTM07Xi4g9RCcUIscFXODj7_LAZWFeVpCvG922kNGw_eT2424VA-9fRfnuGWKi_2Gb4BEN3BdY212h0Lo25S_TV1PEQqKPfFWZCUEwMJg0Uj1nyLMO8yi_HguMeIs8o3E5FCDEnqKzW7LqlHJToH4c8c5W3FyyYg6A7jGpx5Lwzku33wATIVONQ-9Cm9Y50oOyOembJ5Rg7D1cpiF6KFGGXN6becqdaabmSdB0",
+   "trecho": "The Ministry of Defense exonerated General Antônio Mourão from the Southern Military Command. The reason: criticisms he made of the Dilma Rousseff government and the fact that a posthumous tribute to a repression chief during the dictatorship occurred in a barracks under his jurisdiction. Mourão is one of the most respected military commanders in the Army."
+  },
+  {
+   "title": "General que fez críticas ao governo é exonerado e designado a nova função - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUwFp6MQyf-k9X67ADWDJ4n41UVtu-y7Nt2XEHz_8X4vqD2AoHpKx2RwyY4yGQDQy7kKrL3N_-Dc2u5_fIGcWECikyPOrBUww8WAPL6dKlQhZqoIecLP_dtvFTHxcITIvqJm8D8-LzOMrUKn_TmJ-hooY0mX8Qos2j9ZRKr8pB9JoLi-3t3EKZYvPWfhY7Jju4Ky_mW8xxk55eZwM8JOqo88Z4q3W_oTH2zDk_cDRyDplrih7U",
+   "trecho": "General Antonio Hamilton Martins Mourão was exonerated from the Southern Military Command, according to a document released this Thursday (29) on the Brazilian Army's website. He had criticized the government and said, during a lecture, that it is..."
+  },
+  {
+   "title": "Comandante do Exército demite general que pediu 'despertar de luta patriótica' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfoB5EFmKL0LlM9XSbP8baTwcfagzxxk6UDomS1lYjr4ojcsDUMVWaGOJ2YyTiU2r18IJ8l6g5ShptwbRwWBkZMhgAwPQhSYxzFk-X1oae3xOtwbxfCnOqZLjJLw8F-czgNHmcGa9OodWinrX07Fyf36fi5D3Mogre7yiCci8pSkTHTfm2HLZWerCONcU__iC6EUkHW1Fi1j5Z_ZNCXQhebbZV0xvsZjlsBT4t",
+   "trecho": "Brasília - The Army Commander, General Eduardo Villas Bôas, decided to dismiss General Antonio Hamilton Martins Mourão from the Southern Military Command and transfer him to the Army's Secretariat of Economy and Finance, in Brasília. General Mourão, thus, loses command of a troop and takes on a more bureaucratic position. The decision to remove him from command was taken due to statements made to reserve officers in which he made harsh criticisms of the political class, the government, and called those present to 'the awakening of a patriotic struggle'."
+  },
+  {
+   "title": "General que fez críticas ao governo é exonerado e designado a nova função - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJThyAQNpHg7B1pR8hzFAtZlU7A3vt5GiII7D10l-QhfhBtvyYxi0nI7D_kd9F3HvoanP9FyMOCjzJe-ouLB8Jc1_Xx7ZOwRyxRDTlKOYoC0fdVPGQ9VzgBJZK0RcYFp0P9skVG1CdRqppZVeshTeBg0wbosFWhfEpksQ2O3LJ99kRNMRbSNCZK21EHwtA6IAyLGzHXCzHyGA_n63QSHzJrWZTED11NpyzZU07bE4yborsqywE",
+   "trecho": "O general Antonio Hamilton Martins Mourão foi exonerado do Comando Militar do Sul, segundo documento divulgado nesta quinta-feira (29) no site do Exército Brasileiro. Ele deve assumir posição na Secretaria de Economia e Finanças."
+  },
+  {
+   "title": "Polêmico, general Mourão deixa o Comando Militar do Sul - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFd08itLLQJ1wnKPKnkK99IP0gMiaqGsdnZF8dbiRm7EsOFhTpVUh5LfZw3v-JJI6vz548rCYwUzbEBweS_d1BvGmJQnphhyDVoHryFvkwQK3AxXfvZB1Vd4lTJl4aKrBlqKLfqmn_SzgeUNhV0VImN3w0Ja6Kt5OrD0fHeKCSL_y9uosz0tnCB84Ggrr7ejekgLXNHSyucjCtA5PDcDQeS1I5xZshLAmMEV8d8saz9dBtUd4=",
+   "trecho": "Pujol substitui o general Antônio Hamilton Martins Mourão, retirado do CMS após criticar o governo federal e deixar que ocorresse em Santa Maria homenagem de subordinados seus a um dos símbolos do regime militar (1964-1985), o coronel Brilhante Ustra."
+  },
+  {
+   "title": "Comandante do Exército demite general que pediu 'despertar de luta patriótica' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKoI6-pmSVKP4YOyc23kV9qfWoQIPAUYnLayKuwtnLbKb3p2ySYs3oRbExfiSddAPR4g66ulK4oioU3hAWi-xJwAbOj8YfpOl_wiq_W1gj9ChpuMAN8w8b7D1wdaRpxIaIMGuU8vG4zWFhkhiB8yyN_3btE3X3ejqPtCxGTv5hgG5dw0dai7K1evfFnHQw34avXqQCh3vF-Zaam0pjOAcmmNAP92aLTzpCO24o",
+   "trecho": "Antonio Hamilton Martins Mourão, do comando Militar do Sul será transferido para a Secretaria de Economia e Finanças do Exército, em Brasília; na prática ele perde o poder de falar para a tropa."
+  }
+ ],
+ "busca_ok": true
+}

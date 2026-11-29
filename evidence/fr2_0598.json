@@ -1,0 +1,21 @@
+{
+ "query": "Biden acusa Amazon evitar pagar impostos sistema tributário plano 2 trilhões infraestrutura | Biden acusa Amazon evitar pagar impostos sistema é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Biden propõe US$ 2 tri em investimentos à infraestrutura nos EUA - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHObJl7amMjGzIKaIxGg6ryz1vQfskL8hMuQeqxiPo588L_3tCiD8Ykn2V0P3TkNlcgwnv8EwF1L92c6J9WcGa7ryhfI-G0I9BzNazhFZ92v_rSlp-D_jHe6GD4xhbkP0wCAUrWto9kQxXTJbjL1vTVREfofGdZUYSo00nRJzYBYHm4bO_HfCJNxNQ=",
+   "trecho": "O presidente americano Joe Biden criticou corporações que exploram a complexidade do sistema tributário para evitar o pagamento de impostos e citou nominalmente a Amazon. \"É muito injusto que grandes empresas não paguem impostos\", disse em seu discurso desta quarta-feira."
+  },
+  {
+   "title": "Biden divulga plano de infraestrutura de US$ 2 trilhões e grande aumento de impostos corporativos - 31/03/2021 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVsYAUV-kq0vQbJdhoMOR8RAd-Ojh_IOChQQEFZUlViZzB5RgRlGHL9F1KV_Ly0oyiTeugMpvkmUXDAmg1tab8JMnEBWrwdRv0YMAFKjChs1scnHrRZpfsZ2DS5WZCq8z-4gGNXLx4fBpzhdnKGtz128twyI8-9wj9COBka7bDv7YF7IdqOyfw5OyJ8_tM-a9DOvvEZ2J4C3OtSF8Qx38gir1mxGNPKc0sRh5KQhEhCBEWZgdAMUX3uDuiq00adXM7N_CzsuPjnbSJ5A6TP8__",
+   "trecho": "O presidente destacou duas vezes a empresa Amazon como uma das grandes companhias americanas que \"usam várias brechas legais para não pagar um único centavo em imposto de renda federal\". Ele acrescentou: \"Não quero puni-las, mas isso é simplesmente errado..."
+  },
+  {
+   "title": "Biden em cruzada tributária para financiar projetos de infraestrutura - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYDejwCTH-cSsZMVjhNvbqXnWTJb6tAkBNcOBgPNh-Jk_xWKrT1WgBbxRHO0k5tOEeFBD7jY0MiKWNAjI6sRdC-Ae9wNOn-pSgyQf5KjJTkFEARf7Bft4SzXKSmFniDjlRkieuecwZcMZpO3PT5JC0AdXo4EGRTeWIqtFagqivgsICbuGVl33T_r9v0jiskCUpJqoJ_FvjUDj_nFfj9uxxql9t6DzpX3KMzPPiwh3tlW6Ek82zyEbd_pjUbP0ZzY9lG81Hm4CCinH867JunjZttI4ggdKEEoH-MgMjgkvnGg==",
+   "trecho": "Para financiar seu ambicioso plano de infraestrutura, o presidente Joe Biden quer aumentar o imposto às empresas, uma medida que tem sido criticada pelo setor empresarial, mas não deveria afetar muitas empresas que se beneficiaram de cortes de impostos acentuados durante a era Trump."
+  }
+ ],
+ "busca_ok": true
+}

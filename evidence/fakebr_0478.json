@@ -1,0 +1,21 @@
+{
+ "query": "padre rebelde ignora Donald Trump cerimônia religiosa mídia brasileira deturpa fato | padre rebelde ignora Donald Trump cerimônia religiosa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Trump exige desculpas de bispa que pediu misericórdia para imigrantes | LIVE CNN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCYrYu5tW8jmYgpLBQAE6Pl6o0TriAKCp_T-x5cI-Ns8LcuebGsoqXE3tM-x1YAo-B7Hz0EzhcRoi2ZSbGVN15cfdAyShzROG24BJaAHb4z0LKlAysLA4D2YznwImie4O0EbIenao=",
+   "trecho": "O presidente dos Estados Unidos, Donald Trump, compareceu a um serviço de oração na Catedral Nacional de Washington na terça-feira (21). Na cerimônia, ele ouviu um sermão com um apelo para proteger os imigrantes e respeitar os direitos da comunidade LGBT. Trump exigiu que a bispa se desculpasse pelo sermão."
+  },
+  {
+   "title": "“Não vou me desculpar”, diz bispa que pediu misericórdia a Trump | CNN 360° - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJlLakNqaPsBjUpTGWauty1x_XYL19jRPyDU34UN9k-N_tv8RMt5VV9MnjJ0HY6ftbyLkht9afnlRQWzgjTpeesGCex-dtjAqkvY-Yh7SlrglCmY7EKlXi-X38FZuwhvv4fOKCOCo=",
+   "trecho": "A bispa episcopal Mariann Edgar Budde disse em uma entrevista que não irá se desculpar por pedir misericórdia ao presidente Donald Trump durante uma cerimônia religiosa realizada na Catedral Nacional de Washington, na terça-feira (21)."
+  },
+  {
+   "title": "Donald Trump participa de cerimônia religiosa | BASTIDORES CNN - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbzGAS8vpBCBuPYPbXJBIyZXtZrG3Xw0LRFzLKhefiBw84Ex3F1GovCgG9oelzMxO_zlfSHckG_wii514PWkBzM8ggVVjCc4T4Ffw4u-F0GBjxLcIAco103RJS7WM8BQzoMYv_TvI=",
+   "trecho": "O presidente dos Estados Unidos, Donald Trump, e a primeira-dama, Melania Trump, participaram de uma cerimônia religiosa na Catedral Nacional. O evento faz parte dos ritos de posse para a presidência."
+  }
+ ],
+ "busca_ok": true
+}

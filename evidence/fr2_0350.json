@@ -1,0 +1,21 @@
+{
+ "query": "Covid 19 5 estados sem mortes Mato Grosso sem casos Ministério Saúde | Covid 19 5 estados sem mortes Mato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Covid-19: 5 estados não registram mortes e 1 não registra casos nas últimas 24 h",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKmeDbimzuF8XK7ju0sDowxAmqH-3Y1Dsqhp5yU7zPsnEXZc_SIEd_wXQvYMU_BM80lP8AtjifYlBjrsvzdjWzl0zJVNKSAJTqbQ9Ns9iQk6ornWx8FluaHy-CZ-s8ltJA2rBa77phf6Z_pffN0gjebeHjr0kKe1cuTRqqFnM4rnM1k1iMr9sP0dYmMGJ8LId3kpIvqFEHEqIpYFSIjYn4xGcE",
+   "trecho": "O Brasil registrou 187 mortes por Covid-19 nas últimas 24 horas, de acordo com o Ministério da Saúde. Neste período, cinco estados não reportaram óbitos pela doença causada pelo novo coronavírus: Acre, Amapá, Amazonas, Mato Grosso e Rondônia. O levantamento realizado pela Agência CNN mostrou, ainda, que o estado do Mato Grosso também não registrou casos no período."
+  },
+  {
+   "title": "Mato Grosso tem mais um dia sem nenhuma morte por Covid-19 - MidiaNews",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSXDOdiR0NQs4rKZRWpY5BU1Zv3JMhaWaPnKDEr2OMmH-fp2TkIe8gf9nXVE-90gSaTZ5YHmwqe2gIKzyMLU1-hw6KJtW4LUWNOM4rxu3F-H-l27RLNlunhKl3KY3wEz3r1fbhJ2ITcMATn704jtBKm54x97QlB9NW5n20DCfMl753uGWraJ4aLjU-RqC2wYoeRB-_7M20YfjATZbNvwHNyzZo",
+   "trecho": "Mato Grosso registrou 445 novas confirmações de casos de coronavírus, mas nenhuma morte nas últimas 24 horas. Os dados são da Secretaria de Estado de Saúde (SES-MT) nesta sexta-feira (25). Ao todo, já são 723.909 casos confirmados da Covid-19 em Mato Grosso, sendo registrados 14.852 óbitos."
+  },
+  {
+   "title": "MT tem 65% dos municípios de MT sem morte por Covid-19 nos últimos 7 dias | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCyHr30CDLvA5zu6aBatAB1dsX70kebD2BS_N2iNR0LnNZkfp8Xu2kEnVxhXK3JQ3ZQj3g-9BzCag4EMMmZ4ohb7c-BNoi0KtLOIcdE3ZuWe76RMd699poyCN6O5tuEZT3iC7AQvvkbBOKfMaout5QzvLba9KdfFJsofMbfOtbC3FeGSI9UVlkWY5iHMjk5bXYoxXh6vJkoyjSeVqEpVcSPcafpxdQI4eAd1HpNf8kVPIA11V8e0RafaLAWTMzsXeXNvTn5-Few==",
+   "trecho": "Em Mato Grosso, 93 dos 141 municípios não registraram morte por Covid-19 na última semana, entre os dias 17 e 23 deste mês, segundo dados da Secretaria Estadual de Saúde (SES-MT)."
+  }
+ ],
+ "busca_ok": true
+}

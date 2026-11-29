@@ -1,0 +1,21 @@
+{
+ "query": "Lula incerteza intenções política econômica Brasil 2006 2014 modelo intervencionista centro direita | Lula incerteza intenções política econômica Brasil 2006 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A política econômica do governo Lula: uma avaliação crítica do primeiro ano de mandato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3SoTkJBDvPB8me9rx9rDva_csU2G-myiekO-VPX27V2vT5KMyMv5clICIeVOVqWuo7kS8xZOPjU5ifnGQtMHEImq9YpGPUXH05bzHskFzSitS3RxAdkrpFl8VG160a4fYtE4od9wc6xoSZ5nqJUkiuIVJAT2BfgHxBtLPhq16p_5OGJ-IsMkVSQ==",
+   "trecho": "No texto, procura-se fazer uma avaliação crítica da política econômica adotada pelo Governo Lula em seu primeiro ano de mandato. Discute-se, inicialmente, a perplexidade que a mesma provocou em um significativo número de economistas críticos da política econômica anterior, que esperavam ver as propostas de mudança apregoadas pelo novo governo se materializarem também em medidas concretas da política econômica."
+  },
+  {
+   "title": "O Brasil de Lula",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV-RZym9Ttk_yvXObpuSwClMrZ3IDSbVMGodOAqwOqXzUoPLk4SQg1Sz4IV2HlVU5YHzklLmHLghqNOIJJWX00WpyzAewF4ejWfJh1-OaOV7dx3jrzL2TQ-lnpyTQh2vC9pRLZQzW8Ch7fcAhfpEZHO3gaQ9MtJ4Rv",
+   "trecho": "O artigo oferece uma visão panorâmica do governo de Luiz Inácio Lula da Silva (2003-10) e analisa a trajetória política, social e econômica brasileira nas duas últimas décadas."
+  },
+  {
+   "title": "Assessing the economic policies of President Lula in Brazil: Has fear defeated hope?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUbiA8SG02NWt9b8k1aQRKindatLDf_8Yjfcwzt5EAADqG-RZqlFwAGGvDWn_2odyxgzO3uo0-zU0rPmINMlRt6OoOvHxlE2M_nuDVoUwIFHj_1n78PLbv2tF-u1veRkQ5fEBDKsIaA9VcFelAYSSGdRmTiNdRLfgz5Y_dKCjH_flTGbwFvFGNJT6HKBd_JGkWbYsEpVUQe-kXIDoB8IK06dQy-_4=",
+   "trecho": "This paper seeks to assess president Lula's economic policies and their impact on the Brazilian economy. These economic policies turned out to be surprisingly different from those that most members and electoral supporters of the Workers' Party (Partido dos Trabalhadores or PT) might have expected."
+  }
+ ],
+ "busca_ok": true
+}

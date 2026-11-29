@@ -1,0 +1,16 @@
+{
+ "query": "PF investiga prisão preventiva Dias Toffoli solta Paulo Bueno discorda lavagem dinheiro | PF investiga prisão preventiva Dias Toffoli solta é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Juiz diz discordar do entendimento de Toffoli para soltar Paulo Bernardo - 29/06/2016",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxRBSkOKo8HpjZqV-hCASt_FziQ30EN85LlaSAzA1jfgV8sV0rj-hv1MU_NFjVrB3_z85lH52c92_HwsDHTONTs9W5AQmxOGwqgv1_UjGh67BvKNFXnQYPBUV2Y9RtKD7BF03Bu8lVfN16KoL0XepExaw8xeMyPwpeQS4QwC_8VRJ_E7QiDYejwRUTuLge0GcW4im9uF9lBJUjL7tBeUMniKmTk2SJla6QkQp7GDGSb8q_1dGrehJFekNyJ24=",
+   "trecho": "Em 29 de junho de 2016, o juiz federal Paulo Bueno de Azevedo criticou a decisão do ministro do STF (Supremo Tribunal Federal) Dias Toffoli de soltar o ex-ministro Paulo Bernardo, preso na Operação Custo Brasil. Azevedo afirmou que discorda da posição de Toffoli e que há elementos que justificam a manutenção da prisão, especialmente o risco de novos esquemas de lavagem de dinheiro, já que a expressiva quantia desviada não foi localizada. Paulo Bernardo foi acusado de se beneficiar de propina de contratos do Ministério do Planejamento, com investigações apontando o desvio de R$ 100 milhões."
+  },
+  {
+   "title": "Toffoli manda soltar Paulo Bernardo, preso na Operação Custo Brasil - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc6tnKZpAZBb6PLSODoQWWDuso9P68KqWz7r9b_8oOPNJy0o_U6VNuxAz2Xa-D8-M6L5ID7wPg4sblrIw0AoOB7HGCxlDl6BqyWfOXuHS6m7mRdt4ayFMoH5T-VJg3dJYL6wrTvcXtNYrVe--1PWUdDRUpjbIDcVYdRTHOCazaVMVoOueRF103WowMgiZyDMJ4p-bgw1EFyKhSZ-Z7JQnq0c7kv54U5am0OhDJMM5XqQ-JLighrA==",
+   "trecho": "Em 29 de junho de 2016, o ministro Dias Toffoli, do Supremo Tribunal Federal, ordenou a soltura do ex-ministro Paulo Bernardo, preso na Operação Custo Brasil. Toffoli justificou a decisão alegando não haver elementos concretos que justificassem a prisão preventiva, considerando-a um constrangimento ilegal. A Operação Custo Brasil investigava o desvio de R$ 100 milhões de empréstimos consignados. O juiz Paulo Bueno de Azevedo, responsável pela operação, acatou a decisão, mas expressou sua discordância, apontando que o dinheiro desviado ainda não havia sido encontrado e poderia ser novamente utilizado."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Flamengo vende dados torcedores empresas apostas sócio FutebolCard ingressos | Flamengo vende dados torcedores empresas apostas sócio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Flamengo apresenta plataforma própria de venda de ingressos | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5OetevmaXjzyF10y3KwpxNPbBG8F27fnP6YFsz7uRb7w5VmZR_pHFDKG7MUGAEpf_pDN2TDRkt4WM_nc3vvMMBheWnvvCBICk223TZDDz_RBbhXRVKTXQ0CBAVhr_er5cqbKHHa62DxQJEGlquZMcdLQGkrjKjdqDgHAxuDx1q-C-wFGhys07IXS0AoZbp-teIWI1Q0btLof6fjIJ9LODnLeDfSOHzElaNI7Ieg==",
+   "trecho": "O Flamengo apresentou sua nova plataforma digital de venda de ingressos, que promete facilitar a vida dos torcedores com uma experiência mais ágil e interativa. Desenvolvida em parceria com a FutebolCard, a plataforma oferece recursos que vão além da simples compra de ingressos. Além disso, o sistema conecta os usuários a outros produtos e serviços do clube, como o e-commerce oficial, o Museu Flamengo, o programa de sócio-torcedor Nação, a Flamengo TV e o Fla-Prêmios."
+  },
+  {
+   "title": "Flamengo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ9kKKcOcE06qSItIh92qsj_67diFd3C8GTCMvswDzBVRsEPRyETVhcM92pfZf_FZhyOvPGn0Z69BwLRJGSzOJlW8TCLfuJVVF9zg-vdfYo0g6JhelpA==",
+   "trecho": "Site oficial do Clube de Regatas do Flamengo. Compre ingressos, junte-se ao Nação, acesse a loja oficial e acompanhe as notícias do clube."
+  },
+  {
+   "title": "Sócio-torcedor do Flamengo bate recordes e Maracanã se transforma em máquina de receita",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFwyVcmeXIhh2DP8NPphyHC_wKEGP-3MLzIImsjxyG52ODcDJwa7O21IUsI2M4cXWHXbVzL54xRF2f3ps15jl3IBCErhj6O8JVxWWg2oifZ9zMWGbMGdJkoj5yATVaE5cfcLlrjAhftBsc8swHqq6CSCiHHVZzqmz4NoKtr3RsRV11YrhzLE230j_bQHCLSVR-VjNFnjOS436yiYwV8_PMoZ1h0OqQLI2cBxhzAA==",
+   "trecho": "O Flamengo encerrou a temporada de 2025 com números de bilheteria e sócio-torcedor que ajudam a explicar por que o clube vive um momento de supremacia também fora de campo. A diferença está na forma como o clube passou a tratar esse ativo histórico com método, dados e planejamento."
+  }
+ ],
+ "busca_ok": true
+}

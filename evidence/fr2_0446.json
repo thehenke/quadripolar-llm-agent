@@ -1,0 +1,36 @@
+{
+ "query": "post enganoso Facebook grupo Bolsonaro acordo Mercosul UE 2019 negociações paradas | post enganoso Facebook grupo Bolsonaro acordo Mercosul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Post usa notícia de 2019 para parabenizar Bolsonaro por acordo Mercosul-UE, mas negociações estão paradas - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGb_OnfDoJJV4YsvXH2pVcV0UGxPzlI9kc_bTEOzD6qNkWnDt5V2dZO8pqwpwIPeDjYYrdijfCIglKi9WINynHG4jFAu6_VvhtEsh0YhiG7K2SrIG31pFs6OyM8AbVBuzhlnh3_V8c0IabgUDH6LfJr4ALaHelDndKRRI7FxUyNhY7dHifeO4AubL-qfm1uOrzbNOycevzHVH5e8UWIS-uLL939FbYPGtQc__nUPm-L1Fwq_ndICTrKXT9Lx_MoXnM4KWgRj5zu0Uv25-EAF7upQ==",
+   "trecho": "É enganosa uma publicação no Facebook feita no dia 9 de maio de 2021, em um grupo de apoio ao presidente Jair Bolsonaro, que utiliza manchete de uma edição impressa do Correio Braziliense para parabenizar Bolsonaro pelo acordo comercial entre o Mercosul e a União Europeia."
+  },
+  {
+   "title": "Acordo entre Mercosul e UE fracassa e negociação dependerá de governo Bolsonaro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXXC3CH1fp7WMWLehLjxLk-b9jb_ZgqEnB3F_SwnEZBkHDtz4jVlmQA_HC2IohxDLcsgjBsw-UDxguY0LLIHYG7UBlI4ZroTtvrjJZXp-an8yJGxRLzB3YsTOyHX_ImqBL08cjbVPyQHgKQkn5Qm7tpGLOozMy5aB_8KIXy0YblAT_fewVu3MelOPWVj9L42NcOoXCs6hE75QP7AZXk7h2db2ccqKJNg==",
+   "trecho": "Terminou sem qualquer tipo de acordo a última rodada de negociações entre o Mercosul e a União Europeia. Na ausência de uma aproximação das posições entre os dois blocos, um eventual acordo fica adiado para 2019 e caberá ao governo de Jair Bolsonaro tomar uma decisão sobre o destino do processo."
+  },
+  {
+   "title": "Por que o acordo Mercosul-União Europeia não sai do papel um ano após assinatura?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCsy_5VfVoCee6GfwjoYEGL2IsAYWrt6psLjAnHRNz-zSKlaCmCily0-7uM8EhTF4JXbU7bRbTKAp93RSvbaEOmAKjK8-B6OV8e16Uv0uJzModpQIoOWnneOVmJ0WiPPLRyFS5s34=",
+   "trecho": "Depois de 20 anos de negociações, o anúncio foi descrito na época como a primeira vitória do governo do presidente Jair Bolsonaro, que junto com os 28 países que formam a União Europeia e os outros três membros do Mercosul assinou um tratado que atingiria uma multidão de cerca de 750 milhões de consumidores. Esse vai ser, se confirmado, o maior acordo comercial já celebrado na historia do planeta. Mas um ano depois, esse acordo ainda não saiu do papel. O que aconteceu?"
+  },
+  {
+   "title": "Facebook suspende páginas de fake news - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQTLk_GZKaeMOOqiC6WNoVyLICYk5PeH-05FI06BCo4LnpaVwMIkkHEcyvq5scz6N241tlciSfmgL9DcT7q5Lv3MXniOOfxQmc9EJreKJyLYDhmMnIOeXzmTWy3o6rKFDqSnnAPR4=",
+   "trecho": "O Facebook suspendeu nesta quarta-feira uma rede de contas que a empresa disse ter sido usada para espalhar mensagens políticas de desinformação por assessores do presidente Jair Bolsonaro e de dois de seus filhos. Segundo comunicado divulgado pela rede social, as investigações envolvem \"comportamento inautêntico coordenado no Brasil a partir de notícias na imprensa e referências durante audiência no Congresso\"."
+  },
+  {
+   "title": "Das 123 fake news encontradas por agências de checagem, 104 beneficiaram Bolsonaro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlUQqXvPp7c7RV4fudu2QcciCPyaADSa1nmKV1HSZ6laJXOdu8xAFLGtEbkJEhWx2WYRi9-Y_NxE6voad-ebe_RtG6DyOGQdbMMGPQFQpsZj8rl1n18iHz4daKVDFk-dpbLFoePEkABvJz9ebJ0Psso5AepPt_UKxVy-tVHp7uaQby7cv16J02k5nNKvdqCdsOJI7QjbSHy1Ki_3GI8REbnadE6QPMDafmuxC6_pAkCfZueUnL9qrXTWXMqjr3",
+   "trecho": "Em cerca de 70 dias desde o início da campanha eleitoral, as initiatives of fact-checking had to debunk more than 100 rumors against presidential candidate Fernando Haddad (PT) and his party. A survey by Congresso em Foco shows that, in total, 123 fact-checks of rumors directly linked to Haddad and far-right candidate Jair Bolsonaro (PSL) were debunked since August 16. Fact-checking agencies Lupa and Aos Fatos and the Fato ou Fake project, from Grupo Globo, had to debunk at least 104 “fake news” against Haddad and the PT and another 19 harmful to Bolsonaro and his allies."
+  },
+  {
+   "title": "Senado - Que tal mandar este post para aquele grupo de WhatsApp? Existem sites especializados em investigar e desmentir boatos. Dar uma olhada neles é um jeito de não cair nas notícias falsas da rede. Quando se tratar de \"notícias\" sobre aprovação de leis ou atos do governo, vale a pena sempre conferir nos sites oficiais. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbvGnPz_roATeO3F1v0VC_Gd2XB4IBqHcCsP7SokINsgAcnWQG0YySxlwGhK28FcxhqzzpgvphcZUXrpx-aMAA55obDP9OHZbT7NpidDLX_kazU4OYvJ-OadyVMTEtQZOD_mWA8Z5k7xywLiK_eDy8xXBwSe-OoGqISEktcTUMiu9iB-4kCJBSiLEPuBSJugOJEjOR3knDq8l3YUekgkFXq5ArQZo3It_lDx5h5-AjHNW9F1fdl-Y02dQaR7WsDdZGhCq7bT7XEwKrt50=",
+   "trecho": "Que tal mandar este post para aquele grupo de WhatsApp? Existem sites especializados em investigar e desmentir boatos. Dar uma olhada neles é um jeito de não cair nas notícias falsas da rede. Quando se tratar de \"notícias\" sobre aprovação de leis ou atos do governo, vale a pena sempre conferir nos sites oficiais. O importante é checar sempre."
+  }
+ ],
+ "busca_ok": true
+}

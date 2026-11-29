@@ -1,0 +1,21 @@
+{
+ "query": "Lula candidato povo baiano 10 reais pobre PT organização criminosa nave mãe | Lula candidato povo baiano 10 reais pobre é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que Lula disse que PT é organização criminosa e que é possível comprar voto dos baianos por R$ 10 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEWzCuZoN2t_s810M855ELnzwyB_mMyL2-x---Zn13mylHnzUS0M__XlGGv7WMpdEZhYBB5lyJ3_smEbFqivt8A9a5tMVYjTBUWPRDT9BD2W74IAcHb2eoxv9nX6WaBDyULhgyB8njok3VBvu3v1XYMWkO0E3cp6A3Tlnna_DiIeTaD2YK9YzPkPFKeZw7PssSE-728cYAuQGy_3QL6Ai_kAY8ARYOpbjFs1ygS-T5ZoMeA53WJdo3HWJFZY4cdDQvsTVe8BlwQc3CDYqdYv6iKNX3XSq3B-zx_KMIeA==",
+   "trecho": "É #FAKE que Lula disse que PT é organização criminosa e que é possível comprar voto dos baianos por R$ 10. Entrevista antiga, feita em 2017, foi editada para sustentar mensagem falsa que circula nas redes. No vídeo completo, o ex-presidente, na verdade, descreve como a força-tarefa da Lava Jato vê o partido e diz, no fim: 'Essa tese não se sustenta'. A frase, porém, foi suprimida da versão viral. Parte que fala dos R$ 10 também foi tirada de contexto e colada a um outro trecho totalmente diferente."
+  },
+  {
+   "title": "Anti-fake: é mentira que Lula teria falado em comprar votos de baianos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTmUUob6vOvpC3Ar8z54CkL5MBW4Yc6bTAhosVXOcptVHPVyFbv0DuqOts1ayfOSIVIc4GigQn6T6cJuYu9oehpiawELJzoOamkDEkWMDdHmyGDK11BWAOaIE0qRkevB2DrRfrMRj1SWUKpmg035JXF0BQj8X0psGG_GgY0zCKi-61zHgLfxDGFwwH0TFJIuVj1w==",
+   "trecho": "Anti-fake: é mentira que Lula teria falado em comprar votos de baianos – Partido dos Trabalhadores. Diante do insulto de Bolsonaro contra o Nordeste, a direita manipulou um vídeo de Lula para dar a entender que ele teria falado em comprar votos de eleitores baianos."
+  },
+  {
+   "title": "Não há registro de fala de Lula sobre grão de arroz na mesa do nordestino e de comprar baiano - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENAUd74jKh3ozZQQ10bT2oj6uGn-b_YRVntkYL57BqqThcpXewZNGURBpgd4HvqtoIYsgiub8OA3wpKdRY4Oeg5o-hI5CpWD2M6-TtWtLBUODakoYFQUXx_qLU3q_pINuNpq_al2Wxzc8dCsjq9Q4hKW1l066m1ldc1GE9lp62rImNPzvWMD5QjZOevqWyLJfi1qpXcNPPqIER8Y4x3B9DxzbdHGUw5I0EDQQaViDKlg==",
+   "trecho": "Publicações que atribuem duas frases sobre compra de votos ao ex-presidente Luiz Inácio Lula da Silva foram compartilhadas mais de 34 mil vezes desde, pelo menos, o último 30 de maio. Entretanto, não há registros de que ele tenha feito essas afirmações. Uma das frases tem origem em um boato desmentido em 2019 e a outra se trata de uma distorção de uma declaração feita por Lula em uma entrevista de 2017. À AFP, o Instituto Lula negou ambas as declarações."
+  }
+ ],
+ "busca_ok": true
+}

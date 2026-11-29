@@ -1,0 +1,21 @@
+{
+ "query": "health care spending increases state budget contribution | health care spending increases state budget contribution fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Healthcare costs adding more strain to state budgets - Bond Buyer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv05E6K9uHkPig_sRdDaqxg8IboylHBerRZDEv1eEmk1ffuJ9KlVE36Tzik5K4NyTav9PQSuxAvHcAYmb5GxkSWYUJJOpgQ-YM4p9CFkeWSO3phYPPVR6PWjD5Uoy7GrVbjp3fwPilRfZ6f7a3i5LyvWaX30MiQa6zN9TXH9be-BBOpJAtRZgPwn4mUEs5",
+   "trecho": "State budget writers are under increased pressure to allocate resources to struggling hospitals as the effects of expiring health care tax credits leave more people uninsured."
+  },
+  {
+   "title": "State Fiscal Conditions: Context on Medicaid Budgets for FY 2027 | KFF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPalY49qf0jUhugYv9qQXFdsR35Q1joiUOHwYo9TrDmfRVebUGoYbFQHSndUQzJk0p2WQ1vv5reWYYJkeQ-xGZ7y0gO8vLLKVdwc8gAbk6lf_h-fbZhw845uD96Pn-eOOCLNJ6e6eKlSF-M0JUJ5Fhl2Jsjm-nizX5Nh8oAPWAEZnhGWxfG48F0b3LumIybahcjdTs3BX7mg==",
+   "trecho": "Medicaid is the primary program providing comprehensive health and long-term care to one in five people living in the U.S. and accounts for nearly $1 out of every $5 spent on health care."
+  },
+  {
+   "title": "Colorado state budget deficit grows to $1.6B as Medicaid costs soar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3ooRO0AT0_Mqjxf_bIG76iuAhlV4MlwaZGuHteRrGRz7FJeSqwVW6a_mhACeCgQ10OlxFFnT33CaTLPap3_A0ezMtg_KfBrwTLZVXkxjKyWCQnklplQzKbm7RGwRXPezxP-Me8a7N1Us6KEfLX3eYJ_Yz5EG6FwaO8ZXARknsSmNfnSntF3Gwt9LSAUT0I3esninTfaBb1YlClg==",
+   "trecho": "The driving force behind the state's budget problems is the unrelenting rise in healthcare costs, which have steadily outpaced the Polis administration's expectations in recent years."
+  }
+ ],
+ "busca_ok": true
+}

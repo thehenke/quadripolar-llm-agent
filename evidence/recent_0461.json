@@ -1,0 +1,16 @@
+{
+ "query": "operação desmatamento ilegal embargo 100 campos futebol ES autos infração R 656 | operação desmatamento ilegal embargo 100 campos futebol é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Área desmatada equivalente a mais de 2 mil campos de futebol é descoberta - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ3qOzZngF-CopoHRRL1Iphp6lrbMTGgCZnvjlGozGctAl2-0JRlykE9qoLc-mUgFM4Ga6u-Gqe-ArV_nLIMBsNP9fl9cLUts3gBDf2XsG1XdciyFiVjlbEDh7gYcDMFDK9BRn6pCSYat0H5HCwERtkP63CI-Hi-VdFaAXZXjMSUzVyXfXnQJai9nSAHBdejlV-jJZqMY1wMR5oKAhQveIGYULqXfqT8WDQbttiLez094XTJMo=",
+   "trecho": "Ipaam aplicou multa de mais de R$ 5 milhões e apreendeu materiais usados em desmatamento ilegal no Amazonas. ... O Instituto de Proteção Ambiental do Amazonas (Ipaam) divulgou na quinta-feira (2) o embargo de mais de 1,6 mil hectares de área desmatada ilegalmente, o equivalente a mais de 2,2 mil campos de futebol durante a 5ª etapa da Operação Tamoiotatá, maior ação de combate ao desmatamento e às queimadas no estado. A ação realizada nos municípios de Humaitá, Canutama, Lábrea e Tapauá também aplicou multas que somam R$ 5.189.697,50 e apreendeu materiais utilizados nas práticas ilegais, como uma motosserra e uma motocicleta."
+  },
+  {
+   "title": "Área de desmatamento ilegal equivalente a 250 campos de futebol é embargada em Moju, no PA | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoy-kyBGHxmGucXLTbgIJexzmMnn2kJ7IN0BmtHclTzKYrbb4xbsWSQMzjlbUBkC4HLi9TaGkgOg4omkHH4lFB5Kjm98q0kMqASfZUSOo2d-N5b09LGuVYXBdop2Dpudfiz1qA4AE_M0bpf_QC59Mbh-zk2ZHOjZhGBxheMWmhiyboUGP-QiGEKMQnRK3k6WLlNv0LU9r9YP8jC8BEKu45DUTdGHfSKHqy4OUmWuF1PcZ6CPZpUPzZqAv3lNGPV9zo0Gjt6xxw6pWLAg==",
+   "trecho": "Responsável por coordenar a atividade ilegal foi preso e pagou fiança de R$17 mil. Dono da fazenda não foi localizado. ... A Secretaria de Estado de Meio Ambiente e Sustentabilidade (Semas) divulgou nesta segunda o balanço da quinta fase da operação Amazônia Viva, iniciada na última quinta (22)."
+  }
+ ],
+ "busca_ok": true
+}

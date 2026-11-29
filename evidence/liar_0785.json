@@ -1,0 +1,36 @@
+{
+ "query": "prostate cancer survival rate United States 82 England 44 socialized medicine | prostate cancer survival rate United States 82 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fewer prostate cancer patients survive five years - Cancer Research UK",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVKeO8kErSaHQSUZEtUyoAXXH6W4iKj25VOA8GuhJKmrHpSgTOJY3-QnivWdKDE0axr-VGqi_F-nPxKhmhz8_DzueqZv1fT2d4xnS_G6BESukFvwhwGuUI3-HWE8uRA-yv1d9SrWJ14ufk6-NfguClSBzgUBJPBWNVf5pzEjW80xXTfXoKe4j98MzrtOrEy6uFinbxsFxWWD3ohsrf0GrQY5Ty",
+   "trecho": "A Lancet Oncology global study last year found that 91.9 per cent of Americans with the disease were still alive after five years compared to just 51.1 per cent in the UK. On the face of it, these figures are indeed valid. They come from the CONCORD study, which we helped fund, and compared 5-year survival rates between many different countries. But just comparing the US and the UK, and saying that the bigger number is 'better', misses a deeper truth."
+  },
+  {
+   "title": "Comparison of the treatment of men with prostate cancer between the US and England: An international population-based study - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE-80pMyH4J0WFAEA2wRWu29OrzJgIyr_811KAkTzLUEC2Qfz60P05Mu73IwDUbhSdLWMGeLRS_FE-Q3aMFa4N696MKD_kl9fzyMgiFKSHi5XY0dIsxmCNg3QqzdehK55D2G0c",
+   "trecho": "Treatment rates were higher in the US compared to England raising potential over-treatment concerns for low-risk disease (CPG1) in the US and under-treatment of clinically significant disease (CPG3-5) in England."
+  },
+  {
+   "title": "The US has better cancer survival rates than the UK, but it's not that simple — Quartz",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9D6DpfujI4PJ10RzULcDPv7U_QF_AgZTqBOrG4W2RL2nFBtksNc4oSrvp_WhypiPyt5YmBhDYPjjzJz4S4lIbXKTC5QidKTjQ8t3g7aD-B5mOzcQC39bpwdXaYJvDy8dgWlR_IZKkB3_XaZqr8_c439mn-6pfiHNbC_918eV3Q2UHrAJQng3PgMMOCQNBHhDRtn8Ms9E0PFf5_OpBJcl7D7bTqhEXmlhy",
+   "trecho": "For the three most common cancers among males—lung and bronchus, colon and rectum, and prostate—American patients seem to survive longer than English patients."
+  },
+  {
+   "title": "Bogus Cancer Stats, Again - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVLIUDNjfX3u_fVjNaniRXS9iP5aePz1bsUdC092Vm-CQKgqlwKSf3mjamMaNVnh1lWVJgKwRD-BqXxcScGAD1hDJFgAwH6mBR7cMz3zKaDloDihDZzzdQQ7LHe9JxSxXkbEOd0cbweR4oV5DsXTPKspx1-0s=",
+   "trecho": "Last week, we reported that Rudy Giuliani had used a false statistic in a radio ad in New Hampshire in which he claimed that the chance of surviving prostate cancer was only 44 percent in England and 82 percent in the U.S. We tracked that figure back to its source, Giuliani campaign adviser David Gratzer, who admitted to us that his numbers “technically” weren't survival rates at all."
+  },
+  {
+   "title": "A Bogus Cancer Statistic - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF76PUVEsmp9tORN409-JUT5kiwxFFJ12I1Ny2bkEOdCSj55ZXP0V2kLiI-8VxQOdhlDeoJ-3kSUXEwtUrUwEShjue25u_KIaYEpUS3vtjs-hTo8UDaQyZqgmKW3qMZaUe80I8WUpyKTefByzczb0l-qeZ8FOI=",
+   "trecho": "In a new radio ad, Rudy Giuliani falsely claims that under England's “socialized medicine” system only 44 percent of men with prostate cancer survive. We tracked down the source of that number, which turns out to be the result of bad math by a Giuliani campaign adviser, who admits to us that his figure isn't “technically” a survival rate at all."
+  },
+  {
+   "title": "Bogus Cancer Stats, Again - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVLIUDNjfX3u_fVjNaniRXS9iP5aePz1bsUdC092Vm-CQKgqlwKSf3mjamMaNVnh1lWVJgKwRD-BqXxcScGAD1hDJFgAwH6mBR7cMz3zKaDloDihDZzzdQQ7LHe9JxSxLkbEOd0cbweR4oV5DsXTPKspx1-0s=",
+   "trecho": "Rudy Giuliani insists he was “absolutely accurate” to say that men with prostate cancer have a 44 percent survival rate in England, despite being contradicted by FactCheck.org, major news organizations and several cancer experts."
+  }
+ ],
+ "busca_ok": true
+}

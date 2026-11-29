@@ -1,0 +1,31 @@
+{
+ "query": "Disney Paris complexo centro vacinação Covid 19 imunização pandemia França quarentena turistas | Disney Paris complexo centro vacinação Covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Disneyland Paris Opening Mass Covid-19 Vaccine Site As France Ramps Up Vaccinations",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuUyX3Jz1qHXCtLnxzUuw0uGWY3SDTTK_45hUUbCH7u2Jal_XcuFUUhWLuMo5TNk4AakeUEC0F4ChZoBcQ8VU9uhZ8Yhq7Ove_S32FWW3I4tO2lK_zhaCfX6HVpCaDK0mnVJp8pe2xSC2AiT23ZIFpEBVeeugf0XxG3_q8PRV-9ChmCTLp3i51sgrURD-TW_gu6fst-po6yaTf5ad0xnUEMzf4mr3gXaGaA70FctRIwv_MeY8GKItMbUZmJRlGw0_oslr3gg==",
+   "trecho": "(April 21 2021) Disneyland Paris will become a mass Covid-19 vaccination site starting Saturday in partnership with local authorities, the theme park announced Wednesday, as France aims to quicken the pace of its vaccine rollout after a slow start and recent surge of Covid-19 cases."
+  },
+  {
+   "title": "Covid: Disneyland Paris vaccination hub opens every weekend starting April 24",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp_0i_K7ktWZPYzBfIwD-SWu2tH887eIprFDWxtFJJlHOYKJII58naRrWFYc8NpvjUHGGPzHFTlO89psoBOSbaWYWrJEtpsHwpfm0XN_p5TPY1o0MWhdSCHtaQvxmoTutw9_qM0p74RABJQf7NP7IO8YuV_OzCE3BsdBdXEOC0pUgCkpZZa5O0N1nDZc58kWFV_aWwIblpmmGOrAggJfgUKSlSiltSCsd1tqhOKLyMz0N3qH2YirSo-7LyLHu3uglAjnihG6ZsGpY=",
+   "trecho": "(April 21 2021) Seine-et-Marne first vaccination hub is expected to open from Saturday April 24. It is one of Disneyland Paris hotels – Newport Bay Club convention center – that has been transformed into a giant vaccination center, where a thousand people will be immunized daily."
+  },
+  {
+   "title": "Disneyland Paris to be turned into vaccine center - Anadolu Ajansı",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVwm9iPzSYhHrCH2znQI7HO8VwyqYXcsoPK9r9X_8rxyu_ujUq8XjnKUK_3CRfgIPnLqhW8VQMz8iWy3OwkW_JPnsymVlROHkkbcBgSvN73wD5FJSNdgBmBRetFIbE4BK6P2e8dmY6rM1Lr3EShgEulLaQatmZPK5l9xeurVfPy1390Pum40rs6ByC5V6kB3mOw19l",
+   "trecho": "(April 21 2021) PARIS. Disneyland Paris, the beloved home of Mickey and Minnie Mouse in France, will transform into a massive vaccination center for senior citizens to receive COVID-19 vaccines, regional authorities announced."
+  },
+  {
+   "title": "Disneyland Paris Opening Mass Covid-19 Vaccine Site As France Ramps Up Vaccinations",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP8vguosUZX5c9upy_lMXrHeGVnZvwW6LEHmjBpFF8cOVR0uDx5CvhzJFJkVap9_GLwiaxYLc_hOlGJLuh-cX7g53p8jD9h75v3t3w8dsO-aAFVWV-_lb6g9nBfa4-gEK-dCc_PDjsunVtG-_bZlHmqjUk4PC3sN9k96A9JNXw4ZAKhPIxaAWPdBPjRss0xg83sZjI9gYi6FkdhHoGyveitrffLa9kvfCO0eEFQ3FoiYhMV1nJUXZgBdGpoXeo3-AXpPLJvA==",
+   "trecho": "Disneyland Paris will become a mass Covid-19 vaccination site as France aims to quicken the pace of its vaccine rollout after a slow start and recent..."
+  },
+  {
+   "title": "Photos Show Disneyland Paris Hotel Turned Into Mass Vaccination Site - Business Insider",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCewocuogZ18h71drWuh0p9cGXzCAkhWvnJUu7miFufb6VnZIB9AqazFtjphccZikKLzXAGuBSAgE8C9qk49owuV_-t_NXEYVC0hoHu0rX1gXthyJr3Or2QHb4ap8eX4m_YaSkML3bEdeUt5xa1p3_t58Z5qJgW5IdQ_5v9bnwZYICJqCTWqrz3m1EIbt1SMNCwW4TuOXu",
+   "trecho": "Pictures show how a Disneyland Paris hotel has been transformed into a COVID-19 vaccine site."
+  }
+ ],
+ "busca_ok": true
+}

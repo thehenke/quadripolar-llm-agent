@@ -1,0 +1,21 @@
+{
+ "query": "democracia coca guerrilheira presidentes Lula Michel Temer judiciário Brasil mídia Polícia Federal | democracia coca guerrilheira presidentes Lula Michel Temer é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temer diz que Brasil demonstra que a democracia é melhor arma para combater a corrupção - 14/04/2018 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZgZUNxshj6qY6_F_qWAz8cBSuy2FoWY_yElT9g6kGV-D1Hd6AvOcd9YWHejzMuNpfq6x1KFOi_2rxD5C21vSbeqjVjWsjM7kh48qgGvFSfdPXbMNTGwgmYVf3AwbEsKefVKRnta8X-iuT6VDwEVjdD-rgVltvd65dowkNn9VdChssMqXbQ5UPWgpjSxkbggwcoXs7TVfl4GiEN71fBhXsK-HrPymes1Sd_V_hmo-NFUc5kw9YP6-ifvePf37fwz_Ts560qg==",
+   "trecho": "O presidente Michel Temer, investigado pela Justiça por acusações de corrupção, afirmou que a experiência brasileira demonstra que a democracia é a melhor arma para combater a corrupção. “O combate à corrupção é imperativo da democracia. Democracia é a melhor arma que temos para fazer frente a esse mal, é o que demonstra a experiência brasileira”, discursou Temer na Cúpula das Américas, cujo tema é “Governança Democrática contra a Corrupção”."
+  },
+  {
+   "title": "O ex-presidente da República Michel Temer (MDB) fez um apelo à classe política e à sociedade, defendendo a pacificação no Brasil e a redução da polarização extrema. Em evento públic | Jovem Pan News - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMsP2ZFl6UlA150d_HQN5LcTV87YsbJ4PQhaSuON4minSLDpWK_IQPlyaBl8yOxmCMeEaPr4EgaVO--sYZBJWtu2C3j9qiL5YL9x_utFGLCRW_5zw65r5n4edcpiMyJZFzKeh1Un3ag4fLMyI6eL83H4eAeQrokhxgNzCaM9c0omepXL4EepyE0yDgtxLdHAJthbTyWuoBWx3IqICoUPF3rziYe0tQOBoq4TPpNIh8R73DjPXGya_H0WaWYd3F",
+   "trecho": "O ex-presidente da República Michel Temer (MDB) fez um apelo à classe política e à sociedade, defendendo a pacificação no Brasil e a redução da polarização extrema. Em evento público em São Paulo, Temer afirmou que a \"Democracia precisa de divergências, não de ódio\"."
+  },
+  {
+   "title": "A democracia brasileira e seus inimigos - SciELO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEccU9nCoiHIqNv9dkp4XM9HbMs3jMzcc-0-cog9mRmAY5iEb3Ofc1vtPlGZGLL5WHM8tSO8NeGgDHHXXTMAAPL1U3ovDJ0uIjsSjvBvo16zqMSUR70IXgl-JGeCGUMa-prdR-LL4JqEld3N0PgGEPTLsVCtMpK4wF-zphyvfASN49g==",
+   "trecho": "Esta operação teve início em março de 2014 e constituiu-se num conjunto de investigações que envolveram tanto a Polícia Federal (PF) quanto o Ministério Público (MP), entre outros, o então Juiz Sérgio. Moro, investigando crimes de corrupção passiva e ativa, gestão fraudulenta, organização criminosa, formação de quadrilha, desembocando em dezenas condenações e prisões coercitivas, envolvendo tanto gestores públicos de importantes estatais, quanto membros da classe política e empresarial do Brasil e do exterior5."
+  }
+ ],
+ "busca_ok": true
+}

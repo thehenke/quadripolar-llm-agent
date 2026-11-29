@@ -1,0 +1,36 @@
+{
+ "query": "orientação descartar lixo pessoas infectadas covid 19 saco fita vermelha protocolo descarte | orientação descartar lixo pessoas infectadas covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "ATENÇÃO! Lixo de infectados pela Covid-19 devem ser sinalizados com fita VERMELHA! - Prefeitura de Campo do Meio - MG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGblnxTapSCCVYFp9WoG7Sk3rR07QuH8PWdZ8UMMlOu18SLQL3m_pnoL7Gyi2UjmCGrLbw5teDJSITPr47McZiRZ6diaj7qDYBSlvfyW8t7QsN1u9-AsJUxRAgHkaP21AxGUkh5_KuJVZ6dZ3l9WSZiBPXfTbpDyV6dgPdygMcd-c7HpelMOacy3DI_gjMgN2jdRuBGcEcrYS0BZXAKXmzUgXsinBeuZFjrR47S-pdj3h_JkHNNKF2ZO38f2PmUI4cFWdhXgOA=",
+   "trecho": "As pessoas suspeitas ou infectadas pelo novo coronavírus devemseguir umaseriedeorientaçõesemanterdiversoscuidadosnahoradedescartarolixodoméstico.Porisso,aPrefeituraMunicipalorientaparaqueapopulaçãocoloqueumafitaVERMELHAnasuperfíciedosacoquecontémosresíduosdopaciente."
+  },
+  {
+   "title": "Veja como descartar lixo contaminado com Covid-19 - Portal Correio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKYEBrK-pam4oGdSz1a2a9HnTtHltfCGv9M6U8QYvXIAz1eR75YAER-dEkpaHkrcnu5JJghbKcWGSO9UbbaLbQMHdOSlrZxh6BBSCNKdsqkr2wHpdO9abGsvC7ryGb6Hjhst8sYU1z4yfVvYmjVZCNgqwjguriCAEo7H9NCc70OGo3f-K7pucLCDM=",
+   "trecho": "Amarre uma fita vermelha no saco que contenha material contaminado."
+  },
+  {
+   "title": "Sacos do lixo de infetados com Covid-19 devem ser sinalizados \"com fita vermelha\"?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK5QAVwRJ6GPEFocnb4xMjjbJ5izLisMTAb8leCTYbU4VE53KLfbUNIsIyg4ZdNoXCo9PSSexlsdSjmXJ-IRaCGFHNMAgFmUQDUPMP9ECaAdvo5rStpd11indE3ta8Fo95kaxQPrLCevsJmHbnqKSR4NlK9KUhbLQLCY8AIz-dkrdZyrhe1c5PCsvL5azLHtUoo235aD6JLphLJtu5QvEb2SOGTerqMYTXyfJwZ6ovsw=",
+   "trecho": "Confirma-se que os sacos do lixo de infetados com Covid-19 devem ser sinalizados “com fita vermelha”?"
+  },
+  {
+   "title": "COVID-19: Informação sobre descarte diferente do lixo de infectados é falsa - Gerais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_qPD1XBS2uRnfcH4Lar5FjzSsgsxgw7JBE34qnIHlXq4PEmK0i1dmBHRMmFA93YpkZCUEKG0JlibPgvOpvqfpwDyIr-6lksL06Xd1hwj4JKRrpnMc1uf8sIQWJrcFFqA5e7LBuqmgzk-5QHdTILLjuOIZpVY41y3MQv1bJXmDNI8WBE8UwXP5NIf4D0Kt_eqU9PmOWLLnnIOq-_iE7hQ8CyAT-u4IBWn4ZaAwosUeqh4cy5GsLrgtSYMB9S5NRh76YNxmXGLIIBbvsK26iyQC2v1CkPddQ==",
+   "trecho": "Circula nas redes sociais uma imagem orientando como separar o lixo de pessoas contaminadas pela COVID-19; Prefeitura de BH não emitiu o comunicado. Identificar lixo de infectados pela COVID-19 com fita vermelha é fake news. A Prefeitura, por meio da Superintendência de Limpeza Urbana (SLU), informa que o comunicado que circula nas redes sociais a respeito de utilização de uma fita vermelha para identificar resíduos possivelmente contaminados por COVID-19, constando ainda orientação de pulverização dos sacos de lixo com desinfetante, não foi produzido pelos órgãos oficiais do município."
+  },
+  {
+   "title": "É falso que responsáveis pela coleta do lixo de Porto Alegre pediram para que se coloque fita vermelha em sacos com resíduos de casas onde há infectados | GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKGTSYmzaL71_oVIImf1a7Q5ODeb3x1NTdZGIQCnz-0MTf7gS5V5ctn0rGzh1XmK5jp_5DyPmDdC0R3Kko5lRLGt7iQtc4UqfYpKslR4rdLOAgI0h2IbsGOtwsEmdme36Jo4KHIO38pry7gbQacHpzg835haqxhmKcU6y0s5fx7X7sGfoxK0EaN724GL6cTTgtLFsFPU4ylVxRboDrxQCY_8DvMEoHux4-ciJ4NzxJNqXSJFN_5hHJ2K1rDhTYXnUnoNGnXZmXGLIIBbvsK26iyQC2v1CkPddQ==",
+   "trecho": "Um card feito por uma página no Facebook e que está circulando pelas redes sociais afirma que \"os funcionários responsáveis pela coleta de lixo\" de Porto Alegre estão pedindo que seja colocada uma fita vermelha nos sacos de lixo quando há alguém com coronavírus na residência. De acordo com a prefeitura de Porto Alegre, está não é uma orientação oficial. Segundo o Executivo municipal, resíduos de residências em que pacientes com suspeita ou confirmação de infecção pelo coronavírus passam por isolamento domiciliar devem ser descartados em duplos sacos de lixo resistentes. Os sacos devem ser fechados com lacre ou nó quando tiver até dois terços de sua capacidade preenchida."
+  },
+  {
+   "title": "Fact Check. Responsáveis pela recolha de lixo em Portugal pedem que lixo de infetados tenha fita vermelha? - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxps6kDkr5NHDmNLteWI5a54Nkj-aG_XpIRKBW_sa4ygLJ3RdusmeFv27OANe2nBWH4dSjy6e9Ord3kUXhJlKmJ8wYcapgwkkgHabBuU36TZ78sCv0YzUnNGn4JwJJVAKHzK5kGmziIWGLqzDMGTv9o3gGPsi7KbERvYghnel5idFTq-ZC3ume6LPhIqlwRoQO7MYQ0X3p0Age2U_F-X_iCtd3wIVkZZFx2kTZDQ4mEhNv19e7rPsgfNGLIIBbvsK26iyQC2v1CkPddQ==",
+   "trecho": "É falso que “os funcionários responsáveis pela recolha do lixo” tenham pedido que “as famílias que tenham um familiar doente do COVID-19 separem o lixo do seu doente e o coloquem em um saco com fita vermelha e pulverizem com um desinfetante”, como afirmado nas publicações em causa. Essas indicações foram, de facto, adotadas localmente no Brasil, mas os documentos das autoridades portuguesas não incluem recomendações sobre a identificação dos resíduos de cidadãos infetados com fita vermelha. E nunca é aconselhada a pulverização com desinfetante dos sacos de lixo dos infetados pelo SARS-CoV-2."
+  }
+ ],
+ "busca_ok": true
+}

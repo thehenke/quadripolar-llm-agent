@@ -1,0 +1,21 @@
+{
+ "query": "jornalista assédio chefe constrangimento hospital Globo News Jornal das Dez direção transferência | jornalista assédio chefe constrangimento hospital Globo News é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Denúncia de assédio a jornalista provoca peregrinação na GloboNews - Notícias da TV",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhmogTBRyVsBdR3ptApznDJ4APNeMDpycvyrDKuWfhVrI0DxyoJwq9_apj5yAVD196WtwGsIcrWObFRvepCdSsbUKSzXesLCx8on2yBWNXfBFKHoDSJ8-hu_QNfVF_mQZAUoZpqyIHKv2I8K8pmb0RPuTCjqUyDTfrdmNfckWGrn-AKwdUX2VpgHQeheM5uD4iTabxsUv2cvsmeSajMSc2GQeErUfvI7XCgnvSS6Sg60VsD2k=",
+   "trecho": "Uma editora da GloboNews teve um ataque de pânico e precisou ser levada ao hospital, na última sexta-feira (25), após passar por uma situação de extrema pressão e humilhação. O caso levou vários funcionários do canal de notícias da Globo a reclamar na sala da direção contra a editora-chefe e a editora-executiva do Jornal das Dez. A profissional que foi levada ao hospital estava no Jornal das Dez havia pouco mais de um mês. Apesar do apelo dos colegas, a única medida tomada pela direção da GloboNews foi transferi-la para outro telejornal, o Jornal GloboNews - Edição das 18h."
+  },
+  {
+   "title": "Enfermeira denuncia assédio moral e sexual de médico em Parnaíba - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvFj1Qo6FfqAbfCSH7OyS2Z2VEklwqYfX7r6l3WSb05B-_Wt7XYMmOWOB_jq-D1YP6WMiUoKZH2UZlwU7Qs_eyx0pcgqdmwxf27XZpEcODXv4rE4ZDK_-DIXcdDRQvbfk-hMr-gKM-SNVMj5y1A1wxiX-jHJzUTEx_sr-y7jPoFMzdirPfmlu01ehx4A=",
+   "trecho": "O Hospital Estadual Dirceu Arcoverde (HEDA) informou, em nota, que recebeu a denúncia e encaminhou o caso ao Comitê de Ética, que realiza a apuração com responsabilidade, imparcialidade e sigilo. A unidade afirmou ainda que situações desse tipo não são compatíveis com o ambiente de trabalho e que as medidas cabíveis serão adotadas após a conclusão do processo."
+  },
+  {
+   "title": "Justiça do Trabalho condena Hospital Estadual por assédio moral a funcionários em Presidente Prudente | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeECJtOAAvNL3SRoOHXQO2LgsffB1GhW38skTlxYGioa5gmd0g3qy8Hxwjis0eOVD0P-eUZHSy-2f5j87EeCczSOcFv12jtGiciCjxJnuoz0Pl7u69-psnMO5gdOcrjwTsvssE7Ub2OGYvy4PPM_2_cmGeLtrK8Ity6BauO-_C-PQjNbtxyrIQk3uqyepPF0VuVb0u0EafFTbBGEw_4F7CfnXq2poyA2xNR96bT31fM4-Xj371bgHk_ptBasy_Wur9j_gkDLklSrtGvxNT8YFO1Ia3LkEktHaaSvS0XifUO_yJ0VrSss6F5JQLw=",
+   "trecho": "Justiça do Trabalho condena Hospital Estadual por assédio moral a funcionários em Presidente Prudente."
+  }
+ ],
+ "busca_ok": true
+}

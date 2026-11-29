@@ -1,0 +1,36 @@
+{
+ "query": "Obama administration 10000 troops Iraq military advisers special operations counterterrorism | Obama administration 10000 troops Iraq military advisers fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama wanted to keep 10000 troops in Iraq, ABC's Raddatz claims - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYuBhyv7371FSDQvAVO0mC_HrnSUMvc9eKLPhu6bmjQTBODMOdIIYpxvLjM2-fWcQVHnSzbPiDvfetf6_U1LHNm9a123KvcoOQMkX7bxUQY1qBqJDY16mZQlDyI_WZ0S0H3iavlzC7oQO8eoELQDWrUQ4085GOFXwU2HB7lrq3HlOBuBHIvRXWd7DAKtHK0YG7BS0Gm7KfhLtOQ2YWVCO3sqbwVQhR1BL7Owg=",
+   "trecho": "(August 24 2014) The Obama administration originally \"wanted 10000 troops to remain in Iraq -- not combat troops, but military advisers, special operations forces, to watch the counterterrorism effort.\"\n... Raddatz said the Obama administration originally “wanted 10,000 troops in Iraq — not combat troops, but military advisers, special operations forces, to watch the counterterrorism effort.” For a period, at least, the Obama administration did envision leaving 10,000 troops in Iraq past the Dec. 31, 2011, pullout of forces. That number went down to about 5,000 before negotiations stalled amid a legal snare over immunity of American forces in Iraqi courts."
+  },
+  {
+   "title": "US-led intervention in Iraq (2014–2021) - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKNCaQKjisi_DeBeoQwwySWsSdvzWTVerLNDr-Mn2DvQ6gGaWv1GdTIxYBWz4nBGw-4RUvYgzTFrNOhodCh8E3kqzPoZe6EIgwF1upnjGt2oxdQNr58wUeLhdjGUztdJ_NYGmq2blwH2TsLltYIgbArrN-9eL0c9PlY6rRKvvVQ7mtpJpUg1nN",
+   "trecho": "After the United States in June 2014 started to send troops to Iraq to secure American interests and assets and advise the Iraqi forces (see section U.S. surveillance and military advising in Iraq), President Barack Obama end of September planned to send 1,600 troops to Iraq as \"advisers\" to the Iraqi Army and Kurdish forces. ... The coalition officially concluded its combat mission in Iraq in December 2021, but U.S. troops remain in Iraq to advise, train, and assist ISF against the ongoing ISIL insurgency, including providing air support and military aid."
+  },
+  {
+   "title": "President Obama's Controversial Legacy as Counterterrorism-in-Chief | RAND",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7UOLCQ0a1p4FaHg01zd0rMGDC9v1-K0ik1mVZUGdmka9-bdfwC7IZhACojwUvaPhHCcCT9nuXMMmCPWlmNLKN3RiaET66S755-RkrKK-RGaoZD72On22hUnYKwFqIUQsUhM9eIwKc4j4s2YNdwBKNLguH5ZhOHzoQL58kSU9uRJF20ZFYzgVLso54vbTobqasjRApcui0fA62uIvUf9wMynMmG9",
+   "trecho": "(August 22 2016) More than 6,000 American troops are reportedly back in Iraq and Syria. The administration's campaign against the Islamic State is an example of preventive war. ... Special operations have continued to play an increasingly important role in U.S. military strategy. These are less the traditional deployment of Green Berets to work with local armies and irregular forces, and involve more kinetic operations — high-tech commando raids. They are preferred to sending large numbers of Americans into combat and they allow the White House to keep a tighter rein on involvement."
+  },
+  {
+   "title": "PolitiFact | Obama wanted 10,000 troops to remain in Iraq",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPEi3VAH9wFfpmY-D4GUfLJjl-CiJjwtNfwv6I1y78hmCjwWvc73VqY8_32euaB4t4AdUr4JChW8eU8l2UYASMGugPlfLUZ5oRqqsghz6Nhy4M4T2nijmKM0bZZuPMRxnZ_KAzZsWxQ82ptBPblbiRS0wddcLrwXZJ4t0P-KIxYWp80VXrlcwidjuRee-WInaArHug_fiASDJN1di1WI_Wr2sSRzcAvEOed3o=",
+   "trecho": "(August 24 2014) The Obama administration originally \"wanted 10000 troops to remain in Iraq -- not combat troops, but military advisers, special operations forces, to watch the counterterrorism effort ... For a period, at least, the Obama administration did envision leaving 10,000 troops in Iraq past the Dec. 31, 2011, pullout of forces. That number went down to about 5,000 before negotiations stalled amid a legal snare over immunity of American forces in Iraqi courts. Her claim is accurate but needs additional information. We rate her claim Mostly True."
+  },
+  {
+   "title": "PolitiFact | Jeb Bush says Obama didn't leave residual force in Iraq",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiCixyGkIrrKgIFyrpLk0eIav7c2MBUbLMUpfJ0vTqk3LVL7nIPXFH89pvpqEyKvCvtZZxtEN3hM7N0JVbbK2DXMY_t0J5Ny8KoDIfKn1J7h-XCs0A-Nr1mbO6gi3Sh71KM0DJ8JF3tPwFTJghPPbqaWBE3M7FfUqMgzPsi21hQX7fLOBMH8lB7rLnqoHGcdyfujRDnS2VYinTsu4Y1Tdq7JfHjfY=",
+   "trecho": "(May 18 2015) Obama inherited a timeline to exit Iraq from George W. Bush and followed it, but there was no agreement to leave a large force behind. The Obama White House considered 10,000 troops for a short time but ruled it out, suggesting a much smaller force. Negotiations with Iraq broke down, however, and there was no agreement that met conditions Washington wanted. ... So a plan to leave 10,000 troops didn't exist when Obama took office and was never fully realized by his administration."
+  },
+  {
+   "title": "PolitiFact | Obama wanted 10,000 troops to remain in Iraq",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEp7ZLDyu20ztUl1IPU9TRDi2fRlwhdvzNk9rtLC4mu7L7xrteej3KEUQgUuSWGw7VL2I8ZInOXd4zEOrKRlS62S7eYUf8ul7YHmvjtAXY_bh8cFKJu0jYDDwrwFcdSYmX3T8_cuhEG1ScUNEUBEoYj67RvajuDNydXaglU_E9EekNGc0kgLACGxC9Lhtg8w=",
+   "trecho": "(August 24 2014) PunditFact looked at a claim from ABC's Martha Raddatz, who said President Barack Obama wanted to keep 10000 troops in Iraq ... Defense Department officials initially suggested a sizable residual force, with estimates ranging from 16,000 to 24,000 troops. But Obama found 10,000 troops more acceptable, according to reports. But even that proposal would be cut nearly in half during negotiations with Iraqi leaders. Obama ruled out the 10,000-troop option in an August 2011 conference call, leaning instead on a plan that called for 3,500-5,000 troops. That never happened."
+  }
+ ],
+ "busca_ok": true
+}

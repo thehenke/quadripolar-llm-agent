@@ -1,0 +1,26 @@
+{
+ "query": "Fabio Faria Lava Jato lista Edson Fachin caixa dois Odebrech passagens aéreas | Fabio Faria Lava Jato lista Edson Fachin é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Delação da Odebrecht: Fábio Faria é suspeito de receber doação eleitoral via caixa 2 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV-6CtZbOAfQYwTGwioxwCkHRfg36aZ9Z4xyN3GQBJUbzzDnO1333iYZeKdBfKarThvJb7dD22-4QdLnTriEkBayf0Nnml_FrRSZDIxBXDJcPrMYMm1F4YxELaX-GRcg1-3k_sDlYyQPMR4bd71oI9BZhMLl25aVoBFusRjLS0XoXHTzTW0Tw9etoDnRNu8uuqw84r9WQVrHcMeWsyOOnuwiKmHja4Ow4kSoAKiXMo5-E3R804cVFbHQvBWYKvGY42M_0kkzQRBc6TXhQPJQ==",
+   "trecho": "O deputado Fábio Faria (PSD-RN) é suspeito de receber recursos da Odebrecht Ambiental via caixa 2 para abastecer sua campanha eleitoral em 2010, segundo inquérito autorizado pelo ministro Edson Fachin, relator da Lava Jato no Supremo Tribunal Federal (STF)."
+  },
+  {
+   "title": "Delação da Odebrecht envolve 39 deputados; veja quem são os citados - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtfKkevkJ6-NRvntzmnD_g9-saASNeRh0x2xSxIKfJ2LgdwvFfkGU8dBmSEyYvIAe4wq1X0l1FqI4YLgAtEu6wKU7w1fuCZsmkli5REfInCCozWDaoEfhgghQH_RPMarVNewnY24a1BHHAWG-zX6mfYGImsS2yy9XuDfDIjZkd2QMQqWWM8mESrS6B6SMhAxJW3XGNQe_md7tOYvYYvexx_GGC_qZx7dMkxO9P4gvACUIhmdLJg-X3c_j3Shg=",
+   "trecho": "O deputado Fábio Faria (PSD-RN) é suspeito de receber recursos da Odebrecht Ambiental via caixa 2 para abastecer sua campanha eleitoral em 2010, segundo inquérito autorizado pelo ministro Edson Fachin, relator da Lava Jato no Supremo Tribunal Federal (STF)."
+  },
+  {
+   "title": "A lista de Fachin - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG6pvrEV-cOHIV9vj-tkT_ZUdJN3z0iW_jhleyR4QpIMv0rG6qHGGH6GVp20D_eH3hdgL6imOHKYM-vYLaOpGCQlSwfQvm8m1_wf0VjODZDjEat4bMEMckpKqdz7nRqaO9o77a48XRyIwQwfCtAXYjYPfP9cVJyaVpuUs7q_n8Ul-lAt9I04P4MOVv",
+   "trecho": "O deputado Fábio Faria (PSD-RN) é suspeito de receber recursos da Odebrecht Ambiental via caixa 2 para abastecer sua campanha eleitoral em 2010, segundo inquérito autorizado pelo ministro Edson Fachin, relator da Lava Jato no Supremo Tribunal Federal (STF)."
+  },
+  {
+   "title": "A lista de Fachin - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2hmMIWFHzx3BVr5GqGBxNp92cecWjaMqSButqT-F6uh2-ZS_d3T8gVuhM-BbR4vVlKj7xotRsl2_l3d0hDRurLbSR6Dw6FjsvY33c-XF4aD3hU45M1qb4Cnm4EGpCSfGSvAB75dcnEgalsIBUg75mPy433aNTij6xGqFHqyazNKwWaxVUvgmhMfQ7",
+   "trecho": "Qual a denúncia: O deputado Fábio Faria (PSD-RN) é suspeito de receber recursos da Odebrecht Ambiental via caixa 2 para abastecer sua campanha eleitoral em 2010, segundo inquérito autorizado pelo ministro Edson Fachin, relator da Lava Jato no Supremo Tribunal Federal (STF). O que ele diz: O G1 entrou em contato com a assessoria do deputado, que ainda não se pronunciou."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "violent felon buy gun Internet no background check no questions | violent felon buy gun Internet no background fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama: Violent Felons Can Buy Guns Online With No Background Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNPV7QDTLxXqXfKcsxvq0NYyc_9jyj2nHmRaiu6-wFTZwczxC_1EKJZTSxhw1G2X01VOthZrCCrvCXQeNWkJ1FMFvLxVyNJEEGYS9OARqq6peT-fDScpyt1w2DIKyEvRZgRAsSwkTN2xySBEbGzQZyUN4dpu97sPGSz1qXlP3RW2wV_N5HbFtdMsoFtGFGodQ-mHH1iQPCg6-6Vg==",
+   "trecho": "President Obama claimed Tuesday that violent felons can purchase weapons over the Internet without a background check under current U.S. law, \"no questions asked.\""
+  },
+  {
+   "title": "Fact-checking Obama’s claim that a violent felon can buy a gun online with no background check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF74HfNJhqZvSAedvN-f-hPFeXztJmnu09Xm8tSjdgN-hoQBaZsrgsS5fHq1sLHL8X1by5DKN1s1nEAfy-Wlr5lpTs9QTye52SsnQ27fV4tyd5OWAFx5S0s08u6dcsf7Z0jidwXK5lkjDrUm2_obF5MZUHL-8wbb0KCQAaEqa4O18ZEu6O4RZ_wHMgV65z3sr8hwL82EJd-ddhkVvK4vhRKrWukBBZ748Yf",
+   "trecho": "“A violent felon can buy the exact same weapon over the Internet with no background check, no questions asked.” Quite a few readers flagged Obama's claim that a violent felon can buy a gun online without a background check, so we decided to fact-check it."
+  },
+  {
+   "title": "How the Internet Makes it Easier for Prohibited People to Get Guns",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbkSb88m_oGFmi-R9aJ2sirS1esrlXZmT7QLne_NlH8mDQGv2J0ev-3rCOIajyLXDVInvvT5CWOOAU7ymETBJpo2gIR2mNztmjIie5l4-Rl5ys-3kIDntK1g1kFlRES69rpqW-8uXyaih5KimucAkG507xbOT1daObAzOizAvNLhg=",
+   "trecho": "“A violent felon can buy [a gun] over the Internet with no background check, no questions asked,” he said from the East Room, echoing a familiar refrain of advocates."
+  },
+  {
+   "title": "Fact-checking Obama's claim that a violent felon can buy a gun over the Internet with no background check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_2TA3CnqiSN5bwL1RGgWAMEHOpfGRwvnoeNMoCL1hfVxHteqPfMJVZE1eTW33_wiMaCXjXBe-coekzup-tUfWYv8UN2GCEK9XrOCVctYnHWUqdD4MgXhkg5h0Bul2MX4NqLy8vtlTxGjkKZ5TIBkqAmhYnn-hhaLAI6oIOxmPCdyC8tlY7lFoNxK3ph_Xj56bScEOHtUs_Se6u5UoO7e308ifA3QkJxL1",
+   "trecho": "So a violent felon could buy a gun from a hobbyist over the Internet because he or she would not be subject to a background check. The purchase would still be illegal, because of the buyer's felon status, but it would not create an immediate red flag. The same thing can happen at a gun show. There are a couple of important limitations on these sorts of online private transactions. First, private sales, online or otherwise, cannot take place across state lines, so the buyer and seller must be in the same state. And there are many restrictions on shipping guns, so the actual transfer of the gun is likely to take place in person."
+  },
+  {
+   "title": "The Truth About Online Gun Sales",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGdJh4ZBpVaCoTqh0Egmyy9bWU5-sig8-0yUpyRTrtmU9jZ9A-RHS9nMOiC2WKkiiZC3PSR5hUrf0hL2kRGVsJHSYKeDTPEHHfQHxyhJ0rXlWg9clusSg2Kl4oc4VJL3ehSdWgqa8PF3ryLs2D96kfaPi_5xw8CtQuxK_KDS8T_40=",
+   "trecho": "One of the most parsed moments in Obama's speech unveiling his executive actions on guns on January 4th was a sentence that drew little interest from pundits and mainstream reporters. “A violent felon can buy [a gun] over the Internet with no background check, no questions asked,” he said from the East Room, echoing a familiar refrain of advocates. Almost immediately, conservative critics pounced. A writer at The Federalist said Obama's remark was “so plainly not true.” The National Review writer Charles C.W. Cooke called the president's statement “what is classically called a lie.”"
+  },
+  {
+   "title": "Debunking the Gun Lobby's Favorite Myths About Background Checks",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiakSBVIX2pKfnxoYvoLTYtWMOZkY4dOdudY8xSa71aj3qnUxKKANYwMZFOw1ba2x8wFLUuPBQFcVhK3Z6o6i7UPm5jjQFYhWgis1yIB1YaNZZ1v2ws-S4xL6mEny89SbcoRNbZXsVmgDizpqiFYw1hwpnYYjR8pZXWA==",
+   "trecho": "The term “private gun sales” is in fact a misnomer—the NRA uses this term to distinguish gun sales conducted by unlicensed sellers where no background check is required from those conducted by licensed dealers who are required to conduct background checks. In reality, these sales are not necessarily “private.” They occur online, at gun shows, and on the street—any place where the seller is not a licensed dealer. These unregulated transfers of guns often have very tragic consequences for public safety by enabling people with felony or domestic violence convictions, and people with serious mental illness to obtain guns."
+  }
+ ],
+ "busca_ok": true
+}

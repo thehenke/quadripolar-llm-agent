@@ -1,0 +1,21 @@
+{
+ "query": "Cuba duas faculdades medicina 300 médicos por ano ELAM Universidade de La | Cuba duas faculdades medicina 300 médicos por é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que há apenas duas faculdades de medicina em Cuba que só formam 300 médicos por ano | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCqeGW7WvRE4hS1c4FxAXXM9xvY3Inu012xAL1LuYwY3CKbQeBZZXA5bh824yKl1ojNHkPlJtILREVsCX5vwIr92PqFhFrZrGDudvs_eqYP2O3-QOl6Y-sZRQ5g6DDxWw7YiM-1QYNhYcKtAbnaIi4TlQYZujY7Dm0oFimwXWW-P8Izwlj0gZ_YTcKE-r9K3nmWpAWHHfuDz_BvjA8ONUu3n44mKDHonbwMg1XyH2ttp1zA3-WU6L-DXeTon2_weggd2YSTYV61cB-fSlm21ESjw==",
+   "trecho": "Um texto com dados falsos afirma que há em Cuba apenas duas faculdades de medicina que, juntas, formam cerca de 300 médicos por ano. Publicado em 2014, ele voltou a circular nas redes sociais nos últimos dias, após a decisão de Cuba de sair do programa Mais Médicos, em consequência das declarações do presidente eleito Jair Bolsonaro. A mensagem, que diz que são necessários 20 anos para formar os mais de 6 mil médicos do programa que estão no Brasil, é #FAKE. O texto falso cita como únicas instituições de ensino a Universidad de La Habana e a Escuela Latinoamericana de Medicina (Elam), mas na verdade Cuba tem atualmente cerca de 20 faculdades, escolas e universidades que oferecem o curso e entre 30 mil e 50 mil estudantes de medicina no país, segundo dados levantados pela equipe do Fato ou Fake com diferentes fontes."
+  },
+  {
+   "title": "Boatos sobre o Mais Médicos atacam a formação de profissionais cubanos - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkoXP1gFTsn1I78hxC58YylJmgRM-U2GN2GVcebJY0Ktl-YWWx82X6eDkxdFRMsdWAL5aKpqttrQznqkfMel3GaSQhyuT4uQtaT7Bfk3vOREvvGUpRm9-LEHSu05i-y5ES0at8f5pDVClcegh2u1lgYqfmLwhtbQ4PyNNUGVdWanZqMzxNm2RAuzBb6iJpIDig2K1mBzZf_C5wglCfZpRkaum_bWDW-BUnaTykAU=",
+   "trecho": "Uma imagem que tem circulado no WhatsApp dá informações falsas sobre universidades cubanas para questionar a formação de médicos da ilha que atuavam no Brasil: seriam apenas duas faculdades de Medicina no país, que formariam 300 médicos por ano. No entanto, uma reportagem da EBC da época da instauração do programa Mais Médicos informa que são 25 faculdades de Medicina em Cuba, além da Escola Latino-Americana de Medicina, onde estudam estrangeiros de 113 países."
+  },
+  {
+   "title": "É verdade que Cuba tem a melhor Medicina? A história inspiradora de Dr. Fagner Nunes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOXa7XKIETs4JlEwy6-YaJtvSMYU_YUeBXrjjO8qwt8NlyZwGhY6ptEVZS_iHi_klEXZx1x1f-k335H51ypWQG4fQaIQTQWvARUjPeewHsjmo6zjZ7WHLH2Uq9_pHTrO-CX-fAQKA=",
+   "trecho": "Cuba, além de ter uma das melhores faculdades de Medicina do mundo, fornece também um excelente sistema de saúde preventiva. A vantagem dessa estratégia é que muitas doenças são evitadas ou percebidas com antecedência, o que facilita o tratamento. Veja a história inspiradora de Dr. Fagner Nunes."
+  }
+ ],
+ "busca_ok": true
+}

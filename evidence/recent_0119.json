@@ -1,0 +1,36 @@
+{
+ "query": "Quaest Aziz governador Amazonas 59 votos válidos vitória primeiro turno | Quaest Aziz governador Amazonas 59 votos válidos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Quaest: Aziz tem 29% e Maria do Carmo e Cidade estão empatados tecnicamente no Amazonas - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfNM81Sx2UlSWXHAHP_PtudPqXVMbFkioM_IhVXmtbI73-jfW4AYECR1PUhaqw9xYTAgEVwYyxBwwmdyoStI2DX3ZaRmRAhCZ0k2NPo6d7BwrsBLVU-y0k7nmNXyzXYPJJrK42oKHdYRWBQGKzhJPhCitKeFwd94kk0DC0IdFE8bdJaMNvjWpm83e8BxRu-czDLNcK85o3z3m7zVx9c_SBGeBlKDvUM1kBuuZAn0487GB0sYwa6bHP2KV3ae7Lz16CsA==",
+   "trecho": "O senador Omar Aziz (PSD) lidera a disputa pelo Governo do Amazonas com 29% das intenções de voto, segundo pesquisa Quaest divulgada nesta quinta-feira (24). Em segundo lugar está a empresária e professora Maria do Carmo Seffair (PL), com 19%, e em terceiro o governador Roberto Cidade (União Brasil), com 18%."
+  },
+  {
+   "title": "Quaest Amazonas: Aziz sobe a 29% e amplia liderança no governo - TV Sim Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiT2cAL3maA6jLru6M5ctQ_yU4QVVbe9aDF8bPYo9dKqzDswN6Rb3o3uNHaO9VUCGU1EqR8Rv0Ywl9PHcmgdi0QucnodXD4tcue6dDhA_T7_EqqD8YuxT2rfOjYDn6WV7NYV8McOpIIG-PwURyOKZ8u2d61aa4J14WBnNQDqsnOgqfu-KVuVPVXHJY4zd62pJ0dudU1nYYq0xVZGe3tFChfWqZ34gsi1RWvEZk0Q==",
+   "trecho": "Uma pesquisa Quaest divulgada nesta quinta-feira (24) mostra o senador Omar Aziz (PSD) na liderança da disputa pelo governo do Amazonas, com 29% das intenções de voto, à frente de Maria do Carmo (PL), com 19%, e Roberto Cidade (União Brasil), com 18%."
+  },
+  {
+   "title": "Disputa pelo Governo do Amazonas, segundo nova pesquisa Quaest - Revista Fórum",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBPT-EL21Lc0po3wvARvdb6ny-m1Ck6wncyb25aRPn2aMXNfT6B3dWovkzqUREAfjcpuQUwXyabzkwokYs4BKSuaP8CVTLGJUK28xYOqSIe36NV4cm91Nhuix1zdyYCjNFwlZ1OJg6bcS7B8W54lU9Tjr_Pyy5fA==",
+   "trecho": "Pesquisa Quaest divulgada nesta quinta-feira (24) mostra o senador Omar Aziz (PSD) na liderança da disputa pelo governo do Amazonas, com 29% das intenções de voto. Na sequência aparecem a empresária e professora Maria do Carmo Seffair (PL), com 19%, e o governador Roberto Cidade (União Brasil), com 18%."
+  },
+  {
+   "title": "Quaest: Aziz tem 26% das intenções de voto para o governo do AM; vice-liderança tem empate triplo - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBNMgqpBtizJtnf5OOgjBtHVmBLaXiTPro_2JV67W-L0KGpSWY0VZQG7D8u2NG4BcyZ5MKFJrB_4NeBc94cFS9-o9hCcV46vLPEwoqgBSE7PwU_B58tbxO05NzTYBttMu1yIgjXCHi1p8QRyCQIX8M3bYk-uoamAfPL89lImn0qNAlJqKb58UlPspGa3uo0dGuJB1Gx-Xb1oZvZv5SWxoBA0PabuSI1-PmfLTQz1tZbu40dAI0WuUR0p8bLnKElwpqskRrD1TV",
+   "trecho": "Quaest: Aziz tem 26% das intenções de voto para o governo do AM; vice-liderança tem empate triplo. Senador ..."
+  },
+  {
+   "title": "Senado Verifica: confira boatos desmentidos pelo TSE sobre as eleições — Senado Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF1t14wdRuBw3I3CdaZ4jQN_Z_1XqZoaoRhscPLC3vy_wHe40QqW1oJcmPt2ky0fxvc95uir-2MAIgtA6a6meD68AtcsIo-O3ONzRBZfZ2x-dTqgka2G1gxdi54J7pdPP3oxidPXNU5n0QJoqqqYCSTmo6s4zu9vyXSvttzAPd-4YXajStuldn-1oODUIGE_UFW8_HWNKw3OwsiUbHWBTvOX6vkVIED5J6G91eSbOQofq1Hzg==",
+   "trecho": "Fato ou fake? O Senado Verifica desmente informações falsas sobre as eleições que circulam nas redes sociais. Um dos boatos mais recorrentes é sobre o voto nulo ou em branco."
+  },
+  {
+   "title": "Pesquisa Veritá para governador e senador do Amazonas - Record News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2pMAtSA8n4bMwgQ4DyydybMJa42dap190gYvRlIgyxUxjN18kicoZv0A0Eszhtz5NUmkx3ywsxjRj2lYrEQLZ8BjXDIhOOzKqwOTpeOCg_mez3czusjggCf7fhxX4x7bysBVPtg==",
+   "trecho": "no cenário espontâneo pro governo do estado a candidata Maria do Carmo do PL tem 47% das intenções de voto davi Almeida do Avante vem na sequência com 24,9%. omar Aziz do PSD tem 11,4%. roberto Cidade do União conta com 10,4% o Eduardo Braga do MDB está com. 6,3%. brancos nulos não sabem ou não responderam somam 81,7%. no cenário estimulado para governador Maria do Carmo tem 41% Omar Aziz 34,5% Davi Almeida aparece com 12,7% e Roberto Cidade tem 11,8%. ... no cenário espontâneo pro Senado o capitão Alberto. Braganeto do PL conta com 59,9%. das intenções de voto eduardo Braga do MDB tem 26% plío Valério do PSDB. 6,3% marcelo Ramos do PT 3,2% marcos Rota conta com 2,6% e Wilson Lima do União tem 2,1% brancos nulos não sabem ou não responderam somam 71,3%."
+  }
+ ],
+ "busca_ok": true
+}

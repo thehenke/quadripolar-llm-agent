@@ -1,0 +1,21 @@
+{
+ "query": "menina sequestrada Jardim Alvorada desaparecida boato urgente ajuda 190 | menina sequestrada Jardim Alvorada desaparecida boato urgente é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Menina sequestrada no Jardim Alvorada está desaparecida #boato - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEevqkVn7KFJlIFMBbS-AFXyNgO8UL6evZsi8qY-LRVxORUzjCWTfgwbPupjmzT17wObXdj8-OAZaT1U38fn3MNxVPJT24-lY0ON1haTiUuudfOEir2P2FT77x1u7zVZz5F_Za6lLuPj2TWM8NNwBSRMowrrTZ0RB0ZMMZ1ChVb4DCL5nrOz8z6wEKNm40=",
+   "trecho": "Boato – Uma menina foi sequestrada no Jardim Alvorada e está desaparecida. Foi por volta das 18h50, segundo a sua avó Deise. Compartilhe!"
+  },
+  {
+   "title": "#FAKE NEWS: Menina sequestrada no Jardim Alvorada está desaparecida #BOATO - - Portal Cambé",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_IIBBd0cb5NdZLgJ-cL-M1l1md1CyWEAPmPzFtvfx7-Z0ukjhTpTE0P78hhGf50angelgNrxlew9ZzUcoN26mDPdZzMHl1606ff730xRXHXTOCyB5YQY5ZTHKkYOoQ3Rjgwg201R_QC3o4cnqfHYCxomooKlEqi3NHLhXQznTzBPHhRe0jdG80hyNnnNHG76-4KaWIqCMLQvwCtGjnQ==",
+   "trecho": "Boato – Uma menina foi sequestrada no Jardim Alvorada e está desaparecida. Foi por volta das 18h50, segundo a sua avó Deise. Compartilhem! Uma publicação que está sendo…"
+  },
+  {
+   "title": "É fake news publicação sobre menina sequestrada no Jardim Alvorada em Divinópolis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdmXyiwPcUKMgNAdtUFpmvycFhiUORI-YlHCk_w_jlwnhmoRMFzANWt1AwPoJPMidSyvSWnqxP92HkzBbcSARUz-gtS78_WGTPV59galvyOUbeANdVQeXdP2mt-TXTe0bQy-4iFR8VvAiqVIJd_CGHyd2EbsG5EnkcNS",
+   "trecho": "É falsa a informação que circula nas redes sociais, de que uma menina de 3 anos teria sido sequestrada no bairro Alvorada em Divinópolis. O caso da menina, de três anos, se trata de um desaparecimento ocorrido no final de março de 2021, em Alfenas (MG), no bairro Jardim Alvorada, nome muito comum em diversos municípios, mas diferente do bairro de Divinópolis."
+  }
+ ],
+ "busca_ok": true
+}

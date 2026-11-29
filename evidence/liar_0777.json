@@ -1,0 +1,36 @@
+{
+ "query": "Congress earmarks 200 years legislative history funding provisions | Congress earmarks 200 years legislative history funding fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | Harry Reid says earmarks have been around for more than 200 years. Is that true?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUzS14GiLDmhujiBk2exUzGgQ4MDt1hQbLHS56V4J6Hr1zf9Z4Dj6hcQAJoAfmDIaiwZ496pVTCnZHyBMFrKQcVWu0DDIZGVFLzc4VFJzKvofCGU3OwhN1IjJzA9jA5QKEI9wLEovXtRFtogFrvaHnBdXc06EYZ8jpkq_16KIhBXsFg9DZF-hX2rRUPp6zHVCsa4fi_xWZ1XeqFm_zFFFaruCRR94=",
+   "trecho": "The first instance of Congress using the practice we now refer to as earmarking was in the Lighthouse Act of 1789, said Don Ritchie, a historian with the Senate Historical Office. This measure, passed by the first Congress, allocated federal funds for the construction of lighthouses in states along the Atlantic coast."
+  },
+  {
+   "title": "Earmarks: A 200-Year-Old Tradition? - Citizens Against Government Waste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFavZ91PXM6UbeVoImavGeZTlIssUwSijXCgUnTN9x_bW6o1zph1KuNxIGM9hxXloGdHJVj-rDIJHuGx5zJKKRSbKZrSJ4Cl7q6EgTyMEH8kHFesaQiUiLiSTWSmCOkFM3MIsabWu1frvb4GmlGYqcCa6Ss",
+   "trecho": "On May 6, 2014, the late Senator Harry Reid (D-Nev.) even went as far as to say that the country has been using earmarks “for more than 200 years.” ... This statement rings hollow when compared to the evidence at hand. The Founding Fathers deemed that Congress could only spend money pursuant to those powers specifically enumerated in the Constitution."
+  },
+  {
+   "title": "Congressional Earmarks/Member Directed Spending",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOlh3Jc_muvwGSTe-4eNNlwuYv2hVtZx3_1JCXewFl8yFZ2Kx3Cq6cHulCT-xTeT1Xte1blAEbu_vmEykA5rSqP0O57uKPepK6lVvrpic2yA5eItQec4McDjcylptG7bZ76jpvxuvEp8Q8p2iRTA==",
+   "trecho": "Earmarks are provisions in federal spending bills that direct funds to specific local projects in their congressional district or state, organizations, or governments, bypassing competitive bidding processes. Known as “Community Project Funding” or “Congressionally Directed Spending,” they allow lawmakers to fund specific district projects."
+  },
+  {
+   "title": "Harry Reid says Congress used earmarks for 200 years - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjWOWzumZutKb1ZhxnMv5MgdQw2J_ClSGVl_UvgkZzX_sBqAQJA24-x2E2UQkmZt4CBTFfj0jYa152yZLYsLzCgul-cam5SlzympT7la0pbn24Ab-U0ujaLxc-J5Fpsc415KYxkBTus5hLcvf7wftft4ItmDS5BkXAcHlZ0G0yQYh6QkzGWOAmj7Im7PonnF7oDjRxEA0RFPbvDZPnkUXHKoFIGgw=",
+   "trecho": "The first instance of Congress using the practice we now refer to as earmarking was in the Lighthouse Act of 1789, said Don Ritchie, a historian with the Senate Historical Office. This measure, passed by the first Congress, allocated federal funds for the construction of …"
+  },
+  {
+   "title": "All About Earmarks: A Brief History - COUNCIL FOR CITIZENS AGAINST GOVERNMENT WASTE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVTNQJhGj3K2_rGGeK_T2Mlpm8fs9cs8vfclr8ngAutBuNN4_Fq2KquGaIGHb-0XRNN0fcCsOaO_sxozir3NPFOb6tUpnRP6YK324_QkfBr85Ot1i4_BPtmglkjaXbq6koeuaqm4AWksYpUmxLBvzj",
+   "trecho": "On May 6, 2014, the late Senator Harry Reid (D-Nev.) even went as far as to say that the country has been using earmarks “for more than 200 years.”"
+  },
+  {
+   "title": "Myths and Realities: Earmarks - Citizens Against Government Waste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkI3T4dwCvJyzZxcKBjdU9PPqxklTJXa1NKzDpHMjXnhvF1hj7KlnmTNpJ1_MbZ4KFpkQ0CEoATRT3-1NSqTozefsTun5wIw4Rs8CQTVWX2tuU2Za1M0m-8abWxvDq_zm3uSNYjt4yIVWpjJmd",
+   "trecho": "Earmarks were identified as “congressionally directed spending” at the end of each appropriations bill between fiscal years 2008-2010, when they included the names of the members of Congress who obtained the projects. Pork is pork, both now and then; it cannot be dressed up as something else."
+  }
+ ],
+ "busca_ok": true
+}

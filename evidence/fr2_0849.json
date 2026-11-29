@@ -1,0 +1,16 @@
+{
+ "query": "Reino Unido 10 mortes covid 19 24 horas vacinação marca 31 milhões | Reino Unido 10 mortes covid 19 24 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "No Reino Unido, país da Europa com a maior taxa de vacinação, número de mortos por Covid-19 baixa para 10 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2onY67m9zWkvOljsncICAfEc991rzIKD3wRMwBAYN1zyjCK8hJNlOVWxzuTF9aj_tNZHkiP6g0aJY-3p-10d25k3FlPYEG5cixYwMD7MXHH0BCgv44RjfzXR-kba4u-xfxvNFvgsgz1jkGUWhkXFfJslf_lrhOzWAuk-LRDoXnZhSpreYaBx1rUfiRkHwMbzNOGBWdqohu7JC-uZb-zXssQjKXJvajvmANUpKyB2yUsOKHllMHsXAdmGDw1UUZQiDOLi-dxyavqi_olXEKSW6Y8kmfxaS4Q==",
+   "trecho": "(April 03 2021) Mais de 31 milhões de pessoas foram vacinadas no país. É o equivalente a 54,3 doses para cada 100 habitantes ... Reino Unido registra 10 mortes por Covid-19 em 24 horas. Isso equivale a 54,3 doses para cada 100 habitantes. É o país da Europa no qual a vacinação ocorre mais rapidamente. O ministro de Saúde, Matt Hancock, afirmou em um comunicado que o programa de vacinação do país é espetacular. Mais de metade de toda a população com mais de 80 já tomou duas doses, segundo ele."
+  },
+  {
+   "title": "Morte por covid-19 baixa para 10 no Reino Unido após alta taxa de vacinação - SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg15bo8AwTvd6hUMsTJJN_Jx-xkWtpigUX8PvBxz2VR9KjJrYGARY_Cj1VThvnA4M6PZRZ8TGL8JkOdxxUXvIghHbJ6R4IW0s1jxVno4CWrFlmWXG8iH-_GW-09zcBpoAQWey4oigAatixL5FO1vsZ9yDClZxCaURctCB8wlz8m4BCXTns6WjipN2Xh9T7LsqST_wIJYEy9dHB3K3pgNoWsEHIH7-V92Yuyb7dIm-FOpClu5AfIA==",
+   "trecho": "(April 03 2021) Esse é o melhor número desde o começo de setembro de 2020. Os dados mostram que 31,3 milhões de pessoas foram vacinadas no país, o que equivale a 54,3 doses para cada 100 habitantes. Cinco milhões de pessoas já tomaram as duas doses da vacina. O Reino Unido é o país da Europa que está vacinando mais rapidamente."
+  }
+ ],
+ "busca_ok": true
+}

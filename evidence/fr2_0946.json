@@ -1,0 +1,21 @@
+{
+ "query": "novas multas trânsito CNH renovada 30 dias vencimento CONTRAN resolução 333 multa | novas multas trânsito CNH renovada 30 dias é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "CNH vencida: prorrogação do CONTRAN até 9 de setembro - PROMultas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWD5yPZAiA5AtDHNRnLOBpmr8dppCKsi199nl1Ru1OdTquLH8TVDMVtJJ6BUKCW4SNyLN5hKV89vfczfec62y4sp18zxaj7v6t9ve15I6VTMQZcI3bBqiRKVzbOwEqhRGkfCj6RnJBV-IEL5jscAeZ3ZoKVV25MmHDe7TSiPE7Pq-8UqzDLssXty88npU=",
+   "trecho": "Se você perder o prazo, o enquadramento é o art. 162, inciso V, do CTB: Natureza: gravíssima. Multa: R$ 293,47. Pontos: 7 pontos na CNH. Medida administrativa: retenção do veículo até a apresentação de condutor habilitado. ... Art. 162, V, CNH vencida há mais de 30 dias, R$ 293,47 (multa simples). ... Apresente defesa prévia em 30 dias contados da Notificação de Autuação, demonstrando a data de vencimento da sua CNH e a incidência da Deliberação CONTRAN nº 278. ... O art. 162, inciso V, do CTB pune quem dirige com CNH vencida há mais de 30 dias. Não é vencer e virar infração no dia seguinte. Existe uma janela legal de 30 dias."
+  },
+  {
+   "title": "CNH Vencida há Mais de 30 Dias: Penalidades e Como Renovar - FalaAdv",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXvPqBy0KKI5GxrwLcHuYVTPlwWW0Td8s9aAJwFJ2QV-q18fYlPUSWS2cfQheI9mSb63pCQ89NwGdZXXDHH7jS8rmxiimse4bgqpWBhTTsXP70xeSUVol_i30opmJQPY0Q9Wka3uY6FFPfFubsZCZ36-jKdZXWCRgnNcx_840M5OHEElXiprQkGqcxeaLvswLrPgQI-gRQd-Y=",
+   "trecho": "Dirigir com a CNH vencida há mais de 30 dias é considerado infração gravíssima, gerando multa de R$ 293,47, 7 pontos na carteira e retenção do veículo até a apresentação de um condutor habilitado. ... De acordo com o Código de Trânsito Brasileiro (CTB), o motorista tem um prazo de tolerância de até 30 dias corridos após a data de vencimento impressa na Carteira Nacional de Habilitação (CNH) para continuar dirigindo sem sofrer punições severas. ... O artigo 162, inciso V, do CTB estabelece que conduzir veículo com a habilitação vencida há mais de 30 dias configura infração gravíssima."
+  },
+  {
+   "title": "Resoluções Contran — Ministério dos Transportes - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtYe2PSnFuFf-1D7gShmSH_EP42RpIPCjw1HmeWDuMe57Xxwbs9-m01yxaVpjt2WrJ00TyIl2f7FPDW54JVc-TaRBneBVvfvjv2Fe-D_XiX_MBoU6H_wi8U4oh9TCw7gEaUV6E_pPTBg2CoEr8iPwElnp77dtV3DhyW-z6HiBiKp7W5u_TJWeRaOLu3I-pl4H-8GCX7X0=",
+   "trecho": "Aprova a Deliberação Contran nº 278, de 2026, que prorroga excepcionalmente a validade da Autorização para Conduzir Ciclomotor e da Carteira Nacional de Habilitação - CNH com vencimento no período que especifica."
+  }
+ ],
+ "busca_ok": true
+}

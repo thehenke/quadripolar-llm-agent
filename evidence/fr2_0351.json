@@ -1,0 +1,36 @@
+{
+ "query": "mesário não pode anular voto camiseta amarela identificação bolsonariano eleição | mesário não pode anular voto camiseta amarela é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mesário não tem como anular votos e alterar a assinatura do eleitor é crime - Internacional",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTcRjaoRT0Jc1pr6jLp2JCYlpwICu32QyeU7QphVMgN4Xr5uJTNfvjW4oNr6eB--7A_yqRmNnQrUy60Z0uRH5lCs6nZR9CL7ZCCiy6CtTC-F6kZCrtzU-2WnFvJjfVcLF-_F-FauSL-p8WbQ3oi0KS-MeZewdzS8wGatVEM38a39lJ83ck_whb3dxO4pBWJ9imjVKXObMAKOFG6DBwbIdwNPA9iPF3Vf_SA1FsRxrExfF-8FY2x10cXfEx1cwLhjnddYEYyZIWJUDwVUtpClJwVMTgh4IFlEp4eomyjspqa360sPY5PQEFCnAr90Ukhg==",
+   "trecho": "Mesários não conseguem anular o voto do eleitor na urna eletrônica. Mensagem que circula desde 2018 e voltou em 2022 alerta apoiadores de Bolsonaro sobre mesários inserirem o número da candidatura ao lado da assinatura para identificá-los e anular votos. Inserir informação na assinatura é crime eleitoral, mas não anularia voto registrado na urna. O Código Eleitoral prevê pena de até cinco anos para adulteração da assinatura do eleitor."
+  },
+  {
+   "title": "Tribunal - Mesário não pode anular voto de eleitor - Os eleitores podem manifestar silenciosamente sua preferência sem que isso afete o resultado da votação! No dia das eleições, circularam pelo WhatsApp dois textos pedindo aos eleitores do presidenciável Jair Bolsonaro (PSL) para não usar camisetas com a identificação do candidato no dia da votação, sob o risco - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMXSniC6Nqf80vxLFx_-Gy7l4aPW3mhnD166_4Az3j5URn5RzN_XptkEjgF_y5HSRtkTqXp9PR1bY2-ihfBaLV38iGzeBaDQyZufOP6d9rh5ZNevwppE-j4CeGOa2nZBkrm1KCv2SMSUJqhAE3NJt3fSEhHbBHZoGhgF6rxThX8e6MAb_HyYd91nVAIv5pjitNsqqY_xvfHkJhWPmdwWG7VUCI6UZ7WpT_KF57NdRreSbOUu-vjclYle6kv7sJM5r_QJdw8rbZzIQ7Kw5ylbCs",
+   "trecho": "Mensagens falsas circularam no WhatsApp em 2018, pedindo para eleitores de Bolsonaro não usarem camisetas com a identificação do candidato, sob o risco de terem seus votos anulados por mesários. O Tribunal Superior Eleitoral (TSE) determinou que é permitida a manifestação individual e silenciosa do eleitor por meio do uso de camisetas de partido político, coligação e candidato."
+  },
+  {
+   "title": "É #FAKE mensagem que diz que mesário pode falsificar assinatura de eleitores de Bolsonaro e, assim, anular o voto | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSBS7CoUzcUZl7Xx3eLF1sCQUrkJwKW680kkDs7Cp_dd5_3K6z2Kvkes6gDyh5Ru6vySyjpEU-zZiSutpy1JS7K25DA9XPQ5-8zHaYpndok2ytCbXwTjSO3YeurRpZ3QuMw39GDOrzsrzYW7Gue0622S4S0h6TRxjoTahAlcP4bqEILoWCkxJFljo8lDHLXpRXYl-zEWUwHRiIJiaYEx8YEvcQG500NOBAqb-zTLHIK2Xg7Od2pJavUuIbGEUVAXasTUFHfksnZEZheMk2vieID0HzwR9uNGPp_adW5xWEsg1CGxm4=",
+   "trecho": "Uma mensagem falsa circulou, pedindo para pessoas evitarem usar amarelo para não serem identificadas, sob a alegação de que mesários poderiam falsificar assinaturas e anular votos. No entanto, o voto não é anulado se a assinatura for rasurada."
+  },
+  {
+   "title": "É #FAKE mensagem que diz que mesário pode falsificar assinatura de eleitores de Bolsonaro e, assim, anular o voto | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvRmByyny6LVU4jM2FfoRyu2hEMg9qGZZ-ONWeoQSv-LJGHeJi9Zf4FZmpuJCHjmQoGC4CPklrV_GhGPFwzlc1aPfAarCQZlkA41qjZiOO8X16-Pk2uGRdXCT-pbNdvTcu3nc3I9cnK_doA-2ld6-svrP0b68JXQxN9SAUqzf0BK0Ptht4edeHIIp3Ge3c8uK2raGb5WXxzeO8PUQ7ZJ4C-jKHRNn8K2FcJCZYscA2JTQoqKCC7nRzQTsmWUY-SqAZJ-xkj8tBE2iels3vrurE_iFJrtT8UtEFcdy38QbFP1Pdova",
+   "trecho": "Texto pede para pessoas evitarem usar amarelo para não serem identificadas. Voto, porém, não é anulado se assinatura for rasurada."
+  },
+  {
+   "title": "Tribunal - Mesário não pode anular voto de eleitor - Os eleitores podem manifestar silenciosamente sua preferência sem que isso afete o resultado da votação! No dia das eleições, circularam pelo WhatsApp dois textos pedindo aos eleitores do presidenciável Jair Bolsonaro (PSL) para não usar camisetas com a identificação do candidato no dia da votação, sob o risco - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwu0aivSIKvbL5WZrwb_OWhG2PsLADEInIdfz0VKQYvQ5jqXYtQzLn54wQuiVfJ7Jz8wKjnjUed4z3cVmL_qlW2N8191srukIh2MFSBUEERBvzGq32tl-EPKabZFG7al85LUZEplMoMpkHF5PO_uB59tNz5CrD9pXIObENjZ8RIbvGd3Faz_LvYaaYG_LqyTvLwa2m2RaqoBVIvMUU_mW2GcVjhU73twY1xq63Zie7utRL36_P-8_KsSaeRqqCKZM313Bw0slMGSr2PKQwuD-sOA==",
+   "trecho": "Mesário não pode anular voto de eleitor - Os eleitores podem manifestar silenciosamente sua preferência sem que isso afete elo resultado da votação! No dia das eleições, circularam pelo WhatsApp dois textos pedindo aos eleitores do presidenciável Jair Bolsonaro (PSL) para não usar camisetas com a identificação do candidato no dia da votação, sob o risco de terem seus votos anulados pelos mesários. As mensagens não têm a mínima relação com a realidade: o terminal utilizado pelos mesários não interfere naquilo que é digitado na urna e nem poderia ser diferente."
+  },
+  {
+   "title": "Mesário pode falsificar assinatura de eleitores e, assim, anular o voto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsvhWvfxC9t179jALvyov7L5d6FZmlKNuzRz28BilfmFgl33iCMGalXRGpJAlY8ZjISlCuTk15i2P-53l2Y9nn5B0xqzjKxmHnCse4fAs9zBNIgbo_3jT25J70cfTfSDbSP-ZWuDFevyos5ZGIcksRHPyYWIe713vY3nxAsKwcuV5bUascBKRKYzo0IlUc12CcCUYY5xR0_GfI_ICi6gQDX3vyja7cqGM1Q1cY3_YWMC12QFQdlIsIphvX_48ynZDzt1oItiyX_TCfbc77M8hZ7Ky1nxr2jQ==",
+   "trecho": "É crime inserir ou fazer inserir declaração falsa ou diferente da que deve ser escrita em documento público ou particular para fins eleitorais. Ou seja, escrever informações que não sejam o nome e a assinatura na folha de votação, que é um documento público, é crime eleitoral. Além disso, o mesário não tem meios de anular um voto. A única maneira de o eleitor anular o próprio voto é digitar um número que não corresponde a nenhum candidato ou partido político oficialmente inscrito."
+  }
+ ],
+ "busca_ok": true
+}

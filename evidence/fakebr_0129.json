@@ -1,0 +1,21 @@
+{
+ "query": "Petrobras Odebrecht JBS Lava Jato compliance anticorrupção acordos leniência governança | Petrobras Odebrecht JBS Lava Jato compliance anticorrupção é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Para virar a página, empresas da Lava Jato investem em planos anticorrupção | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpSD9Rk6HtiXCcmkCZ6S_u_AKLSRTRvrV0W84_8ZJ60z2zYSaQirCPZeJDqc_YpNiF7wbzcZdPZpdgEhkFKCEz7Szc9J4RTKVT3fjAsEXzD9Mmpa65WQ0HqlZ4v7io873CfPVAH2YAtP01RU0joUZFviJk4HIeM4-kVfSoPZt5ohW8f6sZ27eZ_65aeA8fs_X3Bzjqi7vhmWBv66v8dSxbTEYN1BAt3fQcOgcrveCgu-bEKkV_B31w_g==",
+   "trecho": "Empresas como Petrobras, Odebrecht e JBS, atingidas pela Operação Lava Jato, têm investido em programas de compliance e planos anticorrupção para superar a crise de reputação. Aprimoramentos na governança são exigências dos acordos de leniência firmados com o Ministério Público Federal (MPF)."
+  },
+  {
+   "title": "AGU e CGU concluem acordos de leniência com empresas da Lava Jato | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2xBo6rZ8XnCZnLkmaB6St40GOB3lzyWeu31uCg3Wb5wV78vMch8VAm_Eb00jZ3kNIcuMhya2S0oWZxNoOFq_LPs1XR6nbdpIRD6BUlZziEblWvOOBapf7gxEU9b__25K1-wiKLahyefHtb0Xw7A-oCBCS1ah-sYyh5Bouo5yP44S-WEmn95Y1v6zp6neBqBVhACZkXPwJa7wBqdo94UhatcQ==",
+   "trecho": "A Advocacia-Geral da União (AGU) e a Controladoria-Geral da União (CGU) entregaram ao Supremo Tribunal Federal (STF) uma proposta final de acordo de leniência com empresas envolvidas na Operação Lava Jato. Sete companhias, incluindo Odebrecht (atual Novonor), Braskem S.A., e outras, ainda devem R$ 11,8 bilhões à União."
+  },
+  {
+   "title": "Mesmo assim, muitas das empresas envolvidas ainda passam por dificuldades financeiras, como a empreiteira Odebrecht. O seu acordo, feito em 2017, prevê o pagamento de R$ 3,8 bilhões em até 22 anos. - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfbQY77uoRcQMrAuZqwmal4xRgfxZ1BxLhDcLyelqosu5aZYOtPLlfldegIKXRkCJKM_48FKP7WzChg04Zj0DQKFbLn_kS2gpuAxdVQd-EJtlDxQ3vLrkdroHyrz5IKJz6CIf9XmyrSUZqfYOa1gb-H7AOIAKrh5WQ_Q18FdwUaPIvJjhI_Kb7dCCsFTQ4ihXPeQonJn_rQA==",
+   "trecho": "Empresas que firmaram acordos de leniência a partir de dezembro de 2014, na esteira de operações de combate à corrupção, irão pagar multas que, somadas, chegam a cerca de R$ 25 bilhões. O acordo da J&F, controladora da JBS, é o maior da história, totalizando R$ 10,3 bilhões."
+  }
+ ],
+ "busca_ok": true
+}

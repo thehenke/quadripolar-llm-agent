@@ -1,0 +1,31 @@
+{
+ "query": "Venezuela terremoto 4 6 escala Richter Apure fronteira Colômbia FUNVISIS | Venezuela terremoto 4 6 escala Richter Apure é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Sismo de magnitud 4,6 sacude región del oeste de Venezuela cercana a Colombia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGxsnmyK-WBIoahPBolm788rDXH91fGG_qlqVTxG5OySZaY_4M9-QeTcHk-LH1tL0PV9KNnDuU_85eWjSsmgS9LUGN8ClStbLfoAaNk9JH_2vtrDyOU_FErO6HMApmco4-Sz4-uagSjFiQsWQJqG8RdeRWfWCY5Sleg70ZqpTUO52Y2fzsSk0BG56agMxQFOCj0hGP0iaRi9NFTfneQbdvUwUFSooojDUKZl52XbzifGr8CQ==",
+   "trecho": "Un sismo de magnitud 4,6 en la escala de Richter sacudió la occidental región venezolana de Apure, cercana a Colombia, sin que hasta el momento se hayan reportado víctimas o daños cuantiosos, informó este lunes la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
+  },
+  {
+   "title": "Temblor de 4,6 de magnitud se sintió en gran parte de Venezuela | NTN24.COM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzE_wFvZPyyA2uYAyndeQS9PEIuS4irSMeuoNmmTYnpF5Rw9wZ6y4rhbbrHmMgFkvwxvIHPeyir-4i1V3o-g8vpZtC67SQT4dc7KLkyoUb-JH4Nh-JDx8cdMVunL15V_ep2LK2_PX79fM1DWdN-FGDkSc7yxLMiHIRWG6CsAGOXaGGah2rAXwUFZ_Nxsy5Z045Yl5wECtLL_abFS5-0891EtlfvNnu9guKuow=",
+   "trecho": "Funvisis detalló que el epicentro del sismo fue la ciudad de Acarigua, en el estado Portuguesa. Específicamente a 18km de esa ciudad."
+  },
+  {
+   "title": "Terremotos na Venezuela: vídeos falsos e desinformação se espalham nas redes sociais - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPVTuM6uyFuQoIbOrW2ZGM-Q-luex1GZYY0F_-IyxB2auFRJNyR6jQJmsK_gZoCIXKPYdxeMbAhWa2V9QMhL0FjqcpBL61GHrDrIvyl80GMszhKYpVJPyUTKDgF3pFKituXAjWE-A=",
+   "trecho": "As rescue efforts continue in Venezuela after the twin earthquakes, social media has been flooded with misleading videos falsely claiming to show the devastation. Viral clips have been recycled from disasters in other countries, old footage from Venezuela presented as current and AI-generated videos put out as real. Together, these tactics are driving widespread misinformation about the disaster while the death toll climbs. Vedika Bahl fact-checks some examples in Truth or Fake. #venezuela #earthquakes #factcheck Read more about this story in our article: https: ..."
+  },
+  {
+   "title": "É #FAKE que vídeo de mulher deixada sozinha dentro de casa mostre terremoto na Venezuela; caso ocorreu nas Filipinas - area18.com.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqNXVzFE3XmDajPPmirZmVHSsWAzxv_Km2M78rglOt68hGKTyiZkUsgg3fn1SXxaeBbMAd8CeDbaYBMIpvxHnKeArtimAfd3G76bLpaWx55RjfZ5XMp1A2QTdfM6Fb7CSZg-SkTGXqibevxU049RfkU6iSQbrXkZKeYyRufroVq6SU1xYdLAZA228LEl1yT20F3NAL23IUgf-uZZkXvxZFUbnr1oTxg==",
+   "trecho": "Embora seja real – e não um conteúdo criado por inteligência artificial (IA) –, o vídeo não tem qualquer relação com o fenômeno na Venezuela. Na verdade, foi filmado no Japão em 11 de março de 2011, quando um terremoto de magnitude 9,0 provocou um tsunami e se tornou o maior tremor da história do país. Por meio de uma busca reversa no Google Lens, o Fato ou Fake encontrou o mesmo vídeo em publicações de agências de notícias japonesas. Leia a checagem completa. É #FAKE: Vídeo de mulher deixada sozinha dentro de casa foi filmado durante terremoto nas Filipinas em junho deste ano."
+  },
+  {
+   "title": "Terremoto na Venezuela: réplica de 4,6 atinge Caracas - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2LxM-j_zUjKVDRDKumKNkL4n1nqgytwH8AKofUAesqDuvqI1sWixi0HGv7_jRQE2NEIVbTAP5poW7HH5Cj6ul5SFJ-hiUCtY8_oPXTn_D0wsLP3v1ou5bMTSfBiEHO0ysbgSSHow4=",
+   "trecho": "Uma réplica de magnitude 4,6 foi registrada na madrugada desta segunda-feira (29) ao norte de Caracas, na Venezuela. Segundo o Serviço Geológico dos Estados Unidos (USGS), o tremor ocorreu a 10 quilômetros de profundidade. O presidente da Assembleia Nacional, Jorge Rodríguez, afirmou que não há relatos de novos danos. Saiba todos os detalhes no News Manhã. Inscreva-se no canal para mais notícias: https://www.youtube.com/@SBTNews Todas as notícias em www.sbtnews.com.br #SBTNews #NewsManhã #notícias #Venezuela #terremoto #réplica #Caracas #USGS #JorgeRodríguez #desastrenatural #abalosísmico #internacional."
+  }
+ ],
+ "busca_ok": true
+}

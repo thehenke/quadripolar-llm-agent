@@ -1,0 +1,21 @@
+{
+ "query": "PF 50 perguntas Temer propina decreto portos Rodrimar Rocha Loures Yunes | PF 50 perguntas Temer propina decreto portos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PF vê indícios de que Temer participa de esquema de propina no Porto de Santos desde a década de 90 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGDAZtQLl9I4hHIWxalhZg_HdpDcuZlXMFQewvnZcZuxrpCowoLTNDJKRzn18WFCAsp3s6tLYM7G9Xo4SYDRoCY-aX_M7M64YGiIR-KL1tb5hkWKx1O_6ZdNj3W4s9zFuF91YwL7GqalIwiDKDW5oiEdCweQDCsXUQtkU-YrEMRxTzE8cMgKiLrAuQLICbENnkREQ7TLr3dwCw28Yl-WwonNKyxnkqBofLbcuq8zeYJ15cXAy5MRhMmz_I1B7zvtYEg5oihGrcnm5fo320nNapAmvQvs2bShsijg==",
+   "trecho": "A conclusão do Inquérito dos Portos, entregue na terça-feira (16) ao Supremo Tribunal Federal (STF), traz detalhes de um esquema de corrupção liderado, segundo a PF, pelo presidente Michel Temer (MDB) há mais de 20 anos, desde a época em que era deputado federal por São Paulo. A PF indiciou o presidente e outras dez pessoas, entre as quais a filha dele, Maristela Temer, e o coronel João Baptysta Lima Filho, amigo do presidente. A Polícia Federal pediu o bloqueio de bens de todos os suspeitos e a prisão de quatro deles."
+  },
+  {
+   "title": "Temer é acusado de receber quase R$ 6 milhões em propina na MP dos Portos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGOPgTEESwAFjDVMh0LR75xgJG1WAc5gf6vm0QJpnQdt5Cavs2hm65pFgO-21fM3V061QMRkBZtlX42QE52cO5v8J6nq164d2Q18filvlcRCoTxeyHQ-5hP8IVsvr9l2j30Mn4YGqcps181EBjmvTwprLoeaMZmB-F2F1sxH01VkVca7oz-fSXdCCK2ai5DtDRa_-Z6ef9qtDmvikFmE-QFQoviy_DKY19GKg5LYzXt7p7bgU=",
+   "trecho": "Indiciado pela Polícia Federal (PF) na investigação que ficou conhecida como Inquérito dos Portos, o presidente Michel Temer (MDB) é acusado de receber R$ 5,9 milhões em propina. O relatório da PF aponta que o dinheiro destinado a ele teria sido entregue por intermediários. Segundo o jornal Folha de S. Paulo, os valores foram pagos pela Rodrimar e pelos grupos J&F e Libra, em espécie, a intermediários do emedebista."
+  },
+  {
+   "title": "PF encaminha 50 perguntas a Temer no inquérito do Decreto dos Portos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWXsIxa48YoAJ1mfGxyata5O3jOR9osN7ojIIsJRjK8huv30unRQxjLmmvGCYVQYOcy8SUZQ7Z-75aYqxHnkS5JDynQPIdikxwRD3S_IDnsA9CsL30EFc2xviV7oFtagJPNedS-EW2Mk9IhObbyd5a4tiXF9lewjTNPIcViweJuenwiT2dkBQmCHUQd9dn0hAfE86sQn16mXiMyFxLesZ5roftYP8B0jRNzETf5y3WhQ==",
+   "trecho": "O Supremo Tribunal Federal (STF) encaminhou, na última quarta-feira (3), ao presidente Michel Temer (MDB) um questionário com 50 perguntas feitas pela Polícia Federal (PF). O interrogatório por escrito faz parte da investigação do Decreto dos Portos, que investiga pagamento de propina a Temer no esquema de corrupção no Porto de Santos, em São Paulo."
+  }
+ ],
+ "busca_ok": true
+}

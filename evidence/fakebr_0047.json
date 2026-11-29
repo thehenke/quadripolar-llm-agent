@@ -1,0 +1,21 @@
+{
+ "query": "Julgamento Temer TSE Herman Benjamin relatório estelionato eleitoral Gilmar Mendes cassação chapa | Julgamento Temer TSE Herman Benjamin relatório estelionato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Gilmar Mendes vota pela absolvição da chapa Dilma-Temer e decide julgamento | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKiGuv9bc8Yy_F1UbEGYBGdSCs5RP9ljjWrTTJhHjxhMuPS8o8dBTywm0L3EEF4FZ3UQGh_BM_EUM1dRdwwikPLBwcdKmW6KG-tBOzmChd42iCKrZO-4hqoF38EfbMCRo4kj1AVvxjJLOWEnSI_pNcmWCNbHXvastJY1TYf1sdLi1XI1N5UER1ZBtLswFuNK_8jiJHSiazTWOOsh6Bw==",
+   "trecho": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Gilmar Mendes, votou nesta sexta-feira (9) pela absolvição da chapa formada por Dilma Rousseff e Michel Temer na campanha eleitoral de 2014. ACOMPANHE A COBERTURA DO G1 EM TEMPO REAL. Último a votar, coube a Gilmar Mendes o voto que desempatou o placar, isso porque, antes dele, três ministros haviam votado pela cassação da chapa e outros três, pela absolvição. \"A cassação de mandato deve ocorrer em situações inequívocas\". Gilmar Mendes disse, ainda, que os ministros do tribunal não estavam ali para resolver crise política. Para o ministro, o sistema precisa de \"estabilidade\". Além de Gilmar Mendes, votaram pela absolvição os ministros Napoleão Maia Nunes Filho, Admar Gonzaga e Tarcisio Vieira de Carvalho Neto. O relator do processo, ministro Herman Benjamin, defendeu a condenação da chapa. Ele foi seguido pelos ministros Luiz Fux e Rosa Weber."
+  },
+  {
+   "title": "Gilmar Mendes livrou chapa Dilma-Temer de sofrer cassação - Mesorregional",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0F3isWd03Gns7OBLFYEd4p2uGxfYrlCKnBjtPpttyEkTCyK2CTp-CmTfWkw5ulrRhvs5jw6rW3OCLt1dN5DKYUP9dcQJCZSRESF0Kzz0IauVqdxXGG0JRfkAvQIDtvdIc6ryjfyIaz2fwGjzTwXeJihDd-xZRPb75HMY1tPA8wREg5vSJDoFwEOT_78P5Oi3NQ-L4=",
+   "trecho": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Gilmar Mendes, deu o voto de desempate e livrou a chapa formada pela ex-presidente Dilma Rousseff e pelo atual mandatário, Michel Temer, de ser cassada por abuso de poder econômico nas eleições de 2014 nesta sexta-feira (9). Após quatro dias de debates, os ministros da entidade votaram sobre o caso em uma sessão que se estendeu até a noite de hoje. Ao abrir os trabalhos de voto, o relator do caso, ministro Herman Benjamin leu seu parecer e pediu a cassação da chapa por conta das provas apresentadas durante o processo. Ele ainda criticou a decisão tomada na quinta-feira (9), pela maioria dos magistrados, de excluir as delações premiadas do processo. “Meu voto é no sentido da cassação da chapa presidencial eleita em 2014, pelos abusos que foram apurados nesses quatro processos. […]No final, a prestação de contas é única. E neste caso específico, está comprovado nos autos, as despesas do então candidato a vice-presidente da República foram pagas com recursos do caixa comum da campanha presidencial”, disse Benjamin. Herman Benjamin encerrou sua fala afirmando que não seria “coveiro de prova viva” e que “posso até ir para o velório, mas não vou segurar o caixão”."
+  },
+  {
+   "title": "Por 4 votos a 3, TSE absolve chapa de 2014 e livra Michel Temer de cassação - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVu2Mwptv2yLOoDtEBl_AMxCVwrqlv-UTg_ybMh-eIMZ74Tt-HQEVWELx-Aw8rjfHTPVvV8kVFHzPkpTLlEigB3hJfR80eoMaiIYGqY2PbhLrWKclhtyIZuSJlQ6vEg0zWQXp46VV3BpmgKUl1TAuMajA=",
+   "trecho": "Nesta sexta (9), o quarto dia de julgamento da chapa Dilma-Temer no TSE (Tribunal Superior Eleitoral) começou com a conclusão do voto do relator. O ministro Herman Benjamin votou pela cassação da chapa Dilma-Temer. Após o relator, o primeiro ministro a votar foi Napoleão Nunes Maia, que votou contra a cassação. Em seguida, foi a vez de Admar Gonzaga e a de Tarcisio Vieira, que seguiram o voto de Napoleão. Já o ministro Luiz Fux votou procedente o pedido pela cassação. Rosa Weber começou seu discurso votando também da mesma maneira que o relator e utilizou seu tempo de discurso para reforçar os argumentos. A decisão final foi do presidente do TSE, Gilmar Mendes, que absolveu a chapa de 2014 e livrou o presidente Michel Temer da cassação."
+  }
+ ],
+ "busca_ok": true
+}

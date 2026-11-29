@@ -1,0 +1,21 @@
+{
+ "query": "BNDES JBS Friboi PF MPF Lava Jato J F Wesley Batista Joesley | BNDES JBS Friboi PF MPF Lava Jato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Empresário diz que maior parte das operações da JBS com o BNDES teve ilícitos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4xjPUNeCBcYFVwFQeKsa6vEkqAsJFcG757htmb28xfZqYzN9Ja7rJ5ApHzL_2dQVnR4_pFeMPvcoIzqrIYzdHGLXSJcUaeRLcT7qe5x7lfXU5z5Jy8jW_nFeddQUuehkMwiFv1PVIfSRD1en2kT9QtHYO3dejbVNez1_PCEUfBuf3YtCOLA2xXsGL0nGiYZrQ4jb8lyl06mpB2QEsyq782lOOM0U4jiN41cxmSn-UJ6BltQ==",
+   "trecho": "O empresário Lúcio Bolonha Funaro afirmou, nesta quarta-feira (28), que foram irregulares praticamente todas as operações do grupo JBS, dos irmãos Joesley e Wesley Batista, com instituições financeiras oficiais. Ele prestou depoimento à Comissão Parlamentar de Inquérito do BNDES. \"A maior parte das operações feitas pelo BNDES ou a Caixa junto ao grupo JBS possuía ilícitos. Eu não só falei aqui hoje nessa comissão como eu já falei em outros órgãos de investigação.\""
+  },
+  {
+   "title": "Federal Police investigate fraud in BNDES loans to JBS group - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjF2JcqZcys6aZMCWiAZJPkAxIWuYQbPYrhAugfk0RHzK8xlSv-4QMOwI0kXMVFGErjRkqknliTioSKyDe0eMYq-fS-74uHBXgtxYXwE1vtcueJ5-FKjlEgVXgVN_RGmGgvuz3jfg=",
+   "trecho": "Polícia Federal deflagra operação que apura fraudes em aportes feitos pelo BNDES a JBS-Friboi no valor de mais de oito bilhões de reais. O grupo é dono de marcas como Seara e Swift."
+  },
+  {
+   "title": "Acionista, BNDES quer processo da JBS contra irmãos Batista - Revista Veja - Assine Abril",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW9QfaY5oX9VZlIlK4G7NBziMjPkEhih8pIuchjuRi9KbPQobD796ijga5HnD3N1oSeBD-1_JvEddndQ6VV0iEc_ETEKVxgoaFBfYVfGLh0P9TaxaFtfeJounVDJ3RtGh9gY50EIzhUKlcQKKJwSCYMm8xsnzAwnfgAoZTdK6zuF-IN4mckKrWTrvy-3tZPA==",
+   "trecho": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) divulgou que vai defender em assembleia de acionistas da JBS que a empresa abra processo de responsabilidade contra os irmãos Wesley e Joesley Batista e outros ex-executivos da empresa por prejuízos causados à companhia. A informação foi divulgada pelo banco público no fim da última segunda-feira, em uma antecipação de seu voto para a próxima reunião, convocada para o dia 1º de setembro."
+  }
+ ],
+ "busca_ok": true
+}

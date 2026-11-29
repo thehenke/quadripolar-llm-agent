@@ -1,0 +1,26 @@
+{
+ "query": "prefeito Ricardo Nunes vacinado São Paulo UBS Veleiros Astrazeneca zona sul 53 | prefeito Ricardo Nunes vacinado São Paulo UBS é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ricardo Nunes recebe a 1ª dose da vacina contra a Covid-19 | VEJA SÃO PAULO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsu1hlu-_nreg88KlO6DEhlMQ3MAFTXc8wRWptjXGlaL-1LziqN6kiQjTKzsSQlFMddTamiN4-RxoN_h_N8sRYREaYQcJAF56iCHYABIss6grgpTYg9wmb2HmdsSXlZ6PUT96kBplrqL_xc1TyCvIVgsdQUpq7pATCM7EhMDysZ42TbgkHwhr_CkRsuy2a9A==",
+   "trecho": "Prefeito se vacinou na manhã desta sexta (18) na UBS Veleiros, na região onde mora; prefeitura iniciou hoje imunização de pessoas de 53 e 52 anos. ... Nunes foi imunizado na Unidade Básica de Saúde Veleiros, na Zona Sul da capital e estava no local acompanhado de sua esposa, Regina Carnovale, e do secretário municipal da Saúde, Edson Aparecido. Nesta sexta (18), a capital começou a imunizar pessoas de 53 e 52 anos."
+  },
+  {
+   "title": "Prefeito de SP, Ricardo Nunes recebe primeira dose de vacina contra Covid | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFprW1HwFRC8npTw8ticUGHcFzDstDBCh8qmaLztIGrcjLRW7oyMjoZcv65uqGy1z17_3tWWdO26vZyGoZ9nHZOzJ4ZNjK4k7UQG_lwRzLnwYPhhQ9d44WV-Lk-eS4Up28UbWAX8USJuU2pX22InaGAQjhXAIWNZFdgd27ba9g9xKYUOm0ZwFzibuOLuUMDPCLUwnlhayaUbyVVEIuNccEBThGCQDk4aGSgEQjDRlt-pQinQV74YKIj0_AhkA1syQ==",
+   "trecho": "Ele foi imunizado na UBS Veleiros, na Zona Sul da capital. Cidade vacina pessoas com 52 e 53 anos nesta sexta-feira (18)."
+  },
+  {
+   "title": "Ricardo Nunes, prefeito de São Paulo, é vacinado contra a Covid-19 - TV Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH02ztjhlUWqBGwrqnLb_K3MUihv-fJjDk4fO0crge_JUEt7ahY9kOV6F5umhn0tcemXGZj9T-Tg5G_FCcdOTvwV0-bZByUlWAwtIRgE4oBiUh4xr63eFRLWIpFwmrAeO2qeDIgbYWX5RGyBmHvedNlDZ_Plc5DgnHVbD2mRrRnnIl0fsQSmjvwPu6fJ5QSydBAxMuEatxAAl0HCIeuh7sUBLp_9NK1FR3ESA==",
+   "trecho": "O prefeito de São Paulo, Ricardo Nunes (MDB), foi vacinado contra a Covid-19 na manhã desta sexta-feira (18). Ele recebeu a primeira dose do imunizante na UBS (Unidade Básica de Saúde) Veleiros, na Capela do Socorro, Zona Sul da capital paulista. Nunes tem 53 anos e foi no dia do escalonamento da sua idade, conforme a prefeitura propôs na última terça-feira (15), para evitar aglomerações."
+  },
+  {
+   "title": "Ricardo Nunes, prefeito de São Paulo, é vacinado contra a Covid-19 - TV Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfDBeB25p5ji94rf5smB7cP3FyDJL_RIL5NNXL1nyDPTypd787c5qAbWzY0MXEUg1s0utdoYHw1bjfFqw1fBrvxzyOPqoK9s6S8glBeZAlK74Vo8YARS9r5s1OWojAy3VPrhsw42kVEitP7OlxA4UzvZQE-cIFU7hnH6XF6WqIlIbIOr6kTTwCIS4tHJj85_5Uf_Yl9dRMYiV4BDrCqO6u5V4R_qaVnS_Z",
+   "trecho": "O prefeito de São Paulo, Ricardo Nunes (MDB), foi vacinado contra a Covid-19 na manhã desta sexta-feira (18). Ele recebeu a primeira dose do imunizante na UBS (Unidade Básica de Saúde) Veleiros, na Capela do Socorro, Zona Sul da capital paulista. Nunes tem 53 anos e foi no dia do escalonamento da sua idade, conforme a prefeitura propôs na última terça-feira (15), para evitar aglomerações."
+  }
+ ],
+ "busca_ok": true
+}

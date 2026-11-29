@@ -1,0 +1,21 @@
+{
+ "query": "países ricos pobres OMC patentes vacina COVID 19 dispensa TRIPS África do | países ricos pobres OMC patentes vacina COVID é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "COVID-19: Índia e África do Sul pedem à OMC que renuncie às regras de direitos para ajudar na produção de medicamentos - VOA Português",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUB961iyS6tdp9S7T9mcqgqS8nULeVA7ERU2qjDS8Ek2rU3qOEwfuY0864Vl5csJwFYlrwsiQDboN4ONplOTyEYgtxntPWG9HjXQjji7x0a9dgFmPv8F2-3wLDE6Wm6EvOR8Hn38MCa-47JpQ3UMvQ9uC8ilf9-ark1VNEvBmxw1r_O58BpcAZxD2k2EpHsxa8-ka9AWazCI-mIhfOAxK3AFpzgvYkecZyTyvsAJ2ZtDX8c8rdd5kKQGp37d0LUGjarlnS_hgHjW7XUxO7HECxsi2jnUpZfPwX7RvT9Sx2xcitSZ5HB5SeQdCkTyuqih2GgQINUIxMs6ViXN4=",
+   "trecho": "(October 04, 2020) A Índia e a África do Sul querem que a Organização Mundial do Comércio (OMC) renuncie às regras de propriedade intelectual para facilitar aos países em desenvolvimento a produção ou importação de medicamentos para o tratamento da COVID-19."
+  },
+  {
+   "title": "Perante a desigualdade ao acesso às vacinas contra covid-19, as leis de propriedade intelectual devem ser suspensas - Justiça Global",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoIw1H-eCrI-U_CeFCdklQxUHsoVxMpGcg9S8fIAM2GFsPW-yEKVV7eHtvq9YuSccQq_Oe1PhO5uTqgvZaDaIfXktdj2jknbRAe24cDWwqFBcDkCvHt8s1gW4psHhV4HiCU2TN_kpB2DbTl9sbwW56atvIHK1MoL9CrNxZBamS-V9SBunn_CH0PGsadaCN5innFUW0A5qBdTD98tLv57eQE_s4-4Nmd6ixLzdIzbIRyKk4AT9qNyfcuw7bhIGAWppVZjienPP6k6BVZxvMWQ==",
+   "trecho": "(April 09, 2021) Esta suspensão das patentes sobre alguns produtos permitiria aumentar a produção em volume e uma maior distribuição a nível mundial. Na reunião sobre este ponto, que aconteceu recentemente na OMC, os Estados Unidos junto à União ..."
+  },
+  {
+   "title": "Presidente da África do Sul na ONU: escassez de vacinas na África é “injusta e imoral”",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1OKdBWUBUsiNUvN_jvAYwQyDKpE8My66b1TOy6L1GZ1UwRc2JkhXb0GurG2n47KXOlsVUH5tL-CBBXKQUKOiipv4BTeRR1V9m91yPAe37rZfoRkI-KiCRVvdDzcDzqt2DxEy9AQM7HykSdvVrWQM7cSE5iWC-1anmfH_zgcQC0UviPiRLNUleb3FpPH01JPJ2M2MMVHnLKk6EKYiCtz947FiAt79xEiWy",
+   "trecho": "(September 23, 2021) Líderes de diversos países em desenvolvimento, além de condenarem a escassez de vacinas para os mais pobres, voltaram a exigir dos EUA a quebra de patentes para a universalização da produção de imunizantes."
+  }
+ ],
+ "busca_ok": true
+}

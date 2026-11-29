@@ -1,0 +1,31 @@
+{
+ "query": "Atlanta crime down 18 percent since 2009 safety statistics city crime rate | Atlanta crime down 18 percent since 2009 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Atlanta's Property Crime Plunge: Insights from 2009 to 2024",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESi-QVbkwxIp2wFf6vFe070l7gmuFSyXYP_6vRY4ZSg9BqM45IA4h90q6lETpeT-aj5gWYkmocjxZ3R2q1RB7Oc1-07b0W2BHLJ7pT3Sw1UQAmN1IKsvoSLT-hM3baExzWrga88SdNGRHU17QxRrOXA1FyoZtzJWTp6H8iu4M4HquPQpGCrhBnHRa4Ce7-S5ZzljcWEo_xUIrdvqd2AL-h8WYQ",
+   "trecho": "As this chart above illustrates, property crime rates declined steadily from 2009 to 2019, followed by a sharp drop in 2020, and then some oscillation between 2021 and 2024. The rate for 2024 of 384.6 incidents per 10,000 population mark is quite close to the 2019 (pre-pandemic) level of 375.1 per 10,000 and represents a 52% drop since 2009."
+  },
+  {
+   "title": "Atlanta's Violent Crime: One Big Decline, Many Little Stories",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2lKZ64V5s2URYNDdyRSQHksJfW-LXGl5tGxsUpMGqnkuJkw7d3F86OtSEChhrevNLEDIWxTdLUR9uK40oqhq2U021pE_fLoG5d1nCA4s8y38sXO60UJQgCfWhXFARb4jap7oIqlUqqzPItFBJ2j68J3S4xxXMsHVl8R46E93CGEu4FXk_G46J0tJx1dIIUrTTyTgUW9ZBieNQBByhxBTc5xPK7sJwJ5dpXZ0PguNdoFOOXreT",
+   "trecho": "This graph shows that after a worrisome uptick between 2018 and 2021, the violent crime rate has now declined for the third straight year. Moreover, in 2024 it reached a new historic low of 50.3 incidents per 10,000 population. This represents an 31% decline since 2021 and a 60% decline since 2009."
+  },
+  {
+   "title": "Crime in Atlanta, Georgia - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3kZtgPpRMGNOj5pqNvHNImA4kK61tVgBc2Ms9jEzDKTHs8Mzjq6QZaoLk-lXAT79DxSRNvGl5_DMZ10Iv2G-o1TOrUN554Hytgu71pBiduRErBWWUHqzE-NP-mWFdvVgaovrIQ_1tKw==",
+   "trecho": "From 2009 to 2016, overall crime in Atlanta declined 27 percent, \"with sharp declines in burglaries (9,102 in 2009 to 4,377 in 2016), robberies (2,622 to 1,914) and aggravated assaults (2,602 to 2,179).\" According to data from the City of Atlanta, overall crime has continued to decline from 2016 to 2021 at a rate of about 26 percent."
+  },
+  {
+   "title": "Atlanta crime down, but details inaccurate - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtZAZyRCHaQkQOVo7RuDp2MBJvSh6sEkET86e2Q-ertLIorJ4SgzC55rjLyPCKgFobg3aaP7v2hE9cPCAVwjJY3Mf6ibfinc0nuHFLvyjJW86zwe7dRbsZuMSdJ68Z9RCj8XEare47y_M-pnKs-X0rDVxtFFM5Tj7JoaiuMTysSaLrnyWXR0iECjZqWXp2Sp0mWF8mgjl_N7Av",
+   "trecho": "(January 27 2012) Crime is down in Atlanta, but Reed mangled the specifics. It's down in all zones but one. ... (January 27 2012) Two years into his term, Atlanta Mayor Kasim Reed is fulfilling his promises, he told a crowd of hundreds during his State of the City address. ... (January 27 2012) The Atlanta Police Department posts weekly crime data on its website. We clicked through it and found that while crime is down 11 percent across the city, it's not down in all of the city's six zones. ... (January 27 2012) Because Reed's broader message held true, but the data he used are topsy-turvy, we grant him a Half True."
+  },
+  {
+   "title": "Atlanta erred in claim on drop in crime - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHREv5qPWK4pnVwdjliW-u-V4ntrnyLbnN5SWfxg-2KzqmkM13_KCeYafWI4OIGnuyWgDhgvSNm8PHEt5uCq-5F207S22NJ9n_LqTpXMEwDs93HyWwELLAjXiq0XwQH34T_MjcGo9HDYa3BfvAopaU9ZlV_15gGKTAbAyAkpCfJemZr_BD3FriVdVzF0hxCOFCqtnbQZw==",
+   "trecho": "(October 02 2013) Atlanta officials had some explaining to do last month when an audit concluded the city mismanaged federal grants designed to combat crime in poor neighborhoods plagued by illegal drug activity. ... (October 02 2013) “From 2009 to 2013, in the Pittsburgh and Mechanicsville neighborhoods, crime is down 42 and 35 points, respectively. ... (October 02 2013) In Mechanicsville, the city said crime had declined 35 percent, but it was actually up 35 percent. Campos conceded the crime stats initially presented to the public and news organizations were incorrect. ... (October 02 2013) The city fessed up, but that does not erase the initial error. We rate the city's initial claim False."
+  }
+ ],
+ "busca_ok": true
+}

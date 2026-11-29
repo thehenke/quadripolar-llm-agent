@@ -1,0 +1,21 @@
+{
+ "query": "federal income tax United States 1913 tax history implementation | federal income tax United States 1913 tax fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Revenue Act of 1913 - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf6Z7AcsPaG0kJPkH3gUDMxv8cm_Jrl3vfXzGRJb_sjQaX1gaTEbNLjcGURPeIPcJzi_8AHcXTMCdBfsra9SE4rg1nyVSFY6rCW_Vo_2m6Gk3V8c3ZgtCL7S5cqOsbVOWeYmjmaVuONoknRiI=",
+   "trecho": "The Revenue Act of 1913, also known as the Underwood Tariff or the Underwood–Simmons Act, re-established a federal income tax in the United States following the ratification of the Sixteenth Amendment. It lowered average tariff rates and established a one percent tax on income above $3,000 per year, affecting approximately three percent of the population. The act was signed into law by President Woodrow Wilson on October 3, 1913."
+  },
+  {
+   "title": "What 250 Years of Tax History Reveal About the US Tax Code",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJdXiJ7kbfiwjnJDxkrDr4aD1v-xLjWJ9LWQxF2UmDKi-5xSgK-6yvJKxY2pgPFgaIQDRr3AYDa1aIFpjzg51IeQD0sbUVSpwscUhZuAsoJ-yPw44gYXHfz1A6gSNgT21-JXpkd9xVS2V3povdv8uqsHYBIGMbLA=",
+   "trecho": "The Revenue Act of 1913 officially reestablished the individual income tax after the ratification of the 16th Amendment, allowing federal taxes to be levied on both individuals and businesses. Initially, the income tax applied only to high earners at a top rate of just 1 percent, but this changed significantly with World War I."
+  },
+  {
+   "title": "16th Amendment to the U.S. Constitution: Federal Income Tax (1913) - National Archives",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDf_30a5DxVjRnVMI76pB-DwKzQZ2bYYzG7xnTIK6OuZ42A3gWjeQK2N2-RTbRpFGISRdwm0K6hX2tjj00WyJPAxGPpxycUxANb3zAQ2QUKcdUTodtwITPGyIuH6iBF0cantM_wId_Pb-5hVCk82h3Ik9Ghr44=",
+   "trecho": "The 16th Amendment, ratified on February 3, 1913, established Congress's right to impose a Federal income tax. This amendment was a culmination of political maneuvering, and by 1913, less than 1 percent of the population paid income taxes at a rate of only 1 percent of net income due to generous exemptions and deductions."
+  }
+ ],
+ "busca_ok": true
+}

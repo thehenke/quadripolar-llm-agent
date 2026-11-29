@@ -1,0 +1,26 @@
+{
+ "query": "Placa homenagem protesto alunos USP 1973 retirada Prefeitura SP obras tombada | Placa homenagem protesto alunos USP 1973 retirada é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Placa que homenageia protesto de alunos da USP em 1973 é furtada no centro de SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE54oIYSWRvrwDa7Vac6pOknX-iQfc8LEpJS_T68bYv3MElRG4BEwxkLzDF51CdFMMLh1IDMQVhago0FFfln9ygHB-u72c1rJrwK8VuuHMGCyF1v2fpCZakzjzWBIXVYDS4yyEDwAcM4nm_RmJB0ngiM27AW7rCuHQo9TLM2LHbgNmYIdj9JbEfjH25O-mHKz3YDGX30XGwBD0YRybEbbjdt0Rt_i1WigPOb-BvUvm4-1VceKbic5sE9GU-te7741pX",
+   "trecho": "Peça tombada lembra episódio no qual estudantes protestaram contra transferência da Faculdade de Direito."
+  },
+  {
+   "title": "Eles roubaram pedra fundamental da USP em protesto; agora, placa tombada que os homenageia é furtada - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH0bD8ydhaP4jGHgt7-wo71eygxtPKJF0bH9tHK0GkvP0X5F0DGZzXVabbsPyBZVEMlzXPGCU-QD6hmXOrEo1rK-Kg5ICOW8sHB1xBL4sGpzZ4lUzkhXGP3Ume54N1ZZ6I06glPli9JL1hgRnWoFEKanhvaCMv1vWFbleOvW2zzN-BWpzSovVkZJrPeZPJ5bBuexYS6jwkOfK1wM4DM92hc9oDayw-XC1tEf0inzvzLsu6MpEQlRnflx_TFwv4KbC2rzaIjOV2jvTPe-7r5QjzT0cM",
+   "trecho": "Peça celebra ação de estudantes, que tomaram para si pedra fundamental do que viria a ser o prédio da Faculdade de Direito na USP como protesto pela permanência no Largo São Francisco. A placa com a inscrição “Quantas pedras forem colocadas, tantas arrancaremos 30-X-1973” não está mais lá ao lado do busto de Castro Alves. A diretoria da Faculdade de Direito informa, ainda, que marcou reunião com o prefeito Ricardo Nunes (MDB). Um dos pedidos a serem feitos é a instalação de câmeras do Smart Sampa, programa público de videomonitoramento."
+  },
+  {
+   "title": "Placa que homenageia protesto de alunos da USP em 1973 é furtada no centro de SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPaR01ML8jSfC19__fbyg0FVA3J2kesqHa9mwymXirvTQq9x4TXhLKC-p_GqGb3sr-knoZWz0S5jB0uidGdN2hJUrKO_N9ZVDUhah_enn91RtG-Aa2h7m4VNiCY0HIvjHGvsDC_X0PKD0R2HLdxvyFPzA55kW5Klq9vcLmXfoxjOgVMkKqZhNSY_j4lElteiqkmr-AuT9btivIBbrcLkCaDEeh6mR7MsyorDvq1rELgu7e4RKnvBshHJm2BbGBY7lO",
+   "trecho": "Peça tombada lembra episódio no qual estudantes protestaram contra transferência da Faculdade de Direito."
+  },
+  {
+   "title": "Eles roubaram pedra fundamental da USP em protesto; agora, placa tombada que os homenageia é furtada - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU3fPNOJ4f3yQBfCLjH_SoHyZD5ZHYXvwWpb5XV7Z_-qhESTkF71DPAi7mRddGyVEAzispWJA9MXRoFuHkd4mymqkp_44Pgn08iqdXky9vp1R953mSI7spy_rrfIvkN68KzEXfz58WuBT4cuFD5lbHYfPwdotMa5dXoILWE-A9CDlUplM3ZvZALs0jXZHdFJRD8kHMXG9lYPkUXivArbZQO6giNKJU81LMjZiu_6JmEw_DZTYWRSQjAZN55c-2mErAEi8XBqpggY6gEZpdgd2mpLpc",
+   "trecho": "A placa com a inscrição “Quantas pedras forem colocadas, tantas arrancaremos 30-X-1973” não está mais lá ao lado do busto de Castro Alves. Embora a Secretaria de Segurança Pública não o tenha identificado, a Faculdade de Direito informou à Coluna que registrou um boletim de ocorrência de furto."
+  }
+ ],
+ "busca_ok": true
+}

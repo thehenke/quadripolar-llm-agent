@@ -1,0 +1,21 @@
+{
+ "query": "juiz Brasília suspensão reajuste tributos combustíveis decreto presidencial inconstitucional | juiz Brasília suspensão reajuste tributos combustíveis decreto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Juiz do DF suspende aumento de imposto sobre combustíveis no país - Jornal do Comércio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGplFy2au2lTvoUUG_PaUnw65cqPAtw-ITKC-77rFZcHtkFfgYVq6d-GK7L4gE-kx3GXMTTGQtrf-Y_E46fsLaYNssBVyZDMOVfDzpY8fVn1QnM3XyO-aZjIZbKW2JTVDysdJ5xY3tBPnsF9U0niLstURVk_aoPTM13dRmNm0JDZpc99eMUFR3VrdHKJ3gB8cP8qFWeVgMTyrJ96J1mWp-0RmN62DY_UQR5uDxtNS2kgUf0P8mubHKqh912sVyWYxSCU_HY",
+   "trecho": "(July 25 2017) O juiz substituto Renato Borelli, da 20ª Vara Federal do DF, suspendeu nesta terça-feira (25) o aumento de tributos sobre os combustíveis anunciado pelo governo na semana passada. A decisão vale para todo o país. Cabe recurso. Em decisão provisória (liminar), o juiz suspendeu os efeitos do decreto que determinou o aumento de PIS/Cofins sobre gasolina e etanol."
+  },
+  {
+   "title": "Juiz suspende decreto que causou aumento nos tributos sobre combustíveis - Sitecontabil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKYQcw4ppJ-_qGyH9h8G8xNXOy16l0WjXeaVyXDLWX9aPDL6SvFf9X8lM0UueVof-vUD-tjk-S7B0evVvVrJO27oAakYzNL_h_kCzjCcFJQvUMK3AY6hrHoZmi1uINvqmoYa_EPvKBhMV21XejEZcC-pGdmG8WFSmpebeT4MQtvN3lUmUPIRFub_QJDlaHr-YD6cwc09Daj3qCqI9GJbG1M4j4RdajWKAs-0TNSO-aNTA3jpwcqiIh",
+   "trecho": "(July 26 2017) Em contrapartida, o juiz Renato Borelli, da 20ª Vara Federal de Brasília, determinou na última terça-feira (25), a suspensão imediata do decreto. Borelli apontou que a decisão do governo de aumentar as tributações sobre combustíveis via decreto é inconstitucional."
+  },
+  {
+   "title": "Juiz federal manda suspender aumento de impostos sobre combustíveis - Jornal Opção",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1-Femu6hTrnv_4A9EWEOtnuxo7yn4ZpmWPjSYonYpML1DcuNvrmpfKmlRJ9vngf-68Y1f4av6U3ftMdocY71zM3VOJ-e05lwkaAfjbo6VZHkDXQR4yledr0WqlRPLNXmtFixcmgCeEtkSRUQmNjt9rCc7twlIYp6pVux3s1UIHbHJoET-B4JJ85_ke85ln0iZsB8eipUJtvNzJvScTaSRaTa4fOLyDSrmUOl2ZaD271xAGdo",
+   "trecho": "(July 25 2017) ... decreto editado pelo governo na semana passada. Advocacia-Geral da União diz que vai recorrer. Em Goiânia, muitos postos já aumentaram os preços desde a última sexta-feira (21/7) | Foto: Bruna Aidar / Jornal Opção. O juiz substituto Renato Borelli, da 20ª Vara Federal de Brasília, determinou nesta terça-feira (25/7) a suspensão imediata do decreto publicado na semana passada pelo governo Temer que elevou a alíquota de PIS/Cofins que incide sobre a gasolina, o diesel e o etanol."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Roberto Góes PDT deputado Amapá mais faltas Câmara 2017 justificativas licença saúde | Roberto Góes PDT deputado Amapá mais faltas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Roberto Góes, do PDT, é o deputado do AP que mais faltou na Câmara em 2017 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJSQ6Miq9N_m96gmlkkZBkuo8h2YbvzIR6L-M2hyxdjHgfXjUcuRgXR6kb48g18QAJeKtTsXogbCAoh3tV11JjrFPwcycKQYt9-duBkf3--C-wDqlZX-eG0h_GcGUY4HWNyWajVRSTHl11d4xJLIiBnE8SBR2eWQb6OJlL3GY4wPDZtrv4sNgpl22Q5A1bd7GoC960V_S6OSNUlvliDo3MdJY-iABc3AD5iwL_oe4Y",
+   "trecho": "Roberto Góes (PDT) foi o deputado federal do Amapá que mais faltou às sessões realizadas no plenário da Câmara dos Deputados, em Brasília, ao longo do ano de 2017, com ausência em 57,1%. Das 68 faltas, 34 foram justificadas como “licença para tratamento de saúde”, 22 apontadas como “Missão Autorizada” e “Decisão da Mesa” e outras 12 não foram explicadas. Os dados constam no “Relatório de Presença em Plenário”, disponível no site do órgão."
+  },
+  {
+   "title": "Deputado do Amapá é denunciado pelo Ministério Público por soco na boca de eleitor",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhq8JUCMwsYAjdOl7spsyftVijQ3ne0V_EeOQck4ec7jPAgSvr9E98nbrJrHXPOCuJviGgGKwaYRNE6w58vSfVdSr_h-48IxNCg32RpvgUgl_lNRmRVf2BniWVBLsEk4-nSOXvstn9qwvmcoLz2KbSCMSIb79HKARCLnF9IwSgrrTSOUhrrIUqIm9J-eC9Lk_KYFRxoks1msLausn0PgaTbihdsl4G",
+   "trecho": "Ele foi um dos deputados que mais faltaram no ano passado. Das 68 ausências em 2017, 38 foram atribuídas a licença-saúde e oito a missões oficiais. Outras 14 também aparecem sob a justificativa de “decisão da Mesa”, sem esclarecimento claro para o “perdão”. Foram oito faltas sem justificativa."
+  },
+  {
+   "title": "Deputado do Amapá é o mais atingido após restrição do foro no STF - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmbDih1yvZ_ZqZco8GHTGruqJBPFuq1m7t3zaSwY4BS08Ce35H-XxaegDOwYh2XLeL2ChQSPZ-fHP2dnCYcotUqlxUPsufPUzzkht3Pwjk1TH4p8VZoIq214hUMKoqBUk4jXkBe0IoNjQBZDSoXBk-_3wsNt9-5mgMBzg4CIdMtm9iqipupsPMBRhWhWQzhUuPzKc_EVT8_sKSeopGtrX7iA==",
+   "trecho": "Na reta final de seu primeiro mandato na Câmara, o deputado Roberto Góes (PDT-AP) figura como o congressista que mais foi atingido até agora pelo novo entendimento do Supremo Tribunal Federal que restringiu o foro privilegiado para parlamentares."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "CNE proíbe IA atividades escolares multa escolas regras diretrizes DOU R 200 | CNE proíbe IA atividades escolares multa escolas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "CNE proíbe uso de IA para corrigir redações e provas - MultiRio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1HLCbMLLCRV093l5JQtUsBMTymTV8FRU827yAgK5qaUhrEd2DB9OXkOOO-H2_c5ho0Me3muJGMSpID_CPF1yMvv3tpAXT1HngNN6CPnQoPQ_SxqQ0IkkuQQnPmthhsXiNiz0ztKSFbUxPhSvCVrlwJsQRGP77jgMc2iY4bt5Ad4OSkrFOFCKRy441jNDfqCMHgadu0wWwiqgn0U8=",
+   "trecho": "O Conselho Nacional de Educação (CNE) aprovou a primeira regulamentação oficial sobre o uso de inteligência artificial no ensino no Brasil, proibindo o uso de ferramentas de IA na correção e atribuição de notas de redações e provas dissertativas. Também restringe o acesso de crianças à IA sem supervisão na Educação Infantil e nos anos iniciais do Ensino Fundamental. As novas regras entrarão em vigor após homologação pelo MEC e publicação no Diário Oficial da União."
+  },
+  {
+   "title": "Conselho Nacional de Educação estabelece limites para o uso de inteligência artificial em escolas - Jornal da USP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_6TbtdO-Bu22TgtagSFhBvUeDTkKYYkkEpHlYZVeJooDOf-itjDepj-4akYmyroq4fS-yOBprTYUMGdkwXeaVl_hze2rrC___OsLKansvWnadJYMn5D_XM3ozdNocN9aFvzojBtNwq2qsSXbiiHd5WtLkN8eqxDG6Aq31eFp42B_KnxmNx1xmHoOxDDBpinwDC7H1JOkz9owdTy1VI_iLxvclJgLJQczHSKw4TT28XBy2q54yLRDDoYNQWqXAag==",
+   "trecho": "O Conselho Nacional de Educação (CNE) determinou diretrizes que limitam o uso de inteligência artificial na educação básica, proibindo o uso de IA para a correção e atribuição de notas em redações e provas dissertativas. As regras também impedem o acesso direto e sem supervisão de estudantes da educação infantil e dos anos iniciais do ensino fundamental (até o 5º ano) a essas ferramentas."
+  },
+  {
+   "title": "Conselho veta uso de IA sem supervisão para alunos até o 5º ano do fundamental - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMOBVhBfGTfkYGvyK0LnfzW9gMmOBq0728cgk-NchM0AP7os8BrxP8PJkQsV5CJcc4qYlobLpcwMRjZcb9UoiLumNXdpsM7629IY9TFNnRU0kR7DMkkwf-1bozCqjxXgYIDGJsy0JsfGhCYWiz_xAXw7UonK3Cxm2uTTGmExGatyrWMZBlYZ9NH80uDVsPK2Qmq0PoexZJZ6uSx6wRCbXUQLtKFZDKOrkmun3jJN9xhGRPF9ceL9X4Jsz4vQro76",
+   "trecho": "O CNE (Conselho Nacional de Educação) aprovou a primeira regulamentação oficial para o uso de inteligência artificial no ensino brasileiro, incluindo o veto do uso dessas ferramentas sem supervisão para alunos até o 5º ano do ensino fundamental. O texto ainda precisa ser homologado pelo ministro da Educação e valerá para todas as redes de ensino, escolas e universidades públicas e privadas do país."
+  }
+ ],
+ "busca_ok": true
+}

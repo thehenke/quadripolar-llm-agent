@@ -1,0 +1,21 @@
+{
+ "query": "mulher confunde mousse cabelo espuma poliuretano hospital queimaduras couro cabeludo | mulher confunde mousse cabelo espuma poliuretano hospital é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mulher confunde espuma de construção com mousse de cabelo e vai parar no hospital | DG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHgj9QZgaC7vaW33Nwkok96YMOIwVTK1OMUD585UyCyCzwaj1XvixqBMI_6M9WwJu1JrO41W6AFmTZ7lCB1aYsi9uo3l0GLyetFAx7dCpFKI_XbhLGnWMcW9P4kpMG8UHO_TYPRcWyf0H-RbIshzHhP1kXDIf58sm2Mw9ncjmsqas27dFOdXnWfTd9QBpeD5Bt1pzlH0mAfZCaxSMEGhlvx9lEAHCrWKXVqmEKoQJODki1CSvJ2LmbVsiAV15N3H8KrmFJdvunoj_XUgcDmoSx8ghwk_ZgYQ==",
+   "trecho": "Na Europa, uma mulher foi parar no hospital depois de passar espuma de construção nos cabelos ao invés de mousse modelador. Na foto, a mulher, que não teve o nome divulgado, está esperando atendimento, com uma enorme quantidade de espuma na cabeça. O material usado por engano é uma espuma expansiva à base de poliuretano, que fica com textura de isopor quando seca, e é usado para preenchimentos e vedações em obras."
+  },
+  {
+   "title": "Mulher acaba no hospital depois de confundir espuma de construção com mousse de cabelo | O Popular",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd0wH4NLYTv4PeR3DsNYsv5Nst-Zrkbiw0-RCUrQD18CGn_V9C0JllLJ6H2yhobzZzgNNw7hNlw9bLio8IFDryxCwaDQ9lvm_wJAUwevoW6RdaO-YLIcDtPTtAcIllEc9_wtcRx5vLKynfEvk-Ddt3dpOEfFsS98IxHiIx4rnW-ZAfmb1hcCpvr-de_mJVnytTi6fe7S7D1fOoK6pi6KCrnsZsAhdyFYn0fdRJaERbmie93bhDs9Q==",
+   "trecho": "Na imagem, a idosa aparece sentada na sala de espera com um olhar compreensivelmente descontente com sua situação, já que está com uma gigante espuma de poliuretano em sua cabeça. Não se sabe até o momento como ficou o cabelo da mulher depois do atendimento médico."
+  },
+  {
+   "title": "Mulher acaba no hospital depois de confundir espuma de construção com mousse de cabelo - Guia Medianeira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQdsbi2gMYrY2unNdnQUDVVhY1rxLe7L5OtnDzcjhbs9gWVEzRcfTPj-6fXC7Ki4R3af0I7B1W9CZ97ER2Mes2ude_prDcVPi7brdPfoja-OK1Dts4Sn5Vm9UN8Rys87zZmtGgNRQbaT9b_o7poHxKm4e9O6XNVF4r5TBKRebPcCXFoIM4OxFLHjlmOc3TEjjTYj05l0IjXNCbIO7AacXsoqHA8zl9v6fjI5NuvYsUjzwt64iuShLBcx0xjfCe2zpG",
+   "trecho": "Na imagem, a idosa aparece sentada na sala de espera com um olhar compreensivelmente descontente com sua situação, já que está com uma gigante espuma de poliuretano em sua cabeça. Não se sabe até o momento como ficou o cabelo da mulher depois do atendimento médico."
+  }
+ ],
+ "busca_ok": true
+}

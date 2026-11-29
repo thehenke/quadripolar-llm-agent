@@ -1,0 +1,21 @@
+{
+ "query": "Michel Temer feijoada Palácio Alvorada denúncia escândalos políticos PEC Teto Gastos públicos | Michel Temer feijoada Palácio Alvorada denúncia escândalos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Jantar em que Temer pediu apoio ao teto de gastos custou R$ 35 mil, diz Planalto - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFnsuy0nvNK4tIbOB_7ml5tOl9_axo-GpajCSvoiiSaOM2TJqlytw363cmIpWdbp3obeMZ0Fya1B_c6RkB2_W706JqOYCPPUPJmsQ62L-TkaRciZyk3S1PfhhCii9taxBqO2b_Kn5JfMvU9A6R3pJAMZeL8rTtoVqBbn-Y39svruW-XcZtTfnG05Y63xK6pZj4cdqJCUWTcj_gmZI-xxc2EW2SOi8ks7jsRDlhAmqXi2YtCNa",
+   "trecho": "(December 06 2016) O jantar oferecido em 9 de outubro pelo presidente Michel Temer a deputados para pedir apoio à Proposta de Emenda à Constituição (PEC) que limita os gastos federais nos próximos 20 anos custou R$ 35,4 mil aos cofres públicos, informou a Presidência da República ao G1 por meio da Lei de Acesso à Informação. Segundo o Palácio do Planalto, o jantar reuniu cerca de 300 convidados, entre deputados da base aliada, ministros e economistas. Parlamentares que foram ao Palácio da Alvorada relataram que no cardápio tinha filé mignon, camarões, arroz, legumes e salada. Os garçons que circulavam pelos salões da residência oficial serviram um vinho tinto produzido no Rio Grande do Sul que custa, em média, R$ 100 a garrafa. Além disso, havia uma mesa à disposição dos convidados com café e licores."
+  },
+  {
+   "title": "Temer tropeça de novo em denúncia por corrupção e inquérito por lavagem de dinheiro - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUfcehFCHslwTy8tqxv0-FMsJic8fh6AvA6Q7Tw70nSbortdAEc-lE9kZxgIvzsdbKH_n3Hue1sOkXEfIwCAnbXoWLZqPuZGMGRM74JV5667b6r0iiOjIOj9Y3O_2OxqcSQCoxC5w_98E1Bn6bXp6_pTCW-ij6bDOPE5_7ZfbvG1GrrLszI",
+   "trecho": "(September 12 2017) Fortalecido politicamente pela possível anulação da delação da JBS, o presidente Michel Temer (PMDB) iniciou a terça-feira com um duro comunicado assinado pela Secretaria de Comunicação Social da Presidência da República. Nele,Temer reclamou que tem sido acusado sem ser ouvido, afirmou que garantias individuais estão sendo violadas e que “facínoras roubam do país a verdade”. O que o presidente não contava era que horas mais tarde o Supremo Tribunal Federal (STF) autorizasse a abertura de mais uma investigação contra ele, desta vez pelos crimes de lavagem de dinheiro, corrupção ativa e corrupção passiva. Ao todo, Temer responde a pelo menos dois inquéritos e a uma denúncia – por esta, no entanto, só poderá ser responsabilizado após o término do mandato por decisão da Câmara dos Deputados."
+  },
+  {
+   "title": "Os homens de Temer - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5p7JKo9zVQDl30BQuzyb4AEpnlJtqLWbOljfVyVEnKh02wmIWR6xgG8MAO7jOT6FjL0QJaHeAROzODdk4E9nQ91oaEHXtoeAcbrlXHX787OcrmV5XzgJIhdUarYAs4CZQS0Tg-HkRC1FRykc7QbBzw63npFNpkWLuadPSEAos_QoxFrAnoPhNkHTB1x3z4kOpG9Cwb0IpRA==",
+   "trecho": "Enquanto foi presidente da República, Michel Temer foi alvo de três acusações criminais. A última delas, apresentada a 12 dias do fim do mandato, pela procuradora-geral da República, Raquel Dodge, foi em consequência do inquérito dos portos, segundo o qual uma quadrilha atuava para favorecer empresas na edição de um decreto sobre o setor portuário. Em setembro de 2017, o então procurador-geral da República, Rodrigo Janot, apresentou denúncia que acusava Temer de chefiar uma quadrilha montada entre deputados do MDB, com o objetivo de desviar dinheiro de contratos públicos."
+  }
+ ],
+ "busca_ok": true
+}

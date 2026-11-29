@@ -1,0 +1,21 @@
+{
+ "query": "Conta de luz bandeira vermelha 2 Aneel falta chuvas Sul Sudeste reservatórios | Conta de luz bandeira vermelha 2 Aneel é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Entenda como a bandeira vermelha patamar 2 na conta de luz pode impactar a inflação",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGjJ-kY0mmfWNlejuWac7e7SptERan7JHmkPR7zgXwYUQV0Euql7IELI-v8J7lPJyxaJByBD3aZDRjjoegjRi41pBff76kSvPvwa4_C_ALgGKXBIB--Sfw49r7JxzeeXMRuPVnLtLxd706dIV8W6KjMFqn4CmmfTBfv57HFKuveC6DZD8EdmrpFYTigYMAZIU51OskG8c3yABhK2aY6_sLH4xv3gAPGpUe",
+   "trecho": "A Agência Nacional de Energia Elétrica (Aneel) anunciou na última sexta-feira, 30, o acionamento da bandeira vermelha patamar 2. Isso significa um acréscimo de R$ 7,877 na conta de luz a cada 100 quilowatts-hora (kWh) CONSUMIDOs. A bandeira vermelha 2 é a mais alta da escala, que começa com verde, depois amarela e vermelha 1 e 2. O aumento da tarifa sinaliza ao consumidor a necessidade de reduzir o consumo. Ela foi acionada por causa do nível baixo de alguns reservatórios e da necessidade de ligar mais termelétricas, que têm custo maior de geração de energia."
+  },
+  {
+   "title": "\"Bandeira vermelha 2\" volta e conta de luz vai pesar no bolso - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi4xljhM8B9ZAlTBVnyYv-JKCTzKINAjyqKrhyQ0mu_CBZi13vtslv-BYKUJUEm3NN3R7zrtwc71muiE_s0u6DB5J6PEe0ddvuUOs74aFFzubxu6Kx78gIYGOJ7rVe-LJY9W27KQ==",
+   "trecho": "A Agência Nacional de Energia Elétrica (ANEEL) anunciou o retorno da bandeira tarifária vermelha 2 a partir do dia 1º de agosto. Isso significa uma taxa extra de R$ 7,87 a cada 100 kWh consumidos na conta de luz dos brasileiros."
+  },
+  {
+   "title": "Aneel aciona bandeira vermelha 2 e conta de luz fica mais cara - Enfoco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRoagR4BS881GZdxea9d7O2qMaVEEVIrttR_vQmUDJmD5o3RCh77EaZ25_Ycl9JqxOiPYA2_YOx638PTVllRyTtEc83y8u7ifW_aC-QioSG9oEzV9O6bBJ0BASZzTfhormZs_65lMX58LlxJkdKZ5Sw0uk_KVKQG4uK6JOubu5W0tQqEtl-gQKNNQEdOMX8LUdHEpqIOW5Sk06uVf4dZtkY7ct_rnhy8e2UkUCbw4=",
+   "trecho": "A conta de luz vai pesar mais no bolso do consumidor a partir deste domingo (1) com o acionamento da bandeira tarifária vermelha patamar 2, o nível mais alto, pela primeira vez em mais de três anos. O aumento adiciona R$ 7877 a cada 100 quilowatts-hora (kWh) consumidos."
+  }
+ ],
+ "busca_ok": true
+}

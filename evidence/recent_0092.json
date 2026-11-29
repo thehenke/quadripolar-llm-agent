@@ -1,0 +1,21 @@
+{
+ "query": "descarga elétrica mata 20 operários desabamento prédio Santo André Grande SP obra | descarga elétrica mata 20 operários desabamento prédio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Descarga elétrica deixa dois mortos em Santo André (SP)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyj-zewIMKXNDCN7wjNpBWyaQvzxNxhaiJUDbJu4-AMwxG5RI3moeuRFg0jgo4kvGh4dR3v2EZSDjutjLVYAEo1uPvbwUN6Q-CO4i-qgpZ4ThaBXHXNCxZM_qBAwlqKr6ilYmdHHiLb5dr3UP9eZMNR_CXTWJMzvW3f7Q8FBoIAum0p3ZBf38_bkw5m7hUerqT52M18hXHzTW2",
+   "trecho": "Quatro trabalhadores foram atingidos por uma descarga elétrica na manhã desta sexta-feira (25) durante uma obra. Duas pessoas morreram no local, uma terceira foi socorrida com ferimentos nas mãos e nos pés e uma quarta sofreu ferimentos leves. Segundo a polícia, os operários estavam levantando uma telha de metal para o segundo andar de uma casa na Vila Alzira, em Santo André. O objeto encostou em uma rede de alta tensão, ocasionando o acidente."
+  },
+  {
+   "title": "Acidente em obra deixa dois trabalhadores mortos e dois feridos em Santo André",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqDk2qx5Bmv5zoRxArEqk4OoZaUkcapBS07d-AeC2ztf7KutLW4_7YIkoUWPK0XFb_D_CYb4MH5D7Fv4kEAwm36K6Ls5TU0QiSqqf6xEC18M2thHANZsP0vtkytLaw3GmU_PzPAafOfM-N9HFVRqpfEHmuq2tVzFL7UAZssitNiwo1CnL6Plc2Vuae-sIAAD8oFzYXuOYPKpfubv6Cxun89k6z-Oi0zlI8GjF0BUXxbGHUembU75h4N2jyvcircVzh2lVjV1jJvQnc4FP_LXtEVk8w",
+   "trecho": "Segundo a Polícia Militar, eles içavam uma telha quando ela atingiu a fiação elétrica. Outras duas pessoas ficaram feridas. O acidente ocorreu em uma residência na rua Cuiabá. Duas vítimas morreram no local, que foi isolado para o trabalho da ..."
+  },
+  {
+   "title": "Dois homens morrem eletrocutados em obra em Santo André",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKtOrFjVbrYR1BTz4mPxqK65proAwmb_nQe5Np4UZhy-rS9zzVW7CtF7e-wdNLjPr-b1lR_62oVLIVKVjAOv7eGHlvaek3bGr_xsWDAV_Oq-9U2eZJiLhwHbZwRAseRuMunQzFwDn8seBXdMi7_cQsEvxmN-E0hIWrfzqsVGXg",
+   "trecho": "Dois operários morreram eletrocutados na manhã desta sexta-feira (25) durante uma obra na Rua Cuiabá, em Santo André, no Grande ABC. Segundo a Secretaria da Segurança Pública (SSP), os trabalhadores transportavam uma telha quando o material encostou na fiação elétrica da via e provocou uma descarga de alta tensão. Equipes da Polícia Militar e do Serviço de Atendimento Móvel de Urgência (Samu) foram acionadas e seguiram até o endereço. Os profissionais de saúde constataram as mortes dos dois trabalhadores ainda no local, devido à gravidade das lesões provocadas pelo choque elétrico."
+  }
+ ],
+ "busca_ok": true
+}

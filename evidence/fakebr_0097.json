@@ -1,0 +1,16 @@
+{
+ "query": "Militantes expulsam Rede Globo velório Marisa Letícia São Bernardo do Campo mídia | Militantes expulsam Rede Globo velório Marisa Letícia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que velório de Marisa Letícia tenha ocorrido com caixão fechado - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJAP1Zu2fL8qGmsVibZNG6IV6YoIu0LkfNzMn4Aeqsw_2X7hCk-QgrI5_dk4Zs3tOkBMZaLVfyNtwDZ4wHPhl1Q_eUn0zpcMQWlyAWaSZLN-J2CT36WPxS8KPdePwbD9Ykppt5xaurYwCNpRHIFk3ueaRKJbdd6td-pzDR20TGbFgtxvNIxX2S9eJHP8ng3rHpIQ==",
+   "trecho": "Publicações nas redes sociais resgatam boato falso e desinformam ao alegar que ex-primeira-dama estaria viva e se escondendo na Europa. Imagens semelhantes foram publicadas por outros veículos como G1, Correio Braziliense, Estado de Minas e IstoÉ. No Facebook, Lula transmitiu ao vivo a cerimônia de despedida da esposa. É possível ver que o caixão estava aberto."
+  },
+  {
+   "title": "Fala de Lula no velório de Marisa Letícia - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyFtytQ9dxEqOcKpgPT38a8hptpol4in1NcUlY-9zP-ZIYES1g-TcTzDZqB9SxQKTsoMwAPRkEKyIMVOKYk0CglnMHmeqqq9knkSRhRGu9szVsZnBxIV_v4FUM76cebig0pwZcR3k=",
+   "trecho": "Lula, muito emocionado, mas forte, fez um belo discurso em homenagem a Dona Marisa durante o adeus à ex-primeira dama. Veja a íntegra da fala do ex-presidente:"
+  }
+ ],
+ "busca_ok": true
+}

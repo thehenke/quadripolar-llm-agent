@@ -1,0 +1,21 @@
+{
+ "query": "Bonner diz Bolsonaro único não investigado Haddad entrevista diploma PSL primeiro turno | Bonner diz Bolsonaro único não investigado Haddad é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bonner diz para Haddad que Bolsonaro é o único que não é investigado #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ3J5E0SGpp9byZB0MrgzAsJweYW-P8Inw00BKz9NYJSdH6rnnUXVXoE1gn8t_6Wfvj23Y1tK_oSsRp45Lv5rZipZa8I20uhX9gC198eMyvTfu-83hdXxp1S66zvTxR8eYj_ACH-OoNdOsg_Pk3IVjemEfnembaCwASVaxhIrbInm1",
+   "trecho": "Boato – William Bonner diz para Fernando Haddad (PT), durante sabatina no Jornal Nacional, que Jair Bolsonaro (PSL) é o único político que não é invest."
+  },
+  {
+   "title": "Em vídeo falso, Bonner diz a Haddad que Bolsonaro não é investigado - Agência Pública",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ005DxpjvoBBufxhpEevMPFsZLQuKXn_ZKMGpPLqEHolMmU0EVr0vX7zS_UBu97YkOHqaCPnliHnL7g_OL9ZlNh4MLjGxRonfWctYg_aTLYk0jBahNLzhvxOk-P-pSiKb-ZOleYKbYHe-WUUUT60DGtmbWwjim9aMz8UkodgCSFomx51V-Bf_1nnIQmkcOPKrFJTyWVByK0LGlICTf4dRA8l5V87kW6-0",
+   "trecho": "Em vídeo falso, Bonner diz a Haddad que Bolsonaro não é investigado. Montagem de entrevista no Jornal Nacional manipulou a fala do jornalista; candidato do PSL, na realidade, é réu no STF."
+  },
+  {
+   "title": "Circula pelas redes sociais um vídeo em que o jornalista da TV Globo, William Bonner, diz ao então candidato à presidência, Fernando Haddad, que Jair Bolsonaro seria um exemplo de “pessoa da vida pública” que não estaria sendo investigado por nenhum crime. A informação é FALSA. O vídeo é uma montagem produzida sobre uma",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK6mKQun-_vvUnyu6T4A_Xt_4op50suCebcVCTTNXrPswlvcieteQ5M2VGmLfK7PX7iAYH1_-PnoUA9ukh_Jyffl1AkQJo067sKixDaJbYlwePMPsllcQe2YR6uMwIqCn03BAVmDqO8CjV0Amt6a7lvxPqasA21b6b95Xl31pqxID0AHJzH7rQlnoqF8v-iNjETjR2eh93fwaHDTpGQDC4Sam-fVIS9S-dx6U3UBZbiVRqtGPtyEVG8K2QZ5ZXJQHXOn0sLOmx-jhI",
+   "trecho": "Circula pelas redes sociais um vídeo em que o jornalista da TV Globo, William Bonner, diz ao então candidato à presidência, Fernando Haddad, que Jair Bolsonaro seria um exemplo de “pessoa da vida pública” que não estaria sendo investigado por nenhum crime. A informação é FALSA. O vídeo é uma montagem produzida sobre uma entrevista de Haddad no Jornal Nacional."
+  }
+ ],
+ "busca_ok": true
+}

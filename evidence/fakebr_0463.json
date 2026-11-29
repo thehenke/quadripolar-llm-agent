@@ -1,0 +1,21 @@
+{
+ "query": "PT defenderá Aécio Neves cassação mandato estratégia proteger senadores PT Polícia Federal | PT defenderá Aécio Neves cassação mandato estratégia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PT-RS: Em defesa da cassação de Aécio Neves - Partido dos Trabalhadores",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkCzKI8S5xi3IwpEeDCyjuw-VytO6fc5Dy2eEIv8aaZ93cmJm_W5EAWaXDpC0kEkSGXeuon6i8COAa4-yaBoiG90LePHgZAAeVeOdwR2gPDH2VFioDNFRd0xCqrvMkKGtTKG3VlR9bRewvZJ_iDBH5aO_ySCXvSsRj6yOV2YhBBT_TuqSV1yN_blGd0EfV7ZJPfZ8oY_QhH-6_8UES5DmzfzyZLM8-QqslSFfG1pc8pulUabHD9QpPZs1xzYC2MM9Xds-A3oW25U6GM33rtpiXo4d3l5o1G2TsXyx6w2ViGTeyEnos_IIgkurZTxnZMjxGc=",
+   "trecho": "O PT/RS defende o afastamento do senador Aécio Neves (PSDB), considerando todos os crimes dos quais é acusado, muitos com provas já apresentadas. Neste sentido, denuncia o processo em curso – movido pelo STF e agora levado ao Senado – que mais uma vez vai permitir que o senador saia impune de seus crimes. A Bancada do PT já ingressou com representação na Comissão de Ética no Senado, para que, com o devido processo legal, Aécio Neves tenha seu mandato cassado de vez e responda perante a Justiça por seus crimes."
+  },
+  {
+   "title": "PT pede ao Conselho de Ética do Senado abertura de processo para cassar mandato de Aécio Neves | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnS_WUmCcyt6CCoRwmxXZrNgQjsz_jlyp51HjfJCHOR0AwTJKw6Br1DrRhY_xxWdIoB7m3HasO-zhKMlfeF92WveS6v3p-95jHY8yqBUISOQSHSUCD_utedobXTEgdlFq_Iivv-XZit6eZn8HaIrRczywDfLLpgGOIMTIrjVjCrGnpbzTlQpZX1wCKAYFAZp13XZc_UfxxZQT0gtf-5MI7heAC76DDBvSsasv1zLIWAA==",
+   "trecho": "O PT protocolou nesta quinta-feira (28) no Conselho de Ética do Senado uma representação na qual pede a abertura de um processo \"com vistas à cassação do mandato\" do senador afastado Aécio Neves (PSDB-MG)."
+  },
+  {
+   "title": "PT entra com representação no Conselho de Ética do Senado que pode resultar na cassação de Aécio - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmHGWePEX_cdxOQuDaJKEakrTy_-s6nMfl-PJtM66q-QR-DmLO_WtxZCKSvsPjHxaJrIHkMHEL7n7z1On86VNDkWXc_ySCXvSsRj6yOV2YhBBT_TuqSV1yN_blGd0EfV7ZJPfZ8oY_QhH-6_8UES5DmzfzyZLM8-QqslSFfG1pc8pulUabHD9QpPZs1xzYC2MM9Xds-A3oW25U6GM33rtpiXo4d3l5o1G2TsXyx6w2ViGTeyEnos_IIgkurZTxnZMjxGc=",
+   "trecho": "SÃO PAULO – O PT protocolou na última quinta-feira no Conselho de Ética do Senado uma petição na qual pede a abertura de um processo “com vistas à cassação do mandato” do senador afastado Aécio Neves (PSDB-MG)."
+  }
+ ],
+ "busca_ok": true
+}

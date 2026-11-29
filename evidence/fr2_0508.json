@@ -1,0 +1,36 @@
+{
+ "query": "150 alunos desaparecidos ataque escola Kaduna Nigéria Boko Haram sequestro Bethel Baptist | 150 alunos desaparecidos ataque escola Kaduna Nigéria é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Around 150 students missing after gunmen raid Nigerian school, officials say - Global News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3alPHtigwf53JTW0dPUebOC6fHL89hStcdL6novC82u6v2AvK544XG3gGgjvC0He2AyO9rgZMCk8hWM4H39YQS90fXI8U9rcfcL9UR7yWgWJi0sCXb2yRCmZ_g-caLBru93aqW89TfRg69xBPAUK1Edmf_1SKh8ORsg==",
+   "trecho": "Dozens of students were abducted Monday by armed bandits at Bethel Baptist High School in Damishi town of Chikun Local Government Area in Kaduna State in northern Nigeria. A group of ..."
+  },
+  {
+   "title": "Attackers kidnap 140 pupils from Nigerian boarding school | Nigeria | The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9YM6QAA6wiDY_kT5KwFGv5KWjVSwM3Sou-AkBvtaCeOZSlgY4bXZjid5USLtFf1eousOy7jMZZENsLg-pBLcSOvP0dJbyNnIh82cHlX31fhOB5IsH0lmZXzafmZd9EKW9tCeaTqmz6-h5LZYJXV-dU0eAqkDKFKcHwUle4Mxfda1HskElqK_aarMqoS9z4Y7Nq1I9hmWu5swhUOQbtOc3i3WEl64yglG1hie09HyX9vg_uQ==",
+   "trecho": "Gunmen have kidnapped 140 children from a boarding school in north-western Nigeria, a school official has said, in the latest in a wave of mass abductions targeting schoolchildren and students. ... The attackers opened fire and overpowered security guards after storming the Bethel Baptist high school in Kaduna state in the early hours of Monday, abducting most of the 165 pupils boarding there overnight. “The kidnappers took away 140 students, only 25 students escaped. We still have no idea where the students were taken,” said Emmanuel Paul, a teacher at the school."
+  },
+  {
+   "title": "140 Students Abducted in Northwestern Nigeria - VOA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeGr7wzoDHTECMzQEFWjpCA7vNmHRH-YUhw0p6o0PPLI12jYqmb-Ulr9TygTEEUeOq4193pw0CoDfN_J7pTquz8QhK0gx5pMukksFFuoN4vDNzaH3VqSU3BAnoveEHyJm99mqBI7nnfzItPBilQ8s8JYBbvvv8S3lLwuXIHFJ3qjs4R37ydWcZY3jKCBf1Rvzsfw==",
+   "trecho": "Gunmen stormed the Bethel Baptist High School in Kaduna state early Monday, continuing a string of kidnappings in the country, usually for ransom. ... Parents stand beside signpost of Bethel Baptist School where 140 boarding students were kidnapped in Kaduna, northwestern Nigeria, July 5, 2021."
+  },
+  {
+   "title": "Explained: The bandits operating in Nigeria, who kidnapped 150 schoolkids",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvNfw7JtvLHl7seuVrdUsIe2BlS2yDBeeGd-H81d2kuvsVCUObG9I84tDQg6KnQ0ubYlY6O6kH6mBPWFmFVFO_gQRUEkcODUikB3yIxBYRWDeBFJXK7WM7iPv_SU7xIzAnp1Rhep4Djh5vXoZm0Dn-vxhLnSrmphtcCuE9cFTxxsClzvmDafgoW_F6xQP6LMSXdWIizWhs3N3Oh1UJox_GfoSEPeFn1ZknZGG_hdyp9crM0-jPwC3KI0n1iQRdUw==",
+   "trecho": "(July 06 2021) In northern Nigeria's Kaduna state, more than 150 students are missing after armed men raided a boarding school there. This is the tenth such attack and mass kidnapping of children since December 2020."
+  },
+  {
+   "title": "Around 150 students missing after Nigerian school raid - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgr6pjKFbOvtBb5xO42cXRkzYrbhIthLfyV6kM7_z_7B8viYW9bpp1UiA_Af92MLlLcOKWKLT1NdnVMqNYtchXk2uz5DneM7ot50zRcQMtqFptrOWNRS8FNF3B2YuaueU8Zr7P1A==",
+   "trecho": "(July 06 2021) Around 150 students are missing after armed men raided a boarding school in Nigeria's Kaduna state, the latest in a wave of mass kidnappings targeting schoolchildren for ransom #SchoolKidnapping #Nigeria #Reuters #News #Kaduna"
+  },
+  {
+   "title": "Attackers kidnap 140 pupils from Nigerian boarding school | Nigeria | The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRuVjBQpBRV0Y6eSAVqIne4VTMZ5_yV94wl0Tqlzqb1xzD4cPCNhZzq-0s0_GbQjUh-FTZGL3iAv4_dQQha37gLsmv9iXd9F9-C--xNyNzF4V4-ugDFLezCUWYL5kux0eYKT0qa-5yfIkIAhXlBvYbFnnnmhfE72u-yOK7eUagC7e-9eDybKVYSlzQ413gU6zc6LW6lWRnFK7wIPbNjDY9aAJ3lDaM9wCiKH0Ue9QFBmY1gA==",
+   "trecho": "(July 06 2021) Gunmen have kidnapped 140 children from a boarding school in north-western Nigeria, a school official has said, in the latest in a wave of mass abductions targeting schoolchildren and students."
+  }
+ ],
+ "busca_ok": true
+}

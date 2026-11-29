@@ -1,0 +1,21 @@
+{
+ "query": "SP 3 4 óbitos coronavírus mortalidade dobro Brasil fake notícias redes sociais | SP 3 4 óbitos coronavírus mortalidade dobro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que SP concentre 3/4 das mortes por Covid-19 no Brasil e tenha mortalidade mais que o dobro da média nacional",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_QnihTOIvuHgJzgKMAWIUShC99Gs6U_5xv8NctDwiWau4KyUYpJ9Fm16NTbrH4ZgHmMcrSi-pTDZp7NuCmGUUxg8vnOMlldm6jYQ2xS_7SxS68NaeTR8kwtDOXPsWuZs67QNqav5rvBx-ldjuloCXBYhwvkdHwvZY2sdisFoA3Xv1a4ou5l4Lsmpdu0aNCVwxWR9ZfyOPgkD7WveaXuLeBWJ4GMXfzClxEgUi6dV8Cw82BnlqkDpdQnxHx6RGmcceiUnyMlntL-Fvj4P3V1fvELG9W3awHO5vbNPdZhaRolXF7AMJRQ==",
+   "trecho": "Circulam pelas redes sociais mensagens que dizem que o estado de São Paulo concentra quase 3/4 das mortes por Covid-19, doença causada pelo novo coronavírus, no Brasil. Com isso, segundo as mensagens, a taxa de mortalidade da doença no estado é mais que o dobro da média do país. É #FAKE."
+  },
+  {
+   "title": "É #FAKE que cidade de SP não registrou óbitos por Covid-19 nos dias 4 e 5 de agosto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ01PIR-hyHfb0H81sbL-eAHk-kJkE3Mew2tlfpF8iSCF0GYq666TtvU4Q4wwjavrJm6z4zgzpCTLGJQp_LqoayW8NIXMBMd9lbuJAG_rFaezytnrWfqN4WkR3rotjouOY5CWOlPttlUL1SoZexdBtwUYIt7Uthf0ZJK_DU63vPa1t8qOEk6ve6zRQXTI7aqxQRVlud28Gr4J1vXi212nzuSX3m43ZPKHNF2C61slSzsC6OStgFviFGeowHddJmmXdoje9gCC_NNYvdFDsacYF4_fqc__WjIxPqBYfZLo-hw==",
+   "trecho": "Circula nas redes sociais que a cidade de São Paulo não registrou qualquer óbito em decorrência da Covid-19 nos dias 4 e 5 de agosto e que esta “boa notícia” está sendo escondida da população. É #FAKE."
+  },
+  {
+   "title": "Fake News sobre o Coronavírus - Prefeitura de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpThP9swFm4GJXwB0voeSMVyjRoY090daMjMm6nUPhJWyXRTBsE0W-4VU6JrhEORGkosrtlw7WfqcXjBAQEJLIJ0FQHSs4rkWYw751-38kYxqFBVCxDoiMn_Y5A2WfxQQLgHusVG6tXWNkHxc-KiEzcW4qHh-pYA2xGgwPCWzNvSDakNP1jNV6pnm7QBR7HAHO9LiQQPP26RzVWww==",
+   "trecho": "A Secretaria Municipal da Saúde (SMS) de São Paulo esclarece as notícias falsas que circulam nas redes sociais e aplicativos de mensagem sobre o enfrentamento ao novo coronavírus e tratamento da Covid -19. Ainda não há nenhum remédio, chá, vitamina ou vacina capaz de curar a doença."
+  }
+ ],
+ "busca_ok": true
+}

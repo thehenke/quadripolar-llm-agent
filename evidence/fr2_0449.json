@@ -1,0 +1,21 @@
+{
+ "query": "Gleisi Hoffmann PT Gaviões da Fiel protesto fotos boato Bolsonaro esfaqueado Adélio | Gleisi Hoffmann PT Gaviões da Fiel protesto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem em foto com Gleisi Hoffmann não é o agressor de Bolsonaro - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm7ToWe_Z-qQp6PiUBs0Tsa9E4qIYwyyN-3x1ikMjMc-hPFBl714IeuAORq4FkmahDINPhbwrzAPE2hr4dCItWpeyj_BWABCvXN0R-QU6S-VEUGClwSAT5u06m4xTDV-WGv08oOpOq-QUoTwAWP70hnsCl0c4eWuu-z90VCX3Icoa9b7wqR8z7rm2075Y8ZJsK14p9ceEn5bSecum3I50UPYcXeGlM",
+   "trecho": "(September 13  ২০১৮ )É FALSO que o homem que aparece em foto com a senadora Gleisi Hoffmann (PT) seja Adélio Bispo de Oliveira, autor da facada em Jair Bolsonaro (PSL). A imagem, que circula nas redes sociais, foi feita em um ato político em Curitiba e o homem é um apoiador da petista. A própria Gleisi Hoffmann afirmou ser vítima de boatos e mentiras."
+  },
+  {
+   "title": "Boato volta a vincular a imagem de Gleisi Hoffmann à de Adélio Bispo - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPimJke1YR3R-_6d0ClejxuladRsXzDrMDYc_OzExPJ_f-uvNCjzddhq5xjnhhVlLIltG_YT9dTkLjDJ06eVI6jFvonszSTT27SdKtDmkgrRP3sbaFQlTgQwAB1h1YtIjtRTkBGfua-slRiJJMJCtO_TsWqRv6Zi0zB8it2kveITzcY8x0FD-3vhrdPsyij1S_WGojyiEDk4XWr1DvVKTYAb1AQLLjRgjnGTOxSj3a5NcgqQgrQYBzrR26-aLDQk3S6F6KIhvn92PKHIFX6JXRrhn2L7FwoJj-VKbPKqInNmLrYg==",
+   "trecho": "(April 25  ২০১৯ )Voltou a circular nas redes sociais a imagem da deputada federal Gleisi Hoffmann (PT-PR) ao lado de um homem identificado como Adélio Bispo de Oliveira, responsável pela facada em Jair Bolsonaro (PSL). A fotografia viralizou durante as eleições de 2018, logo após o ataque ao então candidato à Presidência da República. À época, núcleos de checagem como o Boatos.org fizeram a checagem dessa história, comprovando a falsidade da informação."
+  },
+  {
+   "title": "Em desespero para ligar PT a atentado, extremistas divulgam foto fake de Gleisi - Viomundo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY_Xjzn8MR17cbT9d3G7Mv0yNmaazv4s1Y76hMLZiocLLRgN0L2ITg8RjxvrqRwzFU4M6rBTvX_XXMaMihX0EA5OCfeOyAHUjKg3CCQgujP3U5zrHcra02P6FrKMb0nNBpdqj1c3CZyGMkwJTjieanvB03FVfeitfl79WTZZurvsezDMTv2ffc3SQkcBGFabFhi7yHviUkf-TTG0RKiBKXtORo_Ju5YclvSRtGjaDbN504",
+   "trecho": "(September 11  ২০১৮ )Após o atentado ao candidato à Presidência da República, Jair Bolsonaro (PSL), diversas teorias sobre planos para assassinar o postulante foram disseminadas nas redes sociais. Em uma delas, estaria uma foto que gerou polêmica no WhatsApp, afirmando que a presidente nacional do PT, Gleisi Hoffmann, estaria posando ao lado de Adélio Bispo de Oliveira. Entretanto, o homem que aparece na foto não é Adélio Bispo."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Datafolha Senado SP Marina Tebet André Prado Derrite empate pesquisa eleições | Datafolha Senado SP Marina Tebet André Prado fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Datafolha: Marina, Tebet, André do Prado e Derrite mantêm empate na disputa pelo Senado em SP - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc7iKvQBVD4HGZ5ZVgqFmDKm1IYlYp9NY0QbBpVV1RQ1T8wBV7qFrhBkKvQz2O01kec1ERdf9pIWje324bA48YB2FX1RYl85lR0CFb3H836UpC2YZX8U-kLDEvzgVzjrNc6-ZG1Sh_lzgvWfzY-hWHvElP58e5EzmFxuo1PlWkCqXgQceLdNsMiBXFwT-_dWupbpYosD1QW06hL5ZZRc1eC1jQoyv6GpM6NXJAgc6ssFMsKqy3I6r3g4ThN1HQpkOqdzEXg4NO8w==",
+   "trecho": "Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra que o cenário de empate técnico na disputa pelo Senado por São Paulo se mantém. Marina Silva (Rede) tem 15% das intenções de voto. Simone Tebet (PSB) tem 14%. André do Prado (PL) e Guilherme Derrite (PP) têm 12% cada. No levantamento anterior, divulgado em 11 de setembro, Marina e Tebet tinham 13%; André do Prado, 11% e Derrite, 10%."
+  },
+  {
+   "title": "Datafolha para o Senado em SP: Marina Silva, 15%; Simone Tebet, 14%, Derrite, 12%; André do Prado, 12% - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI47cIcSzF1EyYN1BfX03xOUb3_lZsC7tK5M-yvAzcbLWcU2vZLp3akkFf983XQ0B3bccx4iDtysXOCGIXG0ZtF3k0CoigXsGRQFq7ZjsQHM0gWD9TuWe0ZB4SVO_bOzlpGHgJPHpKilO_WA_0rZHHJSRhP0H30VF_gCyAodGBiqqjcyVwc2mxln4dPsh5KNXK0wqc8eWecvLhoSwSC4R5",
+   "trecho": "Pesquisa Datafolha divulgada nesta quinta-feira (24) mostra como está a disputa pelo Senado em São Paulo. O levantamento foi encomendado pela Globo e pela Folha de S.Paulo. Segundo o instituto, há um empate quadrúplo entre Marina Silva (15%), Tebet (14%), Derrite (12%) e André do Prado (12%). Foram entrevistadas 1.610 pessoas entre os dias 22 e 23 de setembro. A margem de erro é de dois pontos percentuais, para mais ou para menos, e o nível de confiança é de 95%. O número de registro da pesquisa é SP-03730/2026."
+  },
+  {
+   "title": "Datafolha: Marina, Tebet, André do Prado e Derrite empatam tecnicamente ao Senado de SP | Jovem Pan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmXXW1byN7XGFcTcmTjiVvVVQ7DkGY-45qdnbFvRGrAnf-7xHeoaQq2DqwWmupZ1AscVRTeUGoE9j9U7O6PQbD9OGw2jHNC101HuHbQCZuFjRVjW5LZNlV1zWxzMGg8bDdamdEgvLnBRgnKtVmBnGHxkqkjHvPil1bsihmZU354F2l55zHIMJ0hWxKN5FnQKRm-WlhOhc1bzbH3ktOfU2sclmhnWMWRqioouFLvJEM8p94=",
+   "trecho": "Pesquisa do Datafolha divulgada nesta quinta-feira (24) mostrou que Marina Silva (Rede), Simone Tebet (PSB), André do Prado (PL) e Guilherme Derrite (PP) empatam tecnicamente na corrida ao Senado por São Paulo. São dois assentos em disputa no pleito deste ano. Marina lidera com 15% das intenções de voto. Tebet registra 14%. André do Prado e Derrite têm, cada um, 12%."
+  }
+ ],
+ "busca_ok": true
+}

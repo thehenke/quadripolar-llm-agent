@@ -1,0 +1,21 @@
+{
+ "query": "São Paulo inverno mais chuvoso Cantareira transborda chuva capital paulista registros climáticos | São Paulo inverno mais chuvoso Cantareira transborda é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhQdU9R_KB9VLAPR1SFG7KuITck-QAbGeOAeqk4O6Udtfq9RgSy5utWgvKIACBmAhFL4oepBiFdk0IeJl7m5wRt6v-SOqi2H5s7PYR6NwxqsnqdGpP4KiyDxdjdNfP6_-eeMrE1r8buMqcProR1k6mI6Irh_YFIxA7-CdoEYxcWhXzs7Ah3IJ-KcZuE00gc5WANcPgnb45So30W5Pe85-arRFEIHFYfz28fqZdy8wRr7qAFnvT9ui0BSU10ME=",
+   "trecho": "Nunca houve um inverno mais chuvoso do que o deste ano na cidade de São Paulo, desde que o CGE (Centro de Gerenciamento de Emergências Climáticas) da prefeitura iniciou a série histórica, em 1995. Das 5h24 do dia 20 de junho até 21h05 da última terça-feira (22), o órgão municipal registrou 417,1 mm de precipitação, cerca de 3,19 vezes mais (219,6%) do que o esperado para o período, de 130,5 mm. Como comparação, no inverno de 2025 choveu 87 mm."
+  },
+  {
+   "title": "Inverno de 2026 foi o mais chuvoso já registrado em São Paulo, segundo o CGE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVH4JOkjHueZTF6Kglwrguz9Ap-Dc_Zjr42xpH-YM4N5YlyQ85e3yndSoi3PVqrRARgxuIIXQjucxwZsX1yXiRUG3VVposWhVMo2u9Yae71rG0DcJgKY9q5r0mbBTy43IW9Z6lb3MRYku78_XuwCT3B2gQXhOmmUOzN9QGQqEhtFlhoLnq-YKK5d_TRKn-klow9WJ9dFLZUEAqpt5RisZwCk1gmovHczXu7P4ziLdzN4ux",
+   "trecho": "O inverno de 2026 terminou como o mais chuvoso já registrado na cidade de São Paulo desde o início da série histórica do Centro de Gerenciamento de Emergências Climáticas (CGE), em 1995. De acordo com balanço divulgado nesta quinta-feira (24) pelo órgão da Prefeitura, foram registrados 417,1 milímetros de chuva durante a estação. Para o período, o volume esperado era de 130,5 mm. Isso significa que o acumulado ficou 219,6% acima do esperado."
+  },
+  {
+   "title": "São Paulo tem o inverno mais chuvoso já registrado; nível do Cantareira sobe",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUxuc3ZNRYMmNxi4zU4AJMfSEnIjj5_KM1dEsGN0Y4PLHxBrhYFetG8qY0qWBbBT0MgiQA2Np3Yxu9EWLgNBKVe_NUTuu2OM7o3d2IKp5JXiDyqeVL0Dc-RTiXr72O30eYOGU3TtLMjmPLIAzBZaVoijlzqflPs3QQj595x5w2e8URuAZtObykzz2PMo7u2KYV0-y6oTO9IAMlA0wZSABp_I4sDLybXXYBz_7jCTN72XMJdFmCoxFtfQ==",
+   "trecho": "Nunca houve um inverno mais chuvoso do que o deste ano na cidade de São Paulo, desde que o CGE (Centro de Gerenciamento de Emergências Climáticas) da."
+  }
+ ],
+ "busca_ok": true
+}

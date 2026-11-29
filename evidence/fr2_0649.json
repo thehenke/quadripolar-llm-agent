@@ -1,0 +1,31 @@
+{
+ "query": "Hospital San Diego liberou paciente coronavírus engano quarentena Miramar casos confirmados Estados | Hospital San Diego liberou paciente coronavírus engano é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cidadão dos EUA com coronavírus foi liberado por engano de hospital em San Diego - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVWg4p3Ym213FS44C1wiWc7gOESsZ7e131Mz9dVKvKVGMlSs1A4SnjUAWNjqOCWz1S2-7vDh86imiv7QYt4ExEJIROqnAboLgLzdOXEsYL-RRhENhO9irkz63C74n2MCdp6MR7rT0jAF7l1P8ha2jdjX-U3W4viT1kR7Jsm9rySyw_W4m4nosc86T29sTL8-PoqAIUiA35Mq2ytLhv3cY=",
+   "trecho": "Um cidadão dos Estados Unidos que foi resgatado de Wuhan, na China, em meio ao surto de coronavírus com origem na região foi liberado por engano de um hospital em San Diego na segunda-feira (10). Segundo comunicado da UC San Diego Health, autoridades do Centro de Controle e Prevenção de Doenças (CDC) inicialmente disseram que o paciente não estava infectado. Mais tarde, o CDC informou que o diagnóstico do paciente na verdade tinha sido positivo para infecção pelo vírus. O paciente chegou aos EUA na semana passada em um voo que trouxe cidadãos americanos da China e estava em isolamento, com outras três pessoas, no hospital da Universidade de San Diego. O CDC informou o hospital no domingo que os quatro pacientes tinham testado negativo para coronavírus, e eles foram encaminhados para quarentena em uma base aérea de San Diego. Na segunda-feira, o CDC informou ao hospital que novos testes revelaram que um dos pacientes estava infectado pelo coronavírus. Ele foi então levado de volta ao hospital, onde está isolado e em observação. Esse é o 13º caso confirmado da doença nos Estados Unidos."
+  },
+  {
+   "title": "Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBKERk1cma1k75pdDzITV_SCPWtiVS79_ikKGR1TouaQ6PRyvNSEEuXOkNK2Saa3LD-QG9Ayc3CXcNQsu-rLjrkZsOkGbQV2SpsryfS80YbwgcqcBqTtaY9iIShYFwBpZwSGceFneId-zzaqmisYoUxgLvsdjpswE24Kk0tTOJ10Yll5Nk3jCrNQHfcd3O7xDLjQ5LedM21vIKRoBQ88R-wHxcFJOvDPb24BwFeLeidN2MBWOeYaQwzPTl2YlKkrC6zR1HS6T2vRk_BgmG",
+   "trecho": "CDC and hospital errors led to US coronavirus patient being sent back to military base, health offi..."
+  },
+  {
+   "title": "Americano resgatado da China com coronavírus é liberado de hospital por engano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsOppiUPJAcWlpehYIfuLaT3B5KZgsODFNq4RmbIaXi-LfL5ANkYmKm9R3vcYTz0ehQCA2EpjFa5LAlzNl4Hk8w3y6Am4upVyW5353xbMLuAwZuj41trc4Pkxwo2PHbDslqE-WIJ7k8-1fBsxz9tbJJWhXRSVyYYcnynkMkXsA1hjbPU0eJoY5vzdi7jsQ7wQrmyYUQX98gNvFB5H3xP0=",
+   "trecho": "Um cidadão dos Estados Unidos que foi resgatado de Wuhan, na China, em meio ao surto de coronavírus com origem na região foi liberado por engano de um hospital em San Diego na segunda-feira (10). Segundo comunicado da UC San Diego Health, autoridades do Centro de Controle e Prevenção de Doenças (CDC) inicialmente disseram que o paciente não estava infectado. Mais tarde, o CDC informou que o diagnóstico do paciente na verdade tinha sido positivo para infecção pelo vírus. Ele foi então levado de volta ao hospital, onde está isolado e em observação."
+  },
+  {
+   "title": "Desde etiquetas incorrectas a falta de comunicación: así se gestó el error para dar de alta a un paciente con coronavirus - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlNSqmOBqoW5U4F_Jbcwt_pVo1sEZznAqZYfGcdDXtDFgAbyQAyZc16JZxevxqGIEkXNniFlaG9OjZrSYLcSjrl0c0w6g61QGUUlV48xshKDv-_kTxZbCXQMVtcGiAYKGWxuezX87injlKQ1i4v0YbA1qlUK4lMeFtg4P_v0XzA2woHbfOE1z5WtFaAYf19z6wkywN_GR_CfvxNw9msshJo0y5MnY9btanU7zKfKfqrimKQ4s8x-WH-pu78eiMrb4e6thj7MMUoJVZc5S1Kcq54hH06GjZbhl92Ian1PN79DrN2yUKE4plUERq0k4Nnq_iDw==",
+   "trecho": "Una larga cadena de oportunidades perdidas llevó a que un paciente infectado con coronavirus fuera dado de alta por error de un hospital de San Diego, el domingo, para luego ser reingresado el lunes. Los Centros para el Control y la Prevención de Enfermedades de EE.UU (CDC) y UC San Diego Health proporcionaron este martes información adicional sobre cómo ocurrió la falla."
+  },
+  {
+   "title": "Un paciente con coronavirus fue dado de alta por error en Estados Unidos - NotiCel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1U4na7CJf-u5F2T0GAUVLb9_HdvON6Pl3a5Jj3Oiy2HzIbAy8iXXPZt_T8q4Fg1WlGzDkaX86-KITFmnn7pVyLPcLlyKZk9AloMwSgA6_qG7KqgCh4B5BlrqV2HE_05WhpBRIk9pAEUCuIqdUD49YBwcNu9chdMdRQRYfQhMxa38iZTaQafY0t426GYkzQikqYfpfSa0ay4t8ZSCLjIFMkIrrAi24v0Iln3FSgHJ82gpP",
+   "trecho": "Un paciente estadounidense que llegó de China y que había sido puesto en cuarentena por posible contagio de coronavirus, fue dado de alto por error de un hospital en San Diego. Las autoridades del Centro para el Control y la Prevención de Enfermedades (CDC, en inglés) explicaron que el hombre, que no fue identificado, había dado."
+  }
+ ],
+ "busca_ok": true
+}

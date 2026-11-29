@@ -1,0 +1,21 @@
+{
+ "query": "president plan U S troops withdrawal timeline 50000 forces remaining",
+ "sources": [
+  {
+   "title": "Trump plans to withdraw over 5,000 U.S. troops from Afghanistan | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb1aNGZJR3yWSbNAUQXUXKJ7Z8YUh6qA51u7rYOf-YUCgD_kYYhXSCRkz-j7W_tc0syHr1UkPdij-P0TSbcIGhTltocoDqRQ92n9PAlWMYmrR32YAAzNjhg6FqqVCUbtEHRFjhdBtMuh_ue8az_s7ZJctP59CoatGaKsTLIIkTNlwGJWhtC9gaPhpBY7hq3udOW444Y_A6SIWKYw==",
+   "trecho": "WASHINGTON — (August 29 2019)\n\nPresident Donald Trump said Thursday the U.S. plans to withdraw more than 5,000 American troops from Afghanistan and then will determine further drawdowns in the longest war in American history. Trump's comment comes as a U.S. envoy is in his ninth round of talks with the Taliban to find a resolution to the nearly 18-year-old war. The president, who campaigned on ending the war, said the U.S. was “getting close” to making a deal, but that the outcome of the U.S.-Taliban talks remained uncertain. “Who knows if it's going to happen,” Trump told Fox News Radio's “The Brian Kilmeade Show.” Trump did not offer a timeline for withdrawing troops. The Pentagon has been developing plans to withdraw as many as half of the 14,000 U.S. troops still there, but the Taliban want all U.S. and NATO forces withdrawn."
+  },
+  {
+   "title": "Withdrawal of United States troops from Afghanistan (2020–2021) | Military History and Science | Research Starters - EBSCO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZgk2gQCtuh5ULsVHQGZEhAyLvfWqm9e1N23b3mAXLRTNs8cS0ZAS3QJFg6UBmDfRXYZaYYD2mauzhBUZq8pGNRXE0Coi44Dyr5aTJ4TjrfLiJ304paRQclttauoo6ETlROe2pC8O5vbR0CflscpZCL-4XbGqI44Fj3R4BkN-k3VKmNyxp-QThm1SmJ77Z0x539c6kxyJJFj4jqhjJFv51XYCKSTjwQfOK51Z7dZNXAQ==",
+   "trecho": "The withdrawal of United States troops from Afghanistan marked a significant pivot in U.S. foreign policy, culminating in the complete evacuation of American forces and many Afghan allies by August 31, 2021. This decision, initiated by President Joe Biden, stemmed from an agreement made by former President Donald Trump with the Taliban, committing to a troop withdrawal by May 1, 2021, without the involvement of the Afghan government. The U.S. military presence began in 2001 following the September 11 attacks, aimed at dismantling Al Qaeda and overthrowing the Taliban regime, which had imposed severe restrictions on human rights and freedoms. As U.S. troops withdrew, the Taliban swiftly regained power, culminating in the capture of Kabul on August 15, 2021. This led to a chaotic evacuation process at Kabul's airport, as thousands sought to flee amidst fears of Taliban retaliation. Tragically, the evacuation was marred by a suicide bombing that killed thirteen U.S. service members and many Afghan civilians. After the withdrawal, the Taliban's return raised concerns over potential human rights violations, particularly against women and former government officials, heightening fears of instability and humanitarian crises in the region. The aftermath of the withdrawal remains a topic of intense debate regarding the effectiveness and implications of two decades of U.S. involvement in Afghanistan."
+  },
+  {
+   "title": "Withdrawal of United States troops from Afghanistan | Explanation & Impact | Britannica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTX8iBccikKHF1z4cFUOJcrr1g-h6lecKK2YCgROUlP7Kd0GiPBUJ0eQLyFQypcWAvC1-r-No0m2U_sh53rhp_y_RRz3obAEuNHPKLZPcu3a3Zn1lNkmf7WcR0x5h375Qk1Wqw-1N5n8S5iRYkNLmtz9tjg5QLMyTwoZuYi8ddAHQAIGp0BWehTWgjX1CdWw==",
+   "trecho": "In February 2020, the United States and the Taliban signed a peace agreement that included a condition for the full withdrawal of U.S. troops within 14 months, contingent upon the Taliban's participation in peace negotiations with the Afghan government and the prevention of al-Qaeda and ISIL affiliates from operating within Afghanistan. Under the Trump administration, troop withdrawals commenced, and by January 15, 2021, only 3,500 U.S. troops remained. President Biden ordered a review of this plan in February 2021 and announced the withdrawal would proceed, with a delayed timeline. The withdrawal was completed on August 30, 2021."
+  }
+ ],
+ "busca_ok": true
+}

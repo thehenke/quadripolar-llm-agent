@@ -1,0 +1,21 @@
+{
+ "query": "Brasil último lugar ranking Pisa ciências 90 países resultados divulgados terça feira | Brasil último lugar ranking Pisa ciências 90 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pisa: Brasil está entre os países que mais avançaram em educação nos últimos 20 anos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmVPSFclHghuRlPVQyld0w13s7MzwnvvgUfffGFEc8TEvVCNJMmycOjMJw8Gi1nvEiNmCsRNROYHleTUzMSu0d4fI7PDcv8uHw_w6ezjdBXmfe_zR3Rt9pbtZlWjBAX2mbPJvsHHPijpemEg9nn0pUavsLkST999-rK7WNxJdolrQhUkvumZC6unMGp68dv9HaYmce5k6XQGldfyjuSuYw9WRQUP9-ficDWVGz_zZfgn77ScPAD09daRA8Qd2q4rsQL5Ohtpu3Z1ARC4nNr1Qpu22LFO804EfP-1SowFFAHg==",
+   "trecho": "O Pisa é realizado desde 2000, e o Brasil participa da avaliação desde a primeira edição. Os resultados permitem acompanhar o desempenho dos estudantes em diferentes áreas e analisar informações relacionadas aos contextos de aprendizagem."
+  },
+  {
+   "title": "O ensino de ciências que o Pisa revela - Revista Fapesp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGObebRtYM8tB8N0C53J5dPJaBjYM4SDBTTVAOVMgIFMBdyNDY5lTW2Vknkch6KnriZZYak_6tEkoD9tXEDpNJugNXBJl-Bnue1YWjPtQ1PdNFBxmVKKxy8yy4dAXtCWcRQbVkhOrcqrvyt3t8nh2qJcFJe6LStcHNgsbJVYvWZ3OGy44=",
+   "trecho": "O Brasil ficou em 67° lugar no mundo em ciências, entre 91 países que participaram do exame. Isso significa que, por aqui, os estudantes tiveram mais dificuldade para explicar fenômenos cientificamente ou para usar informações científicas para tomada de decisão do que alunos de países como Estados Unidos (13°) e Chile (43°)."
+  },
+  {
+   "title": "Pisa: desempenho dos estudantes brasileiros segue abaixo da média dos países mais desenvolvidos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOHZnrdgDKh75JCeS89QsdBKer9zIrE5vky2vlqZAqbQ2-xQG0esuN96Qbp1Yw7zLbWBbB0Qm_wX0KseIbNek1XenoAqgNu8tCcH0clDLT3u927_V5UAYeUb8nH1HpV4REjKxlV1ftANpa0A-OBQBhvTMQ5U84BNMpGiOXYOI4NGprYun6P-pgi2VrUC6O6pITzWV2xVFbjt7zKst1d7ynPPQ6qXyMVCjliBZNf1Y7Xg8yfi_hxQjasLKjSPwasF8c2nN5lkADm-Ie3xwNSyQ0EJDZ68HGQSY=",
+   "trecho": "Entre todos os países ou regiões analisados, o Brasil ficou na posição 71 em matemática, em 52 em leitura e em 67 em ciências."
+  }
+ ],
+ "busca_ok": true
+}

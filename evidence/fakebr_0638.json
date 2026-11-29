@@ -1,0 +1,21 @@
+{
+ "query": "Segóvia escolhe Marcos Paulo Cardoso Coelho da Silva chefe gabinete PF Congresso | Segóvia escolhe Marcos Paulo Cardoso Coelho da é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Segóvia escolhe ex-assessor parlamentar da PF para ser chefe de gabinete | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaTNpbMwq8cIGSPDic0dTnD3Bq8Aa2mA7UcOEUgkMaOEVDWFDzcxWX1KWv5QJjz2R2Rdyk7bS5KrdqSUuCCJFaOSBisDOPvl_VtLBT68hZ9I0cszxVll75dpZmZ0vi23ISRUQio9EeRIGG2BytBV-CU-C9uF2-CQLyTx6m3k96TzMCkeysr9SbzDN7KaypddK2JoB6Sj0HS6NsrXf2AC9OrC2fmkIYi51zOveTn0hB",
+   "trecho": "(November 14 2017) Delegado Marcos Paulo Cardoso Coelho da Silva atuava no Congresso como assessor parlamentar da PF. Nomeação deve ser formalizada nos próximos dia."
+  },
+  {
+   "title": "Cúpula da PF corre para ocupar cargos no exterior ainda sob caneta de Bolsonaro - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRxTTRwer2-DVLs0HVTnGLjS2GI9_VmPQOqLbkX9bKH4AaNnRxL1XEExNUc3QKPLVk-cIMI0zgrcnQw81Pv5D4-HAj1jNqtQ6kQ-n3_U_xHfxtxeSHQcuVZi2VGVlflibbNJPbh4aILI-uErRE-B4SYY8C7z4pTHdf0chaYsjOUAorPvwEeZEnsy2Hd7M-GxHcfsxvUELQMUQVNs0PGt4ibJVF1xbnRdsvE7uFMQWDM2Yup_74z-q_nS8cMQk=",
+   "trecho": "(December 04 2022) As vagas devem ser destinadas aos delegados Marcos Paulo Cardoso Coelho da Silva, chefe de gabinete de Torres, e Alfredo Carrijo, da Secretaria de Operações Integradas do ministério."
+  },
+  {
+   "title": "Onyx nomeia delegado da PF como novo secretário-executivo da Casa Civil - Jovem Pan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKJ5nvBmemBp6_ntKu24vAaSiV87Nl4izAT28-NmuNIND0-D47fn6PTqQujlk5lESjZWH0sznc4oofLWA3eD2fMKXxL8vPHe6O4BagNkDjupTh67UezjMOXysF0jsT7LruMoqADNq3t4zCqnE-vWD-RIZcKOiTQTmdS0PrJ_wUNRHx5qN2RLfKRHu6yM63i6LaAEyUSCOwjToGrv5B0QVxno4=",
+   "trecho": "O novo secretário executivo, Marcos Paulo Cardoso Coelho da Silva, é amigo de Onyx há anos e já atuava […] Silva trabalhou como chefe de gabinete do ex-diretor-geral da Polícia Federal de Fernando Segovia, em 2017. Ele é pós-graduado em Ciências Criminais pela Universidade do Amazonas e bacharel em Direito pelo Uniceub (DF). Também chefiou delegacias especializadas e a Assessoria Parlamentar da PF."
+  }
+ ],
+ "busca_ok": true
+}

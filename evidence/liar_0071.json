@@ -1,0 +1,21 @@
+{
+ "query": "Donald Trump donations Democratic candidates Republican candidates political contributions 2024 election | Donald Trump donations Democratic candidates Republican candidates fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Money Wars: The Financial Battle Behind the 2024 U.S. Presidential Race",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsjCB2sTiqRJ7fR_YqiUQKOmhu4kEc2tWsvNAtnsE0gql0mVRlrrHS5BE3FaALP1D80uEm1S6ebnz99Y45aw0V33fp5oPyRlOo8G0kSEtN9NA5I2jSdfgIs6EhcqhWLrVMs54u8gpHOAdUOptgyB6yWKFPGZG7nO33gLKeMGtxoAUgLq6AqTXLUI7FgtZvAZVXNfCCFEn1Q01ADsLz2WUOMxDYPqmh3qXLtOYFe2ubWqtg_H5zECT6QmJzfQ==",
+   "trecho": "However, when it comes to campaign donations, Harris has established a clear advantage over Trump. While the total donations for both parties have exceeded $1.5 billion, the Democrats have raised $1,004,978,132, and the Republicans have collected $468,152,242. In August, Harris's campaign raised $361 million, while Trump's campaign managed to raise only $130 million in the same period. When looking at PACs (Political Action Committees) and Super PACs, a different picture emerges. Super PACs supporting Harris have raised more than $273 million, whereas those supporting Trump have raised over $310 million."
+  },
+  {
+   "title": "Breaking down the 2024 US presidential election campaign funds - VOA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsLiB9X7xqOEtOfww6lZthV4fer9yvAJdV5L1Cxn8-kxYOI9Ic5cGl_T6Bqm_8cwTHxP4CMWHxntdi6tzo4fzjJdi-hhDCma8br3VB8IKtIuRoR9Krf9UgvU25KLV3bjm-S6Fu9VuKhLce8luqtt5v_QohbMHmXlsWhDEeZM-QYJhqn7HgwoRj-hhICYzr9R0Fzxftjxvx5aaig9zGd2nVMQ==",
+   "trecho": "Biden's FEC financial summary for the 2024 election, with data that spans January 1, 2021, until April 30, 2024, includes nearly $195 million in receipts. Donald Trump's financial summary, which includes data from November 15, 2022, until April 30, 2024, has just more than $124 million in receipts. Biden has notably outranked Trump in contributions from individuals in the financial summaries. Biden has received $71 million from individuals, while Trump has raised $1 million in individual contributions."
+  },
+  {
+   "title": "Tracking 2024 election contributions and spending | USAFacts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUPXPysP1WyWWh1uGVJe4dbdbeXh8HIPg12Dlr_qIlLGLFwPz0HkxzHMt66R6BIKd_39t49LtXAn_cCqFAJIwk5lNLfSZ0pIY2nPCtGNo-SZOypJ4yqksOND47Fcc5w2IzaCQhZShVnWDXihU96wkZQ9yqdcSq4m0IgvrLiCvHuhHrtIUe9pSxu1Wg==",
+   "trecho": "In the presidential race, Joe Biden has raised the most money as of May 9, 2024 with $170.6 million, followed by Donald Trump at $114.8 million, and Nikki Haley at $57.2 million. As of May 9, 2024, President Biden had raised $55 million more than former President Trump and had outspent him by over $15 million. Through March 2024, presidential candidates raised a total of $570,366,034, with $347.6 million (61.0% of the total) going to Republicans, $184.9 million (32.4%) to Democrats, and the remaining $37.9 million (6.6%) to third-party candidates."
+  }
+ ],
+ "busca_ok": true
+}

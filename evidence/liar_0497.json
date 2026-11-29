@@ -1,0 +1,31 @@
+{
+ "query": "American cities Mexican cartels drug infestation gang presence urban crime | American cities Mexican cartels drug infestation gang fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Mexican Cartels Have Infiltrated Our Cities - Texas Public Policy Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEGfc-6QpszDs3mJI0Pre--2-j04gj8pdIL1i7Y7cHX8fBX2OGXgUXJUJp5zGcQfePwbcpO0LN2AiAy6bnwxpV1SefEQMVnqnGOjfAD_B2vmu3dNUNzZ1hKeO28o8FimeySdzCFlAwk-btWvGCqSs32o72pccpfj6dtEEyWOtic9Mhew==",
+   "trecho": "(January 29 2024) Mexican cartels, with dangerous motives, have quietly and consistently infiltrated urban areas across the United States, leaving everyone to wonder about the scale and scope of their impact. Arrests have been made in the brutal killing of a pregnant San Antonio woman and her boyfriend—in what police say is a drug-related crime. Savanah Nicole Soto,"
+  },
+  {
+   "title": "(U) D-Links - Situation Report: Cities in Which Mexican DTOs Operate Within the United States (UNCLASSIFIED)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGECyok3mG5pmG7v5ZJ2VYtmW4_o63YiHYm3Z2sVT26QoEedAGuVP8EqB_5Vu7PAsOhyX0B8h5XNwZx7-S7ZpkU0DuuwZUSzYOHoN5hVC9ppqrLA7HHuyxWAo_J3y4loOj0YIYFZDQvGWI2OU7W8P8UFB6Xu5pIXA==",
+   "trecho": "U.S. map showing cities reporting the presence of Mexican DTOs affiliated with the Tijuana Cartel. The cities reporting the presence of Mexican DTOs affiliated with the Tijuana Cartel are identified according to state. Alaska: Anchorage. California: Calexico, Goshen, Los Angeles, Porterville, Sacramento, San Diego, Stockton, and Tulare."
+  },
+  {
+   "title": "Mexican Drug Cartels Have Infiltrated All of These US Cities - Business Insider",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH449AWe6DYrSgET6_05OCgKmUMIlYw4WrliSENVcHJSKcpvkwVfZOGSVZ7MGbNsa7dyVuWiSwBowyIeFK4-khPFE25ojyoHfS1Md9QkAeC99hkHkes4K7Y60YlHlw2mSg5wU-kHDajXfan1aZf_quzfIlB_D_z29MA96fRYFENguqQPr6Doxgf2vRyTim1q7MZDpz4QNS7Xv9o_0hB-8gUOW3LUw8=",
+   "trecho": "(July 16 2012) For instance, cartels can procure meth supplies in Asia, manufacture the drug in Mexico and then ship it up to middle America. The majority of cocaine, stereotypically a Columbian drug, now comes from Mexico. The Gulf Cartel spreads out east of Texas ..."
+  },
+  {
+   "title": "Mexican Cartel Presence in 1,000 US Cities ‘Exaggerated’",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_ZtinQ8j8WxeOt7oQZpv0agl_vqCrA1R8yl0Tn6V-1DmgXOQMKbLwxSCKxcllEocNzrc2bTLDCdrORvfPUlBjXVSCqjJlBugJS3KXmLuHetfYWFzRkI_RdRfaUG1Tu3W8WNwTSu0r2j3z9jsLSzBHiiXlwyBQCgL93_-RHvBHSbe2snY-RylBrxqFBc5DAg==",
+   "trecho": "Reports by US authorities that Mexican cartels have a presence in more than 1,000 US cities were widely exaggerated, according to a newspaper investigation, highlighting how the political considerations of US security forces can skew perceptions of the on-the-ground reality. Police chiefs in more than a dozen cities that the now-defunct National Drug Intelligence Center (NDIC) identified as having a “Mexican transnational criminal organization” presence told the Washington Post they had no knowledge of such activities."
+  },
+  {
+   "title": "Mexican Cartels in the U.S.: Exaggerated or Underreported?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzQJVq61BA5epQKX3fwaB9PGPcGFstJh8BCo5z5qZY_UMY1NGlCcQH7mgtWvcAg9C7uwS2RvUWfFou7kBJ4GHJVGqMGt0mJlYCfquAZ9JhRAm7kUAXWS07hR_W77IR-ZJl-6QYvYTQw1wt8AdEuOqN1UEtorkGMeO6Lw_BWa5-TsBVJBFVh6rAgB5a3DxsOw==",
+   "trecho": "A Monday Washington Post article questioned the well-established National Drug Intelligence Center's (NDIC) published statistics that U.S. Senator John McCain used to warn us about the spread of Mexican drug cartels in this country. ... The article claims that the number \"is misleading at best, according to U.S. law enforcement officials and drug policy analysts interviewed by The Washington Post. They said the number is inflated because it relied heavily on self-reporting by law enforcement agencies, not on documented criminal cases involving Mexican drug-trafficking organizations and cartels.\""
+  }
+ ],
+ "busca_ok": true
+}

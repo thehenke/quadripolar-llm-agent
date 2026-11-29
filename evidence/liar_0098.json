@@ -1,0 +1,21 @@
+{
+ "query": "politicians new taxes groceries economic policy consumer goods lawmakers | politicians new taxes groceries economic policy consumer fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fact check: GOP claim that Inflation Reduction Act would raise taxes for families is a lie",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4f6hcQt4Bz_oVupM7HbjEeYndx7_ow8j3YU-rsbLUhXXSTGSQtmGEBQ9OYvmnqVfd7nULtJFLGHLnqDFDHR3deqQMKcoJspGXUuyS-XZyt1fIdXbpX4CYLOpB7jVv_5ZV8A7DIXpt6aph4WqWaQyj2aXJ_qY15Nwtxk2BKmC2wnGrBa82z2tkJy-B_36qfPHRZjbUPUx7vtnbpp2SVOcFQXXCVifVK57Lrwi7tZ7G2CjKuDnosYjyf3GIEiGhvS8iAw==",
+   "trecho": "Chuck Marr, director of federal tax policy for the Center on Budget and Policy Priorities, told the American Independent Foundation that the Republicans' claim is totally untrue: “They are trying to say that a minimum tax on the largest, most profitable multinationals will fall on working-class people and not corporate shareholders. This just shows how weak their hand is, and if it's explained to people, they'll see right through it.”"
+  },
+  {
+   "title": "Fact checking Trump's recent claims about the economy - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2vLBzhJeBPdv-PcHdFFYX-2NFt89fZsE5d3a6jFCcbI4C8gx_h_VbLjRo7NNxZhJDOGAG4LoZJjuS8zP0IaryTKoX3ApK4KsvkUYQEqabluhharirhTbstL_YQ8-ti_llGNNvbKBk8WTUTg6UH3Ul6Ve-6nPQg5LwYRHGbwxRfUQx5HikTnE6-_TYzTw==",
+   "trecho": "President Trump frequently touts a U.S. economy that's on the rise under his stewardship: he talks about energy and grocery prices that are falling, lower mortgage rates and claims he's vanquished inflation. He argues things have never been better for the American consumer, especially after predecessor Joe Biden's administration."
+  },
+  {
+   "title": "Are Prices Up or Down? Parsing Misleading Claims by Trump and Democrats",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8E5qzr3erYhFTJS4hEfHWDacq9cAwkbluKWUJax36Ugmwn0DTi7GcEXzjZT-GGrOwqNA8AeR1NBu_hXWBMFttm5Bee-hZ31axcdRlv5jLjZwuk-BTci1FFqFpWyrlFOgGYjfg3wCc6fDYN_QPbIO50Kao3f8nnw641crqPhRFRHw-ZalC5sFQeK0QY1m6VGiK8e4L3lxkJA3bAGnxeeWfyKSI0w==",
+   "trecho": "Yet, during a White House lunch with the presidents of West African nations on July 9, Trump responded to a reporter's question about the impact of his economic policies, saying, “I brought down the cost of groceries. I brought down the cost of energy, tremendously energy, tremendously groceries.” Also on July 9, in an interview on MSNBC, Democratic Sen. Tammy Baldwin of Wisconsin said Trump “ran on lowering costs for people. That was the issue last year."
+  }
+ ],
+ "busca_ok": true
+}

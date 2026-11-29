@@ -1,0 +1,21 @@
+{
+ "query": "residual forces Iraq withdrawal policy U S military statement contradiction | residual forces Iraq withdrawal policy U S fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "US troops leaving Syria do not have permission to stay in Iraq, Iraqi military says",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXmXcooHSE3ROAKnx8eE9_UkStwxUHjqA2Z9XdmnihM0OP9SYZarsSzx7RLzQADri_hhb85C4zZCHxCAnXkPYFlBEBYQxCAID2Tbv7NbkV_ZhaoAekKtio2ql65ySswuUeeYOHbny3qtlQG1EyT3V-17dN1wNHqf_3T_6uIAtx2HmKBoVgFRfjthPQhuNqYfkGavjYdqrNUA==",
+   "trecho": "Baghdad — U.S. troops leaving Syria and heading to neighboring Iraq do not have permission to stay in the country, Iraq's military said Tuesday as American forces continued to pull out of northern Syria after Turkey's invasion of the border region. The statement appears to contradict U.S. Defense Secretary Mark Esper, who has said that under the current plan, all U.S. troops leaving Syria will go to western Iraq and the military would continue to conduct operations against the Islamic State group to prevent its resurgence in the region."
+  },
+  {
+   "title": "US military says letter suggesting troop withdrawal from Iraq was a mistake",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLG6cvlJbB3B7VGkKxHANAc1fM7P5M8NcAxQ9c6zPYKvLQdW4YRtYeIFjhj4I5-OzMUPXwCMRWbGjdHWkCS62yTICNQ3V8jnqP0c7oWNo804lVpRuvaiIkpTTGP9k0CT21ITp7iHQ=",
+   "trecho": "The top US general said Monday a letter suggesting the US would withdraw troops from Iraq was released by mistake and poorly worded, telling reporters \"that's not what's happening.\""
+  },
+  {
+   "title": "Obama's Iraq Withdrawal: A Case Study in the Politics of Blame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMO70t9-ZgrL44ZE0PCBQOJh2_v-Xxl3BEb8UFCX_kRtmLRraLO9Ii1tehZKdnelhRwlNXgKOabcNvRhoP-R8iMpcD5-OS3zG6-hXtx5K8zd8xKRzMRpoWq88TgjEJXUB4WpdvYSlj0UfT-cRVrmIyYKjwngJh3xH1BIDNFOX03vLRvw==",
+   "trecho": "In summary, President Obama has gone from claiming credit for withdrawing from Iraq to saying it was not his decision. It was clear, however, that President Obama was always single-minded on withdrawing completely from Iraq regardless of the consequences. He never had any intention of leaving behind a residual U.S. force that would have been critical to maintaining stability there."
+  }
+ ],
+ "busca_ok": true
+}

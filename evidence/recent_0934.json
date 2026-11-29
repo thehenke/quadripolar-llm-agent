@@ -1,0 +1,21 @@
+{
+ "query": "tempo São Bernardo do Campo sol nuvens céu limpo previsão clima | tempo São Bernardo do Campo sol nuvens é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Clima e Previsão do Tempo para 15 Dias em São Bernardo do Campo (SP)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGna0c4tMQFcESaMuBEYxsEdfINhDGWP8xJFrOpWlNBoabwvJOJ_e19UKRKUb4UX82vQ6Fq5L0qt_rgbL4Qim2NL_scRO5me7nXCOub49BzSYdase-_LxD4_iMJtaZh2RUL5LeezXJ5z84N8IbBbbOW3ylS-7Atdv2mjUUesbqsnYiRoXTiBQwxwnFj7CdqhWNipK0=",
+   "trecho": "Tarde ensolarada e noite de céu limpo. Noite com muitas nuvens. Madrugada. Sol com muitas nuvens. Manhã. Sol. Tarde. Alertas meteorológicos ... Sol com diminuição de nuvens de manhã. Tarde ensolarada e noite de céu limpo. Sol com diminuição de nuvens de manhã. Tarde ensolarada e noite de céu limpo."
+  },
+  {
+   "title": "Previsão do tempo São Bernardo Do Campo SP. 14 dias - Meteored Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw-WlNpfbdLnbQTTLZ1WbdehcuaTcMkD9nxIrxf1eRact--fKWuP5_ChaGt07cg-zFvYi1sP0AGwhOrAIbBk_qSLuqIYXQxc9fqprlyqnA1AaGtLLsZg1_l3z-n_cB2uDMHiGD7QPsJ836",
+   "trecho": "Céu limpo 20°; 20:00 Céu limpo 20°; 21:00 Céu limpo 20°; 22:00 Nuvens dispersas 20°; 23:00 Nuvens dispersas 20°; 24:00 Céu limpo 19°. Hoje 26 Set. Nevoeiro mais informações ... Terça 29 Set. Chuva fraca com céu parcialmente nublado. 70% 0.2 mm. 34° / 18°. Vento moderado do noroeste 16 - 43 km/h. Quarta 30 Set. Trovoada com céu parcialmente nublado. 90% 2.8 mm."
+  },
+  {
+   "title": "Previsão do tempo hoje para São Bernardo do Campo (SP): sol com muitas nuvens durante o dia e períodos de céu nublado; noite de céu limpo | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtI_VY3rwbr9fGUbxBHBM9hL2xXM8E92w5zrUxJjyE8rt4sPQu2icH58I0DRRuIzxV5-mGrulO7_L-U25OGijJoJOLlTb5Rgyd2feHQLpwcsQBwARov-ujjgzsKu9TOobbtoJpjDcQ_OiqEQC7U4a4UjbsUP_BX3kxaH5LPx4P3HbFbdEJzlmX8NRrs2v5x_2lQmJ5jX5Y4WmZ7an7H4z9sCjxo1gbAO7KWsX1ePnEz2wmu_-9523rNXGZGrGPeWrzqQlBi6UjhrlZbe3NxGRBKuTXRvFtaIUf3S2reCEzYD_-m2S6YZZZHUk65yGxXGX-40ADuJ_u2p_-pyWNy89NiHPIDQ70K8wGDvZfvsg=",
+   "trecho": "(September 26 2026) Confira a previsão do tempo para São Bernardo do Campo neste sábado (26), com detalhes sobre temperaturas, chance de chuva, mudanças no clima e como o tempo se comporta. Veja a tendência para o dia e se prepare. ... (September 26 2026) Previsão do tempo hoje para São Bernardo do Campo (SP): sol com muitas nuvens durante o dia e períodos de céu nublado; noite de céu limpo."
+  }
+ ],
+ "busca_ok": true
+}

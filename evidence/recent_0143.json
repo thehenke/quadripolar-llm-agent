@@ -1,0 +1,21 @@
+{
+ "query": "PM Paraisópolis 1740 agentes maior operação SP 610 viaturas 10 aeronaves 160 | PM Paraisópolis 1740 agentes maior operação SP é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvMRHgK9jX5F4Mneja4j6A7ZseqVIQiIkmLDjdxFOnSkwiGjGztd7FrayNMWu-k5F6maV_0rsDAkSuKafywdisR7Vqb-0XTe3ICcZJpoot-hEqVufiaHLcajBXOCcG57-dSIPXoQdmx8_54u3MhPOpwaoA9PMSEAMmD6pjXI9pdQ9tZHEfq5_yFaLltfNfFQDMLlciqWrGtm4ViMJwvMapOR2O7PHWCp8J0XmRzkoqJI1H5VnE16KqyI_xanM1f8LwJq_HfAAtlfEFX89dtMqEpF0PNKGSQHA=",
+   "trecho": "(September 25 2026) A ação mobiliza 174 policiais, 61 viaturas, 16 cães, um drone e um helicóptero, além de equipes especializadas posicionadas nos principais acessos da comunidade. A operação reúne equipes da Caep Oeste, Baep, Batalhão de Choque, Canil e Copom, além do helicóptero Águia."
+  },
+  {
+   "title": "PM realiza megaoperação contra crime organizado na comunidade de Paraisópolis, em SP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErDz32hfP9pP_5RGeNwUf-8oRH-sNlkO_0ItGMhVpPvpkxpbUWauZ0T9hTgCx7MoZfW8K5PEpYtD4gu50arxGrXqPUxd3fsZhdPo-ZUdMz6rrAebmj6hY5h7_j9rLvLE4p-86CQw==",
+   "trecho": "(September 25 2026) A Polícia Militar de São Paulo realiza uma megaoperação contra o crime organizado na comunidade de Paraisópolis, na Zona Sul da capital paulista. A ação visa cumprir mandados de prisão, combater o tráfico de drogas e desarticular lideranças ligadas a facções criminosas que atuam na região. Com forte aparato policial, as equipes atuam em pontos estratégicos para reforçar a segurança e coibir a criminalidade. Moradores relatam intensa movimentação de viaturas desde o início da manhã. A ocorrência segue em andamento para balanço oficial de apreensões e prisões."
+  },
+  {
+   "title": "Police arrest fugitive after announcing largest operation in Paraisópolis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi1XrD-AjFvw_MFgdw1ZQK0e4CY5xpc3DImimCaiKWlRijG09OrGdqLN4CZLS1jSvMiQT084DYhw5Pjm2xIFPB6oQ5S3zx0g7dkMxPSt7mjxpSxYu2XFovvcOobbOTGNfGCM9rTQ==",
+   "trecho": "(September 25 2026) essa é a maior operação já realizada em Paraisópolis não pela questão do efetivo policial são cerca de. 170. policiais empenhados nesta operação equipes do canil helicóptero águia da Polícia Militar assim como uso de. drones essa é considerada a maior operação porque todos os acessos de Paraisópolis estão cercados neste momento são 18 acessos e todos estão cercados pela Polícia Militar ninguém sai ninguém entra de Paraisópolis. sem uma rápida. eh vistoria por parte dos oficiais por parte da Polícia Militar até agora um procurado da justiça. do Paraná crime por roubo foi recapturado estava escondido em Paraisópolis e foi recapturado está aqui no 89 distrito policial de onde eu falo neste momento drogas foram apreendidas todos os tipos:."
+  }
+ ],
+ "busca_ok": true
+}

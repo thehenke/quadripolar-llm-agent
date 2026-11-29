@@ -1,0 +1,21 @@
+{
+ "query": "vaza áudio Bolsonaro hospital xinga enfermeira Ibope teatro eleição | vaza áudio Bolsonaro hospital xinga enfermeira Ibope é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Áudio atribuído a Jair Bolsonaro no hospital é falso - 21/09/2018 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKzGe9GTjAE23jbkOMcKkZgRxyQ4XIh0N-1VKrL3vLSaktlxlYqa5KmDjlJU7hVhhOpWnXVOmDon5zQkoW8QdnIVB-KVHw0bJHWN29u5va41RvklZcQBV20zJ4D_YeQGJip-xo2fNEioD9l0wyj61HGpAsjPV4Q-oWYl0vkgp8373TGojpdkLuNzhqDl_fZxkMNqgfiJh6Edj3ZiHCIUYwLQ==",
+   "trecho": "O áudio atribuído ao presidenciável Jair Bolsonaro (PSL) que circula em redes sociais desde terça-feira (18), quando foi divulgada a mais recente pesquisa Ibope, é falso, segundo peritos ouvidos pelo projeto Comprova, coalizão de 24 organizações de mídia brasileiras, dentre ela"
+  },
+  {
+   "title": "Áudio atribuído a Jair Bolsonaro no hospital é falso - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG17KNSHzAA5o0PzTCi75DK0VmSeFvZdk2KTlgA1_PDdXTeloCXopBDLKH7rZodS4HMKQ-Dlgrp9xzd-erpco3TRyRphhN6bcDL3Px6-3Cux6RX_CrJxub2YZwS0ClKN1FO_mMq-pY6Fa4B6PXHtJit7C4_BdNL7dYJwjgH89gBazEzAEoddgwxJ4DsKcGAQgbE2cAAgF48OiC1pZkE02xMKj34bPJeL_gys1TE-YVpmm_4HkVu5PdsHMVA1aBAS8ptwlveUNAQPnjNq8OR0XTl3g==",
+   "trecho": "O áudio atribuído ao presidenciável Jair Bolsonaro (PSL) que circula em redes sociais desde terça-feira (18), quando foi divulgada a pesquisa Ibope, é falso, segundo peritos ouvidos pelo Comprova. Na gravação, o homem que se passa por Bolsonaro xinga o general Hamilton Mourão, vice do candidato à Presidência, e uma enfermeira do hospital Albert Einstein, em São Paulo, onde o capitão reformado do Exército está internado para se recuperar de um atentado a faca ocorrido no dia 6 de setembro durante ato de campanha em Juiz de Fora (MG)."
+  },
+  {
+   "title": "Vaza áudio de Bolsonaro no hospital xingando enfermeira, Ibope e \"teatro\" #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxzUyIfEv3QYTlx_7V5sleWsOxX_61fi397MWnQYxCdTfArK3CxrxAyKKS2abbIgAkUYb1ArORTJ45Vb5Gu-gIXTfJjwr7xgiCRCBR0K4Kg-aqPu9EX5CAadPeZ_-OvEKU3QTzzm6EUZ9RZTjLXjnj7Or4leuRVgxGyBBoKC3QYu8=",
+   "trecho": "Boato – Vazou um áudio do candidato Jair Bolsonaro (PSL) após a pesquisa Ibope. Na gravação, ele xinga a enfermeira do hospital Albert Einstein e pede “fim do teatro”."
+  }
+ ],
+ "busca_ok": true
+}

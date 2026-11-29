@@ -1,0 +1,36 @@
+{
+ "query": "pacientes doenças raras demora diagnóstico acesso tratamentos SUS planos saúde Justiça vaquinhas | pacientes doenças raras demora diagnóstico acesso tratamentos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pacientes com doenças raras enfrentam demora em diagnóstico e dificuldade de acesso a tratamentos - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8ZtDJqZdosCRzr0C2R5EyDra0CI7wLbXb4l61KGI70keE9RM52yebUYJE5jaQgiTiWT3RV0V8Bvj3_7BWxl61schoLYwxgLUMO65xcnSzYjI1--tkV0zG-mfZwgJ6yxsGLmTaU0Gi0Yqnw6p0BDZTmGtTUSb9C5Rh_He_89voxVotIGKojybScBL5W3t6_tr-nvmkYNYp3-0WRr7lkfLaxpFwL-cq-FDX_kAlN-czhH3JUUL1EEbcdPVzuW-yVwF7Vy3BulT_J6BV3YEAKoSZWLVJe_z2SoCyjA==",
+   "trecho": "No SUS ou pelo plano de saúde, alguns precisam entrar na Justiça e fazer vaquinhas para conseguir remédios. No Rio de Janeiro, Ana Paula Soares, 49, levou cerca de quatro anos para descobrir qual era a doença que comprometia seus pulmões. O caso do influenciador e piloto Lito Sousa, 59, que recebeu o diagnóstico da doença de Creutzfeldt-Jakob mobilizou seguidores, autoridades e empresas em busca de um tratamento alternativo. Pessoas com doenças raras têm dificuldades em tratamentos - 23/09/2026 - Equilíbrio e Saúde - Folha."
+  },
+  {
+   "title": "Pacientes com doenças raras enfrentam demora em diagnóstico e dificuldade de acesso a tratamentos | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpwDql7lDjbcaOIeTzN_u4nBOVXPyca4gjqu9FOfxJZRu7IAAU6EYzF6hVLngx7CLCoTL3u8kK1080iy5Ec6eVU6Afyrn7ysEL5diz9GbfGpkwpCVMGSZ4RUTTsI5T9jw9yLsVaTHUVdBlkA9s-3AuARbxisw2RXJyYXTEBkdBmnvyJqY-SSNke6jGI7QZajr3esUwOjGuHi95GFXPtef_1BUMO2aWL18duglCoAs8z_FRJHbj75IWk-yOmy4ZVXGfIQYdfgAYyEyzquRN",
+   "trecho": "O caso do influenciador e piloto Lito Sousa, 59, que recebeu o diagnóstico da doença de Creutzfeldt-Jakob mobilizou seguidores, autoridades e empresas em busca de um tratamento alternativo. No entanto, pacientes com doenças raras, como a de Lito, costumam enfrentar obstáculos e demora para conseguir diagnóstico e tratamento na rede pública, mesmo quando há medicamentos disponíveis no país. Para famílias que dependem do SUS (Sistema Único de Saúde), o processo envolve perda de renda, deslocamentos, exames, ações judiciais e campanhas para comprar remédios. No Rio de Janeiro, Ana Paula Soares, 49, levou cerca de quatro anos para descobrir qual era a doença que comprometia seus pulmões. Pacientes com doenças raras enfrentam demora em diagnóstico e dificuldade de acesso a tratamentos."
+  },
+  {
+   "title": "Doenças raras e plano de saúde: como lidar com a negativa?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf20ovGj2TYUikuxhoN3kvcjXMmJG5EhtjbRrGctwewz7-Ptc-8OOTA-PiZhKiiQ-ISC1WOX8fAMV-iMgTcKbB63heJ1mNMV0KzTfOi8_HONl9kKog2qh_rPFnJCc47KfXZIpmSuMjso8592NDXQRMQmzi0NdZGkxgb2zpsr9uH2Mgn5_UiA==",
+   "trecho": "Entenda como agir diante da negativa de cobertura de tratamentos para doenças raras e saiba quando é possível recorrer ao SUS ou à Justiça. Pacientes diagnosticados com doenças raras frequentemente enfrentam obstáculos para iniciar o tratamento, principalmente quando dependem do SUS (Sistema Único de Saúde) ou do plano de saúde. Infelizmente, negativas por parte dos planos são recorrentes, ainda que o tratamento esteja prescrito e justificado por laudos médicos. Dessa forma, é fundamental entender que o acesso à saúde é um direito garantido pela Constituição, e que a recusa pode ser revertida por meio de ação judicial com o apoio de um advogado especialista. No Brasil, são cerca de 13 milhões de pessoas convivendo com tais condições, que podem variar entre 6 a 8 mil tipos, sendo a maioria delas de origem genética, em até 80% segundo dados do Ministério da Saúde."
+  },
+  {
+   "title": "Doenças raras: veja mitos e verdades sobre o diagnóstico e tratamento | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQeWEwJYcELrM53TExvigv4vc7trD6Rkco68C3BBLvvLr_ZEG9KXbSs-wQ7srqciI-LHty8M1kfb80huvep-ZV1LLZzYLx_jERSweBiA9JGnT-EmVwC2P_wbyL9O3hvUgZ0tdmECOwYErsLIHjftrXiuIGT4Cv06Xqxf0bocW-mbWFLdEiqjhAIvaLCbbsFkmdATu4IM9J7tyNrgCnYQ_CydA=",
+   "trecho": "graves implicações para a saúde das crianças. Porém, em alguns casos, o paciente pode demorar até 15 anos para receber o diagnóstico correto. As doenças raras podem ser confundidas com outras condições de Saúde."
+  },
+  {
+   "title": "Pacientes com doenças raras enfrentam demora em diagnóstico e dificuldade de acesso a tratamentos | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoWm4sQB18vItgqrjT7LfVihuXcaG6Zi97pFngYJGJHQX5tjCY7fR-8glUh4MpiKrnkS3f04Pdyj3kb4OS3uIlxERy_RAtTKasd_A-IwGETzjCC9XeclhiKNuTO1AgYDaS2hVtn8mcGzvD20GNyH_YOtRZj74taO-i4bN7u27p0R2Sb44VJfJoZ7e6T_QFemzdXIC1_C7v3qC_VDfiPd3nWo4bojoMuowmgnH7RHZDWtrFEw-m8ckUwbw4hmby79jDsIy83sEyuH7n_mg=",
+   "trecho": "Pacientes com doenças raras enfrentam demora em diagnóstico e dificuldade de acesso a tratamentos. Jornal de Brasília."
+  },
+  {
+   "title": "Pacientes com doenças raras enfrentam demora em diagnóstico e dificuldade de acesso a tratamentos - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu1IdfslozjFST983IFJ0E7_8Sqq2ozRBcr_03P87breRikGF44p0YK6RQMU3iMKlMWkjdqypQv8cL5Wx9OFxH82jMEBsdb8e3hFin1EVglxTZtPcBmysYUFUMGn4wxcsWmqhoOCZ-9C7TJtjCFs7cOlRqJHiTJSdur79roRNc7GqwUo_7s4iaZXDuY-3r9Du2WG5WSXZtCUCTH5FsplKegbTk3PoLBnNMMXGrCcg4o11BFxjyEEs3hBzdvM56JsCIEQ3OOxPJkvD8RkEhNgWpQB-gO2dpkYBC",
+   "trecho": "... pacientes com doenças raras, como a de Lito, costumam enfrentar obstáculos e demora para conseguir diagnóstico e tratamento na rede pública, mesmo quando há medicamentos disponíveis no país. Para famílias que dependem do SUS (Sistema Único de Saúde), o processo envolve perda de renda, deslocamentos, exames, ações judiciais e campanhas para comprar remédios."
+  }
+ ],
+ "busca_ok": true
+}

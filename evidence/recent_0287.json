@@ -1,0 +1,21 @@
+{
+ "query": "Flamengo dados ingressos relacionamento torcida FutebolCard análise clube | Flamengo dados ingressos relacionamento torcida FutebolCard análise é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Flamengo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErGm4gouC9wl0BuLLMLPQCgFXtpoLcsyhAzapa3eJtHW2sH2iInpoorcxIBX6NJiDi3jWhNnhWYj4I6j_fwZGDYT1az7oNvWZAcacXbJ-hOOJ6ECsK3Q==",
+   "trecho": "Site oficial do Clube de Regatas do Flamengo. Compre ingressos, junte-se ao Nação, acesse a loja oficial e acompanhe as notícias do clube."
+  },
+  {
+   "title": "Flamengo lidera bilheteria e quebra recordes em 2026 - Torcida Digital",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJrosM3lRp2VLY1y5lqwkeFwu4gQoQDrQ5fe6Hoj0TCDVH8qmWapvmCjno8UgGyiAtfgEBKNfcI87CY9z8w9Ylkvk-LooWAtYUykfjitYsEjlfPWcyMFosCQJHdyB5rZccEQdwe5OiJjw3EZPs4AGiyR_v4tLOPW-unYiKNfWHCk0tXPc3FTTu439-BiQy-gXb4m22f1DbuLOhfaji4R-kPj53Y_Si6eg5dhQO8ZBPBo_SEl8ciWXQXFVqG5e7HDDp",
+   "trecho": "(September 23 2026) Flamengo lidera bilheteria e quebra recordes em 2026 | Torcida Digital | Torcida Digital. ... (September 23 2026) Análise da Torcida Esta atualização sobre o Londrina, publicada em 23 de setembro de 2026, reforça temas que impactam diretamente o engajamento da torcida e a percepção de momento do clube ao longo da temporada. No recorte editorial do Torcida Digital, manchetes como “Flamengo lidera bilheteria e quebra recordes em 2026” ajudam a acompanhar como decisões esportivas, desempenho e contexto competitivo influenciam o debate entre torcedores em diferentes regiões."
+  },
+  {
+   "title": "Flamengo lidera bilheteria e quebra recordes em 2026 - LANCE!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9056Lz1hdf2gAV8oWYs-NaE4a5JAGmDd6KM3tNu8W1zjLQlNdoSlLuambst0olJIWkTUqwfPUbAM24-Y0wijZ8BYLYTHLdSRfLoSrnP7-46l1Hm1ZUOteKuynagfgozpd7ey5E9stKJkjKnPnGZI1T0t9UiMqFypcknGikAV9bcWK5WHCfvzLsA8RryVxWuJB-q8nTFKXipk=",
+   "trecho": "(September 23 2026) ... No somatório de todas as competições do ano, mais de 1,36 milhão de rubro-negros já passaram pelas roletas do Templo do Futebol. continua após a publicidade. Torcida do Flamengo no Maracanã. Maracanã lotado: com mais de 1,3 milhão de torcedores no ano, Flamengo ultrapassa R$ 100 milhões em arrecadação de bilheteria. (Foto: Divulgação / Flamengo). Apenas no Brasileirão, o Flamengo acumula R$ 70 milhões em renda bruta como mandante, ostentando uma média superior a R$ 5 milhões por partida — a maior entre todos os clubes da Série A. Já na Copa Libertadores, a arrecadação beira os R$ 24 milhões, com média de R$ 4,7 milhões por jogo. Alta demanda impulsiona setor de hospitalidade premium."
+  }
+ ],
+ "busca_ok": true
+}

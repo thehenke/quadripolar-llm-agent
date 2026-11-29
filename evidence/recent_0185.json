@@ -1,0 +1,36 @@
+{
+ "query": "Chihuahua coiote raça México pequeno bravio popular países | Chihuahua coiote raça México pequeno bravio popular é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chihuahua Temperament",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHragf7R5N48L6nm0UuyWjIsu4VMhdLnbfi6YN_yBF_35DbOUBMIdowRTBVWBFk0ti6P23CYf_Cs6iJCqsqLUoxlofwI3MEcE6epXsVSpcb52UN--Wq__3AgL46b1cllRBJKw6jcTCkJPnDDjrAXnM=",
+   "trecho": "Chihuahuas are little charmers with a knack for mischief and a sense of bravery that belies their tiny size. Playful pups that enjoy a good romp or game, they also love to snooze on laps and cuddle."
+  },
+  {
+   "title": "Chihuahua paw-sonality traits",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMKbJCotan0-_uoK2KmBzV0ZuXXwhZJiuLTaoTS0rwLoElopjvRwN1oSGkZVep5PAK_pvQeMCNI-DEiD3grfvyV5L2v8Kx8itBrMSW7E04Db3FKfHJkqacBduLar-RIaZck74ls6RH77Ro_qSL4wP4wXA=",
+   "trecho": "Small but mighty. Extremely loyal to owners. Brave, bold and confident. Energetic, playful and lively. Affectionate lap dogs. Intelligent and quick-witted. Highly alert and vocal. Protective of their pack. Energetic and playful. Funny and entertaining. Thrives on attention. Very wary of strangers. It takes time to earn their trust. Independent with a stubborn streak. Forms strong bonds with one person. Prone to snapping and barking. Needs a lot of mental stimulation."
+  },
+  {
+   "title": "Chihuahua Personality Traits",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLOh9zEeIxMmpeZ-nm6iKC7wYkAh1iwFyMgwvkuOwX7vj1MzTus3Nz8kGtLHbFpRajr7V_bSfe7GuuxRwoR14H7WzsRUJ-HxlBJzRUoHV09FNFpJdamqwH3ZWqvZwyp6NLJDYB7SlpV8QSqjJRV6aQrELdvlwvSxbCaZWm536GBWg88ncqcuxAU-LQDAuz9cTiJK_j",
+   "trecho": "Chihuahuas are often described as fearless, and in many ways, they are. It's not uncommon to see a Chihuahua confidently confront a much larger dog or stand protectively in front of their person. However, this bravery is often misunderstood."
+  },
+  {
+   "title": "It Turns Out Chihuahuas Are Actually Part Coyote - ScienceAlert",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFayltVC_-h6iNbdcDxpZFqvJxl7IkUWrUZRqBCax19gUjVeWuuXxbTQtRizhPdiI3wKVlcPwlENW0c4DDTRT__W87amIsVayvAMs-2mcBKu-fehfncLbp81Tq7EvrlIU1lYnZNrvjs5KKwsR-yvxmiWgLQFORzB2dGyLMYlSsjmmw2Lgd0ne5F",
+   "trecho": "Recent genetic research, reported in Nature Communications, indicates that Chihuahuas share genes with wild coyotes (Canis latrans). This discovery suggests a North American heritage for the Chihuahua, with coyote genes potentially entering their lineage before Columbus arrived in the Americas."
+  },
+  {
+   "title": "Chihuahua dogs are part coyote - this might help explain their 'small but mighty' reputation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-QaH32kv_iuKb00HiUsj1LE0BT8Ok2gHh4n9i8pDxXPo0ZwuxBxfiNgmUfvWR5iM8QaLwOBujraTilOkIPGwGPfLtkAtxwRNjQA6rXYX3cmPKdi-NJlKH-MVTDaDlKPVYjp1abmY7fERNUTdhdhmXhWQ6wBcO7ck2DNQ1rILtMrK84ryPvu2CGN9EcB_v9aFZGXgp_-xP0ycITIeSf3oxj-wdzb0osfi6pw42vL8QtfLUfDb5WDCQ6h5WuQAQNHqU",
+   "trecho": "A recent genetic study revealed that the Chihuahua, a breed originating in Mexico, possesses genes from wild coyotes. It is unclear when this genetic contribution occurred, but it could have been through accidental interbreeding or deliberate attempts to cross the animals many generations ago."
+  },
+  {
+   "title": "Chihuahua tem DNA de coiote? Estudo revela origem surpreendente da raça - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKJeOllLkmP4VHHlSpEy0aRaRmA1-dm8cHeMtsn-IWSqmcQOeznK5jhQ4ai1zIHQu1JaLXi_1fyq6v4YicTON_W25OY_i9q3WeihAXUeFq5dx6u145FZ1zgqxdo2PUeVGLQwJCT5a2Rs1LIfqjemaPPWdyG8pS6rnKHr1Z7Yyvo8C1LUiMIrRaPyQy6yO8Uk0b8i2OwsfHfE31LkA=",
+   "trecho": "The genetic analysis identified coyote ancestry in the Chihuahua breed, which originated in Mexico. This finding helps reconstruct the history of dogs that lived in the Americas before European arrival."
+  }
+ ],
+ "busca_ok": true
+}

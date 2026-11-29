@@ -1,0 +1,36 @@
+{
+ "query": "Trek Bicycles 99 bikes manufactured overseas production location | Trek Bicycles 99 bikes manufactured overseas production fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Where Are Trek Bikes Made? My Quest for the Perfect Ride",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuu8TumnkMqaMZeLzlQyNSjVbDGJLJllZohq0P5l3KClpKkQc2nGcBG77D95MruknHnIhJNuRyTRSQs_YGHGBFRGdcOxktyXeshKiFt6WTu_krGCTKkWP_Hm2Sk-cZr-50T99IBM=",
+   "trecho": "Trek bikes are primarily manufactured in Asia, with frames from Taiwan, China, and Cambodia. While some high-end custom Project One models get painted and assembled in Waterloo, Wisconsin, no full production bikes are made entirely in the USA anymore. Taiwan leads Trek frame production, with companies like Giant crafting mid-to-high-end models. China handles volume, including entry-level bikes, and Cambodia has newer factories focusing on alloys. Some European models are produced in facilities in the Netherlands or Germany."
+  },
+  {
+   "title": "Trek Bicycle Corporation - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnQwiRMvlNMCAefxoo_LkIkKu6bylko7x9sV7nZWZtmFIuY_mp7a28ikabEz9_N0gqPG1V_enXPfxswgQRnVSq8rEUig-5vSPZzL0h4yLan2bxDB8HrLt3T1Xbbpn7tNATTL7l9XGNtYPuA3PvYmKjxA==",
+   "trecho": "Nearly all Trek bicycles are manufactured outside the United States, in countries including the Netherlands, Germany, Taiwan, and China. Nearly all Trek bicycle frames are currently produced in Taiwan, Cambodia, and China. Some high-end frames made in Taiwan are painted and have parts installed in Wisconsin as part of the Project One custom bike program, but no 'production' Trek bikes are made in America at this time."
+  },
+  {
+   "title": "What country makes Trek bikes? - Quora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8mzLmc9eLKZLyDdXfnJkG2pdSqVyuwVjrjxADcw6pskRp1XHdIh271p7m8UZyPkK1mjoOYkM5evHVkxWRIL31WcSztP9QyMWnPsozZEE69UtR0kh_iOl_beJB8wpzPSomd-Tvtc4BlMdbqAo7MA==",
+   "trecho": "Most Trek bikes are manufactured in Taiwan and China, with some also produced in Germany and the Netherlands. A small portion of higher-end models may have assembly of foreign components in the USA, but full manufacturing largely occurs overseas."
+  },
+  {
+   "title": "Scott Walker says Trek makes 99% of its bicycles overseas - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFsLJFpjO8I5rSBo4AME20d6qtvoWo6HV_Jab4LRARply-n2cwwkKi2uRn17Xluva1e7BcR-CwknCZNnNSDeXKlJIygyw7FdCnlGMZtvinXMLWao4GrapkN0wiu9yDVaa_Mwo0OPxkyD8SvlZrVfzcFzTPBxY33Qbq4G3KklrGU92EqfL4urmJf1TgwJjSzznYhoynD75ZZfiBgTgwNDXUjQwHK4zXI0Wr",
+   "trecho": "Walker's advertisement states that Trek Bicycle “makes 99% of their bikes overseas,” and attributes responsibility to Mary Burke by calling Trek “Burke's company.” The most reliable figures, directly from Trek, support the 99 percent claim, as do expert estimates from industry analysts. Therefore, the primary assertion of the ad is accurate."
+  },
+  {
+   "title": "Where Are Trek Bikes Made? My Quest for the Perfect Ride",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqeiFivb2FXiXNLI9MAlcWFxog9S98UJqFX5d9lCqa9QdzA3KQr0ZInM7gevTSXDQwAPeklDaxFbM8WCAPnC6x4IkeNNW6TUpXIu-JNNFQ8vFQVFC5KQ4K5qMTb25wZ6rcj7O3Sno=",
+   "trecho": "Trek bikes are primarily manufactured in Asia, with frames originating from Taiwan, China, and Cambodia. While some high-end custom Project One models are painted and assembled in Waterloo, Wisconsin, no full production bikes are made entirely in the USA anymore. The headquarters handles design and R&D."
+  },
+  {
+   "title": "I bought a Trek bicycle shipped from the USA but it has inscription made in China. Is that a low Chinese quality bike? - Quora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOuWcFjzi39Kf3VovxTlF-DVMjL8DKIWS4gB6MJBVQx3sHwSaBpzAFAtfcJLKLd-Fkg0a5MtLRJtgUKdM8HCNL-R0hHWzUvtRD2cB2dVXYhoqdUYOcJVeXNwkH4E3iUUFHGeh08DeJFQheyJhPefmn1GqHgSl0GgReV1mvpBzka12om1eX2xPjFX5sUKV5FS8SmJ2v5roiuHvlL9dPjeBYx3tQD2-vc4MB2rs_R3EEUPSXqavf8szssKxs_TGEenyZYtql68=",
+   "trecho": "Trek bicycles are manufactured in China, Taiwan, and Cambodia. Some Trek bikes are assembled in the United States, but the components are not made in the USA."
+  }
+ ],
+ "busca_ok": true
+}

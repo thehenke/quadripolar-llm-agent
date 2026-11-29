@@ -1,0 +1,36 @@
+{
+ "query": "White House visitors list online first time administration release | White House visitors list online first time fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Statement from the President on the First Time Disclosure Policy for White House Visitor Logs | whitehouse.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH90fDdnw9SglNSxw74L5aNLdUYsAFk8F6mhpiAZuQNlYpdW88_I-Lj71DzIe8LPGB6rUyPrI3ULx6bIn1pIYZr1mLfLJKoYNjmX6edLZPt4OnZHHYlUDIibjK9BX-MR20SBXFPVFDz8GcYMbZXnjlZnkPJHmHIPYsREiUp3Nu85-oHVG6DhXuCQb0wp_lrPqZzKP9NcQVFp3y18z1ZY7yjCSHf3jk1-d2W79oAWX7GyaAzVNYiOsfIIk=",
+   "trecho": "As another indication of his commitment to an open and transparent government, the President announced today that for the first time in history, records of White House visitors will be released. Each month, records of visitors from the previous 90-120 days will be made available online. \"For the first time in history, records of White House visitors will be made available to the public on an ongoing basis,\" said President Obama."
+  },
+  {
+   "title": "75,000 White House Visitor Records Posted Online | whitehouse.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTIKqgc5UISG6A0uLsvFWXgW-tv2CwmVb-tKBGFEkfAaesAuvwVPXUmsgwopLoTMgAUqFhAbl8RYKni3p7C0BzbsFMiTMuhN0wGL62Qw1CYWEtQnIvbAAinbCA51Y5pov8spomAWuGIRxh9PvZNouE0led50tFkjK9HXEZRKAUQ8PwloCaLA8dDO-nlQJbzlhy6IIJV7Bq5wQKYoBDBIk=",
+   "trecho": "Summary: As part of his commitment to transparency, President Obama ordered that White House visitor records be released. Today, the White House releases more than 75,000 White House visitor records from the month of October. In September, the President announced that – for the first time in history – the White House would release visitor records."
+  },
+  {
+   "title": "White House visitor logs - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5f7DTVTBcwYBC4YaTINICjaRSge1QqT84lhF2BV8PpEHTbRL8jbYVyAP8xTaZIkrERpRWSwFgj8LjbOXqts_yJBGskO51XbRrtGjKYIZfxqESZzlGt8mpAe3YP39yq0DAoppHYuPVI8b5xHWJevVNpQ==",
+   "trecho": "The Obama administration, however, after initially following the same policy, eventually reversed it and by mid-2009 released the visitor logs as part of its stated commitment to government transparency, under the White House Voluntary Disclosure Policy. It was the first US administration to release those logs to the public."
+  },
+  {
+   "title": "Visitor logs, but not much else so far - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTUQvAUmbU08c0YlC4PHE1c_xrX-iUFQYhDK__N-sJHRF5bnxsQ88tWLQahkSWSNl2rCAECnpFdVvKroirZfNSFVBsbbz0LMTr2_sjB4R-OQri2tyo4LSn405m09Pj6SvuoiH02vRnxXnS6YOM_xCzal585LRJap_NLXh--1Y2Ujg-0S4Qwt33esrnvqVbmtVsGgb2irQYLAkLzZMiHUlwDdiCteKb48t6ZcBxLRhCaKY=",
+   "trecho": "PolitiFact. ... it will begin to release its visitor logs. ... The Bush administration fought tooth and nail to keep secret the identities of those who visited the White House."
+  },
+  {
+   "title": "White House visitor logs - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCsTNQX9hILQLCxVGQTtZ4JEgdC-hIH7iQhlw16BHJAfuxEkkhOxD0nQD9EweNRzIPKphetzjHu3f2_xX_uXQa0BTwCwq8kYhk92RZdntO2koKt03LbQCqrXDxZpMND6zRv5qEE3w0p5k7AIJbgCnGUQ=",
+   "trecho": "The Obama administration, however, after initially following the same policy, eventually reversed it and by mid-2009 released the visitor logs as part of its stated commitment to government transparency, under the White House Voluntary Disclosure Policy. It was the first US administration to release those logs to the public."
+  },
+  {
+   "title": "White House acknowledges visitor logs are incomplete - Center for Public Integrity",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgayz8FpL25U-NTzsRjyhJF2LKErJUYyhmCorvaJckKn8VMdoFJjLZ5pj04Bwvn8JyVJt2XffeWQk-3BwsQ0jQiRMwbGDXlUs_699lKY7VSLFYNyZO-r4YJ8hPppSJ1dCZe0JC1hlgdmmorxiTnFaijR_Gl8Q7ocv5qFCQui1QkcADP2ohXfTl3NdRU2Yg7_waLz6dQ==",
+   "trecho": "After months of boasting about releasing the names of all visitors to the White House, the Obama administration now concedes the visitor logs are incomplete."
+  }
+ ],
+ "busca_ok": true
+}

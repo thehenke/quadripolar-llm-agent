@@ -1,0 +1,21 @@
+{
+ "query": "Mercado melhora estimativa PIB tombo abaixo 6 2020 Banco Central relatório Focus | Mercado melhora estimativa PIB tombo abaixo 6 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Em nova revisão, mercado melhora estimativa para o PIB em 2020; tombo é de 5,52%",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-ixUBFn9hCXtl7ElL9oNRLghKZwGz313c0S17uOhXZjqSpUz1cT8OW9QBrWJgC9GpwTnqcZ-se9rdifN0mfIu5v_tpPP260tkvgeAk2MKFEF5-omUYQgVgkXR53h8yei3nEQA2Wq66enMDAIFf5OUxxDNYgiFBUhn_wTdEi6IuvYK0kDVkXgnisdVRBW_dUrJ_DZtbVR6BT9AA1em-GSEuOOIKxuhI3JUdqwsD9Vuyt7AYSROsTAys2cNtVs=",
+   "trecho": "Pela sétima semana consecutiva, os economistas do mercado financeiro melhoraram as estimativas para o desempenho Produto Interno Bruto (PIB) em 2020. A projeção passou de queda de 5,62% para 5,52%. No fim de junho, as previsões eram de um tombo de 6,54%. Os números são do relatório semanal Boletim Focus divulgado nesta segunda-feira (17) pelo Banco Central."
+  },
+  {
+   "title": "Mercado amplia projeção de queda do PIB para 6,25% em 2020 - Setcesp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtsoe24elSjnAsd9CKZ_fp5LdKB2qn-Y2KohirAsSmfqZxvtSBshd8QmxEU9qFFGS-J7djagExs5tAnlStb623v7wAmaxE-vmBUmw1pdgvP4cLgpnuxgUqvYGUSH5uQa-dGHBA9hmAqwQimN-IGXRUEGhUcu3qtTkos9W3XTREc6DPH7AK5EebSdHwcSQ4JqsUfPQ=",
+   "trecho": "A mediana das projeções do mercado para o Produto Interno Bruto (PIB) brasileiro em 2020 voltou a cair, de -5,89% para -6,25%, no Relatório Focus, do Banco Central (BC), divulgado nesta segunda-feira com estimativas coletadas até o fim da semana passada."
+  },
+  {
+   "title": "Focus: mercado financeiro estima contração de 6,25% do PIB em 2020 - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5-PK9rzU8z0mybTFpbryIJSgbfN8qodgKGxYJwOk6OFQjOrBX2ttaudrv3euxQsyBJqHrW1XQ86YDzSCJFJdER9g0GxM-VV1IG-oOiZvkW9fVUwUuVY2QYc_WEmycqla3gnGymc7yFLEJeHTK9dDqGzuihgV_Snn1ihkcvcxyOiGov8Szz1X8krcawzww=",
+   "trecho": "De acordo com o relatório Focus divulgado pelo Banco Central na manhã desta segunda-feira (1), a mediana das projeções para o desempenho do Produto Interno Bruto (PIB) brasileiro caiu pela 16ª vez consecutiva, de 6,25% em 2020, ante expectativa anterior de retração de 5,89%."
+  }
+ ],
+ "busca_ok": true
+}

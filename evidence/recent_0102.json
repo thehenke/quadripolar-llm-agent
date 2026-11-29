@@ -1,0 +1,11 @@
+{
+ "query": "Microsoft diretor NYT roubo treinar modelos OpenAI inteligência artificial conteúdo protegido processo | Microsoft diretor NYT roubo treinar modelos OpenAI é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "NY Times afirma que Microsoft e OpenAI sabiam que usar artigos jornalísticos era roubo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEphMnC5e3NjBSjqihrkCS1L3OnP5cljEugp20uZv5eXMLyt_SBaDYfC2u-ssiuxPvMVhsq1_ELTySyaIE6asyV_cad9C9wrnfvAmkwuyYzWkvnpfwHVBTf2wT_BrwdZYSrLMC8SPp82hZC97Z_vYVZOw6x7sD1j6I9xFjpYh-k7j3L8O73uEL8rzvRF_QZXKna5uo5Sxv6ch71mbQ5nNTce2PpjS6pqliNWKasTcZ0m0HQpJYdiAhDxROlTQ==",
+   "trecho": "O diretor de Ciência Aplicada da Microsoft, Brent Hecht, descreveu o uso de artigos jornalísticos para treinar modelos de inteligência artificial (IA) como um \"roubo impressionante de proporções sem precedentes\" e possivelmente \"o maior roubo de trabalho da história da humanidade\". Essas declarações foram feitas em documentos judiciais relacionados ao processo movido pelo New York Times contra a OpenAI e a Microsoft.\n\nNo entanto, um porta-voz da Microsoft informou que as declarações de Hecht representam \"a opinião pessoal de um funcionário\" e \"não refletem a posição da empresa\". Portanto, a ideia de que a Microsoft oficialmente classificou o treinamento de modelos da OpenAI como roubo foi desmentida pela própria empresa, que se distanciou da declaração de seu diretor."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Índia recorde mundial casos diários covid 19 mortes rurais our world in | Índia recorde mundial casos diários covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Os recordes mundiais de casos de covid-19 na Índia - Nexo Jornal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsaz1Yv9MuQ5kG7_CZhvyoB-cGJLM1mV-3Yg_RAyzwx0rcQxXU8ra93FzRTCmYr3EjHFoaWJwPdMix6v7ECKoPLSDa_Ej8sFNn5_f-vnm6pFlWkorSSGyWheoe-YIQLcNX2Eq69OA0G_rI4poDp2O9OxwDEFampW5-YnjgTfL1L9tAo-cQ54ERVQqP1XA8y10X4_gKtXGYEi4uYQWNibE=",
+   "trecho": "A Índia bateu duas vezes seguidas, nesta quarta e quinta-feira, 21 e 22 de abril, o recorde mundial de novos casos de contaminação da covid-19, levando à falta de oxigênio e à sobrecarga das equipes médicas locais. O país também registrou o maior salto no número de mortos num único dia: entre 21 e 22 de abril, foram 159 óbitos a mais."
+  },
+  {
+   "title": "Índia registra novo recorde mundial com mais de 400 mil casos de Covid em 24 horas - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpiRwI419H2Kg1vPxjSnlapKjriojUMDPsM1nk1rxrNZLUHqQMNKOxMsm6W8epS-ouZMwLw-bE0qznT_9RNzWuy4nqJYHu0Za6Gt7XvhnAAePgXQPHpC4y8rm7DbSvie7w-kvr543BTVrNWL5Ef72jJRU8jZiRnkrJu92hkcMQ1Jc1gWmFRa80YzqL3ModvOuWqol2_7NcxyayQYauV4JUeE2lYTXWF7I6FnkCold_0aShvh3CV0HATD4Q9sJSNpJi_w=",
+   "trecho": "Índia renova recorde global de casos diários de covid-19 enquanto estados suspendem vacinação. De acordo com o Ministério da Saúde, foram registrados 401.993 novos casos nas últimas 24 horas, elevando o número total de infectados no país a 19,1 milhões."
+  },
+  {
+   "title": "Índia registra quarto dia seguido de recorde mundial de infecções por Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIYJpYCrZcD3ubbGKC48dlsV042quUiIiegyBdk-qSYpm1JlRKbvyLEAF_XFM9aHUA-4MiI9tzDJW4aCr3HRMGc6tpxgECivYjGKSSlg6-Ghp6S3lO05Ys80IXQ-kKbKNBUj9yo9MtJB2HtCdNK7VWyNLdPgxJ37UGWIa1IQ495LVzjl-Pydz-XB1rsJdjkbaQQmrKvt1fUuT5rkqs61bSIWK65gNwiHM_VRgrTW2FA6zNd1QP",
+   "trecho": "A Índia registrou 349.691 novos casos de Covid-19 nas últimas 24 horas, o quarto dia consecutivo em que o país estabeleceu recorde mundial de infecções diárias durante a pandemia de coronavírus."
+  }
+ ],
+ "busca_ok": true
+}

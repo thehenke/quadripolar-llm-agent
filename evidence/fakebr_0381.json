@@ -1,0 +1,21 @@
+{
+ "query": "ex soldado norte coreana abusos militares estupro condições higiene menstruação interrompida | ex soldado norte coreana abusos militares estupro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Desertora do Exército norte-coreano relata rotina com estupros, higiene precária e menstruação interrompida - 21/11/2017 - Mundo - Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFow5c00j6H6sm3Xp1BjzU5YZsK92-0KnkqKPCACfAfKxSp1Ph0FUw39WRwlcYh19bxVVcM_86hgqBi5lvow4yLGTkfdNCm_8W9C4DmFN4GcBMdMfAanWFZqC83X0vkwVPCNQkwP4nGXIRupcqlsatogiJscSCrImMbv7f4R2KNxRUnzVG4DF3eoOZMWDVvjACCb6anVhgqqTsK-ihEcznfugCfuOA7DA8cNef0rSBqiHNECeHVMOtWEdOP4RJ7MZLMlbe-P_uwyKdyPe8Rnnv4l8dkD6EOB_jeHCyxNA==",
+   "trecho": "Uma ex-soldado da Coreia do Norte diz que ser mulher no quarto maior Exército do mundo era tão desgastante para o organismo que ela logo parou de menstruar. E estupro, afirma, era uma realidade para muitas das companheiras com quem serviu."
+  },
+  {
+   "title": "Desertora do Exército norte-coreano relata rotina com estupros, higiene precária e menstruação interrompida | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNwq-AWGwP1AxipwZeTuef-gYTio-Z13b7d0yqXqxts_mTTlwbfVOw_gAC3RwYEeRzt6BlibxqXhAD0P5gRMAr4cZ79LqszFbOsGZzaL7bAWL1ask3suJ7ETmrW54mw0jiYNW_hFTjaXxc790HO5AUbHJEpurNuotFmVWlv0_ZOoeoocmMLqy9O6Dgvdc7rrGKWwGk8OzvRHQcJ7YsTQJyNOsuxZuuOmeOqt-qaTHe2chID9cNDwvM4nlXN5j1fySgkc5IXdsCYUf3DUdNj1M=",
+   "trecho": "Uma ex-soldado na Coreia do Norte diz que ser mulher no quarto maior exército do mundo era tão difícil que ela logo parou de menstruar. E estupro, afirma, era uma realidade para muitas das companheiras com quem serviu. Por quase 10 anos, Lee So Yeon dormiu na parte de baixo do beliche, em uma sala que dividia com mais de duas dúzias de mulheres."
+  },
+  {
+   "title": "Comissão da ONU ouve histórias 'chocantes' sobre violações dos direitos humanos na Coreia do Norte",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbLIkSJsjj7_AW_kw1YVhK9IglW-477JWv2hiw5MESMVRxxiXqJcLbrgmy9YGX78WS3xV9Nmkt2W2tszYHe2PEEoTapWB17w-icsvFszo5H2-usz_FokdFwa8pgF6TlGC6er5zKn-NeErrSbH7LWfNWe3b93OwlJ4adsGEsxR-5Sme1L2KWWJwjFZuh2in72RWxM6QuaJWIs_7iEUFYk9lcytjCjz8N2tr4E-RX0joU0CG1lPLKQJS1olRHKllDKY87UbxO7Gqj7K-Uqd1r7gRRjsf_NTh_6SBbpviDJc=",
+   "trecho": "A Comissão de Inquérito da ONU sobre os Direitos Humanos na Coreia do Norte, chefiada pelo australiano Michael Kirby, ouviu depoimentos de quatro norte-coreanos sobre como eles foram submetidos à tortura, violência sexual e fome."
+  }
+ ],
+ "busca_ok": true
+}

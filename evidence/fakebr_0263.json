@@ -1,0 +1,21 @@
+{
+ "query": "cães atacam matam cachorro Fortaleza advogado mordido hematomas Bolt rua Euclides Onofre | cães atacam matam cachorro Fortaleza advogado mordido é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pit bull ataca os próprios donos durante passeio e fere outra pessoa em Fortaleza - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzd9E2J6Wq9yc5KQj0Ugh4yktnXcHfzdBXMRwdTtbyf61_rgJT9Yg-_zZLDLT8uQO50NdHXbLTEh8Y0AKP21slATy72394g4CRbOD_AQ7X2bJN5cteSN8zEnkUPRfcWCAV9JFuX7XNGMbCwFa0AL9oJNj5f8Eyl4zW-fB5earzjBsAnkljKZ9yjKkTYbMqPuv5otw9vuulsNVZNYDjRkmUHm0cjl9WE_EhlqF_Jrnwi7t7ZcAq_lPM6EvRMLyAyzLNH1_IabgzeSo=",
+   "trecho": "O animal só foi contido após ser atropelado. Lindemberg informou ao G1 que estava passeando com o cão pela Rua Francisco Domingos, quando o cachorro ficou agressivo e o atacou sem ..."
+  },
+  {
+   "title": "Cases of dog abuse in Fortaleza have caused outrage in recent days | Jornal da Cidade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfZvaAJNDphol8hb3kXjKs3XuWvTwAVabbUVVJKPxshKv7NPznqe3Zo26NBOjXL9NCslaLQv4yE8c3H2fqg7MiTPlkVo_GWbb2E28lCkmq1lLmDNdvYOHwUwJqVHAdA-M8hmJaaoo=",
+   "trecho": "Confira os destaques do dia e mais informações no portal GCMAIS: https://gcmais.com.br/​ REDES SOCIAIS Twitter: https://twitter.com/gcmaisonline Facebook: https://www.facebook.com/gcmais​ https://www.instagram.com/gcmais/"
+  },
+  {
+   "title": "Cão da raça Pit bull ataca e fere os próprios donos no bairro Bonsucesso, em Fortaleza",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLliWdhh13zYGQrdXKuFuajgG9ew134FdYqDmbR0XcpI91MBNbxlHDh50r3IsLrdUyORuMslod8MZgUsxc2fUfzbxr1nrsXGwl_R3-nUDagrEvF9z801haWXvyVTOhuzEKizfkH5PyP-iedVU_cDcsrljeO3siIt-wLFssw1rrajxTfkuvRZHwnJdk5wYGpHTTI29Gededa51LmRr2G3-FJhqpnDNxJvgnXRC4U9JiLzUQZUjpqoCbkQHaJIggSacBnrn7mun4EjkfSy_4WrlxUA==",
+   "trecho": "Um cão da raça pit bull atacou os próprios donos na noite desta terça-feira (27), no bairro Bonsucesso, em Fortaleza. A vendedora Cristina Meireles, de 43 anos e o filho dela, o estudante Lindemberg Meireles Mendonça, de 21, tiveram ferimentos graves. Uma moradora da região que passava pelo local também ficou ferida. O cachorro só parou de perseguir as pessoas após ser atropelado."
+  }
+ ],
+ "busca_ok": true
+}

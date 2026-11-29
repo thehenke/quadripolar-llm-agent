@@ -1,0 +1,16 @@
+{
+ "query": "g1 BBB22 matéria vazada Barbara eliminada 87 votos fake noticia falsa redes | g1 BBB22 matéria vazada Barbara eliminada 87 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É Fake! Globo não vazou resultado do 4º paredão do BBB 22 - Portal Alta Definição",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSsnhH0rqZAaZbnySSYcSxS7v1T3-qMWn99HRgMDCyJtcuWp-1z8so5ZTynWZ6k0-BBlFQx8WpGrAowIj2R3srl1xcSJ0hYRJaC5akDmBpiDAE7wJY8Qr6IOQotDsGsXZry6SMs0ivtdh9ihSKXlNh6OxhDSh8sNFNaH3fyX21EXtOwNy81QeC4vlX4WrKsWsyT8U=",
+   "trecho": "Um print que circula nas redes sociais, com o suposto vazamento do resultado do 4º Paredão do BBB 22, tem causado a fúria dos fãs do reality show e até se tornou manchete em site de revista especializada em TV."
+  },
+  {
+   "title": "G1 Fato ou Fake - O serviço de checagem de fatos do Grupo Globo",
+   "url": "https://vertexaisearch.cloud.com/grounding-api-redirect/AUZIYQHAQQh0SgO89dWVdL7_FFwECJEMRraS4Q4dradyozfmVJZesGce4muq4lx7Ks1X2WvfyYk3wAeTgmOHMVpXnsvfa58feVuenZBaopeUvGOj0zzochDJNTkaQytL8w=",
+   "trecho": "G1 Fato ou Fake - O serviço de checagem de fatos do Grupo Globo."
+  }
+ ],
+ "busca_ok": true
+}

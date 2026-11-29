@@ -1,0 +1,36 @@
+{
+ "query": "fim aulas teóricas direção CNH ampliado 20 anos autoescolas resolução governo fake | fim aulas teóricas direção CNH ampliado 20 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que resolução determina fim de aulas teóricas de direção e amplia para 20 anos prazo da CNH | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF676YKgKnVTXS-VVxNY0n3KMcQHTWDEgJFiweFQPBP_ypJfNls7rDSAoRCMpWtp4SfsWGKk77JwfjEvOSn2cvdIeX8GS-lihxAEc15GjhgKZIPz_KJNY9CLdmZBpruOiren6jod_3RNwbiGzPdEskQUZ1WW5fRfPkDdoiurR3eMwmatpoCMQPjYxFCy7y0Y8E2bbAhkrIAljvtBB0grn08z6GgdlomMYYhgbMqfv0BVmBiEvpkupL7NrbTm35uc9o2TWel-qSOonJlWvZmAxy9QPpsdi0kkFvA",
+   "trecho": "Uma mensagem que tem se espalhado pelo WhatsApp diz que o governo acaba de assinar uma resolução que determina o fim da obrigatoriedade de aulas teóricas de direção e que permite que o cidadão procure diretamente um instrutor de trânsito pra fazer as aulas práticas, dispensando a matrícula em autoescolas. O texto afirma ainda que o prazo da CNH será ampliado para 20 anos. A mensagem é #FAKE."
+  },
+  {
+   "title": "Governo desmente fake news sobre fim da obrigatoriedade de autoescola para tirar CNH | Clube Noticia - Notícias de Patos de Minas e região",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsz-FXLY5wP9Tuyo0gP4mc0PTlHvS-rQnKRp7laHasx3VDReHiBbRiP7baobOWSQdz_si2HLRnOrQUfsKngskaX_ifYF1gkDgptAVtENoXHyyMzuioaRYkuDTkyJadzjBjVymSOBaicjPhEGpIh6t27OEx9BSkCRuBf98l4YUuE-QG_ukhinkWaXUkLFWmil8e77ASo_gOnwEKMlFJlQbmgZ9Xh4T5XDZuu0i7",
+   "trecho": "Circula na internet uma informação falsa de que a obtenção da Carteira Nacional de Habilitação (CNH) não dependeria mais de aulas em Centros de Formação de Condutores (CFC), mais conhecidos como autoescolas). A informação partiu de um site ligado ao universo rural e viralizou nas redes sociais. Frente a essa fake news, o governo federal desmentiu a informação e garantiu que, para conseguir o documento, o condutor deve passar pelas aulas teóricas e práticas nas autoescolas."
+  },
+  {
+   "title": "Fim das Autoescolas: mito ou verdade? Entenda o que muda na CNH - DOK Despachante",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ZrFEfs93MFumgM_xcKr443wmoE6VR4HrViR7IUjtmtEyvHX6zg3xMwt_pVMixSilY5FvmyrZX9ii2m0IRcQrhlxMzJLv-KjFp5wJ1YCaAWt5tfPUa5t7s4M-uw4h-ghQqA8SuaRzYMvniMG4l9aFuNMg6Yw3iI7QA==",
+   "trecho": "Alguns projetos de lei foram propostos para mudar as regras atuais de como tirar a CNH. Um dos mais conhecidos é o PL 4474/20, que propõe o fim da obrigatoriedade das aulas teóricas e práticas em autoescolas (Centros de Formação de Condutores – CFCs)."
+  },
+  {
+   "title": "Governo desmente fake news sobre fim da obrigatoriedade de autoescola para tirar CNH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRzaRSiHnPbw-rJwuqK8ZFA1LqL0_HZFzJcF-ssOGTsi5PhuZCKMXzE-BnMsU_o50dkGmPkVZmSKtrGsjU03WgrVFk63mdZtDaA6RBTNUvnlbQziIK3v03Z9XbIQEpLAHyHa7qehN8EbuZ0XvlDR0qkGNNn79rZ8gTVSNOqHvYwMu_mX977BwN1wuDVRXvwnRwqOH0YHuSr7w-eCKl8zskh1Kmq0E=",
+   "trecho": "Circula na internet uma informação falsa de que a obtenção da Carteira Nacional de Habilitação (CNH) não dependeria mais de aulas em Centros de Formação de Condutores (CFC, mais conhecidos como autoescolas). Frente a essa fake news, o governo federal desmentiu a informação e garantiu que, para conseguir o documento, o condutor deve passar pelas aulas teóricas e práticas nas autoescolas. O governo esclarece que, de acordo com o Código de Trânsito Brasileiro (CTB), o processo de habilitação e as normas relativas à aprendizagem serão regulamentados pelo Conselho Nacional de Trânsito (CONTRAN). “Por meio da Resolução CONTRAN nº 789, de 18 de junho de 2020, o Conselho Nacional de Trânsito consolidou as normas sobre o processo de formação de condutores de veículos."
+  },
+  {
+   "title": "É #FAKE que resolução determina fim de aulas teóricas de direção e amplia para 20 anos prazo da CNH | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa30GCFcnxsOoqP0wyNKDbiZHWGpbAYbN00skyq4RBkHD63MIr7YSyRzhA1hHJl4zCYRxMYlhdgBgTDYN2YX9LdtUYcNRqxLD_p-4dSC7wXw_1a5oPZttZwqLL97vPg63bMmKPPy0kosHLmY2Vlg7NExEOPvKhx1geNyzolJClS78t-e6WrkznLgyu4mbLTEakpSVie_uB2QcFbpFbRjBNJikqpT5VBqL-i97FAWP-a5Qv9J25WgF1emB5A_paqrejywAxGRBpCPDSE2CsJN8MiGxBlIPmnUnv",
+   "trecho": "Uma mensagem que tem se espalhado pelo WhatsApp diz que o governo acaba de assinar uma resolução que determina o fim da obrigatoriedade de aulas teóricas de direção e que permite que o cidadão procure diretamente um instrutor de trânsito pra fazer as aulas práticas, dispensando a matrícula em autoescolas. O texto afirma ainda que o prazo da CNH será ampliado para 20 anos. A mensagem é #FAKE. O texto fala em uma resolução de número 142, de 2019. Ela simplesmente não existe. O Ministério da Infraestrutura reforça que a mensagem é \"totalmente falsa\"."
+  },
+  {
+   "title": "Governo desmente fake news sobre fim da obrigatoriedade de autoescola para tirar CNH | Clube Noticia - Notícias de Patos de Minas e região",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENr-_Uk_aDDsw5I2DOqxeOQIMmYqJuddSkz22MT4CVjKwwfK4t5C1H2Zg4FHCeol6-cRPhk1CH0UoYq6ziojU6NUYvf-mjR1s2rymQNlJvb59YPbqR0ncmWdcqkS8Wasx3h4Kb_8TMDmXvz1-1JCJQZ-9ImQb6SHm70gkLh2r97QD4idOImGQZYrqtkSx34HH4QOmt9MPGQ66ULGpcifVy8lfwWVu2c4IaGMsl",
+   "trecho": "Circula na internet uma informação falsa de que a obtenção da Carteira Nacional de Habilitação (CNH) não dependeria mais de aulas em Centros de Formação de Condutores (CFC), mais conhecidos como autoescolas). Frente a essa fake news, o governo federal desmentiu a informação e garantiu que, para conseguir o documento, o condutor deve passar pelas aulas teóricas e práticas nas autoescolas. A notícia falsa tem como origem o Projeto de Lei 4474/20, do deputado federal Kim Kataguiri (DEM-SP), que torna facultativa a frequência em autoescolas para a obtenção da Carteira Nacional de Habilitação (CNH). Há quatro anos o texto aguarda tramitação em comissões da Câmara dos Deputados."
+  }
+ ],
+ "busca_ok": true
+}

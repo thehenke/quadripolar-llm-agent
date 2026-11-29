@@ -1,0 +1,21 @@
+{
+ "query": "renegociar dívidas Fies descontos 99 prazo 31 agosto Desenrola Fies 2026 parcelamento | renegociar dívidas Fies descontos 99 prazo 31 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Desenrola Fies — Ministério da Educação - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlNjYMusar6GK1BW9tyDPUN9vT7fMHAlN0rzHJMZpl3HH1nparj5_ff_V0Il7wluiptUS1yT6MJ3ItOSc_5Kv3GUX4YxLkjrCIwoGRMhI06Y9wBDnylWSThRied7f-JNRZeH4rW1nQJwueSg==",
+   "trecho": "O Desenrola Fies 2026 estabelece condições para a renegociação de contratos do Fundo de Financiamento Estudantil (Fies). A medida foi instituída pela Medida Provisória nº 1.355/, de 2026, que alterou a Lei nº 10.260, de 12 de julho de 2001. Entre 13 de maio e 31 de agosto de 2026, a solicitação poderá ser realizada pelos canais digitais da instituição financeira responsável pelo contrato (Banco do Brasil ou Caixa Econômica Federal). Débitos vencidos há mais de 90 dias: pagamento à vista, com redução dos encargos e desconto sobre o valor principal, nos termos da Medida Provisória; parcelamento em até 150 prestações mensais, com remissão dos encargos previstos na norma. Estudantes inscritos no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico), com débitos vencidos há mais de 360 dias: possibilidade de liquidação da dívida com desconto, conforme os percentuais definidos na Medida Provisória."
+  },
+  {
+   "title": "Desenrola Fies 2026 renegocia R$ 7,39 bilhões em dívidas, afirma MEC - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoPx_xYPj_I4yKFFh5cLRboHW2WLDRhn1FHwvTC31Z2PQ4J71UFOUjRzg-Rixvmv1HlhDUXIhY1upQQ5V3s7u0h4W-6djjJCu3O75BizMRzDH4WuIiYkODiC69eeeMEbrhmvAN033eynoftZg51Tb1gDUpPkWtAlu02bqasdbyind-tKi7nBIa-YNv2WPtGBbV0xicETRtBnGSlKDNk4FR94PKTgHYs-9z_EsVLuj0kEJdb2aWXRY=",
+   "trecho": "O MEC (Ministério da Educação) informou que o programa Desenrola Fies 2026 contabilizou 138.664 contratos renegociados em todo o País, envolvendo R$ 7,39 bilhões em dívidas do Fies (Fundo de Financiamento Estudantil). Já a modalidade com desconto de 99%, destinada a inscritos no CadÚnico com contratos em atraso há mais de cinco anos, teve 7.398 renegociações, envolvendo R$ 394,6 milhões. O saldo foi reduzido para cerca de R$ 3,9 milhões. O período de adesão ao Desenrola Fies 2026 começou em 13 de maio e terminou em 31 de agosto. A renegociação contemplou contratos firmados até 2017 que estavam na fase de amortização em 4 de maio de 2026."
+  },
+  {
+   "title": "Desenrola Fies renegocia R$ 7,39 bilhões em dívidas; veja quem participou",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLJ3sx5zb_Ren_dpm99nggjGf6AHazcKf3NL5jrqX6QtEVSIKfD7g6EcnDbfXcaKW69Ju6_Svk-5_UTc12eHa2yMrobbIHBFC_jJo6vHCFzjRKRQ50owJNRmUFtjgbks3Yv-_BVWeiPkNY9erHXbQqiA-5L8w3PeUAfST9igvjpWNdf7TTp0xThXbDId3sqiiRqWpcP21VNi5GA0DBXiVgo1z64QAf-JrQCRNRJxwgkA==",
+   "trecho": "O Desenrola Fies 2026 renegociou R$ 7,39 bilhões em dívidas de estudantes em todo o Brasil. Outra modalidade destinada a inscritos no CadÚnico ofereceu desconto de 99% para contratos com mais de cinco anos de atraso. Ao todo, foram 7.398 acordos, envolvendo R$ 394,6 milhões em dívidas. Nesse grupo, o saldo restante ficou em aproximadamente R$ 3,9 milhões."
+  }
+ ],
+ "busca_ok": true
+}

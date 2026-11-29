@@ -1,0 +1,21 @@
+{
+ "query": "TSE jovens eleitores 16 17 anos voto facultativo redução 56 5 pandemia | TSE jovens eleitores 16 17 anos voto é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TSE registra queda no eleitorado de 16 e 17 anos após pico em 2022 - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEwsZbVnpxjAT5WXnSIxynBK3E8pVaVvCHXzNao9ch5S8ON3EyDoW8dBMZLTIEZ0zTsQ0w0nrvSwLBfncRM-dt4Fx2cVmZ9WD4b8g2hMFnJpMZY_JkJQSQx-2Ef_x0H2KAixm_eG1lNeXPyj7_oGcZlzFVCcnC0rLZJcn0hVQFUQCPOphWC17r6PFpx68lpYOH0c3t97POv5XDoKHqN4_SegZuMaSuKUejl6hQ7g==",
+   "trecho": "Dados do TSE (Tribunal Superior Eleitoral) revelam uma redução no número de adolescentes de 16 e 17 anos aptos a votar em 2026 em comparação com o público dessa faixa etária que se alistou para o pleito de 2022, que registrou um pico de jovens que tiraram o título de eleitor em ano de eleições gerais. Segundo os dados mais recentes do tribunal eleitoral, até abril o país tinha pelo menos 1.612.870 adolescentes com a situação eleitoral regularizada e aptos a votar. Há quatro anos, ao menos 2.116 ... Para quem tem entre 15 e 17 anos, o voto é facultativo, mas o documento já pode ser solicitado, desde que o jovem complete 16 anos até o dia da eleição (4 de outubro)."
+  },
+  {
+   "title": "Voto facultativo: 1 em cada 7 brasileiros não é obrigado a votar | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_NTzso6H9ACDSQ2VNAfwjPOvgQyN2mqbq9QY4N9_9OGJ0hnbmIBvhbuE3cX5RTTXp1jGBUzfPdmZ91vUywwRNs4Noy5LNcqCT6aAQ5ITLd2Y2GPq7NrnCLp-g_jOzw3CeGnAjT5qJWw4nSt93XHAhLBPRSTR4dLNvZfnywgXWy74zZEEOGznPiS5bHGQScVk=",
+   "trecho": "O Brasil tem mais de 22,1 milhões de eleitores com direito ao voto facultativo, segundo o cadastro eleitoral mais recente do Tribunal Superior Eleitoral (TSE). O voto é facultativo para jovens de 16 e 17 anos, pessoas com 70 anos ou mais e analfabetos, independentemente da idade. Entre 2022 e 2026, o eleitorado brasileiro cresceu 1,5%, mas o número de eleitores com voto facultativo aumentou 6%, ritmo quase quatro vezes superior. Os adolescentes de 16 e 17 anos representam 9% do grupo de eleitores com voto facultativo."
+  },
+  {
+   "title": "Com queda dos jovens aptos a votar, Brasil registra eleitorado mais velho - Band",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD-pPskkWrkMMVUYe6gcESY_3qNc4W8NHiX7be7f04vwoSgQ2_bCmqFaFZXNdUayj6-QttuSHadASzBgxYaaEAoBTv-B9yem959E8EEpctMHRffad4aIzPIyVVW4WkyxsuR2I00nt_MgCjmAZ6DXJ-Zpx-INukGfiRceO20ClBMZCCpKq5avSI2QRLd6H8_NL8FnEz41Oe64f2F1peol4Ubrko0PfKDzq_URpZ",
+   "trecho": "Levantamento da Nexus - Pesquisa e Inteligência de Dados, com base em informações oficiais do Tribunal Superior Eleitoral (TSE), mostra que os brasileiros de 16 a 24 anos aptos a votar caiu 22% desde 2010. O número passou de 24,7 milhões para 19,2 milhões de eleitores, uma redução de 5,5 milhões. Em 2010, essa faixa etária correspondia a 18,2% dos brasileiros aptos a votar. Agora, representa 12,5%. Entre os adolescentes de 16 e 17 anos, cujo voto é facultativo, a participação foi de 82,9% nas eleições gerais de 2022."
+  }
+ ],
+ "busca_ok": true
+}

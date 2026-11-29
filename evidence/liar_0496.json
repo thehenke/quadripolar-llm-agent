@@ -1,0 +1,36 @@
+{
+ "query": "hotel guests new 5 fee Georgia out of state visitors revenue collection | hotel guests new 5 fee Georgia out fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Will out-of-staters or Georgians pay most of the new hotel fee? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2kicQ0oE-oa6mWMHqXLoB7q8UjIgyozPFiHWZLcTTvpW6B0b9eDcrfquir_-5D6oY0aIfw8F2gwPpf3xwb0Y3XeBJRCV58xrPhfO80tz3twPOHq1hFOtZJ8WWIxe6cnxIos1p5zwoBVqkVHfesSq36l_eV6elVwa1RUVeLvO85eoz1ja3dGflWAb5IkaaZ7dH1aKHjZIeYNqLwjhzUwg8mlE1j8TkQ==",
+   "trecho": "(May 25 2015) The new nightly $5 fee on hotel stays in Georgia won't be collected for another six weeks, but the question remains just who will be paying it. Conservative estimates show the fee will pay close to 20 percent of the roughly $900 million that the transportation bill, House Bill 170, is expected to raise annually to tackle a backlog of transportation needs. Former state rep. Jay Roberts, R-Ocilla, who spearheaded the bill, said about 85 percent of the hotel guests who pay the fee will be from outside Georgia."
+  },
+  {
+   "title": "Georgia's New Hotel Tax Creates Confusion, Concern - WABE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0pQF2Sy-MtAH9efiy9zWY0dNhLluNWZbp6xYv0O2Kw-qwQgUkh9_SzKNndv89xJdNxJB4a81eYOuFWck4-S1n9tAZUtxqhuNrg7D_uUB8IP83E4I3LLQXO3UPiZnGgrvj3wwZiSp8daIawF2L8nV8fPu9YSJCOvrCZXH83hVrlw==",
+   "trecho": "(July 08 2015) Every time someone spends a night in a Georgia hotel, the state collects $5. The charge, which went into effect July 1, is earmarked to pay for state transportation projects. But the fee is causing confusion, especially for those living in extended stay hotels."
+  },
+  {
+   "title": "State Hotel-Motel - FAQ | Department of Revenue - Georgia.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGNINYvn2MqSdVk6lg6LZfsNY28U2Hlvam_RTgGz848Y9kDgEsYMhjh3t9qjj9uvkVZwkIjOAoLIeEwfNSATO2-hCRc0iMcwmmHiNjnoR8W4-4-fwObOdlMQ8ABKNtpXtJKMXgcOMl",
+   "trecho": "Pursuant to Georgia Department of Revenue Rule 560-13-2-.01 all innkeepers in Georgia are required to collect a $5.00 per night State Hotel-Motel Fee from guests for each night a room is rented. The answers below address common questions about this fee, including exemptions, extended stay rules and marketplace innkeeper obligations."
+  },
+  {
+   "title": "New hotel fee adds costs – but not always to guests - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGykPEPP3YJCjUjZslxUI06xaFfDSJaSOI0RWrduBTMHfvjZqyQ0ZQ07b9wx0uyZwBTe39eZoAKMxCJxPq-oy3WTbjMJNc6yDVvO8WaL0D3ZqmQBmQ_LiXhqA55eahtRvtLasQPQzo2hXY9XdIPZyvb8Q6TEYAa57-oYVwxpNzvj7dbkeoGgA5FXMKT4q_3vFS3xlIfUMCgAfGpnn9MBQkRemY2Zw==",
+   "trecho": "(April 15 2015)\nBut if there was any doubt about the fee, it was removed when Gov. Nathan Deal signed the transportation bill into law on May 5. The $5-a-night fee on hotel and motel stays will go into effect on July 1."
+  },
+  {
+   "title": "Will out-of-staters or Georgians pay most of the new hotel fee? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqeq6jIKF1ikH_zjLS06EcyugAeTMfaXNsfH7P0o8dHzAPvySkpEECg5X9SZtzyJ95eWXKoRQz_x-lbuMrXuff1TPLZVdfavQcYTe_gbQVs4VulcC07igPUAdsH8tR1LH2J8nDQcpvuI4dnpkrdyPo5H6OZTh3wG0Jnlb_9-Lb0T7ldaXV71JxpGBlUniQOKfIrbLmUp1PphtrTd5NmpfqJpVTwDl5mSk=",
+   "trecho": "(May 25 2015)\nA new nightly $5 fee on hotel stays in Georgia won't be collected for another six weeks, but the question remains just who will be paying it. Conservative estimates show the fee will pay close to 20 percent of the roughly $900 million that the transportation bill, House Bill 170, is expected to raise annually to tackle a backlog of transportation needs."
+  },
+  {
+   "title": "Georgia's New Hotel Tax Creates Confusion, Concern - WABE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2LF4CP0SZKPrVzi1fsLP4F1mLfmNrLz7a6zeGL8B7bqP1xeyOE8l1P7mVfs3hA-b5EGu_uxMX3y2oGK0fP_iy2qy6BGo27to1iUmRYMLtZDD1exWTa0DbzvGgKgU9hT04SxWJzHIKeeN3Q6LWvln1xSvNnG2wChglrcDei1UDpDU=",
+   "trecho": "(July 08 2015)\nEvery time someone spends a night in a Georgia hotel, the state collects $5. The charge, which went into effect July 1, is earmarked to pay for state transportation projects. But the fee is causing confusion, especially for those living in extended stay hotels."
+  }
+ ],
+ "busca_ok": true
+}

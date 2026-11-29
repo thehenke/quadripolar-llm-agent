@@ -1,0 +1,21 @@
+{
+ "query": "manifestantes ateiam fogo Congresso Paraguai reeleição presidencial protesto projeto aprovado noite | manifestantes ateiam fogo Congresso Paraguai reeleição presidencial é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Protesters set fire to Paraguay Parliament",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEax-C8XwGnhxz6y2I4uRZHof1lHtcc39ZT0iVUypKgsGqG_sMSo4RGttR-S27g-FRvg0yURxP4yCbrLBdEdwBRGNEsQ4eKR3ePY5AWRv1yQKAQItEE4k5rO0DAGjvq7O5RhqdwPSBlb8HSuRU-0zIF",
+   "trecho": "Rioters in Paraguay set fire to parliament late Friday to protest a bill that would allow the country's president to serve more than one term. Protests erupted when the Senate secretly voted to amend the constitution, which has not allowed re-election since it was created in 1992 following the fall of a brutal dictatorship."
+  },
+  {
+   "title": "Protesters storm and set fire to Paraguay's Congress after presidential reelection vote",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSTXfKw-zNtj7MwCYVjtRlfpiFtwX0CczsSsl7DYnZa-XrWSo_fUJaRk9Dl3d9NLuqPsEZ2LJNICPhkZxkbSbk9agomNb6f2vaduuTY24ZnhfKveaScmBx2ALT8tOHFzvvG-R5gIhUO5WcVZP_fIgqIPLnLS1OXN255YzpDhq2etmRn6MiYh2n5sA6qoF0IIFJocfG_DahOFptLs6qx0s1BxhLNskrFoZMGTUmnZQWGvk3yRDJ8ENX0gBsPA5-gkM=",
+   "trecho": "Protesters stormed and set fire to Paraguay's Congress on Friday after the Senate secretly voted for a constitutional amendment that would allow President Horacio Cartes to run for re-election, a change that will also require approval by the Lower House. The country's constitution has prohibited re-election since it was passed in 1992 after a brutal dictatorship fell in 1989."
+  },
+  {
+   "title": "2017 Paraguay crisis - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxhhVUSw1hK7JP-uEPhdegp3Kes2fODnK2zF3wR1iuEgYkhMZ0ggqX0t76iCzUknH88DKY6FJ7q92DNu_utvHKGDun-q-q_98R3Pq-8Q_UqSyjl-lNX_w0tGmAM5trIrKdkHRq6MsoFG3fLduk8Es=",
+   "trecho": "On 31 March 2017, a series of protests began in Paraguay, during which demonstrators set fire to the Congress building. The demonstrations occurred in response to a constitutional amendment that would permit President Horacio Cartes to run for re-election, a move described by the opposition as \"a coup\"."
+  }
+ ],
+ "busca_ok": true
+}

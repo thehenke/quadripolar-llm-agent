@@ -1,0 +1,21 @@
+{
+ "query": "crimes suspeitos Varginha assassinato tiroteio fuga polícia Minas Gerais | crimes suspeitos Varginha assassinato tiroteio fuga polícia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chacina de Varginha: PF indicia PRFs e PMs por 26 mortes - Agência Pública",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTDoGtDNg_ahoYd0s4mcriSEU6puWP4z1ML4OIQWOXSurcaz2rjluLGw0-Qcc7APRWyQQzj0K4myHhFPrSuvYBRXBOeuPdHiq9p2uDw29t1ToUtADGDOIi1SpH2lkTmgnWGdJnfjsjXmy6dGiatV5f_X_FB72OdIbEFMK2KI-0U3mquzpzpOiAS4OOrThsPJkLKixamI28vgf5UN8Sk0OQ788jDpprbDvorGc=",
+   "trecho": "A Polícia Federal (PF) concluiu que não houve resistência contra a ação policial que matou 26 pessoas em Varginha (MG), na maior chacina protagonizada pela Polícia Rodoviária Federal (PRF) durante o governo de Jair Bolsonaro (PL). Segundo apuração da PF, os agentes teriam simulado um tiroteio, mas os homens estavam desarmados quando foram surpreendidos e executados, muitos com tiros pelas costas, na manhã do dia 31 de outubro de 2021."
+  },
+  {
+   "title": "PF indicia 40 agentes da PRF e policiais militares por 26 mortes em Varginha (MG)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhZU8LynLp0t47LkgUCMPLlMva8joA-5nmqjosXmK0KPXFDhZIjsuvY9bpeimsCDUwKz2dHtQTNfYagH0qAlSgQZP41aYBOwsj5HoAI7hrpKlFORLhh9NR-lHkS7xYNIuSbBoxO9xItHb0iwr_I7fevVyncKj0PIBvUYTiD4LYBSe4gq6DlxeX_fv8-us1GaaTqR_6HfqYnB2OguamHNobkgDaxMqm28Zs1O9j9Xnm0j9",
+   "trecho": "Em outubro de 2021, 26 pessoas foram mortas em dois sítios; policiais foram indiciados por homicídio qualificado, tortura e fraude processual."
+  },
+  {
+   "title": "MG Civil Police discuss identification of suspects killed in Varginha - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgGuU8DdiZM8vARuC5MGuPGn_5kx2ErZ7NK4p9I_mwU06yFXS6E3KjbG0geCtU2WBeDX8XkPVO05bGcjr1Epgg8KCiKUNzRQONJQBy107dkorG-krQido2gOdxpPj7fyRCwkeASLA=",
+   "trecho": "A Polícia Civil de MG dá detalhes sobre o trabalho de identificação dos corpos dos 26 mortos em operação nesse domingo em Varginha."
+  }
+ ],
+ "busca_ok": true
+}

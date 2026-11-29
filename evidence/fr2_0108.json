@@ -1,0 +1,21 @@
+{
+ "query": "sumiço urnas eleitorais Niterói RJ fraude eleitoral 72ª zona eleitoral redes sociais | sumiço urnas eleitorais Niterói RJ fraude eleitoral é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que os votos de urnas eletrônicas de Niterói tenham sumido, diz TRE - O Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_wPZ1ivJgVL3qVNVaLK6ZT944H4xidpLzEQv8YZWMOZuLHFJ1tKW5HG-DQSrxJxBNFB70tZy0D4RlmEfrFd9eT1n_3rZDDXrHbOkKm3BWAHOTz9OClSoyzoffSeZfgD-V7VeNGBXsoK1HHIQnmZJSTbfe1nX_jNRicAf5sdxrX6Q56L3tdGPGGqXVjdbHAxdpxGj9hMYC9LJRr0Yz_Fd4Rx2yxV59FCU3GIpjDdH8hwMuwq2ty31pT8Q=",
+   "trecho": "Rio - O Tribunal Regional Eleitoral do Rio de Janeiro desmentiu, nesta sexta-feira, o desaparecimento de urnas eletrônicas das seções eleitorais 13 e 365 da 72ª ZE de Niterói, na Região Metropolitana do Rio de Janeiro. Segundo o tribunal, na verdade houve a “agregação” dessas seções eleitorais, termo usado pela Justiça Eleitoral à reunião de duas ou mais seções eleitorais com menor número de eleitores a outra seção eleitoral, chamada de “principal”. Ainda de acordo com o TRE, no vídeo que circula nas redes sociais com a informação falsa de que as urnas de Niterói sumiram, um homem apresenta como suposta \"prova\" da fraude o próprio comprovante de votação da seção eleitoral 13."
+  },
+  {
+   "title": "Histórico das fraudes nas eleições - Justiça Eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKNCAtq4WgHJ-Ou6H1BElwWdn-WRV8lKPlfiNeqb0U6jHbn_2-IVWBidBl7wuz2LFSZTVlG5D_r44hHqUM1XJ1aD8w09PC7bmlZMjX0dCWsnJGPmtsRHjQrPaIKPrdVWzwiqgh8QoJ8LKFtApEXQnJHEoo71-T9qEXlTGYj7LGBFbk91R-8bDtnoj7Cc5mmfA-ExoMA1E=",
+   "trecho": "O uso da tecnologia foi uma resposta efetiva às fraudes que ocorriam, frequentemente, em diversas etapas do processo eleitoral, desde os tempos do Império até a implantação do processo eletrônico, e trouxe segurança e confiança às eleições no Brasil. Desde o Império, a fraude foi uma constante nas eleições brasileiras. Em que pese várias iniciativas, este cenário começou a ser combatido de maneira estruturada a partir de 1932, com a criação da Justiça Eleitoral."
+  },
+  {
+   "title": "Me explica, MPF: quais fraudes eleitorais a urna eletrônica eliminou?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRwxZ0XKDWnRUvd4kDSM10DXZ1Ooy6HJMAwp2ZB3mvSB9ix5np2zsA1HGSe2WLk8LVOeqEzWVfdsQ8mKr9MuAslSviTXzwvDKwP3oZLYOHW__6rFKYKEsSZPLyEoRQR6Z0CC0-Ty7d077Fm8N4l1X61g1wkdkWqliQ6fiklsd4jN5CZAxiskWKt9ZyPgpybYlpOBllZRXeUqDTjlsT5fQOFMwhEowRUZfI6tbFG4pz8GXJ3N2sD_Xog7SXr5UZLVs_M6ZPnH-RgIFtqEJa6p__",
+   "trecho": "Com o voto eletrônico, não é necessário ter um estoque de cédulas de papel. Ao final da votação, as urnas de lona com os votos coletados durante o dia eram substituídas por outras com votos diferentes. A partir do ano 2000, 100% das eleições brasileiras passaram a ser feitas de modo digital, tornando o processo mais rápido, seguro e transparente, além de reduzir significativamente as fraudes que eram comuns no passado."
+  }
+ ],
+ "busca_ok": true
+}

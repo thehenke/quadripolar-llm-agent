@@ -1,0 +1,21 @@
+{
+ "query": "UAS Secret Service retira Donald Trump comício Reno Nevada gritos arma | UAS Secret Service retira Donald Trump comício é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Donald Trump was rushed off stage by Secret Service officers on Saturday during a Nevada speech because of a disturbance in the crowd. The U.S. Secret Service released the following statement: “This evening at approximately 9:05pm (EST), at a Presidential Nominee Trump rally in Reno, Nevada, Mr. Trump was removed from the - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx66qES8GRuLOySpA2J08PaxH4WZKyweMVwQOsIE8tP-wAvymhVdDf09ANoLAku67sR2HRAnjioX5Lwoh0T6i1P5NB88X5WBnibk31Wdg2uPWDOliIq4CiVzj6Qn1SPe9JIB6xx7yKDzD-SG-b0_BnjhqdzKQ59bmIVuOp8mtJscODtc3F22M2FyWPR7Be-BUrffnqwB6bga75mgfAcpv9LdhHnEl53a1eYPG54U3oJ95IWWdY9vG9M04rzlinIQDktU-F52Fq5KozETk=",
+   "trecho": "Trump was removed from the stage by his Secret Service protective detail after a commotion occurred in the crowd. Immediately in front of the stage, an unidentified individual shouted 'gun. ' Secret Service agents and Reno Police Officers immediately apprehended the subject. Upon a thorough search of the subject and the surrounding area, no weapon was found.” The Secret Service said it is conducting a “thorough investigation” along with the Reno police."
+  },
+  {
+   "title": "Donald Trump is rushed off stage by Secret Service agents at Nevada rally - The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZnsywY4S-PphemT9NksNPT_VPiZROzV_OkyDHITWAk6lyluRFlYeEtt0xmg-G5ZROfGIRINGfwoeqhOiTGW7ZEHcIj1nQANQzvGwj9mGDSecK137lFCfxAGr64rcPp0Bzg5qxpUyo4NaMyV5hCabfLnqVFWXN_GD5Nu_vOsS3iiqfgd8e0lYEc13AUgjvLbTgmksrCVdYJCfz24Qwz9F_EpKgXn8HL65HTy0_WhfY",
+   "trecho": "The US Secret Service said Trump's security detail removed the Republican nominee from the stage after seeing a commotion in the crowd. “Immediately in front of the stage, an unidentified individual shouted 'gun'. Secret Service agents and Reno police officers immediately apprehended the subject. Upon a thorough search of the subject and the surrounding area, no weapon was found,” a spokesman said in a statement."
+  },
+  {
+   "title": "Donald Trump Rushed Off Stage by Secret Service at Rally - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESyX5bGlQGwPSCRS9dCQmrzsIP8xuHDZpLb6L8FC1AjaZM2AtyB1fxeNLCek4PyvxdVyLu6ieFtquhOQ3uAOjh7IiFWZvsp8ibPY6-yXrGzQThRFJ0SH08xhPJmXadkll21XojGVfW3YEULkvXvyJNhMctA3traIvN-PCn1tnjyg==",
+   "trecho": "Republican presidential nominee Donald Trump was briefly rushed off stage Saturday evening at a rally in Reno, Nevada after an apparent security incident. Speaking at a rally three days before Election Day, Trump was rushed off stage by two Secret Service agents just after 6 p.m. local time after a disturbance near the front of the Reno-Sparks Convention Center hall."
+  }
+ ],
+ "busca_ok": true
+}

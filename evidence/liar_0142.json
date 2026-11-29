@@ -1,0 +1,21 @@
+{
+ "query": "Barack Obama promised halve deficit first term fiscal policy | Barack Obama promised halve deficit first term fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama promised to cut the deficit in half by the end of his first term but didn't - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbFlLd_Yc9DJGTu_cyNfEFZS2nRmMWqV0rt0_3RfFANE8dqvFrEhFjfYNhGsUh5QNTw5YmOoFGMikqirfZ2ZqDT_F65_CpvOoLEyaLWZH2lVkF9iiFZqT_nnL0aeDS4vNdgkNwuL8N-gaua4zv2FLCYfknyQIBTnzLyMg57SJXZ-bWfCN7dFE4N8GBuZzwyHqsrI2K3eEFQySHtOS7WQzdw5M3G_-Kroo=",
+   "trecho": "Obama promised to cut the deficit in half by the end of his first term but didn't. He made the promise soon after taking office, at a meeting organized by the White House and dubbed the “Fiscal Responsiblity Summit” on Feb. 23, 2009. He repeated the pledge the next day in an address to a joint session of Congress. However, he was not able to keep that promise, with the economic downturn being cited as a reason."
+  },
+  {
+   "title": "Obama Vows to Cut Federal Deficit in Half by End of First Term - The Washington Post",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEa-FHgNQt4bo2fDnxtluwn2N-X5PQXKJm2OOcTbm5okTa3bIsTrbrNsW239ajfp4zJhL5emFDlmGB5ECWvUF2VGWB2JKCwYg1mB7bYPm_XCSCnFr6MVqqUtXIwajahoyYxxdAi_tD-3KvcPdB8St8iq6DpFS8x202CpPoUb6fqNmYFhBHkAruIEpvPmD1zrAsfVOknhVuCdgoGYslUgckpZ79l9DpQbJVIbAAa2Nq1Dy1-gJqZez5RlmbwLJMj5jVGY8CcMH6ljn_QCfeFqs0g9FeqNmSLs1-YIzc=",
+   "trecho": "President Obama launched a bipartisan effort on February 22, 2009, pledging to cut the budget deficit in half in four years by the end of his first term. He made this commitment at an extraordinary \"fiscal responsibility summit,\" where he called on lawmakers, experts, and business leaders to help make tough decisions on reforming Social Security, health care, and the tax code."
+  },
+  {
+   "title": "Obama's Fiscal Legacy: An Overview of Spending, Taxes, and Deficits - Manhattan Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcmd948UbYnWS5TEhTNdwKbDB7zFoe_wCFKF54aRoDbmSO9tKh0RdP1Fgdp7S5v1EGLfTvd8DiXy9ROBGbqlhNJKpBJzGPMeUSvoW_CqVauFl6OYY-7o_T4M2Q8mMeUi28p3J52wNz8SHX69bcpRVAlSJIKIha8mMV6Gw5U4RL43Yu71kZqftnY107VprDrG1zxDxR_SdFM8ERwQFOfmwzv9RVRJtrV3-ccbQ=",
+   "trecho": "A month after his inauguration, Obama pledged to “cut the deficit we inherited by half by the end of my first term in office.” However, the inherited $1.186 trillion deficit was pushed up to $1.413 trillion by 2009 stimulus legislation and remained over $1 trillion throughout his first term. The budget deficit did not fall to half the inherited level in nominal dollars until 2014 (or 2013, when measured by percentage of GDP)."
+  }
+ ],
+ "busca_ok": true
+}

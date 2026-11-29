@@ -1,0 +1,36 @@
+{
+ "query": "EUA R 1 3 bi combate ebola República Democrática do Congo Estado | EUA R 1 3 bi combate ebola é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "EUA anunciam R$ 1,3 bi para combate ao ebola na República Democrática do Congo - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEaA_mO37jHuuLH3ny0wahtEvpXcLD7BlVj2R0nOaiIIJ6AGJv1BZ2XGJXrAFAmyHoCTu1E_GykTetZfMFXYMtbQaVZ8ghfiR_1PhF8pyNg4FDbSo5dRNMQaGW2SNV1GO8o-9Blr1UvVMkZjawGM0145fTrK7f552VKQZbhil9LUly4DRWXmlezFJzPbQNoP57H2oLM5U6R6olAwObqnqjlabqhstIcI-n2K2b-f1OZ5MfzpcMqMVf8qmmYIAIwJw-vW5",
+   "trecho": "Até o momento, o governo dos Estados Unidos forneceu US$ 887 milhões [R$ 4,5 bi] em assistência direta nas áreas de saúde e ajuda humanitária para combater o surto de ebola\", informou o Departamento de Estado dos EUA em comunicado, acrescentando que Washington era o maior provedor de ajuda para o atual surto."
+  },
+  {
+   "title": "EUA anunciam R$ 1,3 bilhão para reforçar combate ao ebola na República Democrática do Congo - GNews USA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeTh90yUezUMGBHQr5dRrDwSnEVlH262YH0ddr907JjUbzkUnnYHn8I19mZ3dWGTVOuCuKXYvzz2_aw2QXYIX_F9ywQoC44tTlBBNW_7Uj6Y3Sw44hdAiHKhNSM41SbQt37rCJQ2iMRWpViizCV0b6o1Nr781-i7VEAIZCj-VM7gLDBQwRyk_wLdQmRd9wkRAE_ou9gl0ljZcHuYlQ_UTzClvtVXosm_btNS6bg_mJHjE=",
+   "trecho": "Os Estados Unidos anunciaram um novo aporte financeiro para reforçar as ações de combate ao surto de ebola na República Democrática do Congo. O valor, equivalente a cerca de R$ 1,3 bilhão, será destinado a iniciativas voltadas para conter a disseminação da doença e ampliar a capacidade de resposta das autoridades de saúde."
+  },
+  {
+   "title": "US provides $267m to combat Ebola outbreak in DR Congo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPDfVwFLdxRW-ZkZH2Udnrjvyu35dCwVyIe6ApurLXWOfm5sv83-lHj5bw9n-yiRfU9Y1fx8ga41lyX02P0YI5E_3cw8aPkj-5Wjvljza0AJ36Yxs6E7P1sX6AYtUdbXJWqbRFLBnH-Y5Jaox0hJsNOQQBDgYzJVICHU4QeMuS2ACkt08IwNEyoei72_btuGYCEOXdjcLqQOZscfUp4l0kVIQUKCcyW2yh7FP_fI0Goox5gUPhyN9MQYaMa7Wx5NuLQEvE1WUS",
+   "trecho": "The United States has announced significant financial and technical support to strengthen Ebola response efforts in the Democratic Republic of Congo and Uganda, as part of ongoing efforts to contain outbreaks and prevent international spread."
+  },
+  {
+   "title": "EUA anunciam R$ 1,3 bi para combate ao ebola na República Democrática do Congo - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqqqLAC93KNql8X0TShhIbd0WtyDCRKuYnD3zudfbFHPd2qTD55qZWXQHdGysAE0n9lMPV_53ub5sb5sd2uDO7yM6c7UD7Id-N7onif1BbqSXixDqkcjALxR1YO6KZ5rMEdJQQLLNXPfcR82OkZdoYOWl7gom5GhWT0H0ZeCCkZhkrL6ibQhYm_ualewMfyUXKsCIh-T49udAJJWLmssK40QfLEo9iTa6J3rOdFW35GcjVeO7HyGbLzOCQw9JKzkfDYOUU",
+   "trecho": "Os Estados Unidos anunciaram nesta quarta-feira a liberação de mais US$ 267 milhões (R$ 1,3 bilhão) em recursos para apoiar o combate à epidemia de ebola em curso na República Democrática do Congo (RDC)."
+  },
+  {
+   "title": "EUA anunciam R$ 1,3 bi para combate ao ebola na República Democrática do Congo - UTV NEWS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_OImiBuutLFZTJxxJQcU8Lpm9BO2zeqLy08VBOGmlAerwHZp6EB8rjxgkQua5d6O4NwHf3g3Uuc9MDo9vWiaPERWHEuHm88m_PDWbCOJjmMTUzH39kF5hBz9gAQPRILkfsh2ynk12NxHFuYKHww0b5iFNIkb5LSWHCTPwvIjwM6X1AUvWNqwyVR1dz_bHdFARYqRHjU6rNQRV_rhy",
+   "trecho": "Os Estados Unidos anunciaram nesta quarta-feira a liberação de mais US$ 267 milhões (R$ 1,3 bilhão) em recursos para apoiar o combate à epidemia de ebola em curso na República Democrática do Congo (RDC)."
+  },
+  {
+   "title": "Campanhas de desinformação afetam combate ao vírus ebola | ONU News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHubsOEAMzT_6rB_CVRsFazkw9F5oqfAoJ77viFKKpl8dh52IwHjAhVvjNlbjJ0xPSe8VBKJuucNVZJV0cKqWzPR-nmIB-ybefVLpmrKvVNGTw7yE2ntZlOhCW63xhhUSRXm56BwKo=",
+   "trecho": "Dois centros de tratamento foram incendiados na República Democrática do Congo; informações falsas limitam investigações dos casos e capacidade das equipes de saúde de chegar às comunidades afetadas."
+  }
+ ],
+ "busca_ok": true
+}

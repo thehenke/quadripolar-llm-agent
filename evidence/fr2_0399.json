@@ -1,0 +1,21 @@
+{
+ "query": "golpe devolução ICMS conta energia elétrica 53 milhões brasileiros cobrança indevida | golpe devolução ICMS conta energia elétrica 53 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Alerta Fake News: Áudios sobre a restituição do ICMS da conta de energia são falsos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBxxFbkLDxdQ4vlkzSjHyAzd1QDawZjqNKabliusNyw7fiPCzeAfzWvVETgnWc2uixwV1u-AmmwAXN78WtSinpLFmjK3e6-T9lFCnmdJpjZQtZKDmiPwh1leriF_RKS0ZMIDzOI_occPlJSbRoPz-X0N5ND3kROHJ_4KJdNPdOziJiBQjvbErdS0QujpQmPcNIry7gFZD9IXhmqNALFxwkcbNklfyaY0mb3CiZ_-njxflgA4MzUQ=",
+   "trecho": "Circula nas redes sociais, áudios informando que as concessionárias de energia elétrica do país, vão restituir o Imposto sobre."
+  },
+  {
+   "title": "Falsa informação sobre restituição do ICMS na conta de luz lota unidades da Enel em Fortaleza | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB3aZw3KFLCc4inxDHORbb7FudmlU75p-Ug0mMxfVUfyKbx1xh5wzuMjQbryeNpRIxCQt5dI0heqSY4DhtBS3wvA-pNgrqPms12qDwwM0Z_sqLE47-yUUKR_t8kr5U8gAIVA3_fV1nktMgeGDdJqk811VJzyASrvz4DuSlq68iUjWVhxloQV7A_aX0m2-nT9fjj11j94NtmXHjjGY-wTQr45li7jNCVrYhYlz4OJMPAkJJJQkC4oY-2ysI_aO1jGNUDMseTtRddQ4h6wKfaGwPi",
+   "trecho": "A Enel já reforçou que não é a responsável pela devolução do ICMS cobrado indevidamente nas contas de luz."
+  },
+  {
+   "title": "DME alerta para golpe que promete devolução de dinheiro na conta de energia. | TV Poços",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZHa35QRp5Bn1Aa4CienjVXccrHgfAKKJsg-FV5mpiq1BFtMmUedfhT4zgAeM7vy5thKXxxGHkLAiG99KBY1lm09SGQ9xTfw4tM288E1LqtzaGRqodH1QabA1FCEAVTmxYIQq7JxHxtgF_EjEnl2mFF90KJzjrYab_kt37LVml4TwmjHFsApJULDTPGqsHcCC9eqv25Xa3t--6pXsRSvjb29J5HCGBtlikMrOjzBFUxR9gswWyfMDcDi6Qw9Glr6MaI5pposWH7D7V",
+   "trecho": "Consumidores de Poços de Caldas tem recebido ligações de pessoas que afirmam existir um suposto reembolso referente a cobranças indevidas na conta de energia elétrica durante o contato os golpistas solicitam dados bancários e outras informações pessoais sob a justificativa de realizar a transferência dos valores."
+  }
+ ],
+ "busca_ok": true
+}

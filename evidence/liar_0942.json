@@ -1,0 +1,21 @@
+{
+ "query": "President Obama job loss 700000 jobs job growth 24 consecutive months | President Obama job loss 700000 jobs job fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama's Legacy on the Economy Is Anything But a Mess - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXj-zYS8I8mn6onV7D6FS1PToMDsA9U7Kof6avgNA1nBMAAGeFVAnKB9sKGD2pBJE1172yXqIQdKavJqt7u4qAiF6a6to3E18HPkt7mwVQ97m31LwamIQGzH2CfOMgYuoUii6Hp2CtYkFA3ZOWiVsPioCXaqpfjtwggcinJ-JPJ7kxakPZtC0R",
+   "trecho": "When President Obama took office, the economy lost 700,000 to 800,000 jobs each month. During the first year of President Obama's term, from January 2009 to January 2010, the economy lost an average of 354,000 jobs per month. The labor market consistently added jobs from October 2010 to January 2017, when President Obama left office, marking a record expansion of 79 months."
+  },
+  {
+   "title": "The Recovery Act - Obama White House Archives",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8RWb9KD-KfhP5pM6kha0qO6JUjQqeBeeyEukQIsymW9bmjPorlZ2z4dQ1dwW8Oy35_MD0zD7_IrrsjZS3l5plVlw3zoxrgTNQNrWCT6Lmmu-e6J_hI3h1jehcWkPZ23r9_Ajc6UQl2YZjaE-zYVT3vkCfVunldR37",
+   "trecho": "President Obama took office in the middle of the worst economic crisis since the Great Depression, at a time the economy was losing over 700,000 jobs a month. As of January 2014, the economy had added private sector jobs for 47 consecutive months, with a total of 8.5 million jobs added over that period."
+  },
+  {
+   "title": "President Obama's Record on Jobs - Obama for America 2012 Ad - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcuz5Ng1n9WMFzceWY71vFaq-bO5Bo0Q30AHhTXackM5eravyGFMWYXnxB1Qw0ti_8rAixk_8oRFGXDfvHD5gAlXn8dYIRG9VLfXh0Oo-GzchFpUVbj0iJy8jv5cMjx6nF7viZhs4",
+   "trecho": "After taking office, President Obama signed the Recovery Act to help get our economy back on track. As a result: The U.S. has seen 22 consecutive months of private-sector job growth, and the private sector added more than 3.1 million jobs over those 22 months."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "state bill Milwaukee County Board of Supervisors spending checks alignment | state bill Milwaukee County Board of Supervisors fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Dimitrijevic said board vote on pay, budget accomplished reforms - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZgkChQ3LD87_WDxy4kiWKRgigzusG3IqWTCmE32TOGp2ktH95k0SZYc-VU5DuKYyT7ICNgHdkvEXBYC5jooDAf6-H0-9l-4Xig_IkVadgmVtGcy87294EzhholvXxEQn-hx1H4_lNGjb63z6NSMrfiwbcLetZ_Vxzn2tA9d8iCHTZT3IetJcyCguF6fs05kS3KeML8w_2cO2O52M89V6-Iaj6WE4Fn0kySiDSDLBYmQ==",
+   "trecho": "(May 01 2013) The state bill, backed by key Milwaukee civic and business leaders, seeks to limit the authority, role and budget of the board. Critics say the board has blocked or slowed changes to county operations that were strained by the 2002 pension scandal and other problems. Fourteen of 18 County Board members oppose the state bill, and have decried the state legislation as meddling into local affairs that would harm checks and balances. The state bill would trump the County Board's action on spending."
+  },
+  {
+   "title": "Dimitrijevic said board vote on pay, budget accomplished reforms - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2j1pQ_B3wpKepNvEY3rpe3TfkiunTefezmXuZ_VyyM--WEBoNrQulzX0dqiWou48Tv_zjHsVsXAjSaNSNfi2mpwQ6-Gs1i1UwOeWBuKWqNbahpg-7qmyBRsBRlA7SJs1K7BaAoIcsL9Tk4eJciWInF442Iuvl-Ea5RjoXnR9ASEf6NI1m6YFf2dLUa269uLw9xuP5o6TIyGwkbdFdyn1fkGd0WgGIxI6iK_NcpdAYE",
+   "trecho": "While Dimitrijevic said the board had “accomplished meaningful reform,” Milwaukee County Executive Chris Abele — who backs a fast-moving state Assembly bill that would clip the County Board's wings — raised doubts about the significance of the vote. ... The state bill, backed by key Milwaukee civic and business leaders, seeks to limit the authority, role and budget of the board. ... The claim accurately conveys the intent of the resolution, but goes too far in leaving the impression the cuts were actually adopted by the board. It leaves out the key fact that the resolutions have no binding effect on their own. On their own they don't “accomplish” the cuts. We rate this Half True."
+  },
+  {
+   "title": "County Executive Chris Abele says Milwaukee County Board's budget and staff has ballooned since the 1970s - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPZe2kMgADvnj8EGM0HT3zg2uloAdRyY9MNBAuZ6-8f7xSbPmtmJHzs4z5bDQbJI5ElgcKXfv7CRAZp0QKK-akvJE5HxceyBUiVbEHwB1p9WKo0gKQyLy-sh8s9REUurT5qlgkEAuS_y3S3Uv4YlLByL9ITISl3IpHLdV-EhpGYnXpIQq9UeBdsh0VZrjkC2LsDOfO2ItGh2hqHF42wQPJfe4gUnW1Rg==",
+   "trecho": "The state legislation to cut Milwaukee County supervisors' pay by 70 percent (to $15,000) and the County Board budget by 85 percent is still in draft form. ... We rate Abele's statement Mostly True. ... We are not fact checking Abele's opinion that things worked better in the old days."
+  },
+  {
+   "title": "Wisconsin election officials reject 'fraud' claims over technology issue - AFP Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzg2FMNPyaj3quhO3QVv71EPPoequpsMa-EiaXsGPbMMOdCXxeNH44hVf7DWJs6SdsBqReHCqJoeHHeF4ATvLZVKfMaY2expkhj9fzZA7_0DR330PziMqxC4YWNG2XGmKMw9ssifpC",
+   "trecho": "A technology issue that delayed the release of the Democratic gubernatorial primary results in Milwaukee, Wisconsin inspired scattered online claims of election fraud and vote tampering. But local election officials said there was no evidence of fraud, and that the August 11, 2026 error did not affect the results. They attributed the issue to a mistake when staff clicked the wrong button. ... The fraud allegations appeared after Milwaukee election staff made an error while downloading the tallies from absentee ballot tabulator machines, briefly delaying the release of results in Wisconsin's Democratic primary for governor. ... The city of Milwaukee's Election Commission said the accuracy of the election was not in question."
+  }
+ ],
+ "busca_ok": true
+}

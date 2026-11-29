@@ -1,0 +1,21 @@
+{
+ "query": "Governo suspende FIES PROUNI Pronatec novos contratos DOU Ministério Educação | Governo suspende FIES PROUNI Pronatec novos contratos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ministério da Educação suspende novos contratos de Fies e ProUni - Diário do Poder",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRsCDttOst5oKrLM1vf804uqpXq6C01uGaGwFP39NKrRzGWmIBLTQrq4KjrCg_NWdsQtXooci4-KimGFGzZFQso34G9Ub1mETWtV7IX33BImhJXotLEqfafbpr_hmz0rPG9tCNU0RIVe96IhmaEoNMmg1bmSW30EevXADrWeuYMSAe1geuUAcqjL7ANZrN9qGYTkdLY0zs-0xFhwa6EdW5QrQwnRci",
+   "trecho": "O Ministério da Educação e Cultura (MEC) suspendeu novos contratos do Fundo Financiamento Estudantil (Fies) de nove faculdades. Segundo a Secretaria de Regulação e Supervisão da Educação Superior, a medida cautelar, publicada no Diário Oficial da União (DOU) desta quarta-feira, 18, também prevê suspensão de participação em seleção para oferta de bolsas do Programa Universidade para Todos (ProUni) e a restrição na participação no Programa Nacional de Acesso ao Ensino Técnico e Emprego (Pronatec) para as mesmas instituições."
+  },
+  {
+   "title": "MEC suspende novos contratos de Fies, Prouni e Pronatec",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx3jXxNF46eL676cp9wsgsoI1BURYZAZfjjt6w2hrHZPqKa6ts-eu3U3VwuPmTMW7Emv-IaqGqRR2zUMZlTg8mMt9BsuDrbE52wWEPZHKQj3lODWoOWdlGW7hshUVNRwcIo4QR6cm7EMDEyUlfgOmqpnKC4TULPq7NCbAjyKtH1uHzeZH0Im3GA0EmNHGGlOYP2wjqWdRG6L8=",
+   "trecho": "O governo interino de Michel Temer começou a semana tendo que se explicar sobre a suspensão de novos contratos em programas sociais na área da educação."
+  },
+  {
+   "title": "MEC suspende Fies, Prouni e Pronatec em 9 instituições; saiba quais - Catraca Livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJVtfvzB3Qb7OAVa2WgN70Tosb1MQ2k0FUT5LukVVbRgmIwj7FcErhjBxQ4RSqzNfi-UF756tgkP3P09NR105ubXOrE9ZpORkFdQ-BBhHSWqKS0v0JsYxV6Bdv8C66hRb-BWema_M44avUKo2KeXoTfIAQsId_2cjef6euxIgpy4PXW5RE73XbtRec2WEnih_QUWGndpBpFe8mNGtE7zm1dsg=",
+   "trecho": "Nesta quarta-feira, dia 18, o Ministério da Educação e Cultura (MEC) suspendeu novos contratos do Fundo de Financiamento Estudantil (Fies) e de vários outros cursos em ao menos nove instituições brasileiras. A medida, concluída pela A Secretaria de Regulação e Supervisão da Educação Superior, também fechou com a oferta de bolsas dos programas Universidade para Todos (Prouni) e Nacional de Acesso ao Ensino Técnico e Emprego (Pronatec)."
+  }
+ ],
+ "busca_ok": true
+}

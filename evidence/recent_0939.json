@@ -1,0 +1,21 @@
+{
+ "query": "Estado São Paulo 37 casos sarampo homem 42 anos não vacinado capital | Estado São Paulo 37 casos sarampo homem é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem não vacinado é o 37º caso de sarampo em São Paulo | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPo5XGMOF5WoZQE3XVAX9GvgEp_OWtyRqZljSamHUSJj8xF9uR0aOw96PZ1vYmiIIGtvsdeeEErlIp8RYY4Qqj-hzv5yXlTCxJO5qnAzh80Ltpa05CYT-8E0S-ivouiUB3U-elWfm2hGGQHa8EKGPv-AKmbX399QdpY6TMREwQMSnQdZchHYrGltjKdgzSncW3aaIRh4c=",
+   "trecho": "A Secretaria de Saúde do estado de São Paulo, divulgou, nesta quinta-feira (24), um novo caso de sarampo confirmado. Um homem de 42 anos, sem histórico de vacinação, é a mais recente vítima da doença. A confirmação foi realizada nesta última quarta-feira (23). Assim, já somam 37 casos de sarampo em 2026 no estado, sendo 33 casos de moradores da capital, dois de São Bernardo do Campo, um de Guarulhos e um de Santo André."
+  },
+  {
+   "title": "Estado de SP chega a 37 casos de sarampo - 25/09/2026 - Equilíbrio e Saúde - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNcaeziTLsugmofJjlfATyzr8l9l1zIfjMczvqE1Q_a4dtD4vLx-n_HjnP4JyaO_TzO8urwm8o_oDOnipozbZlkbNWhTPP5UiVJFvMzZu_ycI1Ot81HXesEUQbZ89dpxXg_EvL5kVoke62rUtmtcvof8dbng6VILv5xqbXoB0LUf-6B3hRpYFKxvC3fHeyG9p6XVdeQo26g8KerLgxHSy9wcOMx7Pjg==",
+   "trecho": "O estado de São Paulo soma 37 casos de sarampo em 2026, segundo informações da Secretaria Estadual da Saúde. O novo registro é de um homem de 42 anos, não vacinado, morador da capital paulista. Durante todo o ano de 2025 foram registrados dois casos de sarampo no estado."
+  },
+  {
+   "title": "São Paulo confirmou mais um caso de sarampo e chegou a 37 diagnósticos da doença. O paciente mais recente é um homem de 42 anos, morador da capital, sem histórico de vacinação. Do - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZEYUQsX3YUOznQ_tJZ-HYPKqGkJ-KLwuDKeXitdBUgQepvpxJnH6CW6TBlrtGv8Ko2hZ0yFGf_DtWbVsUMLRAAnDpM06kBgDH15pOeKOLVlVJ7DN9tAKb7qsJDvBo3heVbU-rxFwcGrbV3VMjMaMQ8UcapL7yWtDFgxi96GCFBQ-uVq5csK4YI97jUX6JN5VKu3wKOI3ik8t7tKfnWs6PsEb40Z7jyhtiizv6OrUxltmAGKHu-ljhAUEBAgmZarE0edjStXS-u8iBT1MZmigHPvmsedEilznxGlB7_GA=",
+   "trecho": "Dos registros contabilizados no estado, 33 estão na cidade de São Paulo, dois em São Bernardo do Campo, um em Guarulhos e outro em Santo André. Segundo a Secretaria de Estado da Saúde, 27 dos pacientes não tinham registro de imunização ou apresentavam esquema vacinal incompleto. A orientação é manter a caderneta atualizada de ..."
+  }
+ ],
+ "busca_ok": true
+}

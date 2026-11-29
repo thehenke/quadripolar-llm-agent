@@ -1,0 +1,21 @@
+{
+ "query": "voters 18 to 34 climate change denial percentage | voters 18 to 34 climate change denial fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "New study reveals nearly 15% of Americans deny climate change is real - University of Michigan",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw_MxmZ2S-dC481Ej_b-BAM81woilZREEGsTFtQC2OmJFl-M1XUiKVYOz4q-qxJvmvQ7x_O4da7tyQlc5Vrdvqx_uE3oBKEKOSgdjmModoIXRrFiUb2ywAbLqG6CXj21UvbDhb0z9oPSeBPOlF6WjI2YA1eqAcpWqyB6_2U4niAYM9ostPAR7oRgE1tN0cNtK5XOII",
+   "trecho": "A new University of Michigan study reveals that nearly 15% of Americans deny that climate change is real. The findings show that political affiliation plays the most influential role in determining whether a person believes in climate change or not, with a high percentage of Republican voters having the strongest correlation with climate change deniers. In addition, the researchers saw a strong connection between climate denialism and low COVID-19 vaccination rates, suggesting a broad skepticism of science."
+  },
+  {
+   "title": "Nearly 15% of Americans don't believe climate change is real, study finds | Climate change | The Guardian",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEILZLb6w1uIx4OG4mdW_iz6KbGZ-Pcsho-6-YroaMYi1K8kDquP23TFpkql1hgWhwEUcPS34ZS3THmU2IVo1lkbsBL4rCw9fKFbb--v3lOlEZmcB4VOFNT-FuGaoxLwHummWtUOJ_bLaQT6F0GJ9ItzzzHx35J7IVwiIsTNk5Pwlr4K-9k-lpmmKBI6hxdCT0u",
+   "trecho": "Nearly 15% of Americans don't believe climate change is real, a new study out of the University of Michigan reveals – shedding light on the highly polarized attitude toward global warming. Additionally, denialism is highest in the central and southern US, with Republican voters found less likely to believe in climate science. Using artificial intelligence, researchers analyzed over 7.4m tweets posted by roughly 1.3 million people on the social media platform X (previously Twitter) between 2017 and 2019."
+  },
+  {
+   "title": "Climate Change Denial Is the Original Fake News | TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD0ayurqrBjCUL8BfzgL5IXBo49O2eiL_Ka9QEcrhoQaaKGzLuff88acSnBKfR4kfDSPS34ZS3THmU2IVo1lkbsBL4rCw9fKFbb--v3lOlEZmcB4VOFNT-FuGaoxLwHummWtUOJ_bLaQT6F0GJ9ItzzzHx35J7IVwiIsTNk5Pwlr4K-9k-lpmmKBI6hxdCT0u",
+   "trecho": "Climate Change Denial Is the Original Fake News. I'm not talking about your grumpy uncle's doubts about whether climate change is real. I'm talking about the fossil fuel-funded, decades-long, under-the-radar public-relations campaign that helped sow those doubts. We recently saw a fresh round of climate propaganda. A columnist in the London tabloid Mail on Sunday falsely accused scientists at the U.S. National Oceanic and Atmospheric Administration of fudging temperature data."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Marcelo Odebrecht Lula AMIGO beneficiário R 8 milhões planilha Lava Jato PF | Marcelo Odebrecht Lula AMIGO beneficiário R 8 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Planilha indica repasse de R$ 8 mi da Odebrecht para Lula, diz PF - 24/10/2016 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKFBDxVe9Wr9W7pOzAF_oJYWBvPl6vd3zjmUPzf4EnS1IrOWCcsv8FOgRLshdZcp9Z4qYfJfPxhWvV2Af3CBRsaiy9wY2BxbCmlIho8I-mifhZuwURDmAtk4OcV79d-gcfgIgnU919DUvOcKxWlVZTChICK3AraFyvhwOXNwmqqW-88O7rElpDs4Wtopld5h_QMmSEDU8Y94UJ9pewry70q8kr",
+   "trecho": "A Polícia Federal concluiu que o apelido \"Amigo\", que consta numa planilha de pagamentos da Odebrech, fazia referencia ao ex-presidente Luiz Inácio Lula da Silva. É o que afirma o despacho que indiciou o ex-ministro Antonio Palocci Filho, divulgado nesta segunda-feira (24) pelos investigadores da Operação Lava Jato. As planilhas indicam um saldo, supostamente de propinas, de R$ 23 milhões em favor do \"amigo\", ou Lula. Desse total, R$ 8 milhões teriam sido pagos em 2012, \"sob solicitação e coordenação de Palocci\", segundo o relatório."
+  },
+  {
+   "title": "Apelido 'Amigo' em planilha é Lula, diz Marcelo Odebrecht a Moro - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFqwLHKq2wSaKQXLdhRGmknPySO3Te9FzcW8AyPfOINKbzNiJz3mRhxyq-D-910rD-Kv-Li2pJo2hPS574B0TzTckJEfVuR1zGWHEo-V0FPvqb3yCHdEAOLKydmpa6dxKz_HWl1yl72K2rCrqS5v54U3R55tYQEzU44S1cyysRyh6Io3w60mN4Crrsij8CQCtw4mn2FMwxCgy6",
+   "trecho": "O depoimento é o primeiro dado pelo empresário na condição de delator a Moro, mas ele já havia confirmado em dezembro do ano passado, ao falar à força-tarefa da Operação Lava Jato, que Lula havia recebido dinheiro da Odebrecht. Em setembro, a Polícia Federal também divulgou relatório de conclusão do seu inquérito que apontava que Lula era o “Amigo” que aparecia na lista – o apelido, às vezes, aparecia com variações como “Amigo do meu pai” e “Amigo de EO”, ambos em referência ... Segundo a PF, o ex-presidente teria recebido 8 milhões de reais de uma “conta-corrente” da propina, como classificou a corporação, pagos entre o fim de 2012 e ao longo de 2013."
+  },
+  {
+   "title": "PF conclui que apelido \"Amigo\" em planilha de propina da Odebrecht é referência a Lula | PSDB – Partido da Social Democracia Brasileira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiehbbSQ9INC-mFLtmT-_CkyB2OZ2StleN82g7bPR1QYfvUd2AveuWDxAsyWcp02e399qJ1CsDo2qgGk1-0QjrNS8ZgT7c8GvFhXkjSGBDW55FFdvXEr7VmqyPsx4U1JAulRKmJ3jPnCVQDgO6-m9p1CXhlQ9wzC2pXjLOzANBStJsuwMmoE0FicJuka8S6eTV3chvO2vJjtPUgljK5lSrc2cSJVujzjGJblYmf7Fhosqn6yiEYGbcqWUEaA==",
+   "trecho": "O apelido “Amigo”, que aparece em planilhas de pagamentos de propina apreendidas com funcionários da Odebrecht, faz referência ao ex-presidente Luiz Inácio Lula da Silva. A conclusão é da Polícia Federal (PF), com base nos documentos apreendidos e no cruzamento de informações. Os investigadores apuraram que o petista foi beneficiário de um repasse de R$ 8 milhões da empreiteira intermediado pelo ex-ministro Antonio Palocci, que foi preso durante a 35ª fase da Operação Lava Jato."
+  },
+  {
+   "title": "Em delação, Marcelo Odebrecht diz que pagou propina em dinheiro vivo a Lula, diz revista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHHcsFOdZc-S0lJLqmZFVaKuy86u9sk7wZBv57lsgwxE3Viae4QK-YX4lEhfc397h0ylAtO9OgSikdvXvpGVbFREz3MkGEaR4CZfZKbK3Dn9xMw5-SfIGz1Jy4jolqI3BCwqh_jJDXzU-dp8BBvp7Cp8NXhX_tlGg2lNrWlQNOGJXovonj2oszII-3U46nsgd8b-gFNARwuFpYRqDxOV5YGcu_tqfqRrPAmXJZ56UHYWIL5WPW6kwv2DKnNg5OsGbh4XeIn2OGHA==",
+   "trecho": "De acordo com a revista, os valores fazem parte dos R$ 8 milhões destinados em propina ao petista entre 2012 e 2013, quando Lula não ocupava mais o Palácio do Planalto. Ainda segundo a publicação, o montante saiu do setor de Operações Estruturadas da Odebrecht, mais conhecido como \"departamento de propina da empreiteira\". A defesa do petista classificou a reportagem como “grosseira mentira” e disse que o ex-presidente jamais pediu ou recebeu recursos indevidos."
+  },
+  {
+   "title": "Marcelo Odebrecht relata pagamento de R$ 13 mi em espécie para Lula - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZAj5NgkDVH5xnI-kVaVH0LMSjv3XmzDTQNi3h-7bRhaFF0JXJqybPe8qb4QfO56vIqm8eC00C-IcobwLmFVyo2PNK0Pe9NurdngXmRGtfyIhy7xdM1Y8t0q24dWBvGmgAcTmgIq3_xL3oYRjst_Qg4O29_P1v_VKw_a-Ric-VqWh6n5XrC8D3NWN7SpuLjmist-n5LzOFS3UAX-LJlsZGzzSY5O2SZd9-Hteu_chBqQYIg-DWvi4xT1NljpCP",
+   "trecho": "Herdeiro do grupo Odebrecht, Marcelo reafirmou que Lula tinha o apelido de \"Amigo\" em suas anotações, segundo a Folha apurou. Publicidade. Ele detalhou que a empreiteira tinha uma conta com esse codinome usada para fazer repasses vinculados ao ex-presidente."
+  },
+  {
+   "title": "Lava Jato. Marcelo Odebrecht apresenta documentos para comprovar que doações de R$ 4 mi à entidade saíram de Setor de Operações Estruturadas, debitados de 'conta' do PT - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnRERUtzvzO9MivnsYgPFUjHtDU3g70XMXKWfePqPzudKzh3MCpEODspLcMmOdnOzc9RUcF5rxZ60MfklWQSrgN-zXDoyRV_lGLIsVxYUi7SRcOxFnBa7lrTFLWhWiFA0AEoRnaro_RIUOPFfeu_HXbsr2H1QHg-Ykru80JQh5mh7r2P5_qulAbVSWpFKsrsra0eSeSsr4yg==",
+   "trecho": "O empresário Marcelo Odebrecht entregou à Polícia Federal documentos para comprovar que doações oficiais de R$ 4 milhões ao Instituto Lula saíram do Setor de Operações Estruturadas, o departamento de propinas da empreiteira. ... Os recursos seriam destinados ao codinome “Amigo”, que a Odebrecht diz ser uma referência ao ex-presidente Luiz Inácio Lula Silva."
+  }
+ ],
+ "busca_ok": true
+}

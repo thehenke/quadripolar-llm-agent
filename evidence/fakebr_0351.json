@@ -1,0 +1,31 @@
+{
+ "query": "Bolsonaro PSL Luciano Bivar Livres saída pré filiação PEN Patriota | Bolsonaro PSL Luciano Bivar Livres saída pré é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bolsonaro desiste do Patriota e acerta filiação ao PSL; partido racha e Livres abandona sigla - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1Fyno0R0Q-gDradOeEWMKWjduowN2DM7B_JMn58Eomlk1HQBIsq1bCOsm1Jf4wBcTm3cGIz1MIBaIhkIXBNVEGyilt6yeypsr8s1sIgW5Ycn4nENfoM-Th4Esa8xDpIlVn__TK6h7jJBPJ0vU8CYZRAlFLHVwPOBxl-5GjiLw0jvQYdiDPge6PbrOI7yRu0-7rnx3gm-bZd4ewbnaCrxUcBi075FU6wrpiDbTClZrWj6pcp0nyIUm1BbnZgdE2yVi55EutrEKIFk=",
+   "trecho": "O deputado federal Jair Bolsonaro desistiu de se filiar ao Patriota, antigo Partido Ecológico nacional (PEN) e anunciou filiação ao PSL na noite de ontem (sexta, 5). Após quase um ano de negociações, o acerto com a legenda, que mudou de nome a pedido do deputado, naufragou. Com a chegada de Bolsonaro ao PSL, o movimento Livres, que comandava a reestruturação da sigla, anunciou sua saída."
+  },
+  {
+   "title": "Livres sai do PSL após chegada do deputado Jair Bolsonaro ao partido - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf-qplbsvjhdfDYJl4j3Vbts90IVndwVEsh7Qm5GCZ9ZGrNkZHq8n0-o16_qjwK6GqoL60XSArXb2TrHfnlGA5Tle8bYBfZL54t4AuZg0nIjPn0_zgZHDNx1X-7vPMZLcHH2NRk_SCfn75a2TVVbQPNXB1p9l4r8Dxj7HDS7JyqU5JGR7VfpZ2YofH0jhPVUhQJTO2btZabeM5cS2Rv0mRiCHK8w=",
+   "trecho": "O movimento Livres, vinculado ao PSL, anunciou que deixará o partido após a chegada do deputado federal Jair Bolsonaro (PSC) à legenda, “negociada à revelia”. Jair Bolsonaro e o presidente da sigla, Luciano Bivar, se reuniram nesta sexta-feira (5) para acertar a filiação. Segundo o Livres, a filiação de Bolsonaro é “inteiramente incompatível” com o projeto do movimento."
+  },
+  {
+   "title": "Presidente do PSL diz que Bolsonaro já está afastado do partido - PCdoB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiiRGr3P93m90DH3CC-tj2iduv3bfLjvuqFj6gGe9IUO4VGrvHyI4dXaONWfwRZijQCnFM3582ZN_E0_ZRIg8jq3EJtOJUP-Q3Z7AdBxon4I8CqL2lP-_FLKSPXt19FSBhklHSFjn5vS-SdhekFGFPjvpzYRKclhG3ZgcuIstd-kN1sPFKYNm2ObUrqPUWkgLhiSolGIziopQ",
+   "trecho": "O presidente do PSL, Luciano Bivar, declarou que “a fala de Jair Bolsonaro foi terminal, ele já está afastado. Não disse para esquecer o partido? Está esquecido”. Na manhã da terça-feira (8), Bolsonaro orientou um apoiador para que “esquecesse” o PSL e Luciano Bivar. “Ô cara, [Luciano] Bivar está queimado pra caramba lá. Vai queimar o meu filme também. Esquece esse cara, esquece o partido”, disse."
+  },
+  {
+   "title": "Bolsonaro já está afastado do PSL, diz Bivar: \"Está esquecido\" - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwzwXufnVUTGchsf6hRbmW9Co9-H2XeIozxSsv1yPequWmm1IOx76Lpp38pL2dD-SIfrt6hlSfJXnpa2M-a2oR1Z90ZSwuLKwGjgRsdejGZ_hDc7baK0PscxiHKlvPGsZ6x1UcV_OsB7XTUFI2q-Mp6oK8ZH3ic2Rl3_V5TarU9lvxHqwOPyEQW7zEyx3ZWPYVKclhG3ZgcuIstd-kN1sPFKYNm2ObUrqPUWkgLhiSolGIziopQ",
+   "trecho": "O presidente do PSL, deputado Luciano Bivar (PE), disse que a declaração de Jair Bolsonaro de que seus apoiadores devem esquecer o partido foi “terminal”. Segundo ele, o presidente “já está afastado” da sigla. “A fala dele foi terminal, ele já está afastado. Não disse para esquecer o partido? Está esquecido”, declarou à jornalista Andreia Sadi."
+  },
+  {
+   "title": "Com chegada de Bolsonaro, Livres anuncia saída do PSL - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe60LOhoB_gy1rzc_R5nwG28RJRkD1uPG4gG69AVe0geOd8aBWcYNdqGmqT-jYUCvE8GSmuZ9Zk5IdBkw_lYVcqASm4RINF9r0730zFZ84ACsohPQvb9b6uCvgsZhFzxmq0e2Qsu-kRxr77Qyz1JOSibKXatSV5z2t73TSGz9IrLlsJce_jKORK_dOl46vsaZnGEmMGMHUZzTQVj0tf1dCyg==",
+   "trecho": "Com a confirmação de que o deputado Jair Bolsonaro deverá ser candidato à presidência pelo PSL, feita nesta sexta-feira pelo deputado Luciano Bivar, presidente e fundador do partido, o grupo Livres, de tendência libertária, que controlava 12 diretórios estaduais e pretendia tomar conta da máquina partidária em nível nacional, anunciou o seu desligamento da legenda."
+  }
+ ],
+ "busca_ok": true
+}

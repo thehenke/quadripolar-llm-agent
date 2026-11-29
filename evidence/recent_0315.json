@@ -1,0 +1,36 @@
+{
+ "query": "frente fria chuva Sudeste frio Sul previsão Rio de Janeiro Espírito Santo | frente fria chuva Sudeste frio Sul previsão fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Frente fria intensifica temporais no Sudeste e mantém tempo frio e firme no Sul - Agrimidia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEha54ItG07e-pMY90jcAFYBew-yzknVbk3Fgn3U7ucB-st4HlfZsblGJOqnDMNDpJkPl8MT4nXs53T_pRNF1qUAf7VQVv9h009gSdZ3UuNFFiPIw0AFz0HUXEllRkLEeYRtIWoqZoW1Hx-K37xX3Hc_oaFDJBSnx9TnjeD0jrZNdzLicYk0FcDFEVvqwe96jRPV7V7VdbIGo9tWC9Xlhk_ucRhy20O0jcTpgGz1t_xrFoHHkgFXrHNPQto2XipFGnNIOQbbejjg==",
+   "trecho": "Avanço do sistema frontal provoca chuvas volumosas no Rio de Janeiro, Espírito Santo e Minas Gerais, enquanto massa de ar frio favorece geada isolada na Região Sul. Ao mesmo tempo, o ar frio estabiliza o tempo no Sul, resultando em madrugadas frias e tardes agradáveis. Especialistas alertam para os cuidados com os volumes acumulados nas áreas sob risco de temporal: “O solo já umedecido em trechos do Rio de Janeiro, Espírito Santo e Minas Gerais exige atenção para o risco de alagamentos e deslizamentos encostas durante a tarde e noite desta quinta-feira.” De acordo com a análise dos meteorologistas da Climatempo, a transição de sistemas no início da primavera favorece a amplitude térmica e o contraste entre as regiões: “A passagem desta frente fria pelo litoral do Sudeste organiza o canal de umidade responsável pelos temporais no centro-leste do país."
+  },
+  {
+   "title": "Frente fria leva temporais ao Sudeste com ventos de 70km/h, mas chuvas já têm data para retornar ao Sul - ND Mais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaj84H6CzxKUg3VgxUrFL6C8IQbg1FJY5A-EBlPZdsZ2yT1nWHWpckcybM6Tga5pV_bi-cgyd4pCcSWeqb0sIB5vJ6Ng_U9lN9R0LdB0FQbkGB9pSxzImeTXH13aKFGK-dXwiCL5WvQ_GLHjcLsrzN24wAjdPP0ApNZ9VOdpBdRRZp7ZBiAgH4AIbL-uWgWLBjfrbPOymTDhWNgFJJvze4Yo1wi0s7cf2Ow6c7qm1qObIimchd2qwra4OSQfJWog==",
+   "trecho": "Segundo a Meteored, na tarde desta quarta-feira (23), são esperadas pancadas de chuva de intensidade moderada a forte no sul e leste de Minas Gerais, no Espírito Santo, no Rio de Janeiro e no litoral norte de São Paulo. Na quinta-feira (24), áreas pontuais do norte de Minas Gerais podem registrar chuvas fortes. No restante do estado e do Sudeste, o modelo ... Apenas pontos do litoral paulista e fluminense poderão registrar chuva leve, sem expectativa de transtornos. Frente fria traz retorno das chuvas ao Sul no domingo. Com exceção desta quarta-feira (23), quando há previsão de chuvas pontuais no Paraná, a Região Sul terá tempo estável até sábado (26)."
+  },
+  {
+   "title": "Previsão do tempo para hoje em SP: Frente fria derruba temperatura e traz risco de tempestade - TMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFOxsL-sLJkcrYxZmFQCseEvq_ESmMT6QCQF3TmajE-Ltomg0wtU6DoTt0QXtWcvgvcYUUh4nTIdfcBrY1FF6abhObjeUyJgSCeozWZYVqHJUIbS8aWierVP7j6BDg4UiIRfZ0j_WkwATSKfCcBYQgTwuZgme9yg6_4vp2ptirhACzUNjQ",
+   "trecho": "Inmet prevê chuva de até 100 mm/dia e rajadas de 60 a 100 km/h; Sul pode ter geada na primeira madrugada da primavera. O alerta laranja do Inmet abrange também o centro-sul de Minas Gerais, o Rio de Janeiro e o sul do Espírito Santo. A frente fria chegou ao Sudeste nessa terça-feira (22/09) e trouxe instabilidades para toda a região. No Rio de Janeiro, quase todo o estado deve registrar chuva, com temperaturas na capital oscilando entre 20°C e 25°C, de acordo com a Climatempo. O Espírito Santo também entra na lista de estados com previsão de chuva, especialmente no centro-sul."
+  },
+  {
+   "title": "É #FAKE que EUA e Canadá emitiram alerta sobre onda de frio no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW3TjmBGINqJ1T_NsobXXy9ArPJQ812GWO4W7jOqEDVJFhaErF-WSvllF8f7_9nXnC97DAMp-ZdYPjaRKCaNwQ3xPobNzUVQGFb9q97JDleAADTAnEdMhCt39zqZn7dJ70aEHwcPP9pm73VBnbDNz8vduP6Dd4hmsbEHBdx8K9gZwjkzxLetSP6AK-WCsQ9JNykRmqg_yIOCmvTl10UVstDxz-dGAPcowAA7VLGYaVZIfwH7R8yLCieNhpfA4KW2emorc=",
+   "trecho": "(July 26 2021) ... que os governos dos Estados Unidos e do Canadá emitiram um alerta sobre a onda de frio prevista para atingir o Brasil nesta semana. É #FAKE. — Foto: G1 2 de 3 — Foto: G1. — Foto: G1. Embora a previsão do tempo realmente indique frio intenso, principalmente na região Sul do país, as autoridades americanas e canadenses não efetuaram este aviso."
+  },
+  {
+   "title": "Onda de frio: o que é #FATO e o que é #FAKE - Climatempo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUiOTQReNx9zmp8sx0rtjYd2hUEZd5G9cEO32n1e3fW9ViYCLaFPaWoU0aKrO3KS9R2ZE1swXxQSXJV12Qp8mdaBzHb0bsI5K1MQVaQZR7iWcY5oGRHh3zJurQlepAK2ijInu_LIWRfi_M_QsT-nupSjQC9ByC_hV4E7_q6oWj13ZwxsnwdQAFs6kicwWqmo3UDtg8inQ2W0Kd5zncoGGd96hNoUr8Ool1GQfr2Y0=",
+   "trecho": "(July 26 2021) Nos próximos dias, uma intensa massa de ar frio de origem polar chegará ao Brasil e irá derrubar as temperaturas em várias localidades. No entanto, algumas fake news têm circulado nas redes sociais sobre o assunto. Por isso, a Climatempo preparou uma lista dos fatos que são verdade ou mentira a respeito da onda de frio desta semana."
+  },
+  {
+   "title": "É #FAKE que onda de frio será a mais intensa do século no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEygYJzkXDpuJUIQ5Ti0SEh9j4XbEAHcRg-CLCyaV3iOGD6PzflQGUXP2vWYKOx1znO6Ej2xgrdHCaboGY7AihhaBKXicVIsCkgjTfY9iZ-wo5uB2_KqeVvbopbF2PqDox35NFFdcLGgpZeezm8AXsQ9e38ZMcVAbYZ0IIqX_C-31kKEcdOrqMeBt4SEyQsxxp4I-zwJXQK",
+   "trecho": "(July 27 2021) A previsão é de queda da temperatura com a chegada de uma massa polar esta semana, mas nada exagerado. PUBLICIDADE. Foto do autor André Luiz Dias Gonçalves. Por André Luiz Dias Gonçalves. 27/07/2021 | 05h03. Uma massa de ar frio de origem polar deve chegar ao Brasil esta semana, derrubando as temperaturas em vários estados. Porém, não se trata da “onda de frio mais intensa do século”, conforme as notícias que têm circulado nas redes sociais e em apps de mensagens."
+  }
+ ],
+ "busca_ok": true
+}

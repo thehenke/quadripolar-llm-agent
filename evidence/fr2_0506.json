@@ -1,0 +1,16 @@
+{
+ "query": "CPI da Covid convocação Paulo Guedes Thaís Amaral Flávia Arruda Planalto requerimentos | CPI da Covid convocação Paulo Guedes Thaís é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Com 188 convocações pendentes, CPI da Pandemia vota requerimentos na quarta",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxzwi4qK6P1KEDrDulHtdEOOTPAwkW7cNXYGImCjsKE6bIgOWXwOsF4NkXIgkCURGM-gPnUHHICrrD6XDzt-rPWVgkX9VivxBFvgrUw10byi4jadTpHHCmxXq6nXaBNn_Al6cIb9vZRBc7E4EDx7AkiYgzDBMrWzycucoLtCkCIXeOsUF4JLWp5_Cqm9N-VMWSU39fKwM02i--M5I8dBXa8RScWhyKN1OccyFPj_27qbPZhbR9zvIWvRvkiGpUaA==",
+   "trecho": "A CPI da Pandemia se reúne na quarta-feira (26) para votar um conjunto de requerimentos que devem nortear os próximos passos da investigação. A pauta de votações ainda não foi divulgada pelo presidente Omar Aziz (PSD-AM). Mas, até a manhã desta sexta-feira (21), a comissão acumulava 343 pedidos pendentes de apreciação. Desse total, 188 requerimentos sugerem a convocação de testemunhas. Entre os 188 pedidos de convocação pendentes, há requerimentos para nove ministros do presidente Jair Bolsonaro: Paulo Guedes (Economia), Walter Braga Netto (Defesa e ex-Casa Civil), Luiz Eduardo Ramos (Casa Civil e ex-Secretaria de Governo), Carlos Alberto Franco França (Relações Exteriores), Anderson Torres (Justiça), Marcos Pontes (Ciência, Tecnologia e Inovações), Flávia Arruda (Secretaria de Governo), Damares Regina Alves (Mulher, Família e Direitos Humanos) e Marcelo Queiroga (Saúde), que já depôs à CPI, mas pode ser reconvocado."
+  },
+  {
+   "title": "RQS 1372/2021 - Senado Federal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeT9zdXY_UQEiDK27o5N3vp5Zep0FTG-j9FttCcz6uXlA2ooaAxbjQDJ8hiycmpFBWSCJHDhi9hEuEmxczl4JG0cZrruZMc0CT3TMLhrEiFYU6ouTUhxJH2cTXAMSX31V4OG5c9sCtIpmGJ3804mDDZx1ukjiWzyKJPwK8IFE=",
+   "trecho": "Criação de CPI para apurar desvios de recursos destinados ao combate dos efeitos da Covid 19."
+  }
+ ],
+ "busca_ok": true
+}

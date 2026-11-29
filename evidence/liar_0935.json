@@ -1,0 +1,21 @@
+{
+ "query": "Wisconsin last Midwest job growth employment rate economic performance | Wisconsin last Midwest job growth employment rate fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Mary Burke says Wisconsin ranks last in Midwest job growth - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRv57R19TrtvzuL5kY7r8UwmkTpizSzZqaZdnE4HGQFaRmCCaCL-GYlowjPQz7Y00HSYWV6Dwvj6Bf-KmPDkvpygZ0ceXs6ygivrzyedW7hJz13-yJj19JDT5NoxWJa5aRvQLcKM5xYVvo2RGOslwCVxXz3G6ngYjMMP6F-BoTl13Ti_5Vkg6fj5iUds-BiKgufE1EYQ6WqfsYNvQOiG-__0g2OCzG",
+   "trecho": "(August 31 2014) Previously, PolitiFact rated Half True a Burke claim in January 2014 that Wisconsin was last in the Midwest for job growth, noting that while the numbers worked out, the comparison was too narrow. The article states that the most exhaustive and credible data for employment trends, based on a census of 96 percent of all American non-farm employers, showed Wisconsin 10th out of 10 states in private-sector job growth for the period cited by Burke."
+  },
+  {
+   "title": "Pocan wrongly claims 'in the last decade, 73% of new jobs' in Wisconsin 'have come from Madison' - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFED6tIDT75s6UofT_66UO8K6cYxH9dbukb3acn6aZEKVVbWBqKZPUEK7tTX8NBi3h7ffHAy1fQ0wFhKburAcEWCjhczbb120UOQjRi5yUkdCAK7RSTZaHzyy6lqxP2E--7fTFKALs8RkXNwNqiDPIq1A_NZ60Fvq0C4GMGfvLjp4L8LZBlUS2ugA1XCTTCnN7f8QGMGfvLjp4L8LZBlUS2ugA1XCTTCnN7f8Q",
+   "trecho": "(January 19 2017) U.S. Rep. Mark Pocan's claim that 73% of new jobs in Wisconsin over the last decade came from Madison was rated False by PolitiFact. The claim had issues with geographic specificity, attributing Dane County data to Madison, and referring to “new jobs” when he meant job growth."
+  },
+  {
+   "title": "MI Reality Check: Job Numbers Tell A Different Story Than Evers' Rosy Employment Boast - MacIver Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMH_gHTnCBme0sa6-wdyxUf67bQ4_60XcMl4rJabkCwg86OBD3p7erjJ4HcKbKTAcjPUPRQs_SoknBCnP4EGfpsCU71BKVq6TANVdmWO5-pwYkUXwZi9bGWP3kha4nkz3CSagv9IC2UPpUJuVgDB860guNoYx2L_MYtbTLAoDo5MxtvMAlUpj71CfIX4X5aJRir3rZ4Vgej8PfCLUTA_axmBL7PBUElAzbIYHnt5nWwBGSr4=",
+   "trecho": "(January 22 2025) The MacIver Institute's \"Reality Check\" suggests that while Governor Evers may boast about record employment, nearly half of all new jobs in Wisconsin last year were government jobs, indicating that government employment is propping up the economy."
+  }
+ ],
+ "busca_ok": true
+}

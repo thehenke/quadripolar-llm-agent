@@ -1,0 +1,21 @@
+{
+ "query": "Brasil média móvel 1 010 mortes por dia Covid 19 alta AM | Brasil média móvel 1 010 mortes por é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil contabiliza média móvel de 1.011 mortes por covid-19 diariamente - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRArk_bmgGwfO6_CdeQgmbXrIBY_2vVM6ETMF3vRBrjwYbC499Ruoq4tlSPsAW2yMrRColcckXEaS2z2LZQ7uG8-WviVzP_EL-A6RzUjGjNbmZkUre3T6Tkjg2dZOr6OgpvS_DLqWpAFIC9diWEQ-YGrLTxB3CYTU6_PUAH3tx0s07GuYTSH2hYYhxRiNQKMh1JUxThi-5mB-aSRga6RXdvds=",
+   "trecho": "SÃO PAULO - O Brasil registrou neste domingo, 2, uma média móvel diária de 1.011 pessoas mortas por causa da covid-19 . É a sétima semana consecutiva que o número, referente aos últimos sete dias, fica igual ou acima de mil. Nas últimas 24 horas, foram registrados 514 novos óbitos, o que eleva o total para 94.130. As informações são do levantamento feito pelo consórcio de veículos da imprensa, junto às secretarias estaduais de saúde, que reúne Estadão, G1, O Globo, Extra, Folha e UOL."
+  },
+  {
+   "title": "Brasil atinge maior média de mortes desde o começo da pandemia - Jornal do Comércio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa-EjbfgWceokwl-2nwjp-8mygApfYB4ZwPdKze1xFW_OAhasYzU_CwVgxRBe2n5EeVpjaiZ6DvvWSzJNdc790AkkVNcfib_YWj5OIVT5dDfEHWfsQGErhwqb3qNvTV79sBTWzzTmAJqbbko-tbCjv26MgKg9VBnQmPsrcpIv0iqeUrlv-fegeRvq-vr2F_3GlWOezq-VPaBTzeDX2tnYs01uZqmwlGBgEr5FDnBq95lf1Vfd_j1xrGqTIr30tj5f1oK1tTWI8KIJWlNqRkw==",
+   "trecho": "Pela primeira vez desde o início da pandemia de Covid-19, a média móvel diária de mortes pela doença ficou acima de 1,1 mil no Brasil. Dados reunidos pelo consórcio de veículos de imprensa mostram uma média de 1.105 vítimas neste domingo (14), o que significa que nos últimos sete dias morreram mais de 7,7 mil pessoas no País pelo novo coronavírus."
+  },
+  {
+   "title": "Brasil tem mais de 1.100 mortes em 24 horas; média móvel volta a bater recorde - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl5JX4rEdBnfgpppwpJ5Ch_0SNYqviUCluc9E5Q-3oJTE15P7t_cfYfv3BcQJV73XVzO_kIR1gMKpjRydQzrUn_g7-Kl1FosSxhiAN8cQCaGg5udEkzmx38zo5q44YMl7xwGgdYRzNkWc-a1D3A2WS3d_6M-8H_CfxGvbCHn93-AgD0biVsx_9KOeZWBVkhbCkBk3cIHm6Ip9zOmdLALrcxWQF-zyXiEY=",
+   "trecho": "Em mais um dia que comprova o descontrole da pandemia, o Brasil registrou 1.111 mortes por covid-19 e 43.781 casos da doença neste domingo, 14. Pelo 16º dia consecutivo, o País teve recorde de média móvel de mortes, chegando a 1832."
+  }
+ ],
+ "busca_ok": true
+}

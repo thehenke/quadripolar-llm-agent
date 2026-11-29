@@ -1,0 +1,21 @@
+{
+ "query": "duas luas agosto Marte tamanho Lua e mail planeta Marte aproxima Terra | duas luas agosto Marte tamanho Lua e é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "INPE esclarece not  cias falsas sobre aproxima    o de Marte",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnEdGZ_qPvUi-SIgFbXePOvQUyDKbrVXfZbB8oxLdWZZyY_Nus5V-ywZpI51F1L_c5PQZ1zpY378Yvo5Ad30M619c0-_i5p4VCUF6GZH0IVS0nI13Zov1Lbkaay11plpMDaawb9z4lniGCyuNCDy_zDTI6",
+   "trecho": "A afirmao de que Marte estar em mxima aproximao da Terra no prximo dia 27, e brilhar tanto quanto a Lua cheia, no tem fundamento.  um boato circulado na Internet, resultado de uma troca de data e de falta de entendimento do fenmeno. Em 27 de agosto de 2003 Marte esteve em sua mxima aproximao nos ltimos 60.000 anos e o fato foi bastante divulgado na mdia. Depois disso, sempre so veiculadas notcias falsas nessa poca do ano. ... Mesmo quando est mais prximo, Marte ainda se encontra quase 150 vezes mais distante do que a Lua. Marte nunca pode tambm brilhar tanto quanto a Lua [nota: a Lua e os planetas brilham porque simplesmente refletem a luz do Sol]. Marte pode ter no mximo um brilho aparente de aproximadamente 7.000 vezes menor que o da Lua em fase cheia."
+  },
+  {
+   "title": "Marte tão grande quanto a Lua cheia? Não mesmo. - Inovação Tecnológica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQNhXV0S2-HPY7NGvKPTpvU81sg196StfWER8otL41y0VW2RRKPGztLNAuGAtjCVaK5ir422tBGpurTfMNcj9tjdr1VB1ElH6MHTlWbr1uzPF5Qxc0tEC39hohLBZUUZiBCzhtDeufFHSOQlaVHIhAeNt2T4vARTagOxmgua0NmUEYmHdb839JS5BmoRQ0MVF_jw3OraD7meMdqke0cyRJeVfoWYh3-FXYcE_ti-ajn9PvLvmp7Ph6",
+   "trecho": "Pelo sexto ano consecutivo, uma mensagem sobre Marte começa a pipocar nas caixas de mensagens do mundo todo. Ela instrui os leitores a olharem para o céu ao cair da noite do dia 27 de Agosto. \"Marte estará tão grande quanto a Lua cheia,\" diz a mensagem. \"Ninguém quem está vivo hoje poderá ver isto novamente.\" ... O chamado \"Hoax de Marte\" - o termo para um email contendo uma mensagem falsa - começou a circular em 2003, quando de fato houve uma aproximação entre Marte e a Terra. No dia 27 de Agosto daquele ano, Marte esteve a apenas 56 milhões de quilômetros de distância da Terra, um recorde em 60.000 anos."
+  },
+  {
+   "title": "Mensagem falsa espalha boato sobre aproximação de Marte e Terra - 27/08/2008 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDSkUccVRoGVaFSZZMopWYUo7HCvcGok-cD_aEWSnSPgOk6OnU0ASC6HU0iuF1L_c5PQZ1zpY378Yvo5Ad30M619c0-_i5p4VCUF6GZH0IVS0nI13Zov1Lbkaay11plpMDaawb9z4lniGCyuNCDy_zDTI6",
+   "trecho": "Não espere ver \"duas Luas\" no céu na noite desta quarta-feira (27). Ao contrário do que prega um e-mail falso que circula na internet, Marte estará bem longe da Terra e não vai rivalizar com o satélite pela supremacia do brilho no céu. ... Em agosto de 2003, a distância entre Marte e Terra chegou a 55,7 milhões de km, oferecendo uma oportunidade única de observação. Foi a maior aproximação em praticamente 60 mil anos --recorde que vai se manter até 28 de agosto de 2287. ... Mesmo com essas distâncias, diz o professor, é impossível que os habitantes vejam duas Luas. \"Marte nunca chega a ter um brilho que rivalize com a Lua\", diz."
+  }
+ ],
+ "busca_ok": true
+}

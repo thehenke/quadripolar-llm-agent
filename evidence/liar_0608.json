@@ -1,0 +1,26 @@
+{
+ "query": "Lower Manhattan population growth doubles Atlanta Dallas Philadelphia combined | Lower Manhattan population growth doubles Atlanta Dallas fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "25 Years After 9/11, See How the NYC Skyline Has Changed - Ground News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXoTPrZMJLV0Kdv7epwxOxTm5RAcLFA_K7_YeFiUBJeEyb3sasOjrG91FY1UML1G52k-QuHDiO1o6jVM1otcst6iWdhaSdDlRF1DpQbVEsD9bLdC3fgrxrji1X68sB3eZJ3-CZDEbYUCpEKSBb3XFgtAKeNkMMgplvec3H198i6F6szENN6M4L24-HQY9EuKPQU_PK3utyN34g418Ma5Q=",
+   "trecho": "Lower Manhattan's population more than doubled from 32,446 residents in 2001 to 70,761 in 2024, transforming the area into a vibrant 24-hour residential community around Ground Zero."
+  },
+  {
+   "title": "List of the largest U.S. cities by population | Estimate, Census, New York City, & Facts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF5jHHoZlmKxbmyZYA4oTM7Tan8GrYVndF5Gg8xvoRWrcw4oEYuY3PqlAGWC4UAVObNneLzQtOo6GClIYx7oUl43ZQME-ab0j2ilfC0I5984OhRV9m1PRm_RKsRNhrnh5qGOKqKDW9Qrj7VsUbAagOAXethkeOuxNxFXtpIFJ2jswAPG==",
+   "trecho": "6. Philadelphia · Pennsylvania, 1,573,916, (2020) 1,603,797. 9. Dallas · Texas, 1,326,087, (2020) 1,304,379."
+  },
+  {
+   "title": "Population Gains in Metro Areas Driven Largely by Growth in the Exurbs This Decade — With Some Exceptions - U.S. Census Bureau",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ0dTxuG6uSQ-ZqTI0x8NAgKmoQyfG5o0ZBighrgVcVznxFQV2N0XxdHNl6dLCgjPFLGUU7HQDTCjyrjJcJtWN2KMOxgiDNK00Ki_1wwOsdUUDIyRCnq0lmlW24h96ToSgx46kftImhGAx0TtwfLo6l0sSFSKKRzurFcQ08z8yVRnbV7LA9eheOPN5",
+   "trecho": "Dallas itself, on the other hand, grew by only about 1.9% while Fort Worth's growth was a more robust 11.9%. Dallas-Fort Worth-Arlington Metro area population: 8.5 million in 2025, up 11.0% from April 2020."
+  },
+  {
+   "title": "Population Gains in Metro Areas Driven Largely by Growth in the Exurbs This Decade — With Some Exceptions - U.S. Census Bureau",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaRk-Ia7tSvuJNO0t6NIgl_XRC7tM-pDX34NEgQHAgxasaa_kjn-8lf00M11c86Phs2gyhWYPTe31M5mV-dv27eh8bDXJ0C-QQkNRhvQkSkqG7tXgyIzsKtaLBXSn7VxNZsR8mhrYOJa_QdnfzYxBXBVDKaMJC8JlXgiOnMwqmgm5H-_NORRdfMqw=",
+   "trecho": "All four metro areas had overall population gains ranging from as little as 0.1% in New York to as much as 11.0% in Dallas."
+  }
+ ],
+ "busca_ok": true
+}

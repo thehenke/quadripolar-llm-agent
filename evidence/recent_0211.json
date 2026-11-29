@@ -1,0 +1,11 @@
+{
+ "query": "g1 20 anos jovem reprovado cinco vezes USP desiste faculdade motorista aplicativo | g1 20 anos jovem reprovado cinco vezes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEeFo3WdP4BJjsrBrp885hIvZ4X3Sl82_q09X-XENAxxDchxL5ZmKxUq9JYw1kZbG3X5SpfeOoj-sCEPEH5C_VXT2U4S6kDYtmBDn2mS8bopDKTBpKq5fxuymSPTk=",
+   "trecho": "Fato ou Fake no Youtube - 1ª Temporada.\n...G1 Fato ou Fake - O serviço de checagem de fatos do Grupo Globo.\n...Instituto Nacional do Seguro Social e Tribunal Superior Eleitoral confirmam que votação será automaticamente utilizada como prova de vida. Mas quem não comparecer às urnas não terá benefícios bloqueados; entenda. Há 20 horas Eleições ...\n...Veja o que é #FATO ou #FAKE no debate de candidatos ao Senado por São Paulo no g1. Participaram do encontro desta sexta-feira (25) Geraldo Rufino (Podemos), Marina Silva (Rede), Simone Tebet (PSB) e Soninha Francine (Cidadania).\n...É #FATO: Voto nas eleições de 2026 vale como prova de vida automática para o INSS. Instituto Nacional do Seguro Social e Tribunal Superior Eleitoral confirmam que votação será automaticamente utilizada como prova de vida. Mas quem não comparecer às urnas não terá benefícios bloqueados; entenda."
+  }
+ ],
+ "busca_ok": true
+}

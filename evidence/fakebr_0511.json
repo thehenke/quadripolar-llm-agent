@@ -1,0 +1,21 @@
+{
+ "query": "Ministro da Justiça José Eduardo Cardoso demissão governo Dilma Petrolão pressão PT | Ministro da Justiça José Eduardo Cardoso demissão é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "José Eduardo Cardozo decide deixar o ministério da Justiça - 28/02/2016 - Mônica Bergamo - Colunistas - Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgfzeH8gpOFVXVzAk6KUym6ox5z0A716-jCO6ac5l1ZDXU1lvACpJMqXOGm0fLrZqtLX9T41RET7nYDotlJFdbFUiFLTaDdzd8YvOFa3n1hn8B_-LJbbTMQ-I4PDgXfOAGL6zycdvpsBT8Qjp4Ck0UXFmHq_CNamWxkXkD0dpmCyQWDIptF34f0c2vqGl7QZ5VFiBQf3bNv4R-7p-Y7q5kwbNk9MZRq5pIplF7TLSOlRaN6X-kvCqj",
+   "trecho": "O ministro da Justiça, José Eduardo Cardozo, deve deixar pasta nesta semana. Interlocutores da equipe de Dilma Rousseff dizem que ele já tomou a decisão."
+  },
+  {
+   "title": "Saio do Ministério da Justiça por desgaste político e pessoal, diz Cardozo - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxFLkIQmtLMv7Rb7r9l3gAKFg6hMbTyz_Gy_OZWIheWn6nz01ugfsBRSOVA4wApcdscoCBzI_qBvbn9T9s3RRlmQCwJN7vaa1PyRzeHY_c5X-jTkRYYq81CUMK9YPLP5QIForSwNG6TEE6Pzd4mdXSoQBUKEt_bCeMJjZxOmN8evu4c71evjwk-0DLF7u1M_Aw4RQVW5PGUmPhxOOmi35egRgm4CRXDSOlUP5AwWgypEW02iBpGMxBEtGKAwJWpw",
+   "trecho": "Após cinco anos e dois meses no comando do Ministério da Justiça, José Eduardo Cardozo afirma que deixou o cargo por \"desgaste pessoal e político\" e admite que setores de seu partido, o PT, pediram que ele atuasse de forma diferente diante da Polícia Federal, para \"melhorar a atuação\" da corporação. Em sua primeira entrevista após a demissão e um dia antes de assumir a Advocacia-Geral da União, Cardozo disse que não sofreu \"pressão direta\" do ex-presidente Lula para sair do ministério e que não há risco de a Operação Lava Jato ter qualquer tipo de interferência política."
+  },
+  {
+   "title": "Sob 'fogo amigo' do PT, Cardozo pede demissão do Ministério da Justiça e aumenta crise do Governo | Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhIo_xMoNsoNhhj_ZCN-FDvqmVe0-vIAmPo3rnZdMqRk31MccN96jooCyE7OOEsNFi6YvkXWp5gV11ubt1Rl0B6I8BYu74P2nL1JrOdkmm4AVqwJOW_9Iw8AlntJByWjn_5yDffCSCsVjK_SYQWlW9qCinFIE8inEsprtRb5xU9JAR5gyf4w==",
+   "trecho": "O fogo amigo do PT derrubou um petista de um dos principais ministérios da gestão Dilma Rousseff. José Eduardo Cardozo, o ministro da Justiça, informou à presidenta que pretendia deixar o cargo no início da manhã e sua saída foi confirmada pela presidenta na tarde desta segunda-feira."
+  }
+ ],
+ "busca_ok": true
+}

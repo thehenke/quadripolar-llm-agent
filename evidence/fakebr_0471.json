@@ -1,0 +1,21 @@
+{
+ "query": "governo barrar denúncia Temer CCJ Câmara STF PGR Padilha Moreira Franco Aécio | governo barrar denúncia Temer CCJ Câmara STF é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temer perde apoio, mas consegue barrar segunda denúncia na Câmara | Folha de S.Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJmcwLm5CE29QKvHwmdUeSZMMx5Hf2MsK5FEY9pXtRrSvWJkP1WDBycAyrSUA_DLzzTpaFmTeht2YEeMcxkFiXNyleiFmJ8Hv-8zG9Xt7sDBXJjlFZCUP22dOXdpKqpyquq3BGCxgXj_qjqa-j-lyeDkA=",
+   "trecho": "Com 12 votos a menos que na votação da primeira denúncia, o presidente Michel Temer conseguiu, por 251 votos a 233, barrar nesta quarta-feira (25) o prosseguimento da segunda acusação formal contra ele apresentada pela Procuradoria-Geral da República. A sessão na Câmara terminou por volta das 21h30 e evita que o Supremo Tribunal Federal analise a acusação contra Temer e dois de seus ministros, Eliseu Padilha (Casa Civil) e Moreira Franco (Secretaria-Geral)."
+  },
+  {
+   "title": "CCJ aprova relatório para barrar denúncia contra Temer, Padilha e Moreira Franco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNTEBBFEYO0TGRYVj1YcOdq9ViueChoX56tJXSO2SDr5rF1_iSS_VK6-06-YJ75eR2YYomRLQWxtnPCv5ljxbFCENzw7X0QVS0qLYhunLxNWGwjXNE9tfhgFAiSvpnmabSV3DBmM3TdDV6Yx-RYF3QOKmKnjjTKOFjGNOMrc9SpByFnXHNnA7XKRk6etKXl5Y9T84UpK1QqFb0z1-60N_dGEOnppGiW4plgMBVDVEdtbJpW1zxiF5oMNCPnw==",
+   "trecho": "A Comissão de Constituição e Justiça (CCJ) aprovou, no início da noite desta quarta-feira (18), o relatório do deputado Bonifácio de Andrada (PSDB-MG), um dos principais aliados do presidente Michel Temer (PMDB) no PSDB da Câmara. Foram 39 votos a favor do relatório do tucano (26 contra e abstenção do presidente da comissão, Rodrigo Pacheco) para barrar a denúncia por organização criminosa e obstrução de Justiça apresentada ao Supremo Tribunal Federal (STF) contra o peemedebista, que já teve investigação por corrupção passiva suspensa na Casa em 2 de agosto."
+  },
+  {
+   "title": "Temer tenta barrar na Câmara nova denúncia com barganha de cargos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfcGdwihhyH4uO-BrGzd7OTlFtjWGnjUqcHwsHChMakKraLty_KCw6ubc6miHWiuJg_2HsqHFS_UFDOWeeUv-2BW5nwfYcg92GcoObsl6bSiy20wVgRtt1_RhSzYyBvrhKRZLnJGSV6RSOoanabro62eMoL88QEQQCdWiLWdM=",
+   "trecho": "O governo golpista de Michel Temer tentará barrar na Câmara dos Deputados a denúncia feita pelo ex-procurador-geral da República, Rodrigo Janot, contra Temer e alguns de seus ministros, como Eliseu Padilha e Moreira Franco. Para que seja aceita a denúncia por formação de organização criminosa e obstrução de justiça e o Supremo Tribunal Federal autorize a investigação, são necessários 342 votos no plenário da Câmara."
+  }
+ ],
+ "busca_ok": true
+}

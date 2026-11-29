@@ -1,0 +1,36 @@
+{
+ "query": "Brasil biblioteca digital anúncios vigiar opositores governo dados impulsionamentos políticos Polícia Federal | Brasil biblioteca digital anúncios vigiar opositores governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil terá 'biblioteca digital' de anúncios para frear golpes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbUc66fiSH1SkEAPrD52nrk0EOPBw8z7-OPzn-diovq4pUCamUJEoneWR7AhSaJBPsmIa1_xbUTnUjOdnQtJVx3vnExOWJfhGAT1dBZUmJUnodBJ7cwKHRgeFG8JdXVjqv-9gaxSByb5yoVLyZOB3RFJzfhk7qlNux_rXgP29CkHeXIskbDhuV5VnNN0LpiZ7-K4XAAUIuDh4exv7oIaphOyxQ3_LIKTyMvogyYQ==",
+   "trecho": "Os registros e informações sobre as campanhas impulsionadas nas redes sociais devem permanecer disponíveis e pesquisáveis por pelo menos um ano após o encerramento da veiculação, inclusive nos casos em que a publicidade tenha sido suspensa, removida ou desativada. ."
+  },
+  {
+   "title": "Brasil terá 'biblioteca digital' de anúncios para frear golpes digitais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUA3RLU5RSTLitq7XL0BdvNWS1PYjGtPcNCKL2ZkFPV1uhRauXk6-W0FoN0lHcQJTWroLma1LnpB-NX69MVkZbbTpiR9A73pCdiMza9Tko5nLXoMPs9p-uaIXkgciLOkv_fdEZ_dGIx5ny8jn-Zrd-n5x8UR86hJpf9ogICIXHU18-FvPnHhHRx8nJeORgqxDj9yibHExYeeUFpJw1NSgPzJnHKAJIp62wbuVk5tp-o20Tf9l3RCjIzaWZGvSun4U0N7VWBw==",
+   "trecho": "Plataformas deverão repassar ao governo federal d..."
+  },
+  {
+   "title": "Ações da PF contra opositores ao governo Lula: perseguição política? - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWEV2xPKW5xcNSw6VvMcrzWEB3Dtncbn4-cV8PKWRqBYW1OjVxijMIfU5AloB-zH2-0OmGS0nIWwvrUyse689E8DatZ41mWlY4Af5PDomd_fHOCJWtgRIqHXB0yvR19igHlWuTf_KHiEXjpwgVs3zniDdJ3KtXnZ8EsUZgZLj5CqpEuAS_pxtYmDC7n0kSC50nUO3Baute5Snl0NZSdr2e8eNtsR7OqQ==",
+   "trecho": "Episódio do podcast 15 Minutos fala sobre as operações da Polícia Federal autorizadas pelo STF contra aliados do ex-presidente Jair Bolsonaro."
+  },
+  {
+   "title": "Governo cria biblioteca digital para rastrear anúncios e combater golpes - JM Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPUHigpmVg45jbh8H3VjP2_qHZ2G6P-LIKItudjzgbPQ7QpvV9bwGhEXpGEGe1wsRU2wAry_W2Vbpyqj_zvHltcRZdI_qKUJJx2JKSqjIEHmelqfEUqJ7ObchFX3m1vYSUXJNawSQA4BpVyA-IlFtNJWLKTpD9nu5gQs9xYWSxwNDHA_0eNUbUsnBqzzLiQXw2THMKIPP_e68RWbcdqLglnP6OI9i_WeuU6w==",
+   "trecho": "O governo federal vai criar uma espécie de biblioteca digital de anúncios para ampliar a transparência sobre publicidades e conteúdos impulsionados nas plataformas digitais. A medida pretende facilitar a identificação da origem de anúncios que possam estar relacionados a golpes e fraudes na internet."
+  },
+  {
+   "title": "Brasil terá 'biblioteca digital' de anúncios para frear golpes - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVG4WYTPxv8j5jENbfnOQsQj_46Pj68yshH5Pdaqlr0zPlLJAquOEUCYnNYGjCkMGTpt-Ko2YL9AmTgBVXMKnL_OYCXPnKfwiReJJ27E0nM-qCOv5VdbaMvH1hI_sfDJYud76QUNI_G5NCwY_F-M859ureV7ozu9bd_gcpO_bxxCtuvHGEh2d-Y9xne7Q90RrdS1Kt0uQXHs087fF2pw9ncHlp2rGzezp9ffJ98AKTo=",
+   "trecho": "Brasil terá 'biblioteca digital' de anúncios para frear golpes. Segundo o governo, as novas regras vão alcançar plataformar que fazem a intemediação do conteúdo e oferecem serviçoes de anúncios ou posts patrocinados voltados ao consumidor nacional, mesmo sediados fora do Brasil."
+  },
+  {
+   "title": "Brasil terá 'biblioteca digital' de anúncios para frear golpes digitais | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl3FNn2otRWixQJDAUAu473Fj9RSF3GPcrUXlV5KVe7jCRws8nmz3fg7HS6GTnMcjTkc4sj3O2HZNfR5bufL095FmuOOAQ8T5IWvCoV8ng2QrLEs8nV-3GA95PGE9C45HvUQG_oqCbp3WDstEBvPEe1QzZ3yssX2Yv_ONUFep1I9ApWNz8WwhW5mbtQSPuNaaer0eNatpPPFBT0HyOtST6plIRkubCJMU5vgdL_KBjdEH-BHJjsmhK2zYDWuun6gLAB5NuxCc=",
+   "trecho": "CNNBRASIL.COM.BR · Brasil terá 'biblioteca digital' de anúncios para frear golpes digitais | CNN Brasil · Plataformas deverão repassar ao governo federal d..."
+  }
+ ],
+ "busca_ok": true
+}

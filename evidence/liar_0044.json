@@ -1,0 +1,21 @@
+{
+ "query": "4 89 billion one time funds state general revenue budget balance | 4 89 billion one time funds state fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "State Fiscal Conditions: Context on Medicaid Budgets for FY 2027 | KFF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeQSTbyNQligBvvRvucz85oH2Q_wHuFIfbXF_6eqXdRRXc__kBvLhvTC-XEdg-RxG-tkj-_d5k56Jcpo6FRUrviOT8r-fTCQcYwlwTXSbJ-w9hrkVCnhk9GWzw9IqC5mvAbImSQMfMtslOnLpdggJLNfrxESCfO8YEKK9nkCu3I8ZAu4BL27ibOZLajti0Nis_23TuQCVtcA==",
+   "trecho": "As revenues moderated, states spent surplus funds, largely on one-time expenditures, or used other one-time budget maneuvers to balance their budgets. By FY 2026, rainy day funds remained elevated but had fallen from their pandemic-era peak, ranging from less than 10% of general fund spending in 17 states to over 30% in three states. General fund ending balances as well as total balances, which include both general fund ending balances and rainy day funds, have also decreased, softening states' ability to rely on savings."
+  },
+  {
+   "title": "2026-27 - California Budget",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTf_Du7qSHkdNKjZGyMduZGyHGBCexixyUfrQTN6JZWR4D5cqNHGH2I7KTqRiw384R8voML2JTq2DH1x1UrwBdmkqOukViCY97VQkhqMrFBJSWqOW0zutzuawIiw9PUh31Mw8w_Q-I",
+   "trecho": "In responsibly balancing the budget over the next two fiscal years, the 2026 Budget Act includes SFEU balances of $4.5 billion in 2026-27 and $403 million in 2027-28. As a result of the increase in revenue, the total suspension in 2025-26 is $5.4 billion. However, the budget includes a $3.6 billion deposit into the BSA in 2026-27 and a minor “true-up” for the 2024-25 fiscal year. After accounting for these actions, the BSA balance in 2026-27 is $15.1 billion—an increase of $3.9 billion compared to the 2025 Budget Act level of $11.2 billion. In addition, the budget includes $4.5 billion in the SFEU and $9.2 billion in the Public School System Stabilization Account—bringing the combined reserves in 2026-27 to $28.8 billion."
+  },
+  {
+   "title": "The 2025-26 Budget: Overview of the Governor's Budget - Legislative Analyst's Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfaucVS73usOk6DI4869FrLccH85Yqfx_DeeoQrEHsAw0G9iMHlEVdo_i81pga7gZdvfaBX8bu9U1ytRJsAqDiPGDkD4DJhrvguS1Ssk-5U_kzZPL5pmFq-jtjneocigKi2upmnI0=",
+   "trecho": "Finally, the Governor sets the balance of the Special Fund for Economic Uncertainties to $4.5 billion—somewhat higher than the level enacted by recent budgets. The Governor's budget includes three categories of discretionary proposals. First, some proposals provide short‑term budget savings that create more budget capacity. These total $2.2 billion. Second, the Governor's budget includes new discretionary proposals that use budget capacity by increasing spending or reducing revenues. These total roughly $700 million. Finally, the Governor sets the balance of the Special Fund for Economic Uncertainties to $4.5 billion—somewhat higher than the level enacted by recent budgets."
+  }
+ ],
+ "busca_ok": true
+}

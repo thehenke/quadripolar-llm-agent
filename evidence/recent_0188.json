@@ -1,0 +1,36 @@
+{
+ "query": "OpenAI diretor acusou Microsoft roubo conteúdo NYT treinar modelos IA | OpenAI diretor acusou Microsoft roubo conteúdo NYT é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Microsoft e OpenAI: diretor chamou uso de dados do NYT de roubo | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwYOHXSgNcLFlZfkr9_Cz1kQfsi1tI5Df7tN8Y3cPieVsuhPtiBPeS7BYGPHMVgklipURDe1Hcrqwe2KZH_8xgvXxJ4FO_FY1-l443QlIORzKCMATi2IlpRJGKGvqjxDB0AI6CYccS04db8nLjsx9Dpg1G5dsmz_Dme_N_azxR-c4ScW7iFidtT2n2vlVJIKQmBihVBSVmS4U=",
+   "trecho": "Declaração de executivo da Microsoft consta em documento judicial divulgado pelo New York Times, que processa as empresas pelo uso de conteúdo protegido por direitos autorais no treinamento de IA. A OpenAI cometeu um \"roubo impressionante de proporções sem precedentes\" ao utilizar milhões de artigos jornalísticos para treinar seus modelos de inteligência artificial (IA), alegou o New York Times em um documento judicial tornado público nesta quinta-feira (17). O documento afirma que Brent Hecht, diretor de Ciência Aplicada da Microsoft, classificou a prática como \"um roubo impressionante de proporções sem precedentes\" e possivelmente \"o maior roubo de trabalho da história da humanidade\"."
+  },
+  {
+   "title": "NY Times afirma que Microsoft e OpenAI sabiam que usar artigos jornalísticos era roubo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq5P3OoZLb87AgDPqN6K_OTv9i0P1cA0cOVFX_oNXIPtVaReQ9Jm7JBcUFjfOj4EWR8P1Qj8ieFDAZ6-S0aWSl9cZQVULMPoQM3dYd7hjEE1EBQ6mT6XmA1GcC3PC0hPntnGW4pN5lwtfJqrixNWSvY-15TT-iiOkCohYUSUv9Ja3gJ7xG7XN-JnA9gS606mXzMF8YdLSIk8AD7FXkjpw_2EK6NpZafUAS66ZHh84qAlB77nKRTyrY04RKH6o=",
+   "trecho": "A OpenAI cometeu um “roubo impressionante de proporções sem precedentes” ao utilizar milhões de artigos jornalísticos para treinar seus modelos de inteligência artificial (IA), alegou o New York Times em um documento judicial tornado público nesta quinta-feira (17). O documento afirma que Brent Hecht, diretor de Ciência Aplicada da Microsoft, classificou a prática como “um roubo impressionante de proporções sem precedentes” e possivelmente “o maior roubo de trabalho da história da humanidade”."
+  },
+  {
+   "title": "Executivo da Microsoft chama coleta para IA de 'maior roubo da história' - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6wc6qtWU9ExtOc6x-O9_6pvBQXxC6D6pp6f-V2yf8FO1oaLWL83eibzTsHyLTLOWR0WWty25htXc1OiT7yWGNClVu7NA1niriwjseZ6gkxAjuWwBHIqs1GxkMdaxCI0j68i59RR8BmqLI5_N9Keb--VKKMeIbO9ChFTHVTsJz_xb3SvZU1Z4sF6xHuAso7a8C0A7ltubNamlnYO0uMwJbZhbGWUfqiHRgvfTrxZtkC3IA",
+   "trecho": "Uma petição do New York Times tornada pública no processo contra OpenAI e Microsoft cita documentos nos quais Brent Hecht, diretor de ciência aplicada da Microsoft, chamou a coleta de dados para treinar IA de \"o maior roubo do trabalho humano da história\". Segundo o New York Times, os registros também detalham acusações de que as empresas usaram conteúdo protegido por paywall."
+  },
+  {
+   "title": "Diretor da Microsoft chamou de 'roubo' uso de reportagens do NYT para treinar modelos da própria empresa e da OpenAI | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuk6IlczSYllA0N3J0tlutVaW2qMPxF0U1N9FQD663KW9Jtn-sAEv5esLXBaZWEzbDdOntJzAitfQWRWij8Abh6Yz3XwEEQL0jZdk-85i1gkVOEXXTguAG1SWC4SH0ND4K-h5QEE595WEmIjVUInSRUohhktRZ61LHjZ7203LovTuH8vd-tqXY0nJ-U-wKpEEgFAsMNdvKxQ==",
+   "trecho": "Documento judicial revela que executivo da Microsoft criticou o uso de conteúdo protegido para treinar a inteligência artificial da OpenAI no processo do New York Times. Diretor da Microsoft chamou de 'roubo' uso de reportagens do NYT para treinar modelos da própria empresa e da OpenAI."
+  },
+  {
+   "title": "NYT alleges Microsoft, OpenAI knew using news content was theft",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3-Pf3NKcP_TsGW3zjQucjo-jx402gUI468olHllu7x4Bpj8DYNfX7wKNw25cqRr8EDM6SY-XMcR_03eC6vkNCPAHUgYnKaCFE8Jp8QZIpEqj_-WHs5q-GJXUEOHlaXzDZqzHVRYIyz3_oDR5aKxT2TkwivLNuthgVkp7cOIuvE7T2O8szNygpR8JCucxiMSWcfACZn0IBAuqdgwVmfE-CWUOLNMbx0t49t492WkVFZuCngAqaDq5wuk4OLUH3eHGMJ9YszdqU6CdI9c4=",
+   "trecho": "A Microsoft director allegedly described OpenAI's use of news content for training its models as \"an astonishing theft of unprecedented proportions”. NYT alleges Microsoft, OpenAI knew using news content was theft."
+  },
+  {
+   "title": "NYT alleges MS, OpenAI knew using its news content was theft - Times of India",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH9q62P-TPsaxApfKOLRZp7TbmQmzLdZsSwY-mD042V5NRF58gwm5DJSeKEdtDV17-T-nAHTo-MMsHJ-sBuxDRS4wwmffSMp30rFYGybTCeHFUX42VbtDJzSxpZeZ4IPcbpboL-CydaaYt7_HT8l3EUXKXvs37JnpUUTSuCQShc4PQRoKqj5JGb94o8bN_V_t0-3hz6NkUAcn0RFCYpGODtHbfeIhm6HwtK_fYYzug9_6EARYMLdgd74-7ezQ=",
+   "trecho": "The document claims Microsoft's director of applied science Brent Hect called it \"an astonishing theft of unprecedented proportions\" and possibly the \"largest theft of labour in human history.\" Hect also allegedly warned that OpenAI might have engaged in an \"accidental cover up\" in its attempts to identify content in its systems that came from the NYT and the lawsuit's other plaintiffs."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "IBM computação quântica quebra criptografia RSA algoritmo segurança vulnerável | IBM computação quântica quebra criptografia RSA algoritmo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Security in the quantum computing era - IBM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMZqHgsOdC2SIdvUVpHvTniVJA4eXlI_HJMQu-ZsValZTHeyScmlkghn1EYmjdRYfC1tMK4UWTifX0xylFmyz25MfHjWbxqZvFQ6sr5CDMoy7JJ5-z4E8g1_5iTNBccBWJuegkbmnVqWAvKgjWBeaMHDxSomz-X89TZ7vF2CPfFhhmuHGCOn9SQTGPpvLKKlaore7JGstU24ztzkGQTzs=",
+   "trecho": "Quantum computing poses an existential risk to the classical computer encryption protocols that enable virtually all digital transactions. Over the next several years, widespread data encryption protocols, such as public key cryptography (PKC) standards like RSA, could become vulnerable. In fact, any classically encrypted communication which could be wiretapped is at risk, potentially already exposed to exfiltration, with the intention of harvesting that data once quantum decryption solutions are viable. These tactics are referred to as “harvest now, decrypt later” attacks."
+  },
+  {
+   "title": "Como uma abordagem pós-quântica à criptografia pode ajudar a proteger os dados do mainframe | IBM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7qRMBbIXL_d7Flj1yb0igCrgHo2J6S5k0QEimbAi4TyWsTcT8BXmt8J8BqRSlmonQfRjPTmUiVYYZ_cs9uK0nenfTyvg1aSFWvt6zCI3MYNwQpSHjHKsc_063TbKVwoWtLc7vyh_GFnQDajm9w_7O4A6jxYrcRPZYAQmBwv8BvIMKO4_qOIWthRJ6LMXKjQ=",
+   "trecho": "Em breve, um computador quântico criptograficamente relevante poderá quebrar esses padrões de criptografia, comprometendo dados confidenciais. Embora essa máquina ainda não exista, os cibercriminosos podem roubar dados criptografados hoje, armazená-los e esperar que as tecnologias de descriptografia de computação quântica evoluam. Conhecida como \"colher agora, descriptografar depois\", essa estratégia ressalta a necessidade da criptografia pós-quântica, também conhecida como segura contra ataques quânticos ou resistente à computação quântica."
+  },
+  {
+   "title": "A partir de 2035, computação quântica traz risco à criptografia - Acia Araçatuba",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjaUZPwKwEzuhNdhFGPnxKt3ZIuuF5EoQjTxGfAkR2htFmKf9yOpihMe4sO3isw_qZDFBKv40MAbe5tAL2XIj7X_26mKOc83smzqt5sdLQ7mon0NJ4f5PU6i6AtzkzqkmIDET3FWQyP7nyzyv8LHwY4DrNR0S44pelZcfqC3o=",
+   "trecho": "A IBM alerta que a computação quântica pode quebrar criptografia a partir de 2035. O aviso foi dado por Enrique Vargas, diretor de desenvolvimento de negócios e parcerias empresariais para as Américas na IBM Quantum, durante palestra no Febraban Tech. Segundo ele, o momento de planejamento e preparação é agora. A mensagem é direta: as empresas precisam agir antes que a tecnologia se torne uma ameaça real à segurança digital."
+  }
+ ],
+ "busca_ok": true
+}

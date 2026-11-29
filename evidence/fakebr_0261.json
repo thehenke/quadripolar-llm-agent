@@ -1,0 +1,36 @@
+{
+ "query": "TSE rejeita cassação chapa Dilma Temer 4 votos a 3 ação PSDB | TSE rejeita cassação chapa Dilma Temer 4 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por 4 a 3, TSE absolve chapa de 2014 e livra Temer de cassação - 09/06/2017 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaTzufipVI76wyAtMZY0aNIX9efMS9lGXxBez8T4XbamnswONjh2tEqnC4YASBenvy1LlmhOHEnQ0SceIM_zyV_caBV6x9v2NBk8Rh7krdSeh60qkEkgbZmILGM7W-nXdBn0KCDvQPHT8ytMbOziMf59MwQNCCovrwUR2pUGRH2sy2hqEZADu37vvqjRcdPu9LzQUA_FatVj3UZINxoTMPEahigugvu72Gc6B3BEDs",
+   "trecho": "O plenário do TSE (Tribunal Superior Eleitoral) absolveu nesta sexta-feira (9) o presidente Michel Temer no processo de cassação da chapa formada por ele e Dilma Rousseff nas eleições de 2014. Foram 4 votos a 3 contra a cassação no processo aberto a pedido do PSDB, derrotado naquela disputa. Com o resultado do julgamento, o presidente, que concorreu como vice de Dilma, se mantém no cargo."
+  },
+  {
+   "title": "Por 4 votos a 3, maioria do TSE vota contra cassação da chapa Dilma-Temer - Portal S1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoJfdWKahM-nkx0AQP4rjfIgo9vHHIyIAhotm-BHKcAU3gxsH5y9wIpMUwccwavMZuEd1M7bbuikgpZicPt_VWx9OMm4orWjLSSyPYt10vO1GOVgDARfqMncU5Z8ecrFIG7PZvvwSzb6jR128cX4n9apMud_prgkO4ofuIOp3ZhYRyD3odRwH6DcVndWLIGjL27OmaogPUfGEgGUk=",
+   "trecho": "O plenário do Tribunal Superior Eleitoral (TSE) iniciou na manhã de hoje (9) o quarto dia de julgamento da ação em que o PSDB pede a cassação da chapa Dilma-Temer, vencedora das eleições de 2014. A expectativa é que a decisão saia ainda nesta sexta-feira. O relator, ministro Herman Benjamin, deve finalizar a leitura de seu parecer sobre a ação e , após o voto do relator, cada ministro terá cerca de 20 minutos para proferir o voto."
+  },
+  {
+   "title": "Por 4 votos a 3, maioria do TSE vota contra cassação da chapa Dilma-Temer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_HnLstSfvSSbsc2-It59KIGekWUX8YF4en46FSX74z-QHV7cIb5hUeoVrOVHGPeLsvx_hQX1cECcWY12blnIBl5CnWu9YCHwMonFZ5ZwMzj_seNFNkEaoghBlQe0b6zH_S3lX_tls4lwqn84pT3_JjU86Yw_boJV5C_PL4mrt240p9gUcTMYrSNHWFZB6SpaYj8WkVh0M_woGVlqz_BIZaCklMSp52wPYmxAQiSA-_EzfDkJe1v9VNEZNOpaG8KZKosqdCwdfWoBz6qV8KSyEVXzW0ePWCGwYxw8N",
+   "trecho": "O Tribunal Superior Eleitoral (TSE) deve concluir hoje (9) o julgamento da ação em que o PSDB pede a cassação da chapa Dilma-Temer. Hoje, o relator do caso, ministro Herman Benjamin, conclui a apresen."
+  },
+  {
+   "title": "Processo de cassação da chapa Dilma–Temer – Wikipédia, a enciclopédia livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUuUHMIy1pqwQqdyy8fhlwDO3w1RgdXj3Vb-P-DVrL7JssakwRqXJk9ECmVWPuCBsclDXVGSZK-_GAfnjFJfVQti4ysFQdD8h2pGacB2-1AsG6ReBbyaAwxmerr0vrmFmkP3tbHZpCcGaGD833h3Np5sCTjOS4dqxJ1BFZD1zy7Yobt-8LkCWUReli68B59FCnnmNDs",
+   "trecho": "O Processo de cassação da chapa Dilma–Temer foi um processo protocolado pelo Partido da Social Democracia Brasileira (PSDB) em 2014 no Tribunal Superior Eleitoral (TSE), em que o autor pedia a cassação da chapa presidencial Dilma–Temer por supostas ilegalidades na campanha eleitoral. ... No dia 6 de junho de 2017, o TSE deu início ao julgamento, encerrado no dia 9 de junho de 2017, com a absolvição da chapa por quatro votos a três."
+  },
+  {
+   "title": "Com voto de Gilmar Mendes, TSE absolve chapa Dilma-Temer - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkW5_qqMWNvGlLAMbahBOED3mlQrc8G6WYODMPwaLDriqG2cBXR0iQbcRawS5Gv4X1CwOekQjxyxYyCxU-fGlYzwg0yLN16dOynIhUJ_TotHRnMWRs5wpuzmEIT3TayxM5-JCLQxw=",
+   "trecho": "o placar o resultado do julgamento estava empatado em 3 a tr mas o ministro Gilmar Mendes que profere o último e decisivo. voto acabou de dizer que vai acompanhar os ministros Napoleão Nunes Maia Admar Gonzaga e Tarcísio </s> Vieira Neto que votaram pela absolvição da chapa demar. portanto Gilmar Mendes acaba de afirmar que também vota pela absolvição da chapa Dilma Temer fechando assim um placar. de 4 a tr vamos ouvir as palavras de Gilmar Mendes ao vivo de dentro do tribunal do TSE."
+  },
+  {
+   "title": "Chapa Dilma-Temer: sessão do TSE é suspensa após rejeição de preliminares - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJZiNci3SngAA6HTb4uZcO1HcCk4kY1Daq5yfDfMX-jV2EXfQp2or2UQiLvaDtDmNqoQAzF0qi7Q39ahWizmKHItQkA1wIGYyprzXYvW-wQEW_rkXiUiPnOGF8R69CwVziyYMXGtzPnobuQEEDXEjJIKaWhSJhEP237aLUvonzj2Ex_5L52PoK48Hi5KuRasufhEufv0WfBcUlkTGFaHKvaLh64P4yeBI0btqJkv8=",
+   "trecho": "O TSE voltou a julgar nesta terça-feira, 6, a ação que pode levar à cassação da chapa de Dilma e Michel Temer por abuso político e econômico. Após as sustentações orais e a rejeição de quatro preliminares, o julgamento foi suspenso e será retomado nesta quarta-feira, às 9h."
+  }
+ ],
+ "busca_ok": true
+}

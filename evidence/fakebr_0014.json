@@ -1,0 +1,16 @@
+{
+ "query": "Policia investiga adolescente baleado assalto Paraty RJ Tovick Coelho Casas Bahia procedimento | Policia investiga adolescente baleado assalto Paraty RJ é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Adolescente baleado em assalto em Paraty, RJ, segue em estado gravíssimo - G1 Rio de Janeiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo2vo2DAMaw7RZ32WICglvFGsAqsRtaxw58JoAk8Utnk1DMlSKz4bzy_bvutdoT4oQ-kmCB6Prf5X0rrSsHPF2cEamzElYb43pnNmeVGVyMSvnFQLGoqq9tmkRCXhWkSC1JrNnxq11PfE3eNRNlLainyXXuTdhAsfYmYWF58dA3RsUEjl7TTplHCiLiSXR0NrTUUrS773EqAHapvvA7fj2hOvW07grAsNZI_bD9BLLUlnbAnnQz2biRxucbqSA-JarQXOHp7m_RT4=",
+   "trecho": "Segue internado em estado gravíssimo na Unidade de Pronto Atendimento (UPA) de Paraty, RJ, o adolescente de 16 anos ferido durante um assalto a uma loja das Casas Bahia. Segundo a unidade médica, ele chegou ao local com um ferimento no abdômen, passou por uma cirurgia de emergência e agora precisa ser transferido urgentemente para um hospital que tenha uma UTI. De acordo com informações de familiares, o jovem é estudante do Colégio Estadual Moura Brasil do Amaral, que fica a aproximadamente 500 metros do local do crime, e ia para a escola quando acabou sendo atingido por um disparo no abdômen por engano. \"É revoltante porque nosso aluno está quase perdendo a vida. Falaram que ele era bandido. Não era. Era um adolescente normal, cheio de sonhos e cheio de vida. Fazia o curso de formação de professores. Estava uniformizado e foi covardemente atacado por passar perto do local onde estava ocorrendo a ação da polícia\", disse por telefone uma professora que preferiu não se identificar. As primeiras informações divulgadas pela Polícia Militar eram de que o adolescente ferido integrava o grupo de criminosos que invadiu a loja. Procurado pelo G1, o comando da Polícia Militar não havia se manifestado até a publicação desta reportagem."
+  },
+  {
+   "title": "Morre adolescente baleado durante assalto em Paraty, RJ - G1 Rio de Janeiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1LCz25Ejbfd8atwmoHLOnzIrnvR0ukWT1LpaajGOqTG1Cf03zY8bfRdiU4lMxFVO2uVq8_pfrVV4ls73Y8f-R1oE_JUfhliOpZF2U7CK7lbwRs2aRIKWxQj45VoC-He7f5kFDZyBHhJDgbbecH3av5Fq_cUpamd1VRuH7hkShivuUUnucD0tQYhH5lrcz2biyucbqSA-JarQXOHp7m_RT4=",
+   "trecho": "Até a publicação desta reportagem não havia informações sobre o velório e o enterro de Tovick. As primeiras informações divulgadas pela Polícia Militar eram de que o adolescente integrava o grupo de criminosos que invadiu a loja, fato contestado por..."
+  }
+ ],
+ "busca_ok": true
+}

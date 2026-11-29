@@ -1,0 +1,21 @@
+{
+ "query": "caranguejo gigante ataca banhistas Rio das Ostras mutação espécie litoral Maricá Itaipuaçu | caranguejo gigante ataca banhistas Rio das Ostras é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caranguejo gigante é encontrado em praia do Brasil e está atacando banhistas #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm4dLcPr72o8Kplk9J2Ho9HcGjBLWH2a69-ucdMNSKeuq_DdjR8GjKD4Bo1G48IeTzOF9tTzGVadACMRI2rMjYBm7bHZnwmJVr7YXRgX1zmPPiY71_5qEWGSGqh673jznfWnYnzBXLyUJF_FT8OjAWBnE8twS2zZBCjqUHpsucldIzyGpBXru4lskxBXh6wQ==",
+   "trecho": "(February 24 2020) Versão ... Caranguejo gigante é encontrado em praia do Brasil e está atacando banhistas #boato. ... (February 24 2020) O alerta deixou quem vai curtir o Carnaval na praia preocupado. ... (February 24 2020) Versões do boato mencionam ataques em praias de Rio das Ostras, Itaipuaçu e Marajó, mas a matéria desmente a informação, explicando que caranguejos não comem carne humana e que a imagem é antiga e de Porto Rico."
+  },
+  {
+   "title": "Foto de caranguejo gigante é usada em boato sobre ataques em praias brasileiras",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-e6pMNEjKpGoBUo4fJJomo1ahvIEbNowcoxL5Hk7Kn9vf_OhvAOdEe0Ad-riK7wWcpa5o7vxiizGOxT7txLxz2cCwBpS3TB_0FEtbiHBs94O-01nQyAdpB7sn4XluQm3MuoUrSVsA6FhRGHtO2TvBe-zoQg3yuw3G7LzU6XBIyiLliuHz67_SVtjYQbfrcUv6mAI_cecTAc84ONPEohEPAas9TI0krN_8MskNpDB3i8i5Tebmfg==",
+   "trecho": "(March 16 2020) Não é verdade que carambejos gigantes estejam atacando banhistas em praias do litoral brasileiro. A foto de um homem segurando um grande animal tem sido compartilhada no Facebook com legendas que inventam ataques em praias no Rio de Janeiro e na Bahia. A imagem, na verdade, é antiga, e já havia sido compartilhada em 20 de novembro de 2015 no site 9GAG e em 26 de setembro de 2016 por um usuário do Twitter na Rússia. Na primeira publicação, a legenda informava que a foto havia sido tirada em Porto Rico. ... O site Boatos.Org também checou versões desse boato com referências a praias no Espírito Santo e no Pará."
+  },
+  {
+   "title": "Animal marinho que mordeu jovens na praia do Remanso, em Rio das Ostras, ainda é desconhecido - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIkH7m6zBrVlAXZg2mKCLizRx1T8OVDP_QSyr5aUxaf4TIW-sAlNhrn0ppWo7A5F3t9qJF7gOLcl7-huih3b3tkvaY3F0NSEguCZ9Rebtj2z1-Vr9V3X9gHFoRZ5PJKOOoyRHIxg==",
+   "trecho": "(January 22 2025) Quatro jovens foram \"mordidos\" por algum animal marinho, na praia do Remanso, na praça da Baleia. Apesar do susto, todos estão bem. Banhistas estão com receio de entrar no mar. #rjrecord #alexandretadeu #recordtvinteriorrj #noticia #credibilidade #informacao #telejornalismo #entrevista #riodasostras #remanso #praia #ataque https://www.instagram.com/recordtvinteriorrj https://www.facebook.com/recordtvinteriorrj."
+  }
+ ],
+ "busca_ok": true
+}

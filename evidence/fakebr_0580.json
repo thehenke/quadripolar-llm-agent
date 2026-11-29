@@ -1,0 +1,21 @@
+{
+ "query": "Câmara dos Deputados Lava Jato ex presidentes citados Rodrigo Maia Eduardo Cunha | Câmara dos Deputados Lava Jato ex presidentes fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Tensão: Eduardo Cunha deve citar Rodrigo Maia em sua delação premiada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkSlVife15i_rV7-3n8WicuWDBmrDJTxYDnvs7h0DLMYOAnVLIjezfeIhTi_YhUjoiAM78lpkHzCntgu2KRi1zg8HW25_li0-TvRMoJGjBXr4qe2uiHJ7S5QNuoyWU50UIpgVypvCwxD4DqqMCzJPVveP_Z1ABNypwVH5ZVwxnSwTSAVMxZyBqt3pZi7Tb",
+   "trecho": "O ex-deputado Eduardo Cunha (PMDB-RJ), preso desde o ano passado em decorrência das investigações da Operação Lava Jato, citará o presidente da Câmara, Rodrigo Maia (DEM-RJ), em sua proposta de delação premiada. O peemedebista está negociando os termos do acordo com o MPF (Ministério Público Federal)."
+  },
+  {
+   "title": "Hoje rompidos, Maia e Cunha foram parceiros na oposição a Dilma - 16/07/2017 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_oblV0wVwVJKKKHegBtFga9ELdaOQ4IG1K_9l3xP73_XKhWPAvewMyeldEhIHB_vNjFCvjb0iz4CWHX19jz6jOj3UW3IRpYJSwphg07WzUwROtm8XwpwAaXOWcl0FVMIgYh1bD-q_MWYhgMRxqRyo-UiAuMeDSV1zrnik3mezV8CE11b5kL2hDE_HNlKjLpzuP0hAoIckjWe6DYICKSXRM0IN8rVA_rIMq9NV-2yrKg==",
+   "trecho": "Preso há nove meses em Curitiba em decorrência das investigações da Operação Lava Jato, o ex-deputado Eduardo Cunha (PMDB-RJ) coleciona muitos desafetos. Entre eles Rodrigo Maia (DEM-RJ), atual presidente da Câmara e o nome que ocupará a cadeira de Michel Temer caso o peemedebista seja afastado do cargo."
+  },
+  {
+   "title": "Em delação frustrada, Cunha citou 120 políticos e arrecadação milionária - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgqE-M4d-TJmtQpV5bhSL_Qp6rzl4RZVmDaFtqSypOlwECQqXXZW3Zgaex8c7NPl6lSjhNe2ejBDAMEF-UIY0nWFiQCp1b7pAspP9yW8IGIcgZyuemlZUzGkLqjjmDes0zB5L5WHMRMehwgXjTR4NGe41NyDzvn7MOO3dSSmrxiPVeuL3VkF_J3C_DqM6Ot_lCMSt4IeBz-SR-qPeBilDoiJ9qOe-nyXIfeBCnJPHb7MAebcU",
+   "trecho": "Há ainda menções ao hoje presidente da Câmara, Rodrigo Maia (DEM-RJ). Cunha diz que Maia foi beneficiário de R$ 300 mil repassados pelo empresário Natalino Bertin a Moreira Franco, em 2010, em contrapartida a um financiamento obtido no governo federal e afirmou ainda que atuou para que o hoje presidente da Câmara ficasse à frente de uma comissão de transportes da Casa, em 2013."
+  }
+ ],
+ "busca_ok": true
+}

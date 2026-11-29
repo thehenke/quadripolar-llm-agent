@@ -1,0 +1,36 @@
+{
+ "query": "President George W Bush debt increase 4 9 trillion President Obama 6 | President George W Bush debt increase 4 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "National Debt Increased Under Obama Faster Than Any Other President - Business Insider",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3rW_-sy58balHd0eOc4-gmzQuQEL1Q9V_kzd7CT7IG7MOmcCIXDmynwU7P3FkLX2UmvIh-m0paMoRqDR-dkk6FhAP5fL8ugyPCpBpAx85cXEEYnimYrwDxQYgznhzzhJyUDUasKuY3Ox7oOL52OsmtvI_T7EubS5IotlxjcFPIAZzpj1j4YeoCp_4NqZou_5Ky1863kMK2jgSYmhsj6quSJnz4A==",
+   "trecho": " The National Debt has now increased more during President Obama's three years and two months in office than it did during 8-years of the George W. Bush presidency. The Debt rose $4.899 trillion during the two terms of the Bush presidency. It has now gone up $4.939 trillion since President Obama took office."
+  },
+  {
+   "title": "National debt up $6 trillion since Obama took office - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZBCEqx6SFmIbu6L1KQQapZpYrtvHhjOWulHL3mDRTp3PqAToAf7M2Iw-uuEqH7nuQP_peQF3_9WSg28ksc2Fi9f4OhRu5keE4FKZbEarDr6oKzrYnyXO9X-ZfIH40gRut1l6dvIFm2WbTYVDuz2Al1dzF-Zp_f1Y9_4meYrFkgArMnJCJjUncHkVc",
+   "trecho": "Less than two months into President Obama's second term, new numbers show the national debt increased by more than $6 trillion since he took office. It's the largest increase to date under any U.S. president. During the eight-year presidency of George W. Bush, the debt soared by $4.9 trillion."
+  },
+  {
+   "title": "National Debt has increased more under Obama than under Bush - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb1M7v3asyI3HusN12gDKiz6v8hqAOmwee5d94JYdFI52nvZPUNN5dfzbNMJP0JHMBSQxWNpGx2uy7Z1ouFfTXbVpCgfK7tUIDZACRZE-OAC5mI4YrgPdcf79r6Da3mQivPVs2qpacaXLg_U2XuvEEnf3lBRastkTdpF3D0fUrspJZp2U_swdVbCJ322_301Nek3gr",
+   "trecho": "The National Debt has now increased more during President Obama's three years and two months in office than it did during 8 years of the George W. Bush presidency. The Debt rose $4.899 trillion during the two terms of the Bush presidency. It has now gone up $4.939 trillion since President Obama took office."
+  },
+  {
+   "title": "Did George W. Bush possibly double the United States' national debt before Obama did?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRQu77EZoRSP3BVwPYrGCvJlWSPX7DrHW8OAooBWDU8o2IGFlzacqFLXTZN5cUNoUWjUT3DVnM5BYr7kijcAcAp4feF4Lq1fUpx5XbiTR1ygc_ARO3hwRDg-M_1q2uwhgvoFweUErVUpThIx62J6C6zWOnR7_DwJZuCM_5IxlSUhB-HfaPmoXnq_SyHT4yawUHuAWvlnmAJEl0SCRRs5kgeCWF",
+   "trecho": "The national debt almost doubled during the W Bush presidency from a bit less than $5T to a bit less than $10T. The national debt almost doubled again during the Obama presidency from about $10T to about $18T. That said, neither Bush or Obama doubled the national debt. Congress did that by proposing spending bills that had deficits, which the president at the time signed."
+  },
+  {
+   "title": "Sunday Replay - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4x7k13HN6jRZ__vbzboVNL_S8mtN7iRpld6yLZf2AsSnomYBmLY3U6Uv-g7v_sgbV2_hdPl_rk6aytTi3c8550NRRtKbHNUKfmj26mZXh-eEZM1-fqzB2Fm2m0SKmBZYi9EY8fuxeK4Ik9Ml4g==",
+   "trecho": "But even counting only the debt owed to the public — the measure most economists use — Gillespie was still wrong. Shortly after Bush took office the debt held by the public stood at $3.4 trillion, and by the day Obama took office on Jan. 20, 2009, it had increased to $6.3 trillion, an increase of a little under $2.92 trillion."
+  },
+  {
+   "title": "Debt and the Bush Years - Analysis | Ten Trillion and Counting | FRONTLINE - PBS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvLBkygIvTotA5KjKnpb1-t6kbUslbjPtl5seLNozMJyQNk_6J7DFduTDsbS2yBBZwoBUt6MDxSKdlzKBiRklKZQX6jOFs5c8DUBvN2Ym9r-0rA2YRuz1SEsCY8j0eOx17BCkLlb-KWCUP0DJKsAs14U1NI3QWUe743LaUE8JQ6Q==",
+   "trecho": "Now the critique of President Bush from a fiscal standpoint -- the idea that he inherited a government in good fiscal condition and did not bequeath a government in good fiscal condition -- is absolutely accurate, and that was, by far, mostly his doing. It was not mostly outside events. What did he do? He did a few things. He cut taxes really significantly, with the bulk of the tax cuts going to people at the top."
+  }
+ ],
+ "busca_ok": true
+}

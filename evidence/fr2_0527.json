@@ -1,0 +1,21 @@
+{
+ "query": "Brasil 20 mortes covid 19 taxa expansão infectados ministro Saúde OMS política | Brasil 20 mortes covid 19 taxa expansão é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pandemia de covid-19: origem, histórico, mortes - Brasil Escola",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHj8Blhy8MgfcPwwimXV5V8B6PkFE3I_xBn6xIEpDef6s5cvNi0qdZASoPrrIDgGE842iP6SOHvsZSyjnKAMvvakTDU_81dAesJohl_iFJ0JcC-NBmSXb7UGNaWl093Zu56idsYw3RYi7niHTSH5ASiHgI0Z-rR9nvei-5ZQ==",
+   "trecho": "O primeiro caso de covid-19 no Brasil foi anunciado no dia 26 de fevereiro de 2020,emumhospital particular da cidade de São Paulo. Desde então, o país enfrentou três ondas da doença, com indícios de uma quarta onda se iniciando, a partir da segunda metade de 2022, devido ao aumento expressivo no número de pessoas infectadas. A covid-19 se espalhou rapidamente pelo Brasil, e, já no mês de abril de 2020, o país registrava 50 mil casos da doença e cerca de 3 mil mortes."
+  },
+  {
+   "title": "OMS: Brasil é o país com maior taxa de novos casos de covid-19 - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOesnqGbl2H_v7VRO70oEv62L78RG9-VEE6YVSsqki94rQ4HMX8o-IHX_cXvpflp2hl0mkD5yMZ95G4Uucyx14FFH8moiSz1C10QlndGEJbeYmC93j9Do7mAntUN253mIGGfWvDlvyWSW8Q3SEXFYNM1jrKUuqpXEzsJGu-f3Jvo0jpnjAas-QoQPPt63ckO5cAa1Fj5pBk67EX42-p7Ks_cjmMvcoyqnjihYpZvboj6nZueznlL4dWpU=",
+   "trecho": "(9 de Dezembro de 2020) O informe semanal da Organização Mundial da Saúde (OMS) sobre a situação da pandemia da covid-19 mostra um aumento de 35% no número de casos no Brasil, em relação à semana anterior. O crescimento na taxa de infectados coloca o país como a nação com a maior taxa de expansão em apenas sete dias entre os atuais cinco países do mundo mais atingidos pela pandemia. O Brasil apresentou 295 mil novos casos na última semana, o que simboliza uma taxa de 35,49% de aumento de casos."
+  },
+  {
+   "title": "Brazil remembers five years of the pandemic with high death rates and advances in medicine - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYfmw2pmaMzxnx9JhdfF7DL_7C50WpBnypQeKLcsw08IxIzPz3uSSGfmdX0nUXmPLEViN5N39-I-vuvDwM3zVLbiBP8HYc-D0AaYm1LNkHAUEALFTnwndkjbwUSasCrDR6XeFDDiU=",
+   "trecho": "(12 de Março de 2025) A Organização Mundial da Saúde declarou a pandemia de COVID-19 no dia 11 de março de 2020.Nestes cinco anos, o Brasil registrou 39 milhões de casos e 715 mil mortes. Uma corrida científica assegurou a fabricação de vacinas em tempo recorde para a população mundial.No Brasil, a vacinação contra a doença começou em janeiro de 2021. Hoje, temos imunizantes atualizados com as novas cepas em circulação, disponíveis de graça nos postos de saúde. Segundo o Ministério da Saúde, 86% da população está com o esquema vacinal completo."
+  }
+ ],
+ "busca_ok": true
+}

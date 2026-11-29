@@ -1,0 +1,36 @@
+{
+ "query": "Hispanic representatives record U S House election 2024 diversity congressional race | Hispanic representatives record U S House election fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "As more Latinos run for U.S. Congress ahead of the 2024 Elections, Study Finds They Remain Significantly Underrepresented in Elected Offices - UCLA Latino Policy and Politics Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE-eP2nDsjw3JG8jih9eydBGBMD94Mc97u-yO8ks3fsblYl92-1TOvSXCcIK-f9-DkTDnZjXOBCXQBL24GBuWdJ8RA87dCUbq75ym5mD7H0jxF_O_nj2Ufm-xxBnqVaXxZ-M9qzC_Es7pGXfyQX0FZE88Y1q2fFW1MqBc=",
+   "trecho": "Despite Latinos comprising 20% of the general U.S. population, they hold only 2% of all elected offices nationwide. There are currently only 49 Latino representatives and six Latino senators in the 118th Congress, representing 11% and 6% of each chamber, respectively."
+  },
+  {
+   "title": "ELECTION 2024: THE LATINO CANDIDATES FOR THE U.S. HOUSE OF REPRESENTATIVES - NALEO Educational Fund",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEWf2vxvV6q8IJ8MjuAs1JWRF4jJZhXrmEb-ybb9jEXcNeDDXG0WBReuU2cX_rhFkddY-XtsNpIenoG2sZfCsOWRv6CIWX8aif_NeDMxbXPwAW7ijdHA_K6kH7LC66wleSvq8dkNFYoWVhSRfyQzGv2RMmsw2zYcoZGLcx0Ucbo4UOcfBJD7ksewU4nrs=",
+   "trecho": "The following table sets forth for each state: the number of Latinos currently serving in the U.S. House of Representatives, the number of Latinos running for the U.S. House, the potential net gain or loss of Latino seats, and the potential number of Latinos in the U.S. House after the November 2024 election."
+  },
+  {
+   "title": "Latinos face mixed prospects in congressional contests - Axios",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFltlA9jEJyz4Hoy36IiUj8MfrhEv8BCf4rPo47xusW5uaBFm-c2Zc7t-xZoL5fyWQmF0u0crOExjCO7Q-RfGhmW8IpkUOMQWDLtzRS8NXewSfZmZLiBCys1kMvpJNfX_l3fd85nYDMsVhuVHpoT9bf80Z8jzMFTeAFzWLct2kz0akrxg1wk4or",
+   "trecho": "Latinos make up nearly 20% of the U.S. population but only 2% of all elected officials in the country. Latinos are in an uphill battle to keep seven of their congressional seats in Tuesday's election, but their number may rise via a crop of new candidates."
+  },
+  {
+   "title": "How Latinos became a key target for misinformation in the U.S. election",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1zDMP7-KunhpKBh-TLGq4TyTucAmFI0rDp3avGz4k1otUnoQbExdbDJJJamWLLuhehgPGr4TwKQ4SuRUh7jFdh6nJ3mywk0vXBQfFcXtEcCrEIR3xCAov-p4m62en0OZlbx7pCfzM_qTTcyU_-YwTkU3t5--MMET6AE_iOFw91IWqomWwzndnDeGUrD3hJIMo04SeY-LNFCW9eDZVio2Bf1sW",
+   "trecho": "Throughout the past couple of decades, U.S. Unidos have been the target for these kinds of mis- and disinformation campaigns. With an estimated 36.2 million of Unidos being eligible to vote in 2024, up from 32.3 million in 2020, they make up the biggest minority group in the country with a significant say on its future, as many live in battleground states such as Florida, Arizona, Nevada, and Georgia. To understand what narratives are being disseminated to Spanish-speakers in the U.S., I spoke to three experts who are tracking them and fact-checking them to Spanish-speaking audiences."
+  },
+  {
+   "title": "Election Disinformation Campaigns are Targeting Latinos. Fact Checkers are Fighting Back. - Capital & Main",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrw1KWDMKnYBXfL9B5ZeU7lhlJ3hN8wPVe5kx88VFgpw_0FetWXcZ1oYwfVc-eevAjmDOoXzVZ-BskyEa-nalb9LeJCq75MxB00CQHcWvzjGY0iEX8udopUu2nt52sVgqCu-6uOCKRbukxOPhZ2A8kj8d-cQorx5mBWqbVnf7B5I5D-JDrfJOZnyeCdnTHDo04SeY-LNFCW9eDZVio2Bf1sW",
+   "trecho": "When Rafael Olavarría was out of the U.S. for personal reasons recently, he found himself up early on a Friday doing something new in his job at the 2-year-old, Spanish-language fact-checking project Factchequeado. ... As the November election nears, journalists work to counter false and misleading information aimed at Spanish-speaking voters."
+  },
+  {
+   "title": "Latino voters are a target for election misinformation | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2Mq1_Al9VuwOM-_cKfdQSBk1HEI5SQFF0-b3Y4tHO0fRevC8u_5L6v3WN6xMJZM-4V3b1Jah38QjFi7MPECTeQv9aJ2-3LIPNLiGdbqnxQUbT2sAjS8XoNF1iOjy3_wX1pa4RMxHna-XnaFjJAn_cjNpA27tEgrTMWkjcqvz56OYo1OvUDgLFD1gSI3-y8fK_0qQFbHY=",
+   "trecho": "That effort includes discussing election-related misinformation narratives and fact-checking conspiracy theories on air. ... It now runs a radio show and newsletter that debunks false claims about election processes, health, immigration and border politics."
+  }
+ ],
+ "busca_ok": true
+}

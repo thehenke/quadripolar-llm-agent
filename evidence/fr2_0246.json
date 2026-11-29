@@ -1,0 +1,36 @@
+{
+ "query": "novo coronavírus casos superam Sars China medidas isolamento governo 5974 infectados 132 | novo coronavírus casos superam Sars China medidas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Coronavírus: Casos na China superam os da epidemia de Sars - Globo.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrg3iK9f_i3m_aLonJduaz2oGRNgwq1sOmHnKRgPt8SxD5QfYlSD6uqRtd4i_sDYUG_q8eEY9zvCusph533zU3FfbL3fqsIwKisialM_N6DyqUy6e8Jy0J335hmtjayVsnaAGckmboVEDUAgK0DnLMZgLH3PWYr9pf5tlrMN4PkUK1O9_XsZhPGNfcYScUf0igIiIEDXp5CqfCPnvE3deGkyxLxYQhNy3gvm-JluQqc5Ia3nSjY7Onzx6rWUfdBQ==",
+   "trecho": "Apesar das medidas de prevenção e isolamento decretadas pelo governo chinês, os casos confirmados do novo coronavírus no país já superam os da epidemia da Síndrome Respiratória Aguda Grave (Sars), ocorrida há quase 20 anos. Nesta quarta-feira (29), as autoridades de saúde anunciaram mais 26 mortes, o que eleva o balanço do coronavírus a 132 vítimas, e 5.974 casos confirmados na China continental (sem contar Hong Kong, Macau e Taiwan). A cifra já supera o número de infecções da epidemia da Sars em 2002 e 2003, outro coronavírus que contaminou 5.327 pessoas no país."
+  },
+  {
+   "title": "Coronavírus: China tem 132 mortos e 5,9 mil casos, superando Sars - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9Zst3hBSObLbAeEapuA6e2g5VtXOHXEt3zqIP-TIrLnWki-lrYdMgRWLRis6R98slTfWxno_8HY1thRr1SlXQDDtnPaDN-uFSOd_co5QnZth-pSmluAEhtHgmc8rRd3wcuR-2NpfJPbe_BhxLECvc-DfFt1umWobtmdmNIqQDgcqdOg7oFIkWel10mteUCToNXhC_ZNWnTL_DGfQPkAb-GtFVF4CgluFwwnqxKagZ",
+   "trecho": "WUHAN - O surto de casos do novo coronavírus chegou a mais de 5,9 mil casos e ao menos 132 mortes apenas na China continental, superando o número de infectados pela Síndrome Respiratória Aguda Severa (SRAS) entre 2002 e 2003, que contaminou 5,3 mil chineses e deixou 774 mortos em nível mundial - sendo 349 na China. Casos da nova virose também foram identificados em outros países, como Emirados Árabes Unidos, Finlândia, Alemanha e Vietnã."
+  },
+  {
+   "title": "Coronavírus: número de mortos sobe para 132 e casos chegam a 5.974",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFD3GwJE5t6e234Oiae597dqcMENNfGkZBbybachE0iXMHTiczX6fS4d0ZtqkL-E-8lzxNeavTu4PsvNp-yTBSd4CHMk-txERM8JDPQB7TUvIg8YoqrSeWxVogfZyb1ZCug0fPezR0I30HhDBfNYVtiWYIwPosN7IpBLCiph4d_yMGKO6ROtXmtoJSMwMpJUg",
+   "trecho": "O número de mortos pelo novo coronavírus chinês subiu para 132 e o de casos confirmados no país chegou a 5.974, segundo boletim divulgado nesta quarta-feira (29) pela Comissão Nacional de Saúde. As quase 6 mil pessoas infectadas com a doença superam o número de casos registrados durante a epidemia da síndrome respiratória aguda e grave (Sars), também causada por um coronavírus, entre novembro de 2002 e agosto de 2003."
+  },
+  {
+   "title": "Boato no Facebook inventa que novo coronavírus foi 'planejado' pela China - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBexP00K0tcm8wCHWathvHA9TpMsH-HHRs9tN7A2eb4WsOuePVNbz6Z6ep1uuBSkYzMd28JZ9oiRiYLw6g1242KP44qiLzZ6FZiYEnaEhe8v4dL1rKMDxdD1wcIBPxomcEA4GI1vzU1JbWvrvkWzC-GgD7U3zd7JPQcmFX4-UwZn8wPkS00TAxs6jkwV0LR-pBy5OPCvs4DlbsKdlrOzGq40_nWkzU6JuXZk03z3E=",
+   "trecho": "(March 18 2020) Post com mais de 45 mil compartilhamentos divulga a informação falsa de que China já estaria \"livre\" da covid-19."
+  },
+  {
+   "title": "Epidemia de coronavírus gera fake news que causam pânico nas redes sociais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7lhqgH81BgS7UdnTMW0P7Mo0XuMrm-a1QO6NQlIrLl2af8P-D0vfDZO50dNcI2UWDoVJ75i41Xe7JKbDSA7PdD2mpfaTqynRwHREJ8arBKxtlNXuWevbKCwlZvTzDA6I_QYawB3eSu3GS408VmqDFR-dexNZjKpVaO-3yZfAjjyKoatmOegX9_r09fGmvikVNy15llzYzRHTt7g1S-0JQCbl_bQ==",
+   "trecho": "(February 12 2020) Os boatos se espalham e causam pânico entre as pessoas, mesmo que os esforços governamentais no Exterior e no Brasil sejam de cautela para qualquer sinal de infectados. O Jornal da USP no Ar conversou com Celso Granato, pesquisador associado do Laboratório de Virologia do Instituto de Medicina Tropical (IMT) da ..."
+  },
+  {
+   "title": "Coronavírus: notícias falsas sobre receitas milagrosas e teorias da conspiração tomam as redes sociais - Agência Pública",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESM2FySklu_mTTOQdsAwzmhTG__bBCs0i4-5psH1l6JM7AkMvwavZSTLnpDF2AqrDf7G-DAXYktk2PTiSROtPT5FnEQ8hiKhhDqbiHH39yZRjn8KeHbQ1mye_zQpZqe-Hq56Qn6ZD_voagymfX",
+   "trecho": "(March 23 2020) “Chá de erva-doce cura o coronavírus”; “Analista israelense especializado em guerras biológicas afirma que novo coronavírus foi fabricado em laboratório chinês”; “Cuba criou vacina contra coronavírus”. Essas são algumas das notícias falsas compartilhadas sobre a pandemia do coronavírus nas redes brasileiras. Para barrar esse fluxo de desinformação, agentes de saúde, órgãos oficiais, pesquisadores e jornalistas estão trabalhando incessantemente."
+  }
+ ],
+ "busca_ok": true
+}

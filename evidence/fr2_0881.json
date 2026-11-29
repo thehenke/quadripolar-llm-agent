@@ -1,0 +1,21 @@
+{
+ "query": "vacina febre amarela comparação vacina covid 19 desinformação imunizantes coronavírus contagiosidade | vacina febre amarela comparação vacina covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É enganoso comparar ação de vacinas contra a febre amarela e a covid-19 - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENp5LVVe-eoKyj-z5ntHWFD4tAlrjSrTfRwzEL32vIYFMzvpErD7N7qvceUehtxYae_DZv-Ixyxcts4oB8qME0NUDVqkbzmQWOQHoiHsLR8rpSM70pTlhcx69WECDpYvvh7xUCJjFlcprs0HuK7_slwBq-S3kJnOm6MofeRhOnV_uw7TqBsAzQ03V294-YwFdkXCJxc2zrI6nS9lK4sttLqARCrqfwpNLcAAzPqGXF",
+   "trecho": "É enganoso um tuíte que faz referência à vacina da febre amarela para gerar desconfiança nos imunizantes contra a covid-19. Afirma o post: \"Não conheço ninguém que tomou a vacina contra febre amarela e contraiu febre amarela\"."
+  },
+  {
+   "title": "Falso: Vídeo antigo sobre febre amarela é tirado de contexto para atacar vacina contra covid-19 - Cofen",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5aU232vOqlUgNupjSuPVgcnefmnPKJ6y2Elnhs1W-Ku06qPHeQ6pXlQcnFs1dOPng4HHDnmmI1xopN7Z9mC9CiTlZ5-pwbvhQzA_gboHY1gOHYVgOdFEaZtAUhb6uhJFuqa8wUWjLkZ2uuTS-SB-gnFEfYzzxFd8KZhkhdaNKQtoH2cwEDxzVLaBnWeniU80VbR9t0HwRn7C_83oieph10AXgXzGGBaPcTFTn3ohxhiJqqQ==",
+   "trecho": "FALSO: Vídeo adulterado e publicado nas redes sociais tenta confundir o público ao afirmar que vacinas matam. O autor da publicação usa uma reportagem da TV Globo, de 2018, sobre a morte de duas pessoas devido aos efeitos colaterais da vacina contra a febre amarela em São Paulo, e relaciona os óbitos com o imunizante contra a covid-19."
+  },
+  {
+   "title": "As 10 maiores mentiras sobre vacinas que viralizam no Telegram — e o que a ciência já sabe sobre cada uma - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqsIdCIE0Yzd1OUlMJUb_u4BLRRkNybNwZQGPbcOiY_XmmnIHrgNsoWXy2rB5q_S5fFCGE9atUu0wxv-81rlZpJ5KNlZBfU6z7gTnNhmd3tl0z4AV0epxcP3FwdRrPqZfgr9I6mXhsv776B6mA5GqylEZhlJiyEaqXbts2AWzrIw1W6CpQEfbkOWV5R37rkFzY5DNgmwwxwUlz0x-NhEE3AIb-S6ORBZuQF4DMPv-RVS--LozNhamJRzovlQqgw0hUV_EvfuVSc2JFF19WdWMwpkDeKeF0nQ==",
+   "trecho": "O boato de “imunossupressão pós-vacina” surge de uma interpretação distorcida de estudos antigos que observaram variações transitórias em células de defesa logo após a vacinação — um efeito normal da resposta imune."
+  }
+ ],
+ "busca_ok": true
+}

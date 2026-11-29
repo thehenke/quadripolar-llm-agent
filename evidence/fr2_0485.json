@@ -1,0 +1,36 @@
+{
+ "query": "Brasil 2 092 mortes por Covid média móvel 422 mil óbitos consórcio | Brasil 2 092 mortes por Covid média é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Brasil se aproxima de 240 mil mortes por Covid-19, diz consórcio de imprensa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2brrs62v-007sKsGoBUQX22kIc6vKJ9lClZGtC1WZ2vRVGo2MIH1VDcMFflunry32TScDlFwYWyXkXS9yKi4UEH9up48-3AyJnZewgRVS5lyJ01ghbGMYq2jZBdQiIFv57b1sQW-N43CLdghdkaXUqSYG3kV8lEWjHl4R8ONh46gYQ2eWTgEuwtYgnLZbtBEA1VqB1HUQWeeFXyeG4LN4mKmWmRxyW6DA-dK9XrHu_g_BEoyNY4zFhUXAorOzxg==",
+   "trecho": "(February 16 2021) O Brasil contabiliza 239.895 óbitos e 9.865.911 contaminações em decorrência da Covid-19, de acordo com boletim divulgado na noite de ontem (15) pelo consórcio de veículos de imprensa - formado por O Globo, Extra, G1, Folha de S. Paulo, Uol e O Estado de S. Paulo. Ontem (15), às 20h, o balanço indicou 239.895 mortes confirmadas, sendo 601 em 24 horas. A média móvel de mortes no Brasil nos últimos 7 dias permaneceu pelo 26º dia acima de mil: 1.092, a 3ª maior da série histórica. A variação foi de +2% em comparação à média de 14 dias atrás, indicando estabilidade nos óbitos por coronavírus."
+  },
+  {
+   "title": "Brasil tem mais de 216,4 mil mortos por Covid-19; média móvel segue acima de mil óbitos por dia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTe7ERUYC7Fc10bh6unsvLnh6JEg8qdG6QacMmSShhVzPJf_oieLRALBXQG1jN3Ji5Wyn3NOGV0OQ6Piyj5pBbiRs5WlHit7mUczUiFfSY_UZJtzcmFnSUSrkWCQ3y_UHvnpmmJzA2xchnEJjgYSZo0_MZuf--KzmkjdcZfrnvS5TQOA8m5u8Kq5Rtfjn5t-WYZjT3kWectoO31dgQeOmwJ-kTtiV3MuyCdrv8-COjREpy-KNnsu7hD9B5fprojq6LwJO0gfGKWtcch8q1fc0Pgtg9hh9zE-nPWqz3BDPvnqSi",
+   "trecho": "(January 23 2021) O consórcio de veículos de imprensa divulgou novo levantamento da situação da pandemia de coronavírus no Brasil a partir de dados das secretarias estaduais de Saúde, consolidados às 20h deste sábado (23). O país registrou 1.176 mortes pela Covid-19 nas últimas 24 horas, chegando ao total de 216.475 óbitos desde o começo da pandemia. Com isso, a média móvel de mortes no Brasil nos últimos 7 dias foi de 1.021 --acima de mil pelo terceiro dia seguido. A variação foi de 0% em comparação à média de 14 dias atrás, indicando tendência de estabilidade nos óbitos pela doença."
+  },
+  {
+   "title": "Brasil tem 1.111 mortes em 24h, diz consórcio; média móvel volta a bater recorde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8vOxSRN8PlztAg4ukV7XvzEWB9IACu8E53zUnCyqMGIvE6vY0V71BaKCq8owufURk_oIluWKunNRnPtx8ne5jQsOCotB0-I3xoze3sg7fz5v2SLCeKCOBNc-1f1gpZpXxVK-xqz3C_JyAEs4xLqA2A5eEZrVY3edTfd0712gQPiDGwg9Y7wzkEMdYiO-CHMQi3mhskJVZWObsJSSyzMaEQnNBV3sSWqzsbm_OhD1eZwcz1nmaaB8q6N-sayNb4jFfr86cE_xSylhv_1MUajMm9SUp5MMYVdf49Q==",
+   "trecho": "(March 14 2021) Em mais um dia que comprova o descontrole da pandemia, o Brasil registrou 1.111 mortes por covid-19 e 43.781 casos da doença neste domingo, 14. Pelo 16º dia consecutivo, o País teve recorde de média móvel de mortes, chegando a 1832. Em comparação à média de 14 dias atrás, a variação foi 50% maior, indicando tendência de alta nos óbitos. Com os dados de domingo, o Brasil chega ao total de 278.327 óbitos e 11.483.031 casos confirmados. Os dados são do consórcio de veículos de imprensa formado pelo jornal O Estado de S. Paulo, G1, O Globo, Extra, Folha de S.Paulo e UOL em parceria com 27 secretarias estaduais de Saúde, em balanço divulgado às 20 horas."
+  },
+  {
+   "title": "Brasil lidera desinformação sobre número de casos e mortes por Covid-19 no mundo - 10/06/2020 - Equilíbrio e Saúde - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErLphSqX3y8dBcyYGyVX8HYSCzRMz6SawLIu9u4kI7rYxvx4HLgfW20WA0jyZdc26Rfs5SYz-hbUJqZki20rlUsa-68x8iWNga35ILlYlMZteh2wD44hfR8qSMl_y0b7Q36Dd7OA3PJphUa6L5QGZvVtCPZWTMTibk5cUlaaWdrjHiZT5AKGpWMB0nicNv_WCFi-Wq8kXqtmCr85RsiWKhe0ywO84FaZbGp_zIB8HluDmhQvT4GRVpD_If4qbAhgj0IcA6fIBveJw=",
+   "trecho": "(June 10 00020) O Brasil detém o recorde mundial em peças de desinformação sobre o total de casos e mortes por Covid-19, doença causada pelo novo coronavírus. Desde o início da pandemia até o dia 8 de junho, plataformas de checagem produziram ao menos 34 verificações de peças de desinformação questionando esses dados —quase um quinto dos 149 conteúdos desse tipo analisados por plataformas de checagem de todo o mundo no período. Entre os desmentidos estão alegações de fraude para inflar os números divulgados e comparativos equivocados de estatísticas da Covid-19 com outra fonte oficial. O segundo lugar no ranking global de contestação às estatísticas ficou com os Estados Unidos. Por lá, foram produzidas 24 verificações ligadas a esse assunto. As informações falsas sobre os números do novo coronavírus circularam em 39 outros países, mas em nenhum deles a marca de sete conteúdos desmentidos foi ultrapassada. Fake news sobre o novo coronavírus · Fake news sobre o novo coronavírus. Mais. Leia Mais. Voltar Ver novamente. Voltar. Voltar. Compartilhe. Facebook; Whatsapp; X; Messenger; Linkedin; E-mail; Cadeado representando um link Copiar link. Carregando... Ou seja, Brasil e Estados Unidos lideram com muita folga —um indicativo de que esse foi um tema preferencial na desinformação nesses dois lugares, que ocupam o segundo e primeiro lugar na lista de casos confirmados no mundo, respectivamente, de acordo com painel de monitoramento da Universidade Johns Hopkins. Na última sexta-feira (5), o governo brasileiro decidiu sonegar dados sobre as mortes por Covid ..."
+  },
+  {
+   "title": "Fato ou Fake? Uma análise da desinformação frente à pandemia da Covid-19 no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKA0fixfc8aFiDwHl4mj_tQAnZw4xYS4R0YY9RCtP3cVYHl0FhhgrNPxl5PD6FgaQiXkCCLHnwtR0QTPeKLPZKUeo-jhtpAItkKEhBv6NXF8W4Yd0T0eg9LjX3rh0T-UkvWHieEjQP_7inuwyqanz-y-ZMtr_huAW8",
+   "trecho": "Segundo a checagem realizada pela agência Lupa, os dados do referido post estavam desatualizados e incluíam mortes não relacionadas com problemas respiratórios. No dia 11 de maio, os números verificados no Portal da Transparência do Registro Civil de 2019, mostravam 2.808 óbitos por doenças respiratórias contra 3.217, em 2020 – o que representava um aumento de aproximadamente 409 no Estado e acréscimo de 14,5% quando comparado ao registrado em 2019 35."
+  },
+  {
+   "title": "Analysis of fake news disseminated during the COVID-19 pandemic in Brazil - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEeY6UYoA-4zxJfu2hC43tmldkSekSIOj6ob-4NDQzex9R9uA4bjH8tuLkSYfGNw-bJtlkYP-kSMgIvhCHv350zIV9bh2UNbiZ5z4iO4Gc6jjvVlWC9HqFECQLxuf7j-yNLPqGC3GcRNDYnrA=",
+   "trecho": "As fake news divulgadas durante os primeiros 6 meses da pandemia de COVID-19 no Brasil se caracterizaram por conteúdos de posicionamento político e desinformação sobre número de casos e óbitos e medidas de prevenção e de tratamento. Os principais veículos de divulgação foram o WhatsApp e o Facebook, com utilização de mensagens, imagens e vídeos, tendo maior alcance nas regiões Sudeste e Nordeste do país."
+  }
+ ],
+ "busca_ok": true
+}

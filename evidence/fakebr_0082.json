@@ -1,0 +1,21 @@
+{
+ "query": "Samarco não retoma operações 2017 licenças ambientais barragem Fundão Mariana | Samarco não retoma operações 2017 licenças ambientais é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Samarco não retoma operações neste ano - Money Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEogWpp_zovPfN4iDoKhXY6sqiAvrOWLSvIv_Kg9FaxAIuKLENL3Tt5YnwbE_rpkwNWE5qe6sbxw08sWBWHvnmKR2G20-9-4cv-3EUdvaNe0tcTv5WYKgnRBw6iTlraseKx0NvYFUYmYZEHOuXjlbB3fXUym9FDcgpbFOS8HJzEdw==",
+   "trecho": "A retomada das operações da Samarco Mineração em 2017 está descartada. A empresa, joint venture da Vale e da BHP Billition, confirmou ao Estadão/Broadcast que a partir do momento em que obtiver a licença ambiental para o uso da cava de Alegria Sul depósito de rejeitos ainda levará de cinco a seis meses fazendo obras de adequação da estrutura. Como o aval das autoridades ambientais ainda está pendente, não haverá tempo hábil para a retomada este ano. O Estadão/Broadcast apurou que na melhor das hipóteses a volta das atividades da pelotizadora ocorrerá no fim de 2018."
+  },
+  {
+   "title": "Licença de Operação Corretiva - Samarco Mineração",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY4KxWZyMmnnlnCAvjIyrWhJVbAZ8_abYLXB5YUuofJafIOOmyzYfkyaTeQpjoFuZvWNnmVwm_22qWjJ3k9b6ABER4D5T79t7iTH3yQ2FYOgxxjm3e6L1ryXnfL64UPCt7nPCXi_LVw1d8Ipcim3EWIw==",
+   "trecho": "Em outubro de 2016, as licenças ambientais do Complexo de Germano (MG) foram suspensas. Para que elas voltassem a vigorar e a Samarco pudesse retomar suas operações, fomos convocados pela Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável de Minas Gerais a realizar o processo de licenciamento corretivo. Foi um processo complexo, que seguiu todos os ritos previstos na legislação e teve a participação da sociedade civil, poder público e órgãos reguladores. Foram realizadas cinco audiências públicas, envolvendo cerca de 5.500 participantes no total. A Licença de Operação Corretiva (LOC) foi votada e aprovada em sessão ordinária pela Câmara de Atividades Minerárias do Conselho Estadual de Política Ambiental (Copam) em outubro de 2019. Com a LOC, a Samarco passou a ter todas as licenças ambientais necessárias para reiniciar suas atividades."
+  },
+  {
+   "title": "Licenciamento Operacional Corretivo da Samarco pode atrasar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrDi5RIZgMb6av1p4c827_lLnKSzjbAAFiutKOohhPv5g6ldtyWC6TKby2EAEkADhXfdy6PNsOOPZAHn1SLKbuiUi_SkQzFYmuCQVdReEESDDi0qRiAIpRqDc8Ww6JecTqmJA892OmBYDbIvK2pJY41TklrwbJw28d903rIrNSdVZ9KmXpP-CvdJhLLh69hg==",
+   "trecho": "Após o rompimento de Fundão, as atividades do Complexo de Germano foram embargadas e, em outubro de 2016, as licenças ambientais da unidade foram suspensas. Para que as operações sejam retomadas, a Samarco se dedicou à elaboração de estudos ambientais que comprovem a viabilidade de suas atividades. O próximo passo será a protocolização dos estudos para avaliação da SEMAD (Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável). Antes, porém, é necessário que algumas instituições concedam autorizações e anuências ao projeto de retomada. Dentre elas, têm grande importância as cartas de conformidade emitidas pelas prefeituras dos municípios da área de influência das operações de Germano. No momento, está pendente apenas a emissão da carta de conformidade da prefeitura de Santa Bárbara. Sem esta carta o processo de licenciamento atrasa e, consequentemente, a expectativa de retomada de operações para o segundo semestre deste ano pode ficar comprometida."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Ri Yong Ho guerra declarada derrubaremos bombardeiros norte americanos Coréia do Norte | Ri Yong Ho guerra declarada derrubaremos bombardeiros é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "EUA declararam guerra e podemos atacar, diz Coreia do Norte - Exame",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4GgSK50VP9G8JgCkHxfRPomB3LFRV3ysRzw0ajjXk46AeKwv2FuVJ5ue3InAkx0QAs3ZeMUpzlaUIEa1M0ZCRRDMZ3JlqIu1MEH_ikDrbcpnUq_n_9U0i9rRhmU0AkDW05iz2AcXMsXrKBCq9Swq3Sj8tF0-awyuGAMFkPCM4p6W9OidD3Eifm0Rcowo8LlxT",
+   "trecho": "O ministro das Relações Exteriores norte-coreano, Ri Yong Ho, acusou nesta segunda-feira o presidente americano, Donald Trump, de \"declarar guerra\" à Coreia do Norte, e ameaçou derrubar os bombardeiros dos Estados Unidos que se aproximarem do país."
+  },
+  {
+   "title": "Coreia do Norte acusa Trump de declarar guerra - Opera Mundi - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSm1PcvvFSQccp8OWoK6VHO2tmbzQU2-w7xpLQHqJQzOXvjjSp6UNXDrOkauD4nz_IkMnitEchfhOQGk_SZLdoFJKazbE2whJ_CgyHdBsWSsicv59uA2ta2ZP38PHyJEV30MA8pPqLAsGX1louPqM4G7h1_o8Q6TgpduphbXpCXTevZW07dK4V1G3BRvdBod0BaN9mrwJtUH3s0Eg=",
+   "trecho": "O ministro do Exterior da Coreia do Norte, Ri Yong-ho, fez escalar as tensões com os Estados Unidos nesta segunda-feira (25/09) ao afirmar que os comentários ameaçadores do presidente americano, Donald Trump, sobre seu país e suas lideranças equivalem a uma “declaração de guerra”."
+  },
+  {
+   "title": "'Trump declarou guerra à Coreia do Norte e vamos responder', diz ministro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtuGG6jq8hITildiCLmS8iJYlnyHMF-9NaBiIFiU56fDzmb-DYLF0Vi-fRWGH53FGXzVY6VnUma9JUmVnKZ_F925n9Te7DlnViO-zbpHzFJbDsLz10Rb_8huR6eV0c1z49vL_8_1t53Z87Yt0sRZMj50ca6anp5HQx3LqlUg=",
+   "trecho": "O ministro das Relações Exteriores da Coreia do Norte, Ri Yong Ho, acusou o presidente dos Estados Unidos, Donald Trump, de declarar a guerra a seu país, em referência aos tuites feitos pelo republicano durante o fim de semana, afirmando que “a Coreia do Norte não durará por muito tempo”."
+  }
+ ],
+ "busca_ok": true
+}

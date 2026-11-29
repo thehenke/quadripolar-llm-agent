@@ -1,0 +1,36 @@
+{
+ "query": "Amilton Filho deputado estadual acidente BR 050 campanha rodovia Goiás | Amilton Filho deputado estadual acidente BR 050 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Deputado estadual que disputava reeleição morre em acidente de trânsito em Goiás - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-PNBKrcC566DrRCZ983GIoK91DcqZRwhV7tBlhq8AT05-hafPMy9yO1cVvhjL3MQVk1b2wF-2VW-3HmrzpMhfNQoflNgUW9Tjo-lXXB8Uec-r_dsD-Kb-PGSJQ1QiKcLB3E3cv2VLh2EmvCAqAMClKTW0Ztpl5DW7LajY_aC-5KBEIzVKArG94655-v8Ik-5IldzjYpFEXk1_spz3McyAZLTXuZ8HxbSNekeYJy99jX9NjeG_Lz28krXbCFnS",
+   "trecho": "O deputado estadual de Goiás Amilton Filho (MDB), 41, morreu em um acidente de trânsito na BR-050, em Cristalina (GO), no entorno do Distrito Federal, na madrugada deste sábado (26). Segundo a Assembleia Legislativa de Goiás, o deputado, que disputava a reeleição, voltava de uma agenda eleitoral. O carro em que o parlamentar estava colidiu com uma carreta estacionada. Três pessoas estavam no carro, mas só o deputado faleceu. O motorista e o videomaker da equipe do deputado ... Em nota, a família e o gabinete de Amilton Filho afirmaram que ele cumpriria agenda de campanha em Cristalina."
+  },
+  {
+   "title": "Amilton Filho, deputado goiano, morre em acidente de carro - Diário do Nordeste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM2JXWnzIVahr0cy0RADGbhalbIEcCtT2i_n7jsvt9VcZ2EqmHOkyK8HLy3Zbq76QXhwVihsGhTcu_eRiSjYLkMTNpHl_h5EdvatLuoa8uTgIXxm4HJNpnoqS0KLvqBFANuGzZUK1l57No06DZIPlTEbTsmwPz5aAvLfe0_gpqcRnSlqjODnk9I0Iumw-VmxdgPKMXZzT0295I9RcV_1JpK3kzTWkDgUbASm8haMTCG0m6ss0=",
+   "trecho": "Amilton Filho (MDB), deputado estadual de Goiás e candidato à reeleição, morreu após se envolver em um acidente de carro em Cristalina, interior do Estado, na madrugada deste sábado (26). A informação foi confirmada pela equipe do parlamentar, através das redes sociais. O veículo percorria a rodovia BR-050, nas proximidades do aeroporto da cidade, quando se chocou contra um caminhão. O deputado iria cumprir agenda de campanha no município e estava acompanhado do videomaker e do motorista."
+  },
+  {
+   "title": "Deputado estadual Amilton Filho morre em acidente na BR-050, em Goiás | Painel Político",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYP5DwdErxygYCqZLBAn-ycJXP-vnRbzRA-HHivDvEsVEEvEj41u46B8WGGk8wdtgV8wDi4gMBQkzt218zeJ3UfC1PoLTda7hYMF6uSFOkVZHV15tMmXbrWdSZg8eHX9tlo1fRU4dxf9Zh_aBZs04_jL52RBH7tc-nuZhPM3ZZOnXN_5ZU6JYkn035cq2AYdekq1IdH0Btzneo",
+   "trecho": "O deputado estadual Amilton Filho (MDB), de 41 anos, morreu na madrugada deste sábado (26) em acidente na BR-050, em Cristalina (GO), durante deslocamento de campanha. O carro em que ele estava bateu numa carreta. O motorista e um videomaker da equipe foram levados ao hospital. Ele presidia a Comissão de Constituição, Justiça e Redação da Assembleia Legislativa de Goiás e disputava a reeleição."
+  },
+  {
+   "title": "Deputado estadual Amilton Filho morre em acidente na BR-050. O Popular.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7J5o8zEd-vNoNKkLg9ptFpI5_l1ySX806p_t4iYzRxu6Hkjfv5BXA7XAi4Xpvawq6MvVL9jr4NRxORdx3XyHT3n48XNMK7p_w2eLD6c3xqdzEeGFuu3wW7Ra-u91sBAF1IhF_B_c_UR0QqVLXFDwtVfol06JkKp86iKB0flGP881w5EVPtco-iQyWzvxAamusd5hPQglcY5RzzkQKbV7Miw==",
+   "trecho": "O deputado estadual Amilton Filho (MDB), de 41 anos, morreu na madrugada deste sábado (26) em um acidente de trânsito na BR-050, em Cristalina, no Entorno do Distrito Federal (DF). A informação foi confirmada por meio de nota oficial emitida pela família e pelo gabinete do parlamentar. De acordo com o comunicado, o veículo em que o ..."
+  },
+  {
+   "title": "Deputado estadual Amilton Filho morre em acidente na BR-050",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbyHRCwSuqCBFXo-fHyHxQVboeK6YDzOLk4ZKcAyhmbFZ_Xk8lZYUh4ormySZ8h-A8urfDYkBROXv17LTd77x03ziRL2EA8hp22LEwHYW9J5O5prC2zp3zqWSsCElOjZPtup4tLwsSnZmHZawsNCLs6BUUTpoEqLQ0GZ6EgON5e0qDDbaQ6-qdcT5FHsE1ileuRBe3HQKxQAZFnehOcY5p1JT49jvzYbuN34dLAyIvOBQa4B02rEu_XYfDC2mowZmsAho==",
+   "trecho": "O deputado estadual Amilton Filho, do MDB, morreu aos 41 anos em um acidente de trânsito na madrugada deste sábado, na BR-050, em Cristalina, no Entorno do Distrito Federal. Ele estava a caminho de uma agenda de campanha quando a caminhonete em que estava bateu na traseira de uma carreta que trafegava pela rodovia, nas proximidades do aeroporto da cidade."
+  },
+  {
+   "title": "Morreu na madrugada deste sábado (26), em um acidente automobilístico na BR-050, em Cristalina, no Entorno do Distrito Federal, Amilton Filho.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV0XQi9ylW4Etsawrs7spppiU1X2t8jHmrRAkMqZh3QYzwCB_0WJTLceNtlhN_3ieD9cdjhegYOxbV80eGxAqTTSis-j2OB-Ddf0Ot6d85xjm7q_6RojeAnuD51pcOpfp_0sFFI_4U7OqEP_HoTqoTm2PBkUnkkVh6QGIJNacpwhm9M6g8njpskzPT2WxkepvhHkXe3p1zrKcM0Q==",
+   "trecho": "Morreu na madrugada deste sábado (26), em um acidente automobilístico na BR-050, em Cristalina, no Entorno do Distrito Federal, Amilton Filho."
+  }
+ ],
+ "busca_ok": true
+}

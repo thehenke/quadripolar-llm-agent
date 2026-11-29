@@ -1,0 +1,21 @@
+{
+ "query": "Oregon prescription only law meth lab incidents drop arrests reduction | Oregon prescription only law meth lab incidents fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | Since Oregon's prescription-only law took effect, meth lab incidents have dropped by 96 percent and meth-related arrests by 32 percent.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6aUCDM_ENRlXvbMmfd_HeyF-lqEAaq5OOixgWIWJBSNpggliuqkYNB4LYgo_lgM0MzhV-fjzSRqYrIH6noMYttzE2UrxWT2r0M8Np-W-3aEVxo3lIPHs3SSK3Iwo6FNMhNsq4pGoOgd8JKP_GvUw0YVURNEVSYp77y1zSmdZELfqpaaE8To9HZjrfDG36LfcV3T_He3FW0C9Q24n5-b7t6IfvC0yBPg==",
+   "trecho": "Since Oregon's prescription-only law took effect, meth lab incidents have dropped by 96 percent and meth-related arrests by 32 percent. ... For our rating, Bovett's statistics hold up to scrutiny: Since our prescription-only law went into effect, we have, in fact, seen meth lab incidents decline by 96 percent and meth-related arrests dip by about 32 percent. We rate Bovett's claim True."
+  },
+  {
+   "title": "Oregon - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUy2HWfloV_mPsURILHIDaq6MkHEWzSd5JrOvttvwn2PpZLOmGIS3LemM5kF23K-KdA4aiFTfzD9m4Vip-ZoNnnTrrHwlErC1XokgEOAXi8Z-RYZUW_FCCvy4Eu0-oUqXb51AP0C7uOXBwhAdKWA==",
+   "trecho": "In 2005, Governor Ted Kulongoski signed legislation that made Oregon the first state to require prescriptions for cold medicines containing pseudoephedrine, one of the key ingredients used to make methamphetamine. ... Oregon's monthly home drug lab seizures dropped from 41 to nine after the restrictions were put in place, but the drug is still available, coming from Mexican labs and from other states."
+  },
+  {
+   "title": "Cold Medicine Prescriptions Have Not Reduced Meth Lab Incidents or Use in Oregon - Cascade Policy Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaE7Yw5pqau2uXUosYI23IAkQ4iduBEXgCGR32d4YB2gwjs1fY1rAUQui0V6k4jBzCbUF6iXUEVUoNDzy2rlJmPnK3xp0dpsZdiwY-NKrlYiEK8LR9q9fim3ffbN2LAIVBjamIWZL6iAFlWG5kPEF62MnZFHjjhb_hhW1J4RvRAbxwnbwsoJEMCls7LsfkhJ4dWjuocpL3mem8QoKZRtjiOY57VzOZS1T3a2x7D0VYs6U=",
+   "trecho": "Our study looked at meth trends in Oregon from 2004 to 2010 and compared what was happening here to similar states and the country as a whole. We found that while the number of meth lab related incidents in 2010 is down 97% from 2004, that doesn't speak to the success of the prescription requirement. Why not? Because six nearby states that don't have a prescription requirement, including Washington State and California, experienced similar declines in meth lab incidents."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Exército dos EUA exercício militar Amazônia Tabatinga Brasil cooperação logística AmazonLog tríplice | Exército dos EUA exercício militar Amazônia Tabatinga é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "EUA participam de exercício militar na Amazônia a convite do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUIPXRqhA6epiW2D5-noa0yfUR_wXO0ko65rNBRmovELrA_YzIAmWIZXHe8hJhDFJqasGs5BhJTjgLn5hYG-HVd9UZfNo0pusyZ12LtjDrvFn1ki7fi6wI-IJO7xrYpfnSW9Fk-v8Me3v-3PRukfXLqqKIaZmQd27TMvrS61UDhNmsShyBtg==",
+   "trecho": "(November 10 2017). Um exercício militar que as tropas dos Estados Unidos participam desde a última terça-feira em conjunto com Exército do Brasil — a convite deste. As ações ocorrem em conjunto com Peru e Colômbia em Tabatinga (Amazonas), na tríplice fronteira amazedônica. As simulações ocorrem até o dia 13 de novembro a partir de uma base multinacional formada pelas forças armadas dos três países latino-americanos. Outros 22 países enviaram seus observadores militares para acompanhar a operação, batizada de AmazonLog 17. A ação é de treinamento logístico e simula a criação de uma base multinacional que deve ter caráter humanitário."
+  },
+  {
+   "title": "Militares americanos na Amazônia causam discórdia no Exército brasileiro - Projeto Colabora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAdAWb9l-z9y__7vgtptEd96irnmfF5VB7pTd3O2iciwIvEQckLQrXrO2n6Qgcpnv0jiFHdRgkQTnPQbI3Togvggv2QoL9lZLQL6gs6nU0uGNFi-bZKKVxf16ukoBKe95YKKxvjwbincjrQPaloQXCEyXAfdRmzUhDO2j8LJGq2DUDrcnffCN0VJ9",
+   "trecho": "(July 21 2017). Operação AmazonLog junta Brasil e Estados Unidos na floresta e provoca cizânia entre militares. O desembarque será no coração da Amazônia, em Tabatinga, na tríplice fronteira entre Peru, Brasil e Colômbia. Ficarão por lá sete dias, entre 6 e 13 de novembro. O convite foi feito pelo Exército brasileiro e a operação faz parte do projeto AmazonLog – um exercício militar inspirado numa atividade da Organização do Tratado do Atlântico Norte (Otan), realizada em 2015, da qual o Brasil foi um dos observadores."
+  },
+  {
+   "title": "US Military Joins Brazil Army Exercises in Amazon - VOA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3QSWhEqD_ULPP0O9DPdB34giXwJi7dvxi3A3YqsNl5Uf5Qc9NRLM9htcvYKIc47sLo2HTcJ9lpFs2USLXFIqxiit2ztZckDvU4VHvhmN60ThpegUskiflGgperdHgSB460AUgymdL9T9EYzyOpgM_T1cI3wTK8OrfcqC3wuEolACvCvM67bOeiiMqLY4BpHEOHL-2KgLpBUFGd5vQRg==",
+   "trecho": "(November 08 2017). U.S. military personnel are taking part this week in the largest international army operation ever held deep in the Amazon jungle of northern Brazil, in a sign of closer U.S.-Brazil defense ties. Troops from Brazil, Colombia and Peru will set up a temporary military base in their tri-border region for a weeklong logistics exercise in humanitarian assistance and disaster relief, Brazilian army officials said."
+  }
+ ],
+ "busca_ok": true
+}

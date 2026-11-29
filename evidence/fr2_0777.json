@@ -1,0 +1,21 @@
+{
+ "query": "protetor solar causa câncer pele boato helioterapia indústria farmacêutica | protetor solar causa câncer pele boato helioterapia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Verdade ou mito: protetor solar pode causar câncer? - Oncologia D'Or",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO9HMyiJNBsiGfdfHc-RYu1RZ7FEhDRLiuXUaSEVeV_OOuw_UFob42qt67fJqjABEyybowcOz2uXuXS4YsZClmrYpbQPX5PHPhqF9tXp4PAXCwVElNqpXsO0gWN0c7mDpO9spbMutHLSPGncvFJITK0_zJ_0pLhvQ5u74S4HIVFID860PNG-aSevCcig2NRAhpjlIqYyIJ74jge72GeRzdKTWQiahnBtGURfdSONZtGg==",
+   "trecho": "Nos últimos anos, circularam nas redes sociais alegações de que o protetor solar poderia causar câncer. Essas afirmações, em geral desprovidas de base científica, geram dúvidas e inseguranças em pessoas que desejam proteger a pele de forma adequada. É importante esclarecer: trata-se de um mito amplamente difundido por fake news."
+  },
+  {
+   "title": "Protetor solar é o que causa câncer de pele?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq4ZBN15CNgtVKb_0uIdN68G2jp757JD688Y3g8aoZbyA2yeUt2uNdp26j0IuuRfTVIkZdHM7ukknyf7TKdeeEYsC0eV5kZ1gNssxletjGVN1XuEbjJjDAsxWtmZw7TxxYTMVpCbl8znbIejxcjBxHFUclk8jLcuqA_SJQGeBv-Q==",
+   "trecho": "Segundo uma publicação, a orientação correta seria se expor ao sol sem usar protetor solar, isso porque o produto poderia causar câncer de pele. Ainda segundo a história, quando o protetor solar entra contato com os raios solares, ele alteraria as moléculas, o que causaria o câncer de pele. A publicação ainda afirma que se o protetor solar fosse realmente efetivo, diversos índios teriam câncer de pele."
+  },
+  {
+   "title": "Protetor solar causa câncer de pele? Entenda a polêmica que viralizou ...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGBFbwDFUVwwXuO7sZzjq-yfKMFCdXjxTP7OLDKnprm37tw0heT0267qTPyga1lWwMtaeDXD1CrE9Fhz0bWB4TUCgjhUxcKEX78Fg_IFrTX4ZgH2V7OyjRjlBwVco9TIQPBnLwFQ7ZeZTHeVhPPvPk0w15OF7uuJZAcQA5UigjBj-Ezk_lDQ==",
+   "trecho": "Protetor solar causa câncer de pele? Se você digitar essa pergunta no TikTok ou no Instagram, provavelmente vai cair em uma enxurrada de vídeos dizendo que sim, isso é verdade. E as chamadas são catastróficas: você não deve usar o produto; quanto mais usa, maior o risco; e há até quem diga que o produto pode fazer você ganhar peso (sim, é isso mesmo que você leu)."
+  }
+ ],
+ "busca_ok": true
+}

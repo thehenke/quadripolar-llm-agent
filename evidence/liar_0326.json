@@ -1,0 +1,21 @@
+{
+ "query": "GM employee college tuition wages two weeks 50 years ago average cost | GM employee college tuition wages two weeks fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Cost of College the Year You Were Born - Mental Floss",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFPuhxOYTQm1Rm2qAVdYLnbKG5QXqcGyEaKSImnHS7xZB9MDvC_dN8E83MOKRilIejoSxDPbEkYQOXyDiKPl26CP2pWvPHKBMlFHji414Nk3x621SIWpIuALV4VKvsDIJBIUWqr1fVRelpfQNnPRTkQ5GIJydlhfbuk7OnK1LwPhmhjV4kMGnb",
+   "trecho": "1976. Private: $3,980 ($18,060 in 2025 dollars). Public: $1,940 ($8,800 in 2025 dollars)."
+  },
+  {
+   "title": "Average Cost of College Over Time: Yearly Tuition Since 1970 - Education Data Initiative",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG59_3FfRSCTtdQ1KrRoaKaTfFcHFScrTwsBEmnKmBuYD0ZseKVUgdZTGZQcg4rOY-s6nrsZKIChTrNtcYG71DZ7-6GLtknSvmsAyajbsCQQctTaLrcVPeXMtd0LpmKoTdMlgtlG2j6of9ZxDT98KnGO6y5",
+   "trecho": "Year 1976-77, Public $617, Private $2,534."
+  },
+  {
+   "title": "What was the starting wage for non-skilled assembly workers at GM in 1976? - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeWWMj8INvEjsBJj10F8cL_auJWEuFyus3edx4-mtPsV5z3IacXe6WiqiYz36nZw6z2xL6ReqLz0Wcz37VhRlPN8fzouBy19lacpKFsrLZDceF5sNiN3mA944pINCGoYLyiCXRdYCIrxO8V7i7qRivhS2huV5_uzKYY7WgQoRmHqEM=",
+   "trecho": "Starting wage ranged from $4.26 to $7 per hour for non-skilled assembly workers at GM in 1976."
+  }
+ ],
+ "busca_ok": true
+}

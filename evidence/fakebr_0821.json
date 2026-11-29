@@ -1,0 +1,21 @@
+{
+ "query": "fake news desinformação redes sociais eleição Trump Macedônia Buzzfeed checagem fatos | fake news desinformação redes sociais eleição Trump é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "How Fake News Affected the 2016 Presidential Election",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZfIwF8Sbov3klPi8pKOUCbzjRvqP-3WHY736au9LHMBJICt-H2u77xh2jD3WHp29O0-pTU8-P8FtMwKenU7-dXMp6zmatx72te1MpWOIN85HcSQ4QjJ5k0FGGZoTUgkl4jonFe8yqVQ3NhapDSiQ2",
+   "trecho": "Of the known fake news stories that appeared in the three months before the election, those favoring Trump were shared a total of 30 million times on Facebook, while those favoring Clinton were shared 8 million times. Just over half of average American adults who recall seeing fake news say they believed the stories. People are much more likely to believe stories that favor their preferred candidate, especially if they are ideologically segregated within social media networks."
+  },
+  {
+   "title": "Senado Verifica desmente informações falsas sobre as eleições",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWwvTpSHIF_ulxhTI8TWZRcyoGtaBjagJHnPjT06VkRbf5goXBnajP7LGIVxCeRFcLY_ecu-PXEAyyDa-oXkIWAz4lHIolLwnzilly4LRsl-1AYm91wdJ3QQPEo6Y-20CPIztIWaxwf7irkSUXJEzjdPWJhS8lCah_AYXPNECp6KDqlO0R_2mLMBnzTbhlt4Zoj8Ry_rS8aSNzqU_fptbzswt1VkKsZIB9gAE=",
+   "trecho": "Fato ou fake? O Senado Verifica desmente informações falsas sobre as eleições que circulam nas redes sociais. Um dos boatos mais recorrentes é sobre o voto nulo ou em branco."
+  },
+  {
+   "title": "Stanford study examines fake news and the 2016 presidential election",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcD_h0gM-lIXwB5iKDkbQnoMdArQX4dyFUufRVCvP452mG1zSyJFY6vr3D20m3wJOVJHbH-R58ZjMYGuPpyFkenhhZY9p5tOEni8GdwdDbx8ruCmc9Lz5B5Yqg5S2zLbn9-8j-mLDKBmvJ70J8kPko1QOE1cB5F5E9M-FbsjML9QBLjRwygsbRsarGoTBAsncVyvsYSv-Gq8_tYNQm-imd",
+   "trecho": "Fabricated stories favoring Donald Trump were shared a total of 30 million times, nearly quadruple the number of pro-Hillary Clinton shares leading up to the election, according to Stanford economist Matthew Gentzkow. Even so, he and his co-author find that the most widely circulated hoaxes were seen by only a small fraction of Americans."
+  }
+ ],
+ "busca_ok": true
+}

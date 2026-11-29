@@ -1,0 +1,21 @@
+{
+ "query": "Prótese de joelho robô SUS país ortopedista desafio dor função paciente | Prótese de joelho robô SUS país ortopedista é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cirurgia robótica de joelho: mitos e verdades - Dr.Itamar Neto",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnR4kdJzqNdZfxxkTXz3aLGlUXeg8EJ76-209ot6K3N8aHg8oI-118Zs_4SPMxv5WE5lm29JG7SiZ8tCKtvgwD8fsnNmzGr2dt2bFZi96Hdy5vKY3psrJE0ieVCCE6iZkICYE6kIvsAUBiNibepoF4LQU0yhCxWaHoR_6TUPtjqT9vD9pYmLr",
+   "trecho": "A cirurgia robótica de joelho está disponível pelo SUS? Atualmente, não. O Sistema Único de Saúde (SUS) ainda não disponibiliza a cirurgia robótica de joelho. O acesso ao procedimento costuma ocorrer em hospitais privados ou centros de referência em ortopedia."
+  },
+  {
+   "title": "First 100% autonomous knee surgery robot used on patients in MG | #SBTBrasil - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGREoihzO7xMq7mpjNtBhNnB1JaoJdwInsA2HSVgSBIjeGPKrk34KClyInDpc_B1GIN47MhzZwYQ1xGaFO8b1VYXq-j9WFt8dWCaX6emmMsRKLKZwrtVdzxzXhpXFGJDFYwVUg7qw==",
+   "trecho": "a cirurgia robótica para joelho ainda não está disponível no SUS o procedimento gira em torno dos R$ 16.000."
+  },
+  {
+   "title": "Uso do robô para fazer prótese de joelho: conheça tudo! - Dr. Carlos Vinícius",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb9p46tRyrfvPiSpH-YHwZ7SMYLoEvA-YnCQ7XEXvYDuGm81nYkEwrJiOBPlZFmlUCjDLRjVYELka7VRR7gRZMWF0s6-m0ADU100TrH-OSgwiI4mFIjlekQWUFhsGEmyNOlzTovWA9RcPhEKoKgdkHw8CkdvtvOV1dSBTU8Q==",
+   "trecho": "“O robô faz tudo sozinho” — Mito. Ele não opera. Apenas guia o médico. O robô funciona como um “GPS” da cirurgia, guiando o médico na posição ideal para colocar a prótese. Ele substitui o médico? Não. O médico controla tudo. O robô apenas aumenta a precisão do procedimento na realização dos cortes ósseos."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,11 @@
+{
+ "query": "Anac regras atrasos cancelamentos voos aviso digital passageiros reacomodação | Anac regras atrasos cancelamentos voos aviso digital é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Anac muda regras em caso de atrasos e cancelamentos de voos - TV Diversidade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxe6-R0pq6gCwQmrNiEpj5W0dW8IzBleuXgoc0OxMnrXiZ0H8NdeUpM2NZJ6YS0RTgpdzw4bXieas_zsi3gL4DS_7H6D3Ma1GHuwzWghExB8PrH7_WDztM1L6LemU5GfMAgg2gSdceFk76mk_IVnRMZ5iiORPGAroDB8J3PKkCVumGyg0qA5sVpeRL4uZa_j13VAc1pKUj0mIG8H_kTYmfy9dTDEabBA==",
+   "trecho": "A Agência Nacional de Aviação Civil (Anac) aprovou mudanças nas regras do transporte aéreo de passageiros que ampliam as obrigações das companhias aéreas de informar clientes sobre atrasos, cancelamentos e interrupções de voos."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Florida fundraising political campaign one time active status | Florida fundraising political campaign one time active fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Campaign Finance & Fundraising",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi_b8tlRmDBbJrwioWFkDRotAfIrJOPOhzF7z4cXs-3Z875nHtADD7DbrsNvPABMir3JNNsO5rjb6_HOoYLd4MQj_xA72fzLrM19wQ_Nod9XQNIAYIExQfsmu31eOaae-aB5hJ8wvEMlCyb4WULz4=",
+   "trecho": "Under Florida law, a person is considered a candidate when they appoint a campaign treasurer and designate a campaign depository by filing Form DS-DE 9 with the appropriate filing officer. (F.S. 106.021). Candidates may not accept any contributions after their candidacy ends, whether they are elected, defeated, become unopposed, or withdraw. At that point, your campaign must begin the process of disposing of surplus funds in accordance with F.S. 106.141."
+  },
+  {
+   "title": "Florida campaign finance laws - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaXgwvCFSZlRpgnRkKKZJeWUPEQO0QpqB4Z2nKcqTH8urgFNQPSw6l0ipO6E3wADcF7_3-St6APr9e2cIRpz5ZPkvTsIro4efYUa1YY3KOXxjF9G1Oqr0lyfi7F2iVj1MWCGNLYl4OxJff98QDvP7vdphWABK0LYQLTzA=",
+   "trecho": "Before a candidate can qualify for office, accept contributions or make expenditures, he or she must designate a campaign treasurer and campaign depository. To do this, the candidate must file an Appointment of Campaign Treasurer and Designation of Campaign Depository form with the Florida Department of State, Division of Elections. A candidate elected to office may also maintain up to $20,000 in his or her campaign account for the purpose of re-election. However, if he or she does not qualify to run for re-election, those funds must be disposed of within 90 days."
+  },
+  {
+   "title": "Campaign Finance - Florida Department of State",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW6DlVG0IYVD3C671atI2AcL0WpmnUeC9dhDCfcr40PykAIGBEWKMZf-d0qdpGbewCcb2LujGqRrgN_TrND938yBUddggbcUzYfndLG-z3PU8KUH3oPDj7UZRjGLnCfx5vKavDphC0HKi9eLnrvCig5FHUqwgVU-IFNZf8a9eN9bByelUAQhqnz9q8-daRu6s=",
+   "trecho": "Candidates who have received contributions for public campaign financing shall return all surplus funds to the state. (Section 106.141(4)(b), F.S.) A candidate elected to state office or a candidate who will be elected to state office by virtue of his or her being unopposed after candidate qualifying ends, may retain up to $20,000 in his or her campaign account, or in an interest-bearing account or certificate of deposit, for use in his or her next campaign for the same office."
+  },
+  {
+   "title": "The Brief",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8MbooKNxVy1ByI_4DEkGqfSz7C2vGTF8IS3cbSyyt3JwUt26KJAnNC_LCxx2M50a4lSf46vLtkAwl3jXVLHhDUzmHP2DmXNggBBKwIojkzPIij3-Yp50RNV5do19mS9axGCFem1IgamEdzMad0oY7ezb_aN8Dmn47d4FENkj3qZoekDuyOUdQfGs4j_nQLtTNnSLdiyL1akQeGKZcLkJIUA==",
+   "trecho": "An Orlando man was arrested by the FBI on Wednesday for allegedly operating fake political fundraising websites and keeping the money for himself. Jason Pallante, 52, faces three charges of mail fraud and four charges of wire fraud, according to a U.S. Attorney's Office news release. Authorities said Pallante operated the America Great PAC allegedly as a Super PAC, and created websites that looked like they supported presidential candidates during the presidential primary season."
+  },
+  {
+   "title": "DeSantis calls campaign fundraising 'fraud on the donor'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQj5t83e91rLho5aV2jk4Ki6JwcSPi2sHILJA4QKRKYMZxabem7H4e8L8PSjRJDNSKhMC5SuWCkFB1cdnKzGUxUQzPtfFzbftE6BmeyMmC6Z-dh8oo05Qr5lz8MErLTYRbe_oHw3ju2oJSr_n1tIOqB8_21tyQvH7srExuP0np0OXh6Q==",
+   "trecho": "Gov. Ron DeSantis called it “wrong” and a “fraud on the donor” to deceive people into giving campaign contributions after he was asked Monday about allegations that a Republican congressional candidate in Northeast Florida raised money off the names of DeSantis and former President Donald Trump. The question came after a Politico report about fundraising emails by Congressional District 4 candidate Erick Aguilar."
+  },
+  {
+   "title": "Political Scams: Don't Fall for Them",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdn0RWNTu-LVVKWIRlJzjZ_2ytmRfEQlE09LtVpOd6jfH04drpPPjBV-XsTJv8c1WYbKnLLcAyIi3IIzke7xCWHuJ63VhNF4iP0V8-HokbMCD0ev9V3XgGhsf7xaTWC79sbpnO4BPmMPOYq0I=",
+   "trecho": "If you're a person with strong political beliefs, you might jump at the chance to give a few dollars to support a candidate who shares your views or an organization that advocates on an issue you care about. Scammers are eager to take advantage of your civic engagement by deceiving you into contributing to a bogus political action committee, also known as a scam PAC. Legitimate political action committees are federally registered groups formed to raise and spend money to elect or defeat candidates. Scam PACs exist primarily to raise money for themselves."
+  }
+ ],
+ "busca_ok": true
+}

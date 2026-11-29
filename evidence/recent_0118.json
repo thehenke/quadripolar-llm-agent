@@ -1,0 +1,36 @@
+{
+ "query": "Banco Central imposto transações Pix inflação controle consumo | Banco Central imposto transações Pix inflação controle é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Normas sobre o Pix - Banco Central do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvw2NUjLS814GB-UND-tRwpokPwclbPi8Gie9vYDPggGRTvQs12tMFNE3bt8MoxnjrXvj77ASASNAg_ATR5UGieAbaocUstwiZD-heL1sFUuch-4YXHn037DvgbrH1GwxvBmdWP2XtIGnZtMA2laR-BPUg",
+   "trecho": "Normas essenciais para um Pix eficiente. Por trás do que parece simples, existem regras que toda instituição financeira precisa seguir. Estatísticas do Sistema de Pagamentos. Regras de capital mínimo necessário para participação do Pix."
+  },
+  {
+   "title": "Pix em números - Banco Central do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvjBqynMUv8FdyER7hfIJoCuBDDlLavBXSwiyVRCpyZz48n5tqIv4-79wJ5yB90SmiGPKZR2LrNPLO0NNTOCjw8ntyaWfeVcExwKxBQXt2fBmCAx4OYXFMkFRdZs0sTkJ5h-iQzba36geBptuci8JoGmglFeRua3lO-M0SBPgliwKYFRU=",
+   "trecho": "Estatísticas oficiais e atualizadas sobre o uso do Pix, incluindo dados de transações, valores movimentados, chaves cadastradas, usuários, contas e instituições participantes. O objetivo é oferecer transparência e permitir que cidadãos, pesquisadores e os agentes de mercado acompanhem a evolução desse meio de pagamento que já faz parte do cotidiano dos brasileiros. Metas para a inflação. O que é inflação. Relatório de Política Monetária."
+  },
+  {
+   "title": "Banco Central anuncia nova função do Pix a ser liberada em breve - Jornal Contábil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh7PIPFXCOnJUUrDaTDpD7-wMXJW2d34zLIUzsI-8EvIQHgkZgtEPN1J38w4BABXS6J961A67lquBTwNWY-7WDb2qJALU48zQSBJ6PuWjJPylzimS3TYFR2Vhq2DrwvbD9oqwxL4fepgazwf8ZUWAfv9HfHdHiQUkibLmvN7D8689AQS4OVSTwQbFNoU_TpGxFKEg8g0x_4qvynDEZnNsarE=",
+   "trecho": "O Banco Central aprovou no último dia 18 um amplo pacote de medidas que altera o funcionamento do sistema financeiro nacional. A principal novidade com impacto direto no dia a dia do trabalhador é a autorização do uso do Pix Automático em contas-salário, medida que passa a valer em 1º de julho de 2027. Outra inovação importante é a regulamentação da cobrança híbrida, agendada para entrar em vigor em 1º de fevereiro de 2027."
+  },
+  {
+   "title": "Boatos sobre taxação do Pix fazem número de transações cair mais de 10% - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHabhA1b0Zv8bUgcZdLEC88U9GMEXVDY1f_wrMr-cCAkRGIO0UH-sTSlos8HNJXIrwFI9wRCU_h7YSi6ZXmky-Ym1eR7ymsO8LtEy0K3CA-TiS1sK8PMieS0NA9pLd5Jd4Eu2rdUGQtR6atiysxAy4IbkX8qrYDWOavYsB1DL-Bn3NSyrZtkvu_CEvFBQa7ONU41l4ApF-T-3GAEAMODYfizXpehe7jCAJGbQtaZvLrkpJi",
+   "trecho": "A onda de desinformação que circula nas redes sociais sobre possíveis cobranças e taxações sobre o uso do Pix fez com que o número de transações usando o serviço de pagamentos instantâneos despencasse."
+  },
+  {
+   "title": "Banco Central ironiza nas redes fake news sobre taxação do PIX e usa hit do verão: 'Descer para o BC' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIQnEgk5tQXNsbb3WukQcxT6PEZ5XjcKX7kHWn5IMJ-_UVutQGARs7ytq3drR9OplTUvcrZcDCob0dhN9OfjtXcouBG8gPlEYdhqGeZdMcixA5-45SinyTelUyGcMp1hmvHWeM7LqZ8AO7hPtWCtn0i2Sv5yNqjjD67W5tBCo8mveDqB9WCjDy_BghXB9mwnleAkoXsDblFPAJeMy3SRijDSebRqlFADAGZId6eb34S7ReARLYlOlvUX595MZRmShrdg==",
+   "trecho": "O Banco Central (BC) usou as redes sociais nesta quarta-feira (15) para ironizar os boatos de que o PIX seria taxado ou que o sigilo bancário dos usuários estaria em risco."
+  },
+  {
+   "title": "Banco Central diz que fake news não impactaram uso do Pix | Blogs | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBtAT7_2bCzgM2d6mqZpY-e28pUqeCzUUySQzI0L2e-lIDaVLSfI-IONuKdYD_N7IHOZw_I3iSpJKMPA-dO_Y6ndPUnx61LtWdHrMGgedQMvfw6fm034_AEZsuFBgzqJ5HTNeaByS1JykM2inDT-yPLmJ6WrhNiZhGjQYxnreifA3h3aCF2sEwz-ZsGZrPHO8b6fKLRbkCwmG9rCsIa0ZlarM8jaaZydbUZTA4iHdV_oxw_6ySajhNagXP6TjgljQ4Q==",
+   "trecho": "O Banco Central (BC) informou nesta quarta-feira (15) que o volume de transações do Pix em janeiro está dentro da variação normal para o início do ano."
+  }
+ ],
+ "busca_ok": true
+}

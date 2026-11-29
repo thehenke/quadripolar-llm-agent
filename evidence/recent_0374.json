@@ -1,0 +1,36 @@
+{
+ "query": "Aeroporto Malpensa Milão homenagem Berlusconi centro direita político controverso Europa | Aeroporto Malpensa Milão homenagem Berlusconi centro direita é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Aeroporto de Malpensa, em Milão, muda de nome para homenagear Berlusconi - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTXgRq0-Z0yYvKnPzXOr3kHYzNqrJsCPgkh_HnEi5QLQdb47BFJnnLBd7Hdvu2w06VCklntpD-8ssrOumGDIUyDH5Il9QqsV5hEqpmOSojoMnrk_R89hKgjqwBEjSQ7RpJ6TQVUqWoWVu4PSo4CTUUvy8t7d1T6Og0AlTSG8V59Fp-LoC-6IsaT9nv_R0iDsAOC8hu0i1DxYoQfmmTpV4ARtThEGnWPax-dSG_zKl-jg7R4w==",
+   "trecho": "Morto em 2023 aos 86 anos, político de centro-direita foi um dos mais controversos da Europa; Prefeito de Milão acusa ministro de ultradireita de atropelar processos e ferir a lei para mudar nome do aeroporto. O Aeroporto de Malpensa, em Milão, mudou de nome nesta sexta-feira (25) em homenagem ao ex-primeiro-ministro Silvio Berlusconi, em uma decisão criticada por seu caráter partidário."
+  },
+  {
+   "title": "Aeroporto de Milão será rebatizado em homenagem ao antigo político e magnata, Silvio Berlusconi - AEROIN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcGhMNYU02jbkG66b6Km_6zJn6gpMfPrd0laGP29R5esBnr_3SWQiA8J0WC0AZtca8yo_AOMDRJeFR2jDoKbAdtymrUBdwCRIh31sqJfM0tb8aoeKkeC1tiQdBpYOxCnffh9Sjr-r9zePoeiRngINYPGz9Zeuwgspm7sHfAdsTIFNvO0QhMGTgerSH5L1UMH1WVfS58AbNwpvr41WulP8fsp2TTIdt0axzcBN6lw==",
+   "trecho": "O principal aeroporto internacional de Milão, o Malpensa, será rebatizado em homenagem ao antigo primeiro-ministro italiano e magnata da mídia, Silvio Berlusconi, que faleceu no ano passado. A decisão de colocar o nome de Berlusconi em um dos aeroportos mais movimentados da Itália mostra sua influência duradoura na política italiana, mesmo após sua morte."
+  },
+  {
+   "title": "Aeroporto di Milano Malpensa é oficialmente rebatizado com o nome de Berlusconi após dois anos de impasse judicial - Comunità Italiana",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmk8nfhtt-FgyRZVO-tGdvuDXpv0gsHez7mjFGc8ABuWDkQecgm7Fdd03_2yGdmVeWYzARmw8v19m5Xti84afw07nAQsxzAFregxBhM2UurQtuJCXERYXEM0NgRE33MjPFCTDYU3SgaXiLZfcrK5K2BeOOwAMDcE2xEIO4qmlqI2hmRrn3vfEpaLs9NwpqXJuj45NkvkNGBjBB368H5Zv7NRQhRj81WINCxe3J8L9oH16jldsiHgFScOrqfd95XEhE3IS5ZTwiwvPOlL0=",
+   "trecho": "O Aeroporto Internacional de Milão-Malpensa foi oficialmente rebatizado nesta sexta-feira (25/09) como “Aeroporto Internazionale Milano Malpensa – Silvio Berlusconi”, em cerimônia realizada às 11h no Terminal 1. A intitulação havia sido aprovada pela ENAC (Ente Nazionale per l'Aviazione Civile) em julho de 2024, mas ficou suspensa na prática por quase dois anos devido a recursos judiciais movidos pela prefeitura de Milão, liderada por Giuseppe Sala (centro-esquerda), e por municípios da província de Varese."
+  },
+  {
+   "title": "Aeroporto de Milão será rebatizado em homenagem ao antigo político e magnata, Silvio Berlusconi.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpvESd0xIwXEWtOsNW2kyShQNJaNvvShoVeNdZVphM3Ud54_0VOKUUd_EgxGgePbpNJNQVQEsEI93nDwnW7MZm3I_Usw-258qSzk0ViXoTpzW_QL81ZQeNPfivpMIpywP8q0kAVlKd7nz_ewHN_45hZjUGDZ33qYDe9VeuVv1lQw1yDo1GLQEI7vrBuBC65nahMr-ePRWC0D5uKwiCZV8WNsLMIHkvH-C257t_tA==",
+   "trecho": "O principal aeroporto internacional de Milão, o Malpensa, será rebatizado em homenagem ao antigo primeiro-ministro italiano e magnata da mídia, Silvio Berlusconi, que faleceu no ano passado. A mudança de nome foi aprovada pela autoridade de transporte sob a condução do ministro dos Transportes da Itália, Matteo Salvini, após um pedido da região da Lombardia, onde Milão está situada."
+  },
+  {
+   "title": "Milan-Malpensa Airport officially bears the name of Silvio Berlusconi.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCUKQGC4QnHMVcSxBmGCu0teoWVTJFoWiF_lfotDfV5xf7J6br2mxNzrZBsu4EnyzIH2KkHL9xYw3x1gWNyazo-L7wzwgyJ22ezfjCOFPDZD222WPeNpVZKNyas78e857fdfHjdQ6AQ1SO_Sy4tS_pDbs_GTRKcF4aQQrWLtYBcjh3LFTXbWDGWi1sxdF_JRdXR1TSLnEDSDVPWgirDlm7",
+   "trecho": "Milan Malpensa International Airport was officially named after former Italian Prime Minister Silvio Berlusconi on Friday, during a ceremony held at Terminal 1. The decision pays tribute to the former head of government and founder of the Forza Italia party, who died on June 12, 2023, at the age of 86."
+  },
+  {
+   "title": "Malpensa, ceremony at Terminal 1 for the naming of Silvio Berlusconi.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGTVe5fYZCblj83MHDY8e_BrjSeAPOewjBhLuHK4bX1R54QODCDnX83qzE5RDyWf1XodA9mrNskuVZj7Hz8yQ72uGIXH-dcKlyBzQXh33IoLPIss7bEBfw0hEyhW49Y7ga6t7iRslfN7qgDu0rkkpFf46lSZnkTsg15uNS0hhBUGPGOVmmWNVs4UFIMzR9ycpot7AX2WWA-CmiOXjznY4BHqU8ZSAZhoLvGIrToDWFsYp8rJjF1wO9F9qGNcOtwG4e_vR2UQu5e8vWNiDT",
+   "trecho": "The ceremony publicly sanctioned the naming of the airport, already formalized previously, with the name dedicated to the former Prime Minister."
+  }
+ ],
+ "busca_ok": true
+}

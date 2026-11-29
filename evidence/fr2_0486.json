@@ -1,0 +1,21 @@
+{
+ "query": "Lula não expulso Niterói vídeo evento 100 anos PCDOB protesto conservador | Lula não expulso Niterói vídeo evento 100 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Protesto não expulsou Lula de Niterói (RJ), ao contrário do que afirma vídeo - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwt-AaUf3sZnq6_obpcBIWUNFVPLQ6f9BLjYSNS8BQYHGHfVVM09MsS6TKeS6nczlFvD0Sm2VPLTFU7LbuoD-J2B6KTyFfHmlzpXqssnDk57C5amzaC_EwwXvj0ThMHds4xWe-lkgi12zDi8_6vyHQZ4ClUsRRicZGZSSq",
+   "trecho": "É enganoso que o ex-presidente Lula tenha sido expulso da cidade de Niterói (RJ) durante o Festival Vermelho, evento que comemorou os 100 anos do PCdoB. Vídeo publicado no YouTube, feito com base em um texto do portal Terra Brasil Notícias, afirma que a população \"colocou o petista para correr\", em referência a uma manifestação convocada por grupos conservadores. De acordo com publicações na imprensa local, no entanto, o protesto contou com poucas pessoas e não houve registro de confrontos."
+  },
+  {
+   "title": "Lula participa dos 100 anos do PCdoB - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGsqMpFTyx2SUEftRUVKfc7DcqGpSKPLADB9CxhGIDogcmrVM9gHB1kM3-3AIGQbNOQKLrHJuGb-3j9EVh1IQQdJgPhkLaeiD3UBH-Fd3C0VgT59Y4QV_SRbGEzAJXuxF_prFq9hw=",
+   "trecho": "O @PCdoBOficial fez um encontro em Niterói (RJ) para comemorar seu centenário. O ex-presidente #Lula foi convidado e agradeceu o Partido Comunista do Brasil pela histórica parceria com o @ptbrasil."
+  },
+  {
+   "title": "Lula participa de festival dos 100 anos do PCdoB em Niterói - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu-yLchk5h3bMgZTG4Roeb1j2OulIMn_ilOa7IFAL-LChI099ZJ4b0o4Pw7AHL0Yt-xi7sZG1HV1tmXhj5nzlLcx4HPw9BAp1tj5vxnw4LV3G52pYtOXh7VCu2eolRkODdGg2kSDkKqwNu_3AQmvgzERIRoj8QrLmIOUfSaCaWJNloI-vk8XjfdYg2R57jxcCIO7aeBJ_XoFVOeoLheFZDSh9i2RHnMqxCCKovM1ds24r_j9kKXJAZ9K5nMvdrW2mTwDB8Xg==",
+   "trecho": "O ex-presidente e pré-candidato ao Palácio do Planalto Lula (PT) participou neste sábado (26) do Festival Vermelho, evento que celebrou os 100 anos do Partido Comunista do Brasil (PC do B) em Niterói – cidade na Região Metropolitana do Rio onde o partido foi fundado."
+  }
+ ],
+ "busca_ok": true
+}

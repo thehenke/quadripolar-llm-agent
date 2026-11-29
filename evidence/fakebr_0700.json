@@ -1,0 +1,16 @@
+{
+ "query": "Tiririca passa mal show UPA Camocim Ceará atendimento médica alta | Tiririca passa mal show UPA Camocim Ceará é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Deputado Tiririca passa mal após show e recebe atendimento em UPA no Ceará | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwhwFrGZIJOmuL8XM9KeSNQN33H9KudoVRMwfHIjPQsaW243OBpRAq9Flg6jXSKXo-A9gZba5FND6iB6zF8MKL4YlqwDKXfn29qMutgmYiOUPNxOssNwdDk1Ruvup5taa8m6zrHtPPCNVDUkgTQEmrUqRFWMpnugr_VrDkePmiLe-1W5g6P2FumMgXddOSOFnOLf5LfpSDcv8ex15aas0lZjiUF-d6sg==",
+   "trecho": "De acordo com a unidade, Tiririca deu entrada por volta das 8h desta sexta; ele recebeu atendimento da equipe médica e teve alta por volta do meio-dia. A UPA de Camocim não divulgou detalhes do atendimento e do que ocasionou o mal-estar no deputado, mas afirma que exames clínicos não detectaram nada grave e \n..."
+  },
+  {
+   "title": "Deputado Tiririca passa mal após show e recebe atendimento em UPA no Ceará | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbRZkgNAmA5HrsKZPsmfPBWZ719kR-o2t7R-rM1w33VfIp4_vZV20P5eM-nZKr60Jwr07cSJERvsSArU4GpK1M8csP9w6EmpZm_ii0wOSmmOleLOCTPE9isayyJz2LvQzhovuYfF4WfI9i0dVdfxxvNc2aaJMRNbOEgjP_gvcrpuJV5WANgz9Fo=",
+   "trecho": "O humorista e deputado federal Tiririca (PR-SP) passou mal após um show em Camocim, no litoral do Ceará, e foi socorrido na Unidade de Pronto Atendimento (UPA) da cidade, na manhã desta sexta-feira (5). De acordo com a unidade, Tiririca deu entrada por volta das 8h desta sexta; ele recebeu atendimento da equipe médica e teve ..."
+  }
+ ],
+ "busca_ok": true
+}

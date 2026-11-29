@@ -1,0 +1,26 @@
+{
+ "query": "União repassou R 420 bi estados pandemia enganoso inclui rotina constitucional auxílio | União repassou R 420 bi estados pandemia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É enganoso que União repassou R$ 420 bi para os estados combaterem a pandemia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWk7lIvZW9QLn2gzUE5xDP4_Olc70Ll_NMXqTfrwYFpUaiUufC4DltLSQh5Zf1EeQcxn_dUkO3PSE-NhRUwSV8SBHc_4kKuKc6MklOIPoQkEV8IpHlTUpD21q1fxv9o3EbbPNhcnrVniz4PpQOSS-3G71gLVPe8b4dYT5sqdTCBZ9XS63SxHKz4pouGCjRrxYyP4AUdhRPYvUApOoIDAIZ0x_YtYvTFbSZKhAGTQk6Rm_46OOnyrXBP1ARJe8vGZs_uWuopC_D218jMkvI",
+   "trecho": "É enganosa a postagem no Facebook que afirma que o governo federal enviou R$ 420 bilhões aos estados brasileiros para auxiliar no combate à pandemia de covid-19. O valor, divulgado pela própria União, inclui, além do apoio para enfrentar o novo coronavírus, repasses de rotina, previstos constitucionalmente, e o auxílio emergencial, verbas que, segundo especialistas, não podem ser consideradas repasses."
+  },
+  {
+   "title": "Socorro da União aos estados em razão da pandemia foi de R$ 76,9 bilhões em 2020, diz Tesouro | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTmNzqtDzLI13ekRiOGt4zZgu4U6UxeXQlYyeOx-GF0rqMXRdi27sa1-6_nz7rbuQakrEYENF762F5YtEHyRd3DMdN_MCa13bCDPcoirNNTf55X7bsYvJpgMbP1J6F4hxk6LNYQDBSIBvYWYuDcJ96uGDqHQXQFbFkWiAMG7vAxvKsX8ZLAjuGSzQF1qWvOb-iFsErMp5_QG-6gs2S-rcatfrjiZwTp3XE1sta04UqWK_Z7SX_W8uyWb5Ppt9m8BdTdtnuWmrZG5jJ0Fa_",
+   "trecho": "A postagem rendeu críticas por parte dos governadores, que responderam ao presidente por meio de uma carta aberta. Os mandatários disseram que os repasses são uma \"obrigação constitucional\" da União e que a parcela efetivamente enviada para a área de saúde foi \"absolutamente minoritária\"."
+  },
+  {
+   "title": "Auxílio da União cobriu contas de 24 estados durante pandemia de coronavírus",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZOuQlw8R0DBGrJtqOfYhuBdO-rTfa_AyS-olxniy3WZx3fjyH9B4t_A9SbkUJ__lGyEHXF1gcwqYGYGLQ-6VC4xLKLYi265aPxFyI7i-Xa3rKTvC44sn7TGUyii26wKBg-HpaoHRX8rDqs6GMh-xcxddQ4qrLVRtPXoq9Gb91Qsglp-2V0uMqWRQ823lmrdDFB0bMDPy3hCBRnSZacO4VSRpUGUtSIg0dbJFY-i7Rgd0d3UL5bCsxNRGSXgrzeHLH",
+   "trecho": "O auxílio financeiro de R$ 44,4 bilhões transferido pela União para os estados e o Distrito Federal durante a pandemia de coronavírus superou as perdas de receitas de 24 unidades da Federação."
+  },
+  {
+   "title": "É enganoso que União repassou R$ 420 bi para os estados combaterem a pandemia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFohZpURw-QXLPYJa3uwBKkQJ95_QncTK0Chz5BZWXyhzVkWMqy2FK2uxbQQ3pR_PMkcB0a4D20s8EvlNmN4-GQRSCGoVKCv8z4ugVu0dYw6uSilCoryvtUZ5Q1pZLdLRaDAm2wnusO9cdJo7H2f13_uPeHxrCJBi8t8K-H_uJctfOzuChv2c9oiFrZKLr-CzmjLyvEq3Jk6TNBRj0B6e9tRfL7fAJF1m-vapTrB1ZH7TzA4gNB2ZfY7WSl-4_9I6YB_aSsfdeKLgBaGt4H",
+   "trecho": "A cifra de R$ 420 bilhões foi divulgada pelo próprio governo federal no final de fevereiro de 2021. Ela inclui uma série de recursos pagos pela União até 15 de janeiro de 2021, não só dinheiro para o enfrentamento à pandemia. Estão incluídos nesse cálculo recursos constitucionais repassados para estados e municípios e dinheiro para a saúde (incluindo repasses de rotina e de enfrentamento ..."
+  }
+ ],
+ "busca_ok": true
+}

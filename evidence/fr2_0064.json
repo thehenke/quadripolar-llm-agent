@@ -1,0 +1,26 @@
+{
+ "query": "fake carne humana venda restaurante Tóquio Japão legislação consumo imagens redes sociais | fake carne humana venda restaurante Tóquio Japão é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ningún restaurante de Tokio sirve carne humana ni el canibalismo es legal en Japón.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2OINa4Q60BJ7ZtZvWSSnN1CMh1VIfa8FVz7seToM0724IpEEp1Gu1q3HGxVF3puREfUk0WENmuLuJ-qzE2DYT8vHqvZp7vwP71gY2Bk7GkbO17o3P3z5iW1-nD3lVlPIPvcgY04iobTPf34jhmj-_R_rhrLEajAEreLmzIIU5Sp0JRrvoNtAcIphKe5vYMKZHctH5zTp4DtjTOYRTkmLIllxOEaALmD43amvIU54=",
+   "trecho": "Ningún restaurante de Tokio sirve carne humana ni el canibalismo es legal en Japón. Varios medios han reproducido esta información falsa citando como fuente \"un comensal argentino que prefirió permanecer anónimo\"."
+  },
+  {
+   "title": "Japão não inaugurou primeiro restaurante a servir carne humana; desinformação circula desde 2017 | Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoWHFxaqJ48Om2WtdM0u-2OhPS1VI1X_T5HmUmeq4Wwp2QRmHzAjVetTIQEyF3K0GLZYRAMA4quMUiInstYM26hr7l3uyvnV3lFAQoGC-JGLRZm4uyx5ORmidvhqbxLSu1KLOQHx1z",
+   "trecho": "O Japão não inaugurou o “primeiro restaurante de carne humana” em Tóquio, ao contrário do que sugerem publicações visualizadas mais de 530 mil vezes nas redes sociais desde 11 de março de 2024. A alegação, que circula pelo menos desde dezembro de 2017, voltou a ser compartilhada com um vídeo de um homem reagindo a diferentes cortes de carnes semelhantes a uma figura humana."
+  },
+  {
+   "title": "É #FAKE que imagens mostrem carne humana sendo vendida em restaurante no Japão | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1GOG8rsXwY7IKC989Zp5F8t2EsPqEIV-e4fhesbr7SWRP03cK34RdGBq3kFT2CNX_nJFfGG8bYiodkvtgDNbPbTFgwzQ2A2VPbqzik0KAV1B4cXX_4Yl7p6qGb2Bq2Wsp8DCzkPJA0IVpkVnCQfj30BNOC5Aw_MlMVIfS_GAaqmfQ9cGl_vTqC8m95qPRNqE07R_dlsnOl-jFAxLkIdl_PPRL2HdQxILgMh-_EJPuKpCeyt1jwFkMtUDRuBC7Vx4XulNT",
+   "trecho": "Circula pelas redes sociais mensagens que dizem que a legislação japonesa permite há cinco anos o consumo de carne humana e que um restaurante em Tóquio foi inaugurado para vender esses produtos. Os posts são acompanhados de imagens que mostram rostos e membros. Os textos são #FAKE."
+  },
+  {
+   "title": "É #FAKE que imagens mostrem carne humana sendo vendida em restaurante no Japão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmDPeMOpXKo04te3IhsewIGLEVIG98SfvwRrCFqh0Lg5Y52Tp7wEg1JmwmFsQ_HxAMoxvKaLi7yYLYXKgBTCoIs4aWISfjTHLT6te90r4H-Lz-Ew80LIu54kkdWkZW6A9OGdVyikw_8HbEZptxJrc2hL36ix7uGnUVfM978uHj6uQJRnLa8md7hHgJUv1ApOqYhj5T0nzX5p9HOmcVF8uzr7UiW1VctmaohOCKdJHpR9CPM0MxOxwVfYWPaBi5CCJdFcA",
+   "trecho": "Circula pelas redes sociais mensagens que dizem que a legislação japonesa permite há cinco anos o consumo de carne humana e que um restaurante em Tóquio foi inaugurado para vender esses produtos. Os posts são acompanhados de imagens que mostram rostos e membros. Os textos são #FAKE. Procurada, a embaixada do Japão no Brasil é enfática: “Essa história é absolutamente falsa, e não há qualquer menção ao consumo de carne humana na legislação japonesa”. O restaurante de Tóquio citado na mensagem \"que vende carne humana ao preço de 1,2 mil euros\" também não existe. As imagens que ilustram a mensagem falsa foram capturadas do perfil do artista plástico Kittiwat Unarrom no Facebook e de um evento de lançamento do jogo Resident Evil 6."
+  }
+ ],
+ "busca_ok": true
+}

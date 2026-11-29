@@ -1,0 +1,31 @@
+{
+ "query": "employer contribution Virginia Retirement System history largest proposal | employer contribution Virginia Retirement System history largest fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Gov. Bob McDonnell says he's proposed record contribution to state pension - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVGcai2fo57eF-pANYClVczoS0nAj4YBNrOK2ABNKUyWRvrCSgFB_fkQVeaQSjGl30YurVUiSN0h14DNX-toS1kRI1mjZ7gQWYjDzrRExeUm2amrNC_N0ZrJXF9JxYuC-psTSOoaY6B2J2X5n14ksYCAGKnxj9B0eCgsQ1CybdV5HINj6uk8-o8BJBOKpzBJC-zH5U_oXdj_h8wiNok3-5wXSSJHWrxNm_HA==",
+   "trecho": "In 2012, Governor Bob McDonnell proposed spending an additional $2.2 billion on state employee and teacher pensions over a two-year budget period, claiming it would be \"the largest employer contribution to the Virginia Retirement System in history.\" This proposal aimed to address a projected $19.9 billion shortfall in the VRS. The previous largest employer contribution was $1.72 billion in the 2007-08 biennial budget."
+  },
+  {
+   "title": "Virginia Governor Proposes Pension Overhaul - plansponsor",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUXoUpZVdsExX_O66GaG7trtJe6c3jbjSzFc8m-C3I9cfBJtmQXveBQ23sPRFtKKK_lZlJeCCINOQ78ZjTmetZXF_viwnZnVVP-iE6i0KeCJFIA7qpEYbeNpUmDUhPc8xQJZv6lOrlna4i4ZcHbzFwCWc9L7xA2EGBC6ZTRojqGMljvA==",
+   "trecho": "Governor McDonnell's 2012 plan also included increasing state workers' contributions from 5% to 6% and offering a hybrid plan combining defined contribution and defined benefits programs. The governor acknowledged that the state retirement system could not be stabilized without increased contributions from both employers and employees."
+  },
+  {
+   "title": "Virginia Retirement System",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8u5lxpC1qgclp0qhdif2m4D7_dJzPswTyHTQKR5mteIbeY5HNoLozt2M9CkG897Yd0zVOGCfnYqtwQ9gNjHI7WdnkO9AFVv2mlxcArEHUFqkWalqXILgrsFkSgsx3S8kkr5jj1rvz0gEUDZJuzzHSIKrRw1Ebsem5e6UNCk_VUw0vtC3fUw2Xez7ce2SCR2NTiXXWe6pAUggNUS635mJWXPiAqS5AzREBwgThaq8rRbZBQxctR-Y=",
+   "trecho": "The Virginia Retirement System (VRS) involves shared funding by employees and employers. Between 1993 and 2022, taxpayers, through employer contributions, covered 31.2% of the cost of pension benefits in Virginia, with investment income doing most of the work. Following the 2008-2009 global stock market crash, Virginia policymakers implemented changes to ensure long-term sustainability, including increasing the employee contribution rate to 5% of salary until the plan reaches 90% funding."
+  },
+  {
+   "title": "Gov. Bob McDonnell says he's proposed record contribution to state pension - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG07KfM64CHnDAWfXcETxo9fMluSGaCDOUVUAcOsf-zOsjOT8rpUCVAwoydG-NfKTrM3ZgvFnIuU0-tdY3Dxk3-bp-CSnxmzuswFs5NeNxwA25fHBCCjo3Lm79vToZP8LPxJ7dIIL-t1_c0_AWNpRiNsZ8dFLve88cPCuzu82Cl-LdLkGcqLPRMmTQGg6SEoDmeqx7jb2fQFg1cJrhUBUeUzgDhR6cUZ8Q9pg==",
+   "trecho": "The governor, in presenting his biennial budget plan to the General Assembly's money committees on Dec. 19, said his pension proposal, if approved, would be “the largest employer contribution to the Virginia Retirement System in history.” We wondered whether the total $2.21 billion infusion over two budget years would truly be historic. For as far back as the data goes, the governor's statement is correct even when adjusting for inflation. We rate the claim True."
+  },
+  {
+   "title": "Gov. McDonnell says Virginia state employees “pay nothing” toward their pensions - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNUriBBTv1t-lIhcKIrhJDh_RF1iKMi4rshFu2VnRTE-qe3Fffy_qIPLaDVzr7FdIUil1xbvuISj6SZlFO5lm30nWvV9nP2toRDInKvTu4DhkWsJaO2lvfQwsjcPJWrfSx2SATZq6mXOh21laVDK9teVdSBiVgGHT8a-b8mnE8VJV5suJpORQ_Lu23Tthanad4k0ykQsx--BU0iGkfxUyWfA_8nPKofgAlMw==",
+   "trecho": "Gov. Bob McDonnell recently proclaimed Virginia's retirement system needs change. “We're one of only four states in the country that the state employees pay nothing (toward their pension),” McDonnell said in a July 13 interview with CNBC's Squawk Box. “We pay the employee and employer share.” So state employees don't contribute a dime to their own retirement? A couple of our readers who saw the TV interview told us McDonnell's is wrong. So we decided to look into the Governor’' statement."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Ivar Luiz Schmidt Comando Nacional dos Transportes Dilma Rousseff renúncia paralisação caminhoneiros | Ivar Luiz Schmidt Comando Nacional dos Transportes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caminhoneiros vão parar nesta segunda-feira para pedir a saída de Dilma - SECSP - Sindicato dos Comerciários de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqmdnxZj5yGOW1n3VajQEvfvbrsUg6tkEPV2N4WNk1ASqr-F9ZOc7JURxNkmGQezGNXLPNOcpszAzEBWqsfXGTmHTANgHmAUi3LfvrNNZZvL5WPH3hRVApqrWMVWoCh7B1T-uyfgm6pL56UzcpIhfmKM-kJJRVZazL99HSb3Cyg_ncE9KGqgGRxe1nX8E6TbXAjnfptNUpgWEDiROqP0w4R_bNurSp1_VUoH8m",
+   "trecho": "Um dos líderes da categoria e um dos organizares a da a a paralisação, Ivar Schmidt afirma que a luta é pela renúncia da presidente Dilma Rousseff. Ele está à frente do “Comando Nacional do Transporte” e garante que os caminhoneiros, agora, somente vão negociar “com o próximo governante”."
+  },
+  {
+   "title": "'A economia do país parou', diz comando da greve de caminhoneiros - notícias em Rio Grande do Norte - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFEWFv8MMSSIN7TlEkoarUbvL5tRWEWMgCMjsfoQ28C6Ncjt4adUijm6lTsq9mkYt3h47tdThTI-xPkGkji4z42NO4r0M2LbNTEMzp5JO_lJxB5JdkYd9q1ZrswcqHC5xOngUhEpR_m_lqDKgwCX4Ekk3ecBOUaAX9hu0IBdAOFqxO45zAal_xJxk9wWlT1FoSI6lcjllED9Q5VFSn9HxodGv4Wvj7eE8cDT36UZ7K_JGOzX2ksKt_",
+   "trecho": "O caminhoneiro Ivar Luiz Schmidt é o autor da página do facebook 'Comando Nacional de Transporte' que convocou a paralisação dos caminhoneiros nesta segunda (9) e terça-feira (10). A categoria bloqueou vias em pelo menos 14 estados do país e pede o impeachment da presidente Dilma Rousseff."
+  },
+  {
+   "title": "'Queremos que o povo vá para a rua', diz líder da paralisação de caminhoneiros",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1AgolFyaQBuVCKrEQ6t3n7SMthDgFuG0QS4zaiC5dFJVeVcWwZWU2JtNswLDLrDpBUciJP3Vqb08MXFdjfBanL_VngFVK3dmG3W_6N4OdaP1BwN8UQ1opw_CFF9zPS9ZfKTvd9X-uGHzGMz3xFaQ0DFai9hiQ-WXjQIa5M0zQE4qsQ4UEC9gfymyKQfHkCfnDc8XZUZWUjQ23knFt_wf9q27jI8EUpDIzyfRu3w==",
+   "trecho": "Ivar Luiz Schmidt é o líder do Comando Nacional do Transporte (CNT), que desafiou as principais centrais sindicais da categoria e conseguiu paralisar parte das estradas nacionais. ... Em entrevista ao jornal O Estado de S. Paulo, o líder do CNT diz que, a princípio, não há interesse em negociar com o governo federal e que o principal objetivo é derrubar a presidente Dilma Rousseff."
+  }
+ ],
+ "busca_ok": true
+}

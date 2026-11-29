@@ -1,0 +1,21 @@
+{
+ "query": "China vacina completa 1 bilhão pessoas contra covid 19 70 população vacinas | China vacina completa 1 bilhão pessoas contra é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "China atinge marca de 1 bilhão de vacinas contra a Covid-19 aplicadas | CNN DOMINGO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRSHwFqx8UEfhafFr67R3TS5OebybzLbbZpeQvyr39O2Z0vupRe_LeokKDcxExuDiiTwC99kq3fSLPjnmwNN73bFxd0_xSy4Fc1abFco5BhSWQtFRgaUilsI3qlK0q7ms8ecePSK8=",
+   "trecho": "(June 20 2021) A China atingiu a marca de 1 bilhão de vacinas contra a Covid-19 aplicadas. O país quer vacinar 70% da população até o final de ano."
+  },
+  {
+   "title": "China está perto de aplicar 1 bilhão de doses da vacina contra a Covid-19 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEPAH1k80XqF8zLI1wW6-w0u1ER6ztC5hdC_Kove5OP4RXfH423FU-srsnx7dWmwkTmrqDbTo4s3bUheGeQE3-2MM4g6yUN1ZpJabQ99qyg6i2eTbqaGvD7JaXAOw6GJ5-dr744rI=",
+   "trecho": "(June 18 2021) Em poucos dias, a China alcançará a impressionante quantidade de 1 bilhão de doses aplicadas em sua campanha de vacinação contra a Covid-19. Até esta quarta-feira (16), a China administrou mais de 945 milhões de doses – três vezes o número dos Estados Unidos e quase 40% dos 2,5 bilhões de doses administradas globalmente."
+  },
+  {
+   "title": "Coronavírus: notícias falsas sobre receitas milagrosas e teorias da conspiração tomam as redes sociais - Agência Pública",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiQ3whUKpkQPbYROTrLPhDwcj2B0q5uQyTd1MH96f4hsGLPTSCrYWSrNp_jjtBT6G-fJ6smu9mw_72b_vsE8tLlB72tWbTU4rNTARJo3Voi_9C2kuK6mfrqUzPsl1M6KD5yO3qmRyF2ia7reACnQ=",
+   "trecho": "(March 23 2020) Para barrar esse fluxo de desinformação, agentes de saúde, órgãos oficiais, pesquisadores e jornalistas estão trabalhando incessantemente. O Ministério da Saúde criou um aplicativo e um site apenas para tratar do tema coronavírus. Até as plataformas de redes sociais anunciaram medidas especiais nesse sentido, como direcionar buscas sobre a doença a sites oficiais. Na linha de frente dessa onda de desinformação, os fact-checkers trabalham para verificar e desmentir boatos que circulam nas redes."
+  }
+ ],
+ "busca_ok": true
+}

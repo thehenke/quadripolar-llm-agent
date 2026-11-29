@@ -1,0 +1,21 @@
+{
+ "query": "Floridians salaries shrunk inflation adjusted decade economic decline | Floridians salaries shrunk inflation adjusted decade economic fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Report: Wages For Florida Workers Flat For A Decade - WUSF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOAujsBnH6JMOGJU8ZFu4kc-OKD8XBVDHTZ4Edaw3pL20BKzKh3xtfgSCUcaa95yukVARg_i6dUEAtaK9Xog6tSojKJJnL7le5vkMtiEL-sBnkCu8eavQt7Lm6noNi8o1XPCuuHF2gzpm05ijrVPFFNaa9p685Ibz3gEecsgPGnEJZnPhrdDkh-BaCSg-hUz2BDw==",
+   "trecho": "The Bureau of Economic and Business Research at the University of Florida this week released a 10-year overview that said average wages remained relatively flat between 2005 and 2015. The report says after wages were adjusted for inflation the average wage hovered around $45,000 a year. It actually declined right after the start of the Great Recession, rebounded slightly but then fell again. This pattern was seen in metropolitan areas and in different industries."
+  },
+  {
+   "title": "Florida's Struggling Middle Class - Center for American Progress Action Fund",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLVhAe5kY-aJjjfxkTgzutPME8ToryxH4aDMV4MXixTIkzdWdlB-n9eBqD8N2HnVPemqgtvOozu3fqaa6QAZETelcCQYnq80Z3xuhr5SasqftHB4YYjzVlqUDtZ_Wke7McDYnFwP-vY0gmz0U7QFPsLxWLSvWhEGO9jGq14q8xeyt5F3x7l0VsgGNA",
+   "trecho": "This rapid decline—which was slightly worse in Florida than at the national level—caused Florida's median income to fall below its inflation-adjusted 1987 level. This means that middle-class Floridians are now earning less in real terms than they were 25 years ago. For those workers near the bottom of the wage distribution who are struggling to make their way into the middle class, things have not been much better."
+  },
+  {
+   "title": "Low Wage Growth and Concentrated Economic Gains Characterize Florida's Economy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAukC_Yl_pX0dkD8wGcShZvfj9SP3aIKa3jhlMfnCQnTZZHudxdYyzaiSonbBuxJ9iJ4nJgnfxnvyqE1mhIjZYp6dGLlDBmoeyOBPuXjDWyogh6-NgZG6CTh2mS5QhjE7r6bqhAZFhGiReoUAgnWfh5s0XmNmuKcDbNtExzmfM6vn4aK1IPXCZ5W2ucaslNRcKxjk6yFh0FyFjHIyCE1dm__tNpnSiAMP6WBZa",
+   "trecho": "Between 2000 and 2017, the demographic and economic makeup of Florida experienced significant changes. The economy, in aggregate, saw some improvements, but the resulting economic gains were not broadly shared. ... Wage growth overall was minimal between 2000 and 2017, despite increases in productivity."
+  }
+ ],
+ "busca_ok": true
+}

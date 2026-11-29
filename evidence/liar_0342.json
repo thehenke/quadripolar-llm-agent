@@ -1,0 +1,11 @@
+{
+ "query": "cost primary secondary education increase 1000 per student PERS | cost primary secondary education increase 1000 per fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Are increased PERS costs responsible for a $500 per student increase in state spending? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL-R6ux2Bp6F5vjabizFobgyPQ9WLo2nkKW-UO4SZSmdcgtnQEsiempOxWeksRX-q-YA10WJcl79T5HDp3eACUhfHunE-plB7v1-H8LMPPNRcNpJSxVAeZetYcBujhg5XLMoRplU6xyd8b7jvpVenFUwbKs113DciucTTBuCKL7upMPpHBFNkAgeMMD0HowyCHyLhuT6T3fr9aeGD1GzN17Xp-A2-K7yX7nA==",
+   "trecho": "Says \"in this next biennium, the cost of primary and secondary education is going to increase by more that $1000 per student. Half of that $1000 – $500 per student – is accounted for by the increased cost of PERS alone.\""
+  }
+ ],
+ "busca_ok": true
+}

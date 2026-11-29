@@ -1,0 +1,36 @@
+{
+ "query": "STJ Imposto Renda 20 venda cotas FIIs FOFs ganho capital decisão 3x2 | STJ Imposto Renda 20 venda cotas FIIs é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Incide IRPJ sobre ganho em operações entre fundos imobiliários, decide STJ - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdmQ2O5VVKz4GZLbJhCuyhbsUAXeI2LQ8GBygMKYVZg-ijJfPLFgAzspbT-88CQm4TwzWnT5r9KWz3Z4R2BGUqzkY_S-Gjmv9U35wJCRVubaCrmXgJamyF4jpnNtHLbdpBz2mavQYr3C5_0PUMv451IZPQk2hu2P2OIu0fNSBwKUyIkJM7V9H47LMTcNJRA2p1G7cysK0O2nASw6ganGraP9B8",
+   "trecho": "A 1ª Turma do Superior Tribunal de Justiça (STJ) decidiu que incide Imposto de Renda Pessoa Jurídica (IRPJ) sobre o ganho de capital obtido por fundo de investimento imobiliário (FII) na venda de cotas de outros fundos imobiliários. Prevaleceu o entendimento desfavorável aos contribuintes, com os ministros Gurgel de Faria, Sérgio Kukina e Herman Benjamin votando pela tributação, e Regina Helena Costa e Paulo Sérgio Domingues vencidos, configurando uma decisão por maioria."
+  },
+  {
+   "title": "Incide IR na venda de cotas entre fundos imobiliários, decide STJ - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5sc_4UW-9t33BOP-VvG_Yzu3lJtEXVS-B4R175rcr17rSmQ3rbhbERq9i8XUWB6gPvVY1_sNcqYv1pT7WLryJ_xrlDx75khH9fxoI7JuGvEK1Pl0GqCBtdo2codD5eoBDcabQWJe1S5BioF7pOJ5gv-70b8XpvmSlgOgohJFRynEMOJ7FXBB4T-TzmciH7VG0nUuuKyXUmRFgF_YZqR8udEcDIl4L",
+   "trecho": "A 1ª turma do STJ decidiu, por maioria, que incide IR sobre o ganho de capital obtido por fundo de investimento imobiliário na venda de cotas de outro fundo imobiliário, nas chamadas operações de “fundo de fundos”, ou FOF. Prevaleceu a divergência aberta pelo ministro Gurgel de Faria, para quem a alienação das cotas se enquadra na regra específica do art. 18 da lei 8.668/93, que determina a incidência do IR sobre ganhos obtidos com a venda ou o resgate de cotas de fundos imobiliários por \"qualquer beneficiário\"."
+  },
+  {
+   "title": "STJ mantém cobrança de IR sobre venda de cotas entre fundos imobiliários - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpPsUcsGBlf6I1uUEpFToxDCQsuUI0UtGAit2oI4TyUNnVz2zYjrIbJB0OAgUASGr9UxCBcsTkcnSzaUpmucfYx4yqdmfMFwkPoXoMOeFRRxTBz_hdEaRl4BjslozKb6C-id3tlxjNd5fgP62n-6LZbYL9u7LQESJDRtcSn664UJ4Yc7QSCWbWFM7Fk0QqjrqOCo5XQ0tqBoPl3UWSS_QuKRkT91FfEw==",
+   "trecho": "A Primeira Turma do Superior Tribunal de Justiça (STJ) manteve a cobrança de 20% de Imposto de Renda sobre o lucro obtido por um fundo imobiliário ao vender cotas de outro fundo. A decisão contraria um recurso apresentado pela Rio Bravo Investimentos e afeta principalmente os chamados fundos de fundos (FoFs)."
+  },
+  {
+   "title": "STJ mantém IR de 20% sobre venda de cotas entre fundos imobiliários - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEW9jmORILif75HIJjIDD-sRQKeWy8WIB3Ey_Tjut-3tG8YfrRZkgRAm1CqaZUx84sMPOKnaSqhGpNrdHHfVS9PauxGWpzwNpygatPoMVUfamm80bO1DK1C6zrol0tNPGGLnYhvixnayHBmP_-T0r_CgcrIJK8Aj_E1G13Xkxx_t806JebO68Fo1x3B_VO5bTlQYekCS7G89HD8rqv3FwQDNex1ILNc5-3bbXy",
+   "trecho": "Uma decisão do Superior Tribunal de Justiça (STJ) sobre a cobrança de Imposto de Renda (IR) pode afetar mais de 400 fundos imobiliários (FIIs). O tribunal manteve a incidência de 20% sobre o ganho obtido por FIIs na venda de cotas de outros fundos imobiliários. PUBLICIDADE. A cobrança já era adotada pela Receita Federal, mas agora ganhou respaldo do STJ. Especialistas ouvidos pela Broadcast avaliam que a decisão aumenta a insegurança jurídica no setor e pode levar gestoras a buscar outras estruturas para essas operações."
+  },
+  {
+   "title": "STJ mantém cobrança de IR sobre venda de cotas entre fundos imobiliários | VEJA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM3ew25WlU24Mh2OcIuIosVNz7uTX17tK5ha1veQz5Jat2L9xGybUgqUCtZkqY0RsVZU5vNV5T1dpbhf9MOp8zomfhfgvlhPqE95WtUtWsk7R3z3ChTzaknWMAMg5AJJ7pK3bGEe4youtdCtHHidyQbCyLpoa99COfHuq1Vgt5revccLSm_A8L_9ZJhS9z1GpiOXqc271RIJ_YNq2FstILeOlpp1jv8w==",
+   "trecho": "A Primeira Turma do Superior Tribunal de Justiça (STJ) manteve a cobrança de 20% de Imposto de Renda sobre o lucro obtido por um fundo imobiliário ao vender cotas de outro fundo. A decisão contraria um recurso apresentado pela Rio Bravo Investimentos, que tentava afastar a tributação desse tipo de operação. O julgamento envolve o Rio Bravo Renda Corporativa Fundo de Investimento Imobiliário e ocorreu no Recurso Especial 2.211.684."
+  },
+  {
+   "title": "Decisão do STJ sobre Imposto de Renda pode atingir mais de 400 fundos imobiliários",
+   "url": "https://vertexaisearch.cloud.com/grounding-api-redirect/AUZIYQHJum1ldPiNfviarvMmSkbmcJqMTH5vgHzy6dBID8K-SZ4tzxPRZzVzY6OtxrNRLqCRX1QzsFzIHQFX3AurPjVxejUaQKsRa_fTe3E-Iagq_J6TBf_yDGf7viodVrE4-fXxG-d_yhU7N08GAlPsS8fEXJdOnW30HEjbkoWo0Hxo1q1oydzWoaOovH9CeVdcBoZz-NDmwiF0Xdvx_UnOB6ZvWW_D_GVLIGBlgCg=",
+   "trecho": "Uma decisão do Superior Tribunal de Justiça (STJ) sobre a tributação de operações entre fundos imobiliários colocou em evidência uma discussão que pode alcançar centenas de FIIs. O tribunal manteve a incidência de Imposto de Renda de 20% sobre o ganho obtido por um FII ao vender cotas de outro fundo imobiliário. A cobrança não é uma novidade criada pelo julgamento. A Receita Federal já defendia a tributação dessas operações."
+  }
+ ],
+ "busca_ok": true
+}

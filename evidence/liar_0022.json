@@ -1,0 +1,16 @@
+{
+ "query": "Afghanistan killed in action improvised explosive device IED conflict statistics military casualties | Afghanistan killed in action improvised explosive device fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Bob Casey says non-IED deaths in Afghanistan are “very, very rare” - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvzV9CSMZNmlAzNvyphivl6t4001hr7fNHss2eXiishV9ZK3WoWWV2HOyaxVNS3OmsL6XoPnici9oPmPhW5uNuX-2Ibu3jw6mwvRWJC9vo_SDJnF5XQimiaIez0Wo9zjd0TK-oCSZ8MvnZtfl94mImaTwnc2zqtGnozT-PJwPIYiwnxUqwJGl78j1s2GOiIK5tazmuwkRAeshjeBkwu6juMqwKoMdQ",
+   "trecho": "In Afghanistan, \"it is very, very rare that someone who is killed in action is not killed by an\" improvised explosive device, or IED ... One statistic Casey used in the conversation caught the attention of a PolitiFact reader, who asked us to check it. “It is very, very rare that someone who is killed in action is not killed by an IED,” Casey said... We wondered whether non-IED deaths in Afghanistan are in fact “very, very rare.”"
+  },
+  {
+   "title": "Real, fake IEDs put Afghans at risk - DVIDS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvo09yhR2vwNZ5Gvz7nojJEi_GPN-dAzcQrAGXDJ-gGqL4MPknn8PGc0O9_oImCuXvOXS7s40yH7I506mRfivSM-fLQiFq5E-X_ezG1NU5pIIbFQMWgaqx8oUfXgSiU96o2ZSY-zOIi2JoV1PM3bzBAUov7yvQyESL9p41mnE=",
+   "trecho": "Coalition forces found and removed an improvised explosive device that insurgents planted in the wall of a mosque... The IED was a hoax IED - a device planted without any explosives and possibly intended to lure coalition forces to blow up the mosque... \"This hoax event appears to be an insurgent operation designed to discredit [International Security Assistance Forces] in the eyes of the villagers...\""
+  }
+ ],
+ "busca_ok": true
+}

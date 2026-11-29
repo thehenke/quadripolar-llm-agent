@@ -1,0 +1,21 @@
+{
+ "query": "Michel Temer base naval Restinga Marambaia Rio de Janeiro carnaval gás de | Michel Temer base naval Restinga Marambaia Rio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temer embarca com a família para passar o carnaval na Restinga da Marambaia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR2Qwj-U-cy08Kjvm5ZVJSMPpIlfSrPtmHdxtaVu2wfJu1Lli5VFh_ITGedZIGttDEzoN9hwWAv6utWmm1hXZa_bepG6-p-KOmdWHxKokIqbXVptQ0_M46OZ7JTI682ZVXGNEq_p7VcvsBcUCXvdOIIr7ryP5RBjFRYnFjLgY7j3Jyh88jJQx8_UU3MJA9eU6rLG18bzAtsVnj8BuhHnU9jrlF5mIriDPBhJG6HADj2NWnaRsYOFuz_vpscA==",
+   "trecho": "O presidente Michel Temer embarcou com a família, na manhã de 10/02/2018, de Brasília para a base naval da Restinga da Marambaia, no Rio de Janeiro. Temer, que não tem compromissos oficiais, passará o feriado de carnaval na base naval. A restinga da Marambaia é administrada pela Marinha do Brasil e o Exército Brasileiro. As praias são públicas, mas o acesso é restrito por ser área militar."
+  },
+  {
+   "title": "Temer reduz número de servidores que vão à praia com ele no carnaval",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTxMS6WINKbK3zmgmiapjVQ0NOMEApQO33iW4MOBZNKCeFHP8CidfcP6ZRUwVG_JENC-jJatAPCtQln3FuqLyo6bjna9np2L5xsvbleZwvu_H3KBDvx_KMK7AQkmXenSyALA_ISSoeVjhhD-fYLWMdqKS4x5dYQ9XI0DfV1RsjLWZrylgMC_8OZ7L7H7Ydbsx-MhWVZJx2EMO2tOSfCC1Kl5vctenMJJgODll7MPDZ8RBFiVtSK7KEt9mdR473L3IO0nUmK-0K2VatE00fOuf51tumWStHgQIqEy_eP6CZjcP0pg==",
+   "trecho": "A repercussão negativa do grande número de pessoas na comitiva palaciana para passar o carnaval na base naval na Restinga de Marambaia, no Rio de Janeiro, levou o presidente Michel Temer a reduzir sua entourage de 60 para 40 pessoas. O ministro da Casa Civil, Eliseu Padilha, informou que Temer decidiu passar o recesso da folia com a família levando menos funcionários, conforme orientação repassada ao Gabinete de Segurança Institucional."
+  },
+  {
+   "title": "Temer passa o Carnaval no RJ com forte esquema de segurança - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF43G1wW8EFfRf8uI8CTlw2YnUCkc_CFsSJRMI6fVqOUUpNvmDzp_4aEJAgFq3odndv2TMe6OjMoxzMjcMVQeRWB_2YJMybQ3eAmMkZhJwpbkMSPJwpM1sOoR0ZRipbxnczfheY6pk1GNzKejui0PqWjZRTFfpGkl3ET8lG55FwRz73aFfQYMV5PMZ-1uHvL-2xL_dkoxTRRoRc3wif4A==",
+   "trecho": "O presidente da República, Michel Temer, tem um forte esquema de segurança no entorno do trecho da Restinga da Marambaia, numa unidade da Marinha do Rio, onde ele passa o Carnaval. Durante todo o sábado (10), desde a manhã, a capitania dos portos trabalhou para impedir a passagem de barcos a pelo menos 1 km de onde o presidente está instalado com a família e equipe."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Primavera começa mais fria história Centro Sul Inmet frente fria chuva forte | Primavera começa mais fria história Centro Sul é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Verificamos: é falso que frente fria fora do normal atingirá o Brasil - MetSul Meteorologia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMYREjyOBSLW0o5EGNMRJ6utrFNDEUGXKHvQaYJ-kJPZxUraCM2T2xDnRrnL_pFK9G8sK9YjF7Gn-hnrRDxy3LFT4glykFNQ3TKCNnpyiowcUMOkHCiiYxrBbs_SSvwgN4lB4T_UMGNqJ7Ytk-6LU2g59lXYHXs7-NIgllbJPng5alcFR9AbEhhp_uDhfQBq5n1xQ=",
+   "trecho": "Publicações se multiplicam na internet sobre suposta frente fria que seria uma das mais intensas da história no Brasil ... Frente frias são sistemas comuns no clima do Centro-Sul do Brasil e chegam ao nosso país em todos os meses do ano, com maior intensidade nos meses do outono, inverno e primavera."
+  },
+  {
+   "title": "Primavera começa nesta terça com chuva, temporais e queda de temperatura no Centro-Sul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaPEDLWRoIvMhIxkt3WuUKxQ0R4zUDR2GVv6zyYz2R5l0MDTvtVD-4C87-d1Rf6gRy1GcBey3cGDIns3IctYAGSzBnv0kI3OOFuKKoG-GIjTYMUX9Ju_N3HZX3q0SDdkdWxaThQ3rA_Nfbw8WbxXBZE_0ESLP3bdCbbZCK4m8m1LI2KDT9WSVLCYF-9gnAbHJGtDvX6-HabRntdlZs-c0_hlXFev00pM17SKiyaLvv_jyJa0AxIatKYvMVMr-rd7Hon2cp6h0KEr3uZLc=",
+   "trecho": "Nova estação começa às 21h05 com avanço de frente fria, chuva forte em áreas do Sudeste e Centro-Oeste e frio no Sul."
+  },
+  {
+   "title": "Primavera começa com frente fria no Sul e calor intenso no Centro-Oeste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEABT84Iw7SZJckxQ3NRO2DNqjZq1j1ZjKWI44ml-eYkXWIpV8rCDAdP9B0owp_hMdk4dmCeI4obPgcRahDihEVsx8JJVt8qZAsX1S8icyAvnELxBWsWjTO0R_hBp8UVQA1PDzlDeqc2VMqLgGKGLHAaqGNneUH5EGY03WC-jWvdN94QNY57m8kvGlSDa8MFx11Qjz-tezza75jzC4h_qx4k44=",
+   "trecho": "A primavera tem início nesta quarta-feira (23) e apresenta condições meteorológicas distintas entre as regiões do Brasil, segundo o Instituto Nacional de Meteorologia (Inmet)."
+  }
+ ],
+ "busca_ok": true
+}

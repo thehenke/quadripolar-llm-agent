@@ -1,0 +1,21 @@
+{
+ "query": "abortion statistics 50 million since Roe v Wade decision | abortion statistics 50 million since Roe v fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rick Perry says there have been 50 million abortions since Roe - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1EINQfzZOGrLGHz3r99h7BcMPs4Lbdn7x_guxg7Pj-5Qi1iFUCVxTcuJJH6gmksVvdvJgXVOdBk5IKbX4pqiCyBLjBePDVpC25DGzyL4YQ1dSvSnZCUywhAUUqsIBTMfLWVYbpXv_09n-7ql7M2FcWVxEVqjHyP02myxpxxOQwOrYe4xAAWRgLxppjTY_qexKzDrKzI_iYrPgPI4mIbVrUDR2DTltWQ==",
+   "trecho": "Rick Perry's statement that there have been 50 million abortions in the United States since 1973 appears to be on target. The Guttmacher Institute estimated 49.3 million abortions through 2008, while the National Right to Life Committee reported about 52 million through 2009 and over 53 million through 2010, accounting for under-reporting."
+  },
+  {
+   "title": "Jeanine Pirro wrongly says there are 63 million abortions per year in the US - Poynter",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6983q9Piqo93zqC_mPY635MQFH17SNjpqFBwd5pcKhUX3YsKw49C34GrM6VQSUeEADcKgct6Py302OipoKvLi5YkR74VLJySSFkEqGamZmFQh24BhfGz2sVTWrNVa0GQlJKrV1WPVMU1Zws_KCUPF4luTIAkWAr2fapUInHV2QSQgZysj5O_P_ULbkBF-dauUCUjJSAs1eBdQt9P3KUJue4AQjnMv2oE2X1Q==",
+   "trecho": "Jeanine Pirro's claim of “63 million abortions a year” in the U.S. was rated False, as it vastly overstates the annual number. She appears to have inaccurately referenced an estimation by the National Right to Life Committee that 63 million abortions have been performed *since* the Roe v. Wade decision in 1973."
+  },
+  {
+   "title": "Abortion Distortions - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER0n6zxB15uTzx33e0VKXVHwbtYWkzZybKrvUPR93Fa-R0jX7-4GBgNXogKBRcbm3eGr8p8xRw3Azh97YfT9_iN9at8gtJNNdrORL1CFj4LTuV7pNpnZ-v9gqm1R9pOXiZ5aoG37a29mkPESgTmJ0E1fc=",
+   "trecho": "FactCheck.org addresses various abortion-related distortions, including a debunked claim by Senator Barbara Boxer about 5,000 women dying annually from illegal abortions if Roe v. Wade were repealed, and Senator Rick Santorum's incorrect assertions about increased female suicide and crime rates after Roe."
+  }
+ ],
+ "busca_ok": true
+}

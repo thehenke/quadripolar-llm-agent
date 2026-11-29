@@ -1,0 +1,21 @@
+{
+ "query": "TRF 1 reabre investigação facada Bolsonaro Adélio Bispo mando TRF1 sigilo bancário | TRF 1 reabre investigação facada Bolsonaro Adélio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TRF1 permite retomada de apuração sobre facada em Bolsonaro - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWeTX_2JJNuAG1d5uYG7G4mQeYQ5pZ2mNrv9FrccpsKgG3iWvY4_RGTC8jp9YFbsqzaD2W8aJ4f5MyThnJCAW3aG7_E1-liVTLTjUxA_UvHqCIsJILZsjOAc7739nkuNzuH3McgItBrArYgG2fTW35SbFZZCF_qHsLniAkiPvmh8rHPa0GLmN",
+   "trecho": "2ª Seção negou mandado de segurança da OAB contra quebra do sigilo do advogado de Adélio Bispo em investigação sobre facada em Bolsonaro. ... TRF1 permite retomada de apuração sobre facada em Bolsonaro - JOTA. ... TRF1 permite retomada de investigação sobre financiamento a facada contra Bolsonaro. ... 2ª Seção negou mandado de segurança da OAB contra quebra do sigilo bancário do advogado de Adélio Bispo."
+  },
+  {
+   "title": "TRF-1 autoriza quebra de sigilo bancário de advogado de Adélio Bispo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLxgxv1-ZU-JWCpDNDShkAJDFBPt9NtGNkZqKiNfJkP54PCJnJx5XxCLkfnLdhXRZpxJBnwQh5-iO08S-EQRlxN0044b27uIwJY2HbaQ5kda3S5ntg4g52o669Pns61Js_H_xl7oj1inNyXyV5aIm5Gsx4-bSOSAz18wdrlUW8MhwMwWXLE6_5eMKzxkPdr8bWGjuwlXBZnn4QQmqILDY=",
+   "trecho": "A 2ª Seção do TRF-1 autorizou a quebra do sigilo bancário do advogado Zanone Manuel de Oliveira Júnior, que defendeu Adélio à época."
+  },
+  {
+   "title": "Facada em Bolsonaro: entenda o que se sabe sobre o caso quatro anos depois",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPvmCZr8Zi-UKw_Wry6cC9_ZD5QPxl3LfEhVOPJHEllWddTc4K9qOHd4rGAq4nc4xj9CENH8PGd-bkL3qOoRNwDKTTtShlCjigfnCteuYFKY5ww9ic7KhqO2_6Tdj936VM2fHE9z7qSAKcOxLK2pklJfaSvJOKifLe0p1RqBQgzI_2a1whV8ok",
+   "trecho": "A medida foi autorizada com o objetivo de chegar a uma conclusão sobre como Adélio Bispo, que não teria condições de pagar por um advogado de renome, segundo o TRF-1, contratou Zanone. Por ocasião da decisão, a Polícia Federal reabriu o inquérito que investiga o caso, para analisar os dados do advogado. ... Prestes a completar quatro anos, o episódio da facada no presidente Jair Bolsonaro segue sendo alvo de boatos, especulações e desinformação. Desde então, diversos conteúdos relativos ao caso já foram analisados por agências de checagem, além de receber uma ampla cobertura da imprensa brasileira. O Comprova, por exemplo, já verificou ser falso que Bolsonaro tem câncer e não levou facada e que médico de Bolsonaro disse \"câncer de intestino\" em vídeo de reportagem, mas como brincadeira."
+  }
+ ],
+ "busca_ok": true
+}

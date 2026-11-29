@@ -1,0 +1,36 @@
+{
+ "query": "Planned Parenthood Congress approval 60 percent support 11 percent America public opinion | Planned Parenthood Congress approval 60 percent support fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Public Overwhelmingly Supports Planned Parenthood",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_XxQ5G0PLXhzqbKJB7DvIvDClB7iZeZXRGSI40WqbSbTKnlzX1ycGpCbNutHR0MI5NeIcoHyH1KvqLMrJ0MIw5CYV8o075NUwGIOOnI0BpAsmHRLWqX3vjp0CuvW26gKDpiCC2RFEbI9PlE-PHe2IOfc_MvWvEaRe1W6CQ-7pkUhmTlKId6qF0-00I57AhH3muf_jr8s6WQbqnlLcqS-OS_cpy-OF_zCk_8bb5mEAKYJAAvIFgX2CL2WdNUHxNsn5W",
+   "trecho": "(March 19 2017) A new Quinnipiac University poll shows that 62% of voters oppose cutting off federal funding for Planned Parenthood. + After respondents were asked, “If you knew that federal government funding to Planned. Parenthood was being used only for non-abortion health issues such as breast cancer screening, would you still favor cutting off funding to Planned Parenthood?” 80 percent opposed to a funding cut — and only 12 percent were in favor of cutting funding. ... A poll from NBC News/Wall Street Journal found 6 in 10 Americans say they're opposed to completely eliminating Planned Parenthood's federal funding — including more than 40 percent who are “strongly opposed.”"
+  },
+  {
+   "title": "Fact: Public Overwhelmingly Supports Planned Parenthood",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeMlRckSnlxITEtuGu0OY8NYHwuBoBI1MuOalHRtdzu4nEXgX6aZgMcyhP-zefw5Zf7uHEPsVRsF4wCQoACjDOebGCl5ndy0wJdX9uT6bJnv6xprCg_N9fLRrA8grhGVD38x6N-f1xT3TYWgrqHG2RNXmmz1HeJgIC2x6DNhfgSej2fvcn88wTG3qv0jDtrg6JAbPiVOcs2G4BDV0afA==",
+   "trecho": "(January 05 2017) An additional poll conducted by Hart Research showed that 60% of voters overall oppose cutting off funds from Planned Parenthood, including 65% of women. ... A Quinnipiac University National poll found that 69 percent of American voters — including 56 percent of Republican voters — oppose shutting down the federal government over funding Planned Parenthood. The majority of voters oppose blocking patients using Medicaid from accessing Planned Parenthood, and a strong 60 percent percent of women oppose blocking access to care at Planned Parenthood."
+  },
+  {
+   "title": "Sixty-Two Percent View Planned Parenthood Favorably - Gallup News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMPISMSkb5culwm9FMFvdDcUQQojAf82EtLVGYR5iiY-Yt5oHhsNQP2OVo44AplVm6D3_-qWOWdgm4XGwpJjx7amBCQ1r-bq_RBS1MDEpzBnfWthkV7qiwbymWb8RX9LU9teKo6mcSKxfw20Jw2-fdtChn_-SRIj3LLAkKTE0Tb9zAhLSb-P3j_hLVIRgA6h2YbbuuyN6j",
+   "trecho": "(June 27 2018) WASHINGTON, D.C. -- Sixty-two percent of Americans hold a favorable opinion of Planned Parenthood, the powerful pro-choice group whose high-profile role in the abortion debate has thrust it into the news once again this month. ... Its favorability is down from decades ago, but up slightly since 2015."
+  },
+  {
+   "title": "Fact-checking claims about Planned Parenthood - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhBJKGpd0M8yOvY_byH45IM6O6Sa7WCFBeMs1CDK3meB_KCZMGIQ3tSOgJFy5-qLAVo7_kLTULJsInlg4px2Z-s21ekAkInXzqcJRHyOPd7yuYGmWYB8DJay4l3B47piHXH40ZRpYrFwPKvKCzk0m0Ge-Tz78cQtMEpfY5VUzWn0zTD2DBO8MRuwzM6GB5ENs8_C0W",
+   "trecho": "(April 11 2011) Online Hoaxes · Coronavirus · Health Care · Immigration · Extremism · Taxes · Marijuana · Environment · Crime · Guns · Foreign Policy · LGBTQ+ · Well Informed. People. Donald Trump · JD Vance · Mitch McConnell · Mike Johnson · Joe Biden. Media. PunditFact · Tucker Carlson · Sean Hannity · Rachel Maddow · Bloggers · PolitiFact Videos. Truth-o-Meter. True · Mostly True · Half True · Mostly False · Pants on Fire."
+  },
+  {
+   "title": "Issues: Planned Parenthood - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaGWTvTAetXr2156dR1ialCOpOkIrq2oNDQxJgZqczffxAITezHwiura7sI-p0wBxOGDsmgnEMN4q6lISPW6WlVRIYJvASc23x6xVCnaG0biQEPD-Wk9KXm20UBK3c6iD6tYFiFY4XDs8NpnYKdlAb",
+   "trecho": "Carly Fiorina falsely claims “the vast majority of Americans” support defunding Planned Parenthood. Actually, national surveys show the opposite: most Americans support continued federal funding."
+  },
+  {
+   "title": "Planned Parenthood - United States House Committee on Oversight and Government Reform",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjU89oMF4YDmMsp7vdMdIhfQBXfcgGsfg5gM4yCgVDm2M4EjPuzewIUykSHsnMad98kjBcOvJICmxDs5lDEu-1HRHPyfbGUlU06Q6_lqrvYaPoL3zKMY4oewYPQXeGmnsRxhAZ5VkgBpttEtL0FSLF0f3mpXOb7K63",
+   "trecho": "Takeaways: * Planned Parenthood does not need federal subsidies. * Planned Parenthood is self-sustaining. Reported revenue of $1.3 billion in their most recent annual report. ... * Salaries at Planned Parenthood are lucrative. ... * Planned Parenthood spends millions on travel, galas and real estate. ... * Taxpayer dollars subsidize Planned Parenthood's political affiliates. * Planned Parenthood's claim that only “three percent” of all health services provided are abortion services is false."
+  }
+ ],
+ "busca_ok": true
+}

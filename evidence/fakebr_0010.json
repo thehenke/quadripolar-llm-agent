@@ -1,0 +1,21 @@
+{
+ "query": "febre amarela urbana risco pequeno Aedes aegypti transmissão viremia mosquito silvestre | febre amarela urbana risco pequeno Aedes aegypti é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "7 Mitos e verdades da febre amarela - SBMFC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtdnyilQis4h-EfIYe1UoZREv8tjz4UjvRMsbh_Z5JlMbYLjpItbDgxfUoJhCreiAki9tpHV1DQ484RUoaUg6ahOFWfYxXALAfOdi-F_wmoo6lfJi0qQLipDPvvy-rz0H83KjSFFXkHTI8a8FbCd70J_71jG2GWE_tPcqK_g==",
+   "trecho": "O grande risco é que se o hospedeiro humano (a pessoa que está com febre amarela) for picada pelo Aedes aegypti dentro da zona urbana, esse mosquito pode transmitir a febre amarela para outras pessoas dentro do município – ciclo urbano, quando deixa de existir apenas em matas). ... Atualmente a febre amarela está sendo considerada como ciclo SILVESTRE, e todas as pessoas que tiveram confirmação da doença foram por picada de mosquitos que contraíram a doença de macacos”, explica Lucas Gaspar Ribeiro, médico de família e comunidade, membro da SBMFC. Confira mitos e verdades da febre amarela: 1. A febre é o principal sintoma. VERDADE. A febre amarela é considerada uma síndrome febril transmitida por mosquito. Assim, o principal sintoma dela é a febre que dura até sete dias. Associados à febre, o paciente apresenta alguns sintomas gerais e inespecíficos: calafrios, dores pelo corpo, dor de cabeça, dor nas costas, mal-estar, náuseas e vômitos. 2. A pessoa fica com a pele amarelada. VERDADE. O nome da febre é característico pois em torno de 15-25% dos pacientes ficam com a pele amarelada (icterícia). 3. Qualquer pessoa pode se vacinar. MITO. Atualmente, o Ministério da Saúde considera uma pessoa com vacinação completa após duas doses da vacina, sendo que é necessário haver um tempo de 10 anos entre as duas vacinas, exceto nas crianças que é com nove meses e quatro anos. Importante ressaltar que não são todas as cidades do Brasil que necessitam de vacina, apenas as que tem macacos com febre amarela ao redor (risco elevado da doença). A vacina, como todo medicamento, apresenta riscos à saúde, por isso existem suas indicações e contraindicações, que estão a seguir: Com duas vacinas, a chance de ter febre amarela é muito pequena. Um ponto a se considerar é quem pode e quem não pode ser vacinado: crianças menores de seis meses e idosos acima dos 60 anos, gestantes e mulheres que amamentam crianças de até seis meses, pacientes em tratamento de câncer e pessoas imunodeprimidas."
+  },
+  {
+   "title": "A febre amarela ainda representa um risco para áreas urbanas? — Ministério da Saúde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8Z4zOjHeYECy-0rJ42tOGjUxPUgVz_5xFnNnjEZWM9kTHByU_LnNKpDktt8XWTTg4KTGWEV86mrJqpeI-SVjqnrLdrcUVK1glIu1BQcvNIbkUIORYxCBIauFEZNG8w9ArIGypYka3kbUgqviEsBq7GW_8goGE1vrd0z2Dh-afNyXP59KDS2fgBid70Q9B0tyDQ7WzcoNflZCk44pPjvgdauU4qHRifP8g7TuZUaJgcsa7gbhgEcM053U-vfOX_zd9O_Xv1QA4AUicowUBF_A6R7kcFitP2omzPA==",
+   "trecho": "Embora a transmissão urbana não ocorra no Brasil desde 1942, a presença do mosquito Aedes aegypti, que pode transmitir o vírus, em áreas com sobreposição de populações de mosquitos, macacos e humanos pode favorecer a reurbanização da transmissão."
+  },
+  {
+   "title": "Risco de reintrodução da febre amarela urbana no Brasil.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKV3pf1kysgkbrvf1oCXXZIwoW6AS3OsnEItDqhivsVeOof1JvIZW1BdFhT1894V9dnVZC4MZ7Be60Ak8_WzETWpLUh-nuoa6RKzsnei96e07gw4qQajhjxqvuGIqInbQCGbt6fC_5kpsEeKghof7nnksY-kFhY-ylY0UY03ZcTXbx9Xj7D_vntpVLMAo=",
+   "trecho": "Desde 1942, não há registro do ciclo urbano da FA no Brasil. Os três últimos casos foram notificados na cidade de Sena Madureira, no Estado do Acre. A última grande epidemia ocorreu no Rio de Janeiro nos anos de 1928 e 1929, com o registro de 738 casos e 478 óbitos. No Caribe, a última epidemia havia sido registrada em Trinidad e Tobago, em 1954, trazendo, além do sofrimento humano e dos custos diretos com a assistência aos doentes, prejuízos econômicos de elevada monta, relacionados à redução da produção e do comércio, e à diminuição do fluxo de turistas."
+  }
+ ],
+ "busca_ok": true
+}

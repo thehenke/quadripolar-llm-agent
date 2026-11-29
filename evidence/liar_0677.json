@@ -1,0 +1,36 @@
+{
+ "query": "high speed rail 60000 jobs economic impact infrastructure plan job creation | high speed rail 60000 jobs economic impact fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "What economic benefits and jobs will Alto high-speed rail create?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDGuIjUXS7LRUQ3wsbcbXfPVpO5LuFlmBvd13Y9LGFORRWVlqWLPJMLl_gLKE_D1Ayqt_QPxD6NC-o-8p-OF_SviWLg7CQkux3p3ciBMvRpoaNP1LJwmu4fvO5r93i4_4EdXlwVRn9Z-zq-tnZPkWuNak0eC7fpqvrNtDrr3Sldos4p8n_A910_WF8Se54TmlbQFHMb-a-w4Bv0Q==",
+   "trecho": "Over 50,000 Canadian infrastructure jobs are expected to be created during the construction phase, with an additional 5,000 jobs once the full network is in operation. Overall, it has been estimated that Alto's high-speed rail project could contribute to a 1.1% uplift in Canada's GDP, equivalent to $24.5 billion today."
+  },
+  {
+   "title": "US High Speed Rail Association",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIPslB8WI5ImSacotYIZBOQv7hN1HQQVzZex05PT4HwHul53dRBJWQ_Czf8kw5o0Z_NInBMrFQ-HUZuG2efKFji-oB_4RvzQLFFh3dzpgBlhxb6V_GS23eW4qA",
+   "trecho": "High speed rail construction creates millions of good paying jobs building the extensive new infrastructure stretching thousands of miles. For every $1 Billion invested, 10,000 jobs are created! A new national rail network creates many good paying permanent jobs maintaining the track and systems."
+  },
+  {
+   "title": "The Economic Impact of California High-Speed Rail",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3OFIVN4YQ-mLTENA0RfLI3R4gOoTzsOg7TIQnHNaA7nedn2xzf4kGd0_GDu9njZudNKZTWsvV2hGiE73TzLdh0FCrCIz_m2f4MasMHDE3lviI2s3mWqhNqKzPxSCctSqGjKvlfGwHlRm3MHAtyuUMvZi3QkXZLb6gC33G50kCxSIc5ctF8ae7tfDTj6bNUxBFzsm7EBpdv04JgcCn752FFG4LREqx5WqS1XJutnBwrVA==",
+   "trecho": "The Authority's expenditures through completion of the Phase 1 system from San Francisco to Los Angeles/Anaheim are expected to support 1,034,000 job-years, $86.3 billion in labor income, and $221.8 billion in total economic output. Overall, this investment supported 109,000 job-years of employment and generated $21.8 billion in total economic activity."
+  },
+  {
+   "title": "Charlie Crist: Rick Scott rejected high-speed rail that would have created 60000 jobs in Florida - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEThvEf4I0YbsfDW6P7BL61zA6ZyudtBnTwuUA8T6AMU0UeF0xsh_0Av_Hi72jmwzUa-UNyItRNlB5G2oWSYp5iPhVFVLu1yrMZzjEY5DpHbECF_NV003HONSRuShgnjPLE2CvPqtxYfCG1G1GfTNTcKQ2fHNqBaxTNap3IoE3R3KcVJnkk8PFCVcdCxY-wm9MaFEqV17qXXuZfijsnalGoxG3WFp0OQjgko=",
+   "trecho": "Crist claimed “some say 60,000 jobs” would have been created by a Tampa-to-Orlando high-speed rail line. PolitiFact rated this statement False, explaining that even the state’s own estimates were closer to 50,000 jobs, and these were calculated in “job-years,” not actual permanent positions."
+  },
+  {
+   "title": "Inflated job numbers prop up bullet train - CalMatters",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1IdMaFQSiqX3G3yDYv2_QAc_XgvWnk6ofleL2OuVYXQUS4iuDhzFsPAYXIfPyt_5wyznDImPNoi4_LhqD294qVZ3EysANqghB2qSxpat391OX9T871C64VHJKDPuJ2kIrOX9hNdb1R9XOl5WPYN3yauDCVk8YwJEFI1ZLnWerPc1b6DtRr_tkhLhZWSRupJfq",
+   "trecho": "This article discusses how politicians often overstate the economic benefits of projects, particularly job creation, by using deceptive assumptions like counting a worker who works one day as a “job.” It specifically references the California high-speed rail project, where banners claimed “5,000 jobs and counting,” but a reporter found that only about 1,000 construction workers were employed at any one time."
+  },
+  {
+   "title": "California bullet train isn't the jobs creator some claim - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEcuxS2xTXywgcUezD43mcqDSZykfTgfI0GYZ-BQSi-UPxlWZKdiat9gWRIS82XbgIVdj1dfo5tOvHf9j_2fWs3R1ESJShj1SkiqQ3uOOlry3sHXXvdH_5YelwrnBnEo8Tgi3_aEvVGsMCXPHw9PAcqmkS3Xmm8KsUsJ7PInZx_NaFOagFMdR7UijAez8UjcJzI70USNJsD7FlAOjJWRRiys5hPQ==",
+   "trecho": "This article details how claims of job creation for the California high-speed rail project are misleading. While banners proclaimed “5,000 workers and counting,” the state rail authority never had anywhere near that many construction workers at one time. The article explains that the “job years” metric inflates numbers, and the project generates fewer jobs than other transportation programs for the amount of spending."
+  }
+ ],
+ "busca_ok": true
+}

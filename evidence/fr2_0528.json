@@ -1,0 +1,21 @@
+{
+ "query": "SP recebeu R 5 7 bi União combater pandemia não R 135 | SP recebeu R 5 7 bi União é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "SP recebeu R$ 5,7 bi do governo federal para combater pandemia, e não R$ 135 bi",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmm11cMysnJVytGLhIqPzf_sbe06Qz8FIJ0tksBPRqaR2OOV-IB0KJUBY_wyZf3p9YcmPm-QJ9B57PLI9veQ--YTnuT6CXt8Hqcvj-lwyREDZYflM_DZPHRYQ1ZhqwhLxcFHy2tqlGxmBdzFUpMTzMrDbPE1vmQh2h1Zl84-wpPyAEMyuMO6UJsQFvSHVjklMHKSW00E0mmvIpmhTKyMIf6sPjK7gAO-sYz18IxdgE73RVAA==",
+   "trecho": "No Portal Localiza SUS, os valores são distintos, mas não é possível fazer um recorte entre março do ano passado, quando começou a pandemia, até o dia 15 de janeiro. Deste modo, segundo dados do portal, em todo o ano de 2020, o governo de São Paulo recebeu R$ 21,2 bilhões destinados à saúde, sendo R$ 15,35 bilhões (73,2%) em repasses de rotina e R$ 5,7 bilhões (26,8%) para o combate à pandemia."
+  },
+  {
+   "title": "Quanto cada estado recebeu do governo federal para enfrentar a Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9xn4kLIsHBsqEvU-oJVKYY_Ku2c8-_-i0IA4HFefqHseFRSqYz2gux_Y--WiqaY4fxGuz0EKjMwgr_ArBy3ZWPa-YXR80bNKlKzdv-Wbl2_S6BFFQ_DOQc2DGpKe-WwwawKbjkwe0FWmlR3M62Z38vYZsMjNuJg56zb-xjXhFf4e3rb1faHKc0rEdFpFKzl7YmZykR7pCBsU=",
+   "trecho": "O estado que mais recebeu o auxílio foi São Paulo, contemplado com R$ 7,6 bilhões, sendo R$ 988 milhões para saúde e R$ 6,6 bilhões em aplicação livre."
+  },
+  {
+   "title": "Recursos Federais destinados ao combate da pandemia de CORONAVÍRUS (COVID-19)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt8RUmFgIyAjF6Jal3kax6bhdITNiOn_4JZ2a1cHP8wtQ1rqVbL7Msv_V5B-bJeq0UeMGpNzVr-DpNA3FuOf_stF57p47J5DJ8R8XS5bxm2LiHj2YRDs9DAeABQBx-J52suDdmlHsWGhymAg==",
+   "trecho": "Destaque dos recursos públicos federais no combate à pandemia."
+  }
+ ],
+ "busca_ok": true
+}

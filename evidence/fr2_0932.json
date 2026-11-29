@@ -1,0 +1,21 @@
+{
+ "query": "Anvisa alerta miocardite vacina Covid 19 efeito colateral negacionistas bolsonaro | Anvisa alerta miocardite vacina Covid 19 efeito é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Anvisa alerta sobre risco de miocardite e pericardite pós-vacinação - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgYL1d1VY1BAKyiFKWnr3jbC8xcItwa1lF3TWDZT1d-UbaZguYzp-vEja1Pa85BtNMAC4Be0Tk0tQ2MdvOXIkoZgDzz6KeTvT8D5NwT5mZpe0oA0aEawnQnA2QBiDZCouUNajXQyUPazK0UDSkjwi8DNB8Kkq3IdMh2kz5xogA_zHJmXBzPWItC8d4KY75hbuX9FWQYSPARho_fUydHc0hmzQNxexoFl5-p7d0435eDTrFlcmlrOMUfWcXz7E=",
+   "trecho": "A Anvisa alertou sobre o risco de miocardite e pericardite após a vacinação, especialmente com a segunda dose de vacinas de RNA mensageiro, como a Pfizer. Os sintomas incluem dor no peito, falta de ar e palpitações, surgindo alguns dias após a vacinação. A agência ressalta que o risco é baixo e os benefícios da vacinação superam os riscos, mantendo a recomendação de continuidade da vacinação. Profissionais de saúde e cidadãos são orientados a notificar casos suspeitos."
+  },
+  {
+   "title": "Busca Busca - Agência Nacional de Vigilância Sanitária - Anvisa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ473-TVZa3jTNwjn_B00r7mdOMp68JUj3bmri1QnCkwtBGfZE0Ix46q0f-EPnovSu0VRUuJWJJuDj4vlNZ0dFeDjC0Sx4UvBsP0CQqyni7EFmqEq_cGA-RAKulMd7dmsPGAT9wNEtgQJ_9AThUIkMI28GTr78f2hWdTf7Ff3n9OxzIsYzI5h4JMxJ9E026-Akp_iUP6n_9IWEF4y7lv6vcYXEIw9qLZcL-jIXtGANxKqQfuwWjfc53p3wldo6wI5-gi7jAOjcaAWuXujSxqiq8mc3ZpwB80ljq8PyLIQbXNxLR-Db-TdC3-3ieVX3vRl8YYqT4cmrtW6ZuzA5tWeYLWlfq3GowLGDnNU7G-8Ua_g_K18HbpMjjslyp9Dk54hac1KDXF4ezvIk-SE4PmN9w3kFPwp6nAMVKpx32ClR-_MMtONmKxkpPBg4k9JMUtyclW39ilJgRELpNGYe33ixf8pO7lMsDNxs_5kBVlmb_UbHO_IjWkRSPFLMsF0cz2RwaIAdtd2w7or3A7GUjSGEvqi9bjjVQ==",
+   "trecho": "A Anvisa esclareceu em março de 2023 que o risco de miocardite e pericardite pós-vacinação contra Covid-19 com imunizantes de RNA mensageiro permanece baixo, e os benefícios das vacinas superam os riscos. A agência mantém a recomendação de continuidade da vacinação. Este alerta foi uma atualização de um comunicado de julho de 2021, quando a Anvisa tomou conhecimento de casos associados às vacinas após análise da FDA."
+  },
+  {
+   "title": "Anvisa alerta sobre risco de miocardite e pericardite pós-vacinação com imunizantes de RNAm - Portal Afya",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFUPYtBgnK7LDrPKRTKz7bY8DMZAtb4XBnCEHl1wgNTYRLeuPGTxoIztK8X9pDQCH5lnxhgRbAfNezdgUD67VFGQrEtV63kP18gTRGS7XmiIff2cufSVxgQWltLrSsuKFTIPfUb06Dq0XtWBfpKev8Nzux7JM21wWU-mArVsOaom2vRxKmb5WhfG0PCTfnT3wU-2gDna9juEogA1gmxTVbCg9EcJp7gjtrb10DnQzJBnpUEoIgMWM7xRl8HRzD2g==",
+   "trecho": "Os imunizantes relacionados aos casos de miocardite e pericardite são aqueles que utilizam a tecnologia de RNA mensageiro, como as vacinas da Pfizer e Moderna."
+  }
+ ],
+ "busca_ok": true
+}

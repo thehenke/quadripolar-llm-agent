@@ -1,0 +1,36 @@
+{
+ "query": "prison construction every 10 days mass incarceration nonviolent offenders 1990 2005 | prison construction every 10 days mass incarceration fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Mass Incarceration in the United States - Ballard Brief - BYU",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVEJ36QzMmlkmDV36RPVqSVpV37fYwn2hGpMqqOyuTV6Es71zQJUndkj-kwbEU--3HqohuLOEWo9k_dY3PBWOMAXSLr9iHs7jeUmzQkjXiCDpyI1ID8fh8w2I8W5fIA7QqGIkQJ7P9SKJdWmSP1bIgEZILDhuGna8ZPwjh-_ulCdT2zJzr_almI6iMgw==",
+   "trecho": "The average time federal drug offenders serve in prison increased 182% from 1986 to 2004, nearly tripling from an average of 22 months to 59 months. This policy shift has directly led to the overcrowding of prisons, as their prisoners stay longer than ever before."
+  },
+  {
+   "title": "The Case for More Incarceration - Office of Justice Programs",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK_Th80S22pHhSZDUVwRM3Ax79roj3vJ4VgWllYI9AZbWY78lv8D5A7Hcq542vK2BB8-Wb_6QpNoyC3rDIYQfQlqAYP16PqKJlF6n5NqomXd3ff-Ktzt4FwtWUVVnwAPY1ax_GYIytHZupc6aCF5z8YdXLLyY=",
+   "trecho": "Imprisonment and prison-construction policies have had a demonstrable effect in individual states. ... About 45% had a current conviction for a violent offense (note that drug crimes are considered non-violent), and about another 14% had at least one prior conviction for a violent offense. Still another 33% were non-violent recidivists. Thus, about 93% of state inmates in 1991 were either violent or repeat offenders."
+  },
+  {
+   "title": "Mass Incarceration Trends - The Sentencing Project",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-QG2O1vB4xqUD33kVlXpooaMO3pnzw4jZaa927DRv0N0UuUHbYUcdUT6VMsuPmkDRaj43-bz_TG6ioBJZtQTFsXeg4BX5q2sj68VMX3ShV_lslDOwdzh8YYWph6XjhOSFi0hS8fgWtgDoNb-x9DlgOwZGRXIfhy7_5-Icx4Zk",
+   "trecho": "Despite common misconceptions that federal prison is reserved for the most violent crimes, it is the case that roughly half (45%) of those serving a federal prison sentence have been convicted of drug offenses."
+  },
+  {
+   "title": "Debunking Four Myths about the Prison Building Boom Supporting Mass Incarceration",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgsdkPeKS25nQX9BB7unLuIhqW8V_5jcddVfJKHtZvyP8rdoG4w_IsXLy6Ro_El_EIQCblL1ZEc9GR31hLowKZSPhdg4FtVhOGPHjbqt-xGvLsRPgq3XRzz7PQzb3osWEK6Oa1vh-9cdhoQp6MXdGWYSRVuL0qLBXzYV_WFFiTXGu27a6KPc-5-exZpZCFFEImnJfkWaZDlQU9kFlPrfPK-sIuIgNb8U59qVT6_E41VuAG4CgJTClbamnZB0kJkNk=",
+   "trecho": "(June 20 2023) Debunking Four Myths about the Prison Building Boom Supporting Mass Incarceration. John Eason recently co-authored an article published by the Urban Institute. The ADX Supermax Prison. Associate Professor of Sociology and International and Public Affairs John Eason recently co-authored an article published by the Urban Institute titled \"Debunking Four Myths about the Prison Building Boom Supporting Mass Incarceration.\""
+  },
+  {
+   "title": "Debunking Four Myths about the Prison Building Boom Supporting Mass Incarceration",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjfc1ieYBIJdkpmsYTgRY8-VlKX6VLJpMjlw4Psj0B0nhE9M6aEk67tw7KQEl1_6Z8de2ISA21_ccgcOc77DRsKxcCoQo9kcwy5d6t1AL3o5wG57peRIUNejeAJrjyNEC3fGc7kA2Jm5EMzAS8-FFrQj1w69daBf4yZvP6XxbRKGCWAlRZMeNnaz-keWWdP15VQGxwgMWB3oG31sEMYSucr5XFc03-YqEt",
+   "trecho": "(June 16 2023) Here, we focus on debunking four myths surrounding the prison boom in the hopes of creating a new discussion on how to responsibly close prisons and curb prison demand. Myth #1: Prison towns are tiny, majority-white towns, with high unemployment rates."
+  },
+  {
+   "title": "Op-Ed| Debunking Myths - The Truth Behind Mass Incarceration in the United States - Davis Vanguard",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6X3gNZI-K8edUiVTw1A1yrC9Zaj9klGERFqpZGfpeTaTrLgnogn4fIGTDmmzXyGn8ErBVYPA1ZXdtOkTG9-myMfhlvvj9pidJJVwM4KJk4Hy6_IbsTO3hdjakqxA1Eg7zPVSdUjusAJ_g4HBHtBom0SwtWj8p",
+   "trecho": "(April 20 2025) Op-Ed| Debunking Myths – The Truth Behind Mass Incarceration in the United States. By David M. Greenwald April 20, 2025. The United States incarcerates more people than any other country in the world—nearly 2 million individuals behind bars. But if you ask the average policymaker, you'd think the crisis was caused by low-level drug use, fixed by a few tweaks, and driven by a public that demands “tough-on-crime” measures. None of this is true."
+  }
+ ],
+ "busca_ok": true
+}

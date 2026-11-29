@@ -1,0 +1,21 @@
+{
+ "query": "Dória filhos trabalhar diferente filhos Lula prefeito SP Curitiba visitar ex presidente | Dória filhos trabalhar diferente filhos Lula prefeito é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Boatos já desmentidos sobre supostas fazendas de filho de Lula voltam a viralizar - 19/10/2022 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmf10IWhxqRQP3XGzaxP4Q-POeednLferCPL572HW-kvcgzTT6EdU-4uVEOY7zJz-tg8jv71zKgbk_BJjwj_mVtE_OLfR_Ucu96SEtELY8ZffJbtb-0L5CbIb0fr5Ib_4LZYBd9-rGlzWVC9QSG1iZA4h8g_HHiv8bUhyKC1Gs3yEGkWN1pDKV1TCT8LJUJNY5Rx4yqt2Kr_EQpDNRD5Wyt5riTBWuXe7OyTXXNbnajsixqZxa6kz1WHPZroJX",
+   "trecho": "O próprio Comprova já fez outras verificações envolvendo o nome do filho do mais velha do Lula, demonstrando ser falsa postagem que associa o governador de São Paulo João Doria e Lulinha na compra da vacina Coronavac e que não existe delação afirmando que ele \"embolsou\" R$ 317 milhões. Utilizando a ferramenta CruzaGrafos, o Comprova identificou que Lulinha é sócio de quatro empresas que têm como atividade principal serviços em tecnologia da informação."
+  },
+  {
+   "title": "Doria denies son held party with gathering - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6lqMqRGwwAwsu_zqp0mSMcuCKJigcKvf_CEgoPmvJldUYEJS1AK6-TVcxwTkASGbKUcsVEaKKAvIVO3TARbqqMewo4V-quugCojuYs8N_gcTNQMVEOKgitSadmGlcnWWz2FoE0g==",
+   "trecho": "O governador de SP, João Doria, informou que entrou com uma queixa-crime contra uma vizinha que teria produzido um vídeo alegando que o filho do governador estava aglomerando em festa. Em defesa, Doria afirma que seu filho não estava em São Paulo na data do ocorrido e que a festa se tratava de um 'karaokê para três pessoas'."
+  },
+  {
+   "title": "Boatos já desmentidos sobre supostas fazendas de Lulinha voltam a viralizar - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkVo2vXVnIHkgUSJ4M8iDfLoyDswb-4y4mwZ07cY4dAjq3tdIjUB6iwwmyl93Eh7xDOiuSyxYEIRqXStZniwABW8H99NIcQFMneRmmuqOOftmfJkSQzNJBC97T7E8nsV5729Zbxcr9pvSyGnz0hD1J0_QQxrfeUEjzyeqWRtKJq-t0BDhVDvDcuxrt1vEX31LcJ2kuAR1nWvXuiz3C1RFNR-2JUU9eajnAHcat_7TzwztM",
+   "trecho": "É falsa a afirmação feita no vídeo antigo e que voltou a circular recentemente nas redes sociais de que 40 mil bois estariam sendo embarcados em fazenda que pertence a um dos filhos do ex-presidente Lula, em São Félix do Xingu, no sul do Pará. É igualmente falsa a afirmação de que a Fazenda Grendene pertence à família Lula. O conteúdo já foi desmentido pelo Comprova em 2021, demonstrando que os animais são ovinos, não bois, e que não há evidências de que os filhos do ex-presidente sejam proprietários de fazendas."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "R7 Ultimate Fighter Brasília briga deputados Ze Geraldo Wellington Roberto Conselho Ética | R7 Ultimate Fighter Brasília briga deputados Ze é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Deputados atribuem briga no Conselho de Ética a ânimos acirrados - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNSS0TlnwMn8DUab4w5MYdcFeEbEK8eLvrFRBAu9O1vpVehEGdtxtCo65NPboFc7Xr8dCGh6NlWHYFMQTUNnt3xSGjVy1yWTmY0JhqdbneV1MR_GTF5e7lbB9q0Oq81y-_WZLuAi3dW--NKA_Gm8zyx1wFIdlhiccuZzBKQtKKVw_Ovto5dUIumjpqnz7v3ZIjY2uaYBUoiVE-JlJtgj9mBp26Iaa0gtaU-EmR",
+   "trecho": "Os deputados Zé Geraldo (PT-AP) e Wellington Roberto (PR-PB) atribuíram ao \"nervosismo\" e \"acirramento dos ânimos\" a briga nesta quinta-feira (10) durante a sessão do Conselho de Ética da Câmara em que tiveram que ser apartados para que não se agredissem (veja acima o vídeo da briga)."
+  },
+  {
+   "title": "Briga entre deputados tumultua Conselho de Ética - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgKtFsSsia1ARuM5grY0JdkryYX-nEBOwQ6X0CdkFvPZqw3mm6rlQN-GyJzoniGYwrRU2PRB9184fLynBGDtGrLSQUAy1JKBYLYwmIVBxxlFNaN3B2FDFCJXmj6uCqFr84DeR4c-PCkVygQkSp7SD-Zkr5rSyDH03dgZUimA95lD1MPMJ0rCr8KpyzQFdEhh0odSqrmtIlEKCbWbRBeiKe8mvuOVxuFDGvrnjp1MTXCx11Kg==",
+   "trecho": "Os dois bateram boca e até trocaram tapas no início da sessão. A confusão se intensificou quando o deputado Zé Geraldo disse: “a turma do Cunha quer bagunçar”. Nesse momento, o deputado Wellington Roberto, que estava sentado atrás dele, avançou em direção a ele e o agrediu com tapas."
+  },
+  {
+   "title": "Sessão do Conselho de Ética tem briga e empurrões - notícias em Política - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHysJNc0qkrQETzHE6C74eU-hk8ZqsD02XN9EQ3EvcJ62Qn9MyY299_bf5-9GEaexE9mrYGl8TfRNAYRTXk2_rs3sIPq8GUg9W8STJwY98xYfOaGL9_PSd6ItyWQkK4Ga2m7Dujfgdxq9l5SVwB5w4K1jprYUzZCL-7OA-JoZq2eanDj3CUquVBg3jjFQSGu-pRxuXV1jerT27MsIchOXU=",
+   "trecho": "Em uma sessão tensa do Conselho de Ética da Câmara, os deputados Zé Geraldo (PT-PA) e Wellington Roberto (PR-PB) quase partiram para a agressão física nesta quinta-feira (10) durante uma discussão que começou sobre o painel de registro de presença e se agravou quando foi mencionado um requerimento para pedir o afastamento do presidente da Câmara, Eduardo Cunha (PMDB-RJ)."
+  }
+ ],
+ "busca_ok": true
+}

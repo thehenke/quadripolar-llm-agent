@@ -1,0 +1,31 @@
+{
+ "query": "recession government middle management no job losses no pay cuts | recession government middle management no job losses fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Do governments typically hire during a recession? If so, why do they choose to hire instead of cutting costs by firing employees? - Quora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpNP1otjUghnGHlR1afe_ZOianoqL_z1v_aID9GxbgcPG4sJCLMPfInXrq3rueaL9_wZPjaWns-6zRfUeYZXnGxijZhd5eTF0XXOPHOjJpzn62p8UAKwqxYj_1aG89R3zo7h-7fUZNR1StVsEuvDZULfVuUrPHyGEgYRjYmrxQVp0uDmUASqDAzaqa3MAsCsX4uNaZB1gEQBcyOGIOEpb6JvA_Ame8CsSgvSviQrQ7A9r_3oT-B3by3RjyNONvTgOAOtS43Zu4yyWYT2m7ytVM",
+   "trecho": "The recession has no effect on government employees as they keep getting salaries every month."
+  },
+  {
+   "title": "How Federal Government Job Cuts Could Impact Recession Chances - Forbes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx_c3J3Pnk7m_dqAxba9ysNnXx3mL7ikYA_8PeDEyv4nMBYLWc_wVgJGI5sgEaBpQtohJrOSSkl6NXjTZ3lw7gIpSHbSKJ2hKzRfpRIpqeKQYjfb0-X7fTHBqY-yZKd-fx1DJeX6Vuy4ub6wtjpLO8aTwTq7quMuoQsn20ZqUDdPU9fsQ6o_eHxkMPXPq-Dp9VwKYA9aMgR66UKXE-9uuEUtyCm9ge-svjtO88sLk=",
+   "trecho": "Government job losses are a about a third of the total. That's the highest overall level of layoffs for February since the financial crisis in 2009, though job losses in January were more typical. Overall, February tracked job cuts are estimated to be double the prior year. Within that are 62,000 government layoffs. Government layoffs are a leading contributor to spiking job losses, but retail and technology are seeing notably increasing layoffs, too, according to the Challenger report."
+  },
+  {
+   "title": "No Evidence for Trump's Claims of 'Rigged' or 'Phony' Job Numbers - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmD_b0bhmSgPhkR__6Txf3ComcgkD4LyDS5_bX_jTGUL8VEAOW6v_RFC7Pay33UoR1vMYOIFyx_QSxAvwlEmD2UwElf9wHWsnJKRxS2K0qqr3IaQkEyrz6wR_-Qly9OEmJQGol8KmniCDhiivgs6ZRE19IJZ-6PB4bkRdUld0UYOrkP0DVWaazkuGQup1WD0P8MckdSE7GQsa1",
+   "trecho": "Hours after the Bureau of Labor Statistics released employment data showing slow job growth for July and prior months, President Donald Trump fired the BLS commissioner, claiming the job numbers were “phony” and that the commissioner had “faked” other job figures to help Democrats. There's no evidence the commissioner, or others at BLS, manipulated the data, and Trump hasn't provided any. Trump's claims echo his past baseless assertions that the Biden administration had manipulated data on jobs."
+  },
+  {
+   "title": "Trump Calls a Routine Revision of Job Numbers a 'Lie' - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJUQip6ba9bxA6SJOGxhPzgLmd1nlghK5SZSrznJk9HzmUE1hMyaHVSvdU_uJ3jPgghGoKTYnQ1J1GwkY4wRpcLwbjwSJ3N8C_79guMbe0WZDChCI3CnfmSBEzQbQFNW3oHxKOMKSefbnSB2w-pdGIb2k_vWCoonpoO7sCm7w-_6ECACTeSAqllXghhABNKPkQ",
+   "trecho": "Each year, the Bureau of Labor Statistics revises its monthly employment figures, which come from a survey of employers, based on more comprehensive data it obtains later from state filings. But former President Donald Trump called this year's revision a “total lie,” baselessly claiming that “the Harris/Biden administration has been caught fraudulently manipulating job statistics.” There's no evidence for such claims, and the Trump campaign hasn't provided any."
+  },
+  {
+   "title": "The Trump Administration's Shockingly Dishonest, Out-Of-Touch Response To Terrible Jobs Report - Don Beyer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF15ct4mVGL0Q5AcVn4drdOi0xvHfCq4PZFrumEd-8F4IkOfT5QxwtCZKwORifIquuEV2O54nXXn-r9D1lVMiy7W2eGSPL948uLEJkzs5FTIymOZkmmwc-NezoMeerS7ptdFoyPS8klz1pDu9HBvj30SdsUkq1zS3UMpsk=",
+   "trecho": "Friday morning the Bureau of Labor Statistics issued the August jobs report, which found that employment in the United States “has shown little change since April.” Secretary of Commerce Howard Lutnick predicted the numbers would be more accurate because Trump purged the BLS for the stated reason of large data revisions. Then, after the report was released, Trump's Director of the National Economic Council Kevin Hassett blamed political bias at BLS for the bad numbers and said those numbers would be revised way up."
+  }
+ ],
+ "busca_ok": true
+}

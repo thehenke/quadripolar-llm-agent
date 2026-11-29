@@ -1,0 +1,31 @@
+{
+ "query": "Presidente Filipinas jogar corruptos helicóptero Duterte ameaça incidente dinheiro público | Presidente Filipinas jogar corruptos helicóptero Duterte ameaça é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Presidente das Filipinas ameaça atirar de um helicóptero funcionários públicos corruptos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0KS7-MMh7-l0PMWHY_njxzNw29tQi7SArGL8fYLuvGUYejmflpYP-0DXBe4mQIDjqnRSpl4ufRTDeoHFT0xTZRHYMbLsr9sNzUdLYX1OsK479Yowv-mdAiMrWIhK9gBpO8Vy9x-F977-APjfpaJRGbpqUugcdIPjnCOEBYD_6aduVmvxMs0w-Ovr6T6ROkYnm8qtnOzAfUMQ252IuGM30UbTaV6Fzbp6fm_o_-cC13XmChCRl39iaW2IsGhmI",
+   "trecho": "\"Se é corrupto, vou buscá-lo com um helicóptero e mando-o para fora\". A afirmação é do Presidente das Filipinas Rodrigo Duterte. E a ameaça está a ser levada bem a sério, até porque Duterte diz que ele próprio já o fez e não terá qualquer receio em voltar a fazer."
+  },
+  {
+   "title": "El presidente de Filipinas admitió que arrojó a un hombre desde un helicóptero - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBETAAVJkaXLlYIc6yTeiUp08ncIxe0W0GCBdBj9pQ7haFUnnYJpGis37qfIJDNbHnNpq711G_xg7lmrdeUzjsA8cdA9a3ORdfvmdKdCWOMKHa9L5kCU3jEBDri1zAypICYkgs5gc=",
+   "trecho": "El presidente de Filipinas, Rodrigo Duterte, dijo que una vez arrojó a un presunto secuestrador desde un helicóptero en pleno vuelo y amenazó con repetirlo con cualquier funcionario corrupto, informaron medios locales. \"Si eres corrupto, te subiré a un helicóptero y te arrojaré mientras volamos a Manila\", dijo Duterte el martes pasado durante una visita a los damnificados por el tifón Nock-Ten, según la versión del diario Philippines Star."
+  },
+  {
+   "title": "Presidente das Filipinas diz que já jogou homem de helicóptero e faria de novo - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETCutiy_DZCPK_WIoQiAG9NKHvCDEssVM4Rz0PeY-amFRwJj8j58zAhzm56sWZ4gdGuvLFppCP64s854WZQDvbvFKoiY9-PCp7L1zW2asyxRONl3C8awvoofLaaGAvmQpR7zZ3Ld3fDZT_3a-jPc3vO1o_D18a4AjJLpCNACo0Ak7wrbS0qlwVRWtve8fII93ZtfTaKb-0c5SIP3DOHaYZ4prngsTvridlInRn9PpEBHPE",
+   "trecho": "Porta-voz de Rodrigo Duterte afirmou que história é uma 'lenda urbana'. O político é conhecido por declarações polêmicas e por uma violenta política de combate às drogas."
+  },
+  {
+   "title": "Presidente das Filipinas diz que jogou homem de helicóptero e faria de novo - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO6cwAlJxRSK3-gIkGH6G-li4uWSfK0-1znpps1zFmFu-8GcRFDjJVD_pZA85YbagNmmUGZLG4DdJqaRZ4JTXu-X0HIpafO15z6fk25Hh2B_TlppNxNE3C-rCWupyJtBR13pvPgbVEkg7umHTkhLs7hu3L0Eha1cEUmaA1H5LjKuUGWxQ0N2YlzpbrDytfMfKmN47VGI5Wo3y-wd84dUV_xeI6L4UDpB8hq3kOSA==",
+   "trecho": "MANILA (Reuters) – O presidente das Filipinas, Rodrigo Duterte, ameaçou funcionários públicos corruptos com a perspectiva de serem jogados de um helicóptero em pleno ar, alertando que já fez isso antes e não teria problemas para fazer novamente. ... Mais cedo, seu porta-voz, Ernesto Abella, insinuou que a história é uma “lenda urbana”."
+  },
+  {
+   "title": "Presidente das Filipinas ameaça atirar de um helicóptero funcionários públicos corruptos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi_M7QDPUrAM_SQibMSpdmExPUt0RGc2cdY53LFJrHwYntb9a4emwUMFxr1Gd7TxtYprMjVrb3E5UzJn_S4VcDZOasmxp6Q5GT7F6KW90cYigY1Y7CsnNffMzK7VKk1BV4x8isqqjmq5_8-bAAYASyr7baELORYV1vCrDH1I9BtEmKlxWNle82Ei2izcTphXNJLwlnhW9R6jOAcWQXtV51W8BMcuUlWJjKCKndJ48KUZUEhGDTMYKS6dJojM1i",
+   "trecho": "A afirmação é do Presidente das Filipinas Rodrigo Duterte. E a ameaça está a ser levada bem a sério, até porque Duterte diz que ele próprio já o fez e não terá qualquer receio em voltar a fazer."
+  }
+ ],
+ "busca_ok": true
+}

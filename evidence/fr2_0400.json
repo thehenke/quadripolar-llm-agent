@@ -1,0 +1,36 @@
+{
+ "query": "suspensão aulas coronavírus SP DF RJ TO Consed surto educação governador Mauro | suspensão aulas coronavírus SP DF RJ TO é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Presidente do Consed critica 'defesa da suspensão das atividades presenciais' - Correio do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoIOBXSDDQn919wqbztLRLrMQC9FGIuFAF-WVOCeQPmOrC1QNX82C53PA1qiuvJtGkliicECjxRzrkKO6EqunIA4k38ZFQQTIAtk-qjz_uVLLau2YzTVTceZmd5g79MYyHvOgNwqC0Mql5RvoAaUtrhm9vyD5wAWiuxGtSZ8e4-O8QY2AHr3cR3pYYxHMBd3lj2UAEzFz9XvG-TJhYqT8bhlV_GcpCJIwtqxVm0IiKaHwAyRIZR_w5PMfB3c_ECmHXWUYRM16js-LOHVb9WSqW1FDvdA8OhGe_k_GQb4ApfcFl",
+   "trecho": "O Conselho Nacional de Secretários de Educação (Consed) criticou por meio de nota nesta terça-feira, o que chamou de \"defesa da suspensão das atividades presenciais de todos os níveis da educação do país\"."
+  },
+  {
+   "title": "Consed diz que manter aulas suspensas é questão de responsabilidade - A Gazeta",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9H_2BHUnPsr4waVu5j5fMNknoemVkhfUngPR6DMomZ2iFuOveD12r3wC08nTkgCm3KcqfiTLKzP_uXqbBWy5A1nSOLG1JaLD7UiNcn8d82MZwGrwnHsXdoq9LhUSi-Y5gLiADjMFKYd37JMdVLJGBT6SfkNtC4oSuHe6ouuGAnowkRiW3WqEPBl8_Z_15YGsIvR5RF_VHWGsCxwpJ",
+   "trecho": "Após o presidente Jair Bolsonaro ter criticado a suspensão de aulas presenciais durante a proliferação do coronavírus no País, o Conselho Nacional de Secretários de Educação (Consed) disse que a situação é uma questão de responsabilidade."
+  },
+  {
+   "title": "Consed: Estados manterão aulas suspensas no combate ao Covid-19 - InfoEscola",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAYu2KwtRJBH3jJMMnmXRDwi2fJhNpp3OwwelR4a1kAkMz1_7nxcVzDfhjLpbXRXJAemJvWJbzduDNL7iUgtFDdYulpcu5JWqDKJhMzh9xp6OLgidRdk7khW_iWJrLNI11hSqheLVUV96eFeWMIVmcEUHbsZK3JcLqNd7jpFARp89fgCGG4q20BjYxdNZGv36srHhxkUKXNMCkN7a-hA==",
+   "trecho": "O Conselho Nacional de Secretários da Educação (Consed) emitiu na última quarta-feira (25) uma nota informando que os Estados vão manter as aulas suspensas no combate ao Covid-19."
+  },
+  {
+   "title": "Ibaneis decreta suspensão de aulas e eventos no DF por cinco dias devido ao coronavírus",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCNPH4VG1_Uuqd2yF391URl-M1_pQ1N-RmESymXyONrj_6_o5Y75TCk6hJUxciTaCK-tw_t1dkGCqZt3zpXmzaQFK_EjNjBsPFcz_ffiZgpD_QUjlaDCTeEFBxwcIuAYyUMvafR7POFaXNG3v2VGrwiJD4O34QgWNXALRR0z8wlTLqu2-tqPJAaPUQpdrL4phrjnpuQqHbEkss3StntHxj6CivrHZZ6CR7u1cKVS0UUWfwJumyMgE4RiVCGs6KWZpTM_6OtkPfY0v8wQFttyhc73e68fmw",
+   "trecho": "(March 11 2020) Ibaneis decreta suspensão de aulas e eventos no DF por cinco dias devido ao coronavírus | G1."
+  },
+  {
+   "title": "É #FAKE que governador do DF determinou volta às aulas e abertura total do comércio na segunda, 30 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIbxVH4ZCjz8wyvphlSToAgTgddg7evS-NWKCjcGWCBh3OXeGl7XVtbtKDPNoukLL1IO5jYXNGVafyutHIbDf-UiO61N6_h-MLCpUIEKTj2HlwUQakZXiHhSwlUhiic8JGuFoNH3g7TonmUeQ7lPlY3ZbmC5A3oMZJuwJaAGlpZmPLSXiIqpU6-48RdRktEm3ZlwpCgSL6Is0uIiwMwbC6Onk6mlhEJ2PKzPmBLQ9dfSXoTRhlpK4h_7bMPbCoXlljG1UCW_1hTW4xQ6npT_46N-nRY4oE0Q==",
+   "trecho": "(March 27 2020) Boato que circula nas redes foi dado como se fosse verdade pelo presidente Jair Bolsonaro. Ibaneis Rocha nega. Mensagem similar, mas se referindo a prefeitos das capitais e de outras cidades, tem bombado pelo país."
+  },
+  {
+   "title": "É fake news notícia sobre volta às aulas e abertura total do comércio - Prefeitura de Jundiaí",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP_ngX8zMgl849ICttsbJtjNsNurEiKNriEiLWHC68g468JOUJCBoSneMBq7sgACMgku7tTfS6-cxeXzTdzS_KCbBWNPqJEo-di7q8CV6GgNQoLxsizaxM-KF9mcfh4mZMQvn-aFb-Z7l5NWHnY7kYzurVQTwwcCnIPC-n4xlmLJAs4-tVOcNm0s9tfoLoTldVvI8tlAo9inzzGV9l7KVabtTo0uuZYBRwgdwP1n7IW",
+   "trecho": "(March 27 2020) A Prefeitura de Jundiaí alerta a população sobre notícia falsa que circula no WhatsApp, com link que imita o portal G1 com a informação sobre volta às aulas e a abertura total do comércio em Jundiaí a partir desta segunda-feira (30)."
+  }
+ ],
+ "busca_ok": true
+}

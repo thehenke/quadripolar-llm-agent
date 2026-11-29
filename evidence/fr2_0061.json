@@ -1,0 +1,21 @@
+{
+ "query": "vídeo protesto Dilma governo difundido como ato pró Bolsonaro avenida Paulista São | vídeo protesto Dilma governo difundido como ato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Protesto na av. Paulista é o maior ato político já registrado em São Paulo - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6tDh5KAxy152hAebEOB9Jy1eOMD6RE8d8X7Mkd4733FfGj24iDbdANAPz6ZXfWD38lWqhI7zxtD2PdBLfg_BQ84lUOigP3UXmtfTHPfa9BcRGGqf3mNZZUEXFvTqBbbXl5mzg_w==",
+   "trecho": "O protesto na avenida Paulista pedindo o impeachment da presidente Dilma Rousseff foi o maior ato político já registrado pelo Datafolha, superando inclusive o famoso comício pelas Diretas-Já no vale do Anhangabaú, em 16 de abril de 1984. Segundo medição do instituto, participaram cerca de 500 mil pessoas na avenida e suas adjacências, mais do que o dobro do maior ato anterior contra Dilma, de março do ano passado, que reuniu 210 mil manifestantes."
+  },
+  {
+   "title": "Veja vídeo 360º da manifestação na av. Paulista - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkBhOeaXX3d-M_tjbL-8XRxYXV190t_to3a6MGbCfP6N6szvyYTNmxfzEMBZt3jh-LLHOEVdiD47L64vScY735ffXMh2txu8CWjGWe5RnS5Z970LEUFUFGIHXDBu6Q1exN_U2Ytg==",
+   "trecho": "Neste domingo (13) a TV Folha foi até a av. Paulista com uma câmera 360º para registar a manifestação contra a presidente Dilma Rousseff, o ex-presidente Lula e o Partido dos trabalhadores. O protesto foi o maior ato político já registrado na cidade, superando inclusive a principal manifestação pelas Diretas-Já, em 1984. Segundo o Datafolha, em contagem final, cerca de 500 mil pessoas estavam presentes na região da av.Paulista."
+  },
+  {
+   "title": "São Paulo realiza o maior protesto anti-Dilma - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZel1Xh659apShhbxtoGp6hiXDbOn5mjY0NrrcXYb4NaLw69Pi8-9PqWqQywfIB6pwhCJGjtTt86B1ETQVu9mFQfEoKZF9ltbO37V0P9sNnfKxGsmepK_cHXomDj-iKFtY90kdYQ==",
+   "trecho": "Ontem, a cidade de São Paulo teve o maior público das manifestações contra o governo Dilma Rousseff. Um milhão de pessoas se reuniram na avenida paulista, segundo a polícia militar. Para o Datafolha, foram duzentas mil. Repórter: Vinicius Marra."
+  }
+ ],
+ "busca_ok": true
+}

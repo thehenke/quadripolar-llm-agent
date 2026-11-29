@@ -1,0 +1,21 @@
+{
+ "query": "rodízio alunos rede municipal São Paulo termina 25 frequência facultativa pais termo | rodízio alunos rede municipal São Paulo termina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Prefeitura de SP anuncia fim de rodízio para os estudantes da rede municipal a partir do dia 25 de outubro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET7p6BPBlxMSjJU0_jIP590Dt7jwdwUtmHJ4REfwzSI3CvYjsJ1HdqoIMwadRQkOkRNM6cnYNoDVIW3NpwDouRA0UJ2SQzwc48vQRWyVAQeWpQLZMAnf6oyMIgeVWPCO6XpWb0HnAw5DMARFHRZE38ctnnobCnqJzq1-IVLFfivrbQ5LrZJ5Eiojzm8BJ-S3bxdVWlNE6-Hz2xHUEjXYvZTn3X9VoOjdd2CkOdlj2WzFA_LAGlU3IKqoio1HIjyhVvDZN2hXJtI0i96SPPgdsD4qtJhTxX3R1rnQ==",
+   "trecho": "O Prefeito Ricardo Nunes e o secretário municipal de Educação Fernando Padula anunciaram, nesta quinta-feira (14), o fim do rodízio entre os alunos no atendimento presencial nas escolas da rede municipal. A medida foi baseada nas orientações dos órgãos de saúde e passa a valer a partir do dia 25 de outubro. Agora, as unidades de Educação Infantil, Ensino Fundamental e Médio poderão receber 100% dos alunos sem a necessidade de distanciamento."
+  },
+  {
+   "title": "Rodízio de alunos em escolas municipais de SP termina em 25 de outubro; presença física em escolas não será obrigatória | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpvwLFIsImBlFN01J2c47cAdl4uBFXBezkpcG75H-bGjJzptGNg0JiPCEeWYavJmT7AGuo9buxGdzEecqA9WYk7jc8VvBQZLdRNW9-2-XY49LcpYuFl3I6mz_hpsKLRkS6JN-S29mSnf-V7188PO6feNMYykY1TrrDOUkWzU0hlPmYUtRUXjuYUa5tfnDVNC2AzIVieGIj3yLLrZiK1nVPaH4eJhpzGGyHEuefx2YQErAKzV8JnME7PDqvK7PSoYgrmBYDvSaSCXFNbCRXgipATK7HSiYiDiWiXViink6p3LcYK8G5ziWuy3Di354==",
+   "trecho": "A Prefeitura de São Paulo suspendeu a exigência de distanciamento mínimo entre os estudantes da rede municipal e liberou o rodízio a partir do dia 25 de outubro. Com isso, a ocupação das unidades volta aos 100%."
+  },
+  {
+   "title": "SP l Fim do rodízio de alunos nas escolas municipais paulistanas - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaRhduxXFZp8wDqxUGU_-SuX7IDkP9FW-eXN-oTLqTUeQ4vt7PT0-IKAVr5Sg37_qTHKEfDPYyO3VU7B3mpmejQuZnGielVl5FCU6uDqOqugc3u8orA4eaDVIRETO5UA_Ai5pWsdk==",
+   "trecho": "As escolas municipais da cidade de São Paulo não terão mais o rodízio de estudantes, implementado por conta da pandemia. Todos os estudantes podem voltar às salas de aula a partir de hoje (25), mas a presença continua sendo facultativa durante a pandemia."
+  }
+ ],
+ "busca_ok": true
+}

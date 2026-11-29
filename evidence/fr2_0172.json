@@ -1,0 +1,26 @@
+{
+ "query": "Campinas previsão tempo domingo 4 temperatura máxima 24ºC mínima 12ºC | Campinas previsão tempo domingo 4 temperatura máxima é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Previsão do tempo Campinas SP. 14 dias - Meteored Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPnq0w-fJFhFJXzXt7xR0O0TMBWGOY-UPU6b1_4wl7XK9jwvdSJ8aicSlOHRCxMsXnhryCenLTv2cx_gffbe2bpgd64h1A0fd86kud2J42fMr3kR4IDIS_XDRYfgY=",
+   "trecho": "Domingo 4 Out. Trovoada com céu parcialmente nublado. 80% 8.9 mm. 24° / 17°. Vento moderado do sudeste 17 - 40 km/h."
+  },
+  {
+   "title": "Previsão do tempo em Campinas, SP: hoje e amanhã - HG Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWhpqHyg62fDLcPEskalhNRB5CpvuHa23nMTQgtaJLc1AlgtTA8uPmBs5QJyWCZ2KL591RQhc1Otpjg5_qQAihwns8c8hCaKJDEK3DoKLd4lgdWrpfhm55TnS78pd04egwauzoPjg2u06yNugy7Y1SmQ==",
+   "trecho": "Detalhes de domingo · 04 de out. A previsão em Campinas indica parcialmente nublado. As temperaturas variam entre 17°C e 31°C. A chance de chuva é de 0%. A umidade prevista é de 52%."
+  },
+  {
+   "title": "O Tempo em Região de Campinas, Campinas - 14 dias - Clima do Brasil. O Tempo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-X0ekKl1zhiE62WThr22Mv5_0fmyKRVKAks_CdfF6AdNv6aATwc4ZgwIcK9QaCfs1kczgMImL1YrExXYC7DCnnWRS0WNAMbUu2KgsR0ekq7lK2NFA_ajPnwk6uzmeIkjLbpLRKKuzsWas_xydoM_-O8F9oVUo_Wo=",
+   "trecho": "Dom. 4 OUT. 25°. 19°. Cubierto, riesgo de tormentas. Vento. 14 km/h. Rachas. 21 km/h. Chuva. 43.9 mm. Neve. 0 cm. Nuvens. 87%. Prob. de chuva. 90 %. Radiação UV. -. Humidade. 89%."
+  },
+  {
+   "title": "Unicamp desmente boato sobre grande tempestade em Campinas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqPSXVP81si01NXG-S_QDq7LroTe__-mU9JXjFKO_DHMM0U58Z630pNDhI5HHOWnNQrBlfUM7szP-Usl9D106dPbM52-Rg9xj5GpTIcJx-zuTRA0-MJ7JBowZ4jambbaRCbiaHIdsHqSWVcuOL7b1HpjBOw591H06YkVofE6klh3n-awmidOeVLF-K09qmLFbLRcEbUy-GolJ4_RdjxCGa3QVgozyX5aT3YQyrKcIChg==",
+   "trecho": "A Unicamp veio a público para desmentir um boato que circulava pelas redes sociais e aplicativos de mensagens, informando que a Universidade havia previsto uma tempestade sem precedentes em Campinas para o final de janeiro ou começo de fevereiro. O professor Hilton Silveira Pinto, ex-diretor e atual pesquisador convidado do Centro de Pesquisas Meteorológicas e Aplicadas à Agricultura (Cepagri), esclareceu que qualquer previsão sobre chuvas que supere cinco dias “ou é especulação ou má fé”."
+  }
+ ],
+ "busca_ok": true
+}

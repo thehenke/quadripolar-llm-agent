@@ -1,0 +1,21 @@
+{
+ "query": "state employees decrease 2023 compared 2022 employment numbers | state employees decrease 2023 compared 2022 employment fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Annual Survey of Public Employment & Payroll Summary Report: 2023",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEwFnnBTwT2cygYyU8GZclnG8vj-U1l5EYsVloj4QpPOk996CjHIEYu---8noEyh19tiWOon0qMlEZhIR2yl5rpm_G_IBcw9Jzr0J3SjwNSY7SKnQB4CZ1jloy4NJpf8hxxM-oYqHZnlgQ8bwkLshKlYc1KlDDmz14CWmymYM=",
+   "trecho": "In March 2023, state and local governments employed 19.6 million people, an increase of 1.9 percent from the 2022 Census of Governments figure of 19.2 million. ... Full-time employment by state governments increased by 1.7 percent to 3.9 million, while full-time employment by local governments increased 1.5 percent to 11.3 million. The number of part-time state government employees increased 3.1 percent to 1.5 million, with the largest increase in higher education."
+  },
+  {
+   "title": "Historic job growth in 2022 reflects strong but uneven economic recovery: State and local lawmakers should prioritize rebuilding the public sector in 2023",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmS1Rv8tsYsbb9HZ1l99EBGaE63BLTgm8jlEZOhxg1v81lbtzIsrL_ZoNCVW-vm6Zdsu2UJinFzmSCmuipmq7dZy63O8ICyQGkbyfNv3ybXixlfcLoxi3gJk9yK6bmj0cJ7oNaaEe5wo_jdjUPrl9dx-QRXsqKY4fdg6z6SiwkKyuGWRDjmv9EHIp94xMi2kfItpmoj0A_dc752Yn-VASHL8NV47gei058tHPoH6zn_OYOKxCbC6l2KvzgzTrn3lXWpX-CvcHNmzr4ujY7Ll-c5UAp3wF9NTroMHG0lQ0jDSKVCLJ84tMSdZ0Y0yrS",
+   "trecho": "Between December 2021 and December 2022, total nonfarm employment grew by 3.0%... However, state and local government employment grew by only 1.6% over that period. ... State and local government employment is still 2.3% below pre-pandemic levels as state agencies, school districts, and local governments have struggled to fill vacancies..."
+  },
+  {
+   "title": "Ohio Department of Job and Family Services_Letterhead Template-2023",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJUD1vtcwwubk0KT09SvC3NCSfzbMbF6RURkj4IeKjPBsJxqJ_psCTCBFMO-pMBtHgqJncuszUTz4AQl_iNsdlHuDlpqBpHAye54WD6DzPMCRAf8boWSxm2NyzfeRzyXDRDLcAM5dWoGfbckIPznbPAGFmHfpY3e_Qjdc=",
+   "trecho": "Summary - Employment covered under the Ohio Unemployment Compensation Law averaged 5.397 million during 2023 –up 1.6 percent from one year ago. ... State & Local Government employment increased 2.0 percent. Federal Government employment increased 3.7 percent since last year."
+  }
+ ],
+ "busca_ok": true
+}

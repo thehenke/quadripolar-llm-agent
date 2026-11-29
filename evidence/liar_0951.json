@@ -1,0 +1,11 @@
+{
+ "query": "unemployment rate blacks Texas 9 5 double white wages fallen 2000 | unemployment rate blacks Texas 9 5 double fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Group: Black Texans have higher unemployment rate than whites and earn less than they did in 2000 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT1up0jwHkmAfcYkl9g7ipQCcDTbW2nb7j-j6_yg6QF1yqv9cgalRFtVz8PYwLE3-Wn2F9AoutIT6_Zo-olhdFIMax4gUyDdeusL5rkCdqNsU5c1wJRP7sTsneaJjZMkyxscuHQJi1aZWADM0BrkSdaya3jd5U2rIbLB78pndcf267VAm0lztzb9dP4xCLMRfjSvMNTYn0gkRt86xOoMP9s5tlCzQk-FN8ATSg7U0mEIOzhY6E",
+   "trecho": "The Texas Organizing Project said: “The unemployment rate among blacks in Texas is 9.5% — far more than double white unemployment — and wages have fallen for black workers in Texas since 2000.” ... Regardless, evidence shows Texas blacks having a higher unemployment rate than fellow Texans and also being the lone group with lower wages in 2014 than in 2000. We rate the statement True."
+  }
+ ],
+ "busca_ok": true
+}

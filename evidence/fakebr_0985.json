@@ -1,0 +1,21 @@
+{
+ "query": "Suzane von Richthofen indulto Dia das Mães prisão semiaberta condenada matar mãe | Suzane von Richthofen indulto Dia das Mães é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Por que Suzane Von Richthofen pode sair da prisão no Dia das Mães - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyD83lHWG-6EixHpeZGV0elgptPRFVfcD262z2dXqQlmj-UtRLXR7jn5rmLz_sAr4qFxuwNd2iXkw0tPAUDgBwXvIt_wT31TB0RlvGGWlRNURy-sYN1d5Wz4lRNQioeXgGxXmRG7dKMYhfE6kMSt6jaWm24PCj1LTixsD_7D7Ec8lWccDTL1g4rnwoZDhLoWUMxPd5y59cEYwFDDEsNu_yR4uiaA==",
+   "trecho": "A notícia de que Suzane von Richthofen receberia indulto de Dia das Mães causou revolta na sociedade. Condenada a 39 anos de prisão por participação na morte dos pais, Suzane na verdade está usufruindo do benefício da saída temporária, concedido a detentos que estão em regime semiaberto, têm bom comportamento, cumpriram um sexto da pena - no caso de réus primários - ou um quarto - no caso de reincidentes."
+  },
+  {
+   "title": "Justiça revê decisão e Richthofen poderá sair da prisão no Dia das Mães - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcN611flaHFiFdw55-tZzB3-QXXZ2APrDTkmGNFyS_uJQYTMIQuVzuAT3CwuN0IFZT-AFO-HfNiAGt4Y4kaUbo01MUWOyWvFzcaInG1CGUWQtGgwbuedsCze0PUFtplP6cNBlLJgTudwcUuE1jW0KPn1ljjPekYHlzS2-casilgo5N3iAnv_OkKjNKgBqpi2nUHP_2ylsyGX8p5PnVXT3t7kn7hw==",
+   "trecho": "Uma decisão do Tribunal de Justiça de São Paulo (TJ-SP) vai permitir que Suzane von Richthofen seja beneficiada com a saída temporária da prisão no Dia das Mães."
+  },
+  {
+   "title": "Suzane e Jatobá deixam presídio para o Dia das Mães; entenda o benefício - 10/05/2018 - Cotidiano - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpw5jHHmrGQdUdbJiJQSclnwtBD7vcwhIdlv-SJBH9G0IA-8gIEpfo7qRtnHeGbM1K2yMl1bePnIOtgU6n8m8ceCQn2UViZCbTudE07ziXYcbDPquP1AH3J3zYkCvrWSs6iYby9K003bmJ2K_SR75_WZCpLel0w_8rIrvUWYr31UTnCaNJlwAGtcnSbal13v9JJWIbNVadsOdaogO7x7L4l9_Fj7v0d4c4Me8P5hGQ-xCZKbnUkGwm",
+   "trecho": "Ao preso que recebe permissão para uma saída temporária, existe data para retorno à cadeia e não há qualquer diminuição da sua pena. No indulto, ao contrário, é cedido um perdão judicial e o condenado não precisa mais cumprir o restante da sentença."
+  }
+ ],
+ "busca_ok": true
+}

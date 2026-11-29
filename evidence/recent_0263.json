@@ -1,0 +1,21 @@
+{
+ "query": "Tenente Marinha morta USP Centro Tecnológico Marinha Beatriz Ficket Santoro | Tenente Marinha morta USP Centro Tecnológico Marinha é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Tenente da Marinha é encontrada morta em centro tecnológico na USP - DeFato Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeHfrsGH0Yo1kYf7l34egVcazoV30QhekuirR_WXbi20AIATMjC5iQBpS4-469t6cuwqtzOLtQd4rTwC-PvJy8ILCtAMpRZiDYoJh4dVyw3-zizmvRvuOaYXko-q2W_EsDVFP-tdftsCfNMfWRTaEFraNkhJrha-12HOuiPL-5MiLCPKC8CeH9BMrVZpr4545NAHfk_UZ8faw",
+   "trecho": "Polícia Federal e Marinha apuram as circunstâncias da morte de Beatriz Ficket Santoro, de 33 anos. ... A Polícia Federal (PF) e a Marinha do Brasil investigam a morte da segundo-tenente Beatriz Ficket Santoro, de 33 anos. A militar foi encontrada sem vida na tarde de quinta-feira (24), no Centro Tecnológico da Marinha, localizado dentro do campus da Universidade de São Paulo (USP), na zona oeste da capital paulista."
+  },
+  {
+   "title": "Quem era a oficial da Marinha encontrada morta em base militar de SP - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl8EYq99juUOSHGVUdmrMUqNLdSImspg0wD79PvfQt_4E5q4U9RsnQd91M3MjomiDESHFwY4S0KR-p71QftLE_zUK6JM7av68N7jFoGflYozFlgEDeW9QJI5RTIXLDCheNYQqLuxxtr66mWzUusVXWq4jrYYDyBhcL_AEaRPWvY67CDtYZzZ0GtpHJJBNDwq6fQd41VQQQSsFXMD1Yh9JSw1u4IXECVlE",
+   "trecho": "A tenente Beatriz Fickert Santoro, de 33 anos, encontrada morta na última quinta-feira, 24, no Centro Tecnológico da Marinha em São Paulo (CTMSP), era engenheira mecânica e atuava como oficial da força naval desde 2024. De acordo com o boletim de ocorrência, Beatriz trabalhava no Centro de Pesquisas da Marinha, que fica dentro da Cidade Universitária da Universidade de São Paulo (USP), na zona oeste da capital paulista."
+  },
+  {
+   "title": "Tenente da Marinha é encontrada morta na USP - Gazeta de Limeira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdK0zZG5rcg3AVMLrHFFq5LESExG4fvDqgoNC3vlUEZjc3cYQO1JSo0twWl1ra3GvvE_uv-G0PR-f0vqk71OVzN2I4KdBEfn1mPtt9U9R9lk6vx54CIxmnvUtHeY5_JEk3eI-OVGCyCLGGgY01H_mqix-NmFuTU74lfqU7HCMkpfqBSP4NgEm0CfjJuNYCnB__PAE6bbj4sont0qcHA9IfEJXU7D__ABU4Kw",
+   "trecho": "A Polícia Federal (PF) e a Marinha do Brasil investigam a morte da Segundo-Tenente da Marinha, Beatriz Ficket Santoro, de 33 anos, encontrada morta na tarde dessa quinta-feira (24) dentro da Universidade de São Paulo (USP). O corpo da oficial foi localizado no interior do Centro Tecnológico da Marinha, que fica dentro da USP, na zona oeste de São Paulo, onde Beatriz trabalhava."
+  }
+ ],
+ "busca_ok": true
+}

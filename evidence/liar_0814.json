@@ -1,0 +1,21 @@
+{
+ "query": "state Legislature tax increases 5 billion 2009 revenue bill | state Legislature tax increases 5 billion 2009 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "GOP state Senate candidate Leah Vukmir says the Legislature passed more than $5 billion in tax increases in 2009 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6xf0YE4jDBMz5m-PKUXRm2ThHllxSTkL-7113Xpzb0v3hgLFY_YeTTmk1KM9CtO21G7nLGwFpURqbG_S5oaeWLFtUZrQovWf_xACJDauTvyProgXYEE7boRmz-c0N0PheqTqnJJcERWss9dZ9UGoZLDGuCRADGnL9dXcG2W846RTb_lGNXD-BfxXpfqrJFFgDIBvrZJwIX-xNMjdxsuNkgqLXlbvMRw==",
+   "trecho": "(October 11 2010) GOP state Senate candidate Leah Vukmir says the Legislature passed more than $5 billion in tax increases in 2009."
+  },
+  {
+   "title": "Stabilizes State Budget. Reforms California Budget Process. Limits State Spending. Increases “Rainy Day” Budget Stabilizatio - Legislative Analyst's Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErOfVjP8dtFvfqDiZJvsZr4yFFnw74un-xfu6G6V64uxcWzu4VBfp0N8MrE_UCqYewjRNcUI5VdYVssLHioYhkd0Gq52NQUpAEf7vuMkA6z09vt_KUYSllSuBnr_aZ9AZ22TCclypPaX8lIw==",
+   "trecho": "(February 25 2009) If Proposition 1A is approved, tax increases adopted as part of the 2009-10 budget package would be extended by one to two years. In total, this extension of higher taxes is projected to increase revenues by a total of roughly $16 billion from 2010-11 through 2012-13."
+  },
+  {
+   "title": "Giving and Getting: Regional Distribution of Revenue and Spending in the New York State Budget, 2009-2010 | Rockefeller Institute of Government",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkhlmQ5LsX3BLtEcr7ycc0QkS-JKoXdr21wyP_ahMp57Imb7ue5sN0ZgcpPyRJ_TfBko-dSHFIreUg-gWOr1fc6xfcdkLCHxFobdr_qrKQp7QLZuBVlF82wferbkgc-GYBUc7zI9dEC8tqcCHivIkBmpBRP1rZvTFOkhVKgFnpqGuGkJbuV2pXaCMlLmR8ecoaZge6LK5RsUI1YG5cPf7veBKTIJH6tcLQb0_4k6jasA==",
+   "trecho": "The total amount of tax payments rises by more than $5 billion — from $29.4 billion to $34.8 billion — reflecting the addition of New York income taxes paid by out-of-state residents."
+  }
+ ],
+ "busca_ok": true
+}

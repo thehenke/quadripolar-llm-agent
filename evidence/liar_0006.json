@@ -1,0 +1,21 @@
+{
+ "query": "Wisconsin lost more jobs past 12 months than other state | Wisconsin lost more jobs past 12 months fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Wisconsin Employment Update - U.S. Congress Joint Economic Committee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoZ-NN7bJwRavExPW3MPZEdSBTJfbPy-8U5d87dhYA4XIh5uyQKiURy00YDZZwK5Wl7PoQsHmXolbgICJAJrsyCuWcT3UvteNQRJZJmZ-oKlf_Eyf4KvpxpyMS564VJ0vtMTfxGWVHoqPVCy8hejDimKimLTgz",
+   "trecho": "Over the past 12 months, Wisconsin added 19,400 net payroll jobs and the unemployment rate rose by 0.1 percentage point from 3.1 percent."
+  },
+  {
+   "title": "Jobs – Working Wisconsin – UW–Madison",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgtiejJGIMMU-hZJEfYAfsMNHS59eyREkw-V-REbUhon70XiR2GBNt49ZX_-f3MA-as9IufqcS-NiYxGFdpQQr7rcGk76nuWJaAJSwf1r0nQ8ctYeCqzFfqdt9yQGv0vncvxzSVqRw-vg5tWh8uazWrhWL9oLA",
+   "trecho": "Over the past 12 months, the state added 39,500 jobs to reach the record high of 3,007,200 jobs in July."
+  },
+  {
+   "title": "Dept. of Workforce Development: BLS data: Wisconsin August employment numbers released; unemployment ticks down to 3.2% - WisPolitics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZQfd4Ohhh2DHs7Fz5Wa9H8UwEJMUi228ijeajgB6IRY5saPbS3ycMptc3IV-yjGxV8R60HsX126hWW8WWC21L2uy_uNUy9Txl6BbOkJTfNu3X7oeqhbOSE_sJN-sQkEH8ZjZBUQWRf3l-kIq9mQ-VAe_0vN6YBl5uN6iH07YwvMeTXy_0n0rKVO7HUnM9YvyUAtTwDJ85AEfDQDhEGv0I1lcsLQEIK5IzCPvze8jI-xxVqmDjdvg9KcqCUkTxDYihsmb67F0EnvcdwXOCXmsV",
+   "trecho": "There were 3,046,200 people employed in Wisconsin, up 9,300 over the month and up 36,900 over the year."
+  }
+ ],
+ "busca_ok": true
+}

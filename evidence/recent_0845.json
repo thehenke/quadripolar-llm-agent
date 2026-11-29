@@ -1,0 +1,21 @@
+{
+ "query": "Quaest Pivetta Fagundes empate técnico Mato Grosso governador intenções voto | Quaest Pivetta Fagundes empate técnico Mato Grosso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pivetta e Wellington estão tecnicamente empatados na corrida ao governo, diz pesquisa Quaest - O Livre - OLivre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhGUP5IUbJ6MH9sAN6zc52pB9Qg2ABsis8qVdBYzWi5euvVDGWVGEiHyne5lAe4Z1s8-hSiP03-kD9Y-n8AcBfMHocYSQ5Cc6NImidIa89VrhaBL7mPFYd_EQqbZV7SrtgR3OyaAnbZzZjaGgNevHm04ATYlMIkGxgEi2sIRhkeDMSO6ggLjyv2f5JMsACE6wp6SxN64WlxqaEYCsx7S_rIeE4yIO9X-FcYLWONQ==",
+   "trecho": "O governador Otaviano Pivetta (Republicanos) e o senador Wellington Fagundes (PL) aparecem tecnicamente empatados na disputa pelo governo de Mato Grosso, na pesquisa de intenção votos da Quaest, divulgada na noite dessa sexta-feira (25). Pivetta está à frente com 29% da preferência na intenção dos eleitores, Wellington Fagundes aparece com 27%. A médica Natasha Slhessarenko (PSD) aparece na terceira colocação com 11%."
+  },
+  {
+   "title": "Quaest: Pivetta e Fagundes têm empate técnico em Mato Grosso - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpxcqpp59zdfb3ZQOUlBfqMgVKvyqgaPO-c0ZNqDyDZ_vx5c9t67tGLx9Kzy1bQWMNqjLYLKekOlC-dTbpXOHjIjPGyD8MMTSldsWMXaa1a2b2KkkIQaZ1EYfQOpvwZvJPFPyaRj1csFxesksfjsHM8YotVQ15KYksoTjxULVN-gUDDSeQUFWWtSrKH7eQuq6qjrT7EkA-5nFWYv2QRrNLPXYvK047AnI=",
+   "trecho": "Pesquisa Quaest divulgada nesta sexta-feira (25) sobre as eleições ao Governo de Mato Grosso mostram o atual governador, Otaviano Pivetta (Republicanos), com 29% das intenções de voto, seguido do senador Wellington Fagundes (PL), que aparece com 27%. Os dois estão empatados dentro da margem de erro, de três pontos percentuais para mais ou para menos."
+  },
+  {
+   "title": "Quaest divulga intenções de voto ao governo e Senado no Mato Grosso - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPp7FrP99iXfaE_FoR6661VuREFhED8J7LgknBma6W66rxQz7cS28pge8WAq5QN1snm3cRaiq-ema-ts-GPw5Y9OTSqGYzV4KPeNs6qRylDyNb6k36KvtEfJnyJK_voNM6R9uxx_inleypV-dWOVry8k_XIqR9lCab7RG7k8p4UV4ra2GIVFywkT7TO1-gNk5Gsx7AihojAmhZUKpENYmgxCjGByFIujFNCftVl27KPhkdN8tB",
+   "trecho": "O governador Otaviano Pivetta (Republicanos) e o senador Wellington Fagundes (PL) empatam tecnicamente dentro da margem de erro de três pontos percentuais, por 29% a 27% no cenário estimulado de primeiro turno. Na simulação de segundo turno, o Fagundes fica numericamente à frente de Pivetta, por 41% a 36%, ainda empatados dentro da margem de erro."
+  }
+ ],
+ "busca_ok": true
+}

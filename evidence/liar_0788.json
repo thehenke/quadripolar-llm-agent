@@ -1,0 +1,21 @@
+{
+ "query": "people stop looking for work labor market退出 | people stop looking for work labor market退出 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fact check: Are people who have stopped looking for work counted in the unemployment rate? - Ballotpedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZtwFiuuKNRkhxN8KHi8nIci4bsa3ToD5ICOugPYM9N_DkFJbFx2MQyUvlSJYVni-HANsvma0lFyFDdl2sKjimAPv0zYACoS2fvZZf_Idp03lAbpMaHl-aJBBtsBfwHnnjl_t48doMISxS_tw6SDYscR64Khf-IHSpbfeerWlp4fcZ9dagn5Yds5FrBzG0TegdgY2sA0TTe1V9kw-7b87NSli803DvIdDrgQ==",
+   "trecho": "In a Fox News interview, President-elect Donald Trump criticized the official unemployment rate as failing to provide a complete picture of the workforce, stating that millions who gave up looking for work are not considered in the unemployment rate. The article confirms that the official unemployment rate calculated by the Bureau of Labor Statistics excludes people who have not actively sought a job in the preceding four weeks, as they are no longer considered part of the civilian labor force."
+  },
+  {
+   "title": "The End of the “People Just Don't Want to Work Anymore” Myth - CoolWorks.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiw3Du7mBjt5-QoyFBxtUC6rjnLq21Irlll0wcScxBPy6LdBJ23dgWU9t4dgKHK8ph2-qZw-76C_oV3-bUyhVxyE9K1pqP7jEOPWvyQKDFeltq7ZTU7Fz5P3nOiyY5DCTxUW9cKyL0qEbDHeSZgm0PftvMEPz4gNm8ksmVb9pFQJVc22ckQ6wA6uFoaa1bsOyvRgOevZvH",
+   "trecho": "This article debunks the myth that “people just don't want to work anymore,” which gained traction during the pandemic. It points out that unemployment is now below pre-pandemic levels and the unemployment rate is at a near-record low, suggesting that the narrative is false and employers should look at other factors influencing the labor market."
+  },
+  {
+   "title": "Data mythbuster: \"No one wants to work anymore\" | MN Compass",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX5FO5NYSVckxS-SVgA0-lkMt-LOo1o4NolatebmUbTZGbtfHF2RWAfI8lEJwde4jiNHBI8bvcXDprsCl35o_mIpHEVFacXLCJLBwkC9F9C0IY9FcCZ9kxo4yXdi-p7n7b0CC7TTQzStbLBsw1_uadYfxxtab-BB4r0YFoDRf66psrk_n2l2B2qmnsvuAZ7fJbujLw",
+   "trecho": "Published in November 2023, this article addresses the narrative that a labor force shortage is caused by workers opting out. It states that a closer look at the data reveals the labor force shortage, especially in low-wage jobs, is not mainly due to workers choosing to stay out of work, and identifies other factors behind this persistent narrative."
+  }
+ ],
+ "busca_ok": true
+}

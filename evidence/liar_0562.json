@@ -1,0 +1,26 @@
+{
+ "query": "John McCain oppose bankruptcy protections medical expenses families | John McCain oppose bankruptcy protections medical expenses fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama Hits McCain On Bankruptcy Laws - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQOdZCv-_ZSyPoWpyZciDfuz-GRHa9KErRKGlAhxgK277NivznKLg4c-ajoOKvQNStdfudSoCymLrFIODCegROd0WyXqYtKKPVSmV_WJf_s6wNkH8wg7YMkxojh3yh6sGFMaVOaomLSCykL-VU9eKrhUBjjcNr_pCbZcvhBg==",
+   "trecho": "(July 08 2008) Obama's campaign pointed to a series of Senate votes in 2005 to accuse McCain of \"siding with banking industry lobbyists\" while opposing measures that the Democrat's campaign said would have helped families struggling to pay medical bills, seniors in bankruptcy fighting to keep their homes, and victims of Hurricane Katrina."
+  },
+  {
+   "title": "We're in the Record - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV0WvDbrQHyKi3g-r7crooAhTgJ3LUSUfAxbIQv4_5qgmPli8qpEinhbhU4Ij7vBhX1Re1J-wFy_sjjh3_4YrfK6Z5Hk-YsD60aoLT3M5AnLfZoxcIG9yiQUjOwHowU7FkQKUkffDVxuUJpcBNZlVh",
+   "trecho": "(December 07 2009) On the Senate floor, McCain responded that he did propose savings but not in order to pay for the type of health care overhaul Democrats are proposing: ”I never envisioned, nor do I believe the American people ever envisioned, we would be 'cutting' benefits or, as the Senator says, making savings in order to transfer that to a brand new entitlement program.” And he asked that our Oct. 2008 article be made part of the Congressional Record."
+  },
+  {
+   "title": "FactChecking McCain",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwzcyXCgmsIAFgeaqHC0BoQx_ABwwYhdo7xThgIUR_R4jCYO5fWKrbSVyaFfvVFyVyxas8k2fV8s_JCpbE2mWkOn27994d5nMkDOrOWBi_zMCcbXH3D6XQLHn55GDDk_Ggb0dAK6hCXsZbBhpsqJ_wJg==",
+   "trecho": "(September 05 2008) We checked the accuracy of McCain's speech accepting the Republican nomination and noted the following: McCain claimed that Obama's health care plan would \"force small businesses to cut jobs\" and would put \"a bureaucrat … between you and your doctor.\" In fact, the plan exempts small businesses, and those who have insurance now could keep the coverage they have."
+  },
+  {
+   "title": "John McCain Hated the Affordable Care Act. He Also Saved it - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE09D7v61nQx6pZofVBm9TA3tAUYgg1IKe6jKA1dOE_XErU8MI-BQoNrDfSttTasuwT_WEhNJ6gZKFzjrWJEKFj3aTUAb1fDlV5h1q5uTykuHEw-tSngVAs_xmfuE7gGg-ileM8iSCGLJbJu0z1iL3vzSE=",
+   "trecho": "(August 27 2018) There are many lawmakers who made their names in health care, seeking to usher through historic changes to a broken system. John McCain was not one of them. And yet, the six-term senator from Arizona and decorated military veteran leaves behind his own health care legacy, seemingly driven less by his interest in health care policy than his disdain for bullies trampling the “little guy.”"
+  }
+ ],
+ "busca_ok": true
+}

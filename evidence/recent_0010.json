@@ -1,0 +1,36 @@
+{
+ "query": "candidatos presidente Brasil data centers planos governo redução impostos incentivos | candidatos presidente Brasil data centers planos governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Current time information in Brazil.",
+   "url": "http://www.google.com/search?q=time+in+Brazil",
+   "trecho": "Se você estiver com problemas para acessar a Pesquisa Google, clique aqui ou envie um feedback ."
+  },
+  {
+   "title": "Por que os candidatos a presidente querem construir mais data centers no Brasil | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG98fjMwde9ekEgYBPpLcVVp93f-oJ6Lvr3jvGitUBbIN6UpYC1M4KYWf5zAxgFLnAoKyUNo5Kin9V8mGMxxLOr8K9_HPt2pCCv5OXTShabnfysqntPr9Tj7vyOYyka7Rd_WLEkvs6p2hX3Xikx9Xj327CXxHqfI0WAc7XbqZiZodURaARzcwNR5lggUtjA-MPQofdOIempz3uYRjOE7rgRm4UQM_nXX3GLRTE-x-de-pvN4V7wBGz3F9v_duhk64QM-7A=",
+   "trecho": "Proposta aparece nos planos de governo de candidatos com maior intenção de votos nas pesquisas, atrelada à redução de impostos e outros incentivos. [September 23 2026]"
+  },
+  {
+   "title": "Eleições 2026: Lula e Flávio concordam sobre Data Centers? Entenda - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeNb-t8nRpn4OL7wEaZEpyRGd4iWP7kHWiThgwjxNCRaCRpjU5FdroKt5efGjcuQqIjUG8K9hjH-bPJo4b0sxy8W41CWJaDtLpi_Ix9FIv83XykHAQ0LxlnnkI-L2bjtSlCHuY",
+   "trecho": "Mesmo em lados opostos na eleição, Lula (PT) e Flávio Bolsonaro (PL) têm um ponto em comum nos planos de governo: os dois querem ampliar a presença de data centers no Brasil e transformar o país em um polo desse tipo de infraestrutura, cada vez mais importante com o avanço da inteligência artificial. [September 19 2026]"
+  },
+  {
+   "title": "Planos de candidatos à presidência para IA não atendem diretrizes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEueNnt4smbodHhCx4cno0nZQn7QbHdkh5Aw4m9yvWI0echH6M-3cdEhC5MZkJEfT0PdyvcPcd404NPOA0jj7EXFwtzp69DKsiRJcF6Hk1IGbR6R_UwVL7XHJikXi4A3uHFJMnVbOfR9gZa8SN1P0sRBABkYFaKhe6socAAZJZa5KtYE-SguHvFeauNr8BaiR0tQiLSDWy_OVyAhBaax2FP8FmOnUqjNyEamqLo",
+   "trecho": "“Eles falam bastante de atrair data centers e de usar IA na saúde e na segurança. Falam bem menos de quem fiscaliza, de como proteger direitos e de como o Brasil participa das regras internacionais”, afirmou em entrevista ao Poder360. Eis as íntegras dos planos de governo: Augusto Cury (Avante) – leia a íntegra (PDF – 5 MB);; Ronaldo Caiado (PSD) – leia a íntegra (PDF – 977 kB);; Luiz Inácio Lula da Silva (PT) – leia a íntegra (PDF – 1.162 kB);; Romeu Zema (Novo) – leia a íntegra (PDF – 862 kB);; Flávio Bolsonaro (PL) – leia a íntegra (PDF – 19 MB);; Samara Martins (UP) – leia a íntegra (PDF – 1 MB);; Wilson Grassi (Partido Democrata) – leia a íntegra (PDF – 2 MB);; Renan Santos (Missão) – leia a íntegra (PDF – 2 MB);; Hertz Dias (PSTU) – leia a íntegra (PDF – 722 kB);; Edmilson Costa (PCB) – leia a íntegra (PDF – 308 kB);; Clariana Barão (DC) – leia a íntegra (PDF – 63 kB);; Rui Costa Pimenta (PCO) – leia a íntegra (PDF – 94 kB). Leonardo Avalanche (PRTB) – leia a íntegra (PDF – 1 MB)."
+  },
+  {
+   "title": "Estadão Verifica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-9ze_AImlOwsP7o9ZdpYY7vD6y4j-NwDGHF23JI0YuTOPBw0hjWSx-yfICsCNFZ5lQX1F-7Ci6vFnXeOW3xiFJN4WwnkfuOcQ84RhqCHMTXYmb322_aqp_tFD47k5g38RU_jZXnM=",
+   "trecho": "Veja como planos de governo dos candidatos à Presidência citam o combate à desinformação. Lula propõe regulação de plataformas e Flávio Bolsonaro reclama de 'censura' · Rede LatamChequea pede à Meta que não substitua checagem independente por Notas da Comunidade · Checagem de fatos expande audiência em meio a cenário de financiamento desafiador · Checagem de fatos funciona: Confira as evidências da eficácia do combate à desinformação · Crítica de Lula à falta de acesso à educação foi cortada."
+  },
+  {
+   "title": "Fato ou Boato: nova página para Eleições 2026 amplia ferramentas de combate à desinformação — Tribunal Superior Eleitoral",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFarFcQ3F6mE60GLPiV8QnYDNSpKQ67jjkmay9Pu4cdGDAYMqqUhjTEZzLfOEsDaz62cnqt0jkGxdIiiSZK7xf11NDC3mMGlmRd1VjEFejjfndSFA25Ji3aQH5IHfQl68C58D_wwVOqJf3rCdihig9lSYw6BzFSUmv0tuOBVrPC3AM9abAaoA9jlO89DpZJpHwd-QrKQjTruCXULEWLONK3pMVK2vjA-A7380Oe3KbxI8DACC1oxDd_Er-rceM3zMrrLPgdkU-Z5ikA8VRd2gOP9FNAoQ1Bxhpdfto=",
+   "trecho": "Criada em setembro de 2020, a página integra o Programa Permanente de Enfrentamento à Desinformação e é uma das principais iniciativas da Justiça Eleitoral para esclarecer informações falsas ou enganosas relacionadas às eleições. A plataforma também reúne conteúdos produzidos por instituições e agências de checagem que participam da rede nacional de verificação de informações sobre o processo eleitoral."
+  }
+ ],
+ "busca_ok": true
+}

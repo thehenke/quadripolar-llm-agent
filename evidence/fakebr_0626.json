@@ -1,0 +1,21 @@
+{
+ "query": "Valadares MG falta água rio Doce lama Samarco Vale BHP crise hídrica | Valadares MG falta água rio Doce lama é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Municípios suspendem abastecimento de água após lama atingir o Rio Doce - CNM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOKQW-FDvbdAZBMI5pcI1BmLgW6G8kERKmrFIAfhFnbxX1SbcWTCRY3KuvVISao-YlUgHuwx5PysQFrJ0pLo73X9KhRLzCBScABljjFxmafE0AN1bU4wtV59Y8tNJb13-rx_LHojuWOiORV5_nsc_aa72MPo4dzoAIcRZtJdcLYS9U9uAXw-s0OmeCH41wBTGze2_O0RifDWGZv7Z-Fn2Xmqr_6kw8YzGYmw==",
+   "trecho": "(November 13 2015) Em Governador Valadares (MG), uma das cidades afeta pela interrupção no abastecimento de água depois que a lama proveniente do rompimento das barragens em Mariana chegou ao Rio Doce, a população faz filas para comprar água mineral e reclama da falta de uma solução para o problema."
+  },
+  {
+   "title": "Cidades suspendem abastecimento de água após lama atingir Rio Doce",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLFdppWIvz_MOX9SNWzw7yG4gX8OngXi1M5R7jCEvE5TQjx4MmhUKMZQF69FMgSbTqpvgW4EzNGzOMxmxmQQ4JO6i2CGuCylW4Lag1j36D9aTrNmuhO7g30BQ03XhWyLATMM52ED9SNE31JGfOJBf4fdF96lctd7z0UIpMChwbCR7PoRZY4IurEz8KD3HzS_0cgd83lUoUxOUbZ1mB04Smu3ESfwQ=",
+   "trecho": "(November 13 2015) Na cidade de Governador Valadares (MG), a população faz filas para comprar água mineral e reclama da falta de uma solução para o problema. A cidade fica a 300 quilômetros do município onde as barragens se romperam, tem 280 mil habitantes e a água precisou ser cortada após o fluxo de lama com rejeitos de mineração atingir o rio, que é a principal fonte de abastecimento local."
+  },
+  {
+   "title": "No rastro da lama - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNN9wl4nKFybA96FcLlHNepQSlnpKUBQisZ8poH6WlvoP0kcw3ZkaIHraSIDD56O930TYOjlfQ8Hh16iDp_E8x2LIMZkaLTu3vvncr0YDoK_USp7v6nsWw41SmkQv3sN5m1rOTzV8kAkxL9AeJoy1DgDZGi2QbKP0lOjI-zspnSn8KHImLDdOCTohZQNWUakVoApNJtKK52MI=",
+   "trecho": "Três dias depois de arrasar dois distritos de Mariana (MG), o avanço da lama que vazou de barragens da mineradora Samarco provocou ontem a suspensão do abastecimento de água em Governador Valadares, a cerca de 300 quilômetros do local do acidente, e deverá deixar sem água 500 mil moradores de municípios às margens do Rio Doce, até chegar à foz, no Espírito Santo, na quinta-feira."
+  }
+ ],
+ "busca_ok": true
+}

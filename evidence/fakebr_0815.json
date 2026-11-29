@@ -1,0 +1,21 @@
+{
+ "query": "PF operação Lava Jato busca apreensão senadores Eunício Oliveira Renan Calheiros Valdir | PF operação Lava Jato busca apreensão senadores é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lava Jato: PF faz buscas em endereços ligados a Renan, Eunício e Raupp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGy8SdHQmraCifn6dbBKiJkdEv8J1ncjHfoZ90QQktCPOjAK3Y5Ciygv51_J0w0F4GMaxadm549YnJ6muAlNsDAWKeil7aU_WFwHKxXPw6FBbZNLjQRr3M27pb4u0OGR03yIK758eDT_gV2W6YfeZrZvxwr6k7PWyvPEOhLDr16l_eS3EGm0LCq3zidKPp_R5f9rjOPCZJNec=",
+   "trecho": "A Polícia Federal deflagrou ontem em cinco capitais a Operação Satélites, a primeira resultante das delações premiadas de executivos da Odebrecht. Entre os alvos dos pedidos de busca e apreensão - não houve prisões - estão pessoas ligadas ao presidente do Senado, Eunício Oliveira (PMDB-CE) e outros três senadores: Renan Calheiros (PMDB-AL), Valdir Raupp (PMDB-RO) e Humberto Costa (PT-PE). Trata-se da sétima etapa da Lava-Jato referente a pessoas com foro privilegiado."
+  },
+  {
+   "title": "Lava Jato: PF faz buscas em endereços ligados a Renan, Eunício e Raupp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx_UrYV0_YppniPLvN2GjkXYuG1CCpkEJYrnredDhN1rzDMeOxS1NiXlrW_5Hbrto4qtECSZp2el-W1EtJGIng6-1WY84M30yx26SNVOWVtr81jq6P_pBWiaSlv0CswoC-WZ8GdlYTVbzhrFSwpW-o6wE2AJZfpJetdXqE1OpTYfO47MqKL1GUjog=",
+   "trecho": "O Supremo Tribunal Federal (STF) autorizou nova etapa da Operação Lava Jato. A Polícia Federal (PF) cumpre na manhã desta terça-feira, 21, buscas e apreensões. Alguns alvos estão em Pernambuco e dois mandados são cumpridos na Bahia. O material apreendido deve ser levado para análise em Brasília. Os alvos desta etapa não são políticos, mas pessoas ligadas aos senadores Renan Calheiros (PMDB-AL), Humberto Costa (PT-PE), Eunício Oliveira (PMDB-CE) e Valdir Raupp (PMDB-RO)."
+  },
+  {
+   "title": "PF faz buscas em endereços ligados a Renan, Eunício e Raupp",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYuo5FGDEAym65wZfcuCcFujO3c6FFbJCr9UGfa3XA1LVWHD4zFb-7Xh0C6sxdVwKT7ppws2JeEeAP1vRKNZiWrC1j2gHQdw4H80L3x3YufXvOBl04wn5fLXu_SnTMmlvGS-aSb10sXqRCFshkIsfZIWcSV2saujuw1QaQH4dDkg-77kiGepnL2eXJOhzqE3_w2uit7s6-orltNBc-HQ==",
+   "trecho": "A ação executou apenas mandados de busca e apreensão. Um dos alvos foi o advogado Bruno Mendes, que seria ligado ao senador Renan Calheiros (PMDB). Mendes já ocupou o cargo de assessor parlamentar de Calheiros. A investigação que deu origem à operação utilizou informações da delação de Sérgio Machado. Bruno Mendes foi gravado em uma das conversas do ex-presidente da Transpetro entregues à Lava Jato. A operação foi um desdobramento da Satélites, iniciada pela PF em 21 de março tendo como alvo pessoas ligadas aos senadores Renan Calheiros (PMDB-AL), Humberto Costa (PT-PE), Eunício Oliveira (PMDB-CE) e Valdir Raupp (PMDB-RO)."
+  }
+ ],
+ "busca_ok": true
+}

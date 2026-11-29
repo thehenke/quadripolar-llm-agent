@@ -1,0 +1,21 @@
+{
+ "query": "Orçamento STF próximo governo governar rigidez contas públicas instabilidade coalizões | Orçamento STF próximo governo governar rigidez contas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Orçamento e STF vão dificultar agenda do próximo governo, diz Rafael Cortez - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhA6Mxv66AVXxsT2_8ITFIs6W9DFs-94jID06dmhWI66UJmofo1EZ-u1DT27RGGzmjZOwI3JZO-GqJZR4npXGzsM2PgZDv_kOilksJlcjPXmWUYRKlZIBV0UMNnOkvNrmizkJRarhgUWhXLBLK0Ro-1XarGlAvhNdy1LBa-F2yyXdaOowbUNeXMtcnnVikA6yTNC82GEhTajc5TKx-7yZku6FENvR04RcOhIg6",
+   "trecho": "No WW Especial, cientista político e professor do IDP aponta a rigidez das contas públicas e a instabilidade das coalizões como obstáculos à formulação de políticas públicas no país."
+  },
+  {
+   "title": "Crise no STF pode desviar foco da agenda fiscal no Brasil, alerta economista-chefe do Citi - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH44G51v1u-0bRhorltcI9SI_M0M0FnbAeBqiZONz2zurPjYg0ys6YtOFLgNuHkVO7SxYfxEB1DAzrzBX-9XiMYIbbpBnNMcGesQrvd9N92xY3ZPSIq2oaefcHH5ts0SCW0Q-ogUjgRRfu2uKjD2iwzqoYzOg_UXlCAvYM38PtyedZXf9PfdLCRPx2z3bIrD8NybBq-BCHWFo9PEBMG5NmioFtG6aGHAv45gdq_Dhx5CV22XhH7gYo=",
+   "trecho": "A crise no STF pode desviar o foco da agenda fiscal no Brasil, alerta Leonardo Porto, economista-chefe do Citi Brasil. Ele destaca que a saúde fiscal do país é crítica e que ajustes são necessários, independentemente do resultado eleitoral."
+  },
+  {
+   "title": "Déficit das contas públicas piora, mas governo diz que vai cumprir meta fiscal | CNN NOVO DIA - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGxGZSAuIvS6_bnJt1ktLrlcKLuXEvvxQELW9XsSDGLgl_AK_gIMw7H1fIBazenFbGHk0fC87bWB-gvrcR2WoZC6MPqGB-dAxUztOVReFsZxIzX0DEvPOE_wRk_R9u19ONY3t138s=",
+   "trecho": "O governo federal anunciou uma piora na revisão do déficit das contas públicas, com a previsão de rombo chegando a quase R$ 81 bilhões. A deterioração ocorre poucas semanas após o Palácio do Planalto anunciar um reajuste de cerca de 15% no valor do Bolsa Família, medida com impacto fiscal considerado significativo."
+  }
+ ],
+ "busca_ok": true
+}

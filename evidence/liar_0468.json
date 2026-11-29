@@ -1,0 +1,36 @@
+{
+ "query": "Georgia lowest taxes per capita state term result | Georgia lowest taxes per capita state term fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Breaking the Bank: Eliminating the State Income Tax Harms Most Georgians and Increases the Cost of Living - Georgia Budget and Policy Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHOgkytYbaPoFtx0tX0-Z6S7Ld-xQEfXd15lNMacDl-7tLp5-fWOGOop16-p6fCHid_l4I7oq4NaEBfd3zvhEf4IbQS7IoDBroYg6ZO1eVoCP9d1oLJz-Wvm7rZoVYHB3eWIk7CZeSH1tmwoY2FeXbaqG9Mg7E8IkpAZwY6AtOZFCPiw==",
+   "trecho": "With the seventh lowest level of state taxes per person in the nation, Georgians paid an average of $3,009 in overall taxes in 2024."
+  },
+  {
+   "title": "2026 Georgia Tax Rates & Rankings - Tax Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf7gaaGu9UYuO6QXiPDWk492JGEvmsnZIDJyt65bwX3xHnnuEKnbfU2P6JnFqc5ydB4GrAhkclaV-1LBZL2rh5IsGQOdCv1VVJipmeBx2YVKfB4cNOnjfcCkTb9d2XxvuRVAnRGds==",
+   "trecho": "Georgia collects $5,406 in state and local tax collections per capita, carries $5,572 in state and local debt per capita, and has an 85 percent funded ratio of public pension plans."
+  },
+  {
+   "title": "Charlie Harper: “Affordability” Meets The Cost Of State Government - Middle Georgia CEO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT5_gj1jOFSd4_VQrd6LNlZh6YfmXLO4dHFBK6n0tUJ6fMnH6EDosEQO8CREnajeXQ4a1Q0XSj8piCf9GcfhU5GpgBSzhal3RD9zXlSNb9JAGziAUTR7aww_Gv5ghHgGh2aZz_ptbKuWhHCL8lC7r5SQuKeCdfKcsBzMRVNAZ3j5IUP5gU54a7DWVEq9ZmbYEu6UN4lbPneIB0Oat5JQ==",
+   "trecho": "In a prior report 2 years ago, Georgia was the state with the lowest cost of state and local government. The most current report shows spending increasing slightly faster than others, but Georgia still coming in with the 4th lowest cost per person, at $9,960."
+  },
+  {
+   "title": "Breaking the Bank: Eliminating the State Income Tax Harms Most Georgians and Increases the Cost of Living",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMnn5EW4WMRczP95C85dWMrPIP5r8jLL_lzBhs6edXrOkQMp91JUF2AmHbUqPZcX4fbMBwSWEyGzNNH3rjS0G_pmiaQODBzhBz86wChz_V0eiFhqPnpbUirJIx_tHh5GEc1I3IH-oCDbM6pNG9nG3Izj18XZok4EAJvnwpO5r-CIvxxUbnjt3CU5EkGpG-FOEovkg2HG9p9tdZ_pPSI2xienseofCCEsyVwnlrv6YxTYrOun4u",
+   "trecho": "With the seventh lowest level of state taxes per person in the nation, Georgians paid an average of $3,009 in overall taxes in 2024. [21] This includes about $1,102 in sales taxes and $1,433 in personal income taxes. [22] To recoup the same amount of revenue raised through Georgia's personal and corporate income tax, the state would need to levy a general sales tax of 12.02%, tripling the current 4% rate. Combined with local sales taxes, that would mean an average sales tax rate of 15.44% statewide, up from the current average of 7.42%."
+  },
+  {
+   "title": "How do Georgia's taxes stack up against the rest of the nation?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED_dsyoVL-BjrHhZKbE9CGUWufQKKl0Sjy6zcOapXLqr_B98MWx85Nw0cBAuUBkybN3kCXCr6jnbEhm_pOhw4HbmpPtn9xnQUASTh3TFS28IqixHUQXhkjUvswiUzQ7wrrtMACxSz2-rJ4sA9BTQdHUWRKOYUL1gTC1UuCFeoNXYxVOGJcVAabX66R3ypLYoxmTiPwLMv_mEQv8K0=",
+   "trecho": "The overall tax burden that Georgia charges its residents – meaning the average of all the state and local taxes residents pay as a percentage of average income– is eighth lowest in the country at 8.9%. That matches South Carolina, and is even slightly better than Florida's 9.1%."
+  },
+  {
+   "title": "2026 Georgia Tax Rates & Rankings - Tax Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAf6u-jCpUmWDtZmZ-8YTCPuweesD0IULVFmovJ9KhA2SuS8rWR5RM-cYmjIVsWcWca0rcAseCz3m7mke3mStquHF_Knzso_RAJT5hwqVQi5TXd60JOacE5TpSJ1L0wDtHspD_ADA=",
+   "trecho": "Georgia collects $5,406 in state and local tax collections per capita, carries $5,572 in state and local debt per capita, and has an 85 percent funded ratio of public pension plans. Georgia's tax system ranks 18th overall on the 2026 State Tax Competitiveness Index."
+  }
+ ],
+ "busca_ok": true
+}

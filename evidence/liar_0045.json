@@ -1,0 +1,36 @@
+{
+ "query": "private sector employee health care cost 23 percent Ohio city worker 9 | private sector employee health care cost 23 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Small Business Health Insurance Cost in Ohio: 2026 Guide - McCarthy Stevenot Agency",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOORk4SHE9OehNDjHu7yiFQBwoGxGtIDpuz6uqQkleGLfQmXJ9SKZdFSxnvNT2IGP2Eipsg5uAPGML1r9OhYl8d_oryDpBZLutjOy_cFxeTqwc0-ivkbMwN9RRnSn7ch2rRJRsUG6ARBJ8oaakJiGh00Gm72qNOUtXvzDM5_EU6nBZCQsgPeGF",
+   "trecho": "Renewal Result, Number of Employers, Share of Sample. Decrease or increase below 5%, 3, 7.7%. Increase from 5% to 9.9%, 21, 53.8%. Increase from 10% to 19.9%, 9, 23.1%. Increase from 20% to 29.9%, 3, 7.7%. Increase of 30 ..."
+  },
+  {
+   "title": "Health Insurance Cost by State for Employees and Employers - Take Command",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5UlIup7vh3wig9jk-FECe6iJWGHrcVfkGbu58ZBkQl5QjFjacnlP_nvStaw6OzM9qytsX3gs6WDd-IT03CeaOTJVc5BLrU5IjkgRpBDLHAh84BFVfcWHDwMl-8tYwbn2Ntj4Y-ry1IycvP0KeEQWRyU32_qnoRD_uUg==",
+   "trecho": "In 2000, employees contributed 16.9% of the total premium for single coverage and 23.8% for family coverage. By 2023, these contributions had grown to 20.0% for single coverage and 28.8% for family coverage—a shift that has transferred a larger portion of the healthcare cost burden to employees."
+  },
+  {
+   "title": "Average Employee Health Insurance Cost Per Month (2025 Data) | Thatch Blog",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUSpfNcCvSmly20K-qNeClN0SiFNCNXTMhzbBDm7hPy3yf2jtQ2CPMRpeKnc65Fr3cDBuywb78OSFJTmHdbbEU6uEsbNWY3u4o2G6st1QNXJ9O0xmOLI_aKprO8Rn7kbESgbZFXPM7L9BTjCstTGprHWovSneTKbk5TisHGuCBIY8f",
+   "trecho": "Small business employees pay a higher share of family coverage (36%) than employees at large firms (23%)."
+  },
+  {
+   "title": "What Your Employer-Based Health Coverage Really Costs - KFF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnp3Ehh-sL4hT-uk4WX6kKvpP_VtJ8PfF3OCHtDALytIJWhPjoqw3sJBOFMm1QycWIFuM5sVS7SLEMhsIIgFZ0n5jmeo-0bKwQvdTduA4DZ_EXcfeRQqWDpzsQms2dA7-W0O4lU1_AqjkGmxQo4ZMulUYoKk7r4Le49oJXGNZnYN_O2BOsHETVMeLnYTPgX5haWA==",
+   "trecho": "More people get health coverage through their job than from any other source. The deduction workers see in each paycheck for their share of the premium is only a fraction of the total cost. In this video, KFF's Matt Rae unpacks the full cost of employer-sponsored insurance and why it may be the biggest health care affordability story hiding in plain sight."
+  },
+  {
+   "title": "American Workers Underestimating Healthcare Costs | New York Life Group Benefit Solutions",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOCip5usaCPQok2vRgezo1IB-SPgI2d8cdQidO2ybjlcvHE8oUpHJyzYrUo7HyLhaPYyMYjxW4m8od-3mg3so4lSUvcgrgRsZ5oBYg9W9uuGE66sa3n9eWLSb5zhi8OFo5l86xu9qUgfotMVnpnMgA0Jy-Arn75LfE4LJs7eBHyMVJ7iwlUYBZg3dn67Bt551f2xTLBcN_ndj-qZgWhZx2vv1ZYSVUZvNZeg==",
+   "trecho": "Many adults, according to a recent study commissioned by New York Life Group Benefit Solutions*, underestimate their cost responsibilities under an employer-sponsored health plan. Given that in 2023, most workers covered by a group medical plan had an out-of-pocket maximum of more than $2,000 for single coverage (even higher for family coverage), a majority of employees would find themselves on the hook for a large portion of care costs, until they reach their maximum."
+  },
+  {
+   "title": "FACT CHECK: False promises and facts on health insurance premiums - Public Integrity",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkdZYv6aF11xS07xPyQF0m-o6gtm1HzEkeHI6hRyHOXoTHrJAG8dJ9kWhqFQ83C4MzxEKYtk-5uFeLiy7v4T33Imqf9IQL3vwmg3ErJYI2L5ulZJnm8_GkilHdcdAMuus5ZuODeY8R88SYDjRdRr6l43ce4lM3Mn7PqT-bTu5EI6zSfaku6s2lwor7ltyCA3ka8AZpphv3y42RfG_0HMA==",
+   "trecho": "Both the Republican National Committee and the Obama administration are making misleading claims about health insurance premium costs. An RNC ad falsely implies that the federal health care law is responsible for all of the $1,300 average increase in family coverage premiums last year."
+  }
+ ],
+ "busca_ok": true
+}

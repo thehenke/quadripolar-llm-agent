@@ -1,0 +1,36 @@
+{
+ "query": "deputado eleito puxar candidato eleições votos cadeiras partidos federações g1 explica eleições | deputado eleito puxar candidato eleições votos cadeiras é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "VÍDEO: entenda por que um deputado eleito pode 'puxar' outro candidato nas eleições - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM389nhssPRBRBMy7ePG1vvfx0RKQPhX2DwiPASF3eFtnoniDxZXG1hswMyLZ2lRSei5gsnbubYIa9KQg_Fubn6L9QJO5D6oq5ofPCh-4nkCMxW3AvhKjdKjgj09p00ZhtI6Fuj7Nf4JJfxEATPilPinyjmTiy33Vfs7TTa0ZZjbRtI8OvdMQaFIGGZgUqVRT9CVrWbK8fgrKFludS2SGcX8jrRZSxSt4BealaJgLY-XAmEwnQ4Wq2tP8FW087DEwTrql5pNhNxHie",
+   "trecho": "Votos ajudam a definir não apenas quais candidatos serão eleitos, mas também quantas cadeiras cada partido ou federação conquistará. Série de vídeos do g1 explica as eleições de 2026 e tira dúvidas."
+  },
+  {
+   "title": "Entenda por que um deputado eleito pode 'puxar' outro candidato nas eleições http://glo.bo/4qSXGMr #g1 #eleição2026 - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRzxHlgtUfpx0PFX-JlM5U_C-W8Lje9tsNt73inxCnNUzUdkr24eMKHP8SY0QtKyHE7c-w_PFJy5kYIptHSkG0WbxaAuTOOleeV1VGTjd-90lruYopXMOLXRc9-Luen5qGSc8K3jMPTnP-MXQcAl-2HswATBPto2hXi7vDrT2ZoK334iJvNffqXImH0ua_eMWXA_s3Rit8YF4Mo0u20lJrsj_5XqSSAY_gonek-ZBdREFhPsjD3kBkpiPnZqhbyGeAU08xtVfI-Eo=",
+   "trecho": "Agora hoje existe uma votação mínima pra que um candidato possa ocupar uma cadeira conquistada pelo partido. Na regra geral ele precisa ter recebido pelo menos dez por cento do quociente eleitoral. Ou seja uma votação muito pequena sozinha já não basta mesmo que o partido tenha direito a várias cadeiras."
+  },
+  {
+   "title": "Deputados são eleitos pelo voto proporcional; entenda a lógica desse sistema",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUOrtaAPRj4FpPukEOa5Ad7d_D8ogmhe_OVpry9uRVCZ5UFoIuDD5wF77RmM8C77SA74v8vOredgY596N-omrSwT5Q49R7lCKNqWQQT68boS_KNCtbjO5DG_AGoVSAanWBjsjEFiXAU4JR9OFLFuC874HE32dK3wXDYzpaCuxGJfr0LnksXq92x1Lw00WP6CZFXk-gQS5pCtjtl1gkfbvVFv1TcJZrCazRbtpf9BqRWA==",
+   "trecho": "Deputados são eleitos pelo voto proporcional; entenda a lógica desse sistema. Sistema proporcional usado para escolher deputados considera os votos recebidos pelos candidatos e também pelos partidos e federações."
+  },
+  {
+   "title": "Entenda por que um deputado eleito pode 'puxar' outro candidato nas eleições http://glo.bo/4qSXGMr #g1 #eleição2026 - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpjAzlWxOUsTtoC5J_aDBK-j-X5OkCrMVhCHfWoQ0Vz0wHqXLZ0QH6kR8wizFrfUuIyoT8zCEewfqDnUh14gXwQGqS2Htnqb1ztK8SatlCKCuHtUQTDe6nmXQv4PUoRn07x5wdyayXU1Y8YiRGWrnTVj4ovDX62yPzQ4yyXLfGM8umSoPl8aclYFG20V0ML0xjJAXJj-8EQplhkgkF21B9Obundtr6SvKTh2v7Q8py3Cptx5fQ98pelPKssXXpN8OmCtJZQHk40r8=",
+   "trecho": "Agora hoje existe uma votação mínima pra que um candidato possa ocupar uma cadeira conquistada pelo partido. Na regra geral ele precisa ter recebido pelo menos dez por cento do quociente eleitoral. Ou seja uma votação muito pequena sozinha já não basta mesmo que o partido tenha direito a várias cadeiras. No nosso caso aqui o quociente eleitoral era de cem mil, lembra?"
+  },
+  {
+   "title": "VÍDEO: entenda por que um deputado eleito pode 'puxar' outro candidato nas eleições - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa1hSpmbpqC0AM8fAVaxH1zdIY6kYJYydYDpdw1OKwKj8YhOLs-Dk4F_DISMCFrhSbAi39ZVJssJW1uLE7zwuP50vyEFP0kF0OOs4Gspi1rrss3QEiI_gWuYqqq23TSFCLOUv6mg1QwJ_rPuu4VdCcT7llhbO5OzaaSlYKlsgMmeS2OoU9emW_QqEOW3gMe_6gaN_KP8zsfUdOSEtcYgqEOtneOTML8wkPQHjmRVLlfY6HKCY0dQ-OP7KtlgIZeado30YjRJ7sMVqq",
+   "trecho": "Votos ajudam a definir não apenas quais candidatos serão eleitos, mas também quantas cadeiras cada partido ou federação conquistará. Série de vídeos do g1 explica as eleições de 2026 e tira dúvidas."
+  },
+  {
+   "title": "Entenda por que um deputado eleito pode 'puxar' outro candidato nas eleições http://glo.bo/4qSXGMr #g1 #eleição2026 | g1 - O Portal de Notícias da globo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-DOMXJGV6aOKZfbFdND9V_SBpcLlDu5HZ0FTVkcxFxJB6aIutWW_OePjA9dasPg2T52ZsCm-snq5L_UaZ_RFsX9w6X9RXMCfnDSb4olKK9N5dfz9j3tToZOHBylzZfA61CoRbNoTxW88-vTP4mgdlVml0LZFRui03odcWUJt0JVxxwdZdMto2-Q7tmPs_YdhjEbJdHKncOMANAni3qyiw4LVBL9jRqwzvKHiGexuzuqV8iDpiZLBOlV1AcZ_ITB1h2_SQE3Cmv2Xd",
+   "trecho": "você já deve ter ouvido alguém dizer assim: \"Se eu votar em fulano para deputado ele vai acabar. transferidos pro C o que aconteceu foi que a votação muito alta do Audou o partido a conquistar mais cadeiras e essas vagas foram ocupadas pelos candidatos mais votados da legenda entre eles o C agora hoje existe uma votação."
+  }
+ ],
+ "busca_ok": true
+}

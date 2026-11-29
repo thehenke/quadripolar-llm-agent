@@ -1,0 +1,36 @@
+{
+ "query": "Vila Kennedy comerciantes retorno trabalho Marcelo Crivella Praça Miami quiosques derrubados prefeitura | Vila Kennedy comerciantes retorno trabalho Marcelo Crivella é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Serviços - Prefeitura da Cidade do Rio de Janeiro - www.rio.rj.gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESU2Q3whySEXTO70hGpyZwVQCRDOMaTCtJpzDdglRLCjeu7Ku7NntvmIqLqkNvEiYbimqTKSsS6GizfrRSE7hlG6lAo0irb55BCFiVIMoiEebfmIbf2eNavNlwWWGVbCMSfVOVZ2SjLRMpiRL0oHstCC1TWSoy",
+   "trecho": "O Prefeito do Rio, Marcelo Crivella, afirmou que a prefeitura vai construir os novos quiosques para os comerciantes da Praça Miami, na Vila Kennedy, que tiveram as barracas removidas durante operação na última sexta-feira (9)."
+  },
+  {
+   "title": "Comerciantes da Vila Kennedy poderão voltar ao trabalho nesta segunda | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP1GseC_28Xc-xdmRmCXWXl0piwjy3_p2qCKHQGIegOxyoI9gysgrqUC82WY7QeB0LgJY8T3WnLRlPY82Cq6EggfVDP523zBfldgsrkFroFwTtPj4ngGlXBNfCdC9QPD6Ep7NQNkMzIdZpnJ0i03IpdIPvFnra6ck403Bc_Ba_XKQiXWkqVLyiZ5KcIpmDy5JreAq9zV-Ye9LW9IGxwwBxb2n74cK6ytHn0oFjtARpFqY_",
+   "trecho": "Prefeito do Rio, Marcelo Crivella, se reuniu neste sábado (10) com comerciantes da Praça Miami que tiveram quiosques derrubados por agentes municipais."
+  },
+  {
+   "title": "Ação da Prefeitura do Rio em favela destrói barracas de comerciantes - 09/03/2018 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEt8lBJ_OOqH8rpIlfO3VTbbfDxEA0hQuomSyVOClbFia40aD5sigvFUAUuLZ8QZLBiPUuyo9if09F_i8jpIumo9uDmeLWkbyShCjde3gWgfNQmxIWXcY6Htr3UHKBVZdoJ2Jd63WsWnhjXXvskWuY0CpQoJ3c5wSFtUaWEGKUDhVQJkFJfaUNkpf8GDf2EpJr0CqyJefHFtnA8s3TOM_rSx42pQoBXC4-J4ipwwprycXSxU8P",
+   "trecho": "Barracas e quiosques instalados na praça Miami, dentro da favela, foram derrubados com escavadeiras."
+  },
+  {
+   "title": "Comerciantes da Vila Kennedy poderão voltar ao trabalho nesta segunda | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKNdkeMN0FcjbpsNtkdE3S8vV2zY6Fr08zsN9ZLkH_pLujbMX3Ms_RHy-bMp_cKbry5R1-Y79Dq0aLqCxgOjKiie_Dwki-aQhu5BBBRVhUMzRwKMv0oYczSa3QvuVDZlaog72ZrPrlSGhkT3RJAtiZ_K0xAxVtmq8-kDwgMG4IYIgBQ_PzVqhFKqpkztxkllq0AmLNzhO4c5kl5Eb5Kso0d3xJJdAZRRpHoOq5ZjhOT30p",
+   "trecho": "(March 10 2018) Prefeito do Rio, Marcelo Crivella, se reuniu neste sábado (10) com comerciantes da Praça Miami que tiveram quiosques derrubados por agentes municipais. Comerciantes da Vila Kennedy poderão voltar ao trabalho nesta segunda | G1."
+  },
+  {
+   "title": "Crivella promete reconstruir e legalizar quiosques da Praça Miami, na Vila Kennedy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0yapy_ELVQHqCOWzwcY7Lh15ACHHMeWM_ly225ShvrJ0AykJSU6QQKT-GAr9tOzCN0_YZg5w7txj893NcWiEduMf0zeg2MiuF-o0quGTL_4gTA-O0xogwe0o8ku314T6V-2g7bc_bmkQDaM0PDSGFwe1K-PO1gG5yiGtEQUKb721LKiEOkfhHdutkoM7_RXhkPZRhiwG_x2qsEuXvwD0o4RB44m3gE-AcemdygRPgYDw3B1c",
+   "trecho": "Rio de Janeiro (RJ) – O prefeito do Rio de Janeiro, Marcelo Crivella (PRB), prometeu neste sábado (10), criar uma linha especial de crédito voltada aos comerciantes que trabalhavam na Praça Miami, na Vila Kennedy. Também serão feitas a reconstrução e a legalização dos quiosques."
+  },
+  {
+   "title": "Traficantes e militares se unem em intervenção contra Crivella na Vila Kennedy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa70_B3HCBGQ17p9h74iQRV2d-hbxcnyyeGyY_HuzJU2PkawxfKdP2x5phXZQ4anfT6aHIWIqYg-6xjo3x9YjCPEmapJktmE8luzxN5-hD8Xq2xh16VbducOhV-FRgkzSOpjpbTkqDflkfg0_jDJLPbNqAWBDG0lEkACT2Y3lHjqpKp5oF_veksdBjkJ4qG1hRiu08zA39BXuNiHRKFyC3xY0HE_sCft50hcO3WdB-NY5Dco",
+   "trecho": "O ministro da Segurança Pública, Raul Jungmann, e o chefe do tráfico da Vila Kennedy, Mauricinho da VK, convocaram uma coletiva de imprensa, hoje pela manhã, para anunciar as novas diretrizes da intervenção. A união entre militares e traficantes foi uma resposta desesperada à violência perpetrada pela prefeitura de Marcelo Crivella, que, na sexta-feira, destruiu quiosques de trabalhadores."
+  }
+ ],
+ "busca_ok": true
+}

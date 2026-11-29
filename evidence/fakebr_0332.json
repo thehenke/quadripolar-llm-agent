@@ -1,0 +1,21 @@
+{
+ "query": "senado reforma trabalhista ocupação mesa diretora Eunício Oliveira Gleisi Hoffmann votação aprovada | senado reforma trabalhista ocupação mesa diretora Eunício é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Reforma trabalhista: senadoras oposicionistas ocupam Mesa e Eunício manda desligar luz e som do plenário - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZoJJeASAXDLt1_swYOJ1vca_iAv6BTKrmE7g-UR80gZVJGDXgZkTIS5IfQaNKuD4ECngs-WH_rJQ7Kp9wkeMZU2AFtAz79nTQDS5FlxBHHmgySZfPKBDfjJAI6SsPW2R_jsQLooGI6l4wGFd5v-FMlW4IFrfnTGBN-0iOPSzoAe1tqc4mgEAIcZfznizU0sHrKTk0dI9z0DvkRivDVcGHNtza-ZwBnZYTYoTjJdhrk9Lh-FJdlmfjB5JCBA42zmillvXg_2TiQoR2ZM2YnLZGaXgxSg==",
+   "trecho": "Senadoras petistas tomaram conta da Mesa do plenário do Senado para evitar votação da reforma trabalhista. As senadoras oposicionistas Fátima Bezerra (PT-RN), Vanessa Grazziotin (PCdoB-AM), Gleisi Hoffmann (PT-PR) e Lídice da Mata (PSB-BA) ocuparam a Mesa Diretora do Senado Federal, na manhã desta terça-feira (11), como forma de atrasar a sessão que apreciaria a reforma trabalhista. Por volta do meio-dia, o presidente do Senado, Eunício Oliveira (PMDB-CE), suspendeu a sessão, uma hora depois de aberta. Além disso, ele desligou os microfones do plenário, bem como apagou as luzes e mandou cortar o ar-condicionado do plenário."
+  },
+  {
+   "title": "Senadoras ocupam mesa diretora e Eunício suspende a sessão - SMETAL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAIrzeTbr8iSZGhdt_Q3VUgoIsY4J-4cYKD0GiRFx9yLC5v5tNRlmD9Otx6nW-fTXkrH8oI4fRf76pDiVIsU9pBD7VI_BP5cpy-VGbJIitIdOjPaSzGHVSSgM1fafJZ6Tr7OLHKcAFOv9Oro0vtGFxU7soCQrb85U8oQQ-OC1fmmIyaJOjQh2O7mlLNIVWqui7jwOTg==",
+   "trecho": "Marcada para as 11 horas desta terça-feira 11, a sessão plenária para a votação da reforma trabalhista no Senado começou em ponto. Mas no lugar do presidente da Casa, Eunício Oliveira (PMDB- CE), quem iniciou o trabalho foi a senadora Fátima Bezerra (PT-RN), que ocupou a cadeira da presidência. Irritado, quis ocupar seu lugar, mas elas não deixaram. Primeiro ele mesmo tirou o microfone de Fátima, “não tem som enquanto eu não sentar na presidência da mesa”, para em seguida suspender a sessão. Cerca de cinco minutos depois a luz do plenário foi cortada."
+  },
+  {
+   "title": "Senadoras ocupam mesa do plenário, mas reforma trabalhista é aprovada - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9e9CDsQ19hdVL1iCd9avL_TLoX5mooiakf0XcE74E3oD7two2b2OT25aDFYYt-Q2_-rLOsiet751gMxxiFnEi3SPIL88IB7pTxuxPAKUFAdqc77zWrZDokiUgEkTnAoFtoKMCUoNPX15QHGBN0pp7fYdA8OnUrkfRdZVSxnQia7w1UPv_FpO3iCyOGkcs5f64fuQ-QmrOKhceabvRK6_LFPXtUS05SumNOvXKYV6kdAmg4_8==",
+   "trecho": "Perto do meio-dia, o presidente do Senado, Eunício Oliveira, chegou para comandar a votação. Mas Fátima Bezerra e outras duas petistas, Gleisi Hoffmann e Regina Souza, além de Vanessa Grazziotin, do PC do B, todas contrárias à reforma, se recusaram a deixar a mesa. Eunício então pegou o microfone que estava com Fátima e ... Fora do plenário, o presidente do Senado criticou duramente a ocupação da Mesa Diretora, um episódio que jamais tinha ocorrido na história do Senado."
+  }
+ ],
+ "busca_ok": true
+}

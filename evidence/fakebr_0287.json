@@ -1,0 +1,21 @@
+{
+ "query": "José Carlos Bumlai depoimento PF R 12 milhões PT Delúbio Soares João | José Carlos Bumlai depoimento PF R 12 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bumlai confessa e diz que deu R$ 12 milhões para o caixa dois do PT - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmZ49ujLnraNy-BIt_TpHJObE3qc83fZZNOHnnJOyHMFNKfnfVAggta5_1AyfvbF_W_dLbE94geUcyImEHyefUkLJaTLgoxw1Izl59f0FAtuXZtuLX7OLinDkHmQ7a4JDU4NWnHNWtVfgGcpGxx-btYT0EUuzC7gtEATUeWcq6KxTrirNOhBEJpdyV6wBNJALEDVKklhYBYCwpkAQmOWaZMZoau1pNOJR6cHmyeNrPw==",
+   "trecho": "Para tentar obter uma pena menor, o pecuarista José Carlos Bumlai, o amigo do ex-presidente Lula que foi preso no dia 24 de novembro pela Operação Lava Jato, decidiu confessar crimes que cometeu. Ele contou a delegados da Polícia Federal, nesta segunda (14), em Curitiba, onde está preso, que pegou emprestado R$ 12 milhões do Banco Schahin em 2004 para repassar ao caixa dois do PT. A informação foi publicada nesta terça (15) pelo jornal \"O Estado de S. Paulo\" ..."
+  },
+  {
+   "title": "Preso na Lava Jato, Bumlai assume fraudes em empréstimo de R$ 12 mi - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrupAjiudLHDIiltXRcHhmQYawYDkkNDMbVoG1c2FnMxW7i4wXiO35-RnSq7WYduQkWbUn-oCDhx6BFcPN8s7xsTQEM5ig2lUWa9yfU3dkH78kX-sXi3SdEf0xwBSF3N0hvZKRSsm8YnIdFi8AmgS6Bh4dpMK8POpsh1Z_e4QyxdcKWBiti9R9IHtoeB_YSiFRsDMCmi-42_m4yvcrHbWetzbmDxVSMRLIxNzPz33-TQ==",
+   "trecho": "O pecuarista José Carlos Bumlai confessou em depoimento dado à Polícia Federal, em Curitiba, na segunda-feira (14), que houve fraude na quitação de um empréstimo de R$ 12 milhões feito por ele no Banco Schahin. Ele disse também acreditar que o dinheiro seria para pagar dívidas de campanha eleitoral em Campinas (SP) e para \"caixa 2\" do PT. O pecuarista foi preso em novembro durante a 21ª fase da Operação Lava Jato, que investiga um esquema de fraude, corrupção e desvio de dinheiro na Petrobras."
+  },
+  {
+   "title": "Operação Lava Jato: Bumlai: denunciado por trocar lobby na Petrobras por empréstimo ao PT | Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXZzQqBhhx7DgT576UmpwkNwZ7TevqI5VA5VBj1ObXFujmMs9gZD1UdkxR_j6-vt4WX3MlB6QjkIyiQhfyWpJcBA85Ax9U2Hd-MbjjFv8rkNGXWb9lgSwGfgwYTWzGI08C_d5jFn-FawKiyB6yQuoO0xZQ7_QcW5HErT1XaZWI_F_PeSlHx_A==",
+   "trecho": "O Ministério Público Federal ofereceu nesta segunda-feira denúncia contra o pecuarista José Carlos Bumlai por envolvimento no esquema investigado pela Operação Lava Jato. Ele está preso preventivamente desde o final de novembro, e é acusado por corrupção passiva, gestão fraudulenta e lavagem de dinheiro. ... “As pessoas tendem a ver ele [Bumlai] como o centro das operações, mas ele era apenas um operador do PT”, afirmou o procurador Deltan Dallagnol, referindo-se a um empréstimo de 12 milhões contraído pelo empresário e repassado ao partido."
+  }
+ ],
+ "busca_ok": true
+}

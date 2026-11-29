@@ -1,0 +1,21 @@
+{
+ "query": "Paraná presos explodem muro penitenciária Piraquara I fuga 23 detentos dois mortos | Paraná presos explodem muro penitenciária Piraquara I é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Criminosos explodem muro e resgatam presos da Penitenciária de Piraquara | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrK4aPCoxFcBSUw-IsNQaMdmk_6EhQwxzs2LOxVVS1gu-1h_t1r-2870wNlCNdd9_MBTi4XBDOmWVwWSoU-pXRn3U5kzXd5g_qfN4geZvlR1hVoBkMGqyKBu8Vrio9rk2CSoBLhTzqx72aKx3kVrx3qm9rGI2ornq5ubsi_C3H2Q8dzVEHTAJAiTzuygbwO5wbY6DjRFzNWmM-uI226rYLFEmcb1bbfPQqfrDl5YCwYRxJ7hOF_Fmyp4TVNw==",
+   "trecho": "(September 11 2018) Criminosos fortemente armados explodiram um muro da penitenciária por volta das 3h e resgataram os detentos. Até a última atualização desta matéria, nenhum fugitivo havia sido capturado. Segundo o Depen-PR, ..."
+  },
+  {
+   "title": "Imagens e áudios mostram como quadrilha usou bombas e fuzis para invadir penitenciária e soltar presos no PR | G1 Paraná | Fantástico",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuY8LoZqn0o_xgU3ckXbjb2UCkniAOYH28rCG8ZA0xK2aTHtEYc0dHiMJxHcaQrHveEOIR4lGdc_DUmrGHapxEnb8uFbxETTR3CXu-BJDxphLUrAokOCAe8kVcLQsXy_tJLYyEE253i6JNOSjA-crQ1Izz4uBwaWRiruOiYg25GOq5q1KD8i8ReI6YD7X367QjufIFDKsrl3YLIbcPEu3vHZptoteFZ8gPb4BFp5Us5VudROTO5AVxj0LodgI2NdZk5muxCfXxvOYFZwjNMEieTJHqXMaNg52IR0s2R1ogFA==",
+   "trecho": "(December 16 2018) Em 11 de setembro, criminosos fortemente armados explodiram um muro da Penitenciária Estadual de Piraquara e 'resgataram' 29 detentos ... A primeira explosão abriu um buraco no muro da penitenciária. O delegado-titular do Centro de Operações Policiais Especiais (Cope), Rodrigo Brown, explicou como a quadrilha atuou. “Eles usaram serras parara cortar os vergalhões, que no momento que você explode o muro, o concreto cai, mas às vezes ficam alguns vergalhões ali, de aço, ainda pendentes”, detalha."
+  },
+  {
+   "title": "Presos fogem da penitenciária de Piraquara e complicam trânsito - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHYhzoNIo04EazTaQqP8ErmKGZTOTnBljx32X8fh45x2pw9ZV3JxuC4_lGsA-6ms7xR_8R1xUIDmMLY6i6meo5DpDLrfdei7sLzI9nriuv6dZfou7U7Byhnh-AeIX92bx66hV2fUGuA1r74F0vOqpG1dxH1O3Svwz2hNspuv6bc14F-nIz-MHCf7YyDMQOY7ZBvvR-VvXoc5otIKNiEYHOmwgx2mNY4avWD3RCs_nStputFFjlYVnGsBsihz4wSVnpTlHVRGt3k0Lk",
+   "trecho": "(September 11 2018) Uma ação orquestrada na Penitenciária Estadual de Piraquara (PEP I) causou a fuga de presos e caos no trânsito do Contorno Leste e da BR-277 na manhã desta terça-feira (11). Um grupo fortemente armado chegou a explodir o muro da PEP I e 29 presos fugiram. Houve troca de tiros com a Polícia Militar (PM) na penitenciária e no entorno. Ninguém ficou ferido."
+  }
+ ],
+ "busca_ok": true
+}

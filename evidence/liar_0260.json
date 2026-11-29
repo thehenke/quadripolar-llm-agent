@@ -1,0 +1,21 @@
+{
+ "query": "Ryan budget Medicare elimination 10 years voucher program replacement | Ryan budget Medicare elimination 10 years voucher fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Paul Ryan's Original Medicare Plan Ends Medicare, Period - ThinkProgress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnezsJbIczU0yQcpxukIIrKhcaa3hyvRadN922zrTISHWKIccplcH3z7AuWIkHwOgVHKRdNngCueJgCwMC_VUV5xXMVyoZisuhQ7F6I0D7vndsMpddikhQPgnDmC8Y3D4chl3iYyhnj3gnCByaEN1diHxetB089plHiBg8JjGLqSR5NckQxlcRpI0fQ2_F2nG3xit9cxo_8WP6QhDmpArNuQ==",
+   "trecho": "Stage One, Vouchers: Ten years after the Ryan Plan takes effect, it eliminates traditional Medicare entirely and replaces it with a voucher system that seniors can use to by a private health plan. Although this proposal does produce small savings for government when it takes effect, it does so by massively increasing the out-of-pocket costs to American seniors."
+  },
+  {
+   "title": "RELEASE: New Ryan Budget Threatens Medicare and Shreds Safety Net",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOrSR894Vc1_6K2e91cILdRoVH2fgBpbT8pR9brKvQ_mDVfnOsYO7do7xts4ONa0juC-WYgCp58rbiJLv6K8qKh5vkHgPOeuCvNhLzzXmrpZ2RMOq1eAP8atolrgWLftuVBhz76_fKMXXl31_7Y37BvuBLzkkJdiraRK87Nxl9P4dnYq26hmkDmSfhi2VX4rvEpa5X1jEx5PkMkPQE8BSnPxvz",
+   "trecho": "Championed by House Budget Committee Chairman Paul Ryan (R-WI), the House budget blueprint would provide vouchers to Medicare beneficiaries to purchase either a private health insurance plan or the traditional Medicare plan."
+  },
+  {
+   "title": "Ryan's Budget Attempts to End Medicare and Shift Costs to Seniors - Center for American Progress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz0xJkR4LQDL8apTDZIQh98hbbFSyTTsjt6Lj9o4vp-z4JoYuGLSpRPTBYePoZqbuQtERevw9TZ1g3I6VYe3BKeEIJ4FbKN72ksGy80FeFZkoiKT2juvddPAW7JnU9MAgIPvBk06k5lfzZ5LpwD_ZtLurr8O_QwAtG0YxQybJu0QgmEVKZHqZwxOFEX2GGojcDWDYSz4WHeuosekmjH4Od9iHTzA8=",
+   "trecho": "Medicare as we know it would end for new beneficiaries in 2022 under the House Republican budget proposal. It would be replaced with a government voucher that would be paid directly to private insurance companies. This system would double costs to seniors."
+  }
+ ],
+ "busca_ok": true
+}

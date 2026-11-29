@@ -1,0 +1,36 @@
+{
+ "query": "U S Department of Homeland Security report 100 congressional committees subcommittees | U S Department of Homeland Security report fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Oversight, Investigations, and Accountability - House Committee on Homeland Security",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVIByapML2bXvGxoPHK8WHXkmPRAgxJI_DDotz-zanwBbFdG7YR14376SsRpEcEgkHa6AZL9be4umBlA9ZEl3nkUfpyBfezy4Q6b99V0eCjcbIrBr7a1sIaVaK98tEve8HvvMcDp_t4Gyqq2w7P1TkjP4UtdKkMNEk4LeuXCw=",
+   "trecho": "The Oversight, Investigations, and Accountability Subcommittee maintains oversight of DHS Headquarters, the Office of the Secretary, the Management Directorate (MGMT), the Office of Strategy, Policy, and Plans (PLCY), and the Office of Inspector General (OIG). The Subcommittee focuses on: the organization, administration, and management of DHS; the policies, processes, and programs of DHS for contracts, acquisitions, human capital, civil rights and liberties, and privacy; the strategy, policy, and planning efforts of DHS in leading and supporting its offices and components; and oversight and investigations of DHS operations and homeland security issues."
+  },
+  {
+   "title": "United States House Committee on Homeland Security - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyhzlgz9dUtyizaz7LS6rIHGlOi_lOih6rkJjn091QJQ7SvvfGAXaCLyzHe_1F8aaWAQYyu3rTTx6FfwXxQ6T91rdOZIfJmqcMr810tc3zbKgXCZj1-9c8ZnvtvEIGotJLTzpazCSe3qb4mF437DpOwV9cXFf0W_lAFPHY8UEyNWLbpd1g3yekVyTV5",
+   "trecho": "The U.S. House Committee on Homeland Security is a standing committee of the United States House of Representatives. Its responsibilities include U.S. security legislation and oversight of the Department of Homeland Security."
+  },
+  {
+   "title": "Counterterrorism and Intelligence - House Committee on Homeland Security",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB4Xk4k9YHbNh65fkGBnboDegiIqU2rwwBhDavvzBrYGb9qXY9m2m1hH3UkcoPbCAfWD6CMJ-dQIcxlMqy7c08ESHvxr3l_mLoAx7pRQCXvKcHRPT-o6R42b2eaFTZ8oT-WIg7FqcvRQukysi9tpQwdnI5Ah1e6Mc=",
+   "trecho": "The Counterterrorism and Intelligence Subcommittee maintains oversight of the Office of Intelligence and Analysis (I&A), the U.S. Secret Service (USSS), the Federal Protective Service (FPS), the Federal Law Enforcement Training Centers (FLETC), and the Office of Operations Coordination (OPS). The Subcommittee focuses on: DHS's effectiveness in fulfilling its homeland security and counterterrorism mission, operations, and preparedness; the ability of DHS to identify and deter threats through the collection, analysis, and dissemination of homeland security information and intelligence across federal, state, local, and private sector partners; strengthening the protective, investigative, and cyber missions of USSS; the protection of federal facilities; and enhancing training, resources, and support for law enforcement."
+  },
+  {
+   "title": "DHS Debunks Fake News Media Narratives from June",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjXIpuHR9_Q9FghI3usFZaovvS5yUt8QFL0r3sveu1ILTmeFk-cBL--3RWY-k5Y2c7Uc05v2dntL39JZ_x8Pz36pRVf7ID1aBi0fsGvqqzhlwI186RccDU37JvyYlgb738IHwOV-FrQf_DhrwhqmAqSHr5CBBHDpPA152l2OuNGOl1Ee_0B8gOH0Y=",
+   "trecho": "(June 30 2025) DHS Debunks Fake News Media Narratives from June · ICE Facilities are Overcrowding and Inmates are Starving with No Medical Assistance · Less than 10% of Immigrants taken into ICE Custody since October had Serious Criminal Convictions · A Massachusetts High School Illegal Alien was Held in Solitary Confinement."
+  },
+  {
+   "title": "Debunked",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq-07ivNixDo0djDEW-khokiW-cFJJ3koVOqoLYfjmCVv8OrxNfIli8g6tZY4BYr-yK9_fhCBO-ChL8t9qloyWxRCZrzQr4rd3wI8aTuN8qgzDRvbk-TEdL2xcBHZmrg0=",
+   "trecho": "(May 29 2026) Debunked. Search This Keyword. Enter Search Term(s). Content Type. - Any -, Alerts and Notifications, News, NTAS Alert, P25 Cap, Publication, Saver, Site Page. Items per page. 5, 10, 25, 50, - All -. Sort by. Reset, Oldest First, Newest First. Last Updated: May 29, 2026 | Press Releases · CORRECT THE RECORD: DHS Debunks Sanctuary Politicians' Smears About ICE's Delaney Hall Facility in New Jersey."
+  },
+  {
+   "title": "ILLINOIS CONGRESSIONAL DEMOCRATS RELEASE COMPREHENSIVE FACT CHECK REFUTING THE TRUMP ADMINISTRATION'S FALSE ACCOUNTS OF DANGEROUS IMMIGRATION ENFORCEMENT ACTIONS IN ILLINOIS.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6RWjSN0NFQ0aoB1WQB4CTH6MlCL07qR21wsQ8r9pbPW4sHQoQiNJ9g8AsXOrpvz23IROxuDOOyAJIqBhGI30E05NGoTCutkG2eAVIOiWerhRIOZ792Tc7HZL07HHWsLaEyHdegAUmi7_xxtjClqpgXiTqKX9BuNUSeGlp6bGqeuWVS_-ms2uzshDvEXITo8PQCfFhdtsZ8JA8k53rx2NycDAjBHPF3FIIzBpmsiyC9I2Um6GXia8pvm6DuZRcIDHIu4lhw_I=",
+   "trecho": "(November 14 2025) Page 1. ILLINOIS CONGRESSIONAL DEMOCRATS RELEASE. COMPREHENSIVE FACT CHECK REFUTING THE TRUMP. ADMINISTRATION'S FALSE ACCOUNTS OF DANGEROUS. IMMIGRATION ENFORCEMENT ACTIONS IN ILLINOIS. NOVEMBER 14, 2025. DEBUNKNG. DEBUNKNG. THE DHS. MISINFORMATION. CAMPAIGN. Page 2. 1. FACT CHECK: DEBUNKING THE DHS MISINFORMATION CAMPAIGN."
+  }
+ ],
+ "busca_ok": true
+}

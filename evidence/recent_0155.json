@@ -1,0 +1,36 @@
+{
+ "query": "TST proíbe greve Caixa empregados voltar trabalho antes julgamento dissídio | TST proíbe greve Caixa empregados voltar trabalho é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TST determina que ao menos 60% dos funcionários da Caixa trabalhem durante greve",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp-FFdjtAI4UZyXnGEIufFrJGMzXSuskAYpWk7VdFsK6mqUuD5Z3fip4ro-wyoglNTQCjbuR998qwc6ewf0iKDPA962HC9iwlLpayWEiqtgfJJD9235CcBMkYZcKYUcFPYD0-ulEj_0Av14YqCsGnWcH6npYx0dujI2ApujYJlehMZoWBZd-jIH6VRLbhlvM3wrrhK72lrb2lKMMzKBrSZCrZjDqvf5Hr01Tbpcs8kwxdWcpn0_L2LiQYxWZLFlqMQrcE996Nadfho9tPCCVJkolqAdQ==",
+   "trecho": "O Tribunal Superior do Trabalho (TST) determinou que pelo menos 60% dos funcionários da Caixa Econômica Federal permaneçam em atividade durante a greve, em cada agência, de forma presencial ou remota. Em caso de descumprimento, a entidade sindical estará sujeita a multa diária de R$ 100 mil. A decisão provisória foi tomada na noite desta quinta-feira (24) pelo ministro Maurício Godinho Delgado, após a Caixa levar o caso à Justiça do Trabalho por meio de um dissídio coletivo, instrumento usado quando empregadores e trabalhadores não chegam a um acordo nas negociações. O julgamento do dissídio coletivo envolvendo a Caixa e seus empregados está marcado para a próxima terça-feira (29), às 14h30, pela Seção Especializada em Dissídios Coletivos (SDC) do TST."
+  },
+  {
+   "title": "TST: 60% dos empregados da Caixa devem permanecer em atividade - Folha PE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBBsqOLCfo1R25imQwUKUq1lJtSwXj49x8kSurojiC9wESLTN42D4wX9ECXIx4CA5NsDMnvLs3LZwrvPiPe889F64gN-kAdwqixuovrZdWO-FHw42cMxPKgslc_TOStGsirBk3yGjemI6VguCgQp7udMkaJq7Js_2t8xLMsh_CiKLSpIFGrV_E6iDqkf5zRFt2ozpMgAM4CCwxwbkXvgmvJ8mAbpsz",
+   "trecho": "Decisão liminar do ministro do Tribunal Superior do Trabalho (TST), Mauricio Godinho Delgado, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante greve decretada no dia 10 de setembro. A medida ocorre após a Caixa Econômica Federal ajuizar dissídio coletivo de greve contra a Confederação Nacional dos Trabalhadores do Ramo Financeiro (Contraf) e a Confederação Nacional dos Trabalhadores nas Empresas de Crédito (Contec), na quinta-feira (24). O julgamento do dissídio coletivo está agendado para a próxima terça-feira (29)."
+  },
+  {
+   "title": "Greve da Caixa: ministro do TST determina manutenção de 60% dos empregados em atividade - TST",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm2p6SPSvdN2iR2CxAjmBjkWVxA-u1Z6qWskXQBnaD5E_Ejxg8_uwUN9_ircLcvLgRCJ3OgY7TZVsAOSkWvn7RgQS1x87jGBXsFFEzhL8eZvxPkbpVo1KmrwafExxYA9pzkrAwJyZueHL5S8G_iRkmHLjFL4m34DdBt9x_6rJU-hZs9Rl6D0gzqLGFzMuAnDXQtg2ioPUEMsOykj0ZnlkyfQ-nz3-unxZK",
+   "trecho": "25/9/2026 - O ministro Mauricio Godinho Delgado, do Tribunal Superior do Trabalho, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, por agência, de forma presencial ou remota, sob pena de multa diária de R$ 100 mil para a entidade sindical que descumprir a ordem. A decisão liminar foi tomada no dissídio coletivo de greve ajuizado pela empresa contra a Confederação Nacional dos Trabalhadores do Ramo Financeiro (Contraf) e a Confederação Nacional dos Trabalhadores nas Empresas de Crédito (Contec). O julgamento do dissídio coletivo pela Seção Especializada em Dissídios Coletivos (SDC) do Tribunal Superior do Trabalho está agendado para a próxima terça-feira, 29 de setembro, às 14h30."
+  },
+  {
+   "title": "TST: 60% dos empregados da Caixa devem permanecer em atividade - Folha PE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp9tizhp8UIeN34M2Ml--5XrDr3JwcqRHNpA1UeEUZRqVuGAHC8EI-XFFBqZr7JVdZHbY3HE1BHqYV8SoqvBhlAfb__l1DkaU1Wit-3jm2fCJjZ7fId2omcsf4Ra3V0_xd5uo3EFvqNWom1XmS2RfHbTtFrf_oDjFvPw2_7hYVve0xPLsnd5Mu_3IOEn_9Aii3PavuB6U4t_IoZHrJ51UQEN2SI4A-",
+   "trecho": "(September 10 2026) Decisão liminar do ministro do Tribunal Superior do Trabalho (TST), Mauricio Godinho Delgado, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, durante greve decretada no dia 10 de setembro."
+  },
+  {
+   "title": "Greve da Caixa: ministro do TST determina manutenção de 60% dos empregados em atividade",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4RCrg2mZRf9JJs1Rhda9clASFm1x8FwwlyNbfXgjrYkGFFspGHr_qf8YheDpxvmkw3SFqptziwbB6HKw07mHpKxkQVlBMZAF85nOsdqEB7byBQBmZKSrCemNPXIKODfAw4jiArv8yU_jYzCEoif4vitWdq8h1KzbcdGJSRsKSCJ7nSWLBF6d4l9r5tEaBWTaqC50M-9ngSbvHHL9wdNq17Qqsj9861vx_zD6y",
+   "trecho": "(September 25 2026) O ministro Mauricio Godinho Delgado, do Tribunal Superior do Trabalho, determinou a manutenção do percentual mínimo de 60% dos empregados da Caixa Econômica Federal em serviço, por agência, de forma presencial ou remota, sob pena de multa diária de R$ 100 mil para a entidade sindical que descumprir a ordem, válida a partir da divulgação ou intimação desta decisão."
+  },
+  {
+   "title": "TST determina que ao menos 60% dos funcionários da Caixa trabalhem durante greve - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELL0rIyFgbKGlYn47zdASg7vp22ITiJh8YnjKzrrpBtHMxyl2TQVRsGKLyAIBrJ6XzdsSubRSo9JaQzK3NqwqPTHwsxF9dE3nQrTdRSCrwgOsiIcg0qUjZWENNkfpjq1xztUG3CO5vACw2EaPXTgmY0zVpLuH9Sa0pAo-k1sxMKKClNaDMEGINKo0D5zzMP1CstYwXGO4kM4ZbYjEgn4hi451FrQRiPzNOpcOHjQ-mQBeq-fg_7GWwlRL_md2Bj4a013mvYODqS6F67wch9Cteflbr3A==",
+   "trecho": "(September 25 2026) A decisão provisória foi tomada na noite desta quinta-feira (24) pelo ministro Maurício Godinho Delgado, após a Caixa levar o caso à Justiça do Trabalho por meio de um dissídio coletivo, instrumento usado quando empregadores e trabalhadores não chegam a um acordo nas negociações."
+  }
+ ],
+ "busca_ok": true
+}

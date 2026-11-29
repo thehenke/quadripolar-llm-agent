@@ -1,0 +1,36 @@
+{
+ "query": "business closures exceed openings first time in US history | business closures exceed openings first time in fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "US Store Closings Outstrip Openings in Break From Past Two Years - CoStar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrbghStuqWqU7El6qVlvbANmyvQVt2D04N1rmHIkbjuXgGCx6rY7x5eX6ivbfb_Sv-FfTpz4BcQ_lcDaXwhHdu2EKQdcaEQJ-6ZUSvMZSuTLWpFneBg1vBS72-KG1WRWVz1wW1gRCUCKsooyVkmDFkS2WCm7LjsxeEPbpMTynLEuWKtnxFNebwD6Stp4tWtU_IIUF474BglvOFgX16gcgGRvFdvMw=",
+   "trecho": "U.S. store closings have surpassed openings for the first time this year, the result of a surge of bankruptcy filings by struggling retailers that has extended into the back half of 2024. Year to date, the 4,548 stores shutting their doors have outpaced the 4,426 announced openings, resulting in 122 net store closings, according to a Coresight Research report dated Aug. 9. The data marks a shift from the previous two years' annual totals where openings edged closings."
+  },
+  {
+   "title": "US retail closures hit highest level since pandemic - Fox Business",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdPLBbw46prEJ6S0XVzM2geMICytvM_6BOy6hbpDf9RwFgDjNFeYZ3WIFB-x2i_-0ZCQQOrVb4fwjH4C-VAxxwv2D_p_36NfMHVhFjLu1OmKSA3iUiXzjX59NRjpUKueU-n4NJ_QNe-IJq5wapUGLzRQubTTRXOOjA4g5Q7Ms4X23b1ozL2TI8g-bAHlPdNpofjYwV",
+   "trecho": "U.S. retail closures have reached the highest level since the COVID-19 pandemic, according to recent estimates. As of Nov. 8, retailers have announced 6,481 store closures this year, an increase of 336 closures in just the past week, according to the latest data from Coresight Research."
+  },
+  {
+   "title": "Business entry and exit in the COVID-19 pandemic: A preliminary look at official data",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbVw66FMQELEtbE3K-mc_GRIb7K8XdQSX81UJ3fu447btCplrGWMlNz7RtWOqNFePNQKhMMlFcQGV5HzN4bGJ7mBgLRy_bfN6ZVhdyyvbRjoX1Ba1c_ZQcSJJKtPQGs35BwPqFXI6m9Kb-QQxfK8eSYham09PyUKKdFGix1j0RX7y6YQDBF7iyQDWxFKesCeW0HMe91IUddvPYrFVWlPDy6saGvOM3uxuu5PQHw_43iYeeo2nah0XpsQAtxpP1tjBTck8WAmqpbyw-0hWs5xhFpjDDy7Vj",
+   "trecho": "During the second quarter of 2020 exits surged to a historic 330,000 establishments (left panel). Second-quarter exits permanently destroyed nearly 1.2 million jobs in that quarter (right panel); this kind of job destruction inherently leaves a lasting imprint on the labor market, separating workers from their employers with no recall option."
+  },
+  {
+   "title": "PolitiFact | For the first time in 35 years, more businesses are closing than starting",
+   "url": "https://www.politifact.com/factchecks/2015/oct/29/marco-rubio/first-time-35-years-more-businesses-are-closing-st/",
+   "trecho": "As recently as 2014, researchers came to that conclusion looking at Census Bureau data from 2009-11. That's the information Rubio likely relied on in making his claim. But more up-to-date Census information says the trend has reversed and that in 2012 and 2013, more businesses started then closed. The balance is very tight in 2013 and we don't have the numbers for 2014 or 2015. We rate this claim Half True."
+  },
+  {
+   "title": "Small Business Survival Rates: The Real Story - SBDC SC",
+   "url": "https://sbdcsc.org/small-business-survival-rates-the-real-story/",
+   "trecho": "People love to quote statistics. And for years, we've heard scary “facts” about small business failure rates. Recently, I listened to a webinar where the presenter stated that 70% of businesses fail in the first year of operation. That seems to be a common perception . . . but according to the census bureau, it just isn't true."
+  },
+  {
+   "title": "Facebook Post",
+   "url": "https://www.facebook.com/Laborheartland/posts/get-the-facts-theres-been-30-times-the-number-of-businesses-starting-up-than-clo/10154370000000000/",
+   "trecho": "GET THE FACTS: There've been 30 times the number of businesses starting up than closing down each day on average under Labor, and insolvency rates are almost half what they were under the Howard Government. More new businesses were created in June, after the Budget, than in any other month on record."
+  }
+ ],
+ "busca_ok": true
+}

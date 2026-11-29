@@ -1,0 +1,21 @@
+{
+ "query": "Coreia do Norte teste bomba hidrogênio Coreia do Sul ogiva nuclear Estados | Coreia do Norte teste bomba hidrogênio Coreia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Teste nuclear norte-coreano de janeiro de 2016 – Wikipédia, a enciclopédia livre",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuI29wSUV3e-7v94jzPONikr5d0f2BqgmAlP-mjaT76pQLIqmfRlRzdPWRdNnuS78Xw7F6fp9ss7Gc0IKjzOOpkKuxRF-bnXujoK-eFwnqkh6y7H5zRpPb-aiEXHIfr6QQhStlnLC6t74pbVZPgD9-rOG0T0c9HRRcT0TY72au-1xJ8tt3DQ==",
+   "trecho": "O teste nuclear norte-coreano de janeiro de 2016, que a Coreia afirmou ter sido um teste bem sucedido de uma bomba de hidrogênio, foi o quarto experimento do tipo do país, sendo realizado no dia 6 de janeiro, por volta das 11h30 locais. [4]"
+  },
+  {
+   "title": "Coreia do Norte anuncia teste com sucesso de bomba de hidrogénio - RTP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrao6v1gWkbS100SFJjeSdLRMm67qfJ2baVFHdfcleyBAYn8vpLWmM6WlvzJyCRZC4qMKMdbdCM7LBIHBhvOr86KxIRxyMBHChSzzLV0bTsk9hAtW4R1Pjh8TGg7uMUv-0Yzwzy38LRRDDw8hF3sCy6pEjIbfQWWIytitMIxrJen5BNBc6SK6uSZLNua34XoBwatsKbZ4E4f0yzURrEpD08xjcyQ==",
+   "trecho": "A Coreia do Norte anunciou este domingo ter testado, com sucesso, uma bomba de hidrogénio desenvolvida para ser instalada num míssil balístico intercontinental. [5]"
+  },
+  {
+   "title": "Coreia do Norte anuncia primeiro teste com bomba de hidrogênio - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx77vvsAiBmc9em5ZNoiHPKEgVfD6_d5Au3PomjTSzxAb1VQTkGZDuxaNEuD_SjvVbeaRTtIBOFAJY53sjuW3zcjS7C5mrwVO2EGTMt3g7TmQY32YAPBjn5KsOnYNR2_yFowm8F4SKdw6Un4ofIQI_XtRz-t-GJuZjkwMffq5Iixh8jE8SznTuLQbjjv2gETZuHXutOtdeG9A==",
+   "trecho": "A Coreia do Norte anunciou neste domingo o sexto e maior teste nuclear em sua história. De acordo com as autoridades norte-coreanas, foi a primeira vez que o país obteve sucesso no teste de uma bomba de hidrogênio que pode ser instalada em um míssil balístico de longo alcance. [6]"
+  }
+ ],
+ "busca_ok": true
+}

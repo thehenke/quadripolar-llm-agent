@@ -1,0 +1,21 @@
+{
+ "query": "Maria de Fátima morte fila SUS AVC Campinas SP leitos UTI não | Maria de Fátima morte fila SUS AVC é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Correio 24 Horas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETk8Bk1eB24yhYufoPdma6wbVpCvnntcOAp29Joei_xXICbrKSxNYFBJYmussXVAzBaSyyVfzgmiqqZGg_HvLF7B0HEa1fSZcR_n8ns0eZUAbReSfkZCb7pLnSLRWqlvDkB9S9L6tg28SUooZ1Cxm0DRQ8yrxPvYQJbZry4josWnnjR2cb_wrBIA25UTPUbcrBJMosE805mcACzwTNyhnj-dxQ8sZDYLifhdqkCWTiUjQ=",
+   "trecho": "Segundo reportagem da Band, a confeiteira, no início do tratamento, viu o médico requisitar que ela fizesse uma tomografia computadorizada do tórax. A autorização para fazer o exame, no entanto, só chegou na casa dela no início deste mês, mais de 2 anos depois que Maria de Fátima faleceu."
+  },
+  {
+   "title": "Maria de Fátima é liberta de 3 AVCs e sequelas pela fé - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgaghs3Q87PmfyPFvjHj_U5HxBdeSJ5qb409w4kdDmE15T_J9SQ9vqXq8V7xK6kt6p0_6FeqAlOZJ4acXBPfchuCwI8TCQPh6RapGuFUgbN2ViWnnKh14f17675xAIxr6Oq4LYxJE=",
+   "trecho": "Maria de Fátima sofreu três AVCs durante a vida e desenvolveu diversas dificuldades por conta disso, incluindo perda de força nas pernas e atrofia na mão. Mas, pela fé, ela foi liberta de todas as sequelas."
+  },
+  {
+   "title": "CRM-PB lamenta morte da médica Maria de Fátima Avila, vítima do novo coronavírus | ClickPB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUEPNhc7SgSBDZqKqe44zA5QbIWqUhhhSvCNkjtCXQ-auZIV4yQ1axnGWGeyk_AgqYmko5Tz6-J9tCjvT3_NQXcIlEJWrCHLcQBkNG1Yy7ps-_x2kFBGOwQHegCmOSp62a4rkz_WOF4OPOf93OAgE_Eg5kQc6eODSl3OKU4p91-k8yhWmkQplUAIALPSx2ChhymLgl5XithBCGWOPkLF1jlZnniB0Sb3SUEGHy7fOUx3esqUqMqTA=",
+   "trecho": "O Conselho Regional de Medicina da Paraíba (CRM-PB) emitiu nota de pesar pela morte da médica Maria de Fátima Avila Paz Castelo Branco. Ela morreu nesta segunda-feira (13) diagnosticada com infecção pelo novo coronavírus."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "police departments United States number 18000 law enforcement agencies | police departments United States number 18000 law fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "There are approximately 18,000 police departments in the United States. Is that accurate?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdPspS26t40cub57lI1BLPaLGGrEeFVQyFG9jEhLqHmO8SShHLcJH9bTipGOAAUKzLKV67HYmncJZe7wTV9eVvu2aD9iD7z3UKR6KuuF2PUQ8R7mcs1RmGCk0HSTuVkyF92tZolekboL98KqbQxG9OZY8Ix03PAyjL48o3dwfvplf65XfHVBZRm5ter_dScibFxmDYiTaiUX_U",
+   "trecho": "(July 10 2016) Ramsey said that the country has about 18,000 departments that conduct some sort of policing. In the broadest sense, that is accurate. If you include every college campus security department, tribal land unit, sheriff office, local police department, state police, and every federal agency, you get to 17,985. In terms of the most common local law enforcement agencies, that is sheriff and local police departments, the number is about 15,400. These are the ones where the issue of deadly encounters between police and citizens is front and center."
+  },
+  {
+   "title": "Law enforcement in the United States - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGALt3gGoAIdGKkUhSYw_IA0yd_e5P1z-kC5pGhEpYUHjQZ2nHrH9LKLcIDmLpHIiEZWOVVVltpTCs76oFMKe_WTOcSZeD8v17wZCc4Bz6gsqJpg1huuzfIEEGLGwl-mSMzBB2xe_tS0YUeCyED0pdcd_cO4jDsmcJG5m1L",
+   "trecho": "Law enforcement in the United States operates primarily through governmental police agencies. There are 17,985 police agencies in the United States which include city police departments, county sheriff's offices, state troopers, and federal law enforcement agencies. The law enforcement purposes of these agencies are the investigation of suspected criminal activity, referral of the results of investigations to state or federal prosecutors, and the temporary detention of suspected criminals pending judicial action."
+  },
+  {
+   "title": "How many law enforcement agencies are there in the U.S.? The answer may surprise you! #truecrimewiththesarge #tcwts #sargesquad #truecrimefactoftheday #lawenforcement #cops.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLRkx144LtSeO3PIjvOEsrM1V4Igf_bbmBqw8hezjSAjYis7kiZGVIdygFHO9jLynE7B_F7THP50p1GAR2ZwG37_MRLa-GKX_QXR9BelEMS1TxE30jDTYdTnw80rP6UBpVvuP9",
+   "trecho": "(June 06 2025) law enforcement agencies in the United States is today's. there are nearly 18,000 law enforcement agencies in the United States you heard me correctly nearly 18,000. and they include 73 federal law enforcement agencies 50 state police agencies. and the lion share of your local police departments. now here is some other interesting tidbits about those local law enforcement agencies nearly 50% of them have 10 or fewer sworn officers. and 90% of all local police departments have 50 or fewer sworn police officers."
+  },
+  {
+   "title": "How many police departments are in the United States? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgVYrCjAgngI6nr21G33VYeKX1LI0WI71XarquX4fK7061_FaeIuXoS61OhJZuHADkftB46bw30inoKvT_vtpuEH4JAGW0prRaThSTTCOqWJ6P4qT-RB_y_7yIfcoGI61TPyGaHg-rtrobsyEwpe0BTW4713nDr9GVve6PGu3o3KTzWq1pSLuxqshnjDCf8FHu9l4djO_cL9gjtA==",
+   "trecho": "If you include every college campus security department, tribal land unit, sheriff office, local police department, state police, and every federal agency, you get to 17,985. In terms of the most common local law enforcement agencies, that is sheriff and local police departments, the number is about 15,400. These are the ones where the issue of deadly encounters between police and citizens is front and center."
+  },
+  {
+   "title": "False police narrative: Use-of-force facts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuW3D7cD-q5paCe5ux-rRNMuu-O4FQcQTbq20WJQQ10i2zyVP_By77ZPWbPn47BxWQLW_6i2VZFwUH7rib87jOlLP9jmFV8WUH7rib87jOlLP9jmFV8WqhvkDap5BjdwhmW4SR3hPG7pz9itNPPycikd0mKp1xdZxSkVWiMarhpFfAu3yYrC883VnHS8NDZA==",
+   "trecho": "With over 1 million people working as public safety officers in the United States at over 18,000 law enforcement agencies, there are many variants in the delivery of policing services and the crime environment itself."
+  },
+  {
+   "title": "Police Rights Myths Debunked - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuJcyF_IC_Sih0HPcdBrhQcOQawtHFSODSCHAU20m4NgiajnqbPOhbbOuhAPmE5zIzuIaDglBG4BZT8P9crciw1O_n2Fy5QSiNHwLohERLvLsLHVkU0VCKuVmDK9uWK8T-TLL_nVoqwI7HRccGnK0jD5m84DBhtYfV-BRsVF8IcSNg57Ei39wRoReh7lVfYOn-Pw==",
+   "trecho": "Exploring the reality behind Anti-Police Myths and Misinformation Edition #3: Less Lethal Force Officers have multiple tools they can use to gain control of a non-compliant or resisting suspect."
+  }
+ ],
+ "busca_ok": true
+}

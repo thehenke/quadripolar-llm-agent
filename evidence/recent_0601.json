@@ -1,0 +1,36 @@
+{
+ "query": "USP rematricula aluno branco denúncia fraude cota racial laudo traços negros heteroidentificação | USP rematricula aluno branco denúncia fraude cota é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "USP é obrigada a rematricular aluno considerado branco após denúncia de suposta fraude em cota racial | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7PmAaD3mfVoxCENSuGUrtYRDrxaOcpmNYuPj1J8NDh6PYJnwDopT_yndM5op5UYo-2JBlISXfG1OspriKuAIZhnRhKt8ZJq2U8Ufnq35fTgbxgytSFqJEbsM529VhvP4AX9AjnrtXg4mBHIizWR1aSyXaKziWhc8_bFrfOgzu7OLUEaUzbmgMeA2t_ii3hYOJgl_DfqcE3P2ft7S3NdeBIdcWRRiwSdwdJuhGjaAFauHQn_jhI26Ez_LtA5J-7uTQmdK87l-28pqKHMwziMRIL2JzQ_7y0w-ESTOB",
+   "trecho": "Defesa do estudante argumentou que laudo identificou ao menos dois traços negros no cliente e que universidade não poderia aplicar procedimento de heteroidentificação anos depois do vestibular."
+  },
+  {
+   "title": "Justiça obriga USP a rematricular aluno acusado de fraude em cotas - Na Hora Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpfKD2DGktRBKE5Gmpr0oAXjjEYuDyw_8RoG4lEJdlPXraI92CdOczh9UkuMhl4biT4WRUtAZImNurA-H84N48-KwoePBkA0S1OtcbJO8ysckvaFTuvTVT1znbosuR",
+   "trecho": "A Justiça de São Paulo determinou que a Universidade de São Paulo (USP) restabeleça a matrícula de um estudante de Ciências Econômicas que havia sido desligado sob a acusação de fraude em cotas raciais."
+  },
+  {
+   "title": "USP terá que rematricular aluno de cota racial",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMZUAAGRZscSFntgcrCkbbTXV9S_gbzmK7Po9repqRhlPYkKIJ9kUhPRWivlqQvesPueLjIxm8aCHFtWkBDBdo8-m5yRWjGtaW41VkGO9QALFh0jPgB8V5OcJT7-VzeYPMlXi0JPsCdMz_YxbKEEb2ytk41iIBB08DiiGwYEjBkXb5RsZcoQUr",
+   "trecho": "USP é obrigada pela Justiça a rematricular aluno de Ciências Econômicas acusado de fraude em cota racial."
+  },
+  {
+   "title": "Justiça manda USP rematricular aluno após suposta fraude em cota racial",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9U8wd49X7oW4JNFOwdo8suzViU7Ysw7Zb0fAkXDSvDc_HOQPdct2zH0KNaVJccBjYq5jDSn0qbx0vSUGOZpiF62vMjyoNUjM6hF5sMSJMPx4f9a7w8ZGzFERm6ZRgUZbJaZ6uTVQTJoFoFB0DZJXg_A8D7M7k_Sy02bGSDaRBv3SPUsma0Z66VBC3Fqvpk46St5flN61s0zIcsdffT7DgyyIThXjm3s6i6MGPR-pE5Wjvbw==",
+   "trecho": "Justiça manda USP rematricular aluno após suposta fraude em cota racial. CNN Brasil. A CNN Brasil procurou a USP para eventuais manifestações, mas não obteve retorno até o momento. O espaço segue aberto. Ou seja, a instituição não poderia reverter a aprovação do aluno, uma vez que o tempo para rever a decisão acabou na época dos fatos."
+  },
+  {
+   "title": "USP é obrigada a rematricular aluno cotista que foi considerado branco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUGAhKNJ8f7f_HfEXsLdAZoQ2aTzJ-JFyxYzzz8SykI0Ep1Xo9rqrMTDAQOQcWC9tEgtT5jTj2ZSyx03BF1O3AdSoMujmFq3y3EdTuBWVfgsmH9NFOlO2_am_S9UJcLebeY2mp2dj4f6RUKk7GLTYDAHMnr_HbiiVKMjzyHH1Vih-Up-uGACl33JxuCGoqMzhdY-NLDwMKLcGqXxcw8OHRvyjjpUI=",
+   "trecho": "USP é obrigada a rematricular aluno cotista que foi considerado branco. Decisão mantida pela 10ª Câmara de Direito Público do Tribunal de Justiça de São Paulo obrigou USP a manter ativa a matrícula de estudante. Porém, em 2025, com cerca de 90% do curso concluído, o estudante foi denunciado anonimamente por suposta fraude racial."
+  },
+  {
+   "title": "Justiça de SP determina que USP deve rematricular aluno cotista",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2CGw1J0qPraNrhH9rRkRwMHJqIpHMgeQxk9dLXVQzrdeAkg6OonDCo1k8Wwr77p9Bc5qq-QM_czYaAxxSgZwAPoTGt1poCXnu9tkw3efWVPxV06TENNFgRg2UAvEWN5-sXL6c4ekedxfuW1q_BrXHxIUTe2WZWJvFLgQ==",
+   "trecho": "Justiça de SP determina que USP deve rematricular aluno cotista. VEJA SÃO PAULO. Estudante teve matrícula cancelada após denúncia anônima de suposta fraude em cota racial. Após uma denúncia anônima em 2025, a universidade instaurou o procedimento, que deliberou pela invalidação da autodeclaração feita pelo estudante, cancelando sua matrícula. Nesse momento, o estudante tinha concluído nove semestres e mais de 90% da carga exigida."
+  }
+ ],
+ "busca_ok": true
+}

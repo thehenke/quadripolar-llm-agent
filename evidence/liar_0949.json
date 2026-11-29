@@ -1,0 +1,21 @@
+{
+ "query": "Milwaukee County officials luxury cars taxpayer money public funds vehicle expenses | Milwaukee County officials luxury cars taxpayer money fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Milwaukee County departments over budget on fuel expenses",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqDfGw1VhKFqihXNrOIkABS7nXCRQZ4z8PtkupFX1aGC5SxLxuSMOMHEssUBqs3iBhD1Id8vrc3xEPOJkvF_z0r-V9DTcQG-Q9QZ1yz_Ig_xLgk5t400bmL5QbYgYp4kMpt1UJIEpTjwFjo-SvOPAID79yj6-bCtYrF5rs7xL_Xf7wpR1HwbzCems0dX3-rSGlBnSzMw==",
+   "trecho": "Fleet Management estimates county departments will finish the year about $718,500 over budget if fuel prices remain at current levels. Officials say that figure could grow to roughly $1 million if prices increase by another 50 cents per gallon."
+  },
+  {
+   "title": "Milwaukee County Vehicle Operation Policy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtkI3Xb4e-Wui9kG0DH2kx0KlKdtcwiz6r_HXAYugG5Sfd5b5VFOmV-O7g4e8_iYAz7XG6gLcWqLKQJmJ9frL11GxdESDqaw46f71vcJlaKbDd6r7te-m9Ly38mm1ip6uRDdj75WKCrs6qZla0r9GBO1Dz-edD5PXU9c5ypX1hraTtxc0WuVYYM7Lyk_z0r-V9DTcQG-Q9QZ1yz_Ig_xLgk5t400bmL5QbYgYp4kMpt1UJIEpTjwFjo-SvOPAID79yj6-bCtYrF5rs7xL_Xf7wpR1HwbzCems0dX3-rSGlBnSzMw==",
+   "trecho": "Milwaukee County's policy on take-home vehicles states that chief elected officials are exempt from reimbursing the County for personal mileage, while other employees generally must."
+  },
+  {
+   "title": "Milwaukee County Vehicle Registration Fee",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfnLm-Qg50UJmC2GJfGPgUGYfcAUuiG-iWHp55CglNoTkRV8FCprT-Y4OtZFN8Zym1uufospDkeC_2V77Zk0bQm9UeP7ej2kGZ4UqHC35nr1IJ3aLAOGn1ex3gF1Z0fCblkNWxh1Sf3H_kHO9uOvx_vSUwe-F6B09nx2Zctyvf688t4bdaAj1B6cQ==",
+   "trecho": "The Vehicle Registration Fee (VRF) is a tool the state grants Milwaukee County to raise revenue, which must be used for transit and transportation-related costs."
+  }
+ ],
+ "busca_ok": true
+}

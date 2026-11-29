@@ -1,0 +1,21 @@
+{
+ "query": "health insurance report ignores key policies Senate Finance Committee bill | health insurance report ignores key policies Senate fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Senate Democrats Release Memo On Reforms To Make Health Insurance More Affordable",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7K--Tx3l4AMv3r-01UJsvGNYCOqyzNVfi8jGEim6HGHKQStLYG2PVtNLExRrpowirDqoM96aSKeWztHLR7lLvGDKYl4yFz5rUNTzHUMenCZpaA7VBau7i-keFA_BKMoaFyO0gQ707-d1Wvq4E6Xb3d5flDUub8Oo8653xtH3w5vFwEHRccEjSeuXolLH8agNE-GW-8IJ_0sTRmzQJPUncnh5IBY8RHeZAtOJrqv0DrkSiy78yVRsr-9DYqZiReOkNvA==",
+   "trecho": "Senate Democrats, led by Ron Wyden, issued a Request for Information outlining healthcare reforms to boost affordability, access, and patient protection. Eschewing \"Medicare for All,\" their proposals focus on expanding coverage via a public, Medicare-like option, like \"Medicare by Choice,\" which would compete with private plans. This includes expanded subsidies, out-of-pocket caps, and supplemental benefits. The plan also aims to reform private insurance by making it more affordable and navigable, curbing prior authorization, and eliminating \"junk\" plans. Furthermore, it targets the vertical integration of healthcare giants, particularly Pharmacy Benefit Managers, to combat anti-competitive practices and rising costs, with bipartisan support for potential breakups. This initiative seeks stakeholder input to shape a future Democratic healthcare agenda, building on existing frameworks."
+  },
+  {
+   "title": "NFIB Urges U.S. Senate Committee to Reject Significant Changes to Healthcare Legislation That Would Harm Small Businesses - NFIB",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz_n8-CgrpMDxtlC49PySuTGCaxG2H_dhfWoMjwDcPmx5x9gaJWuyAlBI8PAqzt5aVrV-ePh56Sb_i1xChovDZEPd3LsWk835CUIAQoeaHrd82xCaeeYrDKOMA-4ZmE_AdVoxPVHzpF_0gg77H1v3WStma2OKjYWGWqLxEZmRk2DChLXzsTbTZ_ZbRp8SO0tCb5Pma95MQBA4TRTdNWRhckKABp202UUrVvZ88JVPrni7FjPebhkZ0_dxVKuGeW1TqRYSzAl8eaQVx8Kmb1jKrhQPrzRJaMyEuJU_a0g==",
+   "trecho": "The National Federation of Independent Business (NFIB) sent a letter to U.S. Senate Committee on Health, Education, Labor, and Pensions (HELP) Chairman Bill Cassidy (R-La.) and Ranking Member Bernie Sanders (I-Vt.) raising concerns with HELP Committee changes to S. 2355, the Patients Deserve Price Tags Act. NFIB argues that major changes made by the HELP Committee to the original bill will increase burdensome, invasive, and unnecessary mandates, drive up costs, and reduce healthcare options for small employers."
+  },
+  {
+   "title": "Wyden, Finance Committee Democrats Release Request for Information on Health Care Reform | U.S. Senate Committee On Finance",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5fp22TAcRIYA9u7w_r2qtDFwccDqBfUHnwAonnQygGC-BbVaIE_A5otAJ3Dk4TW9hxuXICpZQXwBzr2JZ84IvBqDFdAUGvNQM7owMP7xSZi4dws3jh1lKeucJdb10mWy8qrUbXmffiVpGzf-jLWvjFQTYL2ckv6PRuHuMkTpSfhk=",
+   "trecho": "Senate Finance Committee Democrats, led by Senator Ron Wyden, released a Request for Information (RFI) in July 2026 to gather input on health care reform. The RFI aims to reverse harmful cuts and cost increases, and to reimagine a health coverage system that works for all Americans. It focuses on ensuring affordable coverage, preventing private insurance companies from prioritizing profits over patients, and ensuring taxpayer dollars are used to lower costs."
+  }
+ ],
+ "busca_ok": true
+}

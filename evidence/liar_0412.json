@@ -1,0 +1,21 @@
+{
+ "query": "My supporters special interest groups Madison Milwaukee political campaign outreach | My supporters special interest groups Madison Milwaukee fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Election Integrity Project - Center for Journalism Ethics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEyNZjDzHIZoyxgDqpRIR9q6lEG1pghL5-HBUEtHFKkEDv1IHCCGL7ubfVh8HZHWodRci6yF1XgvFxPuAte-ZBhO9-Ou7iE6e9PlqbZATVkvSC7wrn0NMpyyucia3FtK0-ArE4SfCnOx__",
+   "trecho": "Researchers flag hundreds of political advertisements containing false or misleading messages — including some already debunked by fact-checkers. ... Falsehoods about Wisconsin's vote count are flying. Here's the truth. Supporters of President Donald Trump falsely claim fraud after votes shift to former Vice President Biden. ... Misplaced Milwaukee flash drive morphs into false charges of voter fraud ... The Election Integrity Project was a nonpartisan initiative undertaken during the fall of 2020. Co-led by the Wisconsin Center for Investigative Journalism and the Center for Journalism Ethics at UW–Madison, the project was done in collaboration with First Draft and with the support of Craig Newmark Philanthropies."
+  },
+  {
+   "title": "Wisconsin election officials reject 'fraud' claims over technology issue - AFP Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH220r5J2Y3oyWgqoBm3YvBEIFb6NoW92H9IN8bbM52W5HhxdK8tWTTOnlZ-67UmAMXxr0vfIAN_UoIIlEJrtQc4lRwOUx7wj1KYO3-5jEVt0cEyQzCLD9YmZVMrQQl_TQnykvnax8h",
+   "trecho": "A technology issue that delayed the release of the Democratic gubernatorial primary results in Milwaukee, Wisconsin inspired scattered online claims of election fraud and vote tampering. But local election officials said there was no evidence of fraud, and that the August 11, 2026 error did not affect the results. They attributed the issue to a mistake when staff clicked the wrong button. ... The fraud allegations appeared after Milwaukee election staff made an error while downloading the tallies from absentee ballot tabulator machines, briefly delaying the release of results in Wisconsin's Democratic primary for governor."
+  },
+  {
+   "title": "False claims of Wisconsin voter fraud rely on wrong numbers | PBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuMcP2lrV9acH2TQs65ZbDvgJ6x81XXHAthkeb5eLxtKxnmm25ASeIm65MmZSXMm8qcS7fvWc18Q7EsZaWJw7Dca5OVet43zowcKEbrcsROJD0AtAZcrjEqT4igoa9tV6kcAmPlPvRCHYImRztFxSBCJFlxSq48kKb0qyycmeVDtpIv6kaNNpUSMkagp8-0dSqE0Trjn_AbCR5Uw==",
+   "trecho": "False claims of Wisconsin voter fraud rely on wrong numbers. Posts shared thousands of times on Facebook, Twitter and Instagram are falsely claiming that the number of people who cast ballots in Wisconsin exceeds the number of registered voters in the state. ... In other words, no fraud at play, just social media posts that relied on outdated numbers. The Wisconsin Elections Commission received \"a lot of calls\" about the false rumors, said the state's top elections official Meagan Wolfe. \"Wisconsin does not have more votes than registered voters,\" Wolfe said. \"Share the facts, rather than speculation or rumors.\" Associated Press reporters Scott Bauer in Madison, Wisconsin and Arijeta Lajka in New York contributed to the report."
+  }
+ ],
+ "busca_ok": true
+}

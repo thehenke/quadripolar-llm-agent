@@ -1,0 +1,21 @@
+{
+ "query": "Anatel alerta tempo instável Centro Sul temporais Sul intensificação sexta feira | Anatel alerta tempo instável Centro Sul temporais fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Ciclone e risco de tornado colocam centro-sul sob alerta até sábado: veja as áreas afetadas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvnuh80loVs69YEokzsb1lRagz2-r8y5D2SkTUoXPNZU-Snw68iTgcqWEixCM1GIpSgLpiHxoJyZE8IwGE3xVmsgknuFBE2pmjrrlpxj4AhJbgoBVa82nBci3EfB3CImaK5SAx7J9c9QxxPc7ELmpxtTNY_ga0qc_rZbp1JeEsicRLNEH8jRwzrT389Ao7HXBV5MAUuBIsgiqc4SbeNn9ncUhOsS6TfSmSW2SPlSUMQvuMO6ufKLI1429aqU8",
+   "trecho": "Um ciclone extratropical previsto para se formar nesta sexta-feira, 11, deve intensificar ainda mais a instabilidade que atua no centro-sul do Brasil, expandido as tempestades e risco de tornados na região."
+  },
+  {
+   "title": "Alert in the South-Central Region: Storms, risk of tornadoes and cyclone threaten PR, SP and MS |... - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBo4f1VCF2k-tOqqznhWdihtdxQkncZuu2qSjUl7zWdlXkEXRp-M-M2WVgNHme-y_zZulF4xCHz8vrRrbZcKtPLnqjXpAmXa4MzwI3qdVpSqW-C5n-ZoLoszfWJFtxCKWrVyB5kfNw==",
+   "trecho": "A Região Centro-Sul do Brasil está em estado de alerta devido ao avanço de severas instabilidades atmosféricas."
+  },
+  {
+   "title": "A sexta-feira (12/06) será marcada por forte instabilidade no Centro-Sul devido à formação de um novo ciclone extratropical e de uma área de baixa pressão. No Sul, a chuva ganha força desde cedo no norte e oeste do RS, em SC e no sul do PR, acompanhada por rajadas de vento",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-FCHECZWfW0Ff-kqAu1XsJUB3T4IfCjuQeXg-B_jDUYvryaLu9mEBSPE802j44PWHgK-9vZs69V1i1OMXAMFeElUc4n9fZcENS9Rh6kEB66IWBv7mx8YJOchR1CAToh1vfzZJEd4o0slNIMKrkdAlmTr_0omDNnB9YModl7T_wFDmNaWTqLYqf_f9fTYhL_EvKKXfNV3Z3AwO7tTOBJXMjnGaRp7ryTqaCUxPsSOJNMpb0590jCx-OQ7HGBCCg2HfNP_6ihWL6QhGbTIN2dh8TO8",
+   "trecho": "A sexta-feira (12/06) será marcada por forte instabilidade no Centro-Sul devido à formação de um novo ciclone extratropical e de uma área de baixa pressão."
+  }
+ ],
+ "busca_ok": true
+}

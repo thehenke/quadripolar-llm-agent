@@ -1,0 +1,21 @@
+{
+ "query": "São Paulo alerta vermelho calor extremo 45 C recorde histórico cinco estados | São Paulo alerta vermelho calor extremo 45 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "São Paulo e mais cinco estados têm alerta vermelho para onda de calor a partir de sábado (26)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-7f-uxQ8bGHkq6ziBSPWmN-984R44PJ7pXZ3Uo0YnsrSVJ0E4ingC1Hp9ho5eQxY_GOpPpPOg_eSAzxTtm_C5WWcnkfMJ936Rgsui9BRKs4OYtydUWb1QEqm5lvA9WB3A-ZqA6qtLcLieuiN1w8S78nr-342LrKPsDutpItUgtkG4VoAY7AVi8uVGAPW5zO5J-Ek4y3DM4ucD2pvYdptUWeMa8e4mgr3I3oUfRExjfFfq9i2SN7V8BFGQNnPOnDwQDGKq",
+   "trecho": "(September 25 2026) São Paulo e mais cinco estados têm alerta vermelho para onda de calor a partir de sábado (26)\n... (September 25 2026) Previsão indica que temperatura deve superar os 30°C até a próxima quarta-feira (30) em São Paulo. Em Mato Grosso e Mato Grosso do Sul, os termômetros devem indicar marcas superiores a 40°C."
+  },
+  {
+   "title": "São Paulo e mais sete estados têm risco de calor de mais de 40°c na próxima semana, alerta Inmet. Jovem Pan.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm45j4Wrts-GKvkLwmo2uYMPcABkgzhcjR37W3rb7fJCIvUb1OHj6JpD-ieWZdub-OTuNoJ404RpM5WpnBHfny6mnagADHz3NPiARBdW1UIkI18x0EfEuu74REvwH1WDpDT3KbbS7XbTuHsDVoB6REQWn04cyAyDq4QNpBJISsXHa1sqbMWlqPDzeQRWf4ek5fHhdMmbdaehJSCoePeYixTtdQ9v3Gw_p1X55uCOALv-iMAZi9D7OVRA==",
+   "trecho": "(September 26 2026) O instituto informa que até terça-feira, 29, está vigente um alerta vermelho para onda de calor, que é caracterizada pela persistência de temperaturas máximas pelo menos 5°C acima da média.\n... (September 26 2026) São Paulo e mais sete estados têm risco de calor de mais de 40°c na próxima semana, alerta Inmet. Jovem Pan.\n... (September 26 2026) Neste sábado, 26, o Inmet destaca que as temperaturas podem superar 40°C principalmente em áreas do Pantanal de Mato Grosso e Mato Grosso do Sul."
+  },
+  {
+   "title": "SP e mais cinco estados têm alerta vermelho para onda de calor; saiba quando começa.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuYwLOMyBMK4TeSJYXWX-1gEcGJls_iB9JL1FKeb_M7b5TKWTDDAi7IYIhoR0Ek8s_rUGKaXDKmAjHVpSg1DuhMc8E8L8rK9JorYEB9wOa-S0gSO0-NeyM4Wihh0xMTwIf-jDi5QzXUNTQJ4sABcrOuTDJIwSzRoxh5EjcIcCAOMLHjWsKRLhrs1RWdrvGV2iNNmKYW0Jgb-9fwhymyHE=",
+   "trecho": "(September 25 2026) Inmet emitiu alerta vermelho para onda de calor em seis estados, com previsão de até 41°C em Cuiabá e 33°C na cidade de São Paulo.\n... (September 25 2026) SP e mais cinco estados têm alerta vermelho para onda de calor; saiba quando começa.\n... (September 25 2026) O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quinta-feira (24) um alerta vermelho para a primeira onda de calor da primavera. O aviso, classificado como de grande perigo, vale de sábado (26) até quarta-feira (30) em áreas do Centro-Oeste, do Sudeste e do Sul. O fenômeno deve atingir todo o território de São Paulo, Paraná e Mato Grosso do Sul, além de regiões de Mato Grosso, Rio de Janeiro e Minas Gerais."
+  }
+ ],
+ "busca_ok": true
+}

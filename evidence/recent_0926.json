@@ -1,0 +1,21 @@
+{
+ "query": "Rede Amazônica debate Senado Amapá candidatos Acácio Favacho Alliny Serrão João Alberto | Rede Amazônica debate Senado Amapá candidatos Acácio fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rede Amazônica faz debate entre candidatos do AP ao Senado nesta sexta - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnCDTLNArqSb4TCPFoMkkUAv07kmj5VabuZiVVry-_2eOqdFcq6_a2wduGtLfTV4nPNn4IKJ5w3-fy_nMknZQlrJhWQ9Fm0jYcj8tzzZD2OG316nQLnQnLyD1XpfGGiAEoY_eAlvr9HyU_eHNz6kuxMkUaj2NgjT1jgESzwY023A1stbLwicBRdPGNN2fZWBU9ivrn3kzT9KQCi-hFQx4g4ijuzh5AOhM0Pptuz6fvoUt08WZHI9nEWag3DUpO9DUA3MkRcFeXhQNV8aqPgOsSlXLEhMGufT4c8mFbjhblhXSnx_PqvkdI4sG3aYKG9Ovstx5Yv",
+   "trecho": "O encontro será nos estúdios da emissora em Macapá, às 22h, com mediação da jornalista Daniela Branches. Participam do debate: Acácio Favacho (MDB), Alliny Serrão (União Brasil), João Alberto Capiberibe (PSB), Lucas Barreto (PSD), Randolfe Rodrigues (PT) e Rayssa Furlan (Podemos)."
+  },
+  {
+   "title": "Eleições 2026 no Amapá - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET-8JfWJDvRApr1_e1xb8p6g2W4rLLUos2xJQzZrhtHysLpH2tiLTOJzGwFAX8q365dzNJH5UTdgOvtX90dmeQNwd9L5wj5MXMjwBZz__npT5FN5RbvHwKx8M0dxCHrfiYSZF5oBJ",
+   "trecho": "Rede Amazônica realiza debate entre candidatos do AP ao Senado nesta sexta (25). Debate entre os candidatos Acácio Favacho (MDB), Alliny Serrão (União Brasil), João Alberto Capiberibe (PSB) e Randolfe Rodrigues (PT). O candidato Lucas Barreto (PSD) e a candidata Rayssa Furlan (Podemos), foram convidados, mas não compareceram."
+  },
+  {
+   "title": "Veja o plantão de últimas notícias do g1 Amapá - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwCNIgILZEN3J9DRP5nrqRjqs9vla7JQIYV38xh1X2gF_swJHfTlIoZYBn5aUKlEDOnZ6gcIyCWW-4UZ966tTLGfIYNrMi1Pq5rbAsf49xaZj0iQ8gmBWxTXszBTonJxko-dHbWySzAH5o",
+   "trecho": "Rede Amazônica realiza debate entre candidatos do AP ao Senado nesta sexta (25). Debate entre os candidatos Acácio Favacho (MDB), Alliny Serrão (União Brasil), João Alberto Capiberibe (PSB) e Randolfe Rodrigues (PT). O candidato Lucas Barreto (PSD) e a candidata Rayssa Furlan (Podemos), foram convidados, mas não compareceram."
+  }
+ ],
+ "busca_ok": true
+}

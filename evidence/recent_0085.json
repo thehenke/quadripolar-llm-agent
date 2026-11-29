@@ -1,0 +1,21 @@
+{
+ "query": "Rio de Janeiro setembro mais chuvoso medições municipais 1997 precipitação 171 milímetros | Rio de Janeiro setembro mais chuvoso medições é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "uol.com.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQV9BQbgrS4_3-LtuV4HIkRNu5tKPDyL7lG0kyIgtN8kLGBo9dhUFuEjbcX_WEvgVJP0e9rCgsdlcJ_Ze2RGDMAsUt2KasdeIAeRiTDKRH4UbF-Gvi4D9GfM_QKu0T5u5g89UJfA7r60cbMYOT5fuPGPFUwRKRmF2YIQebRakZ-tS9fhCd20CdDKQWEbihZ7fa7wAueNdYu-zgpuCXjPkc9Tg_MEqgcK_PN_mSdDNsqCQ1LbgZH6dFBTRzeYqhwf_c38f8SwdBRlvy",
+   "trecho": "(September 24 2026) ... desde o início das medições municipais, em 1997. Cidade registrou 171 milímetros de precipitação até esta quarta-feira (23); Comércio turístico observa movimentação reduzida nas últimas semanas."
+  },
+  {
+   "title": "swissinfo.ch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY3i3deKZP_n0Fr3EyalsFZX7LzKqIsT1lCb8LCoGIsdHqbkFmK96SAMO6I7BVObGPqqJKKmovFdQ8LJyjz7qwulkI1V3FpfgHkAQU-dOg6Gdk35l5_BIlk1b0IBilHrh6hJajDb5XjGv5cqIn_VjqzMtw8dq2Z4Kft29cX1tA523mG1TnMWWhzG10ZQKDpnwH",
+   "trecho": "(September 23 2026) O Rio de Janeiro enfrenta o mês de setembro mais chuvoso já registrado, informou nesta quarta-feira (23) o sistema de alertas da Prefeitura. O mau tempo contrasta com o clima quente tradicional na cidade. O Alerta Rio registrou o maior volume de chuvas para o mês de setembro desde o início das medições, em 1997, segundo mensagem enviada à AFP."
+  },
+  {
+   "title": "jn.pt",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtRRuLD0CeEppCzCOiGbLDxC5MgkWvON_AjGWj3PvM1COFJRkk4tdkUg2rAfJwwHtYFq6Aml-Xy3vvMAvTpaFMsPshp1H_e13OB5Kp9floV5YLshH2Xo6mzuWJp36Zt1tmlbhuY9vLmqeGZ-4B46NEYzcmKW9vdsjsKyX8qvsWi9nv1eSzVqXyEg6Mk-QTr1s8Z31RtaCr",
+   "trecho": "(September 26 2026) O Rio de Janeiro está a enfrentar o seu mês de setembro mais chuvoso de sempre. O mau tempo contrasta com o clima quente tradicional nesta altura do ano. Imagem do autor Volta ao Mundo Volta ao Mundo. O Alerta Rio, sistema de emergência gerido pelo município, anunciou ter alcançado o registo de precipitação mais elevado desde que iniciou medições do género, em 1997."
+  }
+ ],
+ "busca_ok": true
+}

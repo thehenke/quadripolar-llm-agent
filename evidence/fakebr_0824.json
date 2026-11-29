@@ -1,0 +1,21 @@
+{
+ "query": "Rocinha operação policial morte 9o desde sábado fuzil apreensão Bope tiroteio trafico | Rocinha operação policial morte 9o desde sábado é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ação do Bope mata um na Rocinha | Portal Diário do Aço",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEJ-lYHZT1CKpg74zIDU-tKhS1BeEerGAZmav41gHJLYzM6kZvApkNy39RyoRLBYPUuxJj64s83AjtQveRndMnEFya19JMjsjxtAuMbOgJ_vwXtTeeQNI5-t016bU9Fmis26QLh9ZGCDm4f0T6F427RkhMpCvGtc-ST3djntLnLL7d2Abp-5iyOA==",
+   "trecho": "Uma ação do Batalhão de Operações Especiais (Bope) na Rocinha, na zona sul do Rio de Janeiro, deixou mais um morto na manhã de hoj (26). O homem, suspeito de envolvimento com o tráfico, foi a nona morte na comunidade desde sábado. Segundo informações da Policia Militar, policiais do Bope faziam patrulhamento pela localidade conhecida como 199 quando “entraram em confronto com criminosos armados”. No confronto, um homem foi ferido a bala e levado ainda com vida para o Hospital Miguel Couto, mas morreu ao dar entrada na unidade hospitalar. Segundo a PM, o homem portava um um fuzil, que foi apreendido."
+  },
+  {
+   "title": "Ação do Bope mata um na Rocinha; nove morreram no local desde sábado - Folha PE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxPHxo24xau7iOaMfI1LVS4Oz-hTousoml6X992CjkP_g91IMA2RDSEM9TyGuNWAhvDCYKXcyRn_VG_VarhzVpYgBWa2-mYx-Hv1IqRVVypUIkhZ4IC18X7br66vuznPhiwxg99Neua02MT3Cqm4EjZ7oA0JG52sfo-4IJ-tm3e2rX3LrlEOWmrGWqfnjX3TBwI-7y2GfERYhENw3b6QKHP3PApnPdL_kEDMQn3K54ug==",
+   "trecho": "Uma ação do Batalhão de Operações Especiais (Bope) na Rocinha, na zona sul do Rio de Janeiro, deixou mais um morto na manhã desta segunda-feira (26). O homem, suspeito de envolvimento com o tráfico, foi a nona morte na comunidade desde sábado. Segundo informações da Policia Militar, policiais do Bope faziam patrulhamento pela localidade conhecida como 199 quando “entraram em confronto com criminosos armados”. No confronto, um homem foi ferido a bala e levado ainda com vida para o Hospital Miguel Couto, mas morreu ao dar entrada na unidade hospitalar. Segundo a PM, o homem portava um um fuzil, que foi apreendido."
+  },
+  {
+   "title": "Mais uma pessoa morre em novo tiroteio na Rocinha - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXxaqJMdFbY2YHZlfqBjQYt3HBqQi8-YxR1OKQsp4h0mB5nMVPaBo9cnNLzjL2nRSRcYrAzrXclltRujzY62Z1sBFeamZRhxKQslQA5GhIS1gCP0NysYCaNj6QFzNOONXJEgqsED-R02VTU4o-uE59xOoJYpfIxO-TTFm3uA3M8WudgEz6xjq0Wsy_ljBF",
+   "trecho": "Uma pessoa foi morta a tiros na Favela da Rocinha, Zona Sul do Rio de Janeiro, na manhã desta segunda-feira. De acordo com informações da Polícia Militar, a vítima era um traficante armado que estava em confronto com policiais do Batalhão de Operações Especiais (Bope). Um fuzil que estaria com ele foi apreendido. A favela vive dias violentos. No sábado, oito pessoas morreram em tiroteios. Três dias antes, um PM e um morador também haviam sido assassinados."
+  }
+ ],
+ "busca_ok": true
+}

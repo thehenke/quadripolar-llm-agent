@@ -1,0 +1,21 @@
+{
+ "query": "EJA exigida aposentadoria ensino médio incompleto oportunidades autonomia benefício previdenciário | EJA exigida aposentadoria ensino médio incompleto oportunidades é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pagamento de benefícios sociais: Bolsa Família, INSS, BPC e Pé-de-Meia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuVxSi-YBFKFzOvb-UwNuOC5kw8u43Pa96TerlYmvD7aKj_KnoIsqqudbEqx5FjVAjPYtDMu5L0absBmjAf9wXCtmz6jEDD_1ZN3ufwSR6OLkuDMupT1ut7ZgmRU_Z8GR2Ie6xzUXm6Mmevw9QzYOeZxj371kvHX6xE7b-9TGIpeybeQ==",
+   "trecho": "Estudantes da Educação de Jovens e Adultos (EJA) também começarão a receber a primeira parcela do segundo semestre. Para o INSS, os benefícios, incluindo aposentadorias, pensões, auxílios e o BPC, terão o mesmo calendário de pagamento para valores de até um salário mínimo, que é de R$ 1.621,00."
+  },
+  {
+   "title": "Sou Estudante do ensino médio — Ministério da Educação - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELxuL1B6_MZJMQwXuagXWCHXTibIYuzLaLuGuSgAtlQH-S_KqFFinvrePr4pPKU4m_6J-DlrBw9-lU9tIKh6yLPhs85DfNhudBvKvdiZprv95YydYqKyAPDhmqS69q9uTKNpwYYjArVUE3SZVwajFP64_4drbVGq9v1MHaiANmpYwLFvJ7Dz2luuX64d1W2J1BSQjF-3F8lF7UoU9e77yWcV3TckFFIYMT",
+   "trecho": "Para estudantes da EJA, a idade permitida é entre 19 e 24 anos até o dia 31 de dezembro de cada ano. Para receber o Pé-de-Meia, o estudante da Educação de Jovens e Adultos (EJA) da rede pública deve ter entre 19 e 24 anos, CPF regular e pertencer a uma família inscrita no Cadastro Único (CadÚnico) com renda de até meio salário-mínimo por pessoa. Além disso, é obrigatório manter a frequência escolar de, no mínimo, 80% das aulas por mês."
+  },
+  {
+   "title": "Confira os benefícios que serão pagos nesta semana pelo governo e INSS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFIUcsMhkKY7vF6SrNfHftCjpJsoU__5h4nNIus56UKwHKn5Rjj6hlpyzPlg7z_IMlnzGvS_irtCAJIX4z8MJ60yYyBhiM3cbFLME7dATaNGqn7vw6wuGD3ljZIXqaSk0x0rx3yd3gABGBDPTwRwLYk7LlDTrzmZcPkhPsAX7b18XgZqx-_R_jO2wcTETnAthY7cqZYTY7lZESAcNM66wlbKD6",
+   "trecho": "Pagamentos de benefícios: o cronograma inclui o programa Pé-de-Meia, benefícios do INSS, BPC-Loas e o Bolsa-Família;; Programa Pé-de-Meia: estudantes do ensino médio regular e da EJA recebem parcelas entre 21 e 28 de setembro, conforme a data de nascimento;;"
+  }
+ ],
+ "busca_ok": true
+}

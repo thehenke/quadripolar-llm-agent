@@ -1,0 +1,21 @@
+{
+ "query": "Planalto aciona Maia centrão veto reajuste servidores senado pandemia desemprego | Planalto aciona Maia centrão veto reajuste servidores é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Planalto e Maia se unem para barrar derrubada a veto de reajuste para servidores - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOUzUM4F0nrsBf_Q-ko5cix4qo8ej_PHC8veP28slO7uev-4DdSdsaotpY6lExDHDwoW75fIJOrGJGGDCFt5U7lNlSicNMLmbTT2Zcr0YyW8ugeHRvweOZg89Jx3oacj3DnPAzyvtA1_Gf-46yJZXw3amvairmMY034jdCBgn1uQGb2uCeUAnDiE9RlbUhW0gIZDL3WlEMatd8_epbYRl9GlnpCyK_nGp3ptBSKd0g-xPrJV_hzRX-F8vNh3WB-4s=",
+   "trecho": "Planalto e Maia se unem para barrar derrubada a veto de reajuste para ... o Planalto avalia que vai precisar mobilizar parlamentares para evitar um desfecho desfavorável. ... Além da ação junto a Maia, auxiliares de Bolsonaro contam com a ação de governadores, que também sofreriam perdas caso seja aberta a brecha para aumentos salariais de servidores."
+  },
+  {
+   "title": "Planalto nega acordo sobre reajuste e penduricalhos | BASTIDORES CNN - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbW7VBDkfizp4mgNtvT51agLGrdWG-seXW7FL5teIOCma07SUrgcOWtmbTM18srt1SHoBdb7N76uS-0-DjmmfcCbXtZi9eeQ6qto8xxzZM-53wYVza6AwVwzQzlnuy25Wsy7v9w_0=",
+   "trecho": "Segundo apuração da analista de Política da CNN Isabel Mega, o Palácio do Planalto nega que tenha havido acordo para o reajuste e para a criação desses benefícios."
+  },
+  {
+   "title": "Deputados decidem manter proibição a reajuste de servidores públicos que atuam no combate à Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQZdlH9s_ZRwKQpTJNu3qhBmES_QwIswCSD8fBdvXEqlBFRpip9D2udz8IHXtvKM5a4V1ZKfEsgWuXGZdH27uGPDO46eopauUWkxl0YVRPt3oWUe0ri0Z0WWoc5kZjy0znkKLbDaHFydrvXbiqo26TwW0c1Fa3A431p4Vv4pn9Bs46gjXmTaHaRS_grQ1jvCe4ZS_LxbymCeC9_Y9hMzYP4nYbuIu7Bm8kPHnT1FcCrdlE7xfgEAhK71TYBK0Z7SKdsu3xAPLf9TplHg=",
+   "trecho": "O Congresso Nacional manteve nesta quinta-feira (20) a proibição de reajustes e progressão funcional até 31 de dezembro de 2021 para categorias de servidores públicos que atuam na linha de frente no combate ao coronavírus, como os das áreas de saúde, segurança pública, limpeza urbana e serviços funerários."
+  }
+ ],
+ "busca_ok": true
+}

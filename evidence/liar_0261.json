@@ -1,0 +1,21 @@
+{
+ "query": "U S Department of Homeland Security SAVE database voter rolls citizenship verification | U S Department of Homeland Security SAVE fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Following court order, DHS appears to have shut down SAVE for checking voter citizenship",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMpjA0ZajykA_PG18rmdFmRfrYDeNs8v-KmJYZ1nOYV2-26nSp8LLahYnWsa-3hodcBZbhtqNPh5RRP1xmhOrhzsoQuH_MRzTz3rqnHYzE_2Xhzp0t6N834H_8yzSz4b10Lxci3igCvMrmA4QrnmcnZIElkhejvk5gY-fERPqIv8Lz67hRZTXthwpbQpqNWBoW2W8IXc3Niio9yn_qGDS6jS8wfpwzYsOVvmvCTsef9BCNDPVfTz8BRSaSZ6iOSQ==",
+   "trecho": "The Department of Homeland Security (DHS) seems to have acceded to a court order and shut down the Systematic Alien Verification for Entitlements (SAVE) database for use as a voter registration list citizenship checker."
+  },
+  {
+   "title": "President Donald Trump is asking the Supreme Court to reinstate a controversial citizenship records system. The Department of Homeland Security's data program is called S-A-V-E, or SAVE. It's currently not allowed to be used in most of the country. That's because a lower court said the administration violated the law in how it planned to cut non-citizens - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3V3QbYClJKjaAUgkt7qyxHGWPCozNymxGU0laoX4puCGYaL3PGj2TpjJdCGk2GtJS3ZzqL9pF1MWeGGmQzoFGuT2Udof39pSWRqIXHiLg8Ppu9m5DfHScYMz4-xOxO3X09iBt9REcVuzzUWKnP-AWj8yzwf4s2nIEEwxiPXHN6F3Ktfz8BRSaSZ6iOSQ==",
+   "trecho": "The Department of Homeland Security's data program is called S-A-V-E, or SAVE. It's currently not allowed to be used in most of the country."
+  },
+  {
+   "title": "Homeland Security lowers the accuracy rate for database used to spot voter fraud",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ObbJ1Nh4gkJI7Q_q3IdDB6HNtrmxBe4_c2Inj3_5x0PxdyXlXisYcdwdMn80vfNxdDPAZ2KKPH_PgW_v4AZN2IgskVcVqFWkTW9QJcJr3zMKtTo-iIenGiI8HinbKOnTWMBnr7hT6DWilPKtgbn_hlFuOO6DgKOTy6UxCacM5gzEEi6EgxaBk7Ryg7uVr4ZWLlV_udjU0SacTb4Oq-Mq5_aVpubhzK5Ja9BDVHrLRI8=",
+   "trecho": "The Department of Homeland Security has quietly lowered the accuracy rate of its SAVE system, the collection of databases the government is using to pressure states to clean up their voter rolls."
+  }
+ ],
+ "busca_ok": true
+}

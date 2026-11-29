@@ -1,0 +1,21 @@
+{
+ "query": "American murder rate 50 times higher developed nations crime statistics | American murder rate 50 times higher developed fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "International Crime Comparison: How the US Compares to Other Countries - OpenCrime",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs4W7ZhFxx8v9IXV0w6U4zkPYsYDvQm9i5kvBWzZhHx3phPWHlSRF-qxO_ScY7VVpy81z4W03M_FLvJwc-UyoBwZ4U_3RkXazSt2WTU8frsK8hr5emIajqCbgOriQSCz5eDQofX6zjcx8vQg==",
+   "trecho": "US homicide rate of 6.4 per 100K is the highest among wealthy developed nations. US gun homicide rate of 4.3 per 100K is ~200 times higher than Japan (0.01). The US gun homicide rate is roughly 430 times higher than Japan's (0.01 per 100K), 215 times higher than the UK's (0.02), and still 8-36 times higher than countries like Canada, France, Germany, and Australia that have more permissive gun laws than most of Europe."
+  },
+  {
+   "title": "America's high homicide rate - N-IUSSP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAcdWSeGpEQ53C9B7MSx6G24PuiRDRgeUMkLJdh3AjwwvSpTF5LFHsFzorS_xQb-3K67ivHC2LmHDW4Rc_3dsDJbgfspHrOuP673MwK7P0XuK6mP9gY9hSFveUMfIj0iwksYlHHAWUhblWlYNo3oPDwALU1-ONNB6_dUCBpU80_8As",
+   "trecho": "Among advanced developed countries, the United States has the highest homicide rate: 7.8 per 100,000 population in 2020. Most others, including Germany, France, Italy, Japan, Spain and the United Kingdom, have homicide rates that are a fraction of this level (Figure 1). For example, the U.S. firearm homicide rate in 2019 was 22 times greater than the rate of the European Union."
+  },
+  {
+   "title": "Crime in the United States - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8hQ6g0mx3lUS5Fcs3sLKtsVgw8SHYAirvgisQVRQUQaecFDxY9GpDnIW6sbC8_wiRjJ3btDGa8WJQqRBQJY9MhTfCdufZ4tJRfxlV98W-khjRoF1yGbmkyZoA3iJeEU1yMLAJ9mbKDAEq0rOp-m1GpLw=",
+   "trecho": "Although both overall crime rates and the homicide rate have fallen far below the peak of crime seen in the United States during the late 1980s and early 1990s, the homicide rate in the U.S. is high relative to other \"high income\"/developed nations, with eight major U.S. cities ranked among the 50 cities with the highest homicide rate in the world in 2022."
+  }
+ ],
+ "busca_ok": true
+}

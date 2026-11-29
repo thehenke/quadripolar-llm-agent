@@ -1,0 +1,21 @@
+{
+ "query": "Datafolha eleitores não sabem número urna Lula Flávio Bolsonaro pesquisa margem erro | Datafolha eleitores não sabem número urna Lula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha aponta que 23% ignoram número de urna do voto - SpaceMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4WaW103-KjWA3N8NW_UR0AkqAX7aYoq36vxHKBWTodUYFX38D8BQeefmFo70NeDbubBB6V_ZV0Eijxn4_3h6ts14CyPIm36skMBF9jiJzeO12tTHMEfwWjVc2P_2cFsesOptoIqtjR3ylBYDavP8Ref1gSs4tnWu-kjpdj73wwA==",
+   "trecho": "Segundo o g1, levantamento do Datafolha divulgado nesta quinta-feira (24) mostra que 23% dos eleitores desconhecem o número de urna do candidato a presidente que pretendem apoiar. Outros 73% citaram o número correto, e 3% informaram um número errado. Entre os eleitores de Lula, 87% apontaram o número certo, 12% não sabem e 1% mencionou um número incorreto."
+  },
+  {
+   "title": "Datafolha: 23% não sabem número do candidato a presidente | Vero Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOOhEn6xvQhs1ZwNcOZwWqFpvCQ2yMU7QvGViIDJLfYST7ggvULyn9zEc1FFSds_3WM-e_bDpa6zH_GCj1q6-A5Vz7UNO1zZ-mexYHGF3uysltRlDnRC21VS9NKUEwd29rkpfi5ncg8Ur2HYhyfU3q7sTTxzxrzCLe-jXp-7FYBqzxL4fiYDVJhbAYsLCO8bvHtT4xsQ==",
+   "trecho": "Quase um quarto dos eleitores brasileiros, 23%, não sabe o número de urna do candidato em quem pretende votar para presidente. Outros 73% responderam corretamente, e 3% informaram um número errado. Entre os eleitores de Lula, 87% conhecem o número do candidato, ante 79% dos apoiadores de Flávio Bolsonaro. Os índices de desconhecimento são de 12% e 19%, respectivamente."
+  },
+  {
+   "title": "Pesquisa falsa atribuída ao Datafolha diz que 'desejo de votar em Lula chega a 49%'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLURsjARrodjopBs1ETSvfYjpZh8Y_ueNIbW7LtlWWvcK8oBKs8TcMouXTGTA7OZn_A4OK32JaxIa7iblWfaNbz2IP31j3GV-IwefzaqYpTZa7XJ6VBgzEWBn53IV-R5QndzVpfljQohtwOUfFkCjEZXLwHsetRIanng-8aTAXkj5eZoY5e7-0P4lAcwOIjQpMMrm4Gi_QtCNjRNtTrWsK5OAOZZyaFYUcENIqR3t_fex_l7FZjNlVzQ==",
+   "trecho": "É falso o documento que circula desde o final de agosto, principalmente pelo Whatsapp, chamado \"Eleições 2018 - Datafolha Brasil\" (data folha setembro 2018.pdf). O documento tem três páginas e destaca no título do relatório \"Desejo de votar em Lula chega a 49%: No cenário sem o petista, Fernando Haddad (PT) lidera, Jair Bolsonaro (PSL) mantém segunda posição e cai o índice de Geraldo Alckmin (PSDB)\". O diretor geral do Datafolha, Mauro Paulino, confirmou ao Comprova que a pesquisa é falsa e que a primeira pesquisa do mês é a divulgada na segunda-feira, dia 10 de setembro."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Bolsonaro vídeo antigo aeroporto circula volta EUA presidente volta multidão esperar | Bolsonaro vídeo antigo aeroporto circula volta EUA é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Vídeo antigo de Bolsonaro em aeroporto circula como se ele tivesse voltado dos EUA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmnYi_X5Ng_3f8vpIDVaWapBoTl4NMWyqGqzNGXafZx9bbIv5f7HiVK63P_3i9n_FVHJ4Rjuq7KFk0P0JEr2XE1iMa4FMeuESTo9hYicGuI7e-CFrqxsCvQiGEnbRxxGjO3CpXMdXi-XyEJcx_Pro6MXU40q8seHJN1QyXA05eLblnKWfCO3KWbYE1wTQ-jlBpvR07MqO5S1WGyPrT4khGxCKwGGaEaPcL8pE_d2xEC5Q8McYPCDx50OaIlFn8VJ66YdGCpoNiip5cATW526tya0_dvGBUpNdO5SWL694=",
+   "trecho": "(February 16 2023) Posts usam vídeo antigo para afirmar que Bolsonaro retornou ao Brasil e foi recebido por uma multidão no aeroporto."
+  },
+  {
+   "title": "Vídeo de Bolsonaro em aeroporto foi gravado em 2017 no Brasil, não em Nova York em 2021 - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENq-Ji_pLFeQSD7-a2BgtzOM_0ubOg4xDInxHx1jll0n_tJAsgr_oqqeO7qMJqMKK1NmwY95RwelflYvJa_hfg3P2nhH37qMQJBBaVgHZkXzPs2z5X7Tp4JMlQJW5iwAs99xJ9nOI=",
+   "trecho": "(September 23 2021) Um vídeo em que Jair Bolsonaro é recebido por uma multidão em um aeroporto foi compartilhado mais de 83 mil vezes em publicações que asseguram mostrar a chegada do mandatário brasileiro a Nova York, em 19 de setembro de 2021. Mas o registro foi feito em 8 de junho de 2017, em Natal, no Rio Grande do Norte, quando o então deputado federal dava os primeiros indícios de que concorreria à Presidência."
+  },
+  {
+   "title": "Bolsonaro volta ao Brasil após 89 dias nos EUA - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDgp7WbnNgJE5l88Yxga5BsqUcF_f2DyvQNWoW5X6TaOoxIuGUOTnzPbN7xIP-6OUEKhU-POb1o8R7z0mVyKsPykK2zfma1ys7tyFGxEDhC8HaAWBx8LMrzCWHXfAG_mimYX1_BMY=",
+   "trecho": "(March 30 2023) O ex-presidente queria uma chegada midiática à Brasília, com um contato direto com os apoiadores que o esperavam no aeroporto. Mas ele saiu pelos fundos, seguindo o protocolo de segurança da Polícia Federal."
+  }
+ ],
+ "busca_ok": true
+}

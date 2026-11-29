@@ -1,0 +1,21 @@
+{
+ "query": "chuva fraca Rio da Prata leito seco MS 4 km acúmulo 42 | chuva fraca Rio da Prata leito seco é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Apesar de dias de chuva, Rio da Prata permanece com trecho seco - Campo Grande News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeHMnPc41TSDjZH9wVtSoJrYCcPT6Az5tSQikL0pvJxLu4g6a_jD3CGAqoynlVECVQnk4WknbNoNJOfE2o-mM3oXPVs9t68TjkLbpMIyvZOMKyDSzpi00Bp4vCLG_-Awx8LpVNYwDXs6GUHi22VEHaQDZHxsKcYGGvkDb37l2uR7ch_IYebvCu0PXLC6MjSVlhSk8B7f4MzuTuXT9Zl-Y5dSl_YEhh6ib7sg==",
+   "trecho": "(September 17 2026) Apesar das chuvas recentes, Rio da Prata em Jardim ainda não corre em trecho de 5 km. Biólogo José Sabino explica perda de banhado e drenos que reduzem reserva de água. ... (September 17 2026) Rio da Prata segue seco mesmo após chuvas em Jardim."
+  },
+  {
+   "title": "Rio onde 200 peixes foram resgatados está sem água em trecho de 4 km em MS - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElU51UrYlsRpvR09-DE00pTkrzFBGvmRtnLN-8Qx54ihO9wj98lHVzGvNjvm6B34Z1ERsrvwx978PkQEUVWTvYUthpFviZ1oGo8k-qBzX7-qOnCxigpniqMGGrg79oaCtpHMS_FXf2zlIHth28qphnbEvYeDX1JOeAQLNPDZOlGxi5Q3QnDqy21CyeH04jzh7A0GYAawKWo5zNxNh36Jj675_sClUsgnJK20nLKgBfh0ZJBBceH226d4WEmDl9v_MtJNpffhtDNN_DthTecvkT_IasYQ==",
+   "trecho": "(September 10 2026) O fluxo de água do Rio da Prata está interrompido por aproximadamente 4 quilômetros, entre trechos do curso d'água e a região da Ponte do Curê, na MS-178, em Jardim (MS). A situação foi agravada pela estiagem prolongada e deixou áreas do rio secas e outras isoladas em pequenas poças."
+  },
+  {
+   "title": "Leito seco revela profundidade de antigos poços do Rio da Prata. A seca do Rio da Prata expôs poços de até quatro metros e paredões de cinco metros no leito seco próximo à Ponte d | Campo Grande News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ-nvjTaMaVkwwpfy7-DOYU2-H80V27lzuHCT8qRN1GSiBaRaAyrY75MrGuf278cJx6fWjcP-Rvz6Hx9zOJNn-R2K55OUruD8bBoM4iVP8qcvkK18X1Tgo7ETZnHep8vLASywpYc0HkNq1m5IScSw4R5vrzj-jGQQ_VoL49LU3YxmXRsSjf7j418X3cEwFBOakminVsrjo83GJGI5SZvzK1R7a25Zha1aStLp6TXSuWQwT6Ds5s0kBtmLak5Yke57j01miwlV_Pkt4Dg==",
+   "trecho": "(August 29 2026) A seca do Rio da Prata expôs poços de até quatro metros e paredões de cinco metros no leito seco próximo à Ponte d | Campo Grande News"
+  }
+ ],
+ "busca_ok": true
+}

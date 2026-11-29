@@ -1,0 +1,21 @@
+{
+ "query": "Lula investigado formação quadrilha Operação Lava Jato PGR STF Delcídio do Amaral | Lula investigado formação quadrilha Operação Lava Jato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lula é apontado em denúncia como líder do esquema de corrupção da Lava Jato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETyBRU711yd0mUgV35gOf8qXQD5fQdrywOAIAElsZx0qFbDQeAm-OizrQmvLAlM_CuoCiceP0e0dFtWh94vxXi59xfAAwrXA98dGCJlwYIaUIgPEexTZ2NYWfho2IP5bDoy_UdXSbTSjpNt5BuNqOIYVNWuG6zK1k9tR62xGJOIDhtconne-VzSrT3KYCutfGy-gdD_qL7_9MEL5Y92q39p1tIeHtK-dQ9yc7ooScXAew=",
+   "trecho": "O Ministério Público Federal (MPF) denunciou o ex-presidente Luiz Inácio Lula da Silva por lavagem de dinheiro, corrupção ativa e passiva, e o apontou como o \"comandante máximo\" do esquema criminoso investigado na Operação Lava Jato. No entanto, a denúncia inicial não incluiu a acusação de formação de quadrilha."
+  },
+  {
+   "title": "Lava Jato faz denúncia ousada e acusa Lula de ser chefe da “propinocracia” - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_mGKr5ptZVmgnf0Z8Ly5BqRB3auPw5Ow9S40ht6Aqj0yyyOwGuKmmVUBQRarl_RKlAyBO0lLuoFeUADHAbpINMwwYa31elzGKY8-lReh7obly3ncPG9_wZosiRk3UelXL2PD7LfvKa28ptIPmMX0-cVE3ARFdODeOs-b5OTL3ArBqIZ_uKg==",
+   "trecho": "A força-tarefa da Operação Lava Jato acusou Lula de ser o chefe da “propinocracia” e o “comandante máximo” do esquema de desvios da Petrobras. Apesar das acusações, Lula não foi denunciado por formação de quadrilha, mas sim por corrupção passiva, ativa e lavagem de dinheiro."
+  },
+  {
+   "title": "O que foi a Operação Lava Jato - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvButs4RoZ4d_M72orL_47XMCT6NIyxt64oYaLS4rFTGlta_U4bKW3OYgtZYYjWKI0v-tCdxi7ymOuiCMZ7RtwyresDxkpxB6xyZfCishov8HHHyyf3uDotoTT5WX9GLEVAWh4FxiZtJGUfkYeCriHz99U2hvekZnGbsYj_iUzN5zP0vsw1w==",
+   "trecho": "As condenações de Lula no âmbito da Operação Lava Jato foram anuladas pelo Supremo Tribunal Federal (STF) em 2021, que entendeu que ele não teve seus direitos respeitados e que as decisões não poderiam ter sido tomadas pela vara de Curitiba. Além disso, a atuação do ex-juiz Sergio Moro foi considerada parcial."
+  }
+ ],
+ "busca_ok": true
+}

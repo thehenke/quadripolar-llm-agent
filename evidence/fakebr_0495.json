@@ -1,0 +1,21 @@
+{
+ "query": "S P rebaixa nota crédito Brasil reforma Previdência atraso aprovação medidas fiscais | S P rebaixa nota crédito Brasil reforma é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Agência S&P rebaixa nota de crédito do Brasil por atraso na Previdência - 11/01/2018",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfz3FeggamCDUw6pQb58EHwWMjehK4iSJteWXolGm6KHxsj1fg-b01URU1scf-4CIsJ9YI_dno-DwzFMLgeZ7kJSQ7ifPpbeha8j4YZ3qbXBuawjLKk_Gg_0zRV5VcFQD5Bo3CDuwmO-5K_st_3RfqfSZNcKEKcyk011fkvTYZzfriY7BzIex4yiUiEIuT6vEWbHd4xYhaP8YcMOt-h9ZGhTfzaDKxKvBKtBHfSE0rM7qJ4HuWF3vr_bsvKXeiAdXHo_7P_cibLTujTY9sb-F3Ng==",
+   "trecho": "(January 11 2018) A agência de avaliação de risco Standard & Poor's rebaixou a nota de crédito da dívida do Brasil de \"BB\" para \"BB-\", ou seja, está agora três degraus abaixo do grau de investimento (concedido a países que são considerados bons pagadores). O atraso nas reformas e as incertezas sobre a eleição presidenciável deste ano estão entre os principais fatores que pesaram na decisão da S&P. Ela cita como exemplo a aprovação da reforma da Previdência, que está parada no Congresso desde maio de 2017."
+  },
+  {
+   "title": "S&P rebaixa nota de crédito do Brasil - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDvAPo0MFZDpuuoDoSuT2otta4lrhnaG_7aWgQpOMT_j13YXu-MTw7TG68hb7wpDTX-97TjwjCcv0-pahBK8EVGI-DGXV_rna3WR5XOq6OYx4zZEWWXVDYAGgfC2CiVINbhxRExvUwNZbaUoOoD7J3lpJy09jdscoTI495c6ul",
+   "trecho": "(January 11 2018) A agência internacional de risco Standard&Poor's (S&P) rebaixou nesta quinta-feira (11) a nota de crédito soberano do Brasil de \"BB\" para \"BB-\". O rebaixamento já era esperado por parte do mercado em razão das dificuldades do governo para conseguir a aprovação da reforma da Previdência. Na justificativa para a decisão, a agência apontou como \"uma das principais fraquezas do Brasil\" o atraso na aprovação de medidas fiscais que reequilibrem as contas públicas."
+  },
+  {
+   "title": "Standard & Poor's rebaixa nota brasileira - Money Report",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXSwYCXbZdWGeszFDUMyFjwMcSa_aHU4x-KlAtABckSm3f29zmUUsEu7463WXkpx9D0VvTolAycRMUYXaMI_PGb4Iw7A6cf2o8qJPuKYXE1XZpDwK4Fb3hoaRWGPotohIkj6g6wC6rpQ4QAONsUNvYqlRieyfpbzMXLBaqrVD8V2UFqERTmo9rew==",
+   "trecho": "O atraso na votação da Reforma da Previdência começa a provocar prejudicar a recuperação da economia brasileira. A agência de avaliação de risco Standard & Poor's rebaixou a nota de crédito da dívida do Brasil de “BB” para “BB-”, o que leva o país a ficar três graus abaixo do…"
+  }
+ ],
+ "busca_ok": true
+}

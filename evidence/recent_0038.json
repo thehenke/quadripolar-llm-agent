@@ -1,0 +1,36 @@
+{
+ "query": "terremoto Venezuela escola secundária alunos mortos governo esconde número real autoridades mentem | terremoto Venezuela escola secundária alunos mortos governo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Professora chora 200 alunos mortos em terremoto na Venezuela - Deixa Eu Te Falar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5spAFczCdGXkJ5s6eJMokOppo7Lugh97G3U5x_EmUMCnvn4mYqO1NDjfqN9olAqdll-Pl1gODtB7ZaIJF3XKajoSoEb0kKO4DXbht8kggHWUHe0nvoYCcRaEe-lZPq1e7Ax2HEd4fZF3Y8-F20l2P1Up-0N0nfSIbS4ESaIUwoQtL3pMv8F_6zDZedP2PBKD1f3iiAp4S4ss=",
+   "trecho": "Madeleine é professora do ensino secundário no norte da Venezuela e vive um luto profundo após perder mais de 200 estudantes nos terremotos que sacudiram a região em junho. Para ela, os jovens eram como filhos. Os dois abalos sísmicos atingiram o norte do país em sequência, causando destruição em comunidades inteiras e ceifando a vida de moradores de todas as idades, incluindo dezenas de alunos que frequentavam a escola onde Madeleine lecionava."
+  },
+  {
+   "title": "Terremotos na Venezuela - Governo venezuelano ainda não divulgou dados confiáveis de desaparecidos. Álvaro Pereira Jr., repórter especial do Fantástico, acabou de | g1 - O Portal de Notícias da globo - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0tqsnW09TGzPbgZROjSapN2eqrDRInwDZrfbZJH1eZJMdu2Jx66DKstCB0cLe9UDZYOfXPBwEEN20gZ1-eAdblw5kUb4mNrZciSFKAod1RJK0W5gL3SxmtdIQ-9K2X2-6SDuOP4eTb_FybP9YkjUE9bcnZ3hftzGYlyQdTE49KFkRNSVWTcdt0GevHwf2wBa4lQ_iRZAVJQ6kzjukSQXZI11ug8O9XKzGmMdvoyKTCVJIHNo2UYZt8rQsC2QEn9m0h9INbBZUApqW",
+   "trecho": "Duas semanas desde o duplo terremoto e o governo Venezuela ainda não apresentou nenhuma estimativa de desaparecidos, que nas contas extraoficiais estão na casa de dezenas de milhares. O número oficial de mortos em um evento parecido em 1999 nunca foi divulgado, e é possível que o mesmo aconteça agora."
+  },
+  {
+   "title": "De acordo com o Ministério de Comunicação da Venezuela, já foram contabilizados 1.943 mortos. Na contagem, 10.571 também foram registradas com ferimentos em decorrência do terremoto. 6.471 p | O POVO - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5R9kTnYXH12BbwbT1LdvbKuuAjmirGtoFPOrCw7TnG5AqCYiG-YUtabemeDyuBqbn8YXIYK8bQhfECozEn4PHh5lu3cqFk_c3paHoEI-aGWrcsrqDQ0h1DjlT_MoytvXw8pJNPl_Uo0d4tADW3T8C29kSyGw1OtSmCwqrsAzeezeR5lXoUYw9TjIx4QoVzwUiQjA6UiRwE_cYuCjf_JOPvor96R73qz5ZGKW0wULrlMnmxLLdTqlFmVPstlW3O-VXYkireaAllKwZ98S8d9tR9WtO1tC0cw==",
+   "trecho": "De acordo com o Ministério de Comunicação da Venezuela, foram contabilizados 1.943 mortos e 10.571 feridos. No entanto, o número de mortos identificado não é o mesmo de corpos liberados para as famílias, o que tem gerado angústia."
+  },
+  {
+   "title": "Postagem usa vídeos antigos e imagens geradas por IA para fingir mostrar terremoto na Venezuela - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwwFTfR3MbF1b6h1S3BGi2nkG-OKxNA2sNj9vgm80WqoEz_u2AbbFdW4qBgtFU6OeELUhDp8j50_AmKtURo9zukEFCiw2JqW7G7UUmQfk97knle9_BfkJfMRY0TieK-VmZijJvWIu5Qxhl3okDCXFbmK_DHdWU4LfstESulXyqOLs=",
+   "trecho": "O Estadão Verifica investigou e concluiu que: é falso. A postagem tira de contexto cenas que mostram tremores de terras que ocorreram na Tailândia e nas Filipinas. Há ainda imagens que foram geradas por ferramentas de inteligência artificial (IA)."
+  },
+  {
+   "title": "Veja o que é #FATO e o que é #FAKE do terremoto na Venezuela - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv9lzUUKoPlFpOBrIOXCajKbQ2yY_o1jl_gH7V-YPXi4TyyuhyvVMRyf9hdQJ-P0D1jZ5W9WwaG8ua1hjegOLAe4ofYWo3zrSD6Mb3sHqfZ_xb8pqA_s_MGbQsZbVhQZ-QrbLFBSv0RzZ6Ld0qKIaF6YcUR-SvQvCQnHSoX5qSOeEejMWyt-VnC9Pc7QDVpz_OBrBVA6bLM2x98XbR3N95v59ml8XSMxEttD9YJvP4vw==",
+   "trecho": "A Venezuela foi atingida, na noite desta quarta-feira (24), por dois terremotos que deixaram mais de 500 mortos e milhares de feridos. A tragédia foi seguida por uma propagação de fake news. Elas crescem exponencialmente em eventos que atraem a atenção global e inundam as redes sociais com posts mentirosos."
+  },
+  {
+   "title": "IS IT THE EARTHQUAKE'S FAULT OR THE SANCTIONS'? The media farce regarding Venezuela - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENT3BClWza2gpQXRBAcSNpQFxJc8nCu0bd7QiL7dI9EVnTlILjRtbCPuKgLMzmT57-NI0OY4juGH9cgyLki5eeY8eqHiPYleM5sSeJv436_jEdftuiKCI-NLvc14nDAfJYHRmQ3t8=",
+   "trecho": "Neste vídeo, fazemos uma análise profunda sobre a cobertura da imprensa liberal brasileira e internacional em relação aos recentes terremotos na Venezuela. Por que os grandes jornais culpam o governo por um desastre natural, enquanto ignoram o sufocamento causado por mais de 10 anos de sanções econômicas?"
+  }
+ ],
+ "busca_ok": true
+}

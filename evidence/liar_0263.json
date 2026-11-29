@@ -1,0 +1,36 @@
+{
+ "query": "Rick Scott per pupil education spending 200 less Charlie Crist recession | Rick Scott per pupil education spending 200 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact Florida: Rick Scott says his K-12 education budget proposal is highest in Florida's history",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9ppyj_sbUbB_kcn7fG-n_BHsvj-3a5XG7LJswjcE-lzPD9yejl9z51Sep5_36CtWjrW3ZBlboO1oheEAoLKnLhB1pvRO6bEqeUplXaeHibM6_EL3IkbNFWOCpCpqlNghzfZTqS2jm-8SybASgAkxGPoyriK83z8tLutICf-lDV7WBXP1oeXtNXpYjbHR0DwbhIh9CUkytS5nlvdcLH3mi5A3WOBTrSJyLlPcm1xnE-cGekPwW0tUtpHmpiZJDutCq",
+   "trecho": "A chart comparing state spending over a decade through Scott's recommendation last year show that per-pupil funding peaked in 2007-08 — before the recession — at $7,126. At the time, Charlie Crist was governor ..."
+  },
+  {
+   "title": "FACT CHECK: Rick Scott's Claim About His Education Budget | Florida Democratic Party",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGewtMg9cIQp-NKLjLCxCcZ7MpRoaW8JWETafAEsJ6yZTrz2-c-_94hDioA5GY7Wqzo8kQmnPfBtgpgjj8cT6RqOQMETqnbQZ0zgSstMIYtuj5C-cbpAC7Xg_inZBxAABXrzm-PbRgLwua3stzUrZjlQG0DRp3RBM0CiHQVJFKTPe0wmtW9JL2W_Jl7x0szDTGfo-A",
+   "trecho": "Rick Scott's budget funds education $200 lower per student than Gov. Crist did seven years ago, despite having a billion-dollar surplus. One of Rick Scott's first decisions as governor was to propose slashing education by 3.3 billion, and he signed a $1.3 billion cut into law."
+  },
+  {
+   "title": "Rick Scott calls proposed per pupil spending 'historic' - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrV-6vAKn0ptwKpP_xtC4VUlzTm3PIjvsXUpQ26wmVx95vsFkQRkfeWEsxM-AmCR3lX4mmSukQ0giJaU_3T5ObldsVjoW_W78UeCnpaK8up2wp04R67x8U1vbXbFTNIHc3ivzwgcWkCCymWessnrx5DeKx5HKam00lww_oQwg2MiYfRWrYqSG5nGQM5GMI3FX93Xw1tWp8W_0vFHLhR6cdNQ==",
+   "trecho": "Total education spending became a flashpoint during the 2014 campaign when challenger and former Gov. Charlie Crist attacked Scott's education spending. Scott responded by saying he now oversaw the highest education budget in state spending. But that was only true in total dollars, not per-pupil spending."
+  },
+  {
+   "title": "FACT CHECK: Rick Scott's Claim About His Education Budget | Florida Democratic Party",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaxFkPbFH3ZHWic9gXF3GFAw72fqTxMowW0_dt5bV6l0adrYfEUiuNjb24LCZV29Rz9W6YEXB_ySZlu9V1DIQ9swMilnjkC0a8JpjokQo63t428gS8e_Jcl1tFeBFGdYWwoIj_rSIxwYIHdR3u01ZscVRx1w3_MuIxMFj4C47qg5IPLJi0OMuIXtN4RnXK2k1GoVM=",
+   "trecho": "FACT: Florida's best years for education funding remain the years from Charlie Crist's first term. Rick Scott's budget funds education $200 lower per student than Gov. Crist did seven years ago, despite having a billion-dollar surplus."
+  },
+  {
+   "title": "Rick Scott says K-12 education funding is highest in Florida's history - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ8kraimRiXES82t59fYjipJLNvlFcAtGRlvSWXugGKMdVPIDkb27lPrschW__LYrJxF3_xATfskbpWw2escLPUA9RaD_xbSbWpjdreBvPZCpChpauiKD-YxuDkjPBHENvq69GdLp1cS-_Z3D6lp63wAXh-XuZb7pZmZWTWp6sh_Jeql-6gAIppzIFmxKMdxUQWOMoUO5EK4vyvcBzEvEIqtwpRFEs9Q=",
+   "trecho": "Scott's claim obscures that. The statement contains an element of truth, but ignores critical facts. We rate it Mostly False."
+  },
+  {
+   "title": "Rick Scott calls proposed per pupil spending 'historic' - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGStq4fWCj-6lMhTj6jTplj-tO4D19RRkR2hlI8yJ-Gwv8_meY_IJCHtxnSzJO4FtC4P5uGmga3ISD0ecdbbhG1_ikeJoCQZyLOoJmoORVE1veA6u4IkiKCxJtSIyiFfISsMsJO0HZfb7KzftvUQNpKwIYfcw5MzmsgQbeXmuTCVy4usT4Nz6Urce0ZD0WLb0WYfvwLr9LCUNepYMMUW7M8Gw=",
+   "trecho": "Scott said his recommendation of education funding of $7,176 per student is a “historic level.” That's accurate only if you don't account for inflation, which has ticked up each year since the previous per-student spending high in 2007-08. The claim is partially accurate. We rate it Half True."
+  }
+ ],
+ "busca_ok": true
+}

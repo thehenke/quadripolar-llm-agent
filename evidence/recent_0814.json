@@ -1,0 +1,21 @@
+{
+ "query": "VÍDEO navio em chamas Grécia afunda 30 desaparecidos Guarda Costeira convés veículos | VÍDEO navio em chamas Grécia afunda 30 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "VÍDEO mostra navio em chamas na Grécia; todos a bordo foram resgatados.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSCh82qY4U_liiYw1-8EP8e2jqXSa8b2eM7pE4i-J24fvYKRq6Cgn8bS5PoJvP8UjBIpENEpUBFAUjvJSYok3YTEBIf5OMRDacsIERzpm91UAf0PSoFztyEAcTfW6lNYDEf4AG4ggjFTdZC5tCTLS-waGZQ9dzvIqEfhiibizRcoh_51qK-VA5HJbgrfsQ1w==",
+   "trecho": "Uma embarcação de transporte de veículos foi tomada por um incêndio nas proximidades da popular ilha turística de Mykonos nesta sexta-feira (25), na Grécia. Segundo a Guarda Costeira, as chamas se iniciaram no convés do navio, que transportava veículos para a ilha. As autoridades gregas disseram que todas as 29 pessoas a bordo foram resgatadas em segurança. A embarcação foi identificada como a Blue Carrier 2."
+  },
+  {
+   "title": "VÍDEO mostra navio em chamas na Grécia; todos a bordo foram resgatados | G1.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2t2G-iI_X9HP0Z06w780xF2zUkc_-zZxgnsR_NuKgWCZekYsVVPhjxvJm2wH4y_eoqJHs1xEsafYxjWVW04Zd724tEEx3SkWEnOAa4FP6c1xyaCZjtcdjL9OLAKaXmXs0L1NYdy9kxzPJ0SrCSFnT09gZZJS4T4Po-mV7SUHOp5tki2Iha2JqiAjzyQ3VhfrP7Zu6rMBWs0HNh8NO1vxwYtncltB0cA40yICoOWIl8hqA7VM=",
+   "trecho": "Segundo a Guarda Costeira, as chamas se iniciaram no convés do navio, que transportava veículos para a ilha. As autoridades gregas disseram que todas as 29 pessoas a bordo foram resgatadas em segurança."
+  },
+  {
+   "title": "Incêndio atinge navio-cargueiro na Grécia; 29 pessoas foram resgatadas #shorts - YouTube.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRw3KuTQXKEsaQu52ppbIXN3az_jPAXioMMQD0bSIlHTmpgb1He2jouvPoKxOCN13EJHtOP6LT4MoZtIcHWKLAPdWJu0qkAgS6WiZRS9wtg7gbeSZXCxVhQqLHU35Eg3Ut8lztIw==",
+   "trecho": "Um incêndio atingiu, nesta sexta-feira (25), o ferry Blue Carrier 2, que navegava ao norte da ilha de Mykonos, na Grécia. Todas as 29 pessoas a bordo — 28 tripulantes e um motorista de caminhão — foram evacuadas em segurança."
+  }
+ ],
+ "busca_ok": true
+}

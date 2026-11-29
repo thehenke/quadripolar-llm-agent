@@ -1,0 +1,21 @@
+{
+ "query": "CNN expulsa Casa Branca acesso comunicação Trump decreto credenciais cassadas veículos banidos | CNN expulsa Casa Branca acesso comunicação Trump é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Trump anuncia que proibiu o acesso à Casa Branca de CNN, MSNOW e Politico | Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX7YlZCUO_vmTjlJBHmx11ZS8x6WcWub65ptzeLAgRWzMvKEax0_jkbDIsMnIYdgR6WpiPiuQWbXnmlPuO1jthq59y6K9e7E70PO4tr91-ynnkTt5ZZym9Dh65e5BX_kIrqRZ0Be2GD-i1k6VZyLQmyt73ZxHEwkc7u0tOT8ZX3WZ7UWSLcXHRXCuRkb7T0dVVSvGUrIyWtcGrQCdnB0KNIW_cdCPS93xcJZzRt_dx1FzSdA==",
+   "trecho": "“Estou orgulhoso de anunciar que, com efeito imediato, proíbo o Falso Canal de Notícias CNN, o MSNOW (…) e o Politico (…) de acessar a Casa Branca como resultado de seus constantes 'relatos' de NOTÍCIAS FALSAS”, postou Trump em sua plataforma, Truth Social. © Agence France-Presse."
+  },
+  {
+   "title": "Trump é acusado de descumprir decisão sobre acesso da imprensa à Casa Branca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLmEFEyl1kHHdw2wwSvbt5cVWTSsq_C4LunlVa-jfPl-IBW-yzPNs_PaEHNLTeXgPi5aTEw52skhBN0HZrAgkHi0UCs6Xg9q3fdO8F0txMoqibMyqZ-edPQD34DzgSdYFUki5HOz3pEJloXNNWFsn9085275gXAQxIHal6i1Amy49-foR6DeStQVgVW2LY6gYP5_gI8uHp26mVIsrzi_ChrSNrijF0IrE_eK90=",
+   "trecho": "CNN, MS NOW e Politico afirmam que foram impedidos de entrar na Casa Branca horas após uma decisão judicial restaurar temporariamente suas credenciais."
+  },
+  {
+   "title": "Juiz diz que suspensão de acesso da CNN e de mais dois veículos à Casa Branca é 'inconstitucional' - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5NafjvcWDByF-3E2fI7-eQud6q2IkLrDbKMHPVBj1z7jqQCm7YmRy24tSmYXxekGBkRCkIKtGLz5qhnyhhM_taHlnJr373l1WLLtSuXn9Dq9XGbvnehysHh54r7AHQ52hnj1WBFo-HbB6eG59s_EsIEIM4NK3cXz_qXWoW2LJnoSxixOSGPlgzZcI6rRK8TgnJixUDNGFqja1bmxDERuXDC8G6Xoo4SweL3BKzkzhsJZb2BNo7KUh8reCR1RikowGFSlzfTdHVzU2",
+   "trecho": "Na decisão que derrubou a proibição de acesso da CNN, da MS NOW e do Politico à Casa Branca, publicada na madrugada desta quinta-feira, 24, o juiz distrital Timothy Kelly afirmou que a medida “provavelmente violou seus direitos constitucionais ao devido processo legal”."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Bolsonaro Michelle gravação áudio falso repreensão WhatsApp vídeo editado 7 de setembro | Bolsonaro Michelle gravação áudio falso repreensão WhatsApp é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Áudio de vídeo em que Bolsonaro humilha Michelle é falso - 09/09/2022 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_2_fXfN1C4SGI8pclnLlOyK0R60rdFOp4VP3qXW4cl-h1D24B6Dem09bFQfxIbBRbyR44JJGT5-BsN_B-ladB2Jj-EV4eVGU7E3VPrY0z3TKjPfrlfqB4sKnn5b1FwfH9GL9Z82moh7_IluC3NQtiGmxxRALWyNfEez1t7x4lMhYzDAtmWEBXw1uB9MY_kCVAxQYHkmqPmuc8O-FVwvWqz7G3AOH1Rn2UFwFmDZA_NpYRwPCY68KO_fa6ac57x7lkov13K9racWY5AMKC",
+   "trecho": "Conteúdo que circula no WhatsApp mostra cena exibida pela TV Brasil, mas fala do presidente foi inserida, segundo peritos."
+  },
+  {
+   "title": "Áudio que simula briga entre Bolsonaro e Michelle é falso | SBT Brasil (28/09/22) - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHJTpPncM2vzWFDq04VFTFX6nJxIT5ZYsTj8IBaXfwzRbuPatFK6Fz6WvsWGdq41afDHFmgRh2DmP_5Oy9Wck_HKSEDLR9ZiW1dqNHSE-SIhJpAlBrcHdWUcS5hxLo1yHZroITnSY=",
+   "trecho": "Uma nova checagem do Projeto Comprova, um consórcio de jornalistas de vários veículos que trabalham contra a desinformação disseminada na internet, apontou como falso um áudio que simula uma briga entre o presidente Jair Bolsonaro (PL) e a primeira-dama Michelle."
+  },
+  {
+   "title": "É falso áudio em que presidente xinga Michelle Bolsonaro antes do desfile de 7 de Setembro - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHttUeghAFkrLAwhFuMcBCEfg_wsMzbytXIdD-VsW34iXPPcJKBFkWbDCQz5Pp370x-PXXlm0h4_NtRn_FMYYY-XnZpJDU2Az2T22BkvW5KkZc8iVpSRuUU88nByUZBI-lnnyM0uVZPZtC6t90onlUEzKfys5HUWxjMwhSaIklBdTVSgmyLxJJXNs4Q1pdMfZSUdCYP0YX2GJ_cxGoLezuf06Nz-17qMrAaISz6T0M10VhIMVbtMmGwq50IdwdolT1Dibs=",
+   "trecho": "Peritos ouvidos pelo Comprova explicam que o perfil vocal da voz presente no vídeo não coincide com o de Bolsonaro."
+  }
+ ],
+ "busca_ok": true
+}

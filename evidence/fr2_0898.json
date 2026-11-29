@@ -1,0 +1,26 @@
+{
+ "query": "Casos novos Covid 19 inflamação pulmão oxigênio internações prolongadas pacientes jovens estado | Casos novos Covid 19 inflamação pulmão oxigênio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Casos novos de Covid-19 têm maior inflamação do pulmão e necessidade de oxigênio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWszJAhR_y7iZ2adIlOA2ydZDkAh6VbnlRKSMLKskQ8vj4L93fsjLdWFSEdcE9Nx6Hsxwq8rG9uqlh-05MeG2EoK-vcEOBdswaWsn9K7PJ_8kYgKK-559dG-EoNnHgJ1KFGNpp-oXBZGPL8eQ9RGKc2IPN0txWPWECdg9vtoj30DxudHIJ-UMP49kk97HMMlivF8vGVfOidPPngopP-xn6NIUxsmbgAP4-itAs_Q==",
+   "trecho": "Internações mais prolongadas, pulmões inflamados e uma maior utilização de oxigênio. Esse é o cenário atual dos hospitais brasileiros, que também têm recebido um número maior de pacientes jovens em estado grave."
+  },
+  {
+   "title": "Covid-19: risco para pulmões pode persistir por anos após infecção grave - APM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9IXMq7Jx_Cy6okZHAVJtp2jl_CKnoAk75bZB4hagchGNOS7V-cfQnrrMJE7uMGztAZr1SHUF0V5GnlyzoFUi-dH1hUuulP4iero_wxWxDvQ2wYx2xC9DkgDLST5wbnBucqZ6vof7KxudkcATSJbG9B9652O70C0W0r7DO1CxszPy2i8RGHHKdZED4Az4igaNpBCSlH1_qHFDP",
+   "trecho": "O estudo, feito com 237 pacientes que estiveram internados no Hospital das Clínicas da Faculdade de Medicina da USP (FMUSP) em São Paulo, revelou que 92,4% deles tinham algum tipo de comprometimento respiratório após se recuperar da doença. Isso inclui casos graves, como sinais de inflamação pulmonar e o desenvolvimento de fibrose."
+  },
+  {
+   "title": "Novos dados sobre impacto da Covid no pulmão dão pistas para tratamento - Assine Abril",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV0SfbH6fnBWxbqD943OK873Bd7MJODpHCanYP_LKREwewmG502LdSX3iw4Oz6uWRdDbqqcWO9O_6BO_Ul2nIY4UDd6km8P5gzlAe9AaKEIYu5PQ0OG22MK9NZeMWmISXtAaCWV1oOY9GbnPhr2G-JpyX7T00l2wkqL1nILUlRsp9quoDm7B9hGJfykLODGLUjmSmvOm4DcfZJ7UdQdgkKK37EhvAG3goYug==",
+   "trecho": "Estudo publicado na revista científica Biomolecules mostrou, pela primeira vez, que a atividade enzimática e a expressão de dois tipos de metaloproteinase, MMP-2 e MMP-8, aumentaram significativamente nos pulmões de pacientes graves infectados pelo Sars-Cov-2. Essa espécie de “tempestade de enzimas” ajuda no processo de inflamação exacerbada do pulmão, que acaba alterando as funções do órgão."
+  },
+  {
+   "title": "É #FAKE que autópsias na Itália revelaram que Covid-19 não mata por pneumonia e que doença pode ser tratada em casa com antibióticos e anti-inflamatórios",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY-tUSkXrzWv7J4BTpnR1DxrrVCyOoD2aGQlwd3OOcFh44Db5wYwjo2izj5J8LrUqk6mJ1sJeYL-P384fMlRomgUgKyCh67CLdvrYiifpKYLo5foql0qAtILdN4GTgZYcECi_oXW_sow67_HhCBvlrtwL2xJA9i3XJSzCu4SzUELpuT4rGQPx5WGA1ZyEjwUrvlqFjcFhMm3imLT5TSYsVUTKt9Qva9lMlm01iIvpCy4UDQOn86h_T9xRx5uEjwWNJlPZOukc_mwbU73d9mOeR7kF-b0db1F2iHziFOUNPf6dOwA3Zsw_7JMdkUr5uDlg=",
+   "trecho": "Uma mensagem que tem viralizado nas redes sociais diz que autópsias em corpos de vítimas da Covid-19 em Bergamo, na Itália, revelaram que a doença não mata por provocar pneumonia. O texto diz ainda que o novo coronavírus, mesmo em casos graves, pode ser tratado em casa, com antibióticos, antivirais, anti-inflamatórios e anticoagulantes. É #FAKE."
+  }
+ ],
+ "busca_ok": true
+}

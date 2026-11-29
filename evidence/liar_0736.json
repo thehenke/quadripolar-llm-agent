@@ -1,0 +1,36 @@
+{
+ "query": "Nevada ranked No 1 unemployment foreclosures violent crime bankruptcy divorce | Nevada ranked No 1 unemployment foreclosures violent fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Nevada is No. 1 in unemployment, divorce and violent crime, Florida chamber claims",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZG1pYczQMt1oyaParezdtG0rBkdqM3Rt7i3WQT_SNlLPTJjxkrAaOqEd4tUvF7T7YUWq_qeG817Ig3yW9zS3MEExxqvmYoUn1bhKQ-GAzMsC0qzmp_qKrF0Zal5Epzl5hrW2KO9ZxCLAAl9_eVm-t4nkqy9uwefLg3SvXkhpP6XkyzINQEsNPqPwJagAGxHUkWGVwF5KKWsEeTZKj7noYm9QXshxjBP4wGkClShfUWlNfj1qg",
+   "trecho": "(December 16 2011) Mark Wilson, the CEO of the Florida Chamber of Commerce, said that Nevada has been recently ranked No. 1 in unemployment, foreclosures, violent crime, personal bankruptcy and divorce. The state of Nevada is clearly No. 1 in its unemployment and foreclosure rate — and it's the highest for violent crime, too, if we omit the District of Columbia, which isn't a state. CQ's analysis shows Nevada at the top spot for personal bankruptcy. ... Wilson's spokeswoman, Edie Ousley, said that the unemployment and foreclosure data came from 2011 data, that the personal bankruptcy statistic was from 2010 and the violent crime and divorce data was from 2009."
+  },
+  {
+   "title": "Ad: Nevada is No. 1 in unemployment, violent crime, car theft, divorce, robberies and foreclosures - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_xOpDUOVG1TPqR_R-0awQUnOVN-zy-SEhssV-AA19MEJ8tcEjT3NwEZ4XyEMnxiwbEUtZ0gRW7vFhTcE6dcRQ-TBEBvDHZOC13uUyuxCowOLyycGJGXru-zOI3aYArC-FCFRVpIxRPFUoVSDE2TR499LVnvT4mW4rh6_lszF6mDJuty_dCqjZCUOvYzyk5-70OHyIa2Vpl69L-gzOTsDLBad3gMaEyA==",
+   "trecho": "(January 26 2012) No Casinos said Nevada is No. 1 in unemployment, violent crime, car theft, divorce, robberies and foreclosures. Nevada is at the top for unemployment, divorce and foreclosures. Based on 2009 data, Nevada was at the top for the crime measures, but 2010 data showed the state was near the top, but not no. 1. We rate this claim Mostly True."
+  },
+  {
+   "title": "Nevada is one of the worst places to live in the country, study finds - Las Vegas Review-Journal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNmfTPHytgZK9FVPMN-CCM5r0cytEyjcMgRl6_6UWSSIXaqNSdieBE7vEmI_h765OH6mfw1p0RftHKlVh_DNih_ZEwvI3zS8x_1P8CJMHPlfrceQ2lAtBp4brXaKnZBiLvxRhRUcUIeDhfeJxeJ2CaE0tS2AmD0hWHyp0ev38fN_rbgs0LdEXqdIbmPH0gcb6bc6zjg85992dv9Ta7GdA0VK4VNdNgIuDOoizYEe9Eg",
+   "trecho": "(August 24 2026) A WalletHub study that looked at multiple factors ranked Nevada 45th out of all the states, largely due to low scores in four main areas: affordability, economy, education and healthcare and safety. ... The state's worst ranking was for the economy (45th out of 50) as Nevada has an unemployment rate well above the national average and a low level of economic security for most jobs. On top of this Nevada residents carry a higher amount of debt and credit card debt than the national average, along with the state having both high foreclosure and bankruptcy rates."
+  },
+  {
+   "title": "Nevada is No. 1 in unemployment, divorce and violent crime, Florida chamber claims",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7xSjoHmktNFkdxGAFGOLXWXFnbrE5Ry9Za1MUV9vZNMWSHdrCLxPa-EgUyBsPsJ1qlSnyPWmvR4A_W1JoA9_LAfYoZnJVIZ9a7X62Y_IPp06mizeq-A7yHtffI8DPPdNCUtvu-WzfpFf4huWwUJXwCLvE2JzcFOU1tfyn7Oj0nuYMQn2zrgOUy0XJFqN_XGc-0qyOTYdOKn0iqLzV4jJXxs-syr2GXAKWdqJGr9usdHwoSEGM",
+   "trecho": "(December 16 2011) Online Hoaxes · Coronavirus · Health Care · Immigration · Extremism · Taxes · Marijuana · Environment · Crime · Guns · Foreign Policy · LGBTQ+ · Well Informed. People. Donald Trump · JD Vance · Mitch McConnell · Mike Johnson · Joe Biden. Media. PunditFact · Tucker Carlson · Sean Hannity · Rachel Maddow · Bloggers · PolitiFact Videos. Truth-o-Meter. True · Mostly True · Half True · Mostly False · False · Pants on File. About. Our Process ... 1 rankings in unemployment, foreclosures, violent crime, personal bankruptcy and divorce. They can keep their No. 1 rankings.” For this fact-check, we won't begin to address whether gambling is to blame for the statistics Wilson cited. We are examining whether he had them correct. Wilson's spokeswoman, Edie Ousley, said that the unemployment and foreclosure data came from 2011 data, that the personal bankruptcy statistic was from 2010 and the violent crime and divorce data was from 2009."
+  },
+  {
+   "title": "Ad: Nevada is No. 1 in unemployment, violent crime, car theft, divorce, robberies and foreclosures - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3KY243G-9K6-30qhvRnKLAPiee08q8e0ObpIusEy9bZ4WZ2beqlgqkzkRcCqkpS77U_l9vMSZ6WU9Wx-mbFuWsBtcg8XryiZT5Ok053gl5XADlI3p85maAIe-qb_Q1uK64aUmJluXhEAv999xnUU7I-7d-rhUCVjGZS8OJn7I1KRahUSHnwuHSSCQOKBSoxcetehJsKb3GX2vDgyztCyWl7M62pjyLg==",
+   "trecho": "(January 26 2012) No Casinos said Nevada is No. 1 in unemployment, violent crime, car theft, divorce, robberies and foreclosures. Nevada is at the top for unemployment, divorce and foreclosures. Based on 2009 data, Nevada was at the top for the crime measures, but 2010 data showed the state was near the top, but not no. 1. We rate this claim Mostly True."
+  },
+  {
+   "title": "Nevada again ranked among top states for foreclosures | Business",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDlzRJmyObJkwxv1iq3ZTa0BdQlTIgsDNHJC5XwyibR_DJ_mCIaDuG4F0_Fv-nD2zugLyPCgmcfsAx9zwkvtW5KXNXUPG9hnk2Nmb6RYkZvOdm1iqsmCntxz8odTpjJSVIaMsmSCHT7bIm9jAW8dsQn6Sy3zFJjGEiGZcLKh7XGkyTfvedLMSykJ6pt0-Evg_t8nelAtcyeQ==",
+   "trecho": "(September 17 2026) Stop us if you've heard this before. Nevada ranked among the nation's top states for foreclosures, according to a report Wednesday. California research firm RealtyTrac ranked Nevada No. 2 for foreclosure activity in October, with one in every 407 housing units in some phase of default. Only Florida had a higher rate, at one in every 332 units. Other states in the top five were Maryland, Ohio and Illinois."
+  }
+ ],
+ "busca_ok": true
+}

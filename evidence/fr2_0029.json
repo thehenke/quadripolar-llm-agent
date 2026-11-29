@@ -1,0 +1,36 @@
+{
+ "query": "panda viaja China Japão avião boato fato checado | panda viaja China Japão avião boato fato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Boato – Imagem mostra Panda que viajou ao lado de seu cuidador em voo da China até o Japão. Animal usou cinto de segurança, cobertor e comeu bambus a bordo.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0gVw5DxINt7DOiNQfBu-XQucHH6USLstJ482oqe6nhR22TXnkxMLuSy7-PK4bZnWOrzRpGM0HAevbB2-hYAl2EZQz3qKTiXWWJq7bR8F-Fns0fDHUqMoJsYPst6JXXPFuvNXQUlvw8tHRR1qQumI7c1Qhjk18r3Xf86PHAzXEDdHiwrfdg7LGpw==",
+   "trecho": "A história de um urso panda viajando de avião da China para o Japão, sentado ao lado de seu cuidador, usando cinto de segurança, cobertor e comendo bambus, é um boato. A imagem que circula é de um bicho de pelúcia e a China Airlines desmentiu a história."
+  },
+  {
+   "title": "Panda viajando de avião da China para o Japão? É #boato!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGSvAPydX0KYVkLPFvIDLJsIuDSTolMCk28aWgZxGU7tGMYbznq1Yps1SA1XZxlfhb2V6HlcvD6cOppwn3N-AkANLJJW1Agj5utU2T4CtRe0p7V4dbUfapscw_H--eRJu0brQnT0_Qy4cxw4Y33p2h70VP32UEWiSi_5Ha5YlWhkaNOOOaRYhPVS8_yRYlks5BiTJuaYU9VA==",
+   "trecho": "A imagem de um panda em um assento de avião, supostamente viajando da China para o Japão, é falsa. Trata-se de um panda de pelúcia e a narrativa de pandas usando cintos de segurança e fraldas em assentos de passageiros não corresponde à realidade do transporte desses animais."
+  },
+  {
+   "title": "Panda em avião: verdade ou mentira?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41MvjdJNH93A8XKKx8m1uQzTkfATDXfWmrG4Vyx4xWaUPNWmj5vRhC-ERNUiMVupgsmGgdxj0H2xy0_KF_tCBg_p0Ntd6NXi6_bMx5qRC-cGPPT79301mP8Xx8QG5wUloBTVC3iNYDZbj29rTV1zO2C5C31mpV0vE_Mu99DR_g79Ii-5uAuCx930u5JLiV-S2iS55cWIzku2pncmqwqEIEUro1ofE",
+   "trecho": "Uma foto de um panda em um avião causou dúvidas na internet. A China Airlines desmentiu os boatos, confirmando que a imagem não mostra um panda real viajando como passageiro."
+  },
+  {
+   "title": "Panda viaja da China ao Japão de avião #boato - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxhBmq8EXhS0hOC_gn1HIrlGuwmJCO-i4L8KnW18NMYUePHaVFI_T5BmBXKm_kTKCNcDFygFmIKWPgyAatA3esu2ewHxOAlzpQlc1yb89WIi9NPQZyabZm2y8-0nvUCSOCfgYeT_BEYaCVQw0U9MoUTufyBTUZQYeHVYrF8aq8d0CZkGrlsJjsmg==",
+   "trecho": "A imagem de um panda viajando em um voo da China para o Japão, sentado em um assento de passageiro com cinto de segurança e comendo bambu, é um boato. A história, que circulou em 2012 e foi desmentida pelo Daily Mail, não é verdadeira."
+  },
+  {
+   "title": "Será verdade que um panda viajou sentado numa poltrona de avião? - E-farsas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSygXsO4tBecRNcIzno4UeQz5K1e1oymGPltohjney6ONdNBm9pmPuq_YWz8tT1k2-cRD2rKuM7oacQH4UG10yY7lWWpJn7CjjY2to17CLdJuYRGQrun6bEfCON0cyouwghHpsT0m8GwAhHxGfb0pjY7wk8huh-3wqnLITDEgxpoSo2FqZifozW-QY3IEtiQYeHVYrF8aq8d0CZkGrlsJjsmg==",
+   "trecho": "A imagem de um panda viajando em um assento de avião, supostamente da China para o Japão como um gesto de amizade, é falsa. A foto, que circula desde 2006, não mostra um panda verdadeiro."
+  },
+  {
+   "title": "Is This a Live Panda Flown from China to U.S. in Business Class? | Snopes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFCIcwAxxqRHSt5EfBssSNia1gdsuHYIE7BsK2XYjyW_58d-XCuzHHo9H3NF8Wtlow6ADqUZE2w3cCZh2CsrGlvW24CoZ0bgUk81xve5OHrmyaK90mCTzEs8uRthEZUZ4UTwgd82ho7JYw1YD0MA==",
+   "trecho": "Uma imagem viral que supostamente mostra um filhote de panda viajando na classe executiva de um avião é falsa. A foto, que circula desde 2006, é de um panda de brinquedo ou uma imagem manipulada."
+  }
+ ],
+ "busca_ok": true
+}

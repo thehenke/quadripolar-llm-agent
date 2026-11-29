@@ -1,0 +1,21 @@
+{
+ "query": "motociata Bolsonaro Guinness Book 1 324 523 motos São Paulo ocupantes estradas | motociata Bolsonaro Guinness Book 1 324 523 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que motociata de Bolsonaro entrou para livro de recordes por reunir 1,3 mi de veículos - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkOLFpbLEcdSBotaMb_NcMSeRhhDsN_kFAySve5zsgsbpG_X4UWijJhWtnceyz4eTjoprwW6jlcyFW0YqYccH6CCzQ6Ma3CeItdqeQM3H5DPsyP6XI4TkEr3L_b_cwaDLOEaIoLV7T9CwV72kKfv2PmO3JdfKYcu3trCMD9MTKL1FJOvoQuMlj778Xhq4-T72yu46oVB1RL9liJim9kuP54l2F5nKwULDUX_vhsotK9Jhsd7YAvmfpq29p32r_tedVyLWSghRqLg==",
+   "trecho": "É falso que motociata de Bolsonaro entrou para livro de recordes por reunir 1,3 mi de veículos. Guinness Book diz à Folha que não aceita eventos com motivações políticas; governo de SP estima que ato teve 12 mil motos."
+  },
+  {
+   "title": "É #FAKE que motociata a favor de Bolsonaro entrou para o Guinness Book e reuniu 1,3 milhão de motos | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxQ0xBV5uMeARz5EXYg-OLVP0ccVpuyGLPQhEE5ekAczNwxPaznSrjLK4of-9QtqEYPoya_8U7JxMzOyl9ajFN4WRbhqOUsdFcXdjd0QvLaItYkL408EjrJFob5nURquMaHJh9EMVzw1rzC-80HOqdZ7XVG_e436krNdfYRs4EPm3SoBXBctIMZKgzJvzFMOS3o1tAnlPHsa121rWkVqt7C4DXt-UJjFUo_GuUGZDdKZ2MVufDWOH7u_5wpDOuSMIcEcdegDS1Qt52KbEqKIDy9TNh0apEgSg==",
+   "trecho": "Guinness nega que tenha ocorrido 'tentativa oficial' de recorde e diz que eventos 'com motivação política' nem sequer podem obter tal título. Além disso, a SSP estima que a passeata tenha reunido 12 mil motos. Mesmo a organização cita número quase dez vezes menor que o da mensagem falsa."
+  },
+  {
+   "title": "Circula pelas redes sociais que o Guinness, Livro dos Recordes, registrou que 1.324.523 motocicletas participaram de um ato político realizado no último sábado (12), em São Paulo. A motociata, batizada com o nome “Acelera para Cristo”, contou com a participação do presidente Jair Bolsonaro, que foi multado por não usar - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdI4qAWDvldAVO_DngK1R3kNKeqOXv7lrgQzMjJDwi9NVNeZ1xtUNVmsBpBE4OKk6uERbRxZmMGAyhVoeEAt7GpPlNmkVvUB0NWPjE9P_aFxzG7iXzP4vTV7UDjrFZO5F4VY3a9FYOpMoLDZZZF_qOyPRX3ez9z2CEEvhTq_S5ZjQN8CUxB5G58394_Z9Vhnml5-N43IxtbEg98zxiKVUGwFD3bzwubuZ1z0D2tMEc9uTVc10woPO7rwgPs7Delv4hNlaEV4=",
+   "trecho": "É fácil saber que um bolsonarista está mentindo, porque seus lábios se mexem no processo... 5y · 17 likes."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Roberto Teixeira ouvido Moro ação envolve Lula Operação Lava Jato Odebrecht propina | Roberto Teixeira ouvido Moro ação envolve Lula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Roberto Teixeira é ouvido por Moro em ação que envolve Lula nesta terça-feira - G1 Paraná - Operação Lava Jato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMr-3W5KzvsMTuYDzOsS7UpmiiAQ-SO4zdo-FtmeNAVnqThPC5MJbebzov0yhyuYY-ba7lyonl0KOEcL9_YpdbT8VXIM4IzbxETTyggo1gtZq9ZA1eVlmEhWjvJIDY578UvhFMDeykik68MMrOknE4Kf0D-x1dSjSWzMFQ-OWwsk271sgJ-6DV5yTao_kfqHiIF1Hm51SOvS8LAAOt8I4NzGTV2JJEp_WAWA==",
+   "trecho": "O advogado Roberto Teixeira, que é réu em um processo da Operação Lava Jato que envolve o ex-presidente Luiz Inácio Lula da Silva, foi ouvido pelo juiz Sérgio Moro na manhã desta terça-feira (19). A audiência, realizada por videoconferência com São Paulo, durou aproximadamente uma hora e meia. A ação penal acusa Teixeira de ter ajudado a intermediar um pagamento de propina da Odebrecht ao ex-presidente Lula."
+  },
+  {
+   "title": "Advogado e compadre de Lula é ouvido por videoconferência pelo juiz Sérgio Moro - Band News FM Curitiba",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_W61FKnhNWQEuNNxBnmEgjBS5P-9nhXYtPpbYt68zU9NhyUrF6RMSwxbuhoy78cDPI6v1ha32VM1GrtYajPE5IxC7seN10ohUp-fO9qWjKfK7-SgluNMHnpEIbgwzWGZHIQG_9BFB7AmW-Yp-TdSfzXDwP-KQcm7P0DoVe_QRNZl0sZ-sTT_BXN3TS8yv_tcvrbpQTcVtLHKKoGd1ymF6dG17mnX8BpNXrQ==",
+   "trecho": "O advogado e compadre do ex-presidente Lula, Roberto Teixeira, foi ouvido pelo juiz Sérgio Moro nesta terça-feira (19), no período da manhã, por videoconferência de São Paulo. Este foi o último interrogatório de réu do processo que envolve a compra pela Odebrecht do terreno para o Instituto Lula. A audiência foi remarcada várias vezes porque o advogado foi internado no último dia 5 em São Paulo, com insuficiência cardíaca, na véspera da primeira data de depoimento."
+  },
+  {
+   "title": "Moro decide adiar depoimento de advogado de Lula em processo da Operação Lava Jato - G1 Paraná - Operação Lava Jato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0bVXH40-MAnQfopXxwjbCGZ2oPGn8I5FIQ4zl46ZOz9OJ7GyCutw6l118PsRe7AZMpzI7Gt8vmBkk_a2OJD2wYvJmeggUO2CvNeXv5twsndWwio0SmBR_ax2ijsHcbZUa4inE6cIHEL93w2aSi2b5R1c57OAbb8ny9ZO6dMQi1QBd1O2qF54xqCnbC2Q0sBdJ_PmdDKW8y6W1ixlixdovXWrFeeTnRzFJb2ifyUe5iJyvOlBofUsxnNvqk=",
+   "trecho": "O juiz federal Sérgio Moro decidiu nesta segunda-feira (11) adiar o depoimento do advogado Roberto Teixeira, para o dia 20 de setembro. Defensor do ex-presidente Luiz Inácio Lula da Silva, ele é réu em uma ação penal que o acusa de ter ajudado a intermediar um pagamento de propina da Odebrecht ao petista. Teixeira seria ouvido na quarta-feira (13), no mesmo dia em que Lula prestará depoimento a Sérgio Moro, no mesmo processo."
+  }
+ ],
+ "busca_ok": true
+}

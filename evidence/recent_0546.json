@@ -1,0 +1,21 @@
+{
+ "query": "Congresso Nacional circo palhaços apresentação plenário sextas feiras projeto aprovado Câmara | Congresso Nacional circo palhaços apresentação plenário sextas fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Deputado Tiririca quer incluir artista de circo na Lei da Assistência Social - TV Câmara",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjgXkhewjbjwebJaTcX3_ZeCHsS4WVtOu1PXXwCKHaUe1jHrn_dP3q9l34VCzgFgPX5msc5jjIYZndH1OGIB_8OdnzEKHx51cMkq2jwVmNNdockCWH5BhztASpROZre_cm-eaEaepL9u6oniQF3HXdrQQPBpqBg7E_txsGyDuCdXfqhK18E1D_7XTyY14AY7m36TcXnjdMI3WYfb9Rm80l37FbSZHtZYeyqcUK",
+   "trecho": "O projeto foi apresentado por um deputado que viveu boa parte da vida dele dentro de um circo, o deputado Tiririca (PR-SP). Câmara dos Deputados - Palácio do Congresso Nacional - Praça dos Três Poderes Brasília - DF - Brasil - CEP 70160-900 CNPJ: 00.530.352/0001-59."
+  },
+  {
+   "title": "Senado reconhece atividade circense como patrimônio cultural - Congresso em Foco",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1TEXBlXgvGqvOFL9p4wts5xhWP4TCmdtj7DIdUONZAoUc62NTWmkFPvpbVcy8DlrCnkJ96QAdbtkxAyfMTcxky-1anJLQAmnIqP4LJ4J7fQ2UW2jxPCYtr3MOCi11l1IVjwIt6azThJy6L0ojLJNtEey6uzn_XOsGGwnrQQR1U3KVuI0fFQgPRpwcTKq9w1lSeF5k6S42qj8Ba3crEO02PMlakqOI59AW",
+   "trecho": "Caso seja aprovado também pelos deputados e sancionado, o projeto consolidará em lei o entendimento de que a atividade circense integra o patrimônio artístico e cultural do país. Elementos como palhaços, números de malabarismo e acrobacias fazem parte do imaginário coletivo e refletem aspectos da vivência e da criatividade popular. O projeto destaca ainda que o circo vai além do entretenimento e pode estimular reflexões sociais por meio do humor, da crítica e da expressão artística."
+  },
+  {
+   "title": "Comissão de Cultura - Reivindicações dos profissionais do circo - 05/07/2021 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU6pZM-wf98pdH_G0hkeXRpQwsWjlnjGK50IFdYHVMr3I0cjyLWRTrf_9wLyukjm3QlvpJ3m0aC8hbzJOhQXPwN9xaBgJYaNMxmY6Kevd6SFrkLwI_ZDfcMZ_Ow5OmfPvPOFDJDcM=",
+   "trecho": "A Comissão de Cultura da Câmara dos Deputados promove audiência pública nesta segunda-feira (5) para discutir as pautas de reivindicações da classe circense brasileira. Local: Anexo II, Plenário 08."
+  }
+ ],
+ "busca_ok": true
+}

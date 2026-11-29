@@ -1,0 +1,21 @@
+{
+ "query": "Datafolha Raquel Lyra 48 João Campos 44 Governo Pernambuco empate técnico margem | Datafolha Raquel Lyra 48 João Campos 44 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Datafolha revela redução da diferença entre Raquel Lyra e João Campos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECXz0IutDM4WpIs8fnWUG5381VKvQ7zXe9CR7AH7ICbzXR851GWU9I5inzMCdyUtr2_8za9Ln7I5YycDTmh2zp-KMzJJVFmyrJXLp9_opwZSXu1C_Q2iwgRUnE-NREiw_RIQyEptNbw2LmDs-5qzEL8kLyL-6eP5uS5xvbbsXfA6E3Jj9Pl3mA3atoLlhp42ZOAMVv_6oeIEUrr93MxQ==",
+   "trecho": "A nova pesquisa Datafolha, divulgada nesta quinta-feira (24), mostra uma redução na diferença entre a governadora Raquel Lyra (PSD) e o ex-prefeito do Recife João Campos (PSB) na disputa pelo Governo de Pernambuco. Raquel aparece com 48% das intenções de voto, enquanto João Campos registra 44%. Com isso, a vantagem da governadora, que era de 5 pontos percentuais no levantamento anterior, caiu para 4 pontos. O resultado configura empate técnico, considerando a margem de erro de 3 pontos percentuais."
+  },
+  {
+   "title": "PSB espalha que pesquisa que deu vantagem a Raquel seria “fake” e ilude seus aliados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgSbKcZwH3BEP0ppkkANBHR7JrMw6-lSVxHtltm9AinfS0rce-WaEOw_5vjj1ksgTLFO3rtxbGqvECbthttozuP99O7s9xXiQKULlD_WsylTbS5S8yN192zMGIVeIeiniU8Tay4j0DgUTJgPjWl71s3SaU2qJgUT-pJRg32ElZZQ0r1p9h4c5TREemtlIVP8tdApkYIMRezcDqpuTYLjBgKwYA9s1znSiF8A==",
+   "trecho": "Nossa equipe de jornalismo investigativo apurou que o boato partiu de setores ligados à campanha de João Campos (PSB), inconformados com a pesquisa do Datafolha que apontou a virada de Raquel sobre o ex-prefeito do Recife por 48% contra 43%. Na verdade, a decisão judicial dizia respeito a um levantamento do Instituto Múltipla, divulgado no último dia 26, e não à pesquisa do Datafolha publicada nesta quinta-feira."
+  },
+  {
+   "title": "Datafolha: Raquel Lyra tem 48% no 1º turno; João Campos, 44% | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1YdwKdF5-lnkYtWwMhpgEVs5f5tSWtOZvHO1whZpQGS0JVK3n8mwVFeHp8QiJU_xH3bebzFb0uJKNtJ6Es-cs_QrWVXCyS2s6Q2PW0pcaR8rrpU_DleDpb01Kp3Et0RAo_SKPJZmBwhj9lIdfLSIrcJdfhW2ssbJhj8PLFWa9gOrNegj7MSC-ALn0UW2D1MrdkBCMxnA4o7s=",
+   "trecho": "A governadora de Pernambuco e candidata à reeleição, Raquel Lyra (PSD), aparece com 48% das intenções de voto, enquanto o ex-prefeito do Recife João Campos (PSB) registra 44%, segundo pesquisa Datafolha divulgada nesta quinta-feira (24). Os dois candidatos estão tecnicamente empatados, considerando a margem de erro de três pontos percentuais, para mais ou para menos."
+  }
+ ],
+ "busca_ok": true
+}

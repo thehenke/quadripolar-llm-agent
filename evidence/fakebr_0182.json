@@ -1,0 +1,36 @@
+{
+ "query": "Pedido prisão preventiva Lula Curitiba Sérgio Moro MP São Paulo falsidade ideológica | Pedido prisão preventiva Lula Curitiba Sérgio Moro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ministério Público de São Paulo pede prisão preventiva de Lula - El País Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMUTI7WKlsrmuX0DHTZ8GoRF4wUdGF6NIwaXw5EJLUYQ5IbTttOo7Y_g_wEj_yzEQFyOXRF3_fcRYvt_7HnadjnTBqM57UrEjVK1oL9TRDgMyC4GNq9MmA7usLRpYIu5GiVg3QDyUXzwkcyZIQ7IOaPlxlfyjH5YP3cvYY1iLNtdz6wI2Bxgg==",
+   "trecho": "Ministério Público de São Paulo pede prisão preemptive do ex-presidente Luiz Inácio Lula da Silva. Os promotores que assinam o pedido, Cassio Conserino, José Carlos Blat e Fernando Henrique Araújo, denunciaram o petista pelos crimes de falsidade ideológica e estelionato, ambos relacionados ao tríplex do edifício Solaris, no Guarujá."
+  },
+  {
+   "title": "MP-SP pede prisão preventiva de Lula no caso do triplex em Guarujá - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERZTGkqN_AyANq-C0OusJN2NZQnOFZTcl_rLgIuPXTSZ_CIlkh1t4A7FckROBR-8RVwBuI0k21m7qwkSxa8qNnnup2rW1gLC-xkz9Ix000XxUWaIrvIPgV5j4PYVmpnxPqvJQwrXaAr5fyBXpfZQu6F7kTT5hQb6Sr11Asf2x_TudqYbam13s4cF5IlxkIKccOC_Zg_e7TnfUabp1fnQmeveTeBlzBYCKDQUMAvvYtX7Y=",
+   "trecho": "O MP diz que a soma de testemunhos e documentos levam à conclusão de que o imóvel era destinado a Lula resultando em dois crimes: falsidade ideológica e lavagem de dinheiro."
+  },
+  {
+   "title": "Ministério Público de SP pede prisão preventiva de Lula - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyzwciYyX1RiMrkPlK9PDFY5c__Q2BrZwquXUU9Z4yPt3vEnZcz1THF-Qj3hwtt35aOvZMT-KWqoDWzc4bL8A_veLPmR4yXqmS_rRk4k0Gqkyl2QeQJP2zHvVzKHnTEl7FuQftv8E1l4x1vliXh7hezIC4b17uh0rWEkQBlvrL0NY0WUVUxXREYRPW6P5P2ON12ZukP1pBSzc=",
+   "trecho": "SÃO PAULO – Após apresentar denúncia contra Luiz Inácio Lula da Silva, sua mulher e seu filho Fábio Luiz Lula da Silva, o Ministério Público de São Paulo pediu a prisão preventiva do ex-presidente nesta quinta-feira (10)."
+  },
+  {
+   "title": "Sérgio Moro pediu a prisão preventiva de Lula após condenação em 2ª instância? Não é verdade! | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ7CMSmIeLz16408OkV5egOwADhqPKkg9FGv8BgY9TfmMq-reBQgmJUYsYnn-7QNZtNYMOkvZPmT3zVZKI6dF7MozJ7cGsSsmbweY0M7yKmXEgTLCq85GCaIAOQM2LaYON4IBCxMpGNW5ZMU4SZ4aYyHK8zoLuGIMJSG6pASFaXD1T3ay7nH6vA_4pXBK6TkF5xZ1Z3Zzb_UFxDJaRLCv0JQ9knypRXxktNy1prJ_TdBsCSjKxA2r1lU2wQPsSZrBobSh",
+   "trecho": "Circula pelas redes sociais uma imagem de um suposto mandado de prisão preventiva contra o ex-presidente Luiz Inácio Lula da Silva. A assessoria da Justiça Federal do Paraná diz que o documento é falso. O juiz Sérgio Moro não pediu a prisão do petista. Trata-se de um boato."
+  },
+  {
+   "title": "É falso o mandado de prisão de Lula assinado por Moro que circula na web - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI_OteGHGsu7I6H4L5fqXWgmnEIryN91eyjnBHoXueIPha8oNv5O0i0TZzrl1dpSOR00owTuZxQh5BqxOGr3g4BVautB0A7NP-ikcWT4rLsZo0E-EbEG-Aedxr3HJuUyK-jHOpfqorJ86Vhcoiwpt_yj0B27cZsOnNzgg74q2JjhhheDOgupkFxIbDImCzd8n0qE61zgyzCxa45xsP9BtqGKSaiWTrRRfukknf51BofLNgUzBkTs3JEWQbWLerQiRKuLCywUxEVYt47R-3aQeen2UYSNrjrs2KkMDZ",
+   "trecho": "Um falso mandado de prisão preventiva do ex-presidente Luiz Inácio Lula da Silva se espalhou pelas redes sociais e aplicativos de mensagens na tarde de sexta-feira (26). O documento adulterado é uma versão bastante fiel de outras ordens de prisão expedidas pela 13ª Vara Federal de Curitiba, onde atua o juiz Sergio Moro, que condenou Lula em primeira instância. A falsa ordem de prisão tem circulado, sobretudo, em grupos de WhatsApp. O próprio juiz Moro determinou nesta sexta ..."
+  },
+  {
+   "title": "Justiça desmente suposto mandado de prisão de Moro contra Lula - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC4OEKqKXzH6veP8FBXcU51xFxtYY__089yTiu9LFCSYlGOZqGn9Vbzbjeu2kfFeTgepgvvU2PM4KfCy4c5_YoE72yG5qzYkN1Rs-wmOUoN6bfbpeOefLTEufwkt_gmJQIPYu6-45_9Il9K1LF0t7ml9x9meXL-2sUpkctSxIJJd71MX8sW5gjiDSCHly62T3mxhs84yug11Wz80an",
+   "trecho": "Não se tratando de acusado perigoso, em sentido físico, deve ser evitado o uso de algemas, salvo se verificada a necessidade para fins de garantia dos executores da prisão e condutores do preso”, descreve a “peça”. A justificativa para a detenção de Lula presente na fake news é a “decisão proferida em 24/01/2018”, no ..."
+  }
+ ],
+ "busca_ok": true
+}

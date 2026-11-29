@@ -1,0 +1,26 @@
+{
+ "query": "notícia falsa presidente PT sugere fim Bolsa Família 2017 | notícia falsa presidente PT sugere fim Bolsa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que governo Lula tenha apresentado proposta para acabar com o Bolsa Família",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlTEG1h5bLq-gU-A6yMhoaoZajnjzeiMc5qC4sPK31x9g8itYH6mh1UDFS4hASqEqGbMssJihs7e-pE9i4g2_dWPlL6FEkNKddcHt3lDWpap5z320CaEXTGlqetKYePmRhJjMCQtbtuPUMTuzsuFP5D6yPyV_rxFi7Va8LV8j0YcZ73c33wvk=",
+   "trecho": "É falso um vídeo que viralizou no Instagram afirmando que o presidente eleito Luiz Inácio Lula da Silva (PT) teria acabado com o Bolsa Família. O conteúdo retira de contexto o trecho de uma fala do vice-presidente eleito Geraldo Alckmin (PSB) durante uma entrevista coletiva no dia 16 de novembro sobre a PEC da Transição. Alckmin dizia que a proposta era excluir o Bolsa Família da regra do teto de gastos, e não acabar com o programa."
+  },
+  {
+   "title": "É fake que o governo Lula vai acabar com o Bolsa Família - Jornal O Sul",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElC8zMOEh2RXMYnRp8n9OrS2ARKoQd6et7BcJSqJTjJiQQMYEx6LAdSxuskwZo4kJMPKcPlyhszH61EQFge4h4aV8aKK4BIrCF9ZQU8WephB7G_9jsP9bHdKkWa8iF4Uz-_cqiWgfaibvzgS_Gf9cibD-nDH1v6mSHl_B5ISJziZ49gwvenMgPwjHCqg==",
+   "trecho": "Circula nas redes sociais uma publicação dizendo que o governo do presidente Luiz Inácio Lula da Silva irá encerrar o programa Bolsa Família. Trata-se de uma fake news. Publicado no dia 9 de dezembro no X (antigo Twitter), onde teve mais de 23,5 mil visualizações, o post compartilha um vídeo…"
+  },
+  {
+   "title": "Vídeo distorce reportagem antiga para dizer que governo do PT vai acabar com Bolsa Família - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa8fx7QJU9L2kIgm_2bdoYp0VKw1xGkFpiaajA3WcoWlLM3guNsN_DG3mAj2KFOCZc9gUm07XM21EygjzLnLInCFoeBllfnLM11dl2zscIJwKCqT1nVFq1UzUOkxV20rPhY1gm2jAfFbxMircy3WvvPKvjOOu8lUwn9amdvymY04o6Upv0mnU9dwxJWx_AprKPb8bvgIuFH0pl8AvM5eSyLjXCe15KCeRjB_9r4hdYhabnxG5hmuFWWw20MYF4Y8vzSKs=",
+   "trecho": "Matéria do Jornal Nacional de novembro do ano passado falava sobre impasse a respeito do tempo em que benefício ficaria fora do teto de gastos; Bolsa Família foi relançado no início de 2023 com valor de R$ 600."
+  },
+  {
+   "title": "É #FAKE que Lula tenha confirmado corte de R$ 10 bilhões no Bolsa Família - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgsnJ4Y2TtX-N9kdbKh_ly0k6LZWqlsbYdGx6s6aDCIwcUp3e4Xoz_KbE2frCexAZ4AREtREWra17jQj3gNBhTJdeMQJaAtVX3_6xJcoX9SetLxbOKABJMucfhVFYS4OhyPm2pTR5TBrXArU5GyECUDTv8gPdSD9_3Zeh7NnlFuanmGZSnczVKItvUBrdw9LuD7QY2GzBXux7Z5xJQii0mT0aAWnFk1gfkx037yV7Qp6IVcTIOCy94J38unOA=",
+   "trecho": "Notícia falsa distorce trecho do Jornal Nacional em 2015, durante o segundo mandato de Dilma Rousseff. É #FAKE que Lula tenha confirmado corte de R$ 10 bilhões no Bolsa Família | G1."
+  }
+ ],
+ "busca_ok": true
+}

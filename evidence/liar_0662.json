@@ -1,0 +1,36 @@
+{
+ "query": "Obama 540000 black Americans supporters job losses unemployment | Obama 540000 black Americans supporters job losses fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "New Jersey Tea Party blames Barack Obama for unemployment of 540000 blacks since January 2009 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTZM77sOG_HF5UBJhkazfDipOLvaVVb0FFcXEJwW2DzL6DPpYriWUPD5za6dz8WRdE8f_s5izFE4wDyJGp8Rn_NHvkKACDM6Hz0RBTSJU7hFLm9APHRpmqWVNhipTYHTQ0yI98I3NW6npSiw3ylwZQ1i8mbqNdgsqtErG1wjvGFC5iMSee3f62OUxoADY8-br5KXHAnKE2L79of4KEkHt_mh0br2sRZNsX4fWEfdEN6A==",
+   "trecho": "“Since Obama took office, a net of 540,000 additional black Americans – Obama's strongest supporters – have lost their jobs,” the Tea Party retweeted to its followers on Sept. 2. The original tweet came from Ken Gardner, a junior fellow for The Right Sphere, a conservative website, and was retweeted by Jeff M. Weingarten, president of Morristown Tea Party Organization. Turns out the unemployment statistic in the tweet is accurate, but blaming the president is less clear. The number of employed blacks dropped by 540,000 people from January 2009 through August 2011, according to the U.S. Bureau of Labor Statistics in Washington, DC."
+  },
+  {
+   "title": "Obamanomics victimizes president's biggest supporters most - The Heritage Foundation",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXtI-2KLKsebZGSspr9_0zDjHC4ayFrvFrrMbUIfKfT12cf9tfsQW7o_N06sBC-VoDdT-pl2C_4ygijv4cLZ5Cx2V9lgkL15OzwRdVtSR40ru-kJkMRmrnJNrSOBaP_glUJxQOsglpyM3u6B0BSAEmyJ-qnvn6m9RFHsL8LFtW-GcWe5EER_tZxz-SU9swZuUQqp11DzNqQ38RPqCD",
+   "trecho": "The demographic groups that voted most heavily for Barack Obama in 2012 have suffered the most from this president's economic policies. The highest jobless rates by far are for key components of the Obama voter bloc: blacks (11.4 percent), Hispanics (7.8 percent), those with less than a high-school diploma (9.6 percent)."
+  },
+  {
+   "title": "Obama's Bad News for Blacks | Cato Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDfBsGCJOo8TLPsSdUBD2MUV4fLa0njpYLLfEPHUL_A3c9QIh7K8TGoC2eflqAJDnL8MNyQVRdkK2LnRHbmlurLiXp0AUcr4THRQwQIC9mej68PBvDWakWYwkSPozPbf4q7uBJb_KRzxbYUXb3zv30",
+   "trecho": "The increase in unemployment rates has been far worse for blacks under Mr. Obama than for whites and Hispanics. Under Reagan, adult black unemployment fell by 20 percent, but under Mr. Obama, it has increased by 42 percent. Black teenage unemployment fell by 16 percent under Reagan, but has risen by 56 percent under Mr. Obama."
+  },
+  {
+   "title": "New Jersey Tea Party blames Barack Obama for unemployment of 540000 blacks since January 2009 - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBnIX_OEBZCzD2MLFRB2vEZALP2E-RhFblWC7A7BKUzJMIwjDXSH1btYnHHcSuGkaPYm6sdEddPchzD__DFhIpOXR7H2ZoIogvSJ0KvX6Ya6RVimocalg8qmPHgHAOkMa_Ii13jcbRDL6UFt3zSa7i60tKME1K7SHep-fdqVtOobX8mpPBhbsJClpQO2rDpemUlJbDsA7sNTj7KiSOXIoM2VroW72BOqi6kcij9a3ohS4=",
+   "trecho": "A New Jersey Tea Party tweet claimed that “Since Obama took office, a net of 540,000 additional black Americans – Obama's strongest supporters – have lost their jobs.” PolitiFact found that the number of employed blacks did drop by 540,000 from January 2009 through August 2011, according to the U.S. Bureau of Labor Statistics, but noted that blaming the president solely for this job loss was less clear due to various contributing factors, including the recession."
+  },
+  {
+   "title": "FACT CHECK: White House Apologizes For False Claim About African-American Jobs",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKgBLYVTSMGWT1ftxjtWEau9GGLrUEMOAJNolxwYjR9i4ALb5QT2bNfAxC459cSmlZNJgDcIggHaDqbNwZ9mETI2qdcCkG_ufOc18md3XnvXSuHllOAdZ40uZU2sVG-sJj8v7-UERlc7ePD2i4v1eiGxuV67_9DKWVoMgkfwO9TByudrL4MkNOzZyqEnaVpfGzXecN0TvBrRBDR6K5je0pc6JwTUClnKo=",
+   "trecho": "This article discusses a false claim made by White House press secretary Sarah Sanders in 2018, who stated that President Obama had only created 195,000 jobs for African-Americans during his eight years in office, compared to President Trump's 700,000 in a year and a half. The article debunks this, stating that the Bureau of Labor Statistics shows 2.9 million more African-Americans working when Obama left office than when he was sworn in."
+  },
+  {
+   "title": "White House admits error for false claim on black employment - AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2yqBFzdPQjn8DsOCzcCtA3sqUu_PQAef_af_iM7fRw6HhKVUFmNqhy2O3KUXXzHRnsZdOJH8qXYvRM14XONM6_YjBVjQC6oBGt403hM--D9_swLig9qzNTxVxKqqiLIhQqtYfDHIR8QgeMytPWv2cUpAyErls",
+   "trecho": "The White House acknowledged an error in a false claim made by press secretary Sarah Huckabee Sanders regarding job creation for African-Americans under President Obama. Sanders had incorrectly stated that Obama created only 195,000 jobs for African-Americans, while official statistics show that the U.S. economy actually added about 3 million jobs for black workers during Obama's tenure."
+  }
+ ],
+ "busca_ok": true
+}

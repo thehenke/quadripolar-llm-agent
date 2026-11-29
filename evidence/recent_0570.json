@@ -1,0 +1,21 @@
+{
+ "query": "conta de luz bandeira verde Aneel chuvas Sul Sudeste usinas hidrelétricas | conta de luz bandeira verde Aneel chuvas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Conta de energia terá bandeira verde em outubro, sem cobrança adicional, diz Aneel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqfk6lvDhHcF-5yH2X_yaeIYEn2Nn0dTYBV4_T0IUkBGjWj0xt4mmHaXFSWXqHs-k8stO-yg0-skCBnPcOTKHXFoesIuYDkM28Iqb-9yy8kLAHtjH83uE-WNVNlB0osAsNTSxWWkX2nBz8I1DN465Zg8ijfq264Uy8JRIth7u-uK133-_LSu1IXGaEtFrRIG8R1nrL-Cgni6ezUQN4Fftm62IU8N9jCZWSGBJpeQ0kiQg5Zw==",
+   "trecho": "A Agência Nacional de Energia Elétrica (Aneel) informou nesta sexta-feira que a bandeira tarifária para o próximo mês será verde, sem custo extra na conta de energia dos consumidores, após várias regiões do país receberem chuvas volumosas em setembro."
+  },
+  {
+   "title": "Aneel confirma bandeira verde em outubro e contas de luz terão alívio depois de 5 meses",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8bS6huLFqBAGil6IjJEtpSHTAsC37bVfaLYtZ53S8EBYt_Kjj8kXf4AAwc6cu8CNWpsjHSGliphGEZcD7TAmwQQ_bxMiVuAhdYZ061orol9xY8Ikv49J2w7E7JaQpIt0bWdADRQUqNzoqN7N6fJtokWq6I5zfs93933P79f6jf7BFx5aWEeyu9MCq6T0s0IT6Dj7xzOcS-zxbK9Gmu7HsG6pNmOCkqpZY0II9IE0DMP4zlzY=",
+   "trecho": "A Agência Nacional de Energia Elétrica (Aneel) confirmou nesta sexta-feira, 25, que a bandeira tarifária de outubro será verde. Com isso, as contas de luz não terão custo extra no próximo mês, depois de cinco meses consecutivos de bandeira amarela, que acrescenta R$ 1,885 a cada 100 quilowatts-hora consumidos."
+  },
+  {
+   "title": "Aneel aciona bandeira verde em outubro, e conta de luz não terá custo extra - Bem Paraná",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIl5n4NF21drJnLlbIwGKIX7TzbmBjlzz5kMXjz9obYISI0IX-Xg1gSLVqrzOFBDQ9chN9mIXq0W-xvT4JaLl5p5zz_gTb5BXI5H2eM-DtcdapT8bnCEmkFtEGR43nLUNlbMvtEsEazsp1EGRraLcceFTTYV-jP4MCXz6gcA9KrckBkPIMTd3EFW6-7ZmWBgS_uLjasLDoQGMnZqez74l9vocZ8zSg16japzkaaKg0mRPVevk=",
+   "trecho": "A Aneel (Agência Nacional de Energia Elétrica) informou nesta sexta-feira (25), que a bandeira tarifária será verde em outubro. Isso significa que a conta de luz não terá custo extra pela primeira vez após cinco meses de bandeira amarela."
+  }
+ ],
+ "busca_ok": true
+}

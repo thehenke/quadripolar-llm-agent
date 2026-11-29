@@ -1,0 +1,36 @@
+{
+ "query": "alunos 15 anos Brasil contas simples MEC relatório matemática conversão moeda comparação | alunos 15 anos Brasil contas simples MEC é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra Pisa - Iede",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyT-5KHhAp_-3eIAsPZ9fR2d-Ror-LQaKjyOzqrquZZOfltmJjV5OZnWVG-qaI5UYrFNIcg9VrOAHXd8OPHDjakbN9Q4Rg_lQaWVu5c0xDG1hQl5kv-2RSs7tjdd-rhqWfTnWd9FzroU1Km3lRmE3XwSu_R0gWPEwbIjGwZ63F2ETJbSxR6Z9OB8loVs2e719YpBFkcpVz40y9GSUGHb_gXIcenV2LD13Bh2OIzWxfNS6-OOHNWL8nhnks5KRsn-VMn9Q_",
+   "trecho": "Entre os alunos brasileiros de 15 anos (ou seja, que acabaram de cursar o ensino fundamental II), 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13;; comparar as distâncias percorridas por um carro em dois caminhos diferentes."
+  },
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra Pisa - Olhar Alerta",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJo8gmiUBJTqDJShU1ScRj6r5zktJSRZjd6_fFcnZIphYCH5DPrMl8pIh1QLt9KN6q_OBEciOwqn6ieMIwZkH0EeXJBdbA-3Zi2Ofss89G0FVHNgbxXWJtnB4QqTeOs720eBwfSEa7kZvbq4uelsD4m7n5iwW7q1qgnH9kSIDjACIwBebZhiayVv1djMEQ2PtF4fw2mPaIglREGnEdvGc4ielKcIaLLNqdczYXwJKYV8rhysM5GAvyOi5p-AqC64e3o8q5eZ4XkLw=",
+   "trecho": "Entre os alunos brasileiros de 15 anos (ou seja, que acabaram de cursar o ensino fundamental II), 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13;; comparar as distâncias percorridas por um carro em dois caminhos diferentes."
+  },
+  {
+   "title": "Justiça proíbe governo Tarcísio de contratar professores temporários - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfqfUodBnY9JTmj_KUnK-Mb7alx9qku0Tdjdk65BaLiaUhtlZ9TfHklP9Dl9fRZ18sT7xG-bHl6P0Uf4xsIiWeNmEXuaymz9tlFbSmV0tbp3NUZhg6OYwlxLEE_5hd67pBjM8ADXdMbGHshQ34dPkrO2_7H5NiE6YA_yrNokVvI2vGWcaPAumRtMYi0ybcO1a0CG5sMhJXCKn216Q4ykjeSFDnp37muQU_J5UG1N5-zgpukg==",
+   "trecho": "A cada três anos, mede o desempenho de estudantes de 15 anos em matemática, leitura e ciências. Design sem nome (1).png. Deslizar 3 de 16. Design sem nome (1).png ... simples do cotidiano, comparar rotas ou converter preços para outra moeda."
+  },
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra Pisa - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs5YLreqi8x14JfzXgS0HYtuj_IRsU67YBgQUXWwMHCuStfp02GrcJWPxa3_TgRezOm7uJca8RSoOg-uX1-nI2_Py-xBwt1uNw6SDpiJXIVqZSYjYbSCgc8DPYvE-11N2b8UU1TLpHD7K8mygtkPgEa0RCNmaHFoL377Q4wiB9EKAkVMXBwtajWLIGl8HdnV6ZLd1eeDtRH66qKsrS8jg4bObVOCxfkzCFm5lV1v5IyWDn6km-fOLsZKeMRRXWxE8lqAXINVs=",
+   "trecho": "(September 08 2026) Entre os alunos brasileiros de 15 anos (ou seja, que acabaram de cursar o ensino fundamental II), 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13; comparar as distâncias percorridas por um carro em dois caminhos diferentes."
+  },
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra Pisa - Iede",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1zOWaifEM5T6tkNfV2T2r5FBmhOR--ckbpK-3Q2e1gHtPPxLDKwPYJVLbI0iJcfJw9vvT0pNStfHWwiMGeCHUNTpNaFPoH3oClBJ5PHIjv-zCOqgymMot0ExqlvxHIpG-JM4fhJahCSE7IXu0OfqrQU7AHxV68Lt80Pq2Ng6M6YRbiCQ52oYORJ6ABO0FLsNBl6HaG8FP_gukiVOW4HyBrUCkAMsRk4uP_ZhthMdb6y0BkZ920UvyfJ4xDbYklVXGnLIkXQ==",
+   "trecho": "(September 08 2026) Entre os alunos brasileiros de 15 anos (ou seja, que acabaram de cursar o ensino fundamental II), 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13;; comparar as distâncias percorridas por um carro em dois caminhos diferentes. A análise faz parte do Programa Internacional de Avaliação de Estudantes 2025 (Pisa, em inglês), cujos resultados foram divulgados nesta terça-feira (8), analisando dados de 91 países."
+  },
+  {
+   "title": "7 em cada 10 alunos de 15 anos no Brasil não sabem fazer contas de matemática simples, mostra dados do Pisa | INFOSAJ",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn9AKhE7bvzQ643VJwzsSetOHJtxbJ6WD1kAvPCPcB7NmkQDr6nZgArwp8X1QuJapzCygBo80UOHP6gPgFS7sJg5MRN5RCg_u8Sw_HRlVk7qogxIzAHD-cIn_vKGZT8dTpl8mZZP7HDo1rKs56l9RMYNEisFltdM8AFDnnuV2R-1ECza5rE6A3AqIE0vthGASmsZbx7f0aUIrd2z3-aqjheInU__c3Vgqj2rX_pdvtdkPwMRY=",
+   "trecho": "(September 10 2026) Entre os alunos brasileiros de 15 anos (ou seja, que acabaram de cursar o ensino fundamental II), 7 em cada 10 não conseguem fazer contas simples de matemática, como: fazer uma multiplicação para converter moedas: dizer, por exemplo, quantos reais equivalem a 2 dólares, sabendo que 1 dólar = R$ 5,13;; comparar as distâncias percorridas por um carro em dois caminhos diferentes. A análise faz parte do Programa Internacional de Avaliação de Estudantes 2025 (Pisa, em inglês), cujos resultados foram divulgados nesta terça-feira (8), analisando dados de 91 países."
+  }
+ ],
+ "busca_ok": true
+}

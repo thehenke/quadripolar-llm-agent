@@ -1,0 +1,21 @@
+{
+ "query": "previsão tempo São Paulo sol nuvens névoa clima temperaturas chuva | previsão tempo São Paulo sol nuvens névoa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Previsão do tempo hoje para São Paulo (SP): dia de sol com algumas nuvens e névoa ao amanhecer; noite de céu limpo | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-pYw_ZG-RMfFRSweZczJcAbHNyJSR9WFy-xsFaLMG9sKfS--BI-2QuR-Sj-1wS8gH5skkS3VLfQ01li2gbBQpK0jxcGfneTEf43l-GS0DcU5PRsTsYjYb6EmGMpFUc781U-MKNscMi3znu8SUC2XdEyUhYeZECTq-QhEbTS9nxM15J8OFKDNqzMR1OjyaFLbql0hknvK0NDbVoSGaHevdE9p9WI4g8r0gYupCg84SZS28wliSZTcucOczxuJBti7D5EO0SI_lVGf2B8neCRMt4IoKTP6xQHc9b6mnghTCQ0rS1iBED3XZWqVvZLTWweyxeoh7Hbrt2DDScXO-4w==",
+   "trecho": "(September 03 2026) Previsão do tempo hoje para São Paulo (SP): dia de sol com algumas nuvens e névoa ao amanhecer; noite de céu limpo."
+  },
+  {
+   "title": "São Paulo amanhece sob neblina densa, mas temperatura deve subir ao longo do dia; veja a previsão - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_Vyeiza-QKrlDaHEelcQfhp_YxzJodaj2zyaWsM55jxQbRLKsOteaH1vpu1ehLaoW7AuZ9S05pHRkbdLKideftVA2qKCfnsGwl5DXxvMOEYIU7KHSV6FFeo8RmeN-t93arriMgpUkve61FjtRwXzfFO7_1YTF9HZsoOb2oxqb5pUq6gXSOkSwh1N9L7vCU6B5x-5q3AFkvTXLqimf6eEArvSK-pcwu7Jw2C7oA==",
+   "trecho": "(March 14 2026) São Paulo amanhece sob neblina densa, mas temperatura deve subir ao longo do dia; veja a previsão. ... (March 14 2026) A previsão da Climatempo já indicava a possibilidade de nevoeiro durante a madrugada. O fenômeno, popularmente conhecido como neblina, representa a condensação do ar próximo do solo, onde gotículas de água extremamente pequenas ficam em suspensão. ... (March 14 2026) Na capital paulista, pode ocorrer nevoeiro novamente na madrugada de domingo, 15, segundo a Climatempo. Ao longo do dia, o sol deve aparecer entre nuvens e a temperatura tende a aumentar."
+  },
+  {
+   "title": "Weather information for Sao Paulo, BR",
+   "url": "https://www.google.com/search?q=weather+in+Sao Paulo,+BR",
+   "trecho": "Se você estiver com problemas para acessar a Pesquisa Google, clique aqui ou envie um feedback ."
+  }
+ ],
+ "busca_ok": true
+}

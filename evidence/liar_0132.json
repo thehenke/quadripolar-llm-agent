@@ -1,0 +1,21 @@
+{
+ "query": "Switzerland government issues household gun lowest gun related crime rate | Switzerland government issues household gun lowest gun fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Facebook posting says the gun-rich Swiss have the lowest firearm crime rate in the civilized world - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU-bfcRBLHFtJkNjtaHvaGThTgf9q6ooL5KriGlgMdpWOTUiZNgsyRrKOkdRuDjMu4hYr00kiOJNFjBANPnU0oIeTNRuS9u88IJd89OpBJd4jeAhbCFNM1JJMAvpjF6z4p9ZTL5MGn3JkSyMyNUdpxXjOK7lKJfaXWqHVWkJ6O3Usno1QmxSyY5mQckrbTDrV8ZL0tXe4tP6uwXx_06Js4aaQ4S2hLwDubdA8=",
+   "trecho": "(January 06 2013) \"Switzerland (where the government) issues every household a gun . . . has the lowest gun related crime rate of any civilized country in the world!!!\" ... (January 06 2013) The Swiss government doesn't hand out a gun to every household. It requires nearly every able-bodied young male adult to serve in the citizen militia, where they are issued a military rifle. ... (January 06 2013) To say that the country has the lowest gun related crime rate is not true for homicide, according to the few studies of crime in various countries that includes data on gun use. It's also not true that Switzerland has the lowest crime rate, whether or not guns are involved."
+  },
+  {
+   "title": "Switzerland Forces Every Male Citizen To Own A Military Rifle By Law - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUz3VQU6hIAVzPAsFkHxLSk1G-0xMt52YNNAsa0ET0CHcx6zqARr6ytcc0QZLnKmitgJk00_gnOp4aPsiXwPwwQy6V_uPwA26_VecGyWrc2S2y6LzBAc5k7LTETyNTq3MXhY-oPoK91DwilN5xO0sQpu84JWU3w1QAG0o2XMFi6_B6A_OWojLQrfzrdjj-N5iN",
+   "trecho": "(July 27 2026) This Country Forces Every Citizen To Own A Gun — By Law Switzerland forces every male citizen to own a military rifle by law — the government issues the gun and ammunition. Yet Switzerland has one of the lowest gun crime rates on earth. Compare that to America. Same gun, different culture, completely different result."
+  },
+  {
+   "title": "Switzerland has a stunningly high rate of gun ownership — here's why it doesn't have mass shootings - Business Insider",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG46dOLs7TWYOmmA0t81d6EFOP1U6bjn78frl7KbDSvEK_n1pkyR2StAUKAihdY7e8glKUZrOljsVAyyZrdDTEQaqqADDL5xCqOobtkeAR5eJKYScnqG1Pswu8vfbKdtD-BH-6jlN5zg2ToL5m0_IERRcjNRkfV02sRlX51lMolJgqoDxxduu53UWk=",
+   "trecho": "(October 26 2023) Around the world, stronger gun laws have been linked to fewer gun deaths. That has been the case in Switzerland, too. ... (October 26 2023) As of 2015, the Swiss estimated that only about 11% of citizens kept their military-issued gun at home. ... (October 26 2023) Switzerland still has one of the highest rates of gun violence in Europe, and suicides account for most gun deaths in the country."
+  }
+ ],
+ "busca_ok": true
+}

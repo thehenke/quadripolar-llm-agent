@@ -1,0 +1,21 @@
+{
+ "query": "David Wu Oregon unemployment rate above national average 137 months | David Wu Oregon unemployment rate above national fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rob Cornilles attacks David Wu over Oregon's high unemployment rate - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr3gaBumyvGENTlrD8lhOI47cqh1jHaX3k5Kc6e6QgshLOMH3WWacc7hnxLhKXfnmdFLK9lVV0LL6f_ypw4npDjQqZXX-Wc6hg_RPj2qUQnCfFCV_3niMPoseQuAvcXChKWnrBSLpBkvkXdqroBYGo8gZXrKjfUXjlgwY7Ats8mJ49UU10MFyUpTEmndtLjIxI5QZFlaF7K3h2I2T6t1mTtjJgdfC4tqAZDQ==",
+   "trecho": "(October 14 1010) First District congressional challenger Rob Cornilles, the Tualatin Republican taking on veteran Democrat David Wu, has his own views on the matter. “For each and every one of the 137 months that David Wu has been in Congress,” Cornilles' statement in The Oregonian's Voter Guide asserts, “Oregon's unemployment rate has been above the national average. We deserve better!” The basis of Cornilles' claim appears to be that policies and practices endorsed by Wu have have led to higher joblessness here than elsewhere for the past 137 months, or 11.5 years. ... And on the 137-month claim, Cornilles is also correct."
+  },
+  {
+   "title": "Has Oregon's unemployment rate been above the national average for the past 17 years?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZzMdyTue4iNfrWc5-aFWGXxcq7LmrydhbQZKZvmbvuwT5NQQbb1grnIOnS57FtEEabGYgKaLbhfxSYkbe_gZ3oVrLf_FejuGtsncyAX0Re-aIyn9L_UkfqBB890kC7R8sMvCRuAQXY973M3kfM_uLTZ01M0SuSGhpylXrQDg5dSPLOVNpCCH0sJBcD7kl6zBbwXVXE-2wAlMchdIOQPLTq0IIqY4oYdCQng-9Sw==",
+   "trecho": "(August 04 2014) The claim: Republican gubernatorial challenger Rep. Dennis Richardson, in a recent debate with incumbent Democratic Gov. John Kitzhaber, said Oregon's economy has lagged behind the nation's for years. “It's been 17 years that we've had unemployment higher than the national average in Oregon,” said Richardson, a state representative from Central Point. ... So it's actually been 18 years since Oregon's jobless rate was lower than the national average, he said."
+  },
+  {
+   "title": "David Wu - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn1-wsqhXq2MGo9PNJ-3MkiF95QhCui0dQ4yumlRbsJkp8z-csQtH6GOyvtdCUaoWOpUi4iJSpWc2UIdXnk7_VMlNRxZHGOdQTxoTJzWNo69fe5VcbirGbtsx_ubd3wSNI",
+   "trecho": "David Wu (born April 8, 1955) is an American politician who served as the U.S. representative for Oregon's 1st congressional district from 1999 to 2011. He is a member of the Democratic Party."
+  }
+ ],
+ "busca_ok": true
+}

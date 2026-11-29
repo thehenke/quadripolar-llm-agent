@@ -1,0 +1,21 @@
+{
+ "query": "morte pioneira ensino arquitetura USP fechamento curso design desenho industrial | morte pioneira ensino arquitetura USP fechamento curso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mortes: Pioneira no ensino, foi referência feminina na arquitetura - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHhMPiCKTFiNKTq7PM8e1vXIosmj1NYeS9a-nLghKVK_xPG6IjgpumqgDB8nCmX8PdFv-0IW-VQ6J5_TO3HQCMSWO4oCGJPDAb2q0ISxRnQ1S3xHOtldu5LUhdP3kas9FXxhH9-1lVXLANbBUhNGEVKqHZ-WILQkIOHdgnpgIEmIeyJyBQ93ljr579bm53Fxnk9_q1CfjlSF-6s5jz8U5lRuaGC0Ic82p1fKfq3WUgPtU=",
+   "trecho": "Marlene Picarelli é da primeira geração dos professores de desenho industrial da USP, que deu origem ao curso de design. ... Foi pioneira e referência feminina na arquitetura - 25/09/2026 - Cotidiano - Folha."
+  },
+  {
+   "title": "Professor Emérito da USP, Julio Katinsky deixa legado para a arquitetura moderna brasileira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYTmb4rIWgIjJFOJUTji-O0rLieLE5iDQ-gEuCwUKmpA336CUNQzg5wY-dJtlsCp-oqtpg0JzJQga7ZUxSCLcJx2Smcz138YZRf7GHF2Rs51yFJ6Uj-2__CuT0p0d3bIFfr3KD-M5X5rvq8gp25a10v7bm3iWNw2D4nUL1CdBR6Pr9Gm8FEEPhQG9itqhJLkO_2_Rt2ngoYygol5GawYBpJ6l545I5kNSQ790ScXEFwrlKXSkthekH5A=",
+   "trecho": "Professor Emérito da Faculdade de Arquitetura e Urbanismo e de Design da USP, Julio Katinsky morreu aos 94 anos e deixa legado de mais de 70 anos dedicados à arquitetura, ao ensino e à pesquisa."
+  },
+  {
+   "title": "Julio Roberto Katinsky (1932 - 2026) - Mortes: Professor da USP por 60 anos, recebeu 'discípulos' até os últimos dias e tinha gosto pelo estudo - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJKvoO51QDm1Yb9Bz2j4CEBrYWeW3ICpK8jG8PSjHtUKVJKrmKMchOJxNwlRf-Nl5MBJFf2rnFP6nAe2jYmxhZ90d4zY8jenU1DIB6t_2SiY-gVXxAXjUU5HF8a-wXjvpwN1zngIDwE3U2PUvOJmIrT5JJMYhxTK88YjyzZ1iB1yOzyfQUUqYAMU2UCObVALUtYtP8WLkFEEnSFdIBpeecwmBJAl63oFACSyq9Ho8LueWPRs4dDw-fZiyMrL0OqNGSQlCxdXBH3FrIlHHFpG0npLfYzjJE=",
+   "trecho": "O pesquisador passou a se identificar como designer somente depois dos 90 anos, contudo, mesmo com peças criadas desde os anos 1960. ... Marlene Picarelli (1932-2026) Mortes: Pioneira no ensino, foi referência feminina na arquitetura."
+  }
+ ],
+ "busca_ok": true
+}

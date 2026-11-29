@@ -1,0 +1,21 @@
+{
+ "query": "Anvisa proíbe medicamento esclerose múltipla falha fabricação indústria recolhimento produtos | Anvisa proíbe medicamento esclerose múltipla falha fabricação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Anvisa proíbe lotes de medicamentos para esclerose múltipla - Bem Paraná",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcYdD9sd8JXpdsOo11rQeNnIcgJSsT5POAiRPazukugvGWgO5LY2NGkE6EIaHj1t9pBdV08dl3mS2GkXSwAzMTEeGksoZnWk4si7EufKOx8cdLcc9TPvv9m-sgF-OA5HHZb4JDHyujeeobRDezdGWoxZgtf8JwzRZllbBCSQP-haKFEzEP8iM=",
+   "trecho": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de dois lotes do medicamento Ocrevus (ocrelizumabe) 300 mg/10 ml, utilizados para tratamento de esclerose múltipla. Os lotes H7953B14 e H7953B06 foram proibidos devido à distribuição irregular pela Laf Med Distribuidora de Medicamentos e Materiais Hospitalares Ltda., uma empresa não autorizada a atuar no mercado farmacêutico brasileiro. Embora os produtos tenham sido regularmente fabricados pela empresa detentora do registro, esses lotes eram destinados a outros países, e não é possível garantir as condições sanitárias durante a distribuição irregular até o Brasil. A Anvisa também informou que a Laf Med já havia sido autuada por distribuição de medicamentos falsificados."
+  },
+  {
+   "title": "Anvisa proíbe lotes irregulares de medicamento para esclerose múltipla - Folha Vitória",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPr_g7FNBashql82CMqO7Mv5z0H60pwBeR9Eon05wvP7sAsUSX6MA36WLyh1_-fqpFwWqo62a9X-zZaVRNcM0IOnh3TGv4ddnHJYy1uuvi16wfL3i-G9RQqLAi48MR1kgtOOGE9BfqtyT05jqP-biqGjj4eDJBY6Y-A875Nrxf1d1n7Hu5ozdwwOtTd7mZuRngxKCEvlSOEooYYoFCFVROvz8LZ22IYg=",
+   "trecho": "A Anvisa proibiu lotes irregulares do medicamento Ocrevus para esclerose múltipla, que foram importados de forma irregular e não podem ser vendidos, transportados ou armazenados. A Laf Med, distribuidora envolvida, já havia sido autuada pela distribuição de medicamentos falsificados. A medida consta na Resolução 3.751/2026."
+  },
+  {
+   "title": "Notícias - Portal Cantu",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgnn34cXSIrhSAhNTVTw7fzwOldl2pBibhnY9-MsBpeDQXwOCOMf16-OGnRFqtTpiEiGy-SHTxdRu4n2RdXlob3a372RmjKcfbXiUkg2D4RCw5LrpNg_d9SyJbwlJJxti1c377Qzs3AL0cQs8O6xhsFBof",
+   "trecho": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de dois lotes (H7953B14 e H7953B06) do medicamento Ocrevus (ocrelizumabe) 300 mg/10 ml, usado para esclerose múltipla. A proibição se deu porque os produtos foram distribuídos pela Laf Med Distribuidora de Medicamentos e Materiais Hospitalares Ltda., que não possui autorização para atuar no mercado farmacêutico brasileiro. Apesar de terem sido fabricados regularmente pela empresa detentora do registro, os lotes eram destinados a outros países, levantando preocupações sobre a manutenção das condições sanitárias."
+  }
+ ],
+ "busca_ok": true
+}

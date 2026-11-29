@@ -1,0 +1,21 @@
+{
+ "query": "Coreia do Norte submarino USS Michigan transformar sucata exercícios USS Carl Vinson | Coreia do Norte submarino USS Michigan transformar é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "A nuclear-powered submarine is joining the USS Carl Vinson near North Korea as tensions flare - Business Insider",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG43CxhIlxCNnnsAF-eXovvnzaaP4UMF2gTXpC_PFSJOMQcqJKsd8P-uVyZXlcytuWxoa8L8onfroxrfjX181Ui6RStwAXQAYc5SPlRh9KGUTlFNBmyXWtCtU_Bcx7uLwO4npyjzfmxzCklBedS-_ojNxtvUo1RQ4X0iPqxuT05vhd9kSH4VMyWnjGNGm76ycmrvVobdCsU",
+   "trecho": "The USS Michigan, a nuclear-powered submarine armed with Guided to Tomohawk Cruise Missiles, will join the USS Carl Vinson aircraft carrier off the Korean Peninsula, UPI reports. The Michigan, which is armed with more than 150 Tomahawks, should arrive in the area on Tuesday, the same day that North Korea will commemorate the 85th anniversary of the founding of its army. The Vinson is also expected to be in the area sometime this week. Some North Korea watchers speculate that the Kim regime may use this occasion to test a nuclear device, which experts say they could do at any time."
+  },
+  {
+   "title": "Submarino nuclear dos EUA realiza exercícios com Marinha sul-coreana, diz mídia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwhqn3bPrFd4oggBRlzeIAFEo0jbThXCZ0__zJ02g2cS2Qq1SrUxi9HyNEgCB2JQeaO_HyelmfWcVlSJOw8FJx7w3vs82kwNCtHBc-33UGtjMCGuvXESTBoMF_6fQr9dpM859PWW61Z4QsphOEuG_0cHnZyUUMfC5MB9M5aGKXdvpZgqfZbQ4_p6lvS9qyk5Ya1oilk2Q8FTVHNkH3HYxcnanWhjZs9V3sMbD3Jh4t7C2lYRyH6JDGOQpU2yyc",
+   "trecho": "O submarino nuclear estratégico norte-americano da classe Ohio USS Michigan, armado com mísseis guiados, conduziu exercícios com a Marinha sul-coreana no... 22.06.2023, Sputnik Brasil."
+  },
+  {
+   "title": "Submarino nuclear americano é deslocado para aumentar pressão sobre Coreia do Norte",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVj4BJBeLhVIOopn1vCFk4fgyxoCw9iPxEmwvwiKRBPx3ZaSyzoFCN7ATQM1yI8FfdCtCtmZt6CCI1c9CAq1YsH9NVWgMnW1pFFY3Qc4sNix80sVtusgO_TGdnb_fhlI655KgX0SQ=",
+   "trecho": "Ver episodio: http://tvbrasil.ebc.com.br/reporterbrasil/bloco/submarino-nuclear-americano-e-deslocado-para-aumentar-pressao-sobre-coreia-do."
+  }
+ ],
+ "busca_ok": true
+}

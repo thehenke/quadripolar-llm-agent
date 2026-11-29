@@ -1,0 +1,21 @@
+{
+ "query": "Cerveró delação premiada Petrobras corrupção Lula Collor FHC Renan Calheiros propina contratos | Cerveró delação premiada Petrobras corrupção Lula Collor é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É falso que Lula tenha reconduzido Nestor Cerveró a cargo na Petrobras - 30/05/2023 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk8FDDG1mTxsvi9bP64B-a6s6W1Ojo8bHP6Ev7DZuc3_y-9xzD5pQKz57V9qhxBLvm-Z63kJrKNl_ulRt7s1ru_deN9LTT8Et3j38Far11uaerDkNn9ITUv8GiYfNZVc02e91QWFWz7ECNYR1jzzhqCuYNc1Msjnd-3n8L8o0TM1nkHQbMIHyDtxxadXPvQLU-wq1OBb3VHeC74KC9wnbE0k7oAbt7biqHeoeEGyRcFGap9g==",
+   "trecho": "É falso que o engenheiro químico Nestor Cuñat Cerveró, 71 anos, tenha sido reconduzido ao cargo de diretor da área internacional da Petrobras pelo presidente Luiz Inácio Lula da Silva (PT). Isso não seria possível a começar pelo fato de que o cargo que ele ocupava foi extinto do quadro da estatal."
+  },
+  {
+   "title": "É falso que Lula tenha reconduzido Nestor Cerveró a cargo na Petrobras - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkcWsoe9qP-nfJTrZFq23Ynic32qiltpyE99ROViKWZUE5D9C_M1szxBvPBoR124xjDky1b5e9CUUr6pORGg6NLdMm2NfNEsK0YAkJXvl5JssAaHnxB05Wh3Jdy8QD93MOWgiRhAICyWcCHNgQmkQidyqoTxIo8F-op2RtVlNWN7476y-q8IP78sXP",
+   "trecho": "É falso que o engenheiro químico Nestor Cuñat Cerveró, 71 anos, tenha sido reconduzido ao cargo de diretor da área internacional da Petrobras pelo presidente Luiz Inácio Lula da Silva (PT). Isso não seria possível a começar pelo fato de que o cargo que ele ocupava foi extinto do quadro da estatal."
+  },
+  {
+   "title": "Cerveró diz que pagou propina de US$ 6 milhões a Renan e Jader - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI1qburwI4L4uYWXk7SNEPKCq1BkvSL6c6unLYWWwG5gDxkTyg5Rzf3RrEMWdBB-gO6rVDVQ2ZuPalOKsw8KIPYjWFrmPqQZQxjRTQDSYgdgYV8G8oy_NaB8NW526zo3W7c_UMaa5tVgXRe21MY2r8QICkA-FysxdeHHmrcDS-vDI7VADY52Lk_6tYwHg0xgxXyvupFh7ddS0=",
+   "trecho": "Em delação premiada, o ex-diretor da Petrobras Nestor Cerveró disse ter pago US$ 6 milhões em propina ao presidente do Senado, Renan Calheiros (PMDB-AL), e ao senador Jader Barbalho (PMDB-PA). O senador do PT Delcídio Amaral, preso há três semanas, teria recebido US$ 2 milhões."
+  }
+ ],
+ "busca_ok": true
+}

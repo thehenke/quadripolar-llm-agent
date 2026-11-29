@@ -1,0 +1,36 @@
+{
+ "query": "Obama proposed 442 tax hikes since taking office | Obama proposed 442 tax hikes since taking fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Obama has Proposed 442 Tax Hikes Since Taking Office - Americans for Tax Reform",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3iDxrffwSeHPf0bpI8SqPyF35fwugWIWzBU1U9QV2gayIX2L0nsgc_vlPeM_IZgVkx22H2SZ01yNBZ-xHiJWXXa9w-NCxuQPkxW9dUKdRgteRsSjU4oHQRp0N5HdooHKePqG0Rc7Y6FbOCCyxpXJMplqcGAr9AMDs",
+   "trecho": "Since taking office in 2009, President Barack Obama has formally proposed a total of 442 tax increases, according to an Americans for Tax Reform analysis of Obama administration budgets for fiscal years 2010 through 2015. The 442 total proposed tax increases does not include the 20 tax increases Obama signed into law as part of Obamacare."
+  },
+  {
+   "title": "Obama has proposed 442 tax hikes, says anti-tax group - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSsQ_9JWwsDQEUrmf_2XAONhDaXjd3jbs_DEvvB2PPYlbtfgDNbl_0LhV_WQ8C5bpOU3faqcXiLU6i7tFLdwtz1GvNkcWHzt40gH9qit8k8hDLAIJPdJ-iIa6RlWXTmzuh75dWjYtRh2mowdPcpS8YWi8OOQ9wiwg2nJb8c2CQHmyXVK3_aeEm6ISWYeiYHQf-VKeiLKbz8ZwKoLf8NOyskzN6S7vELVPOT3Vd6V8I4A==",
+   "trecho": "President Barack Obama is no stranger to the charge that he likes to raise taxes. But a new report from an anti-tax group says he's actually proposed raising taxes more than 400 times. “Obama has proposed 442 tax hikes since taking office,” said Americans for Tax Reform in an April 14 press release."
+  },
+  {
+   "title": "PolitiFact: Group inflates number of tax increases proposed by Obama - AJC.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV9WnrcQyjHXDJmirmE7_20Q69ElvJh8wsylWQIdNznqW7fa9p2chro_nPTpP9nBk0RlynyL9hoTcuwcJg_-0nyL54wvkBrhtJNCSzGGxyhZ-scj0CMsyz6huvj-EU5Hn9CobPVALMxAouhjEhHhJcXdGB1eFt7NHpN06HIlw8wRLUI8r4GQ_v9RIAfkLPWafkV8GzRRzqgpMtl8soMji68i91FWOGwtMBV4SIhGKmkhTPKjaMxE1VIXdYM0W-Yf_E",
+   "trecho": "President Barack Obama is no stranger to the charge that he likes to raise taxes. But a new report from an anti-tax group says he's actually proposed raising taxes more than 400 times. “Obama has proposed 442 tax hikes since taking office,” Americans for Tax Reform said in an April 14 press release."
+  },
+  {
+   "title": "Obama has proposed 442 tax hikes, says anti-tax group - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyfmYEJ_KfZfps8Bj02EyHhcTERtzvD-Rfju8AWcaEHsN1LEF6buXiH5o9gvt29SXa9nWp0subTcVbCd8nplxWO7xmkCNxFrZ4Cv6N9QhdGD4cCSwSMJcO_JBAdLBPSAjNOb5WJK7-TaWjmCvpnza3Tt8TCbq2L957ZnTaJ5gOaXo5j-MyH5iRnzX5GXwvk4tbpHR5ch-lL2rdpenqzSBsbQ5GhrVdtm9t9HnPRQA2Lk8=",
+   "trecho": "Americans for Tax Reform said that “Obama has proposed 442 tax hikes since taking office.” While the list accompanying the claim does contain some proposals that would have increased taxes, it overstates the total number by a significant amount. Our analysis suggests about 200 items should be knocked off this list, because it includes the same items Obama proposed in multiple budgets and some proposals that cannot be considered tax increases. We rate this Mostly False."
+  },
+  {
+   "title": "PolitiFact: Group inflates number of tax increases proposed by Obama - AJC.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqsfOTfYImr10IGB5f-Hzrd1uv3DKOUXl1-NZR48vwS2w1u0iamLpw9c9Gpy_lYavUZxmWDFzZECt8Zlx5yidLIA1BdTJftAXpEY_yq8Q3TOzuhlSWFi2vxpfeZYEnw5C4CP8FHt3wr4-kSdUn1DwUL3yg4fperHqF2_ija628mwtDpvDqtyVZB0mxV5T4a3cQouW18iUmSR2uqLdUek2CDo6nVt8FxXhgHvibyZ6SOmn-NlKMg1AfZIb1CQA7pu64QA==",
+   "trecho": "Americans for Tax Reform said that “Obama has proposed 442 tax hikes since taking office.” While the list accompanying the claim does contain some proposals that would have increased taxes, it overstates the total number by a significant amount. Our analysis suggests about 200 items should be knocked off this list, because it includes the same items Obama proposed in multiple budgets and some proposals that cannot be considered tax increases. We rate this Mostly False."
+  },
+  {
+   "title": "Obama has Proposed 442 Tax Hikes Since Taking Office - Americans for Tax Reform",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPX24WtjwkregJ4xNmshqgE_82yQlTD97344xhdUSN1oFg6TIx8tPjTZRMrvEv6R78n-c_Lg6S3s3SquixwH7ucZ7X4cLhIfKNE-6eQsdsQAj0kMkDcohOCQA5mLzOBbLuS_OOMPwMiJQPgbqiZ28YIFuEfEJiOxTz8w==",
+   "trecho": "Since taking office in 2009, President Barack Obama has formally proposed a total of 442 tax increases, according to an Americans for Tax Reform analysis of Obama administration budgets for fiscal years 2010 through 2015. The 442 total proposed tax increases does not include the 20 tax increases Obama signed into law as part of Obamacare."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Austin ISD graduation rate highest major city Texas education statistics | Austin ISD graduation rate highest major city fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Austin ISD - txurbancouncil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJfDS7zNv0trjc_QOBZivOhJ6jKpnitI7nrgCVGWhtlPRxF5chILDAKnKDi6cTDnQL9b606-iURp6hAnceREc_GvDHpfRVlaFUeKPo-FaExmFKm0jZkfXuEHgAaGlKc4unrBY5ONAgz55Ixmv0",
+   "trecho": "The AISD class of 2015 had an all-time high graduation rate of 89.7 percent, up more than 15 percentage points since 2008. Additionally, all student groups posted significant gains over the prior year. AISD students continue to perform well on the SAT and ACT. Their most recent scores exceeded averages for the state and nation, a trend that they have sustained since 2013."
+  },
+  {
+   "title": "Is Austin ISD Leading Major Texas Cities on Graduation Rates?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_sOZ0u9udNmozyB78XuWZbjErfWI8Zry_sLNDzYMzhOS9FrcF4lzLTA6yO4bKhI10K3GhmyIQ74X3vN0hzFyu9699DFU7iwxM7sKXUgtDNrGaD5EwVnS_xyOc9r3HFB7vQ8WC9U-ikvDRUlJlIe7NTh8uk_RbYMGzL0Gx-ZtD1F81keaAA41zE5qS9X01AO9-xzM67qV3ZAMR",
+   "trecho": "(June 15 2016) An ad posted in Austin's Erwin Center during June 2016 high school graduation ceremonies made us wonder: “Austin ISD has the highest graduation rate of every major city in Texas.” Is that a fact? Gardner Selby of the PolitiFact Texas fact-checking team has the answer."
+  },
+  {
+   "title": "Austin chamber offers school district snapshot with annual progress report",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhqH-ipqZZkOYtjsulqQzoly5aXoKZ8WRRc0HR9ge_lER7b_T-mHdT8y6KKMtBzX4jW6F3zdGGGSGqNoa8FK_0O-_Ap5HRA12bSHM27du2DJ3VDVi4Nc16DSp5iLyTlfNpfj-eiylBCtdSoGTGf4tch3xVTkekHsS6IatIE3wlCTy5LitFmb-cDVeNOjEuLsSEyycZiRy5WL3DJEs4tXQZ6e9NvVsoUt87_z6ISPrA6HNR0qfcKwxR",
+   "trecho": "(April 28 2015) The Austin ISD graduation rate reached an all-time high of 84.1 percent for the class of 2013, according to the Greater Austin Chamber of Commerce's annual Education Progress Report for the district."
+  },
+  {
+   "title": "“Austin ISD has the highest graduation rate of every major city in Texas.” Mostly False.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkr9VYjMy1prczYRKH8gL1ukUCBopG1ujuQWstVW659SkkmTI0UD1zLuvxdyXOqpDPYPn1UW5oUfqJkNABJpsu-5nwBivyTsG3z8DcyUEo4mvNAf0J8bqA7G4f5XWSDWPqs-4k3RFMk5fpF3LkC0wevkz5Yu6HnSdhqDEHL93ZSYkybZQE2-mea10UoQ==",
+   "trecho": "An advertisement claimed Austin ISD had the highest graduation rate of every major city in Texas. PolitiFact rated this claim as \"Mostly False\" in June 2016. The Austin school district spokesman stated that marketing officials focused on 2014 graduation rates for “signature” districts in the state's five most populous cities. Texas calculates graduation rates in two ways: one for federal law and one for state law."
+  },
+  {
+   "title": "Is Austin ISD Leading Major Texas Cities on Graduation Rates?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKE6sfmaosz7qvTopxptBmp5o_8H1e-UI7KHUUnC7XrYh5Vv9Y3KkfYYwpsipNSfTTr9Xb01yoAACt4c5Oj7nbeWEBpADa9QhmB2ZPuxg0j3AjGCyeSMrHJPBI9vSQrCGC3H9p_uorwsTEX0sOc6EBWHkNfZBJAB3ob1sONAaEudDfDIneaXrJIwm4ZNsnbkozfwVopEj-Svk=",
+   "trecho": "This article from Texas Standard, dated June 15, 2016, discusses the claim made in an ad that Austin ISD had the highest graduation rate among major Texas cities. It refers to Gardner Selby of PolitiFact Texas, who investigated the claim. The article explains that AISD marketing officials focused on 2014 graduation rates for specific districts in the five most populous cities in Texas, and that Texas uses two different methods for calculating graduation rates (federal and state law)."
+  },
+  {
+   "title": "Austin ISD graduation rate reaches highest percentage yet | Austin | Community Impact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo_m_fG60T6YMMcyHnbz3ebEjnIjg3-lK4yLvN9GwxVf9EpOB2XwAn56sBau3gdfLOQAk7iFJOmycg8uN5SGKWOBYUbih1Qs8PC7-x615Ednq4be6B9qR8D064ScNzIDxudsIPL7mDXen14EWceijvBi4x5MzhK6uQWUg7CEnMpkb7ljgERg=",
+   "trecho": "This Community Impact article from June 9, 2015, reports that Austin ISD's graduation rate for the 2013-14 school year was 86.3 percent, its highest ever at that time. It notes this was the sixth consecutive year of increase. While it highlights AISD's achievement, it does not claim it's the highest among all major cities, but rather focuses on the district's internal progress."
+  }
+ ],
+ "busca_ok": true
+}

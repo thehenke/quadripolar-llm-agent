@@ -1,0 +1,36 @@
+{
+ "query": "drunk driving deaths injuries offenders no prior convictions | drunk driving deaths injuries offenders no prior fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Majority of Drunk-Driven Deaths Caused by First-Time Offenders",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNrmMVsUsxtQuVdSenkPV-vrdiG14Lhi2L2k_4RbQeXfQbqzkSI7_zVGYNmcSjvh6fktdlOj0fa-KiarNYTS0dCGuRduyx1PfbWcRVuRg0pzjFxu_tkiFnCotHd3yaJJc9m5n4O8fj_NNQ-ooVMd41Yf6S3tVA7R-YFCKIi9_Fimfn7kJyovVjENwLZmrxbQ==",
+   "trecho": "Mothers Against Drunk Driving recently claimed that the majority of drunk driving deaths and injuries are caused by first-time DUI offenders with no past criminal record for intoxicated driving. A careful look at the statistics by Politifact show that this statement is mostly true."
+  },
+  {
+   "title": "First-Time Offenders Cause Most Drunk Driving Deaths & Injuries",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHenVyIslflk0t5J8hwltWX2m-70DLpuc_tc695Rfbqiz3Nz2lXmEyth4dGVJEmIqe3WYwDZB4moB8uJGa-7eqtiVy_Zh-6yChH_PgwBolaIkrMqevCTG9pv54He7cML1HspmtmLFb8QwhweLoXJTUgIXEnzelBIAGzszt_tOER_BBGp_DNUvtHsVslhcyqqPc2en-WZXiJyhXm",
+   "trecho": "Many of us have an image of a typical drunk driver. A hard-core partier. An alcoholic. A person who has been arrested for drunk driving in the past but won't change. But the drunk drivers who cause the most deaths and injuries aren't repeat offenders. They're people who have never been convicted of drunk driving before."
+  },
+  {
+   "title": "Georgia Traffic Safety Facts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYUIuDzrXREXRkfNA1MkGEW1M5NMQh_l6ExzZr4Itx5H-8jBYsVA-Wn2xwSqPJd17hv3LMeYpl3qZ0Ba9vFddnLTJd-BtjkT7TPSW6MJQUgZhk1rcE2ipNX1dPsMhHREORG-kBczHbYwT2ObRwR9Y3hE7reV5LR6c1gbDSkASv4rpfcKoXyAz5jiv16oTD24YQHy5AWJht_FH707a9LnDMBxE_QYpYLswbF",
+   "trecho": "First-Time Offenders: 37% were convicted of alcohol-related offenses, 17% were convicted of non-alcohol-related convictions, 43% were not convicted or had a verdict pending, and 3% were fatally injured during the crash."
+  },
+  {
+   "title": "MADD: Majority of drunk driving deaths caused by first-time offenders | PolitiFact",
+   "url": "https://www.politifact.com/factchecks/2014/feb/24/mothers-against-drunk-driving/madd-majority-drunk-driving-deaths-caused-first-ti/",
+   "trecho": "MADD claimed that “a majority of drunk driving deaths and injuries are caused by drunk driving offenders with no prior convictions.” While repeat offenders are overrepresented in such crashes compared to their share of the population, it's clear that a strong majority of such crashes involve first-time offenders under several different definitions of the term. The research doesn't match up perfectly with the language in MADD's claim, but the best numbers are tilted heavily in the group's direction. We rate the claim True."
+  },
+  {
+   "title": "Drunk Drivers More Likely to Be Injured, Killed : Accidents: Experts say the belief that intoxication helps prevent harm in collisions is a myth. Alcohol increases vulnerability to trauma. - Los Angeles Times",
+   "url": "https://www.latimes.com/archives/la-xpm-1995-08-12-me-33740-story.html",
+   "trecho": "It is a news story that appears with horrifying regularity: A drunk driver crashes into a sober one, and the sober person dies while the drunk suffers only minor injuries. So often have such anecdotes been told in newspapers and on television that many people believe being intoxicated actually helps prevent injuries in highway collisions. But like much conventional wisdom, the image of the invulnerable drunk driver is mere myth, experts say."
+  },
+  {
+   "title": "Drunk Driving | NHTSA",
+   "url": "https://www.nhtsa.gov/risky-driving/drunk-driving",
+   "trecho": "If you drive while impaired, you could get arrested, or worse — be involved in a traffic crash that causes serious injury or death. About 30% of all traffic crash fatalities in the United States involve drunk drivers (with BACs of . 08 g/dL or higher). In 2024, there were 11,904 people killed in these preventable crashes. In fact, on average over the 10-year period from 2015-2024, over 11,500 people died every year in drunk-driving crashes. In every state, it's illegal to drive drunk, yet one person was killed in a drunk-driving crash every 44 minutes in the United States in 2024."
+  }
+ ],
+ "busca_ok": true
+}

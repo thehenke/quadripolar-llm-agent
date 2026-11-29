@@ -1,0 +1,21 @@
+{
+ "query": "Geddel transferido Papuda prisão Operação Cui Bono corrupção Caixa defesa nega acusações | Geddel transferido Papuda prisão Operação Cui Bono é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Geddel é transferido para 'solitária' na Papuda - 28/06/2018 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc2xkzLfW7m2TCgAWTQtydKIXBnOfA_DI7tDBabt9k0Mbylgyh3QjQV_AFZVEpQBRQPn6ZjhR54UUnGqTA4B-o3qw3J7y2pTMJ_bDDUlgTuZlJvEjOoXiTXrLNIM5UfwQc8ucw_IChTfU6GQcQ--o1A5LdYM1r6Xgx6HhB1L8gIOpSRA4iBsos0I0A0_zq8bJrX2m5bKZO8pg=",
+   "trecho": "O ex-ministro Geddel Vieira Lima (MDB-BA) foi transferido na terça (26) para uma cela em que ficará isolado na Penitenciária da Papuda, em Brasília, após suposto episódio de desacato a um agente penitenciário. A permanência na chamada “solitária” será inicialmente de dez dias. Depois disso, ele poderá voltar para o convívio dos demais presos."
+  },
+  {
+   "title": "STF mantém prisão preventiva de ex-ministro Geddel Vieira Lima - Diário do Poder",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMDKL0qdanCiloUtJe02iG1M4DBgeVV43LO_poy540mrjqa8x1pm6fiaUMXF7JuL8wrSvSUqHppm0F-EJOEVnFmQTcKIFMgiMjDnQBAxpg5p4bBQfwwOTFHI7hIMucdjAMmYVqAZNzWFEWuXwzbGMhrUd5k2qBbi6hD3OqbTzmRVe0fAbh0rn3F1sHhgCniOMnynfj6_W1z7rfe1ykFA=",
+   "trecho": "A Segunda Turma do Supremo Tribunal Federal (STF) decidiu hoje (8), por unanimidade, manter a prisão preventiva do ex-ministro Geddel Vieira Lima, há oito meses detido no Complexo Penitenciário da Papuda, em Brasília."
+  },
+  {
+   "title": "Luiz Estevão e Geddel são transferidos na Papuda após denúncia de regalias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJPFTBqDTb9WVXkqI0-4X8Pbwx1Yt3rqnWUDCgxr_-M3UMhN-KHBXL65J_nFMRA17wtRNaGrZTp38WTnbn36HJC_O_UASPa1Uc7uKbFR4UkSPW6B9zof3suYSmTuiAkHpvNH-XjS60YXWNbZyJBwE6eqpPnWLD2JhS7a-gtTukXIiJ_nR8Utnxospvg8-hKLldz6LX3BZFHmI4LEPxK0WkdfEdn3SWz6hcQA=",
+   "trecho": "O ex-senador Luiz Estevão (ex-MDB-DF) e o ex-ministro Geddes Vieira Lima (MDB-BA) foram transferidos para a ala de segurança máxima do Complexo da Papuda, em Brasília, onde estão detidos."
+  }
+ ],
+ "busca_ok": true
+}

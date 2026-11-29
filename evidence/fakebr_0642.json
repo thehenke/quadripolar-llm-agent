@@ -1,0 +1,36 @@
+{
+ "query": "F 1 pré temporada Stock Car WEC Brasil 2019 testes Barcelona pneus | F 1 pré temporada Stock Car WEC é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "F1 pre-season testing 2019: Learnings from Barcelona - Red Bull",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk3enQCvKjt1jZdd8jWmCdGghnR4Tg4Wk1FWLy88wyjIxJMRc60X42iGnt7vKM3LBbZcne2JZBnGbMykx1fnbynzuhzYpVEjjUCcbN4NA0RNKUiyk5WPrZVAKx2dd5gckDxFb1K2OTFGmAWBcC5i4KLrvjzCuyrc68k2qAMQ==",
+   "trecho": "Between February 18 and March 1, 2019, F1 teams spent eight days at Circuit de Catalunya near Barcelona for pre-season testing. Four tire compounds were used, with the C5 (softest) compound yielding the quickest times. Sebastian Vettel set the fastest lap of 1:16.221 on C5 tires. Mercedes completed the most laps with 1,190. Ferrari ended pre-season testing on top of the time sheets."
+  },
+  {
+   "title": "F1 Pre-Season Testing: Leclerc fastest for Ferrari midway through Day 3 as lap times tumble",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOSPPBEY7-ByBdvSzbF5qPozFGbBS8Di1OWZNtH4p1nLBjWzw__D_C4qkd6yX2o8RmBeYbDpiYA3qS_MQyXbdOHXqd8XDzMOu9d0757ZOu2fiP0LbNqV5y_sSJGxa04fTTR4G1E1ptnojAYnN8ckcIZ7CJ-jDbeA6L0zCx6qz5lmhoQYlCGzC7S5VDfwmFdGcqV6iYDZfT_aArJnJAtMbEON0baRgqOZOxH9xjS0P8fcIMOFi0FbbSU-I0fBRJCni_L6P_",
+   "trecho": "On February 28, 2019, Charles Leclerc put Ferrari at the top during the Thursday lunch break of Test 2 of 2019 pre-season testing in Barcelona, achieving the fastest lap seen so far that year. Lewis Hamilton of Mercedes completed 85 laps, leading the lap count during the first half of running."
+  },
+  {
+   "title": "Day 1 Highlights | F1 Testing 2019 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtwNM95HUwnkhBiom8zbsH30MrJciBLzd_ysTrH6L5mAlIKS3w_WbxjgdimKzioXuIWjtAdkrFgRMILhVzbaBNIwoAoL8-fX_Za2dl2cZ6p265pC99I4u3pblX-LdQX05rU281_hg=",
+   "trecho": "The opening day of F1 pre-season testing in Barcelona on February 18, 2019, saw Ferrari and McLaren perform strongly. Sebastian Vettel in his SF90 completed 169 laps, recording the fastest lap of the day at 1 minute 18.161 seconds. Carlos Sainz for McLaren achieved the second fastest time, and Max Verstappen for Red Bull also joined the 100-lap club."
+  },
+  {
+   "title": "Não acredite em (quase) NADA do que você escutar (e ver) na pré-temporada da Fórmula 1. #f1 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6Me_C7L2V88OpzbK16gvI7zydZcYPpFQ6kiLaHAmS1hpmXFV9VMlcFaV7BFx7ymyNvwznF3aRSakVlYD2U_wI3sC5oTMUuBC8BQHGZLb0kouOjBcMt5WDDKgFitdbeF07Apyd-g==",
+   "trecho": "Não acredite em (quase) NADA do que você escutar (e ver) na pré-temporada da Fórmula 1. #f1 - YouTube"
+  },
+  {
+   "title": "F1 inicia pré-temporada esvaziada e rodeada de dúvidas, questionamentos e problemas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbrolhMQRFwUFJDNbZyfdkeQmA-mC4RXdF9W3R9HfaclkhicGo2wCQmrSzATH1p_HnyAaeTRPWom6qFG34FvewFThfJj7OgWNAoVPJxBo7_f6slo405bhlsjdudaqZo6lPXW4oblt3t1nwaCrhBUelTtTUeaG6_KY7EvmTmBJkkq5GudHCPCb3vcf7dAl2yev9-eSBlImcP-__8z1_kTeFcWb5-N3F9OzCUyrbbSHg3HdWYG6d43eb20GaiPA==",
+   "trecho": "F1 inicia pré-temporada esvaziada e rodeada de dúvidas, questionamentos e problemas"
+  },
+  {
+   "title": "PORSCHE ATERRORIZA WEC COM SAÍDA + ALONSO X HAMILTON DE VOLTA? | Paddock Sprint - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE238wlvZT-XHAZf1rIlQfkSv5uA98wOx52rH-mvC48j2Vh57k80UQbsEKjtWzwogpFfWaus7k2QvV-599rPtbxcLzgMn7bFsmcjNOxrKh6e0i0Im19kZer1LCc3yQJbU9UzJh47g==",
+   "trecho": "PORSCHE ATERRORIZA WEC COM SAÍDA + ALONSO X HAMILTON DE VOLTA? | Paddock Sprint - YouTube"
+  }
+ ],
+ "busca_ok": true
+}

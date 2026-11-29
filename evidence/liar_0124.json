@@ -1,0 +1,36 @@
+{
+ "query": "Barack Obamas Columbia University ID foreign student Barry Soetoro | Barack Obamas Columbia University ID foreign student fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Neither \"Barry Soetoro\" nor a \"foreign student.\" - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiI8AGpwsFWmkclQ2QuRS-BHWO8hxL6wtf9CT_Ng12xwk2LavaNoSrfjGobSNVLUYTGCkfOE2BAx2bzPbqN9Lw-PYMyHF8Y2O5fF3v47ztFTWxLlD6YFN88zBWKr7fGQJX-R6-yMjXpr-OSQfQ2HwqC5i1nkzJrfpavW5nyHfMzt4-eJ4CDlw9WzVo5JlEEbXGhzyWZwAAx-jZyD0tcw==",
+   "trecho": "FACT CHECK: Did Barack Obama Attend Columbia University as a Foreign Student? A 1981 Columbia University card identifying Barack ... \"However, the ID card pictured above is not a real Columbia University student ID issued to Barack Obama (under any name) in 1981; it's simply an altered version of a Columbia University ID card issued to another student in 1998:\" For those who want to believe this is true..."
+  },
+  {
+   "title": "Social media users have been sharing an image online that claims to show former President Barack Obama's student ID card while he was at Columbia University. It includes a photograph of him with the name \"Barry Soetoro\" and the words 'Foreign student' underneath in capital letters. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKLUZ6ICtJZEv9sPycjJ9uioGIoK56fq8H0hnrBK1B0sCptZuIpJJauaK3o5AkevOZ6F3ZkH1nW9zbEsYYAz3kyJrWZ4FrOifQrmTt-aQWd10WZlVFzOhIkQX5yguUPnFuarVSny8DggQEu0-54O9NHiU7iw_qxK90h_2eo3qKVJThutbUhlV1c72jNHmkV9XeCJuFenUHeeV9iK82CpCY_3twPUnDZ0c_cZRQIZN2Lzmhd5SrXMf7v6cZe1FFgiY7laXRUg==",
+   "trecho": "(May 04 2020) It includes a photograph of him with the name \"Barry Soetoro\" and the words 'Foreign student' underneath in capital letters. ... VERDICT False. The image purporting to be Barack Obama's 'foreign student' ID card is a fake. This article was produced by the Reuters Fact Check team. Read more about our fact checking work here ."
+  },
+  {
+   "title": "Barack Obama a.k.a. Barry Soetero Was A Foreign Student At Occidental College and Columbia University?–Demand Obama Release His College Records and Transcripts!–Videos | Pronk Palisades",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgjYkjemy6SVxvVJgJo-V1UmY0TIlHXxiyFS9JOaYzgE6oOM0uHVYGiL_xp4PqtL7Hxn4MWXG3eJri-C8Xj7SrLgqc3HSguEmw-mMqk72SLOdwRrFIe1lgKFxcp3gIM250qoVi8VUpBd-v0jcavomNUgtjkS96ImvttabnU78o1SmpGKs3cd1N9zcERjYuY-wnZteL9gj6gWvpjhDfe9BepvGEK9bYnAirOHPDXtMe3Dnu5JmhgA4_66mPxpWGOjPR6kayI2Sj18jRsxla6BCFP3NOQD0EaPzG-ygLuhDy1N689RFr3EcQKxxFtWrIIm21pMQCJ8MkSF3oPuG9gY9M1bAnlmfFkV8DN2lIDe7JooIrqaq-37n5",
+   "trecho": "(August 07 2012) If you could unseal Obama's Columbia University records I believe you'd find that: A) He rarely ever attended class. B) His grades were not those typical of what we understand it takes to get into Harvard Law School. C) He attended Columbia as a foreign exchange student. D) He paid little for either undergraduate college or Harvard Law School because of foreign aid and scholarships given to a poor foreign students like this kid Barry Soetoro from Indonesia."
+  },
+  {
+   "title": "Did Barack Obama Attend Columbia University as a Foreign Student? | Snopes.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlzOz4emlx6quG6CryK8qdeVj0kM01Vx4RuRkRiYmoWbxh_-BrH2SEzan6GCHALFp1DvjSNUnzQqSkl11TdcOCV3tpVKZx4IHckSfJPoWwR3MKTQEfh-JqCosLtibc4NWN2kspIMdkC4to5volYg==",
+   "trecho": "A 1981 Columbia University card identifying Barack Obama as a foreign student named Barry Soetoro is a fake. The digital ID card format it uses wasn't introduced at Columbia until 1996. The photograph on the fake ID is not of a 20-year-old Barack Obama from 1981; it's a picture taken several years later, during or shortly after Barack Obama's time at Harvard Law School (1988-1991)."
+  },
+  {
+   "title": "No, a college ID does not show Barack Obama was a foreign student at Columbia University",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCwoSCJDQOiA_L7GckVOSnYfMwm23Xol-kRRmR0j6o-5TC0GgdKqg6DB_LDL5lOfzFYZKTPxNXHeDAVGsKSNNxWgTU7ubZ8xfWaKCvuVD8nmPuRAw9zNaEaujpDqkGr4G_TyoJRXOZcX466jRB2i0aOl0fLHtNlVD6vkGmP0Bv2yGrTS-zQCAGxpdPGJuDpVLGQnUUAeAtjDZPhzV1-9as5Ovh1DggCA==",
+   "trecho": "A Facebook post makes ridiculous claims about a Columbia University ID that shows Obama was a foreign student who went by the alias “Barry Soetoro.” The ID, and the birther narrative behind it, is not valid. Columbia University didn't even start using digital ID cards until 1996. The picture of Obama on the fake ID is definitely not of the president as a young college student; it looks like the photo was taken in 1999."
+  },
+  {
+   "title": "Fact Check: Is This Obama's ID? - Washington Examiner",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNRHlfIIZudb6s_FP9vf9rL57anEYJH7wJRia91RPKM7EQoSEFSotbTPAOWRsogYVjNKdEeo6p7zhE2-8SuYmdliSfzf2JrOa3RMBHv9FNXC6Jp7-4idQxHEIQ8ff8p3__ro9Y9XZxKj3Ebp-vHQ5BCsdZyV1C2G1Dh2YYvpCuHM_Xi3v32Zqq",
+   "trecho": "The image, allegedly depicting a “foreign student” ID of Obama during his days at Columbia University, has been fact-checked so many times the links correcting the meme fill at least two Google search pages. The student ID matches that of Thomas Lugert, who posted his ID to the web in 1998. The image used of Obama comes from the '90s, not the '80s, when he attended Columbia. Columbia did not start using these cards until 1996."
+  }
+ ],
+ "busca_ok": true
+}

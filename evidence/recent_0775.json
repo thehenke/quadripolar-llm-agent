@@ -1,0 +1,31 @@
+{
+ "query": "Brasil nova rodada negociação tarifas G 20 EUA Wisconsin Mauro Vieira Márcio | Brasil nova rodada negociação tarifas G 20 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ministros brasileiros levam a Milwaukee nova rodada de negociação tarifária com os EUA; especialista vê efeito só após regras claras.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyzUT1ttGozW9xOLYfMrFH8N8YYJ0Nf6odrWBnNKG3-1qszi1735ctn-iIDfD5JHpirMJZIKslkRzfHRrLztGPyXDqQKVosJa_Sl0nBI57--SxGWvYTaNQbTukkoczq_UYO5AdHzjKuyucx6xwxqU3t3PhaQ1Z1hkPpHSkkUbX1Bddte4tpxZgaqB5pg==",
+   "trecho": "Brasil e Estados Unidos retomam a mesa de negociação tarifária em Milwaukee, no Wisconsin, onde os ministros do Comércio do G-20 se reúnem entre 30 de setembro e 1º de outubro, conforme apurou o InfoMoney. No encontro, Mauro Vieira, das Relações Exteriores, e Márcio Elias Rosa, do Desenvolvimento, Indústria, Comércio e Serviços, darão sequência à agenda paralela acertada no início deste mês com o representante comercial americano, Jamieson Greer."
+  },
+  {
+   "title": "Os ministros Mauro Vieira (das Relações Exteriores) e Márcio Elias Rosa (MDIC) estarão no Wisconsin para conversar com o representante dos EUA, Jamieson Greer.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAfypZ5NDaFWOyR_iRP_JV6NPOXP8VE0qEABgP0MjaF8i89NTyUkSfK1vl8cy_hV5v_Fz3KIXWcl3iziRjQp7fe3fc9w-4mU02Zo7TXMY8-9PrECraLWGU6kKF2zb3lTHh3tyvuB54ndrVCMH7eFiADGV0RBO_uHlYifNuqa8nFCgZn6EN5wDtkjRLhfsF9V-wMjvDnZIXHLni8pPHa6_xw-5pgdUGvWS_7BVnCzSyTVsUng==",
+   "trecho": "Os ministros Mauro Vieira (das Relações Exteriores) e Márcio Elias Rosa (MDIC) estarão no Wisconsin para conversar com o representante dos EUA, Jamieson Greer."
+  },
+  {
+   "title": "G20: Brasil vai negociar acordo comercial com EUA para abrandar tarifas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFurOvMj1ZUbznlODhEdAAiHhAqOsCTXYbvjA5CORc2-M71Zu0Zjb-g2I_S73O4NKSgtrEYPnHftQfjsp1rf4tJEIUDj5cwYK24UfwMsJRm3H2LCQISdd8jyghiDDvsAkJaJGD9XgExg3OWwNeATZca2acrIQax2rVKc07J6JQj1wxLuUxX7wBVajM7nlUFMZysEMYdSynAOzKohttn6SpoNeT-TAFoIz07bHL0WyE1qT7RzQ==",
+   "trecho": "A reunião de ministros do Comércio do G-20, que vai acontecer em Milwaukee, no estado americano do Wisconsin entre os dias 30 de setembro e 1º de outubro, será mais uma oportunidade para o Brasil negociar um acordo comercial para abrandar as tarifas aplicadas pelos EUA por parte dos EUA."
+  },
+  {
+   "title": "Brasil aciona OMC contra tarifaço dos EUA e busca negociação no G20",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPmZKc16oTAPEBOFYfQfAR5NmdtJlho6OJn4oAhuwZotX9FReYzEt2OVzAwawFjDMkWgOa868FyM0Wd0t9BJkHdLiTkGDVgjdNRJL6VpLQA8DKo6WCQzXW3K86E3kaA38jCSCPR-0=",
+   "trecho": "O governo brasileiro acionou a Organização Mundial do Comércio (OMC) para tentar reverter o tarifaço imposto pelos Estados Unidos sobre produtos brasileiros. Brasília considera as novas taxas incompatíveis com as regras internacionais e solicita a revisão da medida. Paralelamente, o ministro da Fazenda, Dario Durigan, buscará uma negociação direta com representantes norte-americanos durante a reunião do G20."
+  },
+  {
+   "title": "Tarifaço dos EUA: Brasil aciona OMC e busca negociação no G20",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxIsJjFNij534tnQueAI2Pv86C_NZRTYcXRwIsqxKoHQT0w8_ZENdQ85-8mka61dh-4kFB-mSKfzfD8BpSc9BY027XQzIn5UD0FgUqYOI--BD_vrXi7goNH8m_Dxdd395fYtgGRF0=",
+   "trecho": "O Gabinete do Representante de Comércio dos Estados Unidos (USTR, na sigla em inglês) impôs tarifas de 25% contra uma parcela de produtos brasileiros na noite desta quarta-feira, 15 de julho. O governo brasileiro anunciou que iniciará imediatamente os trâmites para acionar a Lei da Reciprocidade contra os Estados Unidos e retomará o caso na Organização Mundial do Comércio (OMC)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,11 @@
+{
+ "query": "Brasil 183 mortes 10 948 casos covid 19 CONASS pandemia atualização dados | Brasil 183 mortes 10 948 casos covid é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Conass: Brasil registra 183 mortes e 10.948 casos de covid-19 em 24h - ISTOÉ DINHEIRO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkLbpmQOHxjk-RWKI20sghd4sSGjc7hK44qhdeZbgav_authK_y7KJ8ZVdqeLrvIrVUn-ZP_Hk3fb_L-l4mF6hOCezSYGmOKMu_nzzCgQHxLDl5HG2dxr-SGBW8HXXy_KADeHxzvchq193AO6H2wx2Ry2iWz5td8e76KwaZzStMS72oHplIDKdihg5-7X9iOnD-Og9mWmU3GH7hw==",
+   "trecho": "O Brasil registrou, entre ontem e hoje, 183 óbitos causados pela covid-19, de acordo com dados do Conselho Nacional de Secretários de Saúde (Conass) divulgados nesta terça-feira, 9. Com os registros, o País acumula 609.756 vidas perdidas para a doença."
+  }
+ ],
+ "busca_ok": true
+}

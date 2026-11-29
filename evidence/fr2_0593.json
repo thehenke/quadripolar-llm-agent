@@ -1,0 +1,21 @@
+{
+ "query": "Centro Europeu risco muito alto covid 19 Europa ecdc vacinação insuficiente reforço | Centro Europeu risco muito alto covid 19 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Médico espalha tese infundada de que vacinados são perigosos e devem ser isolados",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8KhJjp2klkKAhwj2bxiy8HBdrEPZraIvRX9vC-bRctsghlwJbOhXDjz3_A4jXIf6oWeuWF1sb8fJCOJPuhM4oZLrSAQB5-n-JCwzNU1KDAniIvI8M350QZCZmgsRGIZfnTM14zZ_IQZhHY7t0fFHo9YsRqY6oKzat65B6cerPfOzADYhpc6n8u0-Bcaa32V2I_rR7Pmz3",
+   "trecho": "É falso que as pessoas vacinadas contra a covid-19 devem ser colocadas em quarentena porque seriam \"perigosas\" e enfrentam mais \"problemas\" do que aquelas que não receberam os imunizantes. O Comprova classificou o conteúdo como falso porque ele foi inventado e divulgado de modo deliberado para espalhar uma mentira. Depois, o Comprova pesquisou a posição da OMS sobre as vacinas e apurou a existência de um grupo consultivo europeu sobre imunização."
+  },
+  {
+   "title": "Risco de Covid é 'muito alto' sem aumento de prevenção, diz centro europeu - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFih7PHNzb2aEeXRwS5SbpiaoIrU2SANbBfEnGlt_c1u3tiMxHgWfig3MtHkECfHJ3k0WgcEO_MD3HkqFNjCLkhQEvLq7YvVBaZFLCp9xfbqXUEzPWpTuNV0wfbEdg70XLVVdanJSPdYPvbQPTnUjzA9Un8jEtTTeQB7_I4a1iX3SuPuFoGUs4p9IK9g6ykUK4tyKqJDevZ3NuD6YwmhgSps66n3als3Hu9JBVR7GNWh7vcEuE=",
+   "trecho": "Variante delta vai acelerar contágio em dezembro e janeiro se não houver mais vacinas e distanciamento, afirma ECDC."
+  },
+  {
+   "title": "Combater a desinformação sobre o coronavírus - European Commission",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2RWceFAgzjJu-W3E6dtNGkMTdiM_M0qFCMgMtK2iwMMhoQkDqQjFkkCkHyW2VRhPP0cmPDmz_yFdBR1vH8PrbigCadOt_NYKIrFlH6WvdYuQdE_ikd-IvLugK7tU7o2FZZW5lV9qgDaLpMqkLQJset4rmoIQvCNf2j4X_B6y56wLaRLbH3maW4cIjbibK6Q5O5MZ6X_4zoS6jA==",
+   "trecho": "A informações falsas e enganosas que circulam em linha sobre as vacinas contra a COVID-19 ameaçam a nossa capacidade de recuperarmos da pandemia. A desinformação e a informação enganosa sobre as vacinas abalam a confiança dos cidadãos na medicina e nos profissionais de saúde. É, por isso, fundamental que todas as pessoas assumam a sua responsabilidade e se cinjam aos factos."
+  }
+ ],
+ "busca_ok": true
+}

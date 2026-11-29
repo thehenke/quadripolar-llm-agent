@@ -1,0 +1,11 @@
+{
+ "query": "coronavírus Brasil 3 4 milhões casos 111 mil mortes média móvel 989 | coronavírus Brasil 3 4 milhões casos 111 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Covid-19: Brazil has 104000 deaths from the disease and more than 3 million infected",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWQgrT3IjH4CSlsuxQl-tFIhlxhUD1VT96WKK44G5PZaiakBVLMU8AIav_THtOavSZzEosk_CSz_pgVOaOrVwBUKzhac62Cdw5KIlvaxdtl2PdXSh6H5O-UJK_dP6txpLIuSpMUNY=",
+   "trecho": "(August 13 2020) Até agora, são mais de 104 mil mortes pelo novo coronavírus, após confirmação de mais de 1 mil casos em 24h. #JTCultura."
+  }
+ ],
+ "busca_ok": true
+}

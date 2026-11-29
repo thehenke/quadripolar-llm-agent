@@ -1,0 +1,16 @@
+{
+ "query": "Nova York aumento 14 casos diários Covid 19 recorde Kathy Hochul variante | Nova York aumento 14 casos diários Covid é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Nova York registra recorde de casos diários de Covid-19; governadora ...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFaES1QTSmCR38flIz8bSFApOU9GSjl6mvZfxtwFKREJuKyL6Qjct0MDp2-JYf3oQtOrScAPyIOhuLqcwCRDiuk_gPNppwtjkQ4LNXkXp8FBtUvib0j-bFrpQ82ih5f6pl-12eQErcIChKSVCYsRo20MF1eQgOH5L6r_I3AYYswAqA1r6r9yB5C5syok2wkatR8WfFByvgNJFx4kzTbLstUTOk1EuFnhR-N_5skQ==",
+   "trecho": "(December 24 2021) \"Isso não é uma surpresa\", disse a governadora Kathy Hochul. \"Esta é uma variante muito, muito contagiosa\", referindo-se à Ômicron."
+  },
+  {
+   "title": "New York sees highest single-day coronavirus cases in pandemic history",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNKzz0ExUKE-NopTV_ZvHJZbpXDHWirz_cBlK33YZghrb3ndtRGnSWjoohN3yvkWCWzAtnGfkkVjY8c_1FPQN2AHlG2C7oybDGN49tpZmrd_XKJx2ksFUCzAtjUEWwhPH8YAcnLp7t_lui-xn41vYnU8DL-DumVM8BklNQU5387q1Qhkwk8JVstPq-pMm6vMU5rV1KA2RsTChVzoL9Ti5pvwgmgjhu-CrnHrk=",
+   "trecho": "(December 18 2021) New York sees highest single-day coronavirus cases in pandemic history. ... (December 18 2021) Hochul said in a statement that the winter surge cases is \"a reminder that the pandemic is not over yet\" and people need to take extra care to keep themselves and each other safe. While officials are urging Americans to get vaccinated and have booster shots, the new omicron variant had a share of 13.1% of total cases in the state of New York and neighboring New Jersey last week, according to the US Centers of Disease Control and Prevention."
+  }
+ ],
+ "busca_ok": true
+}

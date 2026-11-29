@@ -1,0 +1,16 @@
+{
+ "query": "President Barack Obama Cabinet members private sector experience percentage | President Barack Obama Cabinet members private sector fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Beck says less than 10 percent of Obama Cabinet has worked in private sector - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWkONMv0den_fEEMbsvxOVSegAVqh9cC3Xk9Uy2ooG3YyRJhZvP0GwlItfHkerq15bkDedTvb-1s6Qoa_FxK2sYKdD-l8K3Mju_5V5edOKEEmd-MaD13OH-ZNVncKZQZf70F_3uYvwnleehE9gcLZb6rLefUh6ddgL03sIFyjEincOwvBMf8BpTe72guQtqeUX-Mjoq3Dh0a78qdOkErSQQ3G5dtrtXg==",
+   "trecho": "In an accompanying chart, Cembalest reported that in the Obama administration, fewer than 10 percent of the Cabinet appointees counted under those rules had private sector experience. According to the chart, all other administrations going back to Theodore Roosevelt's had rates in at least the high 20s, with the Eisenhower and Reagan administrations approaching 60 percent."
+  },
+  {
+   "title": "Gingrich pushes debunked claim on private sector experience of Obama Cabinet",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTmSXDvOk2VYh8Y0R7E42BpSF0eAgS4_RpLJkpN2fjTm4KZ9PgAf6sm7tfl2hTVZNcg1Mh_D_R4kai6185fmSa7qddJnrEIlFKZWLwz20cyf24rbS9pAjIPgDGc2nSBVkR4xJPZ_HSkqbmcr8y7gkzJphyhFJezZ4ALFWRWqxueu6EGskQ3VGbQUGbLZ9Cw7YF4DyU8WLDATQIJXPzDH8e2azcyQ6QQzK92N0=",
+   "trecho": "During the December 2 edition of Hannity, Fox News contributor Newt Gingrich claimed that the stimulus has \"failed\" and cited \"a study at the American Enterprise Institute\" indicating that \"only 8 percent of the senior appointees have a private sector background.\""
+  }
+ ],
+ "busca_ok": true
+}

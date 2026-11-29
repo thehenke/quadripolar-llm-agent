@@ -1,0 +1,21 @@
+{
+ "query": "FAB aeronave desaparecida atingida raio Santa Catarina tempestades chuva forte ventos 100 | FAB aeronave desaparecida atingida raio Santa Catarina é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Região onde FAB faz buscas por aeronave desaparecida tinha aviso para fortes tempestades - Gold Black FM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGman6UY9aXwsNJhtbYp5408kqzAtvuQZjeXVyE5-m0WmsXkqmHmMq7s4l13X2iaF30nRgq7HSx0IeonFzKzF_HLCR1zgQUVIYnya9rb7Pp7bmWxoeh6ko2rDAEK-npB5qn4OusoprUOuObBJPqcmRilYbaYJALhgW95RwhQukus29Rqc-nS7xlfr_ualW-z7qDZ3lMlD3F6VZkLkWsanP0pdFAJBaYoANtak86G1RiaF1CcQsuOmb9p-AJcOpp78EAmnQ=",
+   "trecho": "A região onde a Força Aérea Brasileira (FAB) faz buscas por uma aeronave desaparecida em Santa Catarina tinha previsão de fortes tempestades para esta segunda-feira (21). Tanto a área de Urubici, onde se iniciou a procura, como a área próxima a São Joaquim, onde foi registrado o último sinal da aeronave, estavam na região de aviso meteorológico de \"grande perigo\" para tempestades, segundo o Instituto Nacional de Meteorologia (Inmet). Nesses locais, a previsão era de chuva forte, com mais de 100 milímetros por dia, ventos superiores a 100 km/h e queda de granizo. A aeronave que decolou de Porto Belo, em Santa Catarina — região que também tinha expectativa de mau tempo para hoje — e não chegou ao destino previsto. O cantor Rick, da dupla com Renner, está nessa aeronave, segundo a assessoria do artista."
+  },
+  {
+   "title": "Região onde FAB faz buscas por aeronave desaparecida tinha aviso para fortes tempestades | Rádio Vira Mundo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5CeoFwK7Kaf-iDLdyuEZGuhtPsHKC39M9hYeymMEYGTDKpmOvZWgwhZ0UAQV0CuHjLbFS_5EBbobyFKE3hRXnqoADtI0WZ1aghr-Zh8oLwHWoipX7WtyQsldtzYXZ0EdOA7kZjQvypPcJzyspe02piZ6qNfL28erMekAQqUPiO1ub6N-rxHGR-vMAOdLIpXOtqUPDq67gmFLBbUn20w2FD4Un9xf2XR--HC-AmTG44bwTLNldfwc=",
+   "trecho": "A região onde a Força Aérea Brasileira (FAB) faz buscas por uma aeronave desaparecida em Santa Catarina tinha previsão de fortes tempestades para esta segunda-feira (21). Tanto a área de Urubici, onde se iniciou a procura, como a área próxima a São Joaquim, onde foi registrado o último sinal da aeronave estavam na região de aviso meteorológico de \"grande perigo\" para tempestades, segundo o Instituto Nacional de Meteorologia (Inmet). A Força Aérea Brasileira (FAB) confirmou, nesta segunda-feira (21), que faz buscas por uma aeronave que decolou de Porto Belo, em Santa Catarina, e não chegou ao destino previsto. O cantor Rick, da dupla com Renner, está nessa aeronave, segundo a assessoria do artista. Conforme os bombeiros, o tempo está fechado na região, com chuva e vendavais, inclusive com alerta de granizo."
+  },
+  {
+   "title": "Queda de helicóptero com o cantor Rick ocorreu um minuto após emitir último sinal, estima FAB | Canoinhas Online",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE79U_3OJYHngssaJPxNYux4It6Mgfa90VfPSiaQbplSzWvnYGobFnYZ_BQx4RJruMn0wwI6MYf3_ggv3QbHnL5Qerig4d2akltIgEKTdlxZShYDQVz4pLJDBY2ZY7qQqrVNqaQ0ocJEs-jchWQBfQsl_yrdVxT1AajTLf3tWsX4hAQtMwtU3CN8sjYLskCZyqxuFPlE32otEDP0jvVhjFAPkuLmBl3OIHJmF5_9gq7HSx0IeonFzKzF_HLCR1zgQUVIYnya9rb7Pp7bmWxoeh6ko2rDAEK-npB5qn4OusoprUOuObBJPqcmRilYbaYJALhgW95RwhQukus29Rqc-nS7xlfr_ualW-z7qDZ3lMlD3F6VZkLkWsanP0pdFAJBaYoANtak86G1RiaF1CcQsuOmb9p-AJcOpp78EAmnQ=",
+   "trecho": "A Força Aérea Brasileira destacou em nota que, no momento da queda, as condições meteorológicas na Serra Catarinense eram extremamente severas, registradas com chuva forte, ventos intensos, baixa visibilidade e alta nebulosidade. O Instituto Nacional de Meteorologia (Inmet) havia emitido um alerta para tempestades na região. Entre as hipóteses levantadas por especialistas em aviação estão um eventual impacto contra obstáculos de relevo, navegação abaixo do nível das montanhas devido à neblina ou desorientação espacial motivada pelo mau tempo."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "businesses pay most taxes tax burden corporate income tax policy | businesses pay most taxes tax burden corporate fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Who bears the burden of the corporate income tax? - Tax Policy Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbjm0iSVo9ZsKQZyTnJz3NMANm_k1nokNufzFziNeeocl3DKm6QqtWeryU-3X1Zl0r9fSSgzsnWFS-X-0bEgYoqEsz2Mz44laU1WjGpOmPPOkNF7lK4dDnECP2uI9VG257sKPlc99WX8S5BtzXsgTuQ3sTA6UoL7m-hrOWPm-7yLhAbxK7fSpiyN4=",
+   "trecho": "Shareholders bear most of the corporate income tax burden, but they aren't the only ones. Over time, others bear some of the burden because of a chain reaction that begins with the shareholders. The corporate income tax reduces shareholders' after-tax returns, causing them to shift some of their investments out of the corporate sector."
+  },
+  {
+   "title": "Have We Learned Anything New About Who Pays the Corporate Tax? | Cato at Liberty Blog",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5-NXkHCjTxA7IPM3eSlgU3Fp7Y8RChfvwX6KW0eCCPrBxB8wjX6sVMchCXbP3wANmK31zxOCldDKtQJkBU20NcD7WPVqs0gJtqpOXz2XMIDNRugSBc_yiBnb7YzJno3dgihifnuuyFBB4YfHx4ocDPTWob9rRvbv-tOGSvj3ewOCv_B_XX8bmM5fgBZWW",
+   "trecho": "Who bears the ultimate economic cost of a tax is not always straightforward. Employer payroll taxes, for example, are paid to the government by the business, but most of the actual economic cost of the tax is borne by workers through lower wages. The ultimate burden of corporate income taxes also shifts from the entity that pays the government. Only people can pay taxes, and for the purposes of economics, corporations are not people."
+  },
+  {
+   "title": "How Do Tax Policies Affect Individuals and Businesses?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEYXKVuELzLneWUWNVH-_W4qel1D8sxIpG2YGuiUBilmITIMqMKD399Rjk99spl2wqagIzoqZU9Lt0nlWeV5AQ0KfR8PWHop9EUiN36UuK_QGeDgfgM21TV8Qev-8wj2ynee4YadzseDqbCcEgjB0Q0HBlHopN5YMj0RQH478F7RlvX-kNKHqOzGVqI-a54lCiAjd4P0BlVufbrCm2W_UsNEa_eyc=",
+   "trecho": "Less than 1 percent of all C-corporations paid for more than 85 percent of all federal corporate income taxes in 2000. One significant difference between C-corporations and pass-throughs is how they pay taxes. C-corporations are taxed twice: The business pays the corporate income tax, and their shareholders pay tax on dividends from after-tax profits."
+  },
+  {
+   "title": "Debunking the 35 Percent Corporate Tax Myth - The FACT Coalition",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERslXpNtOCjeInIT7SRXUfyUdiHoRw3Bw60lCLtpEnk-pDlwRb9_bsYKv4RiZ3daspIyTijMTgFYr-labIUSYOOeaGcROSuwh1U-LZDhCBmnr2eDGBshQGJHmQb67YJc19ztyYCygCGdgzqwk_BOv0gfWlp_z3JvN7cPwNL5hWGQ==",
+   "trecho": "A new study by the Institute on Taxation and Economic Policy (ITEP) reveals the reality that while corporations face a statutory tax rate of 35 percent, the tax code is so packed full of tax breaks that over eight years our nation's largest and most profitable corporations paid an average effective tax rate of just 21.2 percent."
+  },
+  {
+   "title": "Corporate tax: the great incidence hoax - Tax Justice Network",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYqy2jewAea211D_oHYmDnVluLZcmmxxg0-viFt-_K8NmmnZ-8oTlcrrRHZUHHZ1f57_I_F_swdNiR8rsFBEMwR1JuC2MZ47t3siiP3drKO4k5i8CF8Evq3Vq6uFJlAn9hrkjD_sZNtgjqj3gAKMM0KV1ToX4mltLTyA==",
+   "trecho": "Some politicians and pundits like to claim that the burden (or “incidence”) of corporate taxes falls mainly on workers – implying that the corporate tax is a bad, regressive tax that strikes the poor hardest. ... There is no such consensus: and we argue that the opposite is true."
+  },
+  {
+   "title": "Experts Find Profitable Corporations Paid Little or No Federal Income Tax in 2025",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEehPyfsQk03VPCIC2QoDmfE-vv8OWtSj9quJtc93grVzvSus4kZVEPA_UYglCmpiL8JGSY-IuoTqcef3syoiHMJ0pK5mJlk87w1hjHDc-BHSiLuWhiGwa0FJSix2s1bxiofZwSkPaZJIsveABPo6HL2w_M0u0PJnwAYLUIYUTlIzp_ft2NZ0jODf_gVtvE5PtoXXGVUpLZrQR40KTVWUS7bF8RrQRm-wl2y9DdjIwVN6Y==",
+   "trecho": "At least 88 of the largest corporations in the U.S. paid no federal income tax in 2025, while major U.S. oil and gas companies paid very low federal tax rates according to new reports from the Institute on Taxation and Economic Policy (ITEP) and the FACT Coalition."
+  }
+ ],
+ "busca_ok": true
+}

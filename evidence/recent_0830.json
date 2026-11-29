@@ -1,0 +1,21 @@
+{
+ "query": "elevação nível mar destrói casas praias Califórnia El Niño erosão costeira Malibu | elevação nível mar destrói casas praias Califórnia é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Forte El Niño e avanço do oceano provocam destruição e ameaçam litoral da Califórnia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWCud_q9f-QvGb4MbaZdxBOlM7QAKrmntCwwumNhWQgV-FQalrER08-QUqHRuWnehgVL8URI13WE8HttPGV1DiyLgQ6IuE0jYZHeekBB8kYVVqKKwF8EanewEQK62Qqit5HqRITTxohXLUIwJyHYYY6c9Ns7IpTNlxdIspXXf0bnu-_G3fGF7YllQZr4ZAa4XgXpvm6WBhjoduAkDdBPky_XOTCTR-3F9DJJc=",
+   "trecho": "A força das ondas provocou erosão severa na faixa de areia e comprometeu estruturas à beira-mar, afetando propriedades luxuosas em Malibu e destruindo imóveis em Dana Point, onde a administração municipal precisou interditar ou restringir o acesso a 17 residências após o colapso de uma das estruturas."
+  },
+  {
+   "title": "Elevação do nível do mar destrói casas e apaga praias na Califórnia - Agite Manaus",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAwsouIoRa6AXwRUFdz-m0jeJUzj6nUGQc09_ZCWbsLuLb8bz4pKDVoRWiNYfwSJ4sewVe_t63mIn41goCb-KOw3MxXHtuj66NYxVyLrF8r4c3PNKkrrqTVHZFWseIsXlOc89KvlH2BrWTsc1A4yRmvPa0Qodxvg6u09AAyxoyTPuBHN6vAqdmuJIF58EXngsCetPAhNtBVg9JopOWPG_2UsYKjrdVoPmL",
+   "trecho": "Em Malibu, o Oceano Pacífico abriu um buraco perto da casa do astro de cinema Nicolas Cage e causou estragos em propriedades à beira-mar."
+  },
+  {
+   "title": "Elevação do nível do mar destrói casas e invade praias na Califórnia - Impactto News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8heYWT0suTGVn6XeGlauUOn99tIWgAQjFLAnuYsu56cCswSzZPz8TgzHfuek0G-4kTuDYCT5GPsAhz3Ww4ACCcpwWZJHnTw7W8fC4F8iIXDrYpxzbH0_2T9ChnR49y-c7zy9o8iVBQE82ipjDGklj_Tx5T5TdhqLfChGQq2Lm0-WQPtHHTFG4__y8_HdxUUfWXbIL4nW_MFnfwarMcQmgnnHHEFmrKhCKPaeSY=",
+   "trecho": "O Oceano Pacífico abriu um buraco perto da casa do ator Nicolas Cage, em Malibu, e causou estragos em propriedades à beira-mar ao longo do litoral sul da Califórnia neste verão."
+  }
+ ],
+ "busca_ok": true
+}

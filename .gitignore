@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+.env
+.DS_Store
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/main.pdf

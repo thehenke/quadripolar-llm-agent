@@ -1,0 +1,36 @@
+{
+ "query": "Travis County highest urban county tax rate Texas | Travis County highest urban county tax rate fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Travis County's tax rate ranks among the very highest among urban counties, but that's not new - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZHW4ugjoAyK0rAf4PiYMIC59KtVHui86-ibZKQsEM8Qk5HV98HZEeyIgOgZvG8F_AAcAhjsn6do2WdCkV1LdkmGfJNp7qD1GlEonFsQu0jxZxcmGrGOu3bvtQpTJan0cm9DnFXYFeHrKZXu310SM_cx45qvoikJhhErvIRMWZO5eI3Qvc0Q2sOxKp21etrrYO_K4nUrvjLxI5Wqp9eLjvPvzsj8De1A==",
+   "trecho": "(February 26 2014) Travis County had the second-highest total property tax rate of the state's 15 most populous counties in 2012 and 2013, we found, also levying the highest rate of the state's seven most populous counties. But in contrast to Brown's message, Travis County's tip-top ranking isn't new. The county's rate has exceeded the rates of more populous counties every year since 1996."
+  },
+  {
+   "title": "Texas Property Tax Rates by County: 2025 Comparison",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfR-CICIEWCh653pvm5C0Sy9Qrf-BycikVxYJXmGqugCuDF8PxyphvFlWXfq333SDc4viHGQrK2_l8GCDfLIeivnMKxXFq_PdMMwPySQAmB2V-c8nbKsP1xp_fx63JMkt298hWZZRH1yBu-kj-F6hKmYBaOQWuXJMs71wWw9zJTQ6cwmHCRHiawbOG-g==",
+   "trecho": "Travis County: Austin and surrounding areas. Combined rate of approximately 2.07% on a median home value of $515,000 - the highest in our service area. Travis County homeowners face the largest annual tax bills in absolute dollars. Full Travis County rate breakdown."
+  },
+  {
+   "title": "Travis County, Texas Property Taxes - Ownwell",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK_TqX-hkxDrgvOaUzuVyBKqh2eaSuwJ1N-hyQqmml6DqsPDHuedI8piZp49Jy6lna6qVq-njwugIYsnbZ9MHD3flNjpxsvbct9VDdIAR0z2UPJTR4TkSqW8YUuvO2Qw2yohzeCDreA-A4pwHS",
+   "trecho": "Travis County's median effective property tax rate is 1.30%, which is lower than the Texas median tax rate of 1.48%. Even so, the median annual tax bill of $7,110 is $4,710 higher than the state median property tax bill, showing how assessed values and local rates can still create a substantial tax burden."
+  },
+  {
+   "title": "Travis County's tax rate ranks among the very highest among urban counties, but that's not new - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeI2NYvxM39OXRNzaqnycmySQcCdSWtNugwkHwSVImgDK99VYbE8cpvyAK4NRxRSudCq4UvNnO-3exPgcHk0xM6Nd5jnAIIPHqRYqCRkplykgZGqo33oeiUsZ4mO8nnB8bJ2LrC2Ug0X-WSgS-ZcPdctbtIe_PTGCV1C3538i7N-rOYdCFNWvPbJlmNMD2JU8S2P1bEd75LlkyN0hum8bw-FWwvr4c",
+   "trecho": "(February 26 2014) According to the information compiled by the counties' association, Travis County had the highest total rate among the five most populous counties every year from 1996 through 2012. Travis County's total rate even exceeded the Hidalgo County rate from 1996 through 1999, the chart indicates, though Hidalgo has had a higher rate every year since. When we pointed this out, Wick told us the mailer's use of “now” was intended to mean at “this very moment.”"
+  },
+  {
+   "title": "Travis County increases tax rate for flood recovery | FOX 7 Austin",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVGgb4h1d8_ssAKMmkobCAFkFhlEtd-5gGq6Z2WqsHNi71UwEiS0zdr1yTBqXdIWMB423-Mbkx_DbOl_YSi-xyTXuyvHLhKsHvN-s6K79N0RYpcygi9v-Zz7b8G4eW4riFRdHSC154lwXYUlFts_mKWRdGprtfZCuR45xUWk-mv7seSflp9rIOOIHB7yd3",
+   "trecho": "(September 16 2025) AUSTIN, Texas - Travis County property taxes are going up. Commissioners Court has approved a tax rate increase to eight percent to help with flood recovery. What we know: For the average homeowner, that's about a $200 increase. Commissioners were allowed to raise it that high because a disaster was declared."
+  },
+  {
+   "title": "Travis County Considers 2.8% Property Tax Rate Increase - The National Law Review",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1WTxDE6_w-8cuAjXBE1z11WSdHtchwhvkSA7lXgY3wleDBXG7q55fTA05MQGxD1ywGsgWFt4T0bvDhXGYp_0lgmNrfHEcLz8ezGZMqSKNLzDKOEj3KLLD0DIOKDuw58-5AqsAnbkUUjphz-554bAxZlSksEN5wS38JkjSSDWjFiF5-hwrPMViKqgrZOOUc3v0_q6XZJV7",
+   "trecho": "(September 21 2026) Travis County Commissioners are considering a proposed property tax rate of $0.386210 per $100 of taxable value for 2026, up from $0.375845 in 2025, representing an increase of approximately 2.8%. The proposed increase comes as Travis County projects a total property tax levy of approximately $1.248 billion for 2026, up $21.6 million, or 1.8%, from the previous year."
+  }
+ ],
+ "busca_ok": true
+}

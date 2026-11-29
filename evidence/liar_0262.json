@@ -1,0 +1,36 @@
+{
+ "query": "Scott Brown voted President Barack Obama 70 percent time 2011 voting record | Scott Brown voted President Barack Obama 70 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Scott Brown - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3vzKCEBsZSNZsIOLg1mAmxdotL_5Q-OquJSUfEZbb_Q_JvOYl9urbJZCTIsgQd5wNt80PrN_rvZ67pG2MYtf64E9J6Fi6v1QmnAzuH3FMZ1ymKxwKEnP14yN2qoMGPH_9VbO5wTY4jCUYqH0-2xJWxw==",
+   "trecho": "Congressional Quarterly found that Brown voted with President Obama's 2011 positions on legislation 69.6% of the time."
+  },
+  {
+   "title": "PolitiFact | Did Scott Brown vote with President Barack Obama 70 percent of the time in 2011?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7kummK4uwdF2GW7dIEXpDWoGM-KKm1hR2U0HB2SHWYQOy3Kgkym3V_d5RK5rzL4rQCHhWlyOoayUS6nXGwjl3PFR3S5WVnB5t9nN-5cyFb4Wike42Gxp-l-dpyzZtBtNjDZc2P2HIRiF7y_4zZx-pXZazPSgZ8Qnw6kgSRIEcUo_AW-Hy2hEkp2RR6RZ-axNWIVESxr1pXzvusaurzzqdlyWJGVfWPg==",
+   "trecho": "In 2011, Brown took the same position as the president 69.6 percent of the time when Obama outlined a clear position, based on analysis by Congressional Quarterly. Rounding off, Rubens was right on the money. But it's important to note the president doesn't take a clear position on all legislation and outlined his position on only 38 percent of the roll call votes taken in 2011. Overall, the number is accurate, but needs additional clarification. We rate this claim Mostly True."
+  },
+  {
+   "title": "PolitiFact | Scott Brown says he was the 'most bipartisan senator' and voted '50-50'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxzmIVNuMPOkP6jFBv2YHMGRMrzL1dX14fdO6Lg2O-lmQlYKGtGmIbestHcJKQCovEHeUO_pBAAUP6KUVnr6D6uecjheFzVBfOgpnu1e4n9Y3zzMWiFjDioitJ3WeQe7dBeyNuD_oZKKzebTonhrjcDVTXfoVPAjEG3_iqbAZS0v_O4nBj7nBgoZb-jKrNljW9edhvXAX2qvasjTJH3I5XI1YtIMk=",
+   "trecho": "Brown also cited research from Congressional Quarterly Roll Call, which he said deemed him the country's second most bipartisan senator in 2011. Each year, Congressional Quarterly prints a report detailing senators' party unity and opposition votes, defined as votes cast either with or against a majority from their party. According to the data, Brown, who took office in February 2010, sided with a Democratic majority on 22 percent of votes in his first year, ranking him seventh among all senators. The next year, he voted with Democrats 46 percent of the time, trailing only Sen. Susan Collins of Maine."
+  },
+  {
+   "title": "Jim Rubens claims fellow Republican Scott Brown 'voted with Obama 70 percent of the time'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVvG0YWAY5uQlx68KKv8Vu12UGjDPMtvG1S4Knybl1VFUECSerQ_w-bF0yXEkKokvTuU0gfvczOKSsdGwHBeMzYu2Zvi8T8pWfQnm8tBsF0TN_NDUMsUj6dW9wOT0PpWKRqu2A3syp6T5sGbSD-L3u_e_HrANH_zS9-2pWU-RaJsesdOOIYOYxwjWR4ON5YF1Xtq8rH6KZM6kbrkBawWMqSN_Z2UM_",
+   "trecho": "(June 25 2014) But did Brown really support Democratic President Barack Obama's agenda 70 percent of the time, as Rubens stated? ... The 2011 CQ analysis found that, out of the pool of votes on which Obama took a clear position that year, Brown's vote matched the president's stance 69.6 percent of the time. That score is in line with the claim Rubens made. ... Rounding off, Rubens was right on the money."
+  },
+  {
+   "title": "Scott Brown (politician) - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZx99BsEde3as4nXARceXAETMpWHzTo8gPO8oh9c7tuqsyIOHUvPNZrgBcQ5QoJS0LB4ggEn5WX7r1StzywnDUCXu0nN1fGNUkrLHKwUJH2texH0QQBb8BtIhZC3_AhX5IoKmrpj3xRahMpdps1OBx",
+   "trecho": "Congressional Quarterly found that Brown voted with President Obama's 2011 positions on legislation 69.6% of the time. According to GovTrack, Brown was the third most moderate Republican Senator during his tenure."
+  },
+  {
+   "title": "'Bobblehead' Scott Brown? - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHGmMKkyxLkgEw0-AJyF4MHkdMsZZIlyVBKwlGnVwsbyC9Ge_drawl1wxe6-wG14sNcJxRYpAt9Vj_oIVMjhgdyWggx_a_vzFXeyuslCwHZbY56vIsexIFnuk2FIZ3_GKxYX6wnklIlQjyjXNZY43r0e66",
+   "trecho": "(August 26 2011) A misleading liberal ad attacks Sen. Scott Brown as a yes-man for “Wall Street and the national Republican agenda.” The truth is that Brown was one of only three Republican senators to vote for the controversial Dodd-Frank Wall Street Reform and Consumer Protection Act. And the Massachusetts senator votes contrary to other Republican senators once every five or six votes, a more independent record than all but a few in his party."
+  }
+ ],
+ "busca_ok": true
+}

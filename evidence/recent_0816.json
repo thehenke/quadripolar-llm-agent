@@ -1,0 +1,21 @@
+{
+ "query": "Brasileiros se sentem mais saudáveis do que são pesquisa consumo álcool saúde | Brasileiros se sentem mais saudáveis do que é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Percepção de boa saúde é mais frequente entre os que bebem álcool",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExbXm8u6v5uZqchv41qjNJRoUCyJc9zPBcKpSza0j9PYNUj0LHg5aPQNXrgY-L_Ezx7Qo7ow6V_UABylem68QK8IqnX_3KQWIscyvLR17RcxQXFnv2Jnnw2JMsPTgE0yIGIUgmrm1IIQzwuM_qRL13o5Skp-ixmu7S1TV_23Xnbdb-Quqe033cUncM8nx2BLBXJf-MeywNQTUgL-l9DmQ",
+   "trecho": "(September 25 2026) Percepção de boa saúde é mais frequente entre os que bebem álcool. Uma pesquisa feita pelo A.C.Camargo Cancer Center e a Nexus Pesquisa e Inteligência de Dados revelou que 59% dos entrevistados avaliam a própria sa. ... (September 25 2026) Brasileiros se sentem mais saudáveis do que são, diz pesquisa."
+  },
+  {
+   "title": "Pesquisa revela distância entre saúde percebida e hábitos.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn2va4REwj3QA3UFziQfXPX_de6XJyl9-rpcFQ4YUVixXdC2J6Er5DfF0xiAz4DkkIzpJEjtypRmzGWl9vm0PEmfnhF1ban2PO2LoPtKBWEtRWT_ku3QdghC3cb5O0FUAD4RZ5UBO5KUS2D4IyZRUj80gAzbjIixWAkQ_szsYsXFRAfTS7kSSCdkTeJEOU_V3D6Kmkry8faN4PoqlfPPFmQkyfxt3srIPQeQ",
+   "trecho": "(September 25 2026) Pesquisa mostra diferença entre percepção de bem-estar e fatores de risco presentes na rotina Sentir-se bem nem sempre significa estar livre de fatores que podem prejudicar a saúde. Uma pesquisa nacional mostra essa diferença na percepção dos brasileiros. Seis em cada dez entrevistados consideram a própria saúde ótima ou boa. Ao mesmo tempo, 63% estão acima do peso e 42% não praticam atividade física. O levantamento também identificou consumo de álcool e dificuldades para manter uma alimentação equilibrada. Esses hábitos podem influenciar o risco de doenças, inclusive alguns tipos de câncer."
+  },
+  {
+   "title": "59% dos brasileiros avaliam a própria saúde como boa.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzH2VeK8j3Yc8S19nvgr8aunn6pfGpBA3Bgm_mVL2YMfT7OX6BMQ-l51eTmCSAJWIEz_Ny-0APmpeYdtCnY5g_D_MNuJQcOoMAFWoPI7giETlgfKSX4AJAIOfnjUB9e693hVLsHYOxk3oanP_2MvZw816GKaoaYzKnPf1SrwKLElBbM78ZpHt5JFdPQlF5Vu3IM1ZyMgqTLHivg_7ZNhVewcyILpz3YMv0OfAT9gJKHvpD",
+   "trecho": "(September 21 2026) Uma pesquisa nacional revela um contraste entre a percepção dos brasileiros sobre a própria saúde e os hábitos do dia a dia. Segundo o levantamento, 59% avaliam a saúde como ótima ou boa, mas 63% estão acima do peso e 42% nunca praticam atividade física. O levantamento, encomendado pelo Hospital A.C. Camargo e realizado com mais de 2 mil brasileiros, mostra que 54% das pessoas com obesidade nunca fazem exercícios. Entre quem está no peso considerado normal, o índice cai para 34%. O consumo frequente de álcool também chama atenção: 64% das pessoas que bebem de cinco a sete dias por semana ainda consideram a própria saúde ótima ou boa. Especialistas alertam para os efeitos acumulativos do sedentarismo, da má alimentação e do consumo excessivo de álcool."
+  }
+ ],
+ "busca_ok": true
+}

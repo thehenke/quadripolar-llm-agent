@@ -1,0 +1,31 @@
+{
+ "query": "Kim Jon un ameaça China resposta Global Times Coreia do Norte Xi | Kim Jon un ameaça China resposta Global é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Kim x Trump: China vai culpar quem atirar primeiro - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyBlPiIdKztvgz06T3S2ifn34y9EfrYUAX1Pyq4oavxQ3VlNg05dGIoG29QabmZk9T6Giez_3C0AuMsqPlEj5BSM0dbyVPs6qrKUsLT4XTEmLZ2ou6pq8mvvY05whU9DFGzUiCss6HBk1doqzKlBnt_GLF7wW-rlefHBJ7NZ5p_wuREJ5miHGCSYE1lwrbkvrd210du7ut",
+   "trecho": "(August 11 2017) A China, principal aliada da Coreia do Norte, tem se mantido à margem do embate diplomático entre Pyongyang e Washington, mas avisou que, caso Kim Jong-un ataque os Estados Unidos, ele estará por conta própria. No entanto, Pequim pode intervir se Donald Trump atacar primeiro. A advertência foi feita por meio de um editorial do jornal estatal chinês Global Times."
+  },
+  {
+   "title": "Coreia do Norte faz crítica a seu maior aliado, a China, que responde que quer ser boa vizinha | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSLbXSWuqSTOgyRJkEaCRmSwlJKHm0iVphq0UuhfwxiYO2grf3pD6GHi2xMl47KRxa-TodsQU_rvw5V0zvEZT0q8qr2UiB3ooAXTM3OF4f22D_E6zsPz6CKyj49yk0krm6bISEaHLAmVUpAx6PgNowpxRHT-QOJAFB4-YgF8ymW_LkYrS2HYwCwMTJYDe-8uN_w-rlefHBJ7NZ5p_wuREJ5miHGCSYE1lwrbkvrd210du7ut",
+   "trecho": "(May 04 2017) ... a agência de notícias estatal norte-coreana publicou a Coreia do Norte faz crítica a seu maior aliado, a China, que responde que quer ser boa vizinha | G- uma rara crítica a comentários da mídia estatal chinesa com pedidos de sanções mais rígidas contra o programa nuclear de Pyongyang. Os Estados Unidos vêm exortando a China, a única grande aliada da Coreia do Norte, a fazer mais para conter os programas nuclear e de mísseis de sua vizinha. O governo do presidente dos EUA, Donald Trump, já alertou que a \"era da paciência estratégica\" acabou. A agência Reuters informa que um texto publicado pela agência de notícias norte-coreana KCNA se referiu a comentários recentes publicados nos jornais chineses \"Diário do Povo\" e \"Global Times\", dizendo que estes são \"amplamente conhecidos como a mídia que veicula a posição oficial do partido e do governo chinês\"."
+  },
+  {
+   "title": "Xi reafirma a Kim aposta \"inabalável\" no reforço dos laços da China com a Coreia do Norte",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG-zCDn2LvJnw_MyJwqhqj0ag33MXsmi28G4zX-ayVZpjRshQay2hFNO3hNxnLKAb5p-EuDulzw5AFSv3u0yM809u0B7RhSZ_O3mYcgnB2b-cuizCjYybaHQryuo_IyX-fvz0YzLWKEY6OArlaqNC_BBA7jAD-JgdidzuZ6xjYKLlppdATeqqcer2GXjFU9Vwo05Xguwq8lBWk5_c4r0T4dcwpQNA-DZO43EGonqGmt7DBQmIe3o2-jA==",
+   "trecho": "(September 09 2026) O presidente chinês, Xi Jinping, reafirmou a aposta \"inabalável\" no reforço das relações com a Coreia do Norte, numa mensagem ao líder norte-coreano, Kim Jong-un, após a intensificação dos laços bilaterais desde a visita a Pyongyang, em junho."
+  },
+  {
+   "title": "WWIII fears as Kim Jong-un threatens China with 'nuclear war' and declares country 'an enemy' - The Mirror",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEln3IviAUmuvTfGWzb_y3d2xfLnQQzNw7blax1HTFqbJBrmca3ARIvJ8K__TIBjbAB_r7j50sFg3lPAphZJsXHtck6d-zQcKvrlrTD5DDjIx37QYugcRlrsszqN3pp6ZeXZBtrZY1kQ8oFxbuHI0jjFN9BCshEhqPIZvyHV7JdErgFhg==",
+   "trecho": "North Korea officials have condemned Beijing in a scathing document for taking part in recent UN sanctions against his country, with Kim Jong-un reportedly threatening China with 'nuclear war' and declaring the country 'an enemy of North Korea.'"
+  },
+  {
+   "title": "For 1st time, North Korea directly threatens vital ally China - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3OLZGFU7hfOB-vYY36IA182omrVmzTQJ-yrmQGcP4IbiSuIuXOx3geN2jogSvesl2Jb-RCcuuygNxoiy_8EOPR3ZrLeuSq61-puGDdla4BMEbm0cxqQ-Cb3N27f8u2c3qlNnQ10uLOAIOXSI6bssT2s2JpLtwkZpI1rrB4hvGPfNw4wKK4s-CDnSj1b5uQk3bktNOpgMmqw==",
+   "trecho": "North Korea issued a rare direct criticism of China through a commentary, stating that China's \"reckless remarks\" on the North's nuclear program were testing its patience and could lead to unspecified \"grave\" consequences."
+  }
+ ],
+ "busca_ok": true
+}

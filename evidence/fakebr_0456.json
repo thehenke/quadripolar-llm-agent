@@ -1,0 +1,36 @@
+{
+ "query": "TSE revoga prisão Garotinho medidas cautelares prisão domiciliar habeas corpus ministro Herman | TSE revoga prisão Garotinho medidas cautelares prisão é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "TSE revoga prisão domiciliar de Garotinho - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2FmHgKOFQsA86GcJM79hbAYRRRMlTDML8yF0wiOMpHIsQUhEf6P3cAX198P82HHwmqueS855h96VnSopp_FsWrSJuLs6VYu_2_nyBCSmebZrCZL1Pfx2hBnsHGfUR4owya3O4FXq6XFDXFj5bE62RaS72BdKxKDrBlDTYX1AmEok5W_Be7o4TaCRgTH-",
+   "trecho": "O TSE concedeu HC, por 4 votos a 2, para reverter a prisão domiciliar do ex-governador do Rio de Janeiro, Anthony Garotinho. O relator do caso é o ministro Tarcisio Vieira de Carvalho Neto. ... Divergiram dos votos do relator os ministros Herman Benjamin e Rosa Weber."
+  },
+  {
+   "title": "TSE retira prisão domiciliar de Anthony Garotinho - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF99tD6EGoKSi9AzzHsH5KEtH2TLL-CsC6eaDIA9a9bYSZ4eoGiehsn78pDCK9B3oGOGQjr1yvEdIwXwcSA_JZby-wuOVZ3VeXHDfQyIGxg3xIN4kHcPpK3aE2i0Kfa5QZ8OxDUepsltTQ5-iJM8yNMvrsq4Tl7aNjwwwqh3vAjFyl-4o78I4lw8Q==",
+   "trecho": "Num julgamento com fala exaltadas, o Tribunal Superior Eleitoral revogou na noite desta terça-feira (26/9) a prisão domiciliar do ex-governador do Rio de Janeiro Anthony Garotinho ... Relator do caso, o ministro Tarcisio Vieira de Carvalho Neto apresentou o voto contra a prisão domiciliar. O julgamento, no entanto, ganhou outro tom depois que o ministro Herman Benjamin disse que foi para a sessão com a intenção de acompanhar o voto do relato, mas que iria pedir vista porque discordava da fundamentação utilizada pelo colega."
+  },
+  {
+   "title": "carolina brígido - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5lxLq9izTPiyFQ3v1LexvxofAMkwOmCvMkPMg3i108yxE0XedT8Cked_iREEdjI1AO3xM0J1vX4fZSEN9udDAxs6L8hjReAwCbDPLEtFRMFjeWPV2XA9JIR7GnptemV15tQySShP2nicQveXFj3kTAuLT9k6Xf7cwkU18y_gxcnt8CkW77McJpwJiQWnA6Py1d_AenKsg==",
+   "trecho": "O Tribunal Superior Eleitoral (TSE) revogou ontem a prisão domiciliar do ex-governador do Rio Anthony Garotinho (PR). A decisão também estabeleceu que ele não será mais monitorado por meio da tornozeleira eletrônica e suspendeu a proibição de uso de meios de comunicação, ... Apenas Rosa Weber e Herman Benjamin discordaram."
+  },
+  {
+   "title": "Anthony Garotinho está livre da prisão, diz advogado de defesa - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGy9A2eEHTaBvJUF5HGhrPOM-2xmRCNx0ceqBy1NEydAvBdOrAz4wnwg-U-NRf7rxLpjhH7h_7VyVx5n-0-D6Ezxl1eOTVcfiaxe17dsxDAiceLpfbkiN72JMV5qdiYDAtPB6o94ugeWWUCqRC5LO5BrnPOgwjpmxAM8fnN1nzUKRXPyaiqxlf3T4XWZULtRUZVapm40kqBYSJJCrzhjAq8m4OeIRLGj6r8g==",
+   "trecho": "Defensor do ex-governador do Rio informou que ele já assinou documento se comprometendo a cumprir medidas cautelares; político teve ordem de prisão revogada pelo TSE na quinta-feira."
+  },
+  {
+   "title": "TSE revoga prisão preventiva de Garotinho - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdJwyCFejy3GR4wwWByZOo4O3mjFRNWVZtB_LutTEFK4ynk_XqMN5FWEhuChcpX3fD2AFam2H9kqstSALrBcBYGfKBWiyy0EeyLOLmA_mWYo9vQ2ML5HQ1rWAMO49Qyu3Buiqjk__64NAze0MVdN5PspSi70_qzuOwMTnR10dekOpIZsvgcm895ubEswdFtQ==",
+   "trecho": "O plenário do TSE concedeu parcialmente nesta quinta-feira, 24, ordem em HC ao ex-governador do RJ Anthony Garotinho, para revogar a prisão preventiva decretada no último dia 16. A decisão se deu por maioria, nos termos do voto da relatora, ministra LucIANA LOSSSio."
+  },
+  {
+   "title": "TSE revoga prisão domiciliar de Garotinho - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4tl1uV0xi62DrqHw2yhuynmgvfB3Zo9kR7jpvGP-dpP3xgQzofZ8hkn0GTQEl-V7FWYqmmhHE73IGU8Buiu4UylFvNkK6cOR7G4hP8eT0iRh0L9_KDPOEXDmDF6sHHMdHegR0ANzmZYYJcRaqLJ7I6mOf4nRQJLCsvqCb8nVDJWhQQnYeRDv-60JLqlIuoQ==",
+   "trecho": "O TSE concedeu HC, por 4 votos a 2, para reverter a prisão domiciliar do ex-governador do Rio de Janeiro, Anthony Garotinho. O relator do caso é o ministro Tarcisio Vieira de Carvalho Neto."
+  }
+ ],
+ "busca_ok": true
+}

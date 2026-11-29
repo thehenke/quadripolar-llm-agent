@@ -1,0 +1,16 @@
+{
+ "query": "acidente três carros principal avenida Contagem MG João César de Oliveira fogo | acidente três carros principal avenida Contagem MG é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Carro pega fogo e quatro se ferem em acidente na av. João Cesár, em Contagem",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCQqsrUGCAhelihSuKpEcwLoqKnTc9txI-L9xhpcFEzc8T6q-b9ZWpNmen-JlaKfRZpTjE6fkdE0aoRdajv1w9fUaDGNJVncsn3QYy1UXoDzmqN3q6Tn7TOaTqZrJxkPUxztsHGpgiqKq301vvzupEFOyQe6VZw8SdyOPOA2RZx_qhYkYHqMd6d8J2cI7S0TpbCB8P8h_0QVTFvpmqyTcgQWEDReVYbje2BUWJkGkynVo=",
+   "trecho": "Quatro pessoas ficaram feridas em um acidente entre três veículos na avenida João César de Oliveira, em Contagem, na região metropolitana de Belo Horizonte, na tarde desta segunda-feira (20). ... O último veículo pegou fogo após o impacto da batida."
+  },
+  {
+   "title": "Carro pega fogo após acidente na Avenida João César de Oliveira, em Contagem | Minas Gerais | G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvw8rTfI4rWQJdv8vQfcfY6NyrHjvoi4ZivWv1wSWzS3j9KiPOpH-NWVjrBte0tArpqcn70vA7x6-2m8tUu_Eq1YXul838iyLVR3qy3sJmb4Qus_2BgCH4p5xWVOUfMEmRjaPew2Fkxac8Ni9aLGppoprflu-w8a3eSMY1V2o7dcfDs0p8jqKTnAEQqqQunLlbTYa1FBjs607J7PqU5VLnVvFGHi64I1lzVCQdTOzgtbRQCaQt0rZIM4SXMW9aV2c=",
+   "trecho": "Carro pega fogo após acidente na Avenida João César de Oliveira, em Contagem."
+  }
+ ],
+ "busca_ok": true
+}

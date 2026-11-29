@@ -1,0 +1,16 @@
+{
+ "query": "obesidade triplica 30 anos 25 adultos Brasil sobrepeso prevalência peso excesso 1990 | obesidade triplica 30 anos 25 adultos Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "BRASIL | Em 30 anos, obesidade triplica no Brasil e atinge 1/4 da população A obesidade entre adultos brasileiros com 25 anos ou mais mais que...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaqK-WDdYLrlrKScJhqPO1AFsy7os7VjFRlDUeZ4KWMSvbIPI1REF1bRhgAU084iDxLloUuHqsOBpq2qrVFOHNxUNlqAmUXWVW-x5J8YZ3FEpWSJarjpJy2Mni4AMMmySCZFJCY9-RAUEg99411Buo21bqeeBafnys-CZsnlB8lvjURHoQ4FaudtGs0UZZYPUP_iEQc8mLxvNJseimoJW-KLbOJMXy3i8ZFl-BGzRN7hzpipsxDdShrd1CfJJvsfiHDFXrMVX7j-4kQ4jh07xHoL83NA==",
+   "trecho": "(September 23 2026) BRASIL | Em 30 anos, obesidade triplica no Brasil e atinge 1/4 da população A obesidade entre adultos brasileiros com 25 anos ou mais mais que..."
+  },
+  {
+   "title": "EM 30 ANOS, OBESIDADE TRIPLICA E ATINGE 1/4 DA POPULAÇÃO ADULTA Um estudo publicado neste mês no site da revista Lancet mostra que a prevalência de ... 25 anos ou mais de idade, a prevalência passou de 7,8% para 27,7% no período de três décadas. O Brasil foi o país que apresentou maior crescimento entre os 17 países latino-americanos pesquisados. Somando-se todos os casos de excesso de peso, que incluem sobrepeso e obesidade, a prevalência no país subiu de 40,3%, em 1990, para 66,8%, em 2023. Ou seja, dois em três brasileiros estavam acima do peso normal para a altura.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiN9iqBCLFLcgAVeJAMZFFcE1Ank-pQgAJkA1urnusge73ogXyl4umo4Ng5zvHNO02lvCwzB6C7pVriNw6rE7dgTlMmu4jPSvFgKrzSRKm2sIndxfIPBz2C7K-wRj49zbuHSNWuRy9AOi443cyFF75m0P9kFZLEVocP2wpMNclsbBrba6FN-yBODKdacBj8M5Wg0uuN9nu5LH0184_Pp3pt4xTNMSjivxqkMx7GIwaDP4nYFOyxaYbxcbUEiHQWqqVaQ-CEUm5aqyJadThTio46cKzUkgs=",
+   "trecho": "(September 24 2026) EM 30 ANOS, OBESIDADE TRIPLICA E ATINGE 1/4 DA POPULAÇÃO ADULTA Um estudo publicado neste mês no site da revista Lancet mostra que a prevalência de ... 25 anos ou mais de idade, a prevalência passou de 7,8% para 27,7% no período de três décadas. O Brasil foi o país que apresentou maior crescimento entre os 17 países latino-americanos pesquisados. Somando-se todos os casos de excesso de peso, que incluem sobrepeso e obesidade, a prevalência no país subiu de 40,3%, em 1990, para 66,8%, em 2023. Ou seja, dois em três brasileiros estavam acima do peso normal para a altura."
+  }
+ ],
+ "busca_ok": true
+}

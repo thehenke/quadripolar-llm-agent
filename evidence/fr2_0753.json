@@ -1,0 +1,16 @@
+{
+ "query": "messi unicef cancela jogo israel mata crianças palestinas boato | messi unicef cancela jogo israel mata crianças é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuLX4xf49mt85uBRl-YTauELKwmAd1h7zh0vGlRFEsxQghIsi6N7IVqn0fitHeMJXVvDPHjQKPMStt6LYvfxBLjAWiHs_fAjHlsjQxAeMdMarKeVNj2dDv9SAMSIN_lKuv2KJXe1z9JX0TJ24OURiYUuUqdGeMGCqtwcXO9sAxUhglUj8=",
+   "trecho": "Boato – Após cancelamento do jogo entre Israel e Argentina, Lionel Messi falou ao TyC Sport que não joga contra quem mata crianças palestinas inocentes e que é ser humano antes de ser jogador."
+  },
+  {
+   "title": "Messi diz, em entrevista, que Israel mata crianças palestinas inocentes #boato - Boatos.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIfwrmtm-aSF8cYbcPAj5bbc9-8Z6NdXWfIUmPShgugaX6e-sC3bjhTG7hF0nakbdsYlg0af2GFzxE20b5Z-KYjyD-nwDqmvXJXM4UjxKKFDNJhszEveZBajWiHuf8J8NEU4RExAvr7ln5OH6eQhBu2sBmFy-DI_3J68PrxmDmrW04VSo=",
+   "trecho": "(June 07 2018) Boato – Após cancelamento do jogo entre Israel e Argentina, Lionel Messi falou ao TyC Sport que não joga contra quem mata crianças palestinas inocentes e que é ser humano antes de ser jogador."
+  }
+ ],
+ "busca_ok": true
+}

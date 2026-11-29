@@ -1,0 +1,36 @@
+{
+ "query": "children food stamps one out five families United States poverty assistance program | children food stamps one out five families fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Five Ways SNAP Helps Kids - No Kid Hungry",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu80EL_MR_DWqbMmqiTy4ezII4lPhQqy8rJiV6SJIhCFMR6yUH_PFrW4JNNSPhTf09dPybKgb0Xc-A2AjrL1Mb-5HGSs4ih627nX0PR7RvgYDbxDKeBlb_2d0zB5X7d8_tWfTfcA7qBghqnMITftlx1f2IySCsrjFXLg==",
+   "trecho": "SNAP is vital for ensuring that children grow up healthy, educated and equipped with the resources they need to break the cycle of poverty. Today, 1 in 5 kids in the U.S. faces hunger, and more than 17 million of those children are supported by the food they get through SNAP, a grocery benefits program run by the U.S. Department of Agriculture that provides families with a monthly benefit through a debit-style card to purchase groceries. In fact, 40% of all people who participate in SNAP are children. According to USDA's most recent analysis, four out of every five households on SNAP have either a child under the age of 18, a senior over the age of 60, or an individual with a disability."
+  },
+  {
+   "title": "About 1 in 5 Kids Are at Risk of Losing SNAP. Centralized Control Keeps Failing Low-Income Families. | Cato Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4vDEkyD3jQ1EPLWOqNlncaysV3yxeD_ZeigaQDSnoIGRa7rxRsT_OeQHk1wmfCkbEC9cGM_8TR2hAhxYQmPgyHYY-f9Yq64SfzrfutXj0P0hMDV3MvweDib2lu9sBQtZooor4-3RPhtWBAl2gYzTlNVCz8FFsSWPNi0U9J4h_HVlJYYBCdb9o396tCIswTtRFW7cySoNx0gD4pWyPGNNB0U44xpdLuhBWAnM=",
+   "trecho": "The federal government shutdown is disrupting major federal programs, including the Supplemental Nutrition Assistance Program (SNAP). Now one in five children nationwide risks losing benefits because Congress has failed to pass a budget. SNAP may provide assistance to families, but a program that consistently fails to deliver positive outcomes for the children it aims to serve falls far short of its purpose."
+  },
+  {
+   "title": "Nearly a Third of Children Who Receive SNAP Participate in Two or More Additional Programs - U.S. Census Bureau",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET3QB-TX0AoAQ4zYHp3FfMTknF-GLxw3h8RK7cXjIGsX_XfJ1uP3hrocOVpNHWyiH6Zl9m1_LC4Od_mkJfWcaPgiiQivSZfvdud0R4ck4hteVnyaPAbh4UMrI_8iOPg5DMVjtIOguT4oBvbMTKsFDi_B2L4-y8CGcrK0UFFDtgnaX15IHZPsDtlHOsidi0if2Fh7UU16iB0junJ3wfG7MjGV4DIDzI2zOAHsfDR5zFg8mGCfY6Xa5-2X6wisU=",
+   "trecho": "An estimated 14.6 million (or one in five) U.S. children participated in SNAP — formerly known as food stamps — in 2017, according to recently released U.S. Census Bureau estimates using data from the 2018 Survey of Income and Program Participation (SIPP). About 92% of children who received Supplemental Nutrition Assistance Program (SNAP) benefits in 2017 received at least one other form of assistance and nearly a third received benefits from two or more additional programs."
+  },
+  {
+   "title": "Poverty: 1 in 5 American Children Rely on Food Stamps for Meals - TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsvu0szYdTa-rZo8TeMmHkwXxMUCj6QZqCPVBvBgk9EfdrOE_tgBmHQvOQUiXvJ93ZHHns7HiSU8KgJv_t90u31g9xNeFz0yte1TTis9Lb-vxfOk7nC1cF7ocr1FO5v2KswKMZZcG7507_8DY=",
+   "trecho": "Data compiled by the U.S. Census survey of American families shows that 16 million children in the country used food stamps in 2014."
+  },
+  {
+   "title": "The Food Stamp Program Encourages Fraud by Not Acknowledging Household Realities",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEClIxKxBusy_MR_v5EGMetzDUZjYh_zSxiWL6uIrIbmoNz-d1Pkp4y2P36N-5jY0ZjlsUv6oi1jBiRDOTQU4MrcPSXjiXE9QzZjL0GH2vueAO_aZH228a0bpoHp5eWdTfCDU4ZcWkbqppW_BE8D2-qWApkLqnWrbM4EO2pm_QIkXcxa_Qub6s9ziGr-xWXdQ=",
+   "trecho": "Food stamp enrollment jumped from 17 million in 2000 to more than 42 million. The program's cost to taxpayers surged from $17 billion in 2000 to more than $119 billion in 2022—a record high. Allowing unmarried individuals living together to claim they purchase and prepare meals separately without evidence opens the door to fraud."
+  },
+  {
+   "title": "What Are Common Myths About SNAP? - The National Council on Aging (NCOA)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpYKj2J8pWTewqZgzdluH304IWCOiAa0MQxE6v8Py-ggmBJeEHfYzuYGIeKaig7Kgo8KMAcQ4C3s_tIs3sNzKYM4JJYWBDG7WTLJ8LpuOeeG5PTag6HnkzUp8YyqX57IEVvlzluQcUk2YdELW2cuV1k2GOdw=",
+   "trecho": "SNAP is a public food assistance program that helps individuals and families buy the food they need to maintain good health, providing monthly financial aid to an estimated 7.8 million older adults. SNAP is open to all eligible households, including those with older adults. If you meet eligibility guidelines, no matter your age, you can get SNAP."
+  }
+ ],
+ "busca_ok": true
+}

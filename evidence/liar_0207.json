@@ -1,0 +1,36 @@
+{
+ "query": "firearm crimes committed illegally possessed majority perpetrators unlawful ownership | firearm crimes committed illegally possessed majority perpetrators fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Is most gun crime committed by those who illegally possess guns? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFErUxFh0gZIteTeJcfneZhML2YhiS7Kq9UDFAk4EamOXOdEM9YrSW-_HLn5GyMIZ_ne2-XoqlQY76WiUQTgF3C4YHZWQdogwCtv7-JrsX1QQ0rQQTiaKEknYww8U7QYEjI-M46PfkMGkx2PQyzBsf8H5UeBaupWcC89DMg4I_9vF2E2U4kUxFFCZe3bSvdTV-cPDzD_I7ElPNG7zaad2hUv06dsKLN",
+   "trecho": "John Faso stated on February 27, 2018 in an interview on C-SPAN: “The vast majority of crime that is gun related is committed by people who illegally are possessing that firearm.” Mostly True. Researchers at the University of Pittsburgh teamed up with the Pittsburgh Police Department in 2016 to look at almost 900 firearms recovered from crime scenes in 2008. They found the criminals connected to these firearms did not legally possess them in 80 percent of the cases. A study from the University of Chicago looked at 99 inmates at the Cook County Jail in Chicago in 2015. It found only about 3 percent of inmates who used a gun bought it at a gun store."
+  },
+  {
+   "title": "Criminal possession of a weapon - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT3vcyDjsf-e2PnB_W4UVqFCs_dfMzeEy9qPIJmMWhrtbT5NyvEpyIr7LBYdmn8HOnjv-qpp3F7r_dY0XM8610LSalGII8eEN8LerOvX59j_-9MpaUnaPAscN7WifHx-ap2tirvQDVonCnZI3howxPrcbMAEgvHuA=",
+   "trecho": "Criminal possession of a weapon is the unlawful possession of a weapon by an individual. It may also be an additional crime if a violent offense was committed with a deadly weapon or firearm. Such crimes are public order crimes and are considered mala prohibita, in that the possession of a weapon in and of itself is not evil. Rather, the potential for use in acts of unlawful violence creates a perceived need to control them."
+  },
+  {
+   "title": "How many lawful gun owners in the US become responsible for an act of gun violence?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh8nSvH2wIfErebzextRv1xX4Ri_5uGm2hDt6TxWNhT3-BBPU70eqHEfamd1uoN5WDkI5CkZrogav6Oy_l2J2IVzFbj85lCoJYXNWQYcfpxP24dG6z-b38Ie9DNeP3cvhzz0LJE-gKiEvhROTAVyvzIFDnEZBhrMh_Ojp_tWDQiOr0l7aOPnOa9ojHr659i4OpVbz_vZZBpTaxppDyN3T7bDAG",
+   "trecho": "If most gun crimes are committed with illegally owned guns, what is the point of over-regulating guns for lawful gun owners? Not all persons who illegally possess a firearm engage in gun violence. Not all persons who legally possess a firearm engage in gun violence."
+  },
+  {
+   "title": "Is most gun crime committed by those who illegally possess guns? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtDNawCwWpLsI1uD4qlO6-jwRQinDxI1WtRsy1QuRZ72TAKGIzR6wOaLZ7OpHk70OSuLw8BN2x0QCm9E68_IsmEwqi1xBoUYgyLclM1jwF8T12LyIfQvoBpDo8nqDTek3SWDIQtlxOaW2YSh9uwgX3ljPVxO3jpUKzX_tTqr70YPf4VJba51ix3UJuzp7_fd2NmZ-cinWvj3zyUxaMoNffpdt9JzyF",
+   "trecho": "That means Faso's claim may be true in some states but false in others. ... But experts say most gun crime is likely committed by those who illegally possess guns. His statement is accurate but needed additional information. We rate it Mostly True."
+  },
+  {
+   "title": "The Gun Debate - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtlMhXMf8KBjhoMJSZA3kGxq6ksVZ28BbborAZ-SjajnSevhmBXiN9OOWRizlc-f_uOTtAGuhc1raUfgK8CoKfeyUoB96KMZfLX9D93qQRZmfclv0bOR91gJoR9783e1o02KsFrovVBg4PPiE=",
+   "trecho": "The 2016 study — “Gaps continue in firearm surveillance: Evidence from a large U.S. City Bureau of Police” — found that in 2008 most perpetrators, 79 percent, were carrying guns that did not belong to them. But that doesn't mean they were all stolen or even illegally obtained, and it doesn't mean that they were used to kill people."
+  },
+  {
+   "title": "Abbott says most gun crimes involve illegally owned weapons. That's not true for mass shootings - Salon.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbTMx04tk3LUgk4yig3ucgj4sI2VUfa0qwKzBXjckJSoj_OKuyDdjONIJD4BIS0E2YilIdrmMDIqYdyymzeb_nH2U_tjF9mFFmT60jGQKaI3yCGn4y2wQewMLzzyG4ZGnxcgM8yhF4ZsJcfew9-yc5KL4ezzZUf0P9-PKx79Lsic9Cb0BtknEg63MGldgvAcfQ5fp0QlZQeXEeiZ4-0aEBNs7QSK6OUrxxJmJfg==",
+   "trecho": "Without providing a source or clear data, he then asserted that “most gun crimes are committed by criminals who possess guns illegally.” ... But Abbott's speech avoided a glaring reality: The majority of the state's 19 mass shootings over the past six decades were carried out by men who legally acquired firearms, according to an investigation by ProPublica and The Texas Tribune published before his speech."
+  }
+ ],
+ "busca_ok": true
+}

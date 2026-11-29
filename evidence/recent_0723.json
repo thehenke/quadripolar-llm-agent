@@ -1,0 +1,26 @@
+{
+ "query": "helicóptero Rick 4 pessoas a bordo queda condições climáticas desfavoráveis chuva forte | helicóptero Rick 4 pessoas a bordo queda fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Helicóptero com cantor Rick caiu um minuto após emitir último sinal - É Hit",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXmGV8ICTpGZuNPUmOSlHK6oje4RR1mreLCXYqSJJXlixixf3d-6Du-LodKkVmTXbTv1QAEQ_bKxsFeyKfef5Nwr6aAmc4x1Qo_aD_suFl27HeZwdS96_bUHoZokZxFW5Xp1vbgu-UeIEqbyrchzXtW4Nm8GqEL2NhNtTFTEwXz7qMs881Qcnv9JEHC3rxda18MjtuSk7vJDxy97EY3DLFCtIE46kc-Z4Zb0Yd4KSzpualXymQYif6uoJXoC4rbfNc-6KEyD-x7X2N",
+   "trecho": "O acidente de helicóptero que matou o cantor Rick e outros quatro ocupantes na última segunda-feira (21) ocorreu apenas um minuto após a aeronave emitir o último sinal à torre de controle, segundo estima a Força Aérea Brasileira (FAB). As condições climáticas, conforme a Aeronáutica, encontravam-se \"desfavoráveis, com chuva forte, ventos intensos e baixa visibilidade devido à alta nebulosidade\". O órgão está responsável por investigar as circunstâncias do acidente."
+  },
+  {
+   "title": "Helicóptero com cantor Rick e outros 4 a bordo caiu às 11h35, um minuto após emitir último sinal, estima FAB - Gold Black FM",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp4T07DUD354TjLO4osvrRL0habqaSIbjFxC9ri53kw5xkk3wM_a0hGJIzg9WcVpaIP0cR9v0vwHGAyl6DWQjdr3ShbVtMKYlFHOO0eLaHC4obG4bJjjLw9R-MLso78ByzvLCxYeFy7SorGPYgJzaIB5Hw_LBn9pKQbMiY3HqFig7lt3Ra9NvY3DgUBZXfGHkB_pcbBSLEQSWpVnj_5iuovVF4Y6azn_zIg-zMckpe9DILg5p3pH2Lo7dNvgUlvC3kICdkvMZYVRB_oVwIZ3WXMUSDADs=",
+   "trecho": "Responsável por investigar o acidente, FAB afirmou, em nota, que as \"condições climáticas na região serrana eram desfavoráveis, com chuva forte, ventos intensos e baixa visibilidade devido à alta nebulosidade\" no momento da queda."
+  },
+  {
+   "title": "Caso Rick: relevo pode ter atrapalhado geolocalização de helicóptero em voo - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfrbdeHmyXfAtWT7l1gqCw9-BhsiYFiGwFixcoeXjRX91tX6VLAANsLRsdvyQ9y7TLafBALgZBV2LxLojv-YfhrVfjOW6Gu1bVE9tWhH1DP1iEczCFvgbpbVGGbI8VBKSEPdA9zFUiDhay4qFztmrgprTKuxpB3um2yb0Zs6gy-Ov_PcjhSVgR9MbsNwynod2KU5oTueBPHZRF9wjmISKpXScwi9im4Q==",
+   "trecho": "Condições climáticas: especialistas apontam que o voo enfrentou condições meteorológicas severas, com chuva, granizo e ventos fortes na região. O cantor Rick Sollo, de 59 anos, da dupla sertaneja Rick e Renner, foi uma das vítimas da queda do helicóptero ocorrida na região de Santa Bárbara, no interior de Urubici, em Santa Catarina. Além dele, mais quatro pessoas morreram no acidente."
+  },
+  {
+   "title": "QUEDA DE HELICÓPTERO COM O CANTOR RICK DA DUPLA RICK E RENNER EM SANTA CATARINA. CINCO MORTOS.",
+   "url": "https://www.youtube.com/watch?v=2_2_2_2_2",
+   "trecho": "O mau tempo é uma das principais linhas de investigação sobre a queda do helicóptero que matou o cantor Rick da dupla Rick Renner e outras quatro pessoas em Santa Catarina nesse vídeo você acompanha todos os detalhes sobre esse difícil fato a aeronave havia decolado de Porto Belo com destino a São Joaquim e desapareceu durante o trajeto. os destroços só foram localizados cerca de 24 horas depois em uma área de mata no Parque Nacional de São Joaquim. nenhum dos cinco ocupantes."
+  }
+ ],
+ "busca_ok": true
+}

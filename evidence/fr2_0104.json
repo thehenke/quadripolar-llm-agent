@@ -1,0 +1,36 @@
+{
+ "query": "multa drone radar estrada São Paulo DER SP imagem fake redes sociais | multa drone radar estrada São Paulo DER é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE a imagem de multa de drone por radar em estrada de São Paulo - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0BbGjfGQOHau07b6RmzRiboyuaZQ84Xvj0tAR4Lh_bAFNs1ePVGEOo2s9DUMeIyvuGYzH6JOy5bPLME4RS1jVVD7nypaKlNkff_RQTmbuSyaaDUEo1dmEZKjeo9RrvKuhDk3iPxUSZGNI9xSRpHse1YQA1MXdaSzUWjppTtcolnWAVK2OBxleCFMsTZNZwqO-t-QvvTMmsvAXM3bZ2-mOYRa6q9K5_JlKy_8pDnDi15BbiIxHw1Xg",
+   "trecho": "Circula pelas redes sociais a imagem de uma multa de trânsito aplicada pelo Departamento de Estradas de Rodagem (DER-SP) a um drone após o equipamento ter sido flagrado por um radar. Mas ela é totalmente #FAKE. Drone não foi multado pelo Departamento de Estradas — Foto: G1 2 de 4 Drone não foi multado pelo Departamento de Estradas — Foto: G1. Drone não foi multado pelo Departamento de Estradas"
+  },
+  {
+   "title": "A rádio que toca notícia - #FAKE: drone é multado por radar em estrada de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGq3NhZJ3ID25k3AdeWMdhMlTZb14OEqYXmvJsKjg8012FU94f0fGRCThyd6S6PjWjc-m1UppmkQ33YeKuPXUKI9gCZHH-RH_hSqDByQ0quadvcA787J70YUAGM5FwHKXw6mXCh1ZcU-4ZBKNbjbDowqBXe7D-cJxB9QLlB388l5GcgBzIEPYX2oV-mPQyx-xTdAli_ZEgy026gabYtDjDqOKKQA==",
+   "trecho": "QUARTA, 08/08/2018, 11:59. #FAKE: drone é multado por radar em estrada de São Paulo. Imagem de multa supostamente emitida pelo Departamento de Estradas de Rodagem do estado não é verdadeira. O órgão esclarece que não é possível a emissão de autuação de qualquer veículo que não tenha uma placa identificada e registrada no Detran-SP. DURAÇÃO: 00:03:24. É #FAKE a imagem de multa de drone por radar em estrada de São Paulo. Foto: Reprodução / Redes sociais."
+  },
+  {
+   "title": "É #FAKE que PRF use drone para multar motoristas por excesso de velocidade - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrkdWmW5rHo86zQ70_g9a3uhECa3gLnLTnvTIBlG7ITPAA2IoIE58V84tFM40xOuAcLf6EMUvKJmge24uY9sq1bZi6TER9eUEu8t_j734QtI_Z66ulmLnnLowaEXA3EyIS0mWWJdckY9VCOWtOAyrUqfXFCRM_UmdXd0BKBKLGawiaoTAnM-tG5NOZH343TRKpCmj9eaQBhI65jnLMrGQhlDrTn3pxSyVvrXsCv78rgrrfg9PMvbGv-_ed8pDQdA==",
+   "trecho": "Circula nas redes sociais um vídeo que mostra um drone da Polícia Rodoviária Federal (PRF) sendo usado para multar motoristas em uma rodovia do Brasil. É #FAKE. Selo fake — Foto: G1 2 de 3 Selo fake — Foto: G1. Selo fake — Foto: G1. O vídeo começa com um drone, com um selo da PRF, voando próximo a um carro da corporação e se afastando, próximo a uma rodovia. Em seguida, há um corte no vídeo e um agente aparece que com um radar na mão."
+  },
+  {
+   "title": "É #FAKE a imagem de multa de drone por radar em estrada de São Paulo - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu7urCD7g9jQI__oQriEFz2NkxeGhwEZUgsFiaansldDwdqdvw2wIMg3_Gptwy6kH5LEXzUOWbB66tBFFy885dt1pndwJcG5bupB9ph-W7LxwIUUBROcKcygX2ikRChCfXEkEtZvp6tMW2mX1SyWq8YGhL-trYXXMjW8Ee3e4zc7FE5aLAUk9YonbshlFdEe9rUeHGOdH8HJcp8cNZynvPERUU-fKImioEjc0ioVxHxm7OA3FjRrcrTw==",
+   "trecho": "Circula pelas redes sociais a imagem de uma multa de trânsito aplicada pelo Departamento de Estradas de Rodagem (DER-SP) a um drone após o equipamento ter sido flagrado por um radar. Mas ela é totalmente #FAKE. Drone não foi multado pelo Departamento de Estradas — Foto: G1 2 de 4 Drone não foi multado pelo Departamento de Estradas."
+  },
+  {
+   "title": "A rádio que toca notícia - #FAKE: drone é multado por radar em estrada de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2yecHSjBK3ReE5Rr4J490UDBgi4UUp8asySq1oqwBfXOt-n7ak-2oAXdh-TdFFgK5yJN5P8kzTtcC6DrPwCmgnqCVGf4JvzKOIrJmi4dwCyrWijrHKG4vIfCH6ezvVTaSePzIoOowRvWjcvwO7ciG6EVmCMEl4APNN80pGB4vZsiWyEAmTZIKqGH8X-ia5-35f7RKYQPIKgTrIJ237R30U-fzh1w=",
+   "trecho": "Imagem de multa supostamente emitida pelo Departamento de Estradas de Rodagem do estado não é verdadeira. O órgão esclarece que não é possível a emissão de autuação de qualquer veículo que não tenha uma placa identificada e registrada no Detran-SP."
+  },
+  {
+   "title": "A Polícia Rodoviária de São Paulo está usando drones para fiscalizar as estradas que cortam o estado. Os equipamentos flagram principalmente a imprudência dos motoristas em ultrapassagens perigosas. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3OyyqheMowaeA_VLilSuL5ZW8I1w_e-HEQ81YX6QMGaJe9RSl7KFnvUFNkNRWOS9P6P4P8AE6ICS_Pn6CsmezZrHlxGFk6bcFmJCPXtGzn2UbMS9J9_SpvoncSuJjOjDT-inosh5uyRbJS1y0HUv0uMc-GWHy1VX5Hh4ATWAXGmKIR62Vi6nEfI25345JIQTQcguUcpU16-F7tRC76-pGxJADgYGu2Gq-ImAN5hYc916ENH7jr9Fzl_e2a8Jo4vyQR6rPVzraR15fvA0TTO6qhSWiZ4XkbHXESn6ya7B1WA==",
+   "trecho": "A Polícia Rodoviária de São Paulo está usando drones para fiscalizar as estradas que cortam o estado. Os equipamentos flagram principalmente a imprudência dos motoristas em ultrapassagens perigosas."
+  }
+ ],
+ "busca_ok": true
+}

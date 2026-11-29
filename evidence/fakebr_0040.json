@@ -1,0 +1,21 @@
+{
+ "query": "Moradores mudam rotina explosões caixas eletrônicos Centro Oeste MG comerciantes prejuízos polícias | Moradores mudam rotina explosões caixas eletrônicos Centro é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Moradores mudam rotina após explosões de caixas eletrônicos no Centro-Oeste de MG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVJbOGCBQDPDSaO0ylsRZxlN_930O1iZTcJcn0SrLI0avyAlHZHfEWJKfHVs7FOUJaEfXo2a-FwqxoMYNJK1Inkf041ZL0fLAdjPtTsfkI4ztS1ycIJy5SiIp9EBcTCVe9H0ySJwyawmgqijwIG1Hj8z3Sd5QlqOkfF24-WvqazR7xHaWCh6COr85uv3X9VOQKG3O3O26IVDWFWvQ4Lum9OnqOxg06faBg-IRPouCZhyfs6ciZsUC6wJwGvRHjcJv3g=",
+   "trecho": "(December 17 2017) A série de ataques a caixas eletrônicos registrados no Centro-Oeste de Minas fez com que moradores mudassem a rotina e precisassem se deslocar para outras cidades para conseguir receber pagamentos. Os comerciantes reclamam que as vendas caíram e a inadimplência aumentou e as polícias Militar e Civil fazem uma força-tarefa para reprimir a modalidade criminosa e prender os suspeitos."
+  },
+  {
+   "title": "Polícias fazem força-tarefa contra explosão de caixas no Centro-Oeste de MG; grupos são identificados | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1idai6573_e690uVCT6jwhejf01LYoEHZMZX8dHB5YtzHUIagB0IL78XYp4FV2Ul6kgncLrHLzPHcMnUaFGCy9ulUOJztZmU_f-oJ1lkmsALWm_6GU34v60Nl6R6fA6I-ntloIMW8pfI1sJTU3nIM3LHQtJ_5Z5h7OPdE3mBMhboLAOWYmpEpj_sJ_Qj6nHLHxG5mcMmhD0fGSCpdQAnRT5wcUjv83k7FABs70z-iTdx0CVI0CoZcD_6XJbuAD3Ur_6WSqjeOk1uXP2vDxf5WhrCU",
+   "trecho": "(November 17 2017) As polícias Civil e Militar criaram uma força-tarefa para combater a explosão de caixas eletrônicos nas cidades da região do Centro-Oeste de Minas. Apesar do número de ataques em 2017 ser menor que do ano passado, moradores se sentem inseguros. Diante dos últimos crimes registrados, pelo menos três grupos distintos foram identificados nas investigações."
+  },
+  {
+   "title": "PM prende dupla suspeita de explodir caixa eletrônico em shopping em MG - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2MD4bTdTgEjFqHcs2H166rAz5PbvpPpGeprWqpV3E1j0UryabCw55kqviFEM5oWB85TEfYEbTUxWweOGjPDxJPhQi6uduljiDg7gymSvlGN_gV0fvKXpHNBSJEF-nMsofxjGJ7BKW_ygojBHSPw9trm-T1NUe_dKSqBSqRRlcks6V41YyYgPAWcp90tT48P8OkY6m3mNMEHl608NiIqGumNcnlYBYHeFSRYarUBFvfavv6-3SNwa4mp40mAo=",
+   "trecho": "(June 01 2016) Um jovem de 26 anos e uma mulher de 36 anos foram detidos durante o início da noite desta quarta-feira (1º) por uma equipe das Rondas Ostensivas Táticas Metropolitanas (Rotam) da Polícia Militar (PM) em Divinópolis. Segundo as primeiras informações, elas são suspeitas de participar da explosão a dois caixas eletrônicos no Shopping Pátio, durante a madrugada."
+  }
+ ],
+ "busca_ok": true
+}

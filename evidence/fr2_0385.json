@@ -1,0 +1,21 @@
+{
+ "query": "TRF 1 derruba decisão peritos médicos INSS retorno presencial trabalho | TRF 1 derruba decisão peritos médicos INSS é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Justiça derruba decisão e exige retorno presencial de médicos do INSS - Portal Contábeis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTiXJTEOZv11MzPpkhL8J77_QqTNmQ9z-nCYo-MG7i-IWMddRh_k7F1IbwBw9kakDpR2qvwBG4m5nAYRRY2E_sgJ1Yq4dgI11xXugVcmpbw_ujs7PoroYeyN_LZpB8d85QN2TERjl9AluofvAWr4t6SXY2LFR3IkkR7DxoCjkL0AyCxweHWx1pvh7UptISlNBbxiAIbByoxms0mu1nSU6TUQT2WO4LdfyfljDRCg==",
+   "trecho": "Justiça derruba decisão e exige retorno presencial de médicos do INSS. Vice-presidente do TRF-1 cancelou decisão de juiz federal do DF que, na quarta, havia suspendido retorno da categoria. Nova determinação atende a recurso do governo federal. 24/09/2020 16:25 Atualizado em 24/09/2020."
+  },
+  {
+   "title": "TRF-1 derruba decisão que suspendeu retorno de peritos do INSS | CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI4_XodAZXjzwRzuLmbJJ8CCElYRCGZX_rQ_dCQ5vLB2GxHT0CPIMwEZlI75N69XljV9ZB9NzLdgqaNcyxaSqHvXhGwOB2poCPXeDDkcBUFaHOP0egIQ2Kbl3VxWTkuw62dao448zMr55_8AnZx0V5oVlIXcoP0aNZYeCk7BqLHzepy1uZWXQKlgyZ0UVyjrlzD_dyQYd2KNTzUm5pkwNO65AEQbl5PbrbXOiXHNI=",
+   "trecho": "O desembargador federal Francisco de Assis Betti, derrubou nesta quinta-feira (24) a decisão que suspendeu o retorno de médicos peritos do Instituto Nacional do Seguro Social (INSS) ao atendimento presencial nas agências reabertas em todo o país, bem como impediu o corte do ponto dos profissionais, como havia sido determinado pela Secretaria Especial de Previdência e Trabalho."
+  },
+  {
+   "title": "Decisão do TRF-1 determina retorno ao trabalho dos médicos peritos do INSS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGighlgWqoNQeOVlMrTfFWJAB1JLoixTuB0CRhgHe5xZVe1U8qZjlQzvBD5Zb7qNjezBXehkGZIjKhi_d34S4VpXPZacRmZZ3Vu6MmMtEd4OA6CnyQF7vaXFQA6-J2k7d-2OFG2XI-IduIkWSNwJUDuZGHktslvQ6gCYxQAYIDMqacHvR-bY3b2Vq8Yk8UlHn6VmBnRuLBn8Jy2wh3PFHc7CKWWn4pvFeDMhN5k",
+   "trecho": "Nesta quinta-feira (24), o Tribunal Regional Federal da 1ª Região (TRF-1) derrubou a liminar concedida à Associação Nacional dos Médicos Peritos da Previdência Social (ANMP), que suspendia o retorno do atendimento presencial dos peritos médicos do Instituto Nacional de Seguridade Social (INSS)."
+  }
+ ],
+ "busca_ok": true
+}

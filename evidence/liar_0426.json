@@ -1,0 +1,46 @@
+{
+ "query": "state support local schools per pupil decreased 25 percent past decade | state support local schools per pupil decreased fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Public K-12 Education Spending",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKJbYCre_NGbv1-r5GYoPtLhWP8oUeaZdI26CvUz4Yj--_xzPcUrhuhlEGdZJ1ZFmbrc5MDRqRqtwyEfC1G977DsOai_-IEFTuJowTSOPqfcGZ5MOa-kwlAkdEj4Y_aKNEbBdKJM7PQw_N6Fef2pZguCbYEnpsO28z",
+   "trecho": "States contribute a total of $422.758 billion to K-12 public education ($8,813 per student) in FY 2023. ... According to estimates, public funds to K-12 and postsecondary education will decline 11.38% between 2024 and 2026."
+  },
+  {
+   "title": "Making the Grade 2025",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOe35DbXQ_9Pmx3XgENCquSiS26-n8n2kfb3k7C-vhWo1IXwCkPFLrDQHl41rEY3yhJ_Y_RNWrZqvbYRg2BMIAD78paCeQgk6GMjz78OglXW5FK5gO-U6P9ecitCJkAHoBlbNP2d3Tz7_0LMwcycVUcVI=",
+   "trecho": "Our analysis highlights the significant disparities in per-pupil funding across states, with many states spending thousands of dollars per pupil more than the national average, and other states spending thousands of dollars per pupil less ( Figure 1a ). ... While most states saw positive year-over-year growth in both education revenue and GDP, economic growth outpaced investments in public education, resulting in declining effort in most states."
+  },
+  {
+   "title": "How Has Education Funding Changed Over Time?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi6EECBTsi-IilIPxfJ4r2UBTf7hBdGlPiQo50HYJszGtJIXYUKeVq86PrE4wAUY0eLK82mBU2AS5Yf_wZicbgiG5W0_3Xit8v6Md8REvAZNfn4M2K33rIrevc3zw0jhFbE90Gl5z6qk6gxvZl6cdVhaxHyg==",
+   "trecho": "Though education funding has generally increased since the 1990s, overall progressivity has largely been flat, and states vary widely in how much money they spend on education and how they distribute that money. Below, you can explore how local, state, and federal funding have changed over the past two decades."
+  },
+  {
+   "title": "Public School Spending in America Tops $1 Trillion",
+   "url": "https://edchoice.org/whats-new/public-school-spending-in-america-tops-1-trillion/",
+   "trecho": "Last week, the National Center for Education Statistics released a new report on public school spending in the school year 2023-24. It is the most updated federal data we have. The topline finding is that K-12 spending in America passed the trillion-dollar threshold. $1.014 trillion to be exact, with $917 billion coming from state and local coffers and $121.2 billion coming from the federal government. After inflation, this is a 2.3% increase from fiscal year 2023 to fiscal year 2024. Total revenue, which represents the total tax take dedicated to K-12 education, averaged $21,065 per pupil. Current spending, which represents what districts spend minus things like construction and debt service, averaged $17,644 per pupil."
+  },
+  {
+   "title": "Public School Finances in the United States: 2024",
+   "url": "https://www.census.gov/newsroom/press-releases/2026/school-finances.html",
+   "trecho": "Nationally, public school current spending per pupil rose 6.6% from $16,526 in fiscal year (FY) 2023 to $17,619 in FY 2024, according to new data from the 2024 Annual Survey of School System Finances released today by the U.S. Census Bureau. Statistics are not adjusted for inflation or cost-of-living differences between geographic areas."
+  },
+  {
+   "title": "Public School Rankings by State",
+   "url": "https://worldpopulationreview.com/state-rankings/public-school-rankings-by-state",
+   "trecho": "Best/Worst Public School Rankings by State 2026 New York 1st Highest Arizona 50th Lowest HI AK WA MT ND MN WI MI NY VT NH ME RI MA CT NJ DE OH IL IN MD PA WV VA SC GA TN KY MO CO NV OR ID IA NE SD WY NC FL AL MS CA UT AZ NM OK LA TX KS AR Overall Public School Rank 10th 20th 30th 40th 50th New York 1st Connecticut 2nd Massachusetts 3rd New Jersey 4th Illinois 5th Washington 6th States Ranked by Public School Quality 2025 Overall Performance Academic Performance Resources & Safety State Overall Public School Rank 2025 ↑ 1 Year Change 2025 New York 1st 1 Connecticut 2nd 6 Massachusetts 3rd -2 New Jersey 4th -1 Illinois 5th 12 Washington 6th -2 Virginia 7th 2 California 8th 24 Maryland 9th 3 Pennsylvania 10th -5 Wisconsin 11th -1 Kentucky 12th 13 Wyoming 13th -2 Minnesota 14th -7 Nebraska 15th -1 Vermont 16th -10 Georgia 17th 13 Rhode Island 18th -3 Maine 19th -6 Tennessee 20th 8 Delaware 21st 15 New Hampshire 22nd -6 Missouri 23rd 1 Florida 24th 17 Colorado 25th 10 Iowa 26th -4 Kansas 27th 2 Hawaii 28th 5 Mississippi 29th 10 North Carolina 30th 4 Indiana 31st 12 North Dakota 32nd -13 Montana 33rd -13 Texas 34th 6 Ohio 35th -9 South Dakota 36th -18 Michigan 37th -14 Arkansas 38th 7 Utah 39th -2 Oregon 40th -9 Louisiana 41st 1 South Carolina 42nd -4 Alabama 43rd 7 West Virginia 44th 2 Idaho 45th 2 New Mexico 46th 3 Oklahoma 47th 1 Nevada 48th -4 Alaska 49th -22 Arizona 50th 1 All data are expressed as rankings from 1 (best) to 51 (worst). Overall ranks are based on four categories: K-12 performance, school funding and resources, higher education quality, and safety. K-12 performance looks at graduation rates, test scores, and reading/math proficiency. School funding includes teacher salaries, student expenditures, and teacher qualifications, while higher education quality evaluates college graduation rates, tuition fees, and funding. Safety focuses on school safety boards, gun violence, and criminal offenses at colleges."
+  },
+  {
+   "title": "Public School Rankings by State",
+   "url": "https://worldpopulationreview.com/state-rankings/public-school-rankings-by-state",
+   "trecho": "Washington DC was given a ranking in 2024, but not in 2025. Key Findings States with the Best Public Schools New York (1st), Connecticut (2nd), Massachusetts (3rd), and New Jersey (4th) rank among the states with the best public schools. Top-ranked states tend to combine strong academic performance with high levels of school funding, lower student-to-teacher ratios , and consistently safe learning environments. States with the Worst Public Schools Oklahoma (47th), Nevada (48th), Alaska (49th), and Arizona (50th) rank among the states with the weakest public school systems in the country. Lower-ranked states often struggle across multiple areas at once, including test performance, funding levels, teacher retention , and access to educational resources. Page: Most Educated U.S. States Definitions & Methodology How Public School Rankings Are Determined Public school rankings evaluate multiple aspects of state education systems, including K-12 academic performance, school funding and resources, and school safety. Rankings aim to measure both student outcomes and the overall quality of educational environments. Metrics Used Common metrics include graduation rates, standardized test scores, teacher qualifications, per-pupil spending, student-to-teacher ratios, and school safety indicators. Together, these measures provide a broader picture of public school system performance across states. Last Updated: September 18, 2026 Related Pages Best States for Teachers Educational Attainment by State Most Educated U.S. States SAT Scores by State Sources The best states for public education in 2025 - Consumer Affairs 2023 State Education Rankings – Best to Worst - Scholaroo Mass."
+  },
+  {
+   "title": "Public School Rankings by State",
+   "url": "https://worldpopulationreview.com/state-rankings/public-school-rankings-by-state",
+   "trecho": "ranks 5th in the nation for education, 1st for student success - Boston Other Categories Agriculture 202 Crime/Safety 89 Culture 560 Economics 398 Education 83 Environment 250 Facts/Trivia 262 Flags 27 Geography 241 Health 324 History 78 Infrastructure/Energy 111 Law 548 Manufacturing/Mining 100 Military 52 Politics/Government 380 Population 348 Sports 75 Tech/Business 239 Travel 88"
+  }
+ ],
+ "busca_ok": true
+}

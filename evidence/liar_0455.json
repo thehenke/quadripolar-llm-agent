@@ -1,0 +1,21 @@
+{
+ "query": "Scientists question man made global warming climate change causation | Scientists question man made global warming climate fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Fact-Check: Is “man-made climate change” a hoax?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmuWNRWuoNmwzFFnudQi3HR0v4AkjscB01ljmARozrmiYhFhAmjdeL1bMaYsAC44pVh3rw1F-3KfriZYHD61sZpP8ewJJxOFCC3vwXgzMKeL3KEJxpkcMpOqrd8J4hbZNDHBtL0GdQBPajQVuZppAI6QTf_oLIycP_Ky9doZEiowhbVyzjIwSPN9x0",
+   "trecho": "From “The Climate Science Special Report: Fourth National Climate Asses sessment ”it is learned that the unprecedented amounts of carbon dioxide, methane, and nitrous oxide in the atmosphere caused by economic and population increase since the pre-industrial era are the major source of warming. The National Oceanic and Atmospheric Administration, NASA, the National Science Foundation, the National Research Council, and the Environmental Protection Agency all agree that the earth is warming mainly due to the increase in human-produced heat-trapping gases. In brief, humans are the reason behind climate change."
+  },
+  {
+   "title": "Myth Busters - the United Nations",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXD4peqwWOWvS-IQI6pm1yXBX--2LYGO-VoIE6jylBk4T93xje1CW5eztogTeVVK4WmtrkO9idUWG867923pS4mRNY9o-Uf6eQFA38YjZS1A_u7mEYOH9_3tmHVH7Euw7QYC4og5PvXQw_28KJKNtXsNQ=",
+   "trecho": "FACT: Scientists agree that humans are responsible for climate change. Multiple independent studies have found that between 90 and 100 per cent of scientists agree that humans are responsible for climate change, with most of the studies finding a 97 per cent consensus. A 2021 study found a greater than 99 per cent consensus on human-induced climate change in the peer-reviewed scientific literature (reviewed by experts in the same field prior to publication) - a level of certainty similar to that of the theory of evolution."
+  },
+  {
+   "title": "No, Climate Change Isn't 'Made Up' - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEflJvoiy_3TNUk5kxu1oreS0d76j3UIWgiurJMalOHJ0rE3fGjcBw22GehGdiqTp3dWtbh2GKFvvPlcDHZPflq7SYvqobsBSgsaaijQt4vcHmNB-2ORHy5a4GPu9MPsBI-v5LSI9vAGnaFGgPgnCN0UBPdzvskIXhTJtpJ",
+   "trecho": "The U.N.'s Intergovernmental Panel on Climate Change, as we've written before, found that it is “extremely likely” — defined as being between a 95 and 100 percent probability — that the majority of the increase in global average surface temperature between 1951 and 2010 was due to human activities. Climate change effects are already being felt, the federal National Climate Assessment report said — citing the impact of higher temperatures on droughts, extreme weather events, coral reef ecosystems and more."
+  }
+ ],
+ "busca_ok": true
+}

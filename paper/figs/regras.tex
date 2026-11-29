@@ -1,0 +1,33 @@
+\begin{tikzpicture}[
+    font=\scriptsize\sffamily,
+    node distance=0.22cm,
+    teste/.style={rectangle, draw, rounded corners=1pt, fill=yellow!12, text width=5.1cm, align=left, inner sep=3pt, minimum height=0.5cm},
+    falsa/.style={rectangle, draw, rounded corners, fill=red!12, minimum width=1.1cm, align=center},
+    verd/.style={rectangle, draw, rounded corners, fill=green!12, minimum width=1.1cm, align=center},
+    abst/.style={rectangle, draw, dashed, rounded corners, fill=gray!10, text width=5.1cm, align=center},
+    seta/.style={-latex}
+]
+    \node[teste] (r1) {R1: strong \texttt{refutes} $\wedge$ (short $\vee$ style)};
+    \node[teste, below=of r1] (r2) {R2: \texttt{refutes} $\wedge$ short};
+    \node[teste, below=of r2] (r3) {R3: style $\wedge$ corroborant};
+    \node[teste, below=of r3] (r4) {R4: \texttt{supports} $\wedge$ $\neg$style};
+    \node[teste, below=of r4] (r5) {R5: \texttt{inconcl.} $\wedge$ core confirmed $\wedge$ $\neg$style};
+    \node[teste, below=of r5] (r6) {R6: \texttt{inconcl.} $\wedge$ none confirmed $\wedge$ $\neg$style $\wedge$ short};
+    \node[abst, below=0.3cm of r6] (ab) {no rule matches: abstain $\rightarrow$ C1 verdict};
+
+    \foreach \r/\tipo/\txt in {r1/falsa/false, r2/falsa/false, r3/falsa/false, r4/verd/true, r5/verd/true, r6/falsa/false} {
+        \node[\tipo, right=0.35cm of \r] (\r o) {\txt};
+        \draw[seta] (\r.east) -- node[above, font=\tiny\sffamily]{yes} (\r o.west);
+    }
+    \draw[seta] (r1) -- node[left, font=\tiny\sffamily]{no} (r2);
+    \draw[seta] (r2) -- node[left, font=\tiny\sffamily]{no} (r3);
+    \draw[seta] (r3) -- node[left, font=\tiny\sffamily]{no} (r4);
+    \draw[seta] (r4) -- node[left, font=\tiny\sffamily]{no} (r5);
+    \draw[seta] (r5) -- node[left, font=\tiny\sffamily]{no} (r6);
+    \draw[seta] (r6) -- node[left, font=\tiny\sffamily]{no} (ab);
+
+    \foreach \r/\s in {r1/+33, r2/+7, r3/$-4$, r4/+49, r5/$-13$, r6/$-6$} {
+        \node[right=0.15cm of \r o, font=\scriptsize\sffamily\itshape, text=gray!80!black] {\s};
+    }
+    \node[font=\scriptsize\sffamily\itshape, text=gray!80!black, anchor=south west, align=left] at ([xshift=0.1cm, yshift=0.05cm]r1o.north east) {net vs.\ C1\\(recent)};
+\end{tikzpicture}

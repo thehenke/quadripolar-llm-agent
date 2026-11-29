@@ -1,0 +1,21 @@
+{
+ "query": "deputados desrespeitam protocolo anti Covid sessões presenciais Câmara Arthur Lira Brasília | deputados desrespeitam protocolo anti Covid sessões presenciais é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Deputados divulgam fake news sobre coronavírus para ecoar discurso de Bolsonaro - 12/05/2020 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELauhkBNp7JlMt4DU48ToJWxIW7hvBwTqaao1VT1gZS0HuQY3QVjtSbD8aecgMZ1DtF_4qdMl8SMvYd5F7llajkt2q2fSsykR4JkkwKVJpJIhLvOF1Ot4UAQtOwnTFxT9ZYwV3PEVR3WIKDLmynMAS6AiHNdbxszu7DVV7vmj_JIbD7tsc-FNCi0TjE6zlkJEyKzPiO22RSy1wI7XwgtjEu6nWSUFSQJvys75k6D-7K-dudYfkTFNGStm3bHQ=",
+   "trecho": "Fake news propagadas por deputadas e deputadas tem ampliando a onda de desinformação e ataques motivada pela pandemia de coronavírus e o consequente acirramento político entre o presidente Jair Bolsonaro (sem partido) e seus adversários por conta das medidas contra a Covid-19. As notícias falsas propagadas por deputados bolsonaristas nos últimos dias têm o objetivo de sustentar a versão do presidente de que a pandemia não é tão perigosa e de que o isolamento social é um exagero —opiniões já contestadas por médicos, cientistas e pela Organização Mundial da Saúde (OMS)."
+  },
+  {
+   "title": "Deputado alerta para perigos das fake news sobre saúde - 21/08/2024 #paineleletrônico",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE30469nc7LgQmcTHIM7nqVY310oJwuIEO9tCFtmyAhpWivyw30B8wsjdgwcnXekeUFCXTJjUlxjRpKcCT14JrCD20WPlKJUUGmTA1sLjw1dn8pdkfZ-t6g3Pg0zCaCGUvWhpKWSBY=",
+   "trecho": "Foi aprovado na Comissão de Ciência e Tecnologia da Câmara um projeto que determina que provedores de conteúdo na internet têm 48 horas para retirar informações falsas sobre saúde, sob pena de serem responsabilizados junto com o autor das fake news."
+  },
+  {
+   "title": "Deputados rejeitam urgência a projeto de combate a fake news",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO-nszdv3IpfE2R1Icy4Ue1CI8Gps5x28c4xmVK2apascDv0ffYY0uw4ESe9ZkPbtZWPzfF6HWkF00Mfg6wlxXHt1l8pvAfO6Rsv1x9IklJILRBJLqLplsNekX3AHyyrqCg4KN3QUTNOjaZeqMfClRzAjFNzg5kcsjbxhQZBUCVitHFjv6shiEU0Tt5n34DJX2oWtYEmVQQpYzqrQxHMIvzrU=",
+   "trecho": "O Plenário da Câmara dos Deputados rejeitou por insuficiência de votos, nesta quarta-feira (6), o requerimento de urgência da proposta que busca impedir as fake news."
+  }
+ ],
+ "busca_ok": true
+}

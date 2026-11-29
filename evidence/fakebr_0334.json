@@ -1,0 +1,21 @@
+{
+ "query": "Governo brasileiro aluga Boeing 767 300ER EUA R 1 8 milhão substitui | Governo brasileiro aluga Boeing 767 300ER EUA é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "FAB desiste de alugar Boeing 767, mas não dá fim ao plano de substituir o 707 - AEROIN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJR5MZJHgqwNeZdQWkA6Fud5-PNnTwH8_u-KTny7aVNEPlTTrM1GtkWocokDFJdKq7cwAY01wGPaioqbfWg2NBysy5Pxf6B9MTeZqphYUBOdaDwBao7FhBs8y1YyhiTz3SeabBzXRUuC3qTLLIl9tCU_yJ7kCs_6hNK3pCT_sTjbFRZgne",
+   "trecho": "A Força Aérea Brasileira (FAB) comunicou que desistiu de vez de alugar um Boeing 767 para missões VIP e de transporte, após uma investigação do TCU."
+  },
+  {
+   "title": "FAB cancela polêmica licitação para arrendar jato Boeing 767-300ER - AIRWAY",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSygFZDHeNhxy_S7JRoZgzJtMamPws8VtSbJLV5YSi6vHcTMXzsVtdgyhqt8YgVKW6jRA1k48NeFUj9CLZzBF8NMTpnSdfKc5SvRHN86J2UEXVBs1e4AJPUH6yUOxeSNOZo2gyclwuU-mNUwYNLFaHxNPK0-I7x4YSzSMHve3231bNKMPijlJorYv0ZyD_oBlAW_NFFkFtgg==",
+   "trecho": "A FAB cancelou a polêmica licitação para arrendar um jato Boeing 767-300ER, após o Tribunal de Contas da União (TCU) barrar o processo por considerar que alugar o jato sairia muito mais caro para os cofres públicos do que comprá-lo em definitivo."
+  },
+  {
+   "title": "FAB responde à revista sobre o cancelamento da compra do Boeing 767 - AEROIN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwoLikl5M21ZRTSb6BM6G2C1iuJPQIhS6r5Tl6Fd406S2jssv-16q175-j-Wcy0a9tKkBnfb5Bnhi04-nR0GnFWLJnWmClMI2CzyUJimTRhyg9FbnumnWK6dJpbA1rsAIyPwJv0ld-nHnOCDXWct4W99i_7e6gCEj_pl5qkkCw_5k4xLIYKbv8ivQphfwDUutBQ==",
+   "trecho": "A Força Aérea Brasileira (FAB) emitiu uma nota em que responde às informações divulgadas por veículos de imprensa sobre um possível prejuízo nas ações da FAB durante a pandemia motivadas pelo cancelamento da compra da aeronave Boeing 767-300ER em 2020."
+  }
+ ],
+ "busca_ok": true
+}

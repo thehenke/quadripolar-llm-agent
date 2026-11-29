@@ -1,0 +1,16 @@
+{
+ "query": "Donald Trump deport 16 million people 11 million undocumented Mike Pence birthright | Donald Trump deport 16 million people 11 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Donald Trump - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_x5UscVopxhN8vjW7AzDOo_NGNCqfy7syqaYCboJglyB4tAdubgowfwiJFLJFnL8V-a-QGg5FbCuFbMFwJ4OcORHN4p5Bw5SjsCV60hV99r7s0V6wBHbomknJm39VH_maawc9lQ==",
+   "trecho": "He pledged to deport millions of illegal immigrants residing in the U.S., and criticized birthright citizenship for incentivizing \"anchor babies\"."
+  },
+  {
+   "title": "Trump Made Tens of Millions Selling Amazon and Microsoft Stock | The New Republic",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl5RFhUApxAPqvqoIBQt5our_5UNIN5LTpwXFlQ5h5Pb-Yr6LwhBEHpwTP-qweqcoXIXUhKZLbN5D5V6e565ZcIagYHXdS0PD2WcqV2dqdrRnsLXHQIHCwDwHvnoisBJE==",
+   "trecho": "In the years since the far right's attempted insurrection on Capitol Hill, Donalds has refused to declare whether he would have certified the 2020 results if he were in former Vice President Mike Pence's shoes."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "18th Congressional District 100 electric generation coal power | 18th Congressional District 100 electric generation coal fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | In the 18th Congressional District, 100% of electric generation comes from coal.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvHSb6xGvDIJI7RFIsdoCyQU3wxaebP2efr6RLTWnzdq3-sWlfzk5o-4Ljo28SETnnmORNtHRS6OdhPpkTL5ECWmsCkbh-yYL155ZzIEEb-rVec5G6crebM_bYoAYQSdGJWw-iVV_EH-osgu00bC_T-lnSc1zOO_brbA8OnZ2-4ZgoEptrPneIsR-oNowxnB_T6MfmHmkGpEKCYSw5Nfy3mMOtgoJb",
+   "trecho": "State Sen. Bob Gibbs wants to make sure you know coal is important in Ohio's 18th Congressional District and that he doesn't like efforts to shrink the district's carbon footprint. Gibbs is the Republican candidate in the 18th, which includes all or parts of 15 counties in Ohio's Appalachian region. On his campaign website he argues that efforts to restrict carbon emissions, commonly known as Cap and Trade, would increase energy costs and be bad for the district. “In the 18th Congressional District, 100% of electric generation comes from coal. That means that every single household in this district will see a huge increase in their energy bills if Cap-and-Trade would become law.” It's true that all electricity generated in the 18th is produced at coal-fired power plants, but that doesn't mean when residents flick on their lights they are not also using electricity from other sources."
+  },
+  {
+   "title": "Project RECLAIM-C Reliable, Economical, and Local Advancement in Modernized Coal — Wisconsin Power and Light Company, dba Alliant Energy (Pacific, Wisconsin).",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr683Ne8t2_zflEE1bgeUY5vrrFzj9mB1ORiPXYQZgCp-xbPedkEMazdE4-XKEgj_svPywTokP_Qm1WW9ZiLjx3fmCujDgKVEq7KR6HvY4kIZS18Jy2Iy-UIQMGefiC8YfRbm_r-Va6x4v7INjSfwjgdXms8eyEKtPErOrdLaK2lwKBIuV3ztt50fonAMAb2WR5Z7kSe0P65oJ3g_yxdgJRechl9anqS--Ntt-cZUm",
+   "trecho": "Columbia Energy Center (CEC) is a two-unit 1,112 MW coal plant and cornerstone of the local economy, contributing approximately $2.1 million annually to Columbia County and $750,000 to the Town of Pacific in shared revenue payments. This project provides an opportunity to modernize existing American energy infrastructure so it can deliver affordable, reliable power while preserving high-wage employment and strengthening economic resilience in rural Wisconsin."
+  },
+  {
+   "title": "TVA to Retire 18 Coal-Fired Units, Install Pollution Controls at 36 Others | National Parks Conservation Association",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeRv7zFbXLM1k-ZcUW1FvH9ezLb5IaMWu05gQKfZI5kNntByXKE-xqHM7ejilv_5sNRJQNYSK3IbTknXSWGG5pCIcdbs97uYNXnW6MeIktg3FYrIJZHthCZGkKjTNFH9n8_jlkdlSrquI9SwGWEr2E00wS6qw_KnUIF1fEpGo5MbOl8TuCyH0fhcewZ22UtcntJB_5tk-3gN0AWTofV_gfXTY=",
+   "trecho": "This agreement requires TVA to phase out 18 units at dirty, coal-fired power plants and install modern pollution controls on three dozen additional units, thanks to more than 11 years of pressure from environmental groups, Southeastern states and the EPA. The blockbuster agreement – which includes the affected states of Alabama, Kentucky, North Carolina and Tennessee – represents the largest ever reduction in air pollution in the Southeastern United States."
+  },
+  {
+   "title": "politifact.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt42XMWTP7ubrbf2tKr1yPfJVfgxePgESTom7J3HaQ1jlfUWnOapqLvuNKt6zPgpQUs5VuOSOX4dVt0fGwTgVw2Ives_LYMoRSzUoRDjf8L43YTh6G4ZobkfIZY19xd0oSjPZQivIQViIYNBNvz_cS_mYqUVQCx0EYwxpJcRIXbBs_NNJEoj3EABphNk5hPcwvTHsuJ1z6qPFJst1fyJaFujHdIYuN",
+   "trecho": "```json [ { \"title\": \"House candidate Bob Gibbs touts coal's role for power generation in Ohio's 18th District\", \"url\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt42XMWTP7ubrbf2tKr1yPfJVfgxePgESTom7J3HaQ1jlfUWnOapqLvuNKt6zPgpQUs5VuOSOX4dVt0fGwTgVw2Ives_LYMoRSzUoRDjf8L43YTh6G4ZobkfIZY19xd0oSjPZQivIQViIYNBNvz_cS_mYqUVQCx0EYwxpJcRIXbBs_NNJEoj3EABphNk5hPcwvTHsuJ1z6qPFJst1fyJaFujHdIYuN\", \"snippet\": \"In a statement posted to his website, Bob Gibbs claimed that “In the 18th Congressional District, 100% of electric generation comes from coal.” While it's true that all electricity generated *within* the 18th District is from coal-fired plants, residents also use electricity from other sources outside the district, including nuclear, natural gas, and hydroelectric. The statement was rated as \"True\" by PolitiFact, but with the caveat that it's not \"completely illuminating\" as it doesn't account for power imported into the district.\" } ] ```"
+  }
+ ],
+ "busca_ok": true
+}

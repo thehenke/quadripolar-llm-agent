@@ -1,0 +1,21 @@
+{
+ "query": "frente fria Sul Sudeste Curitiba temperaturas negativas previsão climática Paraná São Paulo | frente fria Sul Sudeste Curitiba temperaturas negativas é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Curitiba terá queda brusca na temperatura e logo depois um \"mini verão\"",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYo5LWUy1qhpTihcwwzg_kHLzJkb0AOr-UrO00p4bg6kTo97sU3_wZU9_Hoxsjz6HQSkRkMl-MhKH2sPEfA8Xp-QMmxP5KbwfbO_OH9xd_GJZhvCMDV1VELIjdUyYwGaIJqr-ldbK4hQnGc-9Lpygs53qWIb9jvecBw0_3",
+   "trecho": "A previsão do tempo em Curitiba promete grandes mudanças para os próximos dias. A chegada de uma frente fria deve derrubar as temperaturas, mas, logo depois, a capital paranaense vai poder aproveitar um “final de semana de verão”."
+  },
+  {
+   "title": "Sul terá temperaturas negativas e risco de geadas; produtor rural entra em alerta",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRzcEC2bFdX0Q84XFGfHNWD3OEv8ESwAGI2FWZ3DKPca92il159a7bZaQAOTjVw189RyT_mmFT1x2kkvdZrBZPWnEftUZcgicmy0TIC_qmFRVB_kNr7wqyvFfgasWd4d7vYoz4oZjBBsBupHQqekeI2K2KCobOGV9ejloUJuDV3Y_5-tjBAAaxBMpJZEKx9oqgeC-AfreWx1e1ifrv9VjHZXH58-00ULBOX_03qeXRcFnsKBgwKfWz5fjWNh5zms8BBYe4Bpr8duvCVv21dk0Aawr-cA==",
+   "trecho": "A massa de ar polar que avançou pelo Sul do Brasil derruba as temperaturas nesta terça-feira (15) e deve provocar um amanhecer de frio intenso na região nesta quarta-feira (16). Os maiores efeitos são esperados no norte do Rio Grande do Sul, em Santa Catarina e nas áreas mais elevadas, onde os termômetros podem ficar próximos ou abaixo de zero."
+  },
+  {
+   "title": "Clima para amanhã em Curitiba: garoa, nevoeiro e frio de 9°C - Portal do Holanda",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMxmEiHGDcGHptlS-TXcJgSDs6gvC6AS6lS0vx9qSlAup0np95xSiPOget4fgxZe7keW_iW4eFSCgpOxruBlKJfY7EgCbukThrV5iDccvPRLL_Se3_mna7ukh6N8ECmiWL2Fw8XJQ0B9_chrM8t-0w5iekEihDJCCn1y1yYUEtROyX18s5S7IgEfH6bDK2Xc0EhAIkwoXpaZOA3V24hErB",
+   "trecho": "Curitiba deve ter um dia frio e encoberto, com garoa ou chuva fraca possível em diferentes momentos, principalmente pela manhã. A mínima fica perto de 9°C e a máxima não deve passar de 13°C, com sensação térmica ainda mais baixa, em torno de 7°C a 8°C, característica do clima curitibano nesta época do ano."
+  }
+ ],
+ "busca_ok": true
+}

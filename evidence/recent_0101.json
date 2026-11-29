@@ -1,0 +1,36 @@
+{
+ "query": "Banco Central orçamento insuficiência financeira 49 situação financeira regular 45 Brasil | Banco Central orçamento insuficiência financeira 49 situação é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Execução orçamentária e financeira",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEui8stq9DfuB5oPin7bskrTlSNOwfBfull9DGiQp45hxJCxq5LbHP45GSg8erKj5sNw1ryPSujy9qUNVDsekojtJtBCIplgMmpcEph1rMlIVu8Uot32AWqrMU5N_-f3LVR8KQmDFKeQjQU6qFVAiWbmV0P8Lp94g==",
+   "trecho": "Nesta seção, são divulgadas informações sobre a execução orçamentária, financeira e contábil do Banco Central (BC), bem como informações patrimoniais. Os recursos do BC têm origem em duas fontes principais: o Orçamento Geral da União (OGU) e o Orçamento de Receitas e Encargos das Operações de Autoridade Monetária (OAM)."
+  },
+  {
+   "title": "Bancários de bancos privados e do Banco do Brasil já tiveram o reajuste salarial definido. Eles vão receber a correção da inflação pelo INPC (Índice Nacional de Preços ao Consumidor) mais 0,6% de aumento acima da inflação. No caso das instituições privadas, a convenção coletiva de trabalho da categoria foi assinada no dia 9 garantindo reajuste salarial acima da inflação para cerca de 500 mil bancários. A do BB foi fechada depois, por conta de greve da categoria. O mesmo percentual de reajuste será aplicado nos benefícios ... Pesquisa mostra que 49% relatam algum grau de insuficiência financeira, e 45% consideram sua situação regular. 24.set.2026 às 12h11 · Flávio Bolsonaro viajou dos EUA ao Brasil em 2025 em jato de Vorcaro, diz revista · Eleições 2026. Compartilhar.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0v99cnYvgqOhYgD2ccMg_PGr_0oiUkMU-hDNnqP3Q_ZJG5hZmLUQiFW7SNPpeg6TMNE2ED8d8Wxa_yDxiOGMZihjIjuEPvHq6AwYETXjrg67llHDe-0rkhUO94I64cSb3wOKAuFqEa5lPwx35FNq-3R_UhPlQ5nVPhrMflYYb0_E4Cm84DUr2SUY-1Fbu_cYRy-6GKaeayYdl8puflIJPODZgCpTZAxGSnksMP2_qwYbw",
+   "trecho": "Pesquisa mostra que 49% relatam algum grau de insuficiência financeira, e 45% consideram sua situação regular."
+  },
+  {
+   "title": "Estatísticas Fiscais",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_S-0vFwysjVWJWN5zm_meIn7yl-LbYb6KfZ7mmAjPQrwZPKHVjQgoBjkioqPRLzxYZR4gF1mtz6mjoO_rK8ac-i_iwAq8KkH5kWkXnVWgoRWTAyozY76T5vVLzYys0uMY8WtqPuVbRTDrkIn50BUA",
+   "trecho": "Last press release for the Fiscal Statistics of Brazil. Public Sector Net Debt (PSND) and General Government Gross Debt (GGGD)."
+  },
+  {
+   "title": "Banco Central do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXskBwL05znXm_cK9COrufqFeAeXnsUB8clPkA7L-n6G18cst2y7Hh2kN4yProN9Tq6DafVObUB2_1IXtVc9OSX9MiLP4BgYS907wb-sw3mzqE",
+   "trecho": "O Banco Central do Brasil tem o objetivo de garantir a estabilidade de preços, zelar por um sistema financeiro sólido e eficiente, e fomentar o bem-estar econômico da sociedade. ... BC te Explica #183 - Dívida de mais de 5 anos ainda pode ser cobrada? Uma dívida deixa de existir depois de cinco anos? E uma empresa desconhecida pode cobrar uma conta antiga? Calma, que o BC te Explica!"
+  },
+  {
+   "title": "Educação Financeira - Banco Central do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHptHMFtn-huD51moQ0vpSMMwI3BOqbCmRDPoLHFohLDT3t2Gi9nBwGTcC-gTmj7GoS94OQ_j8C9-V_jweo8zZZp_IBnUNfNRsqBb8TOuTWaQ8tYhsB_E2_KChTUlX78kYGMIkSLA==",
+   "trecho": "Encontre orientações e recursos personalizados para sua situação. ... Resiliência financeira: como se preparar para suportar imprevistos nas contas? Como construir uma reserva de emergência e lidar com imprevistos. Como ensinar uma criança a lidar com dinheiro e finanças? Como ensinar finanças na adolescência? A Armadilha do Orçamento Mental – Por Que as Contas não Fecham no Fim do Mês? Por que o rotativo do cartão é tão caro e como evitar? Como comprar parcelado sem explodir seu orçamento!"
+  },
+  {
+   "title": "BC PROTEGE+ e Golpes - Banco Central do Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgqRcU4GY7Uj9-iGlTZLAcrElgva9AAizdGIkCFaUvK_kZ3RFj9sTJ4ohyKZbORla9ISpTOQylowNetAeDVDxg9D32ZK5geNM0LTN7a1jHo1D4Bg9VPRGehQSZFU0v7Ag-7wCWDInluuv8YLjmZnor6sw-AUM1o1Pvv2jXvb56Nj6Q",
+   "trecho": "O Banco Central não envia links nem entra em contato com ninguém para tratar sobre valores a receber ou para confirmar dados pessoais. Somente a instituição que aparece na consulta aos valores a receber que pode contatar seu cliente, principalmente no caso de pedido de resgate de valores sem indicar uma chave ... Golpes envolvendo Valores a Receber."
+  }
+ ],
+ "busca_ok": true
+}

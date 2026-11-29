@@ -1,0 +1,21 @@
+{
+ "query": "ações vacina covid 19 STF Ricardo Lewandowski plenário AGU PGR manifestação República | ações vacina covid 19 STF Ricardo Lewandowski é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lewandowski envia para o plenário ação sobre vacinação obrigatória da Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8Df9t1szpSN_59LBFV1ZrPBpBJMIiM7BKSyu0ZuCPgGp9O5MxdTRjshq77NyZodJO5RtjDSqlwWfPHCj2kN6Rd9YM5nrKKkzndFlVugF1qi_jj3hPjqOp2bXkZ8ydy0DeDQSOyXMkdfFsiLnVBN_OO4S7B5bSVOrU_oH71xhXMz21j1hxT08oe7WLAr3JLAaQ68Yt_UMISjIoHPSSs_wZc983eO6EDSBcwxHqzIr9VQ==",
+   "trecho": "O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), enviou ao plenário da corte ações que pedem a realização compulsória de vacinação e outras medidas profiláticas no combate à pandemia da Covid-19. Ele determinou também que o governo preste informações sobre o tema. Já há três ações sobre o tema no STF."
+  },
+  {
+   "title": "É falso que resolução do STF isente ministros e parlamentares da vacinação contra a covid-19 - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmZFURn0A26gjxbBcNZZFquUdR9bQv7ddCcuWeiNdfpORGzf1tJ70XZLgfqkJybU6SgKKYAspsm7kkOWT67WTI5foNZG-Umcatp5qk7zaKncdJsqq4dl6HvzsWW-KEYKoLAQIOVwkXL2424qxj4l_x6QkS5uj7SXJQTVGmUFA-IrClkg==",
+   "trecho": "... do STF, ministro Luiz Fux recebe a primeira dose da vacina contra a covid-19 no Rio de Janeiro (RJ). Foto: Brunno Dantas/TJRJ -- 02/04/2021. A norma permite que, opcionalmente, pessoas não vacinadas apresentem teste RT-PCR ou teste antígeno negativo para covid-19 realizados nas últimas 72 horas. Para aqueles que não podem se vacinar, por recomendação médica, por exemplo, o trabalho remoto é permitido."
+  },
+  {
+   "title": "STF manda governo explicar suposta perda de 28 milhões de doses de vacina | EXPRESSO CNN - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRXvkhHgPyxTae9hwA8fPZBDZSPJDLrpb2ZOypTMWlLUPZebvJAAqJgKhSWVREx9YCF9Q40_V6rch1EJoE6899hdpYhQDRS9QvLy6Se_HVI4dld15GyYfCCWy6qqqSBcKQjEuP20Q=",
+   "trecho": "O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), mandou o governo se manifestar sobre a suposta perda de 28 milhões de doses de vacina contra a Covid-19 que vencem até o final de agosto. #CNNBrasil Inscreva-se no canal da CNN Brasil no YouTube."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Eleições opinião política redes sociais vida profissional limites conflitos associação empresa | Eleições opinião política redes sociais vida profissional fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Senado Verifica: fake news sobre eleições se intensificam a dez dias do primeiro turno — Rádio Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpOFZ9V7LeQFsPS7i6pIijkYREUNac1fTjFoHTuot-TGy-XAjSqLmPhumquBxTC1Maupe5EIAFManhL1DOXPl-IoHMR9USLpQID1c7kmFLEnbaqobGxxsolgc17JbB7yRA1ZoFmIpd_OGeuknBm-0U5D3tdf4e1LxpCYpy9L992aGL3JPcmZNHZBDPZXyYRnzGJEOPucxmr--l2ZQqSSMqnu_A21FFlKTnNr_bfTMuTOxPtjWGzZyBsGK5ueeaM0qh4Qi5_hf9Wf0BdBT5Aeg=",
+   "trecho": "Faltam apenas 10 dias para o primeiro turno das eleições de 2026, no próximo dia 4 de outubro. E, à medida que a votação se aproxima, as notícias falsas (fake news) sobre o processo eleitoral invadem as redes sociais."
+  },
+  {
+   "title": "Fato ou Fake",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsthzDdSzL5gP9jsOEmebWlr39D6MhbwrIiZgoboI7R4ZWDAsRIdRaqGv9XGRjLZJ354VqxJMwBOuG9wi_5d2tJ-0LYIvrml7n3it86C18JiRruTQe7LxnAKY3_lQ=",
+   "trecho": "Veja o que é #FATO ou #FAKE no debate de candidatos ao Senado por São Paulo no g1. Participaram do encontro desta sexta-feira (25) Geraldo Rufino (Podemos), Marina Silva (Rede), Simone Tebet (PSB) e Soninha Francine (Cidadania). Há 22 horas Eleições. É #FATO: Voto nas eleições de 2026 vale como prova de vida automática para o INSS. Instituto Nacional do Seguro Social e Tribunal Superior Eleitoral confirmam que votação será automaticamente utilizada como prova de vida. Mas quem não comparecer às urnas não terá benefícios bloqueados; entenda. Ontem Eleições. É #FAKE foto de Flávio Bolsonaro usando camisa com ofensas a nordestinos; trata-se de montagem. Conteúdo editou foto publicada pelo g1 em 2016, durante as eleições municipais daquele ano, para inserir mensagem 'Movimento nordestinos voltem pra casa. O Rio não é lugar para jegue'. Há 2 dias Fato ou Fake. Veja o que é #FATO ou #FAKE nos debates de candidatos ao Senado pelo Rio de Janeiro no g1. Participaram do debate desta terça-feira (22) Benedita da Silva (PT), Carlos Jordy (PL), Carlos Portinho (PL), Marcelo Crivella (Republicanos), Marcos Dias (Podemos), Monica Benicio (PSOL), Pedro Paulo (PSD) e Waguinho (Republicanos). Há 2 dias Eleições. É #FAKE que Lula menosprezou garis e disse que profissão 'não dá orgulho'; vídeo foi cortado e tirado de contexto. Publicações alegam que, durante discurso em Belo Horizonte, presidente debochou do trabalho de coletores de lixo. Mas, na versão integral do registro, petista na verdade criticou quem trata esses profissionais como 'invisíveis'. Há 2 dias Fato ou Fake. Fato ou Fake no Mais Você: é fake que voto para presidente será anulado se eleitor votar em branco ou nulo para outros cargos. Há 3 dias G1 Fato ou Fake. 12 min · Veja o que é #FATO ou #FAKE nas entrevistas com candidatos ao governo de Minas Gerais no ..."
+  },
+  {
+   "title": "Eleições 2026: como identificar e denunciar fake news",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0QZVPTlSfLzV5r1du9hoZG9wXRICuMzqw-ZThydKDnqLluopQp4QIkBvux3ZbOM7HwnbtZA29Sc4jvxcoXIm6HhH3t4sUEfyvZ4gSnOT84q65XyWENgJsqNeCC6YQlOUBVbRXSuw=",
+   "trecho": "Nas eleições, a informação influencia o voto e o resultado das urnas. Na tentativa de ganhar a disputa, há quem desrespeite as regras. Você também pode ajudar a fiscalizar a eleição e a denunciar fraudes. A jornalista Paula Oda, do Senado Verifica, explica."
+  }
+ ],
+ "busca_ok": true
+}

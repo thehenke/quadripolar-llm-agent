@@ -1,0 +1,26 @@
+{
+ "query": "Reino Unido investimento Fundo Florestas Tropicais para Sempre TFFF avaliação estrutura crédito | Reino Unido investimento Fundo Florestas Tropicais para é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Reino Unido anuncia investimento bilionário em fundo para proteção de florestas criado pelo Brasil - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzvnz4SsLw3jK3EwP7AOi070XG8lHKS0xBTWpf_ex-Y94Vs5EXejhFnq504s1HY0vhpN3XeHR77PQWBHnQDyzn6he_OxAf36ISZOpXQuAMdJV9NzKCVGduRB5-XdAWiAMEa2lqfyPdNwONP9CQpl1ZWnEa-FiZU1sdStIlsn4RYQPgTD6qPWyPiCgxucvvvFdsOds6WfNtMzuF4SREpgMpqCg5LQCOSeWKQg-eJoZaRpMLQCl0tlH9OzvEF1yBoKG3-g==",
+   "trecho": "O governo do Reino Unido anunciou nesta quinta-feira, 3, a intenção de investir 400 milhões de libras no Fundo Florestas Tropicais para Sempre (TFFF, na sigla em inglês, que significa Tropical Forests Forever Facility), mecanismo voltado ao financiamento da proteção de florestas tropicais."
+  },
+  {
+   "title": "Reino Unido anuncia empréstimo de 400 milhões de libras a fundo de florestas criado pelo Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkHIIhk8XcFzaBiemtmBM5uVJbnMDrfMfv7vqIcsVb9Ov0vW4djtQYRyn6eyIqulg3fjpIr8fCi7ldAzSRjQi6gqLyWfwnyogWKby64rfU_qvpl-PnHrM4-km5DwsS8a29eaUQtXi5dDqStcV2WjBbpV8t_IgbrFXG7-qpuK2wzbI9SSLY8tiR4p6A9OL6CRpxBsjn0WGOoZczvyCA6iPWUMpVy_-RdPLsEfbh4wolBEKH0DuAVxUL1nKUe0gP",
+   "trecho": "O Reino Unido anunciou a intenção de investir 400 milhões de libras no Fundo Florestas Tropicais para Sempre (TFFF), criado pelo Brasil para financiar países que mantêm suas florestas tropicais preservadas. O investimento será feito na forma de empréstimo, e não de doação."
+  },
+  {
+   "title": "Reino Unido Aporta US$ 541 Mi em Fundo de Florestas Liderado Pelo Brasil - Forbes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcoXvTNDFCZmzjnyod0osznf6q3mdciOogit8kB2nk78QV9BRxJK5usrjzrBAXgRFGGy1V5gLPiF5wwX9WM6czFEsZ6YYqmatdGOYWCMBFuUE0d2naxDiLbpkzVl7CLxL0coaZsw1lT2TDg44X81htuwzAqx28ekT-SNeG5Jbjhx0GV9TCTOpBhQCm3C-EeSa3WoJDgyReeVWE_7GOXYYJ_rpIcHwA3ilS291e",
+   "trecho": "O Reino Unido se comprometeu, nesta quinta-feira, a investir 400 milhões de libras (US$541 milhões) no Fundo Florestas Tropicais para Sempre (TFFF), uma iniciativa liderada pelo Brasil destinada a financiar a proteção de florestas ameaçadas."
+  },
+  {
+   "title": "Reino Unido vai investir R$ 2,7 bi em proteção de florestas no Brasil - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi1MnrgF5cRhmOruLAXgRe6E4_WMH3YZWizKVwEiDu8tmu6MUi5neJr7a9rNb3hezCH1cz2ZIU5ZbcU2klmD540NUEGySJkCduvB0gP4ceg-nWIifqln2AyTDKp3Ns7qwecogVV5U5VBscF55PSO0IUBtPdNC7U0xgGd8D8Ijq0X8HL2wQKQwxhzpmjO05HYnpRJF-Kk0gBQdJix7wqjInyCVrZ0sqQX6leeGn",
+   "trecho": "Governo britânico planeja aumentar financiamento em mecanismo financeiro internacional (TFFF) proposto pelo governo brasileiro para recompensar países em desenvolvimento por manterem as florestas tropicais."
+  }
+ ],
+ "busca_ok": true
+}

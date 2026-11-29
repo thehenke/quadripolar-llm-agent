@@ -1,0 +1,21 @@
+{
+ "query": "MEC validade cursos superiores militares Ministério Defesa regulamento oficiais Exército Marinha Aeronáutica | MEC validade cursos superiores militares Ministério Defesa é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Novas regras preveem validade no MEC de cursos superiores militares | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBRQYASRkVwu7aT6Vswa4GU1KO0WyzdvBghYl-tp-lZ0Z3GBt0LAWIA6STPlXJBkD-X25KHh3aSw91YqgFQVilLg4AjIONX-XOwYZBEueqxe5z3JarCB_e4r_oFJPxuO2xUWhd82ll2zv9GQs9OYWZ2-X3TmkhKOrrQ0B8wU5P79cMPuzw4ph9af1srbmUqJZcCJJJbVZITdXv",
+   "trecho": "Ministério da Defesa estipulou regulamento para garantir o funcionamento, a independência e a validade de bacharelados que formam os oficiais do Exército, da Marinha e da Aeronáutica, por exemplo. Novas regras preveem validade no MEC de cursos superiores militares."
+  },
+  {
+   "title": "Ministério da Defesa estabelece regulamento para validade de cursos militares junto ao MEC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmcyf7TwS1QO5UrZ_lePPmmIP9UUQmDagEzFxkzNrdQrl1huGoMh7RSjw_inTt_Hz4gS17Rt3Li61V4K6yZDKxkj5Y9kBr4Q6YiQ63tP9yzI-BSr52Q9DNHbQgkw9rQuKcnnKFNSEKlM_lJ_FucJkoaaJV8784Ul5l4X8t9shYTnYQjPZGNQA5mvMTddsKgaFTXGIy9vsvWl60Y3fJlEQ1zctzJWlBfpaEcwlYhmf4B24tdbWe",
+   "trecho": "O Ministério da Defesa estabeleceu um novo regulamento focado na área responsável por coordenar as atividades educacionais das Forças Armadas. A norma, que foi publicada nesta sexta-feira (11) no Diário Oficial da União, determina que a equipe atue em conjunto com o Ministério da Educação (MEC) para assegurar a validade nacional dos cursos militares. A medida é voltada estritamente aos cursos de nível superior que formam os futuros oficiais de carreira do Exército, da Aeronáutica e da Marinha."
+  },
+  {
+   "title": "Ministério da Defesa estipula regulamento para garantir validade de bacharelados militares",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmr1iu046Xij4QSaAt-E0yHXXN1oASIdO_jklZU8PdmhVNBR73TJ6okEBdl7oqsLryyKr32NuGvw6i6k8wtmIaRoZSJhqkiTwvwXd4MiBvLRtGnh4G_EH4L9O1WFg9grWnXwGCpDPUfUqkArr_2IbVW8Crb3M13O0_1LJaOlY0XFsnPR_mVLb6ORZ4V88bPO57MgnleCXnERWYGCtgQuxZPyVgfI7XDahXilFXWUWW",
+   "trecho": "Ministério da Defesa estipulou regulamento para garantir o funcionamento, a independência e a validade de bacharelados que formam os oficiais do Exército, da Marinha e da Aeronáutica, por exemplo."
+  }
+ ],
+ "busca_ok": true
+}

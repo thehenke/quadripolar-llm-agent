@@ -1,0 +1,21 @@
+{
+ "query": "desenho 1930 pandemia controle mundial vacinas boato agenda ditadores | desenho 1930 pandemia controle mundial vacinas boato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Animação que \"prevê\" pandemia foi criada em 1930? - Observador",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvgdXFBC2XqKIORwgG8ExJA0Uke-0B-p9ww7u7HOWG8JkSuyjrjF64WSDTFk2XpYCPI0HG-s4l6jLFyENLVRacHu_nYhjqrj8wrQRO7TJvqu44QJPkESWTcX24gQ7ToNsWw5qLZ8DVp2ucTuHYpnOgwqQCtGCkGPJuo0hMFJgT2ojKiw7llb_zcIDMvairzmJTMC3Z0wk=",
+   "trecho": "Um desenho-animado alegadamente de 1930 prevê como \"controlar o mundo\" no futuro através de uma gripe espanhola utilizada \"como arma\" contra a população. Pormenores no vídeo provam que não é ant..."
+  },
+  {
+   "title": "Falso que desenho animado de 1930 previu pandemia e controle mundial",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHj9D-8cE9FRqcYq03RVl6wCONBGW732a_xNROvX9n2HnM-BfD1KZMtrg_oYS9CahjIjzJ3SdTo6mDk03JdURkYJzxTb4ugGzJUR46m_Kd45l3pjXwjWLWDkO9qPQOWl_T4JrAzbHAuwD8ToomvZ1wsDzv4s5Gur0OoAlOWB6Dtx9P_mpp0XC5llU-pg3cZijs8M-tv8H_GNyzyMTRPhE5ISTR",
+   "trecho": "Um vídeo partilhado nas redes sociais, alegadamente criado na década de 1930, tem sido apresentado como uma premonição da pandemia. A animação passa a ideia de que seria produzida pelo homem como uma estratégia para controlar a população. Mas será este vídeo verdadeiramente uma premonição com quase cem anos de existência? Não. De acordo com a plataforma de verificação de factos “Hoax Eye“, o vídeo foi publicado em maio de 2021 no site “BitChute” e, a partir daí, disseminou-se pelas redes sociais como sendo uma animação com quase um século de existência. No entanto, o vídeo não prevê nenhuma informação sobre a Covid-19 nem foi criado em 1930."
+  },
+  {
+   "title": "Fact Check: 'Early Warning Cartoon' About 'Planned Pandemic' Is NOT From the 1930s",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbT1N6Fbx6mbh41e8BzeQFOcSiwtz8y_12BcfE-8KrL5eYt9CEIv08-REbz_DSz75px70ptF6WbUrZqr-05e1Z5QEjJWB8n2CjNoBZnZAneqg6Ph-hp3hNFll0ntH6NkkNpLhBblobZcG1OkT6D4A-G41Jllyj8A==",
+   "trecho": "An \"early warning cartoon\" predicting how a \"planned pandemic\" would be used to take over the world was created in the 1930s. Rating: False. This cartoon was not created in the 1930s, and it does not \"predict\" anything about the current COVID-19 pandemic. This is another piece of conspiracy-themed content that falsely claims the pandemic was planned. One giveaway that this cartoon was not created in the 1930s is the use of the word \"weaponize.\" The term \"weaponized influenza\" is used in this cartoon, but the first use of the word \"weaponize\" (in the literal sense of turning something into a military weapon) didn't occur until the 1950s."
+  }
+ ],
+ "busca_ok": true
+}

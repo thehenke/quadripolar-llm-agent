@@ -1,0 +1,21 @@
+{
+ "query": "agências saúde reduzem proteína dieta aquecimento global documento interno estratégia impacto ambiental | agências saúde reduzem proteína dieta aquecimento global é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PROJECTO DE ESTRATÉGIA MUNDIAL DA OMS SOBRE A SAÚDE, O MEIO AMBIENTE E AS ALTERAÇÕES CLIMÁTICAS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSV_G3ci21jmo1rxA1QWeZySat-t-clg0EeYLYRLGOt6bYiB47xJxx37v8NLM5zyY5l58mGK9HBFGncI15BhyyfgnBX7gY8OTR6rNC1dWNXrtsKrg-gfauYgWpnCJlKy15Z3rpwrJm9Tsj0QzHertk_uiLCcySQ6o6yFvdfdd8P4py87v9zvAWgWObQlhCn1EcZAPrhe2WtuUwIibl4Zacvkmp8q5RcdGctk_txgh0fF2szBKD9jFi-chpa3LU4pxEHTTYZpI58EAJ7KDHDMfECWI=",
+   "trecho": "Este projecto de estratégia visa fornecer uma visão e as perspectivas sobre como o mundo e a comunidade de saúde devem responder aos riscos e desafios ligados à saúde ambiental até 2030 e garantir ambientes seguros, propícios e equitativos para a saúde, transformando os nossos modos de vida, trabalho, produção, consumo e governação. As alterações climáticas têm cada vez mais impacto sobre a saúde e o bem-estar das pessoas, assim como outras alterações ambientais em todo o mundo, como a perda de biodiversidade. As abordagens voltadas para o tratamento de doenças individuais, em vez de se melhorarem os determinantes da saúde, serão insuficientes para fazer face aos desafios actuais da saúde ambiental."
+  },
+  {
+   "title": "Proteínas alternativas podem contribuir com o controle da crise climática - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVHxpWJ1R124XwTcKmxf_I8G30Zk7A_m6gXRHPomWNvF7eV6fAehHiGtGQqSPCPApC-PNoDG1-cooy9la_yjlf8y4GQ4R0lxMdDNFKFODnnTmGEQsmL95Eze5FiNgw7aK87ZQJQTQtBN4UAkRzBvCcytLPq9AMlxs4dBiueozrAERm8PkDZ-7LnpTij7nLm8oWNeiJosMtIuM70LauziC-FdGFtZxPRngOMuZRIYiBsd5xplLDKgoe5Ee",
+   "trecho": "O investimento na diversificação, em trazer mais opções para o prato das pessoas, é o caminho para criar sistemas alimentares mais resilientes, que consigam reduzir ou evitar as causas das mudanças climáticas, contribuindo com a diminuição das emissões de gases de efeito estufa (GEE). As proteínas alternativas representam um dos caminhos mais promissores para a diversificação dos sistemas alimentares. Diversas pesquisas e instituições de renome internacional estão reconhecendo as proteínas alternativas como uma solução rápida e viável para reduzir o impacto dos alimentos na crise ambiental."
+  },
+  {
+   "title": "Mudanças climáticas, insegurança alimentar e seus impactos na saúde e nutrição infantil no Brasil: proposta de modelo conc",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJWOlSt_4UJvKWZB5NUcwTCjYV3DN4qFdj3mY8YR7cY22p-YHiC4GmQBykIehdPmetqvHOas6NNBPQDMsAhBVXRsLxzaLdR_knBIG_eMv_QMI944JzHhw1BbhJ2wBwOW3QU4SUJEGyyqa-rURbjeiMp1xD",
+   "trecho": "As mudanças climáticas vêm causando maior frequência e intensidade dos eventos climáticos extremos, levando cerca de 72 milhões de pessoas em todo o mundo a enfrentar limitações no acesso aos alimentos em 2023. No Brasil, esse cenário agrava as situações de fome crônica, pobreza e desigualdades sociais, sobretudo, aumentando a vulnerabilidade em crianças menores. Esse conjunto de alterações no clima tem uma natureza dinâmica e complexa que aponta para uma rápida ascensão e impacto catastrófico nos biomas e na alimentação e saúde humana, sendo, por isso, considerado uma pandemia."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,26 @@
+{
+ "query": "United States highest corporate tax rate global comparison | United States highest corporate tax rate global fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "How do US corporate income tax rates and revenues compare with other countries'?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7GZ1rshBCN-ysD9-patkMl1wwdxb6Z-zwIyebPjsvB7hXGeFJl0P-1O5eT_sxr23I6YOW6bFaI9AHDD95mwdRxbYyGHl08h0vO7EtXfCqk7NDJIvGhi6jwK0l-AerwpgzHyIyrn2rxDhXlOy0CMy-En_w7Aq9pWFFY8yODBOdOv7KGmqz8aq-M8l9swtkckT3b9kU7I1RdEW_Zmg-PDUR7CXJ05M_ojJForZqhbM=",
+   "trecho": "In 2023, the top US corporate tax rate, including the average state and local corporate rate, is lower than that of all other leading economies in the G7 except the United Kingdom, with a 25 percent rate. The U.S. rate is slightly below the average rate for the 37 other Organisation for Economic Co-operation and Development countries combined (26.1 percent, weighted by gross domestic product (GDP))."
+  },
+  {
+   "title": "International Comparisons of Corporate Income Tax Rates | Congressional Budget Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK1j_Bfv_tCRLfM2hRNrHMDvcbFFLWrHOXPIg8miEQPXXi_jp-iCGVkS8hssxvHHWV-Pc4aZj7eetJMgoK0iB5rYOqaaAnSNWkLONBiaKd7agftjX0gcDyQ9Sv66J0b38=",
+   "trecho": "The top statutory corporate tax rate in the United States in 2012 was 10 percentage points higher than the average (weighted by gross domestic product, or GDP) of the top rates in the other G20 countries, CBO estimates. With state taxes added in, the top statutory rate is even higher; on average, that combined rate was 39.1 percent in 2012, among the highest in the world."
+  },
+  {
+   "title": "Even With Reductions, the Corporate Tax Rate Is Still High | RealClearMarkets",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2MvT5wIir1mAhsXz8JystfeA0jM4G7PWyT5as8LykdRDExCiKVnxyzxbEkk3FrWwG9gX8SzMfsAysmiV1cq3Gyvu9moG5NGVZJXAleuZMG2xTHdluXpuuumvsMKk4TW3dZVhdIxkv9WgwMoQWiefG6HrgsTzIsE3HK0H6OGG3E9cYYjqW4pZLFXLpe9sLMevQvVhwELIU-LHGPPmQdtUPFIFViJoUslVkqZhOUOA9nksdCEqGkQ==",
+   "trecho": "The U.S. corporate tax rate was reduced in 2017 from a combined federal-state tax rate of 32.8% to a combined rate of 25.6%. Before the rate cut, the U.S. rate was the highest in the developed world, and nearly one hundred U.S. companies moved their operations and jobs overseas to avoid the high rate. According to the OECD report, 70% of all the countries in the world have a lower corporate tax rate than the U.S."
+  },
+  {
+   "title": "Debunking the 35 Percent Corporate Tax Myth - The FACT Coalition",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGaoHEf1bbqAhaWZltitJ1z_y9qCCPA113pGjdXUyHvVH9p3DkdDTpfNysG8yx_CxDPbbFbtGDemTcsFWy5zF6y4fayCqpUjsSO7VvtP4D8xitWEUQ41oDQF-T543BKWVbDLIAET-dK3gsB6YCcv66AjXd1OcPUcXVt94K6wLY",
+   "trecho": "(March 10 2022) For years, the number one tax policy talking point from corporate lobbyists has been the claim that the United States has the highest corporate tax rate in the world. The story then goes that this high tax rate is driving away business and Congress should move to dramatically lower it. A new study by the Institute on Taxation and Economic Policy (ITEP) reveals the reality that while corporations face a statutory tax rate of 35 percent, the tax code is so packed full of tax breaks that over eight years our nation's largest and most profitable corporations paid an average effective tax rate of just 21.2 percent."
+  }
+ ],
+ "busca_ok": true
+}

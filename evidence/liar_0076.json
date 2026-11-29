@@ -1,0 +1,21 @@
+{
+ "query": "H1N1 vaccine neurological damage 1970s health warning side effects public statement | H1N1 vaccine neurological damage 1970s health warning fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Glenn Beck warns that in 1970s, flu shots caused neurological problems - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsauWwKMpx0wz6Vr25LZ7WmjC6NYNONFop5Sx-4tKCSxAZVFbuXFEXrjNCit_oURJR0wJe-OAi7x4znw4wpgKkCtLW4x4mEyYK-U6r7iXu_bKB1-iz6rI6I3anqYGzLAs0E7J3JwHa85Jx-7SgRFUQSwhMsThLB1EI4_iDpQ8WR7EIBkCLnxq8LfrFFIWtQbB2x9fmiLlmdXbba5UNLFq-Sa9x2FlmDQ==",
+   "trecho": "Beck is correct in that scientists say that in 1976, the swine flu vaccine likely caused Guillain-Barre in a very small number of adults. But Beck's statement lacks important context. The 30-year track record of seasonal flu vaccines strongly suggests the new H1N1 vaccine won't cause neurological damage."
+  },
+  {
+   "title": "Historical Vaccine Concerns - CDC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPDkJ5-mMCezbkiUsFnxuo0R9xQfyIJ1wak4OhYNWH2K-7FXajUlRqG8SMf9ibnSFcot3apidvBjGkIhr0gBOcSQp5Q6nO-J7phENlchMytQEKYpGhxftIb1IZr1SiQ2cKSDgE-GokzxAFpg4EgBMEt_cuKG-3CCayFiyu",
+   "trecho": "In 1976 there was a small increased risk of a serious neurological disorder called Guillain-Barré Syndrome (GBS) following vaccination with a swine flu vaccine. The increased risk was approximately 1 additional case of GBS for every 100,000 people who got the swine flu vaccine. When over 40 million people were vaccinated against swine flu, federal health officials decided that the possibility of an association of GBS with the vaccine, however small, necessitated stopping immunization until the issue could be explored."
+  },
+  {
+   "title": "Swine flu vaccine: Safety, effectiveness, and side effects - Medical News Today",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_IneM6ymPP3PZ6vpmd6dT7Y5KxlvlXAbWmVkmdsWv80HCBuNAZnEDPR6a6rCAe6FlXntYtso_C-BelHPrGLNLLAtDce-wbU5fUHGOVdThuAF7YYeyNMMydNu4bMsX36W46k5ZqMc57o5Bh_3IuPVtCATl-vHN",
+   "trecho": "The U.S. developed and distributed a swine flu vaccine after concerns about a repeat of the 1918 influenza pandemic. The vaccine was effective but caused side effects. According to the Centers for Disease Control and Prevention (CDC) , the vaccine caused a slightly increased risk of Guillain-Barré syndrome."
+  }
+ ],
+ "busca_ok": true
+}

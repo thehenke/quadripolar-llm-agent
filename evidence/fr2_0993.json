@@ -1,0 +1,36 @@
+{
+ "query": "coronavírus Johns Hopkins 25 mil mortos covid 19 586 140 infectados Estados | coronavírus Johns Hopkins 25 mil mortos covid é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "COVID-19 Map - Johns Hopkins Coronavirus Resource Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZPEvpswD0qHyhr7dzDLEIICgcfgKOs4nJyGJ3TpQDAFL-YOJoZ6HNkiAdMrrYet1-f3381_73NyrH9LR4vxY01XDxNMD7TFyiB6ziEZcL7F1RzRNHQ7-dfGT576i2yg==",
+   "trecho": "Coronavirus COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)\n...\nFor more information, visit the Johns Hopkins Coronavirus Resource Center.\n...\nDefinitions: Cases and Death counts include confirmed and probable (where reported). Incidence Rate = cases per 100,000 persons. Case-Fatality Ratio (%) = Number recorded deaths / Number cases.\n...\nVisit the Johns Hopkins Coronavirus Resource Center where our experts help to advance understanding of the virus, inform the public, and brief policymakers in order to guide a response, improve care, and save lives.\n...\nJHU CSSE COVID. ... Scroll down or expand the widget for more information. On March 10, 2023, the Johns Hopkins Coronavirus Resource Center ceased collecting and reporting of global COVID-19 data. For updated cases, deaths, and vaccine data please visit the following sources: Global: World Health Organization (WHO) U.S.: U.S. Centers for Disease Control and Prevention (CDC)"
+  },
+  {
+   "title": "Cumulative Cases - Johns Hopkins Coronavirus Resource Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRvGBV9FXtrbm-9YRnWZGppPIUvAQYWqXEaHb3ZdzW--wvSEnhP5ITlDYuV4Lgqp9UujmEyQZwhQ36EkjtoyhwDiPUROPi0coflC7BHEj_ArxtnZhAo8IxSgt7nSXfdmQxjSQtiyP3PzZ3gdg=",
+   "trecho": "The first case of COVID-19 in US was reported 1142 days ago on 1/21/2020. Yesterday, the country reported 46,931 new confirmed cases and 590 deaths.\n...\nThe first case of COVID-19 in Italy was reported 1133 days ago on 1/30/2020. Yesterday, the country reported 0 new confirmed cases and 0 deaths.\n...\nThe first case of COVID-19 in Japan was reported 1142 days ago on 1/21/2020. Yesterday, the country reported 9,834 new confirmed cases and 80 deaths.\n...\nThe first case of COVID-19 in France was reported 1140 days ago on 1/23/2020. Yesterday, the country reported 6,308 new confirmed cases and 11 deaths.\n...\n... 2021 2022 2023 0 5M 10M 15M 20M. Number of Cases Linear ▽ Confirmed ▽. Korea, South. Yesterday's data (9/14/2022). New Cases: 10,335. Deaths: 12. The first case of COVID-19 in Korea, South was reported 1142 days ago on 1/21/2020. Yesterday, the country reported 10,335 new confirmed cases and 12 deaths. 2021 2022 2023 0 5M 10M 15M 20M 25M 30M. Number of Cases ..."
+  },
+  {
+   "title": "United States - COVID-19 Overview - Johns Hopkins Coronavirus Resource Center",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyyYNjLC_eQlJUVGCJw7YXS-ugOdXWsn65kWKrR0U-ZFHzYTFqFSpXpxG-d3WYCLaotR7EBe5v3UlWHGzuL9aYFJebTidIQ4Tr_lUzsS4tNV7VdeHa9goSVcwBDegccPJWFOBxTopaWGJuww==",
+   "trecho": "Data Timeline Explore The most Vital information about how COVID-19 has affected your state since the pandemic first officially arrived in the United States in January 2020 – cases, deaths, test positivity, hospitalizations, and vaccinations.\n...\nUnited States - COVID-19 Overview - Johns Hopkins.\n...\nYou must choose at least two datasets. Data Sources: Cases and deaths data from JHU CSSE; testing and vaccine data from JHU CCI; and hospitalization data from the U.S. Department ...\n...\nTHE CRC HAS STOPPED COLLECTING TESTING DATA\n\n ... You must choose at least two datasets. Data Sources: Cases and deaths data from JHU CSSE; testing and vaccine data from JHU CCI; and hospitalization data from the U.S. Department of Health and Human Services.\n...\nJHU has stopped collecting data as of."
+  },
+  {
+   "title": "Casos de covid-19 ultrapassam 25 milhões no mundo; Américas registram mais de metade - Brasil de Fato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGinSwrhyhq9vQIgUTwW0dbCvg1jT_Jr6FEMwSYtP2Sdy0T8r2AROAjPbwCRm-X2mDP1q1SaJfYm4QESqPbhz69aJfdVtgzWPNSLlN5BklfcFWfJvi0wfu9LOIICKVqdnDU6TapUAlyKrzduaCjkQZaROYW8FUyeO0vO3knP9T8UwcrOTaQErqP0-xgSZsWHi-dLGhrgzMgtvsk_JflnLuAQKd8fUE8W2gqdbBpc24gkQWLzByz8JlBUg==",
+   "trecho": "Segundo levantamento feito pela universidade norte-americana John Hopkins, mais de 25 milhões de pessoas em todo o mundo já foram infectadas pelo novo coronavírus. A instituição aponta que, neste domingo (30), foram contabilizados 25.095.138 casos oficiais de covid-19. O número de mortes em causadas pela doença chegou a 844.095."
+  },
+  {
+   "title": "US surpasses 25 million coronavirus cases: Johns Hopkins data - Livemint",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYxH0zUdnYM9cYbIUG_845leQha_emHZdekP4Bc1gt25k4FddBaTlkJOgACFe79j7BhfwG9RQX5TzlSGnwW9hCLxCs81ryLZldH6qyarxFwRVDfWpjTUVNdLhgwUy-CZto89jc6LdbOHkDkJ6vWtxFTySe9KKRiOKQnR4HRMNQmBJ8ExW5ScsPOep0pwjw_9x72Ksv2zfW_lMCfZpbY6IiC-CPbZvdQh7jRKPuJs8=",
+   "trecho": "More than 25 million Covid-19 cases have been recorded in the United States since the pandemic began, Johns Hopkins University said Sunday, just days after President Joe Biden's inauguration. The staggering number contribute to about 8% of the population while the country's death toll moved above 417,000."
+  },
+  {
+   "title": "Johns Hopkins: World COVID-19 Death Toll Nears 5 Million - VOA Learning English",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv7bNR5hJ6PSNcYvpgirckIHL-cvZma9zeteB88RoQ1lQQzKXTrCzIOGeiKh9i_72r_dM2GqjN_u-SQml3hWDE51duVdfKmp74RPUuq8YWyWkLV4rTg3EMwG5LPojJvk4SO7UQ==",
+   "trecho": "FILE - Cemetery workers wearing protective gear lower the coffin of a person who died from complications related to COVID-19 into a gravesite at the Vila Formosa cemetery in Sao Paulo, Brazil, April 7, 2021. Johns Hopkins Coronavirus Resource Center reported early Sunday that the death toll from ..."
+  }
+ ],
+ "busca_ok": true
+}

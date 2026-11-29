@@ -1,0 +1,36 @@
+{
+ "query": "Ministério da Saúde proibir micro ondas domésticos radiação residual alimentos estrutura molecular | Ministério da Saúde proibir micro ondas domésticos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É FALSO que o micro-ondas altera as moléculas dos alimentos e causa câncer - Canaltech",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2G1i9ZjuFJLGnniGaciUZpRc69qNLGWMRicV_PTME24XPM0EZbd-zb60KLKqZBKKbmYAWVAJRRryonRpCUMw4kb4gehLC8UW0wbr7fwWVthEgq5BjhjIbvZLrKRTZOUQscBIj7gXa4Ndu_Pfm-jglay9sxfFeVcmOdc0pc8_iSCJHSYpuBRJIADcfk93T_5zG28NRFN3zeGtF4_-3_hlScLt4Zc7cNQ==",
+   "trecho": "É FALSA a afirmação de que o forno de micro-ondas altera a estrutura molecular dos alimentos e pode causar câncer. Essa confusão, muitas vezes, surge da associação equivocada entre esse tipo de radiação e a radiação ionizante, como a dos raios X ou de fontes nucleares. A radiação emitida pelos micro-ondas domésticos apenas provoca a agitação térmica das moléculas de água presentes nos alimentos, gerando calor e promovendo o aquecimento, sem causar alterações estruturais nas moléculas."
+  },
+  {
+   "title": "Microondas - Anatel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr4JxY6j6IADZ7G7V48u4pg8LKm_mDD4eitxU3JMkS-t-LlUFqL3ti2yfl-qycDOFOifkuhkwJFqO6PXuEh_bgUZ2ayBgVI0B2nyff3QgCU5l2lrnt0o0e9GjAOtXMnJmBm5MSiDfVKlAtGpi10y8wVgpp4fFH8C35vc3BENdAsuBDfLcBbxnPMy-LLlHb88m6Ux2BCxUftzlez4x47w==",
+   "trecho": "Quando usados de acordo com as instruções do fabricante, os fornos de microondas são seguros e apropriados para o aquecimento e cozimento de uma variedade de alimentos. O projeto dos fornos de microondas garante que as microondas são contidas dentro do forno e só estão presentes quando o forno está ligado e com a porta fechada. O vazamento em volta e através da porta de vidro é limitado pelo projeto a um nível bem abaixo do recomendado pelos padrões internacionais."
+  },
+  {
+   "title": "BIOFÍSICA MÉDICA E SAÚDE HUMANA: O USO DO MICRO ONDAS DOMÉSTICO PARA O PREPARO DE ALIMENTOS – UMA ANÁLISE MOLECULAR DOS RISCOS E BENEFÍCIOS",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5ZMfR-jon3Vp7glF1Jf314g_ycJNUw05fQGkENHYITbhv8dfjFY6COWIX_3K4zG9OdO9do2yJjHwY7vep3fgAF5vd9bB07naYOlIa6A5WLWNiiSU5eAyDI6qrKXvtpKtZdb9cNR56_G5SMiZn93gN0GDvpBPh6C4F19WU70SI0gzdgvBhqfCT3owbNNCY-WM2DYIRA4qiLdc9FbxuUciJKeSiPEu7GhxtXZjTRAl-Fs5_PTqsnkKpzOP1CVNu3EuSFChhYGEoAAUKGNG30R7YO7J8XzE-oyNHT1_ltjOBXFGGK0lA5HtI4Q==",
+   "trecho": "Os achados demonstram que o aquecimento via micro‑ondas preserva nutrientes solúveis e compostos antioxidantes quando comparado à fervura, podendo produzir desalelos estruturais em proteínas, dependendo da potência e tempo de exposição. Há riscos relacionados a plásticos inadequados, que podem liberar ftalatos, bisfenóis e microplásticos, e cozimento desigual, que pode levar à contaminação."
+  },
+  {
+   "title": "Mito ou verdade: radiação de micro-ondas faz mal à saúde? - Metrópoles",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUPAycdMxkV-j_g0bkvgjaOjg0B868U_-gOfXHA3QJAo6mOg35Y-iBd1NfH8UpiLPrGuhmOgB_3zGdZ5j7wBmikiM3XQqlahUK2yfUwrAqh_rit4yJrL0eWc_0VyQNIT4e-O5KjA3p7RrP1IyYniIbDApFac8sVloA7oLcSuRkiUCHeDNoP4lR0jQKg2_9iMA5low=",
+   "trecho": "Em um grande texto a respeito do uso de fornos micro-ondas no Japão, consta que a radiação usada pelo produto para esquentar comida causa danos à saúde e pode aumentar os riscos de câncer. CONTINUA DEPOIS DA PUBLICIDADE. Segundo o Ministério da Saúde…"
+  },
+  {
+   "title": "Fatos Primeiro: Novos vídeos desinformam sobre o uso do micro-ondas | CNN PRIME TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVCIuP3s2-UZcCu5WdbXo-SOnTGmMkt9EwnpvxOUNu7uEvDKXPY_col_3ZPkMLI7BNc3qxr9x0DZHr55FGpd7IQPmKtAWbSVREg56HudJ4IkCByIbiSRDN61xlGf3K43cUVp8gNuQ=",
+   "trecho": "Novos vídeos desinformam sobre o uso do micro-ondas, que tem a segurança garantida pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro); veja a checagem no Fatos Primeiro. #CNNBrasil Inscreva-se no canal da CNN Brasil no YouTube. ACOMPANHE A CNN BRASIL TAMBÉM NAS OUTRAS PLATAFORMAS: Podcasts: https://www.cnnbrasil.com.br/podcasts/ Newsletters: https://newsletter.cnnbrasil.com.br Facebook: https://www.facebook.com/cnnbrasil Twitter: https://www.twitter.com/cnnbrasil Instagram: https://www.instagram.com/cnnbrasil."
+  },
+  {
+   "title": "Fake News Não Pod #76: As ondas emitidas pelo micro-ondas não podem causar câncer",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLMQZZ9V-qdPxxldekz_dc7ku_Cukje9AdK30q00z90YjR4OVBvXry5fGWu3-K_RQk_17DnEw7llLOjk8FmTsYz8PHR1HkZbpY6bPgxtnEFRLxNnwAkjBS0H2CHEGmsxW9Erfu2pOMztnjLsQQ0pBOOX_rzrwFBH8DCQ3nhpYylyOsqY3rreCs1W_Vf2bKSb1f3djCWh3tea0odQKGTaVngZPI2cGc6A=",
+   "trecho": "A acadêmica Laura Colete desmente fake news de que a radiação emitida pelo micro-ondas causa câncer. 02/08/2023 - Publicado há 3 anos Atualizado: 24/08/2023 às 17:05. Fake News não Pod - USP. Fake News Não Pod #76: As ondas emitidas pelo micro-ondas não podem causar câncer. Play Episode Pause Episode. Mute/Unmute Episode Rewind 10 Seconds 1x. Fast Forward 30 seconds. 00:00 / 2:07. Share. Link. Embed. Baixar arquivo. Não é de hoje que muitas pessoas espalham fake news de que ao utilizar o micro-ondas, utensílio comum na cozinha da maioria das pessoas, as ondas emitidas podem causar câncer."
+  }
+ ],
+ "busca_ok": true
+}

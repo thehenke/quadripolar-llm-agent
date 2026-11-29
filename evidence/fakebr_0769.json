@@ -1,0 +1,21 @@
+{
+ "query": "eleição 2018 Lava Jato ciclo político Brasil corrupção PT PMDB Curitiba | eleição 2018 Lava Jato ciclo político Brasil é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Eleições 2018: crise política, Lava-Jato e fake news complicam a vida dos candidatos - GZH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNw1XPuLq1ggGpARPW4O0MPtEyUUAPrzVuxd-QFFflWoNb71AHwoZe0Ma_MJoo_efTKdPrq0biGKkPgpE0zh5PztqxNfsXUBiKQAo8FvX9DN-ETK04OXHJwHXtqvVzOGx3ZTXECMrFImNddd9l5t1wPnqyiGSU92aF5LwUZlGYoxl1k_IrtzF8y02jLlAlpQmL78v2spgxusrUjLuxE5QHL6HtsfNiUYveTl8ESk0bJSBOLL2TRdNt2b0VzyKLSRWosxTBCTd_K4sjPo2SZxw3wht8yRKq8xqxOkZyPTtNuwNjhRrcbQ==",
+   "trecho": "Eleições 2018: crise política, Lava-Jato e fake news complicam a vida dos candidatos. Diante das suspeitas sobre a maioria dos partidos, dos casos de corrupção e da proliferação das notícias falsas, quem se candidatar terá de se desdobrar para convencer o eleitor."
+  },
+  {
+   "title": "As ondas de desinformação nas eleições brasileiras - Abraji",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFONkkiLC5rSjcnUrinzEMSnWtF5SqKf-RlaHucClgJJEARGFwhZsTBRdtiMv1gpGW_JRdPXku9cZOsCAZI9fyBTiNsXjL7e9doWLVhRxPz-4PZHjAlL8fmk6bSj9TtkfZ34W5AUfwLZiEUK8TF6drJDvtihGXYBlJO64jSY3evNDiiZqQrV9kwxrGVmA==",
+   "trecho": "A desinformação nas eleições brasileiras de 2018 moveu-se em ondas e, tal como as marés, obedeceu a uma força gravitacional: a da agenda pública. Por 12 semanas, naveguei em um mar de desinformação tentando fisgar boatos e mentiras criados nas profundezas e que emergiram com impressionante rapidez e força, conduzidos pela malha e pelos nós das redes. Em três meses, eu e um time de editores e repórteres participamos do Projeto Comprova, uma coalizão de 24 veículos de comunicação criada para verificar boatos e mentiras divulgados por fontes não oficiais durante as eleições presidenciais no Brasil."
+  },
+  {
+   "title": "A proliferação das fake news nas eleições brasileiras de 2018 - OpenEdition Journals",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVX2bdS6a94Iy2ks3UCfo5dEUgMcKZe4sQvw0QZJgCWwKNJG8CQ-3rv6btMzhAqihyeV4zLl9f5prtZqDlpDosf3LmvbTRsFNgn7i5Y1cQWnE92pKqm4Osej0cAvZyTZNqDPE=",
+   "trecho": "A operação Lava Jato é uma operação desencadeada pela Polícia Federal do Brasil para investigar casos de corrupção envolvendo a empresa estatal de petróleo Petrobras. As eleições de 2018 foram um marco para a democracia brasileira por terem sido a primeira eleição de fato em que um candidato à Presidência da República usou unicamente as redes sociais digitais como forma de comunicação. Chegando em 2018, essa realidade foi comprovada pela campanha do candidato vitorioso nas eleições presidenciais, Jair Bolsonaro, com sua massiça presença nas redes sociais digitais."
+  }
+ ],
+ "busca_ok": true
+}

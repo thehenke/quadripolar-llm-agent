@@ -1,0 +1,21 @@
+{
+ "query": "Polícia investiga item suspeito esvazia estação Londres London Bridge transporte britânico | Polícia investiga item suspeito esvazia estação Londres é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "London Bridge station evacuated as police investigate suspicious item",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaBENNQzRPcQ8f1IWkg5K81TSPL2Zpzy_DkRCQ1GJjwFNpeQvTe3b3juQYhS0WtSMbkW4JP5o4dL7fF08eGZyILWRvk5mTnyxQHk9GifF5aG6L9XiPRDwz5P6I9vRdn1tOmlgydtXxKFNKfiSWNFgKM_uEp30bY_Tb89ip1GLXdJ8WVcCActhXcikzxTCLfkHyDSUF4nbyBmA=",
+   "trecho": "London Bridge station in central London was evacuated on Wednesday after police were called to investigate reports of a suspicious item on board a train, British Transport Police said."
+  },
+  {
+   "title": "London Bridge evacuation: Station reopened after 'suspicious item' found on board a train",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYMtKrN3ekFU94gSVRJxUBuAZzxPT67mP4uwYIwxG98z-fgW4SK-VMSqqhGUdQFxNaGowuDE35V1Tp1y0JqWjvLZemMNgD_yBEC0EeNjpodSnlKcGxcSxH-87ulYaRiZcTD5xzXieCdbDLNvkKXTBkWJVfGpKjMGojMXRVmkE1shnf2I9x",
+   "trecho": "London Bridge station has been reopened after it was initially evacuated when a “suspicious item” was discovered on board a train."
+  },
+  {
+   "title": "Polícia isola estação no centro de Londres por conta de objeto suspeito em trem",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfNaNu2k2o3NvvMz2tM0nzFhiwShtzyDTRiWP4vKUr11wDeErPNTo_jYsNeuKOhcEb_GnpCxgxl4OoHSL51iMS1bU5C7N28e9LZRodJV9hgoOgukZXMKDIWJj5Uym68Gq2NBObPeI2cHfCEqQTUmJlC4J_aR76p1_Fih4pabF-EQRbYj05r4NNja49gj4Aor3klH1AlRm_U4pNsI_jNon8Pk_DI4hk908ngk-bBq7IYr2cBO1C6w==",
+   "trecho": "A estação de metrô London Bridge, que integra o sistema nacional de transporte ferroviário e está localizada no centro de Londres, foi isolada nesta quarta-feira (21) enquanto o serviço de emergência respondia a um chamado no local."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Guarda Nacional Lula veículos tanques blindados Exército projeto 2024 soldados estrangeiros | Guarda Nacional Lula veículos tanques blindados Exército é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O portal g1 não publicou que Guarda Nacional ficará com “todos os veículos” do Exército - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIY7sXtFP0mJ8t37317j9_wfHcJiJgPaWdn8uNl2ExH0OTuEdutqt6p0Td5OLwcvtvFzKEAN0w29wI2iL3oSpnpns1jcJ1WT4je9-RfynMqHpaHedaTaVWvnIBVIjYPgP_yeiGPcY=",
+   "trecho": "O portal de notícias g1 não publicou um texto afirmando que a Guarda Nacional ficará com todos os veículos do Exército e contará com soldados estrangeiros, ao contrário do que asseguram publicações compartilhadas milhares de vezes desde 19 de janeiro de 2023. A criação da Guarda Nacional ainda é um projeto em estudo pelo governo federal e seria uma resposta aos ataques de 8 de janeiro em Brasília. “Guarda Nacional ficará com a posse de todos os veículos e tanques blindados do exército”, diz o título de um texto cuja captura de tela circula no Facebook, no Instagram, no Kwai, no Telegram e no Twitter. Abaixo do título, o texto diz “Projeto da guarda nacional deverá ser concluída até 2024 com participação de soldados estrangeiros”. No entanto, o AFP Checamos não encontrou registros de uma notícia publicada no site do g1, pertencente ao grupo Globo, com o título que aparece nas publicações virais. A assessoria de imprensa da Globo confirmou que a notícia não foi veiculada pelo portal. A Guarda Nacional seria responsável pela segurança da área da Presidência e dos outros poderes e não teria membros das Forças Armadas."
+  },
+  {
+   "title": "Lula avaliza e Exército vai comprar blindados de Israel | Blogs - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd1p60v0i8SMYUXtFNucOGpRC7Ji1QcSrmDM-CzMhwRa47JVQJyMGP_t1Cg5ztw0CL2_ZW0vDtN8FbmYe86mAkUyeHkxIuZz0fy2jA7-mmNgh0AEaNrbtZSV4bsjpelmTsCceSEKEYMu0G1EXsnOyYIcjlUT24Sex4ZvzZjk19xks-lP8VMtfuir4u1URWKkYhJqPTO3iane0ZFrFWmiaMP7g5UGlVIb_0vBIQHQ==",
+   "trecho": "O presidente Lula avalizou e o Exército irá fechar a compra de 36 veículos blindados de combate obuseiros da empresa israelense Elbit Systems. O resultado da licitação foi anunciado nesta semana e o valor da compra pode chegar perto de R$ 1 bilhão. Lula, segundo fontes militares e do governo, avalizou a compra, a despeito da oposição de setores do PT e do governo a ela. O presidente teria pedido apenas para que a lei fosse seguida. O principal incômodo é com o fato de o governo de Israel ter declarado Lula persona non grata após declarações do presidente comparando a ofensiva israelense em Gaza ao Holocausto. Setores do PT defendiam nos bastidores que a empresa chinesa Norinco fosse a escolhida. Além da empresa israelense e chinesa, entraram na lista final a francesa Nexter e a tcheca Excalibur."
+  },
+  {
+   "title": "Análise: a decisão de Lula de adquirir blindados israelenses | WW - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGODIscL-nZNW0mUZrsI7Vzc0EZ-qg4FKqtspmqO2KPO0G3D7HBrgNctRppaNIW-q3eJw3ttQIFVEY7KteA83cM752UyMYJ0_SQpXTTM20E_YLCD8wiiZJcTRdZmCBsESfbvOIzvA==",
+   "trecho": "O presidente Lula avalizou e o Exército vai fechar a compra de 36 veículos blindados de combate de uma empresa israelense que venceu uma licitação aberta pelas Forças Armadas. O diretor de Jornalismo Daniel Rittner, o analista de Internacional Lourival Sant'Anna e o professor de Relações Internacionais da ESPM Gunther Rudzit comentam a decisão de Lula de adquirir blindados israelenses."
+  },
+  {
+   "title": "É falso que Lula tenha proibido a blindagem de veículos no Brasil - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8H0Mj3w9zl7OvZl_wT6GJrl44BURHnv85NxyCNVyJhBr1sBDqL8VqZy856if2y0ilseWVfWbsqlkHVUZ067EoqQdKuYXc9puASi2ZxB3u04XwzWSrOiwZYTfNh6ubgJCIWHQssfQVm5e1vZ-gvOpVR_EVGLiC9XE1zbDa23VzJ7EX0PUCRBw=",
+   "trecho": "(February 16 2023) É enganoso afirmar que “o governo Lula proibiu a blindagem de veículos no Brasil”. Postagens nas redes sociais causaram confusão ao falar de uma consequência da revogação dos decretos de armas editados na gestão Bolsonaro. O problema já foi resolvido e as autorizações para blindagem voltaram a ser emitidas normalmente."
+  },
+  {
+   "title": "É #FAKE que g1 publicou reportagem dizendo que Lula vai criar guarda nacional - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhwb3JuSMAdff8dcJ9gneUXvDB9U0rUoS_mDODv08yCAAChfI-pG99NJlnD1JdBCLUsFBKQBxVwhrtQGAo89GpOgYTieP8a4l5QtpTGgkkus67WE0slEz7xJ_JpwGGCbUbw0bWcrWcnaf3GD3kh7uJB5OplXYCF6tou3Nnqw0-Vn8Ge9Df35-tzVedYZIVx7cJB42lGnHipsSYcsYyiRxr-QyV4LCC3T--bDw2jZV3FhrdXhnl-Udm5cCZdfTdU-QYvd4rxUgwcCY1Nw==",
+   "trecho": "(December 01 2022) Circula nas redes sociais uma imagem de uma suposta página do g1 com o título: \"Lula confirma criação da guarda nacional, o maior exército vermelho da América Latina\". É #FAKE. O g1 não publicou uma reportagem com esse título e conteúdo. A imagem é uma montagem e foi obtida por meio de uma manipulação fraudulenta."
+  },
+  {
+   "title": "Análise: a decisão de Lula de adquirir blindados israelenses | WW | CNNBrasil - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwaEhBkk2Iq0TXiCaAPzmzY4ti7fvM6xaFHPndhiR1zO-B321ovcgGLqvTo7PgOPXsVl011tXsTUJsucGoR7Y9G4wyPOjxD7Vp_6nUo-XkMwzgk_BxTHFKC2BrrLb2H-Ek6KsjsjjYNKaK8h1osArL1WOg8QSt_23Ui35sJ45bDUsKDy7eNGRWWmNdqIZ8bkmtXUD8NQO_kMwk3TgEMpB50u7MdE5fHzfa90Az6D4CnHf0Koqi4_w-JXGQ4NC8=",
+   "trecho": "(May 03 2024) O presidente Lula avalizou e o Exército vai fechar a compra de 36 veículos blindados de combate de uma empresa israelense que venceu uma licitação aberta pelas Forças Armadas."
+  }
+ ],
+ "busca_ok": true
+}

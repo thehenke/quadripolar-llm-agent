@@ -1,0 +1,21 @@
+{
+ "query": "Quaest Lula 59 país venceria 1º turno Flávio 22 pesquisa TV Mirante | Quaest Lula 59 país venceria 1º turno fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Quaest: Lula vence no 1º turno; cenário de 2º turno tem empate com Flávio Bolsonaro - Brasil de Fato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhxEdD-xAEE8aSVDK9yvlZkma16tijd2cwIC5R2SkZvExa-GyfbGQFCQIUDHV_BOjPvi3-UNgZrRv1Ld0LrkJuEiuX9_J-pDKd7Rw23r5R3UlpMsljO29Jy9YRYER1SWy9fI5l24Ri-6sQ_RF1Jg7Y2SdO3fGjABQaSElL90OmlQk_ZKCaaj5_eB-v1aRJXZlqeRJ5REvCG6-KCCQJ09wd_eI5iNEfXC8CT6hTV2ccyJLqoED6hbc=",
+   "trecho": "A pesquisa Quaest, divulgada nesta segunda-feira (21), aponta que o presidente Luiz Inácio Lula da Silva (PT) teria 37% dos votos no primeiro turno contra 33% de Flávio Bolsonaro. No cenário de segundo turno, há um empate técnico."
+  },
+  {
+   "title": "Manhã Brasil - Pesquisa Quaest a duas semanas do primeiro turno indica indefinição completa. Flávio Bolsonaro encostou em Lula no primeiro turno. A diferença era 8 pontos no início do mês e agora reduziu-se a 4. Lula tem 37% e Flávio 33%, o que caracteriza empate na margem de erro. No segundo turno, Flávio tem 42% (o mesmo que na semana passada) e Lula, 41% (um ponto a mais), num quadro de empate rigoroso. O campo da pesquisa começou a ser feito na quinta-feira passada, quando o governo anunciou o reajuste do Bolsa Família, e prosseguiu até o domingo. Não houve efeito do reajuste nos índices, mas aparentemente há uma consolidação deste voto entre os beneficiários do programa. Nesta fatia do eleitorado, o medo de vitória de Flávio pulou de 56% para 59% em uma semana e o medo de Lula caiu de 34% para 29%. - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMffU6SzjUf1L5ROtVJKLFPtxX8wl0uxwyhqGNeGoXOjz4fa0HV9Pq7daWJHio3nLnVSpwg00G63EF5LFYCrVOnqEQlH2F7OtKwixBjsZdNH6Rv6eClbQR9mMOxo8x_I6W2c4OtA==",
+   "trecho": "Pesquisa Quaest a duas semanas do primeiro turno indica indefinição completa. Flávio Bolsonaro encostou em Lula no primeiro turno. A diferença era 8 pontos no início do mês e agora reduziu-se a 4. Lula tem 37% e Flávio 33%, o que caracteriza empate na margem de erro."
+  },
+  {
+   "title": "Quaest: no Pará, Lula tem 40% e Flávio Bolsonaro, 35% no 1º turno - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh65ds0I3NQom0Eb5p6VvT3v2anjKm796Y80nyRkrj2GXSKeD-E_6BmcOBZxz6DSRKq0fVUISH6CNA-rj6I0FBgX_Ed71K8bC4Y38OUoiVHEt_-K2VJjiadAnhTNlPcaTTpqHUkXwmASvx_sxNJHveUylr_1EyLHwOgngdRdVXig_XMN9ENmbetMY3FKBYuUm3uS-eMeXIRizKgboD",
+   "trecho": "Levantamento entrevistou 804 eleitores no estado, entre os dias 22 e 25 de setembro; margem de erro é de três pontos percentuais, para mais ou para menos. No Pará, Lula tem 40% e Flávio Bolsonaro, 35% no 1º turno."
+  }
+ ],
+ "busca_ok": true
+}

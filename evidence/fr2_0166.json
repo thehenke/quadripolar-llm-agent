@@ -1,0 +1,21 @@
+{
+ "query": "mulher vende panelas carro luxo sequestros estacionamentos golpe relâmpago Sam s Club | mulher vende panelas carro luxo sequestros estacionamentos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Mulher cai em golpe e é sequestrada por falsos vendedores de panela - Record - R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmBuIku_1kC2ckIefsdTOELj40raTTrud4g_nqZuFKxRJg8sFqnycBbk_Vy9kVFqD4eF_KAdKZ3U9111SQ7Nz99wbf2SkaeuvqVmTo_WAgQY6V_2weYUtsWf9wOcNKs6popBSZqlKOfpv9Uep72_Qfjo3LUsW3WRWT6B3FIQ6VKabzXNsbnICBqmKtsKC6Om7b6CB-26ZOAP8eBslpUWiJVGtNxa3xUczjFwFr2C46Ns885q5V1E7-SQ==",
+   "trecho": "Em áudios compartilhados nas redes sociais, as vítimas relatam, com detalhes, como foram abordadas pelos golpistas. Uma mulher foi sequestrada por um casal no momento em que aceitou ver o que eles tinham em um carro."
+  },
+  {
+   "title": "Woman falls for scam and is kidnapped by fake cookware salesmen - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiupgX2zqRfbwuOUCLKbZ8PptDiLS2e11XKd0w4bQK0-3b_wCGecmuYMiTdeNG3a3tvYtr2h63HFO9rDVFyKWrDPLMCv466pvxhB2-ymFO5Hta0NJnX7UTwMN3v7o10aOxWrAlAtE=",
+   "trecho": "Criminosos estão aplicando um novo tipo de golpe em São Paulo: o da panela. Em áudios compartilhados nas redes sociais, as vítimas relatam, com detalhes, como foram abordadas pelos golpistas. Uma mulher foi sequestrada por um casal no momento em que aceitou ver o que eles tinham em um carro."
+  },
+  {
+   "title": "Elderly couple falls for pot scam and loses R$6,000 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCTw8wO_oyNssCgpQawvUHaQ5EqldbBFYnuuoIWFRJlRAXerM8vZzwe1dcLrtZbQCSA8EwpmWIj0dtYviHKk78v4JJXyVNpa_U7bpGmRZA9gJlB6NYImHuP_DTmw4RysDVaPgRkVo=",
+   "trecho": "Maria foi abordada por dois homens que se apresentaram como vendedores de panelas na calçada da casa dela em Jandira, extremo sul de São Paulo. Após tentarem realizar a venda por um preço abaixo do mercado, ela e o marido passaram os cartões de crédito duas vezes. Descobriram posteriormente que haviam sido vítimas de um golpe no qual perderam R$6 mil."
+  }
+ ],
+ "busca_ok": true
+}

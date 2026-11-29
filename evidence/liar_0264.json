@@ -1,0 +1,21 @@
+{
+ "query": "20 000 people apprehended unauthorized border crossing 2024 | 20 000 people apprehended unauthorized border crossing fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "STARTLING STATS FACTSHEET: Fiscal Year 2024 Ends With Nearly 3 Million Inadmissible Encounters, 10.8 Million Total Encounters Since FY2021 - House Committee on Homeland Security",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5CH9sp5uFkSO55Vq9iDtr-A67Mas0ILtdEgoygbb01MpNIsJSpCmyi3YDZKZ1QhET55w4Exfc0WjRFuJFVYKAJFtm3IJvlgqpxeoRX2jtWOBBz8dWLKo_41gDv_rq_Pgir4wK_sEDQhNphSt3fYbtN51hX003-0VJXLXvnDonJarXdLtvcX7-AY24Z_MjtvdEUXJkYHTGuvt-4ecPaEwWyygmT4rdGBiM0xslZyaSRghkI17-A62jo3tmnRfhwbf0PtECTSyPVfc3Jk02MFK38gvi-xhaJZytAfYRAISSqbyqsjeDPDcMVXlZ",
+   "trecho": "Fiscal Year 2024 Ends With Nearly 3 Million Inadmissible Encounters, 10.8 Million Total Encounters Since FY2021. ... Not only are more suspected terrorists illegally crossing our borders, but apprehensions of Chinese nationals illegally crossing the border have also increased over 1,000 percent under the Biden-Harris administration compared to FY2017-FY2020. ... This is evident through the number of appointments scheduled through the CBP One mass-parole program, which skyrocketed to more than 852,000 since January 2023. ... In fact, data from Immigration and Customs Enforcement (ICE) shows that, as of July 21, 2024, nearly 650,000 criminal illegal aliens were currently on ICE's Non-Detained Docket (NDD)."
+  },
+  {
+   "title": "US Immigration and Border Security Fact Sheet: State of the Union 2026 | USAFacts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuLC8b4PY0icIwrpu9IFeXsOBTC6MHHZAMXC-E5zKm6IpMIuF7G3P0Ac_9ZK43AII96FB9_z8-5VfK4dzyo8K1IzZxVngPHyMeplDVTEG4F3qzAlhJPnT7o9eaHAn0LZN6hcW2ZgIZipL1kN6EDmmVL5CCPm01mw==",
+   "trecho": "In FY 2024, the number of new immigrant arrivals was down from a year prior, but it was still at the second-highest level since at least 1997. ICE and US Customs and Border Patrol (CBP) repatriated over 677,000 noncitizens as of November 2024. ... In FY 2024, 2.8 million immigrants arrived in the US. ... Regarding repatriations by ICE and CBP, the latest data available is from November 2024 and shows that around 677,000 noncitizens were repatriated by that point in the year."
+  },
+  {
+   "title": "With New Strategies At and Beyond the U.S. Border, Migrant Encounters Plunge",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCiJpQI15UT1wTC96Lh0bS2JLLsbHh64WAbi_7914L_RdqXpz3v8JIS7UrF6XtvwUzGXLMdXxCKr08Al1SrIGhnci0naS7S82gMF_87hRPsvbgBrrDPOBW-hS2NMvel4iGXCDF5r77FkN6t9TXOfjLTmfyQHlwWayXcYkN2Qu3mEb6lY8dGqvw4DacQ9iH993K8K9uPV57wePZ9J5i_26r3h_Z",
+   "trecho": "An additional 199,000 encounters were recorded at the U.S.-Canada border during FY 2024, for a total at all borders of 2.3 million. ... The SMOs in Colombia, Costa Rica, Ecuador, and Guatemala represent another approach, resettling more than 20,000 refugees through the end of FY 2024."
+  }
+ ],
+ "busca_ok": true
+}

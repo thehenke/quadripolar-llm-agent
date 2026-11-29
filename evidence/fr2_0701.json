@@ -1,0 +1,21 @@
+{
+ "query": "Museu do Holocausto Washington placa sinais fascismo alerta facismo nacionalismo direitos humanos | Museu do Holocausto Washington placa sinais fascismo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Museu do Holocausto tem placa com sinais do fascismo pendurada na porta #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOAcDkxHRXWcCs_UdrNTAxX3bvC01c384Fgfa47XRezcfrH7b3x_7HteYKQ_MZNvnzJsZBQjRnO6gkVBdt4RLnQojSrNwFV27XgOh06ZewbjTLlR6CoCFMkt7uxA7DhJyyf8SUyPXg7jCY4BCsfqeWiflZddwb9b_9puzz",
+   "trecho": "(February 24 2018) Boato – Nos EUA, Museu do Holocausto pendurou uma placa que indica as 14 características de um regime fascista na porta de estrada."
+  },
+  {
+   "title": "United States Holocaust Memorial Museum",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyOpdXu4jbJ8dnzdDoH_6qTGPvHtuWuIpkc22Zb0StXCMj3_IaaGyta9T0BrCjbADPazQ9ugV4pd9YniBl7BgZT5YbSQruUgcwSm4OSs5tGsM=",
+   "trecho": "A living memorial to the Holocaust, the United States Holocaust Memorial Museum inspires citizens and leaders worldwide to confront hatred, prevent genocide, and promote human dignity."
+  },
+  {
+   "title": "Museu do Holocausto ensina a reconhecer os sinais de alerta do genocídio",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIlNvg1r-f9Q2SUAqFaOhINbtDJ43S_7sVij3UuuXbao1WqTEEFAuL3DfG5a9tkMSL97Di7GhLqNLdj_IHmW9oXq8Umke83wvOXyKkdllkaP_jmMPQtI0N6AMPXE3-FHc-uLUlH-xI9qTG8Lorqg0TRoRuEAhc0AGrI11wfxH0UNQzY8L9UwUiK_DOqCZTa2iEcTT2zDofxieZahiC0xM5oeY-yP5LkfATJT_b-p4bbo7pYg85Sw==",
+   "trecho": "(April 29 2016) O Museu Memorial do Holocausto dos EUA* tem uma dupla missão: relembrar os milhões de judeus e outras vítimas do genocídio nazista, e confrontar o ódio e prevenir que aconteçam genocídios nos dias de hoje."
+  }
+ ],
+ "busca_ok": true
+}

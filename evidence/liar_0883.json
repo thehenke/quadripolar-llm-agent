@@ -1,0 +1,26 @@
+{
+ "query": "On whether he wrote provision allowed AIG dole out bonuses | On whether he wrote provision allowed AIG fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "AIG Bonuses Deemed \"Outrageous\" but Legal - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgeIZxwVu-xrIKmSBKr2phh0jIjwazN3oVSDf7XVmVKRZgeqB2VYhD8nu7rAijC4CeJyedIZ6TLm_hTkbj9WY-k4KZJCjl57QqlOc8DN_4z5glqGEpUgrVIv9ltGK_n5_DNaloGYPvufUw5M9RuCQKzN4NbAcf3ngpqhO4WJfcbQ==",
+   "trecho": "Bonus payments totaling $100 million to AIG employees from the same unit that prompted a massive taxpayer bailout are \"outrageous\" but allowed under the law, the Obama administration's pay czar said Wednesday. Kenneth Feinberg said the retention bonuses were contractual obligations agreed upon years ago, before American International Group Inc. received a $180 billion federal rescue at the height of the financial crisis in late 2008."
+  },
+  {
+   "title": "AIG boss defends $165m bonuses | News - Al Jazeera",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqXMFglolW8RvRmcBK4CFMIDaMMmksWqsCEYiVlmbOSVy7Tr0fHQXlQJcKO4CFt7ILE8wkU69QYpNYlBSMkxcDU4D7n78V1q0P2va6RpKYZGDur-DWfprT83HrhPux9aO8NzVKm8l2oMupFGV_-nb7BhXqUlrHPh2VB0i5KXxp9nI==",
+   "trecho": "Along with defending his legal obligation to pay the bonuses, Liddy asked employees to “do the right thing” and return at least half of the “retention payments” that have outraged American taxpayers who spent billions bailing out the troubled insurance giant."
+  },
+  {
+   "title": "AIG's Bonus Blow-Up: The Essential Q&A - ProPublica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO0g66GGc-OSZoxIbCZZ_Zuj4UVArVKSQVUWHW_x1b8MU6oqJIe-Ly4qEiopBOrxMxDw80i21bbJ_xCvP8BOoG49RWxhbXyMrRPPp4at5DzY8tjwbUvhRVWj19oIEgQahVAlMqezkNsUa4uL1zTwMbkN9REM1JO5-ZhcFKj5v31jMA8h47cQ==",
+   "trecho": "The bonuses were agreed to in March 2008, long before the company came to the government for help. However, Liddy said at today's hearing hearing that Federal Reserve Bank Chairman Ben Bernanke knew of the deals months ago."
+  },
+  {
+   "title": "AIG Bailout - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEyyTFhugXbBF9oEghd3hG6BmkaHovJLezzmYLDU__B0UwVY3mZqwbm7Hkd7XTkeQC-_4Jtq8L61KXqEKAx3BOv0GxA0ApQiJxqVVlOLMzb9Qo9nRhJ4dDAhu0QVgfO7Yuf2NGpv_FsTs=",
+   "trecho": "Q: Did Congress bail out AIG because it insures members' pensions? A: This widely e-mailed claim is a hoax. It actually was the Federal Reserve that bailed out AIG, not Congress. And federal pensions aren't insured by AIG or any other company."
+  }
+ ],
+ "busca_ok": true
+}

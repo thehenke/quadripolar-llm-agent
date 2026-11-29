@@ -1,0 +1,36 @@
+{
+ "query": "low flow toilets cost homeowners 1000 each plumbing expenses water conservation | low flow toilets cost homeowners 1000 each fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Are Low-Flow Toilets Worth It? - Sacramento Plumbing Solutions",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqAITYzyRbo1Rv5Xhv4WlkWHEKV1iDn_cH93_PteAg6mWosobm5-TirKR6EWwyNgJIquAmWZb3qDH62zW81o_a16PHGwZvOaJ_TwYCjSgYutSRc-gnVO3CgypuJSUlWNeDtbrSsMfImgxpRsdQAK6yTaNSABR3Q8PrEJiB9TLi4Rij6nKF",
+   "trecho": "The initial cost of a low-flow toilet is generally higher than a traditional one. A basic low-flow toilet costs between $100-$200, and the high-end models can cost between $250-$500. When you get into low-flow toilets with smart features, the price goes up from there. The EPA estimates that switching to a low-flow toilet reduces the average American family's toilet water usage by 20 to 60%, saving nearly 13,000 gallons per year, which translates to about $20 per year for a single toilet. Considering most homes have two to three toilets, a complete switch saves about $50 per year, meaning the toilets will pay for themselves in a couple of years."
+  },
+  {
+   "title": "Low-Flow Toilet Options: How to Save Water and Money - This Old House",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkNDWaTQAlBsFmylk3FHs6lt60CXxp2xYXJOB40BxLQJw-609YLOiSCE2SMcZNijS0a-0_Kocown2BwW7xqxINjDOQDsfaPyMYE2U2-hUlopyQy9p0jXeoY3G7MYtx_kvwWuXHK5J5lyZ6qJV1HClmZ_4s=",
+   "trecho": "Low-flow toilets range from $375 to $500, depending on features and brand. The reduced water usage translates directly into lower water bills for homeowners. While the exact savings depend on local water rates and household size, many families can expect a noticeable decrease in their monthly water expenses after installing low-flow toilets. Over time, these savings can offset the initial cost of purchasing and installing the new fixtures. Low-flow toilets use 1.6 gallons or less per flush, compared to 7 gallons used by older models, significantly reducing household water consumption annually."
+  },
+  {
+   "title": "The Budget-Friendly Bathroom Upgrade That Saves Money and Water - Realtor.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyjA5U8Djj-P_-ciO3eqLZ0FaHZRBp4DRmE-u5nR1lGOZP8gmIluF81YLF-YmZwLOdoc5iAER-1WsgNjZwaEhTmEcmtznpT8ZgthGpgavKZc5ykDEZiUN7B9Lz0g9fPvlnTE-1nGIDDmM3390--W4j-Ljqt7m2GmugF-bUVFAS9a9J4LkZTSIM6x1tXsAoJ-VOQLRevw==",
+   "trecho": "WaterSense-approved toilets typically begin at $150 and go up to $350, depending on design and flushing technology, with dual-flush options being slightly higher. These upgrades often pay back in one to three years in energy and water savings. Low-flow fixtures can save a family of four up to 20,000 gallons of water per year."
+  },
+  {
+   "title": "Toilet Flush Fact verses Fiction | WaterSense - US EPA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6LDh3V5xqTMhMX5HGHS8piJiCJ3X_G8q2GDxOQ-WZ7KSBkA_Zc1cEYFSfWNR9PzkXEbvWWohoyKWNEfSZ2r7wMZ15ZJ3X_zAqCEicUE0HPV-Gj3Yfl24GZMlH94iiHRim5oXAcrIFWkFZwFMeADuQ0iVTHlQod50HogMeTQqUZNsB1ufNcY52vukMpE_DOA==",
+   "trecho": "MYTH: High-efficiency toilets are too expensive. FACT: With the potential for rebates and lower water bills, WaterSense labeled toilets can be cheaper than other, less efficient models. Also, many local utilities offer rebates ranging from $25 to more than $200 to replace older toilets with new, water-efficient models."
+  },
+  {
+   "title": "Low Flow Toilet Pros and Cons: Low-Flush Toilet Vs Save Water & Money - HOROW",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ813x7OGYBobfFRL8ara2paOKVTQKDCrHImg3uLDJSPPY-Bki_RZaA-5tlXax08nYtZyb_BaRul14akLhgwYh_ASwDmyWRpn7uPaLMzBvvmeU0DmIjYd43hxvIlsi6aLVZxwFdQ24DPob-2eO0uw5umlOswJ-_QulLY-ArVf0fbU4IIZPxuf1v43K1aQpGns-xthJMbxiziCa",
+   "trecho": "Yes—a low flow toilet can be worth it if you want to lower money on your water bill, have decent plumbing, and buy a Watersense certified toilet rather than the cheapest one. Low-flow toilets use 1.28–1.6 GPF vs. 3–7 GPF of older units and can save up to $140 per year on water bills, according to the U.S. Environmental Protection Agency (EPA)."
+  },
+  {
+   "title": "The Lowdown on Low-Flow Toilets: Game Changers, or Flushing Your Money Away?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLqCwMevQiQIyd5XX5NjnBP4xiGMRZsubkbD1S6VIaLavoAHsSDOwI7tTAKOAG2s0-RvHyJ7yIvp5Un3VzJ5_ZL_lDuZOwkGBewPJx8dP0GH8AWla2DvOtdC6WpmIkNOi2II5tGx3kxw3falQDSl2SICgYiuIU9E5D0JtEZXU5A9kAFeWAif4",
+   "trecho": "switching to low-flow toilets can decrease your water bills by about $110 a year—and $2,200 over the lifetime of your toilet, according to the Environmental Protection Agency. ... “If you pick the lowest-price toilet, you could be asking for trouble,” James says. “Newer designs by name-brand manufacturers work well, and are worth the extra money."
+  }
+ ],
+ "busca_ok": true
+}

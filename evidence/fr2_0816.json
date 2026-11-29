@@ -1,0 +1,16 @@
+{
+ "query": "cadela busca filhotes terremoto Turquia 2023 resgate vídeo redes sociais | cadela busca filhotes terremoto Turquia 2023 resgate é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Este vídeo mostra o resgate de filhotes na Índia em 2019, não na Turquia após terremoto em 2023 - AFP Checamos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi_MMil6eMKeWwlmadZ-UXguH5NdTqZCDjDGQMCvYcydDR379Oh8y3ZmWxHNCkYYweUhpW_i3ae_At2-mwq9c6alPK3OEJrPC47bAKQiPdx6aXZ80i-uPejOLJ1HQHis7uTxgcM-s=",
+   "trecho": "Uma sequência mostrando o resgate de filhotes em Udaipur, na Índia, foi compartilhada nas redes sociais desde 17 de fevereiro vinculada ao terremoto que atingiu a Turquia e a Síria no último dia 6. No entanto, no registro, que circula pelo menos desde 2019, vê-se uma cadela e um integrante de um centro de resgate de animais retirando, com vida, pequenos cães entre os escombros."
+  },
+  {
+   "title": "É #FAKE que fotos mostrem cão que encontrou sua dona após terremoto na Turquia em 2023 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8t7bHviWI0C3LWbgFRvxdBbTKP5AqaOaMBFE3ZrgqlwTm4BznyoLaZE6IbHd7sT9vnT5xxehxK9y4lK5rKXnHLsItXDkkNiRox6S9RP2IEmZR4nmo2hGYZLBwhYEd73QsaOVcZU_Z0tLsFb9JvbCUOpbVDSYofXzChkQdKARQ8Faq9Bu9EVv9eFrYh9-m3LXrRDq98iIFzcC_0MB7rCvFM4Axhz59ehEfNASktQJA_ko46lb3h_bZDscdNcHPl8pBs_sthWpK-ZoIrg==",
+   "trecho": "As imagens dos cachorros, no entanto, são antigas e não têm relação com o terremoto ocorrido em fevereiro de 2023. Ao fazer uma busca reversa das imagens, é possível encontrar imagens idênticas à da mensagem falsa publicadas na internet desde 2018. Bancos de..."
+  }
+ ],
+ "busca_ok": true
+}

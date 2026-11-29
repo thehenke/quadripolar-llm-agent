@@ -1,0 +1,21 @@
+{
+ "query": "federal debt 14 trillion national debt 45000 per child economy size | federal debt 14 trillion national debt 45000 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "US federal debt: is it really US$36 trillion and is Trump right to claim fraud?",
+   "url": "https://www.port.ac.uk/news-events-and-blogs/blogs/the-conversation/us-federal-debt-is-it-really-us36-trillion-and-is-trump-right-to-claim-fraud",
+   "trecho": "(February 26 2025) Potential fraud aside, it is common knowledge that the headline debt figure overstates the amount of federal debt. This is because it includes debt that one part of the US government owes to another part, as well as debt held by the Federal Reserve Banks. Subtracting these debts from the US federal debt data gives us the debt held by the public. This is much lower but it still shows a similar growing pattern over time. How US national debt has grown as a share of GDP:\n... The US debt clock indicates an amount of debt of above US$36 trillion (£28.5 trillion), corresponding to US$107,227 (£84,795) per US citizen. This figure is based on the US total public debt series."
+  },
+  {
+   "title": "Is the US government insolvent? - FactCheck.org",
+   "url": "https://www.factcheck.org/2025/04/is-the-us-government-insolvent/",
+   "trecho": "(April 07 2026) The U.S. Treasury just declared the U.S government is insolvent. A: No. That's the conclusion of an opinion piece that cited a Treasury report showing the government's liabilities outweigh its assets. But that's been the case for decades, and unlike an insolvent business, the government can levy taxes."
+  },
+  {
+   "title": "The national debt just hit $40 trillion. Here's what that means for you | PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/the-national-debt-just-hit-40-trillion-heres-what-that-means-for-you",
+   "trecho": "(August 20 2026) Total public debt hit $40 trillion Wednesday, faster than expected. There is a lot to unpack about the national debt, which is easily misunderstood. Here's a starter guide to what's happening with the national debt right now.\n... This includes all the debt owed to others as well as what the government owes itself. Thus, it includes IOUs to the Social Security Trust Fund, from which the U.S. has borrowed for years."
+  }
+ ],
+ "busca_ok": true
+}

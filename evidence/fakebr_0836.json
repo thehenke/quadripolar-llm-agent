@@ -1,0 +1,21 @@
+{
+ "query": "Lula autodeclara inocente Lava Jato palhaçada discurso mentiras crítica instituições | Lula autodeclara inocente Lava Jato palhaçada discurso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Lula diz que foi 'vítima da maior mentira jurídica em 500 anos de História' - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiedxzFIfhWjVssPDg1kQG0GZDw5O0-P86mv030R_GchMB1YNq1NrtQROyeKqnr3ltIB8131vpMn0bEpN9takZrAM7gYPJj2x6Sv1XC6zYRY0EtHIX93m-Ynf3acNdjiBw-dQOwhM5ngDMWyUwcHvRXp-0blNMbySgqv9XKwyFD6XGN7H_IHDu0h0l2vabcdpwNXHqWwKocWPlcVykxYaPDWfolovIawGI",
+   "trecho": "Em um pronunciou em 10 de março de 2021, o ex-presidente Lula afirmou ter sido 'vítima da maior mentira jurídica em 500 anos de História', criticando também o então presidente Bolsonaro e defendendo a vacinação. A declaração ocorreu após o ministro do STF Edson Fachin anular as condenações do petista na Lava Jato, sem, contudo, decidir sobre sua culpa ou inocência."
+  },
+  {
+   "title": "O presidente Lula voltou a citar a própria experiência na Lava Jato ao explicar, durante entrevista à TV Globo, por que evita considerar culpadas pessoas que ainda estão sob investigação. 🗣️ Lula afirmou ter sido vítima de acusações falsas e disse que decidiu cumprir a prisão para provar que Sergio Moro e Deltan Dallagnol haviam mentido. O",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBlta0fPJ5Z5ourWIR9Z-Spv2SR7GGf-4GFVd7YO2rFWkS_q-O8v0676HH0Mc6XfP0tr1i9X-HCs810BTi-G_2KHr-UQ5GNKlYAV2OxZ36_QAWPgJuJdS9yveZRVVwfrUG8Cw7dbpYAVtwciDNl3clq36rsU6GbrqZEAvM693JacqC1vKYR5Uzp45Y-AfoP1YCd4dzGlrR4yaBYF50wZ2atwg23YSbzotyf3pFIo5ogYzl1Nh0TsF1IgzzkJzs1AOpPttMy3SI_xPHK-dnKQe2E7gt3QeTNIk=",
+   "trecho": "Em 28 de agosto de 2026, o presidente Lula, em entrevista à TV Globo, reiterou sua experiência na Lava Jato, afirmando ter sido vítima de acusações falsas e que sua prisão visava provar as mentiras de Sergio Moro e Deltan Dallagnol. Ele também criticou a cobertura jornalística da época, acusando a imprensa de reproduzir acusações que, segundo ele, se mostraram falsas."
+  },
+  {
+   "title": "A mentira do “Lula inocentado” - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt41zjB6v6T8CFiLFicIO4ojhRkw6XWaxzUt-nLh3jvfiZCRvFbvJWKAC_JWetDx9lWuTCgTJeY1PE8-0QsPd0fd4nkUOdx3ptvwMPQimZQnTLcKYMGvzeN-pNjd0pvTGJyThRNmqyBVeXmM_UO4xWjRq5bBqK3N_-r3Pm14tsUIGv-YO41g==",
+   "trecho": "Em 20 de março de 2025, a Gazeta do Povo publicou um artigo criticando a narrativa de 'Lula inocentado', após o presidente ter afirmado em discurso que sua inocência prevaleceu frente ao abuso de poder da Lava Jato. O texto argumenta que, exceto por uma absolvição no caso do 'quadrilhão do PT', as demais decisões foram de nulidades e prescrições, sem que nenhum tribunal o declarasse inocente."
+  }
+ ],
+ "busca_ok": true
+}

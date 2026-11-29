@@ -1,0 +1,21 @@
+{
+ "query": "Ebola Brasil CDC transmissão fevereiro estudo anúncio oficial | Ebola Brasil CDC transmissão fevereiro estudo anúncio fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Surto de ebola teria começado meses antes de anúncio oficial",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs6BuVEML9ismg6NNEt4nXDdt_pMUDqqpuH8v7IE4S6yL5kS9qIHyP55NixTQ3KWfGT5sMlzxv3Shrn6HmDE-nWeVI_9HXBSq74bGUytW_sDGeviECm2y1XMar6y3C4YpYlqYaEG5ogOWPPkszVQy3DRC5wYcKn6xDSs7Zr4pQEnlucu9eP1RJAfp9IfmbSsmdO3aPIMxLmYACsIZ8s40xGVzDnHaGwbKri-elukcJGecQJl8=",
+   "trecho": "(September 21 2026) Surto de ebola teria começado meses antes de anúncio oficial. Estudo do CDC aponta transmissão inicial plausível ainda em fevereiro; OMS recebe alerta só em maio após mortes suspeitas em Ituri."
+  },
+  {
+   "title": "Ebola",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN3WIP1Q2CqHtAZXtDx1lJN_Wn6Yb5DYCOpIzhXCh8b7uTXQrPp2AlgYhCtIcW7z0Dwk2UmDEyAWOOrNVHmR2O6bvgPI5hODmrqypVhUHLSiKurHUzDi-b2NvbWnCxY-C3UpFUoxx-TWoUeOhom-T_roHXvoS-F5PH",
+   "trecho": "Importante: Até o momento, não há registro de casos confirmados de Doença pelo Vírus Ebola no Brasil."
+  },
+  {
+   "title": "Ebola – Vírus Bundibugyo (BDBV)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVU9VNOSpYJXlaCjhAnMhMxWxrn-HCmf4a9eLynpf8efL02X1rFNGu2oDwV0WJVBH5Dg9wtwlsGD8FnEu0Qr8_Zy8SKHALfWhoB1UDD1NCar2_dR4sOY-C",
+   "trecho": "Em maio de 2026, a OMS confirmou um surto de Ebola (cepa Bundibugyo) na República Democrática do Congo e declarou Emergência de Saúde Pública de Importância Internacional (ESPII). Diante disso, o Rio Grande do Sul adota medidas para prevenção, vigilância e resposta rápida a possíveis casos."
+  }
+ ],
+ "busca_ok": true
+}

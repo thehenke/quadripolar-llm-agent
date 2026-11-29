@@ -1,0 +1,36 @@
+{
+ "query": "pregnant women maternity coverage pre existing condition health insurance barred enrollment | pregnant women maternity coverage pre existing condition fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Insurance When You're Pregnant: FAQ - WebMD",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz_gDn_CSB2guAP16db1jOQKl2WKR0D50bpbY-DNpluT3ZOM4NnLVpHa25FoOOQKa9l5OH6z8JTxUftH22qSKFuzxxQy806hBWIWHmGciL0DkkvmwfiMoALaTD_X35v2dIrJdsPAasr42tVzfSxC77Q9K",
+   "trecho": "Health plans can no longer deny you coverage if you are pregnant. That's true whether you get insurance through your employer or buy it on your own. What's more, health plans cannot charge you more to have a policy because you are pregnant. An insurance company can't increase your premium based on your sex or health condition. A premium is the amount you pay each month to have insurance."
+  },
+  {
+   "title": "Pregnancy Viewed as Pre-Existing Condition by Many Individual Insurance Plans",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEdCfFnSv0ISf_PODgrwuej0Aw_FzI4BldNLQHsMkTuUfWiim-qfHLji5Fm46OR9PRwZ3ABdA6EK9Xgn7eXcq1BwEA0Et6dPydLQfCzpQrMQY2qdPiJ4EwXuRtjYn7LrwMSIOQAJrJP28BVs12ywGsf6n-xeBM",
+   "trecho": "An investigation conducted by the House Committee on Energy and Commerce confirmed that major insurers consider pregnancy to be a pre-existing condition that would result in an automatic denial of coverage, and that insurers typically exclude maternity coverage from the plans they offer individuals who are not pregnant."
+  },
+  {
+   "title": "Do all health insurance plans cover maternity care? - Healthinsurance.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUqOFgYX1rXBqLjXwt21CV313io4FMmVLvl3MC2ToW7aCjWmra0dHIXXYeETNcdgjKx01OuWz_XGDuZOIa4F1M724FKokI6R69tjE3_Rowsy3yt-P23ApLWDxhQx4UfLscw-T-yRaKeG_jrXgoZ92ybOae4oK9eLJPDodnAHHlepOvmlzGNSO98tbJwDiF",
+   "trecho": "No, pregnancy will not cause your application to be rejected, as long as you're enrolling in an employer-sponsored group health plan or an ACA-compliant individual/family health plan. The ACA prohibits health plans from turning away applicants because of preexisting conditions, including pregnancy."
+  },
+  {
+   "title": "Are pregnancy and rape pre-existing conditions under GOP health bill? - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJb0C_WMdnQDdomMigPSpl2-OewdWg_w1TsSj-N4qjdrtnjM5jqzbHQLcU5ynhdskmOkdo7LbrYpIwwUuK-BrtunFJPChQInHf27UlA4k_nwauYgeYUok4dBle_VqZ_H0OmGNI8Mfi6gRzmFOfzHLkJ5O0eUUEv7cFhNlnqDLSnxkqh00=",
+   "trecho": "Prior to Obamacare, pregnancy was considered a pre-existing condition. The GOP health plan the passed the House Thursday — called the American Health Care Act (AHCA) — would allow states to seek a waiver from that rule. It would fund a system of \"high-risk pools\" to offer assistance to patients instead, but many are concerned that won't be enough."
+  },
+  {
+   "title": "Pregnancy Viewed as Pre-Existing Condition by Many Individual Insurance Plans",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjSUpJIx_W0mhK7BZVzPuY1olKez4SnWFdFkQ2v7f8FuD0DN9kWhybunelUGQ3FscE11HbNX2oNB_ihXp2LOyZG9Q4ePC2roVmNmgsQM7Kf5udhCvb2azLoAZpAePFaVewtN7rolQgnM-XQJmkFvYeUYqhZvCr",
+   "trecho": "An investigation conducted by the House Committee on Energy and Commerce confirmed that major insurers consider pregnancy to be a pre-existing condition that would result in an automatic denial of coverage, and that insurers typically exclude maternity coverage from the plans they offer individuals who are not pregnant."
+  },
+  {
+   "title": "What Are Pre-existing Conditions? - Planned Parenthood Action Fund",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2R_CnDS964xJxieKO_RF8hZUFWkz-6QBo0aqQBRMQbYzV6DTz6270eSbDRWeCOoaZumFBtjMmx2S2YYnTdsOZ9eyjAZmVEmIFQhLj7bccCKheqgbpD26hv0elm2sTe5umPkxdzh9R442qBde-m37H2FwHJMOzNfEKG2ZkmOZ4KLXkrj0-9Fo6HCKK2ohAfHZV_kza9LWqi3IO19f7",
+   "trecho": "Before the Affordable Care Act, health insurance companies could use a person's medical history — or what they called \"pre-existing conditions\" — as a way to charge that person more for coverage or deny them coverage altogether. Millions of women were denied coverage because of a range of health issues labeled as pre-existing conditions, including pregnancy, breast cancer, and irregular periods."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Defesa Civil Prefeitura São Paulo alerta irregularidades prédio desabamento Penha relatório não | Defesa Civil Prefeitura São Paulo alerta irregularidades é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Engenheiro relata falhas em prédio que caiu na Penha - 24/09/2026 - Cotidiano - Folha.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN8yR05AYPqlaFqg-iNkcB0ySEDVKlnmwY20-GZ50I1Z41m7lWCX2CmlD2pcQbX4jhYtqFaFQ0zrRPiTmozKGl8wIWjcMVg4eBJPizlJT3sKXqvpG9z8KHYDyB1IFi-cGVb2B8vxCyb4n9A1hIOoEJOw600wYsH2wrvruswbNF2AvDA6-UtzRf67B0-kDpmUfTxBivma7154TIW_aIIMjK7_-cJfTF2L25yFx3DVJXREb2WYKGTpS_jZUQRA37igb3Daj7o0GxS47nNnI=",
+   "trecho": "Um engenheiro civil relatou à CGM (Controladoria Geral do Município) de São Paulo ter encontrado irregularidades ao vistoriar no início do ano um imóvel em construção na Penha, zona leste de São Paulo. O prédio desabou no sábado (12) e deixou seis mortos. Ele, à época, havia sido chamado por um representante da New Home Construtora, responsável pelo empreendimento, para realizar obras no local. Fabio José de Oliveira esteve na Controladoria na sexta-feira (18). A prefeitura faz uma investigação em paralelo à da Polícia Civil para apurar possíveis irregularidades na construção do edifício na rua Tequici."
+  },
+  {
+   "title": "Prédio que desabou em São Paulo era alvo de ação desde 2021 | SBT News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPw9iy5rpm17GkOaK18gNLAzclD6k0_iIiXoRB0HWLja-J9eJeb0EQaKqW4hgXYtA2vsq-e5S9ImUypJpp3EE6OoAlmrokCP0ofzuxKWBgv233ZkrNEEhoOn4e7zIike7icB77i4ax_3L-b9fVlyubt8UAEudL3tCWNWGaGeUrLX1MKlpTeesuv4IQZF_4WCjYl9PO9Yn5OkHhpWE=",
+   "trecho": "A obra do prédio que desabou sobre uma casa na Penha, zona leste de São Paulo, já havia sido alvo de uma ação judicial por construção irregular iniciada em 2021, segundo a Prefeitura de São Paulo. De acordo com o prefeito Ricardo Nunes, porém, as irregularidades na obra eram acompanhadas pelo município desde 2019. Segundo ele, os responsáveis pela construtora, um pai e um filho, que seria engenheiro, foram multados em mais de R$ 100 mil e tiveram de adequar o projeto."
+  },
+  {
+   "title": "Desabamento de prédio na Zona Leste de SP deixa seis mortos; obra estava irregular",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSEiwTLoDKDje51S2S3wo8O_crFU5e4qS_YrRrUdLzD4YOZbElOaTCclX7Y7DuXH9yHxnlhWzMLKQXkh7MetRnrHoaVYHkqhrrReqs14OtyhPpgSdPQmrci4v7JSjb-OIhyYNVgVNJzgB3SSXpuk4pt9LBHqVZQ0bgHZpNlnHXAk5L8O1TsMdb5A48TbRbggYHC",
+   "trecho": "O número de mortos após o desabamento de um prédio em construção sobre uma casa na Penha, na zona leste de São Paulo, chegou a seis mortos, inclusive uma criança. Duas pessoas foram resgatadas com vida e outra que estava sendo procurada foi encontrada na tarde deste domingo, 13, pelo Corpo de Bombeiros. A Polícia Civil fez a prisão temporária de um homem que seria sócio-proprietário oculto da construtora responsável pelo prédio. O acidente aconteceu por volta das 2 horas da madrugada de sábado, 12, na Rua Tequici."
+  }
+ ],
+ "busca_ok": true
+}

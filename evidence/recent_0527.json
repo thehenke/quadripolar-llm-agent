@@ -1,0 +1,21 @@
+{
+ "query": "FAB caixa preta helicóptero Santa Catarina Rick laboratório Brasília análise gravações | FAB caixa preta helicóptero Santa Catarina Rick é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caixa-preta de helicóptero que caiu em SC é localizada; equipamento será enviado a Brasília para análise",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSxdQxkVPkWPxvEUdz0c5PzPmOyj8WWoMKmYyrJwf_2MgXJ7NIHURCwUF8ggSq4RvxP8ZhFHnK7dK-3QJhLzpM1ykotfcgvjFlvgAsnPIV2TZSzMfC13ZY7kahRvh0QdCfGMQRQr3xjarp4qSPtcOgeaiCU-axy2Rvtlf5mXdI_Uo1wUdZPwtI5Dpepz-iVdRPqrFatW1u9GkvJqz2-X2fkJzUTLBcQfPn-pUU",
+   "trecho": "A caixa-preta do helicóptero que caiu e deixou cinco mortos, incluindo o cantor Rick, foi encontrada, informou a Força Aérea Brasileira (FAB). O equipamento será enviado ao Laboratório de Leitura e Análise de Dados de Gravadores de Voo, em Brasília, para a apuração das causas do acidente."
+  },
+  {
+   "title": "FAB encontra caixa-preta de helicóptero que caiu em SC e matou cantor Rick",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkYlc5qchJd70xHKK6jD2-rI47kb-C7jOOkDXBX2Cg9hK1E7f5tHQnhb7dV3RmboNBYWdpHhOZK0LV--7Fj72lcWDAX6quWEHy7NuraeSAI30yO2h9rLxBwM7NaSXjVtB31U1cocv8qNhRDOu3GbOE1339qdCI-FlrXjvLAjJOAOJVWXy9nlhhxA2dmU9Sfc3qu547J7ozw7o2C7ErRCZ0KwRnM3BIDmObHGMWBv353JrgxPMuPJbH_h31rCaYYZ0UQmHyGT2OQQ==",
+   "trecho": "A FAB (Força Aérea Brasileira) confirmou que localizou na quarta-feira (23) a caixa-preta do helicóptero que caiu na segunda-feira (21) em Urubici (SC) e deixou cinco mortos, entre eles o cantor Rick. O equipamento será encaminhado para análise no Laboratório de Leitura e Análise de Dados de Gravadores de Voo, em Brasília."
+  },
+  {
+   "title": "Caixa-preta de helicóptero que caiu em SC e matou cantor Rick é localizada",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq7cW4_h45i9vZkdsYfuY43CKX1FxB5PgKZovw_rX0JCPn6b2A1XKiA6Svns0z0MhtgUrXu1SoKZbPPr1hyF6zXMNfkmZdkMjgDlvW_DkJgXfgbtBIKnAGP0kfmfR1wjOxilSRGTFlPLx-mRuBdnyhINAA93Dy7Rmg1D2wrJDYHJYP",
+   "trecho": "A Força Aérea Brasileira localizou na última quarta-feira (23) a caixa-preta do helicóptero que caiu em Urubici, Santa Catarina. O acidente matou cinco pessoas, entre elas o cantor Rick Sollo, da dupla Rick e Renner. O gravador Cockpit Voice Recorder (CVR) será enviado ao laboratório do CENIPA em Brasília para análise das comunicações e sons da cabine de comando."
+  }
+ ],
+ "busca_ok": true
+}

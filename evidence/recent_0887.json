@@ -1,0 +1,36 @@
+{
+ "query": "governo subvenção diesel preço litro R 2 12 MP acabar combustível | governo subvenção diesel preço litro R 2 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo prorroga subvenção ao diesel em R$ 2,12 por litro por 30 dias - Broadcast - O mercado financeiro em tempo real.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxY7T0SELl9XSHndroVUgias-nmSeG55kfIFiSMez6Q-F-oUFwNiOJXxUffORTCE7kOkDpQbFG8x237D3LsDhfsy3d4tWXdApKA_ebMOc6SlOZULTWBybwCtWIBLDdUiHpen2S26rCvc21Srk2K4NdM3_fQByoR28QrJIuxrgwCLG1DHRos0xQTz46NOGH1f2kPYiBlHCjqW9kHcJbcuO0-TsoWuAJIba96BuHbw==",
+   "trecho": "O governo federal prorrogou por 30 dias a subvenção ao óleo diesel em R$ 2,12 por litro. A medida consta em portaria do Ministério da Fazenda publicada em edição extra do Diário Oficial da União na noite de sexta-feira, 25. A portaria entra em vigor neste domingo, 27 de setembro."
+  },
+  {
+   "title": "Governo prorroga subvenção de R$ 2,12 por litro do diesel por 30 dias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwpr_PWbKFsu9eKqG17XjjSfAHAlfTy2aMVPAuxzf3UEm6Rs2IfExdyCbYwcY_skSQd_4Xd6gD8X3EEvebbtLTcDWcJwPqGUwiwBNvjXEKfVF5VwuMy04MF6fxtlu-o5zKK-m1sCHhri5bbRPMXhhjYh5yRy5TgsfMUmnHAW3LMjnLVtrMD_SwiSXjW5SVn1I=",
+   "trecho": "Nova subvenção começa no domingo (27) e vale por 30 dias; medida tenta conter preços do diesel e reduzir risco de desabastecimento."
+  },
+  {
+   "title": "Subsídio de R$ 2,12 ao diesel deve ser mantido por 30 dias - Jornal do Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2P5VneiwGkjFGGI338IMWakq86XZqAZz_24LuV5u684GGbWTGzFOWxq337OBUkiuotFXrtaBtnwDGWj6RENq5wunQGorVSsU1jUBAIiYKsBx2HBnu_Heci4-EVCWgJauPvXiRIEkTF0BPiXJPa0KGO1OTu1B48V74PQl1MtOWcCDuVwnnT4zvIS11HpnQmmq0",
+   "trecho": "O governo federal deve manter por mais 30 dias a subvenção de R$ 2,12 por litro de diesel, disse nessa quinta-feira (24) o ministro do Planejamento e Orçamento, Bruno Moretti. A prorrogação deverá ser anunciada ainda nesta semana."
+  },
+  {
+   "title": "Governo confirma manutenção do subsídio de R$ 2,12 por litro do diesel - Gazeta do Paraná",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvJUDNVmN_FJ339mmINKl0yjcGo-ZfVk2IkyykUrDta4QHrb8m3kMUWg_YLGjP5mQ-t9Z8BXopj5s3WIkhwy0BsI9neGOkpIEyfbx9KgC_O-syGGZwc_ZwVSWVF3lCf80iXHYJ4cSFhrKQAN5FxFjCFVpGuYEfZdDIlfV7S-Tkj0WuiFQoRP5Xsd2m8bZd_8lVdA==",
+   "trecho": "O governo federal confirmou a manutenção da subvenção de R$ 2,12 por litro do óleo diesel, medida que havia sido antecipada pelo ministro do Planejamento e Orçamento, Bruno Moretti, e noticiada pela Gazeta do Paraná na quinta-feira (24)."
+  },
+  {
+   "title": "Governo federal decide manter o subsídio ao diesel em R$ 2,12 por litro - Opina News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl5CPjRQfPGr8xM6sBy_Bs6P0ThCwzcT9TD2ABH3dimBcnTZn1wdyHglFQU5hHxn9Qc0ammaqcLpEfAngiYeykQi0x8Vz65VLfdVZdRrAaFuw0_v_FRHRM_Y76VnQONbfnBqFqgfScqoJoBrhmlxZFKI1mYOJwUzarjrLYzYff1-wcG_SEZE9CPXdCmn2k5wJOa7RK1Eb22aHzjLYGeWUCKBccXOBC",
+   "trecho": "Na última sexta-feira (25), o Ministério da Fazenda oficializou a prorrogação do subsídio ao diesel no valor de R$ 2,12 por litro, publicando a medida em edição extra do Diário Oficial da União para conter os impactos da instabilidade do mercado internacional de petróleo."
+  },
+  {
+   "title": "Governo garante desconto de R$ 2,12 no diesel para não subir o preço dos combustíveis",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjzJEM879pJ7YEoWLO71j_AjUgheipvGI3CbJ__SPlXnyBHHWZiC6jLz9QDl1UaUz8Ewj9TPFz06U-9nrtpnZFisCnJT1Nq1kylC4nMmTXNB_jmkQce9CBOoJNa8cxlApNCfyMTTUkqas8gaJzbmqddcOSxk5Zw6Jr87DgmO5uY_8HSiYpPME40TGa26VqXZZZPImbbcNaUaI4o7B1oDYjzJIj135QZk8m1y_GXaio0VuMHYx9dfSodGIG5A==",
+   "trecho": "O Ministério da Fazenda publicou uma norma emergencial para manter o desconto de R$ 2,12 por litro no óleo diesel. A medida evita que o preço suba a partir deste sábado, pois uma norma anterior expira hoje."
+  }
+ ],
+ "busca_ok": true
+}

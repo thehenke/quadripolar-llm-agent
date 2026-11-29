@@ -1,0 +1,31 @@
+{
+ "query": "Eleições opiniões políticas diferentes ambiente de trabalho respeito limites profissionais | Eleições opiniões políticas diferentes ambiente de trabalho fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Eleições: como lidar com opiniões políticas diferentes no ambiente de trabalho? Entenda - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKk16xcnA5g7w09MTI2wbOiFFHlAL_ZverDrP5sQDqJpqvOhQVCsW5loc0txESruKchELJX-mmXE3i_7BLg_nVl7ZoDePsUpjCE47BCPxMp1yWGW2RSvJyNEskCmJnSXBPjz0UWkjTIqVS4JohoRrgksZo9nsS0EHeTQm1Swdwf3vS5h-00m9kC241gEuJpOu4x4j7B2X46pNgoCbKk6liUskzPaPmPiEluhYzxfF3ugmuYqDFsvff4kLFq3l-6LT7InoduylyKpJYlutk9bKNaKsn",
+   "trecho": "Discussões sobre candidatos e partidos podem gerar atritos no ambiente profissional. Veja como preservar o respeito entre colegas e quais limites devem ser observados."
+  },
+  {
+   "title": "Discussões Políticas no Trabalho Podem Resultar em Pedidos de Demissão - Forbes Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJAD49WoQszQCtPp_LIVU5eEkZye7cLHSkGsjCctAYOE2hXbJdAAadF7cX6jGn3bKINXE852rGuGuAcqtUidAhFI4Wn10pUr7-knPDdp_9rNbDnSv62-tG6QApplZaUSvpVsdrtvFnJsv7eCOV9SkMYR2UfaNGoVFSGTczgL2reWYp8rWLWG6u8El1UC6u4e0vau-ekHW5dFEFb45A3qDw5aWoev4V",
+   "trecho": "Com a proximidade das eleições, as discussões sobre política tendem a ficar mais frequentes. Para manter a harmonia e evitar problemas de relacionamento dentro do ambiente corporativo, os líderes devem promover um ambiente que respeite opiniões diversas, ao mesmo tempo em que mantém uma atmosfera profissional."
+  },
+  {
+   "title": "2026 Elections | Senado Verifica debunks rumors - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkNsM5DlrSc4BO_Eaa9gMwD6ehhnylIAHReyAOTIGXRBd9Z7i5jQR3dGeNacUKhW0eRNCEMPXBJWvsBAEjI7QtcXwP9yqAlhBmMph52GRDPX1pcnsmEePHxOPTRIo0IHzBqHDv9ms=",
+   "trecho": "Fato ou fake? Informações falsas que circulam nas redes sociais nestas Eleições foram desmentidas pelo Tribunal Superior Eleitoral (TSE). A jornalista Paula Oda, do Senado Verifica, fala sobre o assunto."
+  },
+  {
+   "title": "Fato ou Fake Eleições 2026: Checagem de Notícias no g1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ppeUVF0_5Ngz-rniSdt0U1iLjfLG1iKhRhULKTHU2Cej6S8xHs-3xiwMxO86Yp0VYkXihINWKRvUIqD9y_tFbNbYfXaA_4eo-wLqSrDJ8XG5hElI1j0ak2XRFErLcFtKeGi6dBQ=",
+   "trecho": "Veja o que é #FATO ou #FAKE nas entrevistas com candidatos ao governo de Minas Gerais no MG1. Flávio Roscoe (PL), Alexandre Kalil (PDT), Patrus Ananias (PT), Gabriel Azevedo (MDB), Cleitinho Azevedo (Republicanos) e Mateus Simões (PSD) foram entrevistados pelo MG1 na semana passada."
+  },
+  {
+   "title": "Eleições: veja como identificar fake news e evitar a desinformação - Notícias ao Minuto Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6L30FvYviIBa-xYBXMoXZhfMa2XnuOmQkG4FsTaNXJiultqsdJAmAhp6YfkBQcI3lhz_3PBxYotyjKpoKTlpSsXksxDqIyvux7hO1yp16-6cs_iRkMW3EAyM6lxt2Zsxy_EOlOFm8J2DxsW3Ux9H22LqsORoRpayloh_GVk8lwhLRErblyv0F4y9IdyjQVThoZ_6s6ytOC4o9jWSsfhcjW70N5JpmUbEJf6DoKikO",
+   "trecho": "Durante o período eleitoral cresce significativamente a circulação de informações nas redes sociais, aplicativos de mensagens e plataformas digitais com o intuito de convencer potenciais eleitores a votarem ou não em determinado candidato. Entre notícias verdadeiras, também surgem conteúdos manipulados, vídeos editados, imagens fora de contexto e boatos que podem confundir os eleitores."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,31 @@
+{
+ "query": "Bolsonaro 65 intenções voto pesquisa falsa IBAPESQ TSE compartilhamentos Facebook | Bolsonaro 65 intenções voto pesquisa falsa IBAPESQ é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Pesquisa eleitoral que atribui 65% das intenções de voto para Bolsonaro é falsa - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqi1AbAUJrPWM_GdVZt3AJum_Z0i1zzlgois_y6Jn7h7ozowhyfdc-DZIeJlfiucWM3HGqkPwhqJc-vgfjWHb9H_wGN2RckZm1wFoddXBlI62iVcV9evwSNbFHqvfMWVKj73C_3-xVbz-VwNxEjMw3445hb_n-K8w_zX_4d-ub2hFUWDFB7JtLoX6wvUN79d5eClsXanDpHXrcCu0ni0M6C7-j_p4ve26KP8NG-MGo77zLEHjD9w==",
+   "trecho": "Perfis espalham levantamento que não existe, de um suposto instituto 'Ibapesq', para inflar popularidade do presidente. Pesquisa eleitoral que atribui 65% das intenções de voto para Bolsonaro é falsa."
+  },
+  {
+   "title": "New Probe Finds Pro-Bolsonaro Fake News Dominated Social Media Through Campaign - Agência Pública",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcdgDokV_sSWpiqOTZ5fpaXwg4c7dcMEqn6qokUkay7u7zoGMFetbpfxcW3and4o3tJbBN9K_kIJGCeb3W_8w-Mkiz6kYSw8ig-VX8wfNbXQc4W5MKYCQSV6A3F__LFxc5gCQDdpUzGMbbL_Rk4YSiTg1lk-oKRYxrNvyz8esWuGSc5pj3hrFVAM6YLSEQQ4yTGSoY4TpO0EgkXCOk1XWJtIvfGgc7xJY=",
+   "trecho": "The most interacted-with posts on social media contradict trustworthy information about the public's voting ambitions. The analysis revealed that the most interacted-with and shared posts on social media spread false information or predicted victory for Jair Bolsonaro. Of the ten most-shared videos about the issue on Facebook, four of them were made by Gustavo Gayer, a pro-Bolsonaro influencer and congressional candidate for the same party as the president."
+  },
+  {
+   "title": "Bolsonaristas circulam vídeo com pesquisa falsa nas redes sociais - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHha6qIWXzoowct275uPapF9wbO0QT8suthHpCtrYQHaIpwoLARFK_FLIDEQGkZ9B18P2UpZ44YxLD_kcPWo7gqaLhkN40seFSBXL0jqVSXay0HX5iSICrgdOiaZ5qvoLJoZNiXDC6dv_LXl9fvp4iC9E8EWqq_RK06P0qJs0y3PTnSo49bYpAzsMyn0EqTprneWnnRua0mB8ya7_hnp4wAPXU=",
+   "trecho": "Apoiadores do presidente Jair Bolsonaro (PL) estão circulando nas redes sociais um vídeo falso com um trecho do Jornal Nacional, da Rede Globo, sobre as intenções de voto para presidente de uma pesquisa Ipec (ex-Ibope). Em nota, o Ipec destacou que o vídeo é falso e afirmou que irá denunciar o vídeo no Sistema de Alerta de Desinformação Contra as Eleições do TSE (Tribunal Superior Eleitoral) e o MPE (Ministério Público Eleitoral) para que os órgãos adotem as “medidas cabíveis”."
+  },
+  {
+   "title": "Pesquisa eleitoral que atribui 65% das intenções de voto para Bolsonaro é falsa - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGbKgINRL592FdN0fGLDWW_1XmAMUNofsSu61_RrJnheZwcvxlOoANZ1Sg8pzgfGD4MG8njpOQecbFlINtV4N-mb_SiZIYiD1bNCxK0JYFeMmohnHSFyq_QlRnBLICd8IMZwC-HUv7OgDHjlGIvIFRShWMiWFC_3o_ct4qCYkD50RK8UHHVvlVoKbdMYtMLf10HlXwqRBn5T1S3Rg7R3FT7dtCyzfMtRR8HYy9pPTrW6zhoCv0cQ==",
+   "trecho": "Perfis espalham levantamento que não existe, de um suposto instituto 'Ibapesq', para inflar popularidade do presidente."
+  },
+  {
+   "title": "Boato usa pesquisa falsa para dizer que Bolsonaro lidera em todos os estados - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEFSgQu0UU5ruIgLJQc15RA_GPn-4hbtklMwndvq3JmoKZEJfVtzovGqjcXYJekq-BQ7RQ03bwhQmrCHVonfp3W2y1fW_w8VpdMak5flX8dYwUa4ye7aoAoAJkNq1WgWqjJvDEh7eE7zy19M2kMDjIXzwvrVCF0WLCaD1jxp_ZikNoLYo3fBPt8LfyIHekXQoBUyuWdFHppa_GL4BIh3_j8Kww0hW6WA-RqX0c2lY=",
+   "trecho": "É falso que o Instituto Paraná Pesquisas tenha feito uma pesquisa eleitoral ouvindo 25 mil pessoas no dia 13 de janeiro deste ano e que o resultado tenha apontado o atual presidente, Jair Bolsonaro (PL), liderando as intenções de voto para 2022 em todos os estados."
+  }
+ ],
+ "busca_ok": true
+}

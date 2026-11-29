@@ -1,0 +1,21 @@
+{
+ "query": "House health care bill six years program decade revenue costs concentrated second",
+ "sources": [
+  {
+   "title": "The Facts on the GOP Health Care Bills - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjWOP8yzPAS62MABeYZ9yIBIHzp1VieETd3THiOC1xx3YSTTrfGQL_zzWSHQthZE_av77h4xqJZpNeBkZnAb_fElOv6BQTb6x5_Vlm27AiJ-HMPqtSBtRp8_CwNAjzaowyXhfkYCmOtPecONhMLsFW1y4dU5rct-UOcb6lxCGqmH4X2g==",
+   "trecho": "House bill: CBO estimated that the legislation passed by the House would reduce federal deficits by $119 billion over the next decade, 2017-2026. It would reduce revenues by $992 billion, mostly by repealing the ACA's taxes and fees, and reduce spending by $1.11 trillion for a net savings of $119 billion, according to CBO."
+  },
+  {
+   "title": "House Passes Deficit-Reducing Health Bill | Committee for a Responsible Federal Budget",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHjj8RoHKBqK1aZM4pfLFu5HNz5B6tMLUygTDZdiJzwz0W2xNXBpphZDjiIRv5juzXhhXiO6Hg8fjFBFZ6mgVkAxn_o3F8OKN85pjuWa_fdKxHfsR0QOXC4Y1PtS7LVmnR5ivKn2zzh-FWChYDi6j-ncqexKjZajNzQ044rni2dnVZ4ApEy9C-",
+   "trecho": "The House passed the Lower Health Care Premiums for All Americans Act. ... The Congressional Budget Office estimates that the bill as written would reduce deficits by $36 billion over the next decade. ... Encouragingly, the bill passed today in the House would instead reduce deficits by $36 billion a decade."
+  },
+  {
+   "title": "H.R. 1628, American Health Care Act of 2017 | Congressional Budget Office",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqdSN56XFNtauo-EziVGsOM2PoVE9ngjczor9I-BTR-55Mzr__5BiPvXTMCcXq-qDVMMKJT54vSP2uW-A9KkO9LC8_6czj0nj_GW7nBsXskPSd9KFkeyiG7lI_D6WW2t0=",
+   "trecho": "CBO and JCT estimate that enacting the American Health Care Act would reduce federal deficits by $119 billion over the coming decade and increase the number of people who are uninsured by 23 million in 2026 relative to current law. ... CBO and JCT estimate that, over the 2017-2026 period, enacting H.R. 1628 would reduce direct spending by $1,111 billion and reduce revenues by $992 billion, for a net reduction of $119 billion in the deficit over that period."
+  }
+ ],
+ "busca_ok": true
+}

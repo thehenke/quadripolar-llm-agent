@@ -1,0 +1,21 @@
+{
+ "query": "China foco Covid 19 frigorífico Harbin Charoen Pokphand carne importada conglomerado aves | China foco Covid 19 frigorífico Harbin Charoen é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "China identifies COVID-19 cluster in major poultry processing plant",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnhDoclkvQ4cvtVqOxmGHeMDxxeS_SFcNWwAo0f77BB_DFMr68uk52lZeJZpQ8DIeCxrcJbB-MU5wrtBqMUGQVNtvPR_W0uR-vG1oZ08eY5u6D46sXuEBqAQp3f2SWF-5aNuxtN3ayE_ir2E9JleZXmAxZlGsFEPAPSsZDUPYUnJZU3E1_ZO23wyiz_57ZzRWRBYclRjaznTOdseT7CKzZnpNiM2k1W9V94A==",
+   "trecho": "(January 22 2021) China reported its first cluster of coronavirus cases among workers in a meat processing plant, raising fears among local consumers who have until now mainly worried about the safety of imported foods. Ten confirmed cases were found in a factory which slaughters 50 million chickens a year in the northeastern city of Harbin and is owned by Thai conglomerate Charoen Pokphand, one of the world's top poultry producers. Another 28 workers at the plant and three family members were asymptomatic, officials told a news briefing on Thursday 21 January. Samples taken from inside the slaughterhouse, its cold storage area and the outside of product packaging during inspections earlier this week had also been found positive for the virus, city officials said."
+  },
+  {
+   "title": "China finds Covid-19 cluster in major chicken processing plant | The Straits Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgVmge2WzOHX4wfH3_KH4qO8P1Ult8Ih1-n7lLz9kuXy8I56ZeA0lxTuo6Ru1F8ONKHwFfoWsn35THK6bc1CZmOzCBvKJmCk2NyfGzuGfBto3c2t8iVCzjvJKhjWh6yteX37YYAT7R7K7nXDLhA7V5ftMRvGNOXZSVxC9TMAZuBsUXZXn7uashhgeLeiRxNsXiKD7OoHAHVBoGMXxCL-IXThG8sR0=",
+   "trecho": "(January 22 2021) Ten confirmed cases were found in a factory which slaughters 50 million chickens a year in the north-eastern city of Harbin and is owned by Thai conglomerate Charoen Pokphand, one of the world's top poultry producers. Another 28 workers at the plant and three family members were asymptomatic, officials told a news briefing on Thursday (Jan 21). Samples taken from inside the slaughterhouse, its cold storage area and the outside of product packaging during inspections earlier this week had also been found positive for the virus, city officials said. CP is one of China's top chicken processors and also a well-known brand of eggs and other processed foods."
+  },
+  {
+   "title": "COVID-19 Outbreaks Linked to Imported Frozen Food in China: Status and Challege - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2LkC6To0sZeQU9Iwl1fc9DlPOPFB3pesYPrk5k1B8hbolQtElYlWX9IS9V9oPG5FwH6xiKSnrWY3aNt3vGuzAS30B4Zs7Z5vexhR7izfwnG-pDfMKXYiHCO5bkyf3Lpr-qNttoVJwIYi317U=",
+   "trecho": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) RNA contamination was reported on China's imported frozen foods and packaging materials. However, there was no evidence of this disease initiated by environment-to-human transmission until ... COVID-19 infections can occur by touching a surface or object, including food or food packaging, containing the virus, and then touching the mouth, nose, or eyes."
+  }
+ ],
+ "busca_ok": true
+}

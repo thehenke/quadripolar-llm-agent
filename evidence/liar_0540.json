@@ -1,0 +1,31 @@
+{
+ "query": "USDA Food and Drug Administration ham cheese sandwich one slice two slices | USDA Food and Drug Administration ham cheese fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "ham and cheese sandwich - usda foods - Recipes For Success - Mississippi Department of Education",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVfLk1eyEMcZhz-i2rpvk_P0SAodWQOz0T6k01b9qRdOIFQ7lyV0mXSiw7vvsWQQ1NJiqGlEDgpUtREyJmJABUlYvyYtUap4rdqZ96vIlH9ZirTXDmmiIhWmjw8azneFUscV5ZnaS5ukM28xOco35IXDO6-yAxl1W81e1AkVSzT8PiMEpi_sVvKH8U2qkYjkejugEgp8MrgihwbUkQmiugWw9P0LpNx_eCs4X-2dQLsWcxhUwwRlx8S8fGpk2QPRxeex0C79cn7rgJu2lpDN4QC9gIYW8oJ7k0gRzu",
+   "trecho": "Portion 2 ounces of sliced ham and ½ ounce of cheese (1 slice) on the bread. Top the sandwich with a second slice of bread. Each portion provides 2 oz. eq. meat/meat alternate and 2 oz. eq. whole grains."
+  },
+  {
+   "title": "Ham and Cheese Sandwich - USDA Foods - Mississippi Recipes for Success",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcSoDWGuTcSVyXOHtzVCzp_TAm2Jg6Zeql3AgDrrI40iyV9dcyhdIsdE2D7Yc9l40fURRnDkVkPJ5-MvWkKX-SxX5_36LwhLwWJ8xLCzbOKpFYLpjfGQsCb9fOR8irFB-0dnUu_WNsdlvuVBd3BlqZroCWado8mw==",
+   "trecho": "Portion 2 ounces of ham and ½ ounce of cheese (1 slice) on the bread. Top the sandwich with a second slice of bread. Each portion provides 2 oz. eq. meat/meat alternate and 2 oz. eq. whole grains."
+  },
+  {
+   "title": "Nutrition Facts for Ham And Cheese Sandwich With Spread Grilled",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeXQvJjXAii89qRXtScjqF2VCH9N0y7r1_CnxjSswbd8jznibqZP6PV1NGuLvlJHIgBoPcSMdZ8eqiBkWhMb6B_Oi_PPUbYlAqZl7aosb6Xi-nN1cMxtOgjIxQCYjK1tF8xpPBeKQChkZbHOhjzG0_IQ==",
+   "trecho": "There are 360 calories in Ham And Cheese Sandwich With Spread Grilled coming from 21% protein, 36% carbs, 43% fat, and 0% alcohol. This food consists of 49.9% water, 13.8% protein, 23.8% carbs, 12.5% fat, and 0% alcohol."
+  },
+  {
+   "title": "Are These '16 Easy Tests' to Check Whether Food Is 'Fake or Real'? - Snopes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw4irXaDi-E9Y1lEactyor51Ror3Uthw5voO9KA1GCm9hqQxHV4E-FphkBVa2DPAoWfRWbzELK-l7S5YIgbfxfMym4TIsuHr3suTQKbu2O4e1Zi7vEzQWusbDUyzyWlFiamtpR8dYIybF7aCbHZZzoCsc=",
+   "trecho": "(June 06 2019) ... 2019, tens of millions of Facebook users watched and shared a viral video that purported to demonstrate \"16 easy tests\" to determine whether certain foods and drinks were \"fake\" or \"real.\" Advertisement: ... However, it was removed from Facebook by 10 June 2019, after this fact check was originally published. ... In a statement sent in response to the spread of the video, a spokesperson for the U.S. Food and Drug Administration (FDA) told Snopes: Federal law requires that food is safe and properly labeled. ... This section has to do with something called transglutaminase, which the U.S. Department of Agriculture (USDA) describes as \"an enzyme approved for use as a binder to form smaller cuts of meat into a larger serving of meat. ... The claim that processed cheese is hard to melt is an old one, and a subject we have previously examined in detail. It first emerged in late 2014 when internet users began posting videos of themselves setting fire to slices of American cheese in an effort to prove that the cheese was \"fake.\""
+  },
+  {
+   "title": "Fake Cheese Leads to Real Government Intervention | culture",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf7rRqbzqOsqm5a9AZsgpMr97jWq58rMhXC2atlpmv3OF4zciH1hzKPBzn15fyFdqqfZBM8ZtAm78mzf62jKuUdThdeNp9n6VTpJmbujGMzIZeDFu5UvBq8YAefHBx5nAdpg_qHrWtX82Q0I66QC3xqgqME5Pxz-2-Un0bfW7whDJ39uwqG0rL4Qh-Y_67sdZraTN8ilwh",
+   "trecho": "(February 22 2016) ... Most important to us cheese-loving folks, Bloomberg News has revealed that several cheese manufactures have been faking their supposedly “100%” parmesan cheese products. With wood. (Cellulose, to be exact.) ... the FDA found that the cheap filler substitute of choice happened to be cellulose, a food-safe anti-clumping agent that is manufactured from wood pulp. ... Michelle Myrter—president of Castle Cheese at the time—was on probation for selling mislabeled cheese and cheese that didn't contain any milk (which, hurrah, the FDA does not consider to be cheese)."
+  }
+ ],
+ "busca_ok": true
+}

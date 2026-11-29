@@ -1,0 +1,26 @@
+{
+ "query": "charge Bolsonaro comunismo revista Time Brasil parabéns criador situação atual | charge Bolsonaro comunismo revista Time Brasil parabéns é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "É #FAKE que revista Time publicou charge em que Bolsonaro aparece como soldado 'protegendo o Brasil' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKu1p91s94vKyumf2MojpnPd45nq2fJ67k35p0UUm6JlAfDEby_TX8QGUQpAJ4qhoYXaWwUxReop6TSMTsPy_QCkjJglG6Mgip5s1R0_RFMruWlGHoYGEqKrShzntypryJkrjCFNgGmcQq_IABuy96kMCguPkODMZWwlnLAOpwRoO_olioylMv2zCLJIbjemYrvciG_4cHF0jT1Y9YvwbKQ62ySevtoQQ_i89VRkHtiTUuiYXNKqjg8-fL-f_BxhvI7kKN8tW3XSNYLHogm5PUX4EhCdcY3co=",
+   "trecho": "(May 20 2019) Junto à charge circula o texto: \"Charge publicada na revista americana 'Time'. É de longe a melhor expressão que já vi sobre a nossa situação atual. Parabéns ao criador\". A charge \"The Silent ..."
+  },
+  {
+   "title": "Bolsonaristas chamam revista Time de comunista nas redes - 13/12/2021 - Folha - UOL",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-P2WI3xcRBrNmFLA7q1JHUayPtRI92jBpNOPaBtMAhUwArG_l92GG3PwL6LHAkLo6xOsZqosCUebLMfTdfBRz4d1mlhetkjVqsuaftDOzvu7mgNCpVEk4q9x-mFAa3BPGUDmfy2afoMgFYDEhk0HhTaegLyVss9JD8WSRN6XD8oLeajdFylhDb1Sqlcw0SFkni5z870ee--pQufJfgHZL7hWzuFnaHE0YdH6GMg==",
+   "trecho": "(December 13 2021) ... Apoiadores de Bolsonaro também chamaram a revista de comunista. Carregando post do Twitter. Do outro lado. Enquanto isso opositores ao governo debocham da situação."
+  },
+  {
+   "title": "Relembre as charges que marcaram 2020 no Brasil - Brasil de Fato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrzyKxop5vcQkVqozjLupszFj2x25_ZZuSaTXiYDRcMfm7LyiGWrFJ5DaMY4hskKjzDH2bIvCOdpifV6hCXCq9S5r2fUfBv3xIMTIN2OP07lsfknBlEQcFh1Z-UARd6pIH11fdlWmrj6OtMY07Ab-TNZiiX1K-vYEa6WNGP3FIVA2CVt1O5aKsmncCIdz0lVXpM9JRVwg=",
+   "trecho": "(December 31 2020) As charges contam um pouco da história de 2020. Da luta feminista ao deboche de Bolsonaro frente à morte de brasileiras e brasileiros; das ameaças ao meio ambiente à solidariedade diante da fome; das greves de trabalhadores por direitos à luta contra o racismo, chargistas registraram no Brasil de Fato através do humor a linha do tempo desse ano que pareceu uma década."
+  },
+  {
+   "title": "É #FAKE que revista Time publicou charge em que Bolsonaro aparece como soldado 'protegendo o Brasil' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZVLmk_L7gxsahMtO80CYb9eKgBt-kJNE5QbvDSUsRCexX_i_YOaENzGctDmt4VN1BV2NeDIi5RJ3VQGAwHEzDaRJou29alXwFozu42Lx8CUcxT9dK6ixzF8SyQkx3yuS3Fv5rdU6IvyRmQ8J7LS1I2JU3IdPmlN5Vmr2gh6dXxxh9Kyd1dAcKZYsnEj0Pi1BACGPuPvfHSxtVkm8m0cRm-IobxOk1NTEZwLXQrQal0F4pM1kPXDstTXj_bm9gM8C45ZFE382giveS8AokARgfLcJ7tXEIEy4=",
+   "trecho": "(May 20 2019) Junto à charge circula o texto: \"Charge publicada na revista americana 'Time'. É de longe a melhor expressão que já vi sobre a nossa situação atual. Parabéns ao criador\". A charge \"The Silent \n... (May 20 2019) É #FAKE que revista Time publicou charge em que Bolsonaro aparece como soldado 'protegendo o Brasil'\n... (May 20 2019) É #FAKE que revista Time publicou charge em que Bolsonaro aparece como soldado 'protegendo o Brasil' | G1."
+  }
+ ],
+ "busca_ok": true
+}

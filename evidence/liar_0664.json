@@ -1,0 +1,26 @@
+{
+ "query": "state budget grows 4 6 billion Gov Scott Walker actions | state budget grows 4 6 billion Gov fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Democratic challenger to Scott Walker says state budget has grown $4.6 billion during his tenure - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxm2-h89qtde2Ri1WjBXVHjrC4gNw1u-F98g1rmy4JnXCCFEyO76qFzF9unDK19eE6qiIvJmyUKFy9JCigBo-TmglZePp_pAAGSzy3jNIHxcVBNCz4gchQSKypSW47wjFTL26oudp31H1WU94wmOB4Eh6UvGwoX6qnANgNcXMSIugTx100q9QmZjhTe86ZPiE1rJYflojLmkIaXRFBpLtX0zATWnSK",
+   "trecho": "“The state budget has actually grown by $4.6 billion under” Gov. Scott Walker's actions. ... Burke said the state budget “has actually grown by $4.6 billion under” Walker's administration, suggesting Walker had boosted the spending. ... Walker's press secretary, Tom Evenson, contended the increase since Walker took office is $4.4 billion — slightly less than Burke's $4.6 billion claim — but said it is misleading to say Walker decided to increase spending by that amount."
+  },
+  {
+   "title": "Maryland Democrats Pass Responsible Budget, Cut Taxes, and Grow Economy",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGBq_vcQoyiCDy_Uk9HsKk3GGW3FAMI0xy_p8JpIsFECn9_-eav9b0Aq2rWDaR-X2RVVf-jc43IHiGlD-c6NSmUAscD7Cf425K26-cl9nVramQHtqrjb6QsqHJEFBbzNYySmKo",
+   "trecho": "On Monday, April 7th, Maryland Democrats passed a responsible, forward-thinking budget agreement that closes the more than $3 billion deficit, grows our economy, and cuts taxes for the middle class – all while shielding Marylanders from the financial pain Donald Trump is inflicting on the state. Here's what you need to know about the budget agreement: Donald Trump is taking direct shots at Maryland's economy that will cost our state billions of dollars. Maryland leaders crafted a budget that best prepares our state for the economic fallout that Trump's policies will cause. Tens of thousands of federal workers have already been laid off, while countless federal contractors have less work because of Donald Trump's reckless spending cuts. Federal worker layoffs alone have already cost the state approximately $280 million – with even more significant harm to come. Trump is starting reckless trade wars that will cost Maryland's economy at least $2 billion. All Marylanders, regardless of where they live, will feel the effects of disrupted supply chains and rising prices on goods. Farmers on the eastern shore, dock workers in Baltimore, and small business owners across the state are especially vulnerable to higher prices and disrupted supply chains. Trump is making drastic cuts to pledged spending that the state relies on. Late last month, the Trump Administration announced it's clawing back $418 million in federal funds meant to bolster public education in Maryland – even though the money has already been spent. Similarly, the Administration announced it was canceling $200 million in federal funds earmarked to fund public health efforts in Maryland. Maryland Republicans are spreading misinformation about the budget deal to try to distract people from Trump's disastrous policies. Shadowy Republican groups are using debunked talking points to direct attention away from Trump. The budget cuts taxes for working and middle class Marylanders by modernizing our tax code."
+  },
+  {
+   "title": "PolitiFact - Fact-checking U.S. politics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9gZa6M332TDqqtmmcyQBk3E0Qre8ZuJEmnV74tcZu2DAUvGT90mSB7qJe1FkAkoAbxyRGwwMYkcdbvSEMQpA7jwXfCwRStbLp45OKlyjjKIVtQ4MkKg4zTTVyz_YZ1_oGmp1kO6W4FOp6QTDbcvHcl_LXgRY7BALUR2ygY6m57KwY9fjo81L-1WuV",
+   "trecho": "Online Hoaxes · Coronavirus · Health Care · Immigration · Extremism · Taxes · Marijuana · Environment · Crime · Guns · Foreign Policy · LGBTQ+ · Well Informed. People. Donald Trump · JD Vance · Mitch McConnell · Mike Johnson · Joe Biden. Media. PunditFact · Tucker Carlson · Sean Hannity · Rachel Maddow · Bloggers · PolitiFact Videos. Truth-o-Meter. True · Mostly True · Half True · Mostly False · False · Pants on Fire. About. Our Process ... fraud; it led to 40 criminal charges against both Republicans and Democrats.” Mostly True. By Madison Czopek • September 20, 2019. Bernie Sanders stated on August 26, 2019 in an Instagram post: “Last year, South Carolina spent $21,756 per prison inmate and $11,552 per student.” Mostly True."
+  },
+  {
+   "title": "PolitiFact - Fact-checking U.S. politics",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsWegs55IDLbLOx06SxqO7W9oquvfupV1lJg8teIUSB4gf4cFYrczkgjwOHLjTgb7ChkEmP1xU0PBsKcasEpHm8mnPetmz3NbJJG50LiFuCiKF2uJjlvirhzmR0EyjVv96zYrEDnFExVYfZAadp0HwgjjabzbySCia_sc2bx2W8Cqsf8yeH8A=",
+   "trecho": "“If we stop this fraud, this massive fraud, we're going to have a balanced budget.” False. By Amy Sherman, Louis Jacobson • January 13, 2026. Donald Trump stated on November 12, 2025 in an X post: “My tariffs … are helping to slash the deficit this year by more than 25% ..."
+  }
+ ],
+ "busca_ok": true
+}

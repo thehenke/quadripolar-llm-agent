@@ -1,0 +1,36 @@
+{
+ "query": "defesa Lula ouvido julgamento apelação TRF4 caso triplex condenação corrupção Porto Alegre | defesa Lula ouvido julgamento apelação TRF4 caso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Defesa de Lula reitera pedido para que ex-presidente seja ouvido no julgamento de apelação no TRF4 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh9I0U7U8xfwSqgRI4OZGKArhX5mVEJalF1BbNNWoXzuuGmMSzkBFK0dO4uVqFYcNceR8LqN_8dSxwFIHGm-NBmJARqSGJbNPmAj-OQ9CNXgFUkX4PdPz1vwkWyZZEadUnGgUew_OuRa1fUMvrQ_AaJMafO2qgRBVOy0mLz2Aj9Gx1sRQYHgB-W8E9fiub1yxAOiC7RYybybzO7Wo9-VhzxG3C2-GNoV9XVXFn9tirzEU56QF8wj0R9qPh_QyK05-l5uED3g63CQgoUo4Yk9G4Fs8BTPJx",
+   "trecho": "(January 03 2018) Solicitação é referente ao caso do triplex, no qual Lula foi condenado em primeira instância. Julgamento da apelação acontecerá no dia 24 de janeiro, em Porto Alegre."
+  },
+  {
+   "title": "Defesa pede que Lula preste depoimento a tribunal em caso do triplex - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEewv5-pt8KNhbkLsI-Rg8iE6HGROO4treqlCzuhQ0pRpBrw7TsDVblgY-hxEDEKG2Fpw7oRmJckF7VcYVthPXJ29d2fNSY3CKROYVtSNXaKv5pAo_-wIHc2z8yR37rjFwBB54qYkVmKWbt3P0x6Aw7_hRksLa071uL5TKjgWg3qfQeADMuQ4xCE70Uov2tUj12Xq5iybHVlJvwY3g_3c4tVqbCk07TUEij_WeK3k2c7PUtQ68fzPlq_aPMw_2XPsDjojGA64OOfzHQ",
+   "trecho": "(September 11 2017) A defesa do ex-presidente Luiz Inácio Lula da Silva pediu que ele seja ouvido pelo Tribunal Regional Federal da 4ª Região (TRF4), com sede em Porto Alegre. O pedido faz parte dos argumentos contra a condenação do petista por corrupção passiva e lavagem de dinheiro em razão do triplex no Guarujá, que chegaram à corte nesta segunda-feira (11)."
+  },
+  {
+   "title": "Relator mantém condenação de Lula por corrupção e lavagem de dinheiro; acompanhe ao vivo | Jornal da Paraíba",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXKlsC0R4L4IyXCMtzhOD7Id-q5iAdBaFlK2icsEN-foSNkhVQu5tbwwAFi3BK-zlJqqPeVBDRoSE6XbPZ0P_VbPBHw1QnJdrZMAMEubpvdIoFP3W-rrK1wW6xP4WkPcJ7KIdMQKUjlq0H5H16a9b8kKHRliwDjmAawegTVXXtj2bZjixKWGbUQMktsYrs88P3X7QjtfeAeQ==",
+   "trecho": "(January 24 2018) O recurso do ex-presidente Luiz Inácio Lula da Silva começou a ser julgado na manhã desta quarta-feira (24) pela 8ª Turma do Tribunal Regional Federal da 4ª Região, em Porto Alegre (PR). A apelação é contra a condenação de 9 anos e 6 meses de prisão no caso do triplex do Guarujá, que foi aplicada pelo juiz Sérgio Moro, responsável pelos processos da Operação Lava Jato na primeira instância da Justiça Federal, em Curitiba (PR)."
+  },
+  {
+   "title": "TRF-4 ignora “copia e cola” e eleva pena de Lula para 17 anos no caso Atibaia | Brasil de Fato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6dvMIXBrRyEdisyp9Lm34vZ-dU73CeMUQ3b6q8l7wEwB1IozzLgK3GY6kuayJjUEfauhs_AZVd5ILtbO8TPXEGweL5kacWwAGE2LbQCMu_FvXXBh_DsDFJD_fUzq9RDoHC3qwHY8H3FMA7CKQv1zQQRZKUvRNFdN0t4D1OjiCsj4Bzewr3B_JiW8ld8w-4KKW50OexU38WaHNE4g1ZUJhRuTSc-JFIs_pq_hgJfoP5i",
+   "trecho": "O Tribunal Regional Federal da 4ª Região (TRF-4), em Porto Alegre, julgou apelações da defesa de Lula no processo penal, após a recente decisão do Supremo Tribunal Federal, que garantiu o direito do réu ser o último a ser ouvido nos casos em que há delatados e delatores no mesmo processo. Por conta desse entendimento, o STF anulou a sentença do ex-diretor da Petrobras, Ademir Bendine, ex-presidente da Petrobras e do Banco do Brasil. O Ministério Público Federal (MPF) reagiu à decisão do STF e havia pedido a nulidade da sentença de Lula há cerca de um mês, em virtude da ordem das alegações finais do processo. A defesa do ex-presidente declarou ser contra o pedido do MPF e pediu que o TRF-4 mantenha a ordem cronológica do julgamento das apelações."
+  },
+  {
+   "title": "Lula recorre contra condenação do TRF4 no processo do triplex - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHtPzT29XHQz9dS-cE3pvI4_YNXhyby3bIf9prLt96QqomebQpLT93spziRzCs1Ud8lVIoLhmMPk-zOo-APeIcsoUXKGjS2odHoU_24-UoDEBJayo2TUJvoHKokK7o7eNQHV73UWnw56npSQr_f7tzykcdfM_TVvb5phxvILzG8eEc85H9yduMAUZQ-tNws52_Oods2gU=",
+   "trecho": "A apelação do ex-presidente Luiz Inácio Lula da Silva entrou na fase final nesta semana no Tribunal Regional Federal da 4ª Região. Os advogados do petista entregaram no início da noite desta terça-feira (20/2) o chamado embargos de declaração, recurso que pede esclarecimentos sobre pontos do julgamento que manteve a condenação por corrupção passiva e lavagem de dinheiro no caso tríplex e aumentou a pena para 12 anos e um mês. A defesa de Lula pede que o recurso seja admitido e reconhecidas omissões, contradições e obscuridades na que alteraram o resultado da apelação na 8ª Turma, com o reconhecimento da nulidade de todo o processo ou a absolvição de Lula."
+  },
+  {
+   "title": "TRF-4 nega embargos de Lula - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZBHEMIr7jvOUcDL2zlwUxh-UMBEvRMLokXqDfcp5KVvlEU1Ux3LRKo8pizUrfD_X-z93nSBxN48JXfT1W2vmlmXprI4PGLENYYUqzuhkLchQ0vrTXTh_CUnTZFGZnwfUVBqDyi-Kk-CqFhkoUymqaqr507P6N5hmJSFp6VILQS7g=",
+   "trecho": "A 8ª turma do TRF da 4ª região negou, nesta segunda-feira, 26, os embargos de declaração interpostos pela defesa do ex-presidente Lula contra condenação na Lava Jato. Decisão foi unânime após cerca de 15 minutos de julgamento. Os desembargadores deram parcial provimento ao recurso apenas para acolher retificações pedidas com relação ao nome do grupo OAS, que teria sido escrito incorretamente. A defesa, agora, aguardará a publicação do acórdão - que não deverá ser feita nesta segunda. Caso entenda que persistem obscuridades na decisão de hoje, a defesa ainda poderá opor embargos sobre os embargos de declaração."
+  }
+ ],
+ "busca_ok": true
+}

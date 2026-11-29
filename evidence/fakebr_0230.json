@@ -1,0 +1,21 @@
+{
+ "query": "Pezão Rio de Janeiro intervenção federal segurança pública facções criminosas Forças Armadas | Pezão Rio de Janeiro intervenção federal segurança é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo Federal decreta intervenção militar na segurança do Rio de Janeiro - J3News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQCcdlx6Za7CUvyxwUnr2As9ooWHxK9zJ9r_IunRq6L_pWlFPnLOFS2FYfAEJJSA7FjG53NB77-MVPUxXFQFZijoh4aDGK7VRoUgYixHxj-SOpQTrbpKoA1fKuLaOhFoH3kOWRiLLY1huEkFUVUUJ5k2UmpN972BwlZZsOHrzeDl60-qOfMlLaCT7xsWcIjw0IlAH-OSbOXQUUhY_TI0aRtl6Nxw==",
+   "trecho": "(February 16 2020) Atendendo a um apelo do governador do Rio de Janeiro, Luiz Fernando Pezão, que admitiu não ter mais controle da situação, o presidente Michel Temer decidiu decretar a intervenção federal na segurança pública do estado do Rio."
+  },
+  {
+   "title": "Pezão diz que só com intervenção federal é possível 'vencer armas de guerra' no RJ - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcYjmIUVQhQzmaoQCJjyF4srVXNiYz-JbV8uD9TG3vp5swj0NrBcxB8lBuAL2bRy7bsx4sQfEakxB79pqedNz7TnvvVaufoyXufLIOVR4CaSsuCmUVwz3YPvE5AX6JmwnIcepL_-FHv8sbGVi7RN2E-wvRFgKd5w0TYjlAC22OzFEvjdB_-fcfMYSnCSBmk1roSOYe9OMGys74xp7yUkIMVKhdM8NUMbe-U9ne3kPZOTpVaJG1OEYpMV17yZX5tQB78U_rygHl6mm55i4C",
+   "trecho": "(February 16 2018) 'Não dá mais para esperar', diz governador. Segundo ele, será possível melhorar o quadro para o próximo governo do Rio. General assumirá comando da segurança do estado."
+  },
+  {
+   "title": "Temer cede a Pezão e decide decretar intervenção no Rio de Janeiro - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRjFPeeM-AZ4TepdCyeytpE6UbRXvmG9puL_2uY1mR2heiguJWokvqcFdNfyKO48zJUEOk1IWEj19m4rWmcsn7nAT9QtKtm57EqAPwYZFSvg_XSTuzj6Oo63ZB-MND6AHeu9LkSQ8JHmQ1AAyByTgNuaPpn862bINF6B985-V41UPafR_bj1w5MEph9XZYb62a9nlruv4fX90iqkViOjJ0-UBX_YraJ2qtNS2Feb3wYi9L4E79f6Mmz-1rEIDFJYKTXcCSu37NGL6Mm8Utdl0SA590rlUl-bhhsV3O9tF4aV0=",
+   "trecho": "(February 16 2018) O Exército Brasileiro passará a ter responsabilidade sobre as polícias, bombeiros e a área de inteligência do Rio de Janeiro, inclusive com poder de prisão de seus membros. A decisão foi tomada no início da madrugada desta sexta-feira (16/2) pelo presidente Michel Temer, que decretou intervenção na segurança pública por conta da onda de violência que avança no estado."
+  }
+ ],
+ "busca_ok": true
+}

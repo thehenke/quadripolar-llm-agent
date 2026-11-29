@@ -1,0 +1,31 @@
+{
+ "query": "Wisconsin voting machines outlawed illegal election equipment state law violation | Wisconsin voting machines outlawed illegal election equipment fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Wisconsin Statutes Chapter 12. Elections - Corrupt Practices, Frauds, and Penalties",
+   "url": "https://docs.legis.wisconsin.gov/statutes/statutes/12/13",
+   "trecho": "(f) Before or during any election, tamper with voting machines, voting devices or automatic tabulating equipment readied for voting or the counting of votes; disarrange, deface, injure or impair any such machine, device or equipment; or mutilate, injure or destroy a ballot placed or displayed on a voting machine or device, or to be placed or displayed on any such machine, device or automatic tabulating equipment or any other appliance used in connection with the machine, device or equipment. (g) Falsify any statement relating to voter registration under chs. 5 to 12."
+  },
+  {
+   "title": "Federal court rules Wisconsin town must use electronic voting machines",
+   "url": "https://wisconsinwatch.org/2025/07/federal-court-rules-wisconsin-town-must-use-electronic-voting-machines/",
+   "trecho": "A federal appeals court ruled Monday against a Wisconsin town that disavowed electronic voting machines, siding with the U.S. Justice Department's argument that this would unfairly harm voters with disabilities. What's the dispute? Leaders of Thornapple, a town of 700 people in northern Wisconsin's Rusk County, voted in 2023 to stop using electronic voting machines, in favor of allowing only hand-marked ballots. They did without the machines for two elections in a row, in April and August 2024."
+  },
+  {
+   "title": "Wisconsin audit of Trump election win finds zero voting machine errors - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4CmJ_Dl1abOr4Rit5O8ce-i_41G9iahXnLpOERHPvWsqnUW2xzMHYygoplM2nFb0bxi_yaVIq15j_mVOGISfZnGTFGaixZQx2lRf_4g355AVYbPEJRBl93ViKyKujJvXte0O6StXgA6BxG49lX1LmvqHzSOC40cyQMKWrOxYwLbZxpOU7pVvKX9SqJaXox3ewFzir919YgaQ5eA==",
+   "trecho": "An audit of the November election won by President Donald Trump in swing-state Wisconsin found that not a single vote was counted incorrectly, altered or missed by tabulating machines, an audit determined. The audit also found no evidence that any voting machine or software had been hacked or otherwise tampered with. The Wisconsin Elections Commission released findings of the audit last week and is scheduled to discuss it Friday."
+  },
+  {
+   "title": "Wisconsin election officials reject 'fraud' claims over technology issue - AFP Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhdrs2W1ohkgbS9Z5T6qotNwiljiNbRKJFlmbb-2KRnTVoDOSUqXP88InMVy364Rm7vXA7-GIfxEo08opKvIji6IsvNO0mPO_BOX_n_8fCbyXoKIMiUYxdqK_69hwbI4dWcJPi9CIZcQ==",
+   "trecho": "A technology issue that delayed the release of the Democratic gubernatorial primary results in Milwaukee, Wisconsin inspired scattered online claims of election fraud and vote tampering. But local election officials said there was no evidence of fraud, and that the August 11, 2026 error did not affect the results. They attributed the issue to a mistake when staff clicked the wrong button."
+  },
+  {
+   "title": "Audit of Trump's 2024 victory in Wisconsin finds not a single voting machine error",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtBiH5kohRu5z5LaWq5a1lh7N8-hDo7IFNfL9nfDg879ADze6hT_ChC5OpueJR6ELIF3DNujvRQq0WuvHhxMuIM0ZosA08ifb3weSNMt5pXNj-9tRNS2NX3sXDb8y7_gIVHIS0V4xQmjkPVs9b4dj8cLzudKdKhPV8cD9DTEZgP0NEscDnaqk9_6SqJaXox3ewFzir919YgaQ5eA==",
+   "trecho": "An audit of the November 2024 election won by President Donald Trump in swing-state Wisconsin found that not a single vote was counted incorrectly, altered or missed by tabulating machines. The audit also found no evidence that any voting machine or software had been hacked or otherwise tampered with."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,20 @@
+{
+ "query": "Milwaukee violência aumento desde 2010 período calmo inverno",
+ "sources": [
+  {
+   "title": "milwaukee police report homicides in 2010",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOGays_IJLXqjZKcOc4UxoPDzPqmi8Ct96hK_uNtU57c64gUXEhV0XyS419mPZf2Uj5F97Mhp_z6b-Svl35gKNHfgRZ8a56fqhVzvFmk1mYMVjfsehu2C7Uy9D3L98gSU_clf0ffN33Fp3vQ0CCfCAD2PtbdLV1JBYNxKblEgVKP-VV3wgxQKrN_E=",
+   "trecho": "(January 01 2011) The Milwaukee Police Department on Saturday released its year-end totals for UCR homicides in the city of Milwaukee. Chief Edward A. Flynn noted while there was an increase in 2010 from 2009, MPD statistics demonstrate a trend of homicide decreases over the past 10 years. The Department reported 94 homicides in 2010 compared to 72 in 2009. While the 2010 crimes represent an increase over a year ago, there has been a 26% decrease in homicide in the city over the past 10 years and 56% since 1990."
+  },
+  {
+   "title": "Milwaukee Homicide Rate at Highest Since 1990s",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyLYC7XikV5BCPlnB34ftSLKExdri9M4TdHSjaSvNqC11UVcnM8fK16OxpEr5wuIgRUvVyKcUwy-yW9EPPiTxj4wFvg2kdyJl3_Rp2w-6Wf6JLAW8pspL9WOZxghdYyYuZHQisr8JgtkEwYrCpQGQn_H1ksQiXoOYwc6RfRDvARjKSH83d9ejbG484nVRI_lU78Q=",
+   "trecho": "(July 06 2020) Halfway through 2020, Milwaukee homicide rate is highest it's been since the early 1990s. As of the July Fourth holiday, 86 people have been killed in homicides in Milwaukee in 2020, which is double the number of victims at the same time in 2019, according to police. The spike in violence comes after a four-year decline in homicides, following 147 killings in 2015."
+  },
+  {
+   "title": "Milwaukee police announce program to crack down on winter carjackings - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAg3agkXOY7kuFQ5Iu3nayzS_MbE38qgI1FUZzzh-PmKRFPSgbxVMqs1QLFjwc1sgc4OIbN-CzUYGQbpFR04LbMgw1KdYTtQEh_9nzosw8sO02_9B9OLQoXxl9bVaQ9HR6vQcOGw=",
+   "trecho": "(December 23 2024) MPD data shows that carjackings are up 11% this year compared to 2023; Operation Winter Guardian aims to combat the crime Subscribe to WISN on YouTube now for more: http://bit.ly/1emE5YX Get more Milwaukee news: http://www.wisn.com Like us: http://www.facebook.com/wisn12 Follow us: http://twitter.com/WISN12News Instagram: https://www.instagram.com/wisn12news/"
+  }
+ ]
+}

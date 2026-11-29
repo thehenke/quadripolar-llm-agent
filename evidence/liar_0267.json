@@ -1,0 +1,26 @@
+{
+ "query": "SCHIP socialized medicine families 60000 year poor children healthcare policy | SCHIP socialized medicine families 60000 year poor fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Children's Health Insurance Program - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwXKIfUb6HSwW8OwPi7rqAD09qONmP31XRqxWkvh-CEFXBiLy2znAesW8tmg0rupJeAd1f89sLuP2kvUz-8WqIYWZ_rZLt9Cu36lqlXFb4B4oMzCKRKXF-W9w4aJp9CVVeF29G-vx-I0XHOvgIZr31XeB3Y2Dy04c9IJdHkw==",
+   "trecho": "The Children's Health Insurance Program (CHIP), formerly known as the State Children's Health Insurance Program (SCHIP), is a program administered by the United States Department of Health and Human Services that provides matching funds to states for health insurance to families with children. The program was designed to cover uninsured children in families with incomes that are modest but too high to qualify for Medicaid. The program was passed into law as part of the Balanced Budget Act of 1997, and the statutory authority for CHIP is under title XXI of the Social Security Act."
+  },
+  {
+   "title": "The Scientific Evidence for Child Health Insurance - PMC - NIH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUYurhu5zvy2ypDmgWHY13BjsfTIPUQd6bR0i5FNKJVb-_7uaWMd6QdCTJwWgj_yglhs2sHkv8UeIGbPOE7ZG2S3TRSKyw6RWJzZuKJMwvZCIUtWXR8CQXnfRL4KZs2YGlcSWM-t7ezPkMSA==",
+   "trecho": "This body of evidence was helpful in the passage of SCHIP, which was enacted in 1997 as Title XXI of the Social Security Act and authorized for ten years to provide health insurance to low-income children who were not eligible for Medicaid. States provided SCHIP through private programs, Medicaid expansions, or a combination, and within several years SCHIP covered more than 4 million children per year, with families paying premiums on a sliding scale matched to their income levels."
+  },
+  {
+   "title": "Overview of the State Children's Health Insurance Program - Systems of Accountability",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0jbu1pKRQn_KeeJgzDJHJkPkz7oFFzifChbFgATYiweQM4OfYpu35w6uc00vO27OLjzDvDSY2IpBqo3LrdpZ3BJ9gyZwBW1420g2uiy9Zytt7sdPYXgfSW2vKDhVkxw3BM-zp7Ove",
+   "trecho": "Children's health insurance became a subject of national debate early in 1997 when President Clinton and members of Congress began to develop a variety of competing proposals to expand coverage for children. After several months of active discussion and negotiation, Congress enacted the State Children's Health Insurance Program (SCHIP) as part of the Balanced Budget Act of 1997 (P.L. 105-33). SCHIP was designed to allow states to provide “child health assistance to uninsured, low-income children in an effective and efficient manner that is coordinated with other sources of health benefits coverage for children.” For the purposes of SCHIP, low-income children are generally defined as those whose family incomes are higher than Medicaid eligibility but lower than 200% of poverty (about $32,000 for a family of four)."
+  },
+  {
+   "title": "SCHIP Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmfSHuSbffeIWw6kimYAhDlIR0bm3FHu67DU2UUoOeqAzn616Oln_rXPOQ4X1G1LtpeQJ_n3esQ_FExIJ5ErTHNfIU5RJtGGotlAaBwNhKTZBkI8So29Ke-VbfLzWQtimH",
+   "trecho": "Summary: FactCheck.org addresses Bush's False Claims About Children's Health Insurance, stating he gave a false description of proposed legislation to expand the 10-year-old federal program to provide health insurance for children in low-income working families. He said it \"would result\" in covering children in families with incomes up to $83,000 per year, which isn't true. The Urban Institute estimated that 70 percent of children who would gain coverage are in families earning half that amount, and the bill contains no requirement for setting income eligibility caps any higher than what's in the current law."
+  }
+ ],
+ "busca_ok": true
+}

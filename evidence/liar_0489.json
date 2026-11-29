@@ -1,0 +1,21 @@
+{
+ "query": "president last year second term Supreme Court justices Court of Appeals judges | president last year second term Supreme Court fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Biden's False and Exaggerated Supreme Court Claims - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZw3cWA0P5VT0V08s5J3clOSWZkMgJQ7FuFaFW1NPvhdBGYUxfKRHlOXW2w4CZMI8GeUXDdddOrltDn8lq0GBg8bcCAisiWts2k2SNR7aKDinhbtn67F3jnDmqORMciN5_S7Rh-c4zhrxuoDNtNVIBmLGStCq5-DoFZU6dQK_T3s4caH4RVqyU8kCt-pT5Mg==",
+   "trecho": "(September 21 2020) 40% of Americans “will have Voted by Oct. 1.” His campaign later told us he meant by Nov. 1 — two days before Election Day. He also wrongly claimed the Trump campaign asked him to release a list of potential Supreme Court picks “only after” Ginsburg's passing. President Donald Trump and his campaign had called on Biden to produce such a list prior to her death."
+  },
+  {
+   "title": "False or misleading statements by Donald Trump (second term) - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5QCUReFZz14EsFvqnvL_hyPkAHKyLNWjEpbJxk3wL9ncMDKD4c0plyKXjzhG9NuM8gPLCVaGfx7c1z3GFwK51l1j8zS7kPnOTly_MylDjwFPL1MPvDhDpDfiRD6gZ-K-hMNLy0qa95F3ih1EZ6b5yXOotyDI4bW6GbZa9jwziFy51WXTU9NOkW9xth2PglL7adGJO8g==",
+   "trecho": "On February 24, 2026, Trump delivered the 2026 State of the Union Address to a joint session of the United States Congress. Before the event, media outlets and fact-checkers described Trump's expected falsehoods, mostly about the economy. During and after the event, news media and fact-checkers declared that Trump made multiple false and misleading statements."
+  },
+  {
+   "title": "False 2020 election ruling attributed to the Supreme Court | AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7fYhZs6QPbiq6vNjAAWJ9hMsCsrdZkT1OikdeeqHk5C8cv9Fd3sdRSXwv7gZe0SRWy8zYddLkbPC3BE6XDRMvzKA6EXcsB6nIemUz0VqLdOo-3dyrZJVYKkA6SIXGrQLAg3Itpc65jmVTLMChjPrz03W49eYrp3-2PR3c6AtOTSSQS3H1XfZfAA==",
+   "trecho": "(July 11 2022) CLAIM: The U.S. Supreme Court voted to overturn the 2020 election results. AP'S ASSESSMENT: False. The Supreme Court has not voted to overturn any 2020 election results. Past legal challenges to the 2020 presidential election have failed in lower courts. THE FACTS: False claims that the justices overturned the 2020 election have spread widely on several social media platforms in recent days, including Twitter and Facebook."
+  }
+ ],
+ "busca_ok": true
+}

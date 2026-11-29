@@ -1,0 +1,21 @@
+{
+ "query": "President Barack Obama Obamacare taxes middle income taxpayers tax policies healthcare reform | President Barack Obama Obamacare taxes middle income fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "A Bogus Tax Attack Against Obama - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVEXfuRKDHVQh0vVsDHrgsgRTQuhcEUj9M3a3LRnFvdcu8Wd2ZxQzZgRC7cECNkS9SQxGoJpnQHBoeBJ4kdFcKXsRXVhvPzejIcTY5jyns9xtPACAbnc8E3dhc4QB5JhrqRQMcclPx-IAKRXMCiVisoFbQhpi7q6J3QB1sJHE=",
+   "trecho": "Obamcare's tax changes primarily affected individuals above certain income thresholds or corporations, not overwhelmingly middle-income families, contrary to some claims."
+  },
+  {
+   "title": "How Obamacare Tax Hikes Hurt Low- and Middle-Income Americans",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIRNqYoAI_i9dZT0xP0ncDJnGSeM-iR6uCAsXmuoaq0IxEFp3iDa3INHcYaB-9ea5DplGbV27L4CEktcH2BiHyXdcT4th9TdC04ZOs8et4Z9KpsmDz3ISBqDZfD6-9QVS9TARhno2FGgmCuQd3CWaPExLAabDxEWkoq_oCtv0wZlkt8ZUa-gzMGTbxJy7IIFgLbQKU-ZEKIU0Gwwi1tgPDAhqEvskbP8cVfwhg_Uzf-iycoXNpSA=",
+   "trecho": "Despite President Obama's promise not to raise taxes on the middle class, Obamacare's tax hikes, including the individual mandate, cuts in medical expense deductions, and limits on Flexible Spending Arrangements (FSAs), impacted low- and middle-income Americans."
+  },
+  {
+   "title": "Obamacare Myths - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcFimqhYaUb5SPB9eoD-lGtrcoQItj2j3kDKpeIiO-492QNMpqKRdhw9atzJZkPBDa58HDF-qn51w8fpLmTSL82TaRVup79MQak4WsIYqb8X1J9QWjLqWA0cAXvZdv8K2jq1wYjzq4UntRhm4Z",
+   "trecho": "FactCheck.org has debunked various myths surrounding Obamacare, including claims about premium affordability for the uninsured and the impact on part-time workers."
+  }
+ ],
+ "busca_ok": true
+}

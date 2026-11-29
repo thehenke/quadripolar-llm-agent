@@ -1,0 +1,36 @@
+{
+ "query": "Donald Trump 1973 Justice Department racial discrimination lawsuit African Americans apartment rentals | Donald Trump 1973 Justice Department racial discrimination fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "wisconsinwatch.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsKvuedHjBUR7-pAUfGy8yKkdrVdqu9Xb1RXrt-4rty2roQkQ0LmHzJoAdPMHW-D3uhn_hgm5XyTLzp-5za_y2nPO5G7BtEiZualWlucvLIS2-WHv_LLIlAqK1COwIOz-Ga49Ok7dUintVY0EJlMj5bECJBw97GFIfQWziTrVcUlXdWNAyB2RwKe_iUllrLDuzYPS8AGNpHzBe3LY=",
+   "trecho": "Yes. A settlement to a federal lawsuit filed against Donald Trump required him not to discriminate in housing. The U.S. Justice Department sued Trump in 1973, alleging that Trump and his company discriminated against Black people who tried to rent his thousands of New York City apartments. Trump denied the allegations and admitted no liability. Under the settlement, Trump was permanently prohibited from refusing to rent to people based on race, including falsely telling racial minority applicants that apartments weren't available."
+  },
+  {
+   "title": "wikipedia.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1dW5gFQOA7f6wZvbkje93dbd5g9UeExbmB5lkpRMxBwao-temlCGYbpTwTHuW6fZDmtGqQIYdEG_yVp6-HfEzzkYbYxRiHsUaozPMrOjSbJ3rU-gc-sImiodhHD1UD8MgJWifFCR-cBm0a2VnwvY8fy-jDmE=",
+   "trecho": "In 1973, Trump and his company Trump Management were sued by the Department of Justice for housing discrimination against African-American renters; he settled the suit, entering into a consent decree to end the practices without admitting wrongdoing. ... In 1973, the U.S. Department of Justice sued Trump Management, Donald Trump and his father Fred, for discrimination against African Americans in their renting practices."
+  },
+  {
+   "title": "businessinsider.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuDg9hNTbD9xP1M_MGKQ-nfcbvOA4tbSkygd8JeXtBxgPaJjhitEq-NKmSVbvBSSbeUXwzcZghNBDF4Htx3gixg57qk6m4zxlD6hdm9CxMq_iyLM98KocNLHmZbf7vntsKqYmCs56AQSlY_aCc7wSohKxvFhlnWUnHqKOB4Idgqzdnc2eBXqOu9Q==",
+   "trecho": "A civil-rights lawsuit brought by the Justice Department against Donald Trump and his father Fred Trump in 1973 claimed that African-Americans and Puerto Ricans were prevented from renting apartments from Trump. ... In a separate report from The Washington Post, the government alleged that Trump employees marked minority applicants with codes, such as “No. 9” or “C” for “colored.”"
+  },
+  {
+   "title": "Trump first faced legal scrutiny in the 1970s when the Department of Justice brought a racial discrimination case against his family's real estate business. - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6z64sHlH345qV9stVrrr6CWrjyYzS_v-90iA_NVqelw1NXYlwyAXZF-HDJhSEzW1HfhG9y4cQelv3O66bOAVJhGBDES3TXSe4wwOgUiBRYKax_IEgV-Tj50uxWiTqaDNMyL6XODVxKwpLGrfy-lk6_bAPm6xRLgfRPWLugCN1OYuMSETHDVc4VWw3zoPC7Eu8vaBPoX28oStp5OZYwRRD3B0v5yPqF2dvf9ID8XV3VFOO1XHlsScb6Xsb2xianHHtUW9kqzo=",
+   "trecho": "Fact check: Donald Trump was 27 when the Justice Department sued him, Fred Trump, and Trump Management in 1973 for alleged housing discrimination involving 39 buildings and more than 14,000 apartments; the case was settled in 1975 with a consent decree and no admission of wrongdoing. That history matters because Trump's racial politics did not begin with birtherism, Obama attacks, or modern MAGA grievance — it goes back to the very start of his public career."
+  },
+  {
+   "title": "Trump's claim that a racial discrimination suit was 'brought against many real estate firms'",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk9m7rqbfwPtiuBT6FeI5Q7SzM7axZ8JI8bHv75jGjQm7sXUn5WAzQmSskDKkhVGT9dgoL4eIlYwoRAapRMzddK6AP-OJcjsMWIxhSGkot-WdO2FIqa75CF4fQGqGv6fjbeSJ1IeanGJi7gLnnq4M4wcYIu5z7PvEaysiY6PS0wdrI9N3NTqK6mMh8buFq1Bb7bUo4ImjMyFgRxHBvEQ-2yjuy6IC5MVIOEhlFiJHszVncuYR98S6Cv7Ii7xBY83ieU29F2jGoiuU3cYKcWkR3_eEbeg==",
+   "trecho": "... Trump dismissed it as a run-of-the-mill action that also affected “many, many other companies throughout the country.” He also claimed that the settlement was “very easy to do.” He added: “I settled that lawsuit with no admission of guilt, but that was a lawsuit brought against many real estate firms, and it's just one of those things.” But this is a highly misleading account, as documented in the book, “Trump Revealed,” by our Washington Post colleagues Michael Kranish and Marc Fisher."
+  },
+  {
+   "title": "AP FACT CHECK: Trump on discrimination in his business",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI_R8ca93bVi7O-VOdhiX-6HRmhlxdufYLBtzboF6jM_b3KwAQloXvfKy989rPF3Nvop1eoVcybhgh4OUg5DUkD9GVi4yMrVC_W9Vkg22jgFzKoFD9aK0U9rYGtw2vKmPmotpU8JSMlTHM2WJa4ekghS5Gl1UM7ATO04praCv9lL1gEWCmT-uN5OTV9VJcgyA3uEJPzxabRA==",
+   "trecho": "TRUMP: Donald Trump said that a 1970s racial discrimination case against his real estate business was settled “without any admission of guilt” and that the case was brought against “many real estate firms.” THE FACTS: The first claim is technically correct; the second is flatly false. Trump and his father fiercely fought a 1973 discrimination lawsuit brought by the Justice Department for their alleged refusal to rent apartments in predominantly white buildings to black tenants."
+  }
+ ],
+ "busca_ok": true
+}

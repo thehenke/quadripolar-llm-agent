@@ -1,0 +1,36 @@
+{
+ "query": "Governo corta verbas Exército Marinha Aeronáutica investimentos 2015 Ministério Defesa retração orçamentária | Governo corta verbas Exército Marinha Aeronáutica investimentos é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo fixa em R$ 1,1 bilhão os gastos com custeio do Ministério da Defesa para 2015",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQfIddDJuwURR94OEKstjVzOJEp7Cx9U1uHck4gUom-FRcByVVQPOmUengAGefnMg8MoA8wrZzW3K6VrhDqhngichbGtUxITLLu4XPkGulo4UJDhsk7-MGXiAmq5P2G_8-D7Vhtsd4o4w6w6GTKewJgx78sdjNV60EzZxj0yMd1S-eNTLhNe3j8FGnWvtoJ6A9tsGY9_h66VKqaouzIA9kRPe_PbEPotVhf7ytyytuWWfPvWRBzCAl",
+   "trecho": "O Ministério do Planejamento, Orçamento e Gestão fixou em R$ 1,107 bilhão os gastos do Ministério da Defesa em custeio. Esse é o limite estabelecido na Portaria nº 172, publicada hoje (28) no Diário Oficial da União, para contratação de bens e serviços e concessão de diárias e passagens para a administração central do MD e para as Forças Armadas."
+  },
+  {
+   "title": "Forças Armadas: Brasil cortou 48% da verba da Defesa em 10 anos - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0s-AlUp2jVQOiTNDghojSYgUCEw43kxYrvaqJAMWu34rfFjmvMv36JWTLxbS1Cj4SjV0TCSWP-ev2hpFOW5OoUWD7OlgdKpKRqrsjXV7FqnHGA-vcAHHXuPTppW3Gggtz7BjRYs2tYXvhDXulfcaBLNQryxG5t_C_u02y5FcCadDMj6c-aWrUl_pp6ChQUH3fpHw=",
+   "trecho": "Alvo de cortes, Ministério da Defesa tem sido importante agente no Rio Grande do Sul. A área no Brasil carece de investimento e atenção do Executivo ... Mas, segundo analistas, essa ação emergencial de reposição de verbas não exime o governo de fazer investimentos nas Forças Armadas."
+  },
+  {
+   "title": "O salto em relação ao primeiro ano da administração petista é razoável. Em 2003, o governo bancou R$ 59 milhões em diárias para a caserna. - Senado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpCw_8dqqlF7XmorfU4FgZMtpIkwgvdtRADZWNPNvEWJpr_FSUKe_BCD1UaeAWH0RoHR8l3lRorY26SOoRJlz_GAxBXnFzTbYIW2vRY6d9T2AP1gES5adSMz52xLEiShWWMl-lFkrHvxmP3KTdSvCuV6PQwrZv0WfUEpx6fWL8qfytcsGjrOZfpj7pdyuc-WsLYLNaaF1MGKt-a3dp",
+   "trecho": "Os ministérios militares, que nos últimos anos vêm sofrendo seguidos cortes orçamentários, já gastaram pelo menos R$ 196 milhões com essa finalidade desde o começo do governo Luiz Inácio Lula da Silva."
+  },
+  {
+   "title": "Militares: contenção de gastos poderá levar Forças a \"modo sobrevivência\" | BASTIDORES CNN - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5TZ-zWOnxjfeI743kGep1G4B_2UWmFJpIraZ2AVpAfzCcfDjm1vtDV6DD0FcfBWlT3RB-YJtfS7Z1Gl9Ynkjd94WcavSUUkxjXX0qs7kX75Bk8Vi4PJlqzRxamyBRxP5CLesvoh8=",
+   "trecho": "A contenção de R$ 2,6 bilhões do orçamento do Ministério da Defesa colocou em alerta as Forças Armadas. Fontes do Exército, Marinha e Força Aérea Brasileira (FAB) afirmaram à CNN que nos próximos meses poderá faltar recursos para compras de munições e combustível de aviões e blindados. A apuração é do âncora da CNN Gustavo Uribe. #CNNBrasil Leia mais: https://www.cnnbrasil.com.br/politica/militares-contencao-de-gastos-podera-levar-forcas-a- "
+  },
+  {
+   "title": "Jussara Soares: Governo adia texto sobre cortes de gastos de militares | CNN 360º",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBcNBHuns1ZmNMu5seoaKhqQRzfsPle5dXl0_XxtPZVN0yp80A0UCxbr1vyGSl8tU-6ecb0gQu-ZnFXJceBh2YmMLjCzxXt5VrsHMEKAnQqs6r3P3y6CkA0M-deD2MdhWPuOoVNCE=",
+   "trecho": "Estava previsto para esta semana o texto sobre as mudanças nas Forças Armadas com relação ao pacote de corte de gastos, mas ele não saiu ainda. Ainda há um impasse sobre a regra de transição que será aplicada aos militares na reserva."
+  },
+  {
+   "title": "Armed Forces question government about lack of investment in Defense | REAL TIME",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuKA3fzX5BlTQDN9x6mzRDT573EO606pA6lS4YKnEhlzvV81sO7vl5oMmoGlXaBzUXgxvSfS7s5j9GnBpFsZll41CmhFVECxOA3_rfH8sGrcWI1NQ9D_gUXAUnG7vCudi3OgWnlrU=",
+   "trecho": "Membros das Forças Armadas têm questionado o governo sobre a falta de investimento na Defesa. Enquanto a média do PIB mundial para o orçamento de defesa é de 2,4%, a Otan exige pelo menos 2% e indicou que, até 2035, esse valor deverá ser 5% do PIB. No Senado, a PEC 55/2023, do senador Carlos Portinho, que visa colocar 2% [do PIB em Defesa], não tem avançado no Congresso."
+  }
+ ],
+ "busca_ok": true
+}

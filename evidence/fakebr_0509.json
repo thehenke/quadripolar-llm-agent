@@ -1,0 +1,21 @@
+{
+ "query": "Lula depoimento Moro Lava Jato obstrução justiça Léo Pinheiro Renato Duque destruição | Lula depoimento Moro Lava Jato obstrução justiça é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "O falso vazamento que viralizou durante depoimento de Lula a Moro - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLtYFo61XPCCOJ2HPHsuFnisCPjm89SJdZKyDCPlzCp72cH0BIt5pwuJTUAdkbBMzhHJXddMwtzblNPsFIJkDEp9S6bPSGiAjm3ozehJIjAH_SiieNexrJou5MrkGzoSJLm5Q5dxSbjYY5DSUlpNQUrmIdCJ9HrP0BNuGh28CBx2OiU62-uI8iW_v4ogrEbiwsTTUZQzajWo2rAQziXmsSCZ7HuPdrINAxVKpS-XVBz0rz5RWE",
+   "trecho": "A internet foi tomada por outra farsa nesta quarta-feira – desta vez, envolvendo o depoimento de Lula a Sergio Moro nas investigações da Operação Lava Jato. Os usuários do Facebook compartilharam um vídeo supostamente vazado de dentro da audiência desta quarta em Curitiba. As imagens, no entanto, foram capturadas durante o primeiro depoimento de Lula como réu na 10ª Vara da Justiça Federal, em Brasília, em 14 de março de 2017."
+  },
+  {
+   "title": "Nove verdades e uma mentira sobre o depoimento de Lula a Sergio Moro - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbuWq04S4BNA7XTRUdgT_EfS79sQlSDJfB8pMbKNa7CIZy-2wr5ouf0xtTAtTT_C7In75BjMcvcN4y3NVMFHsNoVkpf2dZQ_Tjrvi9_n5FZUgvxB_6IiJ3UXpm_Dq8UtfcgbnkfjEB3QG--uiLEG43czz5ZCa2PUmeZNFpHYO_SMhA1BJojbAMIsjQvfeP1EnO_YWegRJWruc-9--DLCgStt_QUr9v7qy7YR0ylsSb81pEIdSUWVqb5070FtyJIgxhC0",
+   "trecho": "O réu Luiz Inácio Lula da Silva depõe hoje ao juiz Sergio Moro, no inquérito do tríplex do Guarujá. Para ordenar a avalanche de informações sobre o interrogatório, recorro ao meme “nove verdades e uma mentira”, que fez sucesso nas redes sociais no longínquo abril de 2017. A vantagem é que a lista do “Bom Dia” já vem com gabarito."
+  },
+  {
+   "title": "Sergio Moro chama Lula de \"mentira do século\" após crítica à Lava Jato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl_w7PLjpONI_oyUZKUj-qKsi2TKjcAjeCfq3Pedv5NLw13AQnA67enKdDlGbCst36VBbqzOTmWu160ccOXohkr8NND73auqqKT2kM6PHgjJ-oJIF657afZguiEs6j56po4aAE4K3nWkuM9nggozJPZ_oQa-2yxoUQEQUroQAQYFnkAHkqhjWCKkIG1r8p_9-QJvnrCcsxVfftK-PDieOXWZYIj8baW9RP1SrR1dd-lGAU",
+   "trecho": "O ex-juiz e senador Sergio Moro (PL-PR) rebateu declaração do presidente Lula de que a Operação Lava Jato é a \"grande mentira do século 21\". Pré-candidato ao governo do Paraná, Moro publicou um vídeo nas redes sociais na sexta-feira (22), em que afirmou que a \"grande mentira do século\" é, na verdade, o presidente, que, segundo o senador, \"destruiu a moral e a ética no país com a sua volta\"."
+  }
+ ],
+ "busca_ok": true
+}

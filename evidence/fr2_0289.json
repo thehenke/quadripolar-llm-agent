@@ -1,0 +1,21 @@
+{
+ "query": "pandemia Cuba Opas situação preocupante variante delta covid 19 turismo fechado casos | pandemia Cuba Opas situação preocupante variante delta é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Delta variant of SARS-CoV-2 is found throughout Cuba - Periódico ¡ahora!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbYQ_w-1iH6V7Xm2zVz9SE0wtFJcRmw5ZLo1NFRjUVhwvIRKSbBcBVuMSCDrUWgg2lL0fx8monyqESBcsqSP8h_W4RXaL9mYkA8MPxnPRe3xrDkt0OGPOMGMzekhE2D3_gdlRyq5qbB3Lyxf1AmdHxKGvTGNxlQ7tiJhwhCNQuQ6ItvmrtH123hshsbxereA==",
+   "trecho": "The Delta variant of SARS-CoV-2, considered of concern by the World Health Organization, is present throughout Cuba and has replaced the previously predominant Beta variant, a scientific authority said today."
+  },
+  {
+   "title": "Delta variant of SARS-CoV-2 is currently predominant in Cuba, expert asserts - Cuban News Agency",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvDvC7GJiAYVhu9SFcfeXMO7ApHGXroioZoahc_TVcstdjqvT_U8F4fdK7PhFrJgeeG2aSWnbcW1EMzPTIt_0d1ZRj5DxyT8ShOXdDXzvmvpmmSHTKUdOHhb_OS70adAla6337c9w2uKLTbAQn28oqXGPO5IstLtAwz0uLrgYtFcK_IH6nGwWzfY_tzqfcvg-YiLKECfeojR63NxFtrHhguw==",
+   "trecho": "Maria Guadalupe Guzman, director of research, diagnosis and reference of the Pedro Kouri Institute of Tropical Medicine, said today that the Delta variant of SARS-CoV-2 is the one that currently predominates in Cuba."
+  },
+  {
+   "title": "Coronavirus: Delta variant “makes way in Havana” | OnCubaNews English",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7VD0FwwSrA9TV3KTj-OgqJXInv46vZgE7V2jcrS_hiqO9cBc8q0D1q5GdSRPRwDWVM992mWIBGxRGCv0v-yAqUxuhefCGDBSD_N1DrnzUksTnKyfaJYJWC_iSaFhViI3GYpZDtuT6toRhPJV85xco91toMU8PuKqIIVnAxa0NS_4sq0TdUd-N",
+   "trecho": "The Delta variant of the coronavirus, considered the most contagious identified so far and which in the opinion of the World Health Organization is on its way to being the dominant strain in the world, is already present in Havana, according to local authorities."
+  }
+ ],
+ "busca_ok": true
+}

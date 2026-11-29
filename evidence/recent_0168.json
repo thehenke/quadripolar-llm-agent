@@ -1,0 +1,21 @@
+{
+ "query": "surto ebola meses antes anúncio oficial CDC transmissão inicial fevereiro | surto ebola meses antes anúncio oficial CDC é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Surto de ebola teria começado meses antes de anúncio oficial",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0_DM6C8U4zmz8zlohV2RqK9xBrBnZ-MDjSFU2_BL7sQug0FmgYNte2AzGtJdmo5MDzueA3nrbzEan9_VTsdVkgeq21vc13O1j_I4vzFLldakq3hJ1udkH6gU-82vqOcHQdJVg-miXPRwQ_5pzYKe3LFg82G0rvICUkJfSVugzXPry_5JoA045iCerT3rzmEORB7PQLEGnmebmxHLpFG7uBGhfNojKQXwZqwhSgZRYixU-SQ==",
+   "trecho": "Estudo do CDC aponta transmissão inicial plausível ainda em fevereiro. OMS recebe alerta só em maio após mortes suspeitas em Ituri."
+  },
+  {
+   "title": "Possível início do surto em fevereiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ70Z2Qf3ZG40eiyqPijA_7bF7pKRHXgV-gJvJgjtcakU5raDcWcpzkGGNXOpoXQUlDKFMwmMDgHU6mEZfXVddwjASIstwc4NZh7c15e8t5hECl2BL3Vt6igM3KfX0xGmq2ftnaVJv4fiksikMsdmW1lfw55Vw1HT7ZMejMwcroE3HaFRV6NYvYPRtj93Kfc0GIgGHbgC1HjH-S1Guc0mlgMEWWRNaHA0AqGcIJcmRhF1VEzQ-7A16W2e4I7KZBU0mW_NKY-07w73gPEVzQVzztxbyLKG5iCSAuQ==",
+   "trecho": "Em um estudo publicado em 11 de junho no periódico Morbidity and Mortality Weekly Report, uma equipe de pesquisadores do Centro de Controle e Prevenção de Doenças dos Estados Unidos (CDC) reconstruiu os primeiros estágios da epidemia. Uma transmissão inicial de um animal para um ser humano entre meados e o fim de fevereiro é \"plausível\", concluíram os pesquisadores."
+  },
+  {
+   "title": "Ebola Outbreak: Current Situation.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrvR9u9q_REIpCXXIOnSz0bkpJiOC5Ef3J-g_R9xusRxAmuRu-Eu06SDE7hjc_FfQ71FkHtn_JoSem96zquwK2CNsTRGOGWxato_s7DiT6AaSx3d-_3wcnxrqK3kOqT_p3PTIuOgCsvheUmeCM4Cmc",
+   "trecho": "Key points · CDC is responding to an outbreak of Ebola disease caused by Bundibugyo virus in remote areas of the Democratic Republic of the Congo (DRC). · To date, no cases of Ebola disease have been confirmed in the United States because of this outbreak. · The overall risk to the American public and travelers remains low."
+  }
+ ],
+ "busca_ok": true
+}

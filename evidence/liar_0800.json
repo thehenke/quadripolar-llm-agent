@@ -1,0 +1,36 @@
+{
+ "query": "Wisconsin teachers salary benefits 89000 compared 48000 US workers | Wisconsin teachers salary benefits 89000 compared 48000 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact | Paul says Wisconsin teachers make $89,000 a year",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKrfxMmFtlvBkKGe9DFAwSpHzPI7qhe4sQYQ2FLBXZfkaWYQsFJgVonnryyf8Qaly4v-BpDRd1Q_e1hwSImaaNIqq4oPHZPGVj5L5gGYEvPJyN620E2va5SdV90CBQ6F8R7ZIq1l36zpDQ9XxVU-HfTCohQ7z8lcrLi4aVi_TFOg3j_35v3vqMTo6w6qI2NhGd7nCmHInOHZV86-586b2AA-9Db_I=",
+   "trecho": "(March 04 2011) Public school teachers in Wisconsin earned an average of $49,816 in salary plus $25,325 in benefits for a total of $75,141. That's about 16 percent less than the $89,000 claimed by Paul. The $75,141 total compensation figure, of course, is a statewide average. The figures vary across districts, according to tallies from the Department of Public Instruction."
+  },
+  {
+   "title": "Wisconsin Teaching Salaries and Benefits",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJk9Pg4P9gQm-h072t0R0yeqy4doWsKGV6Iih-tQtyXbWcjwUBe3EL2EitNRcQJ-k8Rl3ASy3C2gAesGWrcIc0_aimXEcy5hUDfKZckMyfHJBQfxlluDFZLaEQPJ4p8lR6qmNoz2OosadbhY9GYkwR6OPVvPVc0FIt_-8aNqOxfK7rbyt3DAfgtgr_nkL9iqmNMiI6xc_NDA==",
+   "trecho": "(July 27 2026) Wisconsin teacher salary figures from the Bureau of Labor Statistics show a median annual wage of $61,210 for elementary teachers as of May 2025, with kindergarten, middle, and high school teachers earning similar figures. Beyond the paycheck, Wisconsin teachers build retirement savings through the Wisconsin Retirement System and gain access to district-sponsored health insurance starting in their first year in the classroom."
+  },
+  {
+   "title": "How much do teachers get paid in Wisconsin?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr_vUO2deu6xFjFSPzHjVihsc6Kt0VxDKJpO9J8ahvO-kWxSaELQdngr1aXVsAfHgvLl0CJ7uwJR_XFgr3B0hO2S4ptZ2TJvrc2pPSKV56eWbbPlDRJwFvdbmVGHRUnekKCnxfEVRB5nALhoZS-60FxA8_4qyo6RFEAOufH4V3HzfuMQaYqM-Aqd14hGvxtg==",
+   "trecho": "(July 14 2026) Teachers made between $40,700 and $62,900 per year in 2025, depending on the role. These figures represent the annual median wage for Wisconsin pre-K–12 teachers. Preschool teachers tend to be at the lower end of the range, while high school teachers tend to be at the higher end, based on Bureau of Labor Statistics estimates. The median wage is the midpoint — half of teachers in each role earn more, and half earn less. For comparison, in Wisconsin, the median wage across all occupations was $50,300 in 2025 — about 24% higher than the median preschool teacher wage."
+  },
+  {
+   "title": "Fox Business Network's Eric Bolling says Wisconsin teachers get compensated nearly double those in private sector - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRKlWzkFnYE6hDg37qNIYZk5RyilZs0sUtQp8XUvwL3JgjfyqpI4HlpQ56fHFfkzP9LBIV04rnwte0MLK1AVYYZSsgOCvkHbgdZ6k7EE4aFZmHfvrQpUaFVxBwuF9FPu6NAbn3GW87ySCYwpVavUL3phqsCdjTprTbpVe6iNVIwsy_0rC1j-bXmc3G8xVnGs-YZHfHDbtQBmuO6bYiKahj8rxkJaPdhu5Q",
+   "trecho": "(February 23 2011) Fox Business Network's Eric Bolling stated on February 21, 2011, that in Wisconsin, teachers make $89,000 in salary and benefits, compared to $48,000 for all other workers in the United States. PolitiFact rated this comparison as \"Barely True\" initially, later changing it to \"Mostly False,\" noting that while Bolling's salary figure for teachers was close, his benefits figure was too high, and the comparison to all private sector employees was misleading due to differences in education levels."
+  },
+  {
+   "title": "U.S. Sen. Rand Paul says the average public school teacher in Wisconsin makes $89000 in salary and benefits - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFia-L49ai_s_-RRwSU5L6zQjjONUyl2PGjXkVIPtBRiDl9qfem0C1ZWyK_OYZlIBLak_BGBSNb59_aUv2Yr99VGEfgVakB1wB1bvTzKcbqjJhiFfYqjZX3IlekpbCwNAhWrGB-r-Zj05Di3w27u0Ho2hhGRJuCsd99sVsT9zCsxAOow5h2-SJ3R1mrz29_fpDGux0f-b9UiC9dyze4_PzmRx6oMIiT",
+   "trecho": "(March 04 2011) U.S. Sen. Rand Paul claimed that the average public school teacher in Wisconsin makes $89,000 a year in salary and benefits. PolitiFact rated this statement as \"False,\" clarifying that in 2009-2010, Wisconsin public school teachers earned an average of $49,816 in salary plus $25,325 in benefits, totaling $75,141, which is about 16 percent less than the $89,000 claimed."
+  },
+  {
+   "title": "Wisconsin Teacher Salary and Benefits Guide - Teaching Certification",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVnjZ6uQWCucRMGw3k6JSka6qKPob3VpHDIAJvfghWPT0-3neVkvt-4L_Yuup3iYLYsTX99zT2b2-Tc_qJB3cZpNGWOBUGNdTQoLC88o5NemWo-X5DSnzFQvcccvsb66hyINfwJMksqHXl9zRhyPp2V6F4bjr2JNNuyrGKVcel1HfEzknn977m4G7VILEwrpJmXyfFGlO4qZM=",
+   "trecho": "(July 27 2026) As of May 2025, the median annual wage for Wisconsin teachers ranged from $59,350 for kindergarten teachers to $62,870 for secondary school teachers, according to the Bureau of Labor Statistics. Wisconsin teachers also participate in the Wisconsin Retirement System and have access to district-sponsored health insurance."
+  }
+ ],
+ "busca_ok": true
+}

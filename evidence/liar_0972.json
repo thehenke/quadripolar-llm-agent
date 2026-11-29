@@ -1,0 +1,21 @@
+{
+ "query": "Korean cars United States American cars Korea automotive trade imbalance | Korean cars United States American cars Korea fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The U.S. has long wanted to sell more cars in Asia. Do Asian consumers want them? - Los Angeles Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC1FFB_GrPsSBIuzHg13zpdX8Mj9LzyEn1pgzgb74Vb9a60JrNtd2PH0HUcFZcYdyFVLe0XPQ3yizAuvseZKMsP9pD4kxLvH09fTK9Qv4xXw2OwLNgetAaFLZtO_wOmr4vcy7qjeZzS66mAw938AadoGH70C1yIXoEt1612N3Gip4UpaO7i58hePHUerpJbO53uu4d9eEpoieIawmmWwK_dSBYlcKgjxb0bV9dY57nW3At8CmQ_6GKS0_f0aNJTSI=",
+   "trecho": "In 2000, 570,000 South Korean cars were imported by the U.S., versus just 2,500 in the other direction. Last year, South Korea exported 1.5 million cars to the U.S. to the tune of $37.4 billion, but South Koreans bought just about 47,000 vehicles worth $2.1 billion from the U.S."
+  },
+  {
+   "title": "The Real Reason Why Koreans Won't Buy American Cars (And It's Not Tariffs) - Forbes",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw3bpSKuZAjHMk6bUVvhjutX99gS28zJNkKZ4ASw5UGbeDILK-K85GpoYFhNmVtcajazvN_v9j8nRJsI85xIZvEDeC5PnK5HcC9nDuwbIglqfmL-PZNNsCphSCKc2MX9JHD4bby5wJl-TfucXvKbgstj0m3Zy2ln9uWI_9RoeeEkovaD2m7Imabfh81STc0U18S7uEDZHSMaCH178k-ps4C8e3-39Dloft-u01hsDJkL9usOA4vBAW",
+   "trecho": "The biggest source of America's trade deficit with Korea is the auto sector. The U.S. imports $24 billion more Korean cars than vice versa. It's a staggering 86% of the entire goods trade deficit, according to a press release by the United States Trade Representative."
+  },
+  {
+   "title": "Korean automakers face triple crisis in U.S. market",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbGu-DEoX8lacwSLkQd1XeAQkioQUbmTTx8p_RZaS27bg5TkjXdkXuN2thIZjOV8J1jBM9Vpeb7-cP_egp0Q8YCCEe4bMltgZLBHUO8Q1IkOX9uQQWsX8t1U4uNfTF1EiOWXpD1ljlrn5UO3CvpNQ9RVxtFlFmpUvHX847lraxJX4MHb5-mjJN0Muzog==",
+   "trecho": "While Korean cars, which had zero tariffs under the Korea-U.S. Free Trade Agreement (FTA), have been subject to 25% tariffs since April, Japanese vehicles now face lower tariffs than ours."
+  }
+ ],
+ "busca_ok": true
+}

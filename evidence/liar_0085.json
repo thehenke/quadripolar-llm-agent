@@ -1,0 +1,36 @@
+{
+ "query": "President Obama reproductive health care reform promise campaign | President Obama reproductive health care reform promise fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Planned Parenthood says Obama promised to “put reproductive health care at the center” of health reform - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfeHcWPiMNeBGPlxy3WOqDnEkddMIzd_O8sMHdDcodZ7McUPN66PXDsaQAogw7dfmrisGSHojCH_X9ixK9_3oPKZnsmEJ8DuNvU60MDnfatZ3qvAGsO9KbPP_B4RWyrtXlC4TFzmk2bI8JXJQ2EWMDfVIFkYKk-nsDoYWPzqkmOnfLYHSZOS0tzYXmZdW63tuw8GXF509_Rg-VTvFClEgmpfGHgMojvOmcyDxZa-K",
+   "trecho": "With abortion now a key issue in the debate over health care reform, abortion rights supporters are highlighting President Barack Obama's promise about the issue during the presidential campaign. In an alert to members on Nov. 9, 2009, Planned Parenthood Action Fund said, “President Obama campaigned on a promise to put reproductive health care at the center of his reform plan.”"
+  },
+  {
+   "title": "Obama Breaks Campaign Promise to Sign Abortion Bill Immediately | Fox News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg69BJta_ylq9VNrQzWC4Zu3O6UQnkElVmId_GrSYS3lXAvfvx1wifiA2vWDfw8M3OxmC4Y1AvYjzm-Nv9yBPxgCDKG3yyoOz9FTHRsVsBZCeby8w59el_gZWchEx1iTbmkVmWhEdr3YvHO87R_Y-P5f-_wuqXY6GZylGOI7TuxlcBZL2LbPXUWTBH7rgKf_5gUlXibjK8tpBnuw==",
+   "trecho": "President Obama made clear on Wednesday that a controversial abortion rights law is not among his top priorities, despite a campaign promise that signing the bill would be his first act in office. In his third primetime news conference marking his 100th day as president, Obama said he was more interested in finding ways to reduce the number of unwanted pregnancies, especially teen pregnancies."
+  },
+  {
+   "title": "A New Era for Reproductive Rights",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDMVie6do5SeE2oVrzY9UN1gM7zZDDtKbEYaUdK4GSpMapTjzK2rDv7uSllzFvUuU_Zyc4Q97qm1feWodmWhl93pBLJYlbt4r2IagiZFLfHUQTcM971g3dDjURmjp1yp2jpnUltSRihOElosl6rjaC2nxHR8-ZqikgVfXDwBJsM9g=",
+   "trecho": "The Center for Reproductive Rights congratulates President Barack Obama on his historic inauguration. Center President Nancy Northup issued the following statement:”Today, as the world celebrates the inauguration of Barack Obama as the 44th president of the United States, we look forward to a new and hopeful era for reproductive health and rights."
+  },
+  {
+   "title": "WEEKLY ADDRESS: President Obama Debunks \"Phony Claims\" about Health Reform; Emphasizes Consumer Protections | whitehouse.gov",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4ZwnFJoJUjaUKhlhrEPRCf_soYnRhvNPXoz32hCWFvDANPtYInEkMluxTkGVjado0k0x3q8rCy7dx8_UCYr_bVXLSTthXChrbaGJzJOymDeci_to_zxfuSGRYLoFF-uhcM-ZfBppQOH8Ztv9WlfeU21uWlyY8Mx5BttK-q7WDBFXwNeRV7--ifvUX1OMAgF5THg8rXYB3PCx_WFpsOrlDccfIE20aX2BrKGUu0gbhtDJDa9qciYxsFq2rRG0P4m3taLQ3",
+   "trecho": "(August 22 2009) So today, I want to spend a few minutes debunking some of the more outrageous myths circulating on the internet, on cable TV, and repeated at some town halls across this country. Let's start with the false claim that illegal immigrants will get health insurance under reform. That's not true. Illegal immigrants would not be covered. That idea has never even been on the table. Some are also saying that coverage for abortions would be mandated under reform. Also false. When it comes to the current ban on using tax dollars for abortions, nothing will change under reform."
+  },
+  {
+   "title": "President Obama Lied About ObamaCare Preventing Taxpayer Funded Abortion Services",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtTn875SidKulE2Hwl_Av3XibBYjHstblV24f1_Y0daZJgwnMTJImNeWjNDjuFdA8439IdzBWWI1NRfLIG8OPaXyQqDMIxQDxivJW3VNcWk3e8GDakXzLmb-jEpG33gRhL95-sRduQmirFG3P6_rqJDVhR9aAGjOpBer1vyXqH",
+   "trecho": "(September 16 2014) “President Obama came before Congress and promised the American people that no federal dollars would be used to fund abortions. Today's GAO report proves this promise, and others made in support of ObamaCare, are unequivocally false. Without this 'Presidential Promise,' ObamaCare would likely not have passed the House of Representatives and become the law of the land. While the State of Michigan has taken steps to prevent taxpayers from paying for abortions, it has become abundantly clear that the federal government has failed to do so."
+  },
+  {
+   "title": "Planned Parenthood says Obama promised to “put reproductive health care at the center” of health reform - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkihSUgVF8x-yAILibKdmONrcn_kwA2u7s4qAv--FzLzaxxLnVRSBYFcaKuAAhh9j_Lh_ZbR9EPzcJsGZyX_KriQGbYbp7qb9bTgNH3Ryw2m1t2IoXotqTVWniPuBmnRQSdlf_M2T9AFYromve2-eV5m34N8QfeZYXwF3BLFzaIQeastfgJE1FYHw8LJRHy9LK-cpAsiN6kfGXuVE3GW3W7aceyfG1juFklFjIwz8=",
+   "trecho": "(November 10 2009) Joe Wilson, R-S. C. — was that “one more misunderstanding I wantto cleartupu: Under our plan, no federal dollars will be used to fund abortions, and federal conscience laws will remain in place.” That's a reflection of the sensitivity surrounding the issue. Obama's promise to the abortion rights group during the primary campaign could now be a liability before a broader audience that includes many people opposed to abortion rights. Still, Planned Parenthood is correct that Obama campaigned on a promise that he would put reproductive health care at the center of his reform plan.” After all, he was speaking to . . ."
+  }
+ ],
+ "busca_ok": true
+}

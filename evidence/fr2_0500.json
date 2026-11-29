@@ -1,0 +1,21 @@
+{
+ "query": "fila espera leitos UTI recorde Rio de Janeiro 678 pessoas demanda terapia | fila espera leitos UTI recorde Rio de é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fila de espera por leito de UTI bate recorde de novo no Rio - Gazeta de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWs7meV-Adnb-HRYroILmUWrjLQYb5vXkuVnS5dUVzblxgEY3WJ17FBoKanSzRgjIg37LouR3D_ImOTFrgM8xM5YiPxFLHWEwp-pBlvsKn4zs3ef8OlEmwkmqonRC-hlSsXSKkMYHBPP_5V9PjWtwY5E0OzCTJh7agkFKZf6UcATkfUwAyXLxhjDjFb6uNiivVE6fdMOebn__bNlyM",
+   "trecho": "O estado do Rio de Janeiro registrou, pelo segundo dia seguido, recordes na fila de espera por um leito de UTI (Unidade de Terapia Intensiva). De acordo com dados da Secretaria de Estado de Saúde do Rio de Janeiro (SES), na quarta-feira (24) eram 582 pessoas aguardando uma vaga de terapia intensiva em todo o estado. Na véspera eram 528 pessoas. Há dez dias, em 15 de março, a fila de espera por um leito de UTI tinha 171 pessoas."
+  },
+  {
+   "title": "Fila de espera por leito de UTI bate novo recorde no Rio - Correio Braziliense",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkt_AGwzDw1j3WSJwRET-RE1dUbuLv2WZwZVL2qxwbADTYaDXFOev6FSlJZzENiuNJTctUTZvAfTx4hTFvp-PMWUM4IbYpN7ORxBNaGsZ0Mupke3V9zWkYRjS1oQSyh28rGcwEvFehoy7vFF8hzPuIN9Pthq46u_uvE5ybs0vAbxGUGrzOz7kKRXSUmFYfJND7tcD5_ypO7sQwChllvaGfp_2Rk6W_qvaFeuA_0le4e27EziBk",
+   "trecho": "O estado do Rio de Janeiro registrou, pelo segundo dia seguido, recordes na fila de espera por um leito de UTI. Conforme os dados atuais da Secretaria de Estado de Saúde do Rio de Janeiro (SES), ontem (24) eram 582 pessoas aguardando uma vaga de terapia intensiva em todo o estado. Na véspera eram 528 pessoas. Há dez dias, em 15 de março, a fila de espera por um leito de UTI tinha 171 pessoas."
+  },
+  {
+   "title": "Fila por leito de UTI no estado do Rio tem 710 pessoas, número recorde - O Dia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5saoesAoNMExUQ8HGswFACVrYGpYStI1MKNZ3HVQ1rYGt8s9KJm3LZUDq-SbYPpi65qAMnU3C3ftNEnU4CDqySXAJDO0KUzbCofeCXSIfFzIajq7H1U2GrKDp5NNl7nRMnofwh0ptMrX4KYM21zbX5neNE0aavsUURSM0GnXuUkFFf90X1NrfNGDqG8yjg7-Y8Guxz6LNIGx_9KEmhdc2esLstKIo7t6dAdIfTBpefuhU3kwCjLysaVFvg==",
+   "trecho": "Rio - A fila de pessoas que aguardam por um leito de UTI Covid no estado do Rio bateu um novo recorde. Até este domingo (28), há 710 pacientes aguardando uma vaga de tratamento intensivo na rede pública. Os dados são da Secretaria Estadual de Saúde. O número tem crescido diariamente: eram 634 pessoas na fila na sexta-feira, e 678 no sábado."
+  }
+ ],
+ "busca_ok": true
+}

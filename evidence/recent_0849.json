@@ -1,0 +1,36 @@
+{
+ "query": "PM Paraisópolis entradas saídas operação 174 agentes 61 viaturas drone aeronave cães | PM Paraisópolis entradas saídas operação 174 agentes é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PM cerca entradas e saídas de Paraisópolis, na zona sul de SP, em operação com 174 agentes - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-mGyay3QyJNT7kiArnuWD8Gku8wbYrM7NL6lbz7dvrtLD8M3wA10J1rMokqWjq-tZCf8bN8orRWOksYP1uHDZsbs73npHOE4AxT88PNQQFPJG2EQ-qUQGERY-3W_99EkFJsp3ImgmDgfVS_SWeJneCqPAQeY0Gdkx7GC14dtiIoXQlZJh1iIXMHDTZXVbQ0zr_R6ps4x8PfCG6h0lP4bqG2cTDGQm5IlMA2Bnecnt7_uC6QUP8BlcBXFXqv3QidaDzfcnjf022Gw=",
+   "trecho": "A Polícia Militar cercou as entradas e saídas da favela de Paraisópolis, na zona sul de São Paulo, durante uma operação deflagrada na manhã desta sexta-feira (25). Ao todo, 174 agentes participaram da ação, que prendeu dois homens procurados, sendo um deles pela Justiça do Paraná por roubo. O segundo, por tráfico de drogas. A operação mobilizou 61 viaturas, uma aeronave, um drone e 16 cães."
+  },
+  {
+   "title": "PM cerca Paraisópolis e mobiliza 174 policiais em operação contra o crime organizado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGarP8sKd3Mgx_0RrI6mVPew6M_I98QwXhQRJklQIbkDD6anAxKVrtIlYPSK3QZAEanNLUGE92gbaGw9raHMWmAZm6J2geqNOy47RVZEoFWxP4rRzcqiplZKDYK-TSEAq7WqOUxkGQeOtqIBFeDPLnuvRUu-EjJ7G9imdALf99F8I5ekL3YyxUavllTt9JrvMXieWE4IEpLu-Hidrbqz7Ygzu2SrNKQLdQybvM2v9VGBNSIQ8J-AmFq8xTI",
+   "trecho": "A Polícia Militar (PM) realiza, desde a manhã desta sexta-feira (25), uma operação contra o crime organizado em Paraisópolis, na zona sul de São Paulo (SP). Segundo a corporação, todas as entradas e saídas da comunidade estão cercadas. Ao todo, foram mobilizados 174 policiais, 61 viaturas, uma aeronave, um drone e 16 cães."
+  },
+  {
+   "title": "PM realiza maior operação contra o crime organizado em Paraisópolis - Revista Oeste",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJk4EKm1IN2ty0JFQZ8jNQv-tPVKI7oxWs1tJUME92HlGwJD1FWuA_SA1NoQdXGHisiQUtvzN53jjJS7vlm_VrR9weF9b1vev4x63g575oRmhXNYqVaueg4htRZr8bousrrqPoCuwvGSn0XZmNxlHy49h2xj6M4JU73DJbkzwHf1VLOytOzT7bj7rbzMMEtiG-J5Atne6DGdQJxMzsMg==",
+   "trecho": "A Polícia Militar (PM) realiza, nesta sexta-feira, 25, uma grande operação de combate ao crime organizado na Favela de Paraisópolis, na zona sul de São Paulo. A PM mobilizou 174 policiais, 61 viaturas, uma aeronave, um drone e 16 cães."
+  },
+  {
+   "title": "PM cerca entradas e saídas de Paraisópolis, na zona sul de SP, em operação com 174 agentes - Jornal de Brasília",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXoW0lN2rNFUe6hi7q4TqXjitaNywqq9gS3HiTbDhOs9Tpput8S07WQAGmWoW9CJl_9wlU9joOC3L_9iTPgCrYSc2Tdvnj-PlABd1MdYp1OD0vzIQWyHPKlW9a62Z6RT-rI1tT4VeEG-oagTEenmdKXUmzQFwRDMUP_yjmuBuYGlJsVWt_ieFi3SUF5Zd2PxEC2OkWd5I7lO1jWar5ze3-7lkd5FzdKl5e_I-7BSLMqWMZ0vYZGkcBmSzhyG0_Vh4eCRVjYw==",
+   "trecho": "(September 25 2026) PM cerca entradas e saídas de Paraisópolis, na zona sul de SP, em operação com 174 agentes."
+  },
+  {
+   "title": "Operação da PM contra crime organizado mobiliza 174 agentes em Paraisópolis - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCOfTyniPE_6UjEyRHh2aIBFwPX4dvvbCB8dzXt-fIYcJ4rXC-xUle8zXRlNixyjwvYNuJYVww4SMVM6T0x9lun-RDnX0iYy6bXvOGv5kJW9PpyFRV3JJqyYHzW77dk_xO9SsHIQ==",
+   "trecho": "(September 25 2026) A Polícia Militar mobilizou 174 agentes, 61 viaturas, 16 cães, um drone e um helicóptero em uma operação contra o crime organizado nesta sexta-feira (25), em Paraisópolis, na Zona Sul de São Paulo (SP)."
+  },
+  {
+   "title": "OPERAÇÃO PARAISÓPOLIS • A Polícia Militar (PM) realiza, nesta sexta-feira (25), o que diz ser a maior operação contra o crime organizado da história em Paraisópolis. Todos os 18 acessos da comunidade foram cercados por equipes do 16º Batalhão, da Companhia de Ações Especiais da Região Oeste. Um foragido da Justiça do Paraná foi preso e policiais também apreenderam drogas, um celular, um caderno da contabilidade do crime e munições. O tenente coronel Minosso, responsável pela operação, comenta que foi a primeira vez que foi realizado um fechamento total da comunidade. Além disso, todas as pessoas e veículos passaram por vistorias, com o objetivo de achar indivíduos procurados pela Justiça, apreender objetos ilícitos e recuperar veículos. A operação segue sendo realizada durante todo o dia de sexta-feira (25). #diiac #BandNewsFM Inscreva-se no canal: https://tinyurl.com/inscricaobnfm Entre no nosso site: https://www.band.uol.com.br/bandnews-fm Twitter: http://www.twitter.com/radiobandnewsfm Instagram: http://www.instagram.com/radiobandnewsfm TikTok: https://www.tiktok.com/@bandnewsfm Threads: https://www.threads.net/@radiobandnewsfm Facebook: http://www.facebook.com/radiobandnewsfm.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpisogERDRnqONik2R3-kEi_Rc2tPs7OLXi84XGVy2tmGncmqUD2IKMCqaZGkhpRiUjZTq8Nix2gUtr_AQu8mnUgFsWc30BCyBnUFFX1SFmQYojtai32PCork9vJP0-bs8RtA5_Q==",
+   "trecho": "(September 25 2026) OPERAÇÃO PARAISÓPOLIS • A Polícia Militar (PM) realiza, nesta sexta-feira (25), o que diz ser a maior operação contra o crime organizado da história em Paraisópolis. Todos os 18 acessos da comunidade foram cercados por equipes do 16º Batalhão, da Companhia de Ações Especiais da Região Oeste."
+  }
+ ],
+ "busca_ok": true
+}

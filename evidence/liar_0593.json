@@ -1,0 +1,21 @@
+{
+ "query": "prosecution state Sen Don Balfour cost less 100 excluding salaries | prosecution state Sen Don Balfour cost less fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "PolitiFact: The Roundup - AJC.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQAzUAYiB6WU3nP1ZZwxwlQkEEIBRza8y2xVd5LWCWud_Xzihh5qfZPu6TSIJQvHnVWS2MtjY27Zu9ymlJI6WVDxNy0DxPVKI-qe8a5DmawFrBUtR4BMPjFvicISQnqXviCWgsu6oOwBhS-rtt3UFt4ATsiTZCy0cDnCAAfU0D0uXU4IjiAEKQyU_GFDrlLl9NEdvVTedEcGyKpR0rNkjxOA==",
+   "trecho": "Lauren Kane, a spokeswoman for Georgia Attorney General Sam Olens:The prosecution of state Sen. Don Balfour cost less than $100. Balfour, once chairman of the powerful Senate Rules Committee, stood trial in December on allegations he swindled taxpayers by submitting false state expense reports. He was acquitted after an 18-month investigation and a three-day trial."
+  },
+  {
+   "title": "Verdict out on Balfour case costs - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG49MXxUoB1vd2oEAISR__tKJD8nMp7kSyAekhmQ0BLg-2hh_3TU_v-wu9513J3Y2ocu_sa9zzePp4Did7XV4195XJKysYSXOFZhC0iMfgBc0qqpB5MODKGo1z_pj8t6e5KWYLefmxZ70MhURgVUqH3IkbXHSZGpJNZ1MM_TZDYLKKVsvNkYRAshLR9diF4eTJCn9f3ZjC8",
+   "trecho": "December's trial of state Sen. Don Balfour, R-Snellville, cost taxpayers either a pittance or a pile, depending on whom you ask. ... On the day that the jury verdict came down, Lauren Kane, a spokeswoman for Attorney General Sam Olens, told The Atlanta Journal-Constitution that the Attorney General's Office, as a ballpark figure, spent “less than $100” on the case, not including the salaries of prosecutors."
+  },
+  {
+   "title": "State Sen. Don Balfour cleared of all charges | CL - Creative Loafing",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwJZmck2CPBUbpipLNRZImENrfDdvcuvIBUAygLDz1PQfO6K6hG4ugBELx8q-bZIoHj36zEVAsz4uU53jSqz4b9qg7X9E-MJUmM4vyl8mz-UimqQQNBETwdotU-3eqQ6OjXip7A5o2I_qeFIaWpGLBq1TJ5nP9cOPlCWp-e7tlM8EhmzNHMDPzNRA=",
+   "trecho": "State Sen. Don Balfour, R-Snellville, has been cleared of all charges related to the misuse of his legislative expense account. Jurors this morning found Balfour not guilty on all counts after three full days of listening to the defense and prosecutors present their case."
+  }
+ ],
+ "busca_ok": true
+}

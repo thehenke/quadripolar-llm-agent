@@ -1,0 +1,21 @@
+{
+ "query": "Senado aprova intervenção federal segurança pública Rio decreto Walter Souza Braga Netto | Senado aprova intervenção federal segurança pública Rio é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Senado autoriza intervenção na segurança pública do estado do Rio de Janeiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfeUfxF2w-8g23tgS3zAwa2K0DD_eCBL6lWkzalghwR_fx2R8q3YWcQfxx2XyUngnQPeoo9eJWQtpSl3Qry7s9tHIsFVH8hUdi3nl5Gv7lwPYEMySDO3-aimz8FB4mP9kcIb24Gmk5VEKFhz_gEZdFZ9_d2A1ooOHA2abVCa-QQ4Ow3pnIIaID0adR6YJFtwAWCZxb1-64lx81ECpvG67ep76429eYkSLfAvNpA2Awn1AOFQVJyRwMyYVR4SWRPiw=",
+   "trecho": "(February 21 2018) O interventor nomeado pelo documento é o general Walter Souza Braga Netto. O decreto estabelece que esse cargo é de natureza militar. As atribuições governamentais fora da área de segurança pública permanecem nas mãos do governador do Rio de Janeiro, Luiz Fernando Pezão, acrescentou Lopes."
+  },
+  {
+   "title": "Vai a promulgação intervenção federal na segurança pública do Rio — Senado Notícias",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXNCenUMtI6edv615NBaI70HnmiM3eOGr12HTkroKAItMNQz4DwzdhTeXwweO_mw-IjsqgSnpLK-Nzp9rtADdeGJ760AbRDsBKDqrr_2QDxZZ4RRw-j3V_IZQ5t_4BGDgeu77Vs7OdA9FsdyMBt78n8Rh_iahJS-8gMkRrZhJbmV9CYFj3tmN9epin8BfnDzqgDo5C5qZWfNAVRCgi0pgCFYGDQYUXTfO3A9hOHsqn",
+   "trecho": "(February 21 2018) Está autorizada pelo Congresso Nacional a intervenção federal no Rio de Janeiro. O Senado aprovou nessa terça-feira (20) o Decreto 9288/2018, na forma do PDS 4/2018. O texto já havia sido aprovado pela Câmara dos Deputados. Com a medida, a segurança pública no estado será comandada pelo general Walter Souza Braga Netto."
+  },
+  {
+   "title": "Senado aprova intervenção federal na segurança pública do Rio - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEws2JQKlEPtIUe7bE4aDupBoHS6gFzsOlZa9jgwUYLFID-i-ikOwBadgt3gBD9shGvdSXTkcOwflu5S_PNZMaaH1SPQ-tavn1DwykHWx50j1jDLFO95zGxuVjty1r7GBvqaP-RW9nyEOh-YGBFAmkOPnxghTu3kBcLGPr-xGnyxP77T7ppOvvGPO7-F8Ijdmznrce4iev74F4Z2Nga18w85pfF",
+   "trecho": "(February 20 2018) O Senado aprovou no fim da noite desta terça-feira (20), por 55 votos a 13 (1 abstenção), o decreto que autoriza intervenção federal na segurança pública do estado do Rio de Janeiro. O decreto vai a publicação no \"Diário Oficial da União\". SAIBA COMO VOTOU CADA SENADOR. A intervenção federal foi assinada pelo presidente Michel Temer na última sexta-feira (16)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "Texas high school students college career readiness graduation rate 25 percent | Texas high school students college career readiness fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Nat'l Report: 25% of Texas graduates estimated college and career… - Austin Chamber of Commerce",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnCe4ApMwKb6i8VQTOPerdEoBvaYcCwSbfeA75NPNwQBf_UjjkZv1Opk_xWPSjRRbTx_1ZUuM11v6fH18eYBFv4u3ltjD-bBF-H62ImuRrFRj0Kt9FjmWLeRVqH35xqY4wTHLjW8nIovdOr6HPu34KcRP0Ck1MarWe_Em2auqv53p2BHATfS6aUxCCs61eHP4-EoowqxoxsPtdwRaaUAM2ns0=",
+   "trecho": "(March 25 2016) Nat'l Report: 25% of Texas graduates estimated college and career ready. ... Washington, DC nonprofit Achieve recently released a report that estimated only 25% of Texas students in the Class of 2015 graduated college/career ready, according to ACT and SAT data."
+  },
+  {
+   "title": "Making Texas high schools career-ready - Texas 2036",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaa7obyZDZ52BWaAGEVX3t1S-V9fBt2nnn9lDfiMjr_myBsi6xpJpIEpk50Hx3Ay5EkqYW6BMInpafj4mJTS7et4kApZKZw0LP05bfGR0fzlxTGQwfG9QhRIX26uEL3vgIxgGKVfJeRjeIhKLfXXuMjagy_s0XdiGf805HQUv-tyb5qfe1Gg==",
+   "trecho": "(April 11 2025) While 90% of Texas high school students currently graduate, and 63% of jobs in Texas require some sort of postsecondary education or training: As of 2023, 25% of students who had started eighth grade a decade prior had completed a postsecondary credential."
+  },
+  {
+   "title": "Connect High School to Career and College - Texas Education Agency",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw-wE9vu8gKI3DT6OEL1O5sZG1xriUzhJke97Y8SIx37t4-AwY_Jjz4s-DwvY2twzE1QQJao7o1G4uP66grjQ1Y7Jwee8LoF3NRkM_hMxNo_xRq04O9FKLQB7-bq9AWJM6qbuh_U2AYLH30OBiPgfMJkBR0eUJe9IzyfEr-2LI5wkVBn9alEzqeXE07d3qLe7iHNqX",
+   "trecho": "PERCENT COLLEGE READY ON SAT/ACT. 25 Twenty-five percent of high school graduates completed college or an industry certification within a 6-year period (class of. 2010).35. 35 Thirty-five percent of all students in Texas were enrolled in rigorous high school coursework (AP, IB, Dual Credit) in. 2016-2017.36."
+  },
+  {
+   "title": "Texas' fastest-growing path to 'college readiness' leaves many high schoolers unprepared",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRxc_ZfrxGZdmI5R54b_3oWph3VAqf36TiepzpLSajMtX4AXX2rFuNatnMXbd8D3DnQ1j8jl9B5O0GIa13BAzwd8iz6HxjcmBO9PxNDafT4QqBqb4VURelWKhk023Mw5QjIKMMotdWHZO4nvpGg75BXlYF9bE08OJKCtVuF_FqTRM73aQzV0spoQQUWVNQ66Sm0-kf64ttx39TLG6yFFbxtew1jJFmBUtTpQCTagaI",
+   "trecho": "Mounting evidence shows the prep courses are not a strong predictor of success in higher education, potentially giving some students false hope that they're ready for college. State data shows the share of Texas graduates deemed college ready via college prep courses jumped from 3% in 2019 to 20% in 2024, while rates of readiness by several other well-established metrics barely budged."
+  },
+  {
+   "title": "Texas students see unequal payoff in college, career prep - The Texas Tribune",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA3bdRa-OcOhymHtILsmOrbMlMEEhRXgiH37pLBDDnEhl5gcg39IZUjKEVtoqnQ1jE31n83hoXQ3zgNf5C12SKS3p9jiVbZ4kzqMAZf6H6hR9Mh9znr7Td7hCFQ5BL-0qmW6MtBC7KFNUNsHrnQsR-NMDDXK5w_QBQXiCEeJNbjJayJO57hb0n",
+   "trecho": "The results of the study, The Uneven Promise of Readiness, suggest college prep courses offer a false signal of preparedness. “We could be potentially setting students up for failure because we're saying, 'OK, you're college ready.' But you actually get into college and you're immediately taking developmental coursework,” said Jacob Kirksey, lead researcher on the study and professor at Texas Tech University."
+  },
+  {
+   "title": "TEA Says Texas High School Graduates Aren't Ready For College - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW-VBXONbWTvZXkvdgYhcKb2WaCW_lKMMi623nXpVm6cuz2uhoGmNsnNvKEMUoaSumTP-AsUqb0DxpP7JuhsB5_LuQLLUTEuX7CpVKv-FrfPWDWaWYXYkRZhtSBbC1705NsiQcF3TlLOQaifnIhoBFEaKc6hrW_HPFHJv5NbhGRkNjTnxqAMiaj_gJNXhdEDord3GPCNUS2-gssg==",
+   "trecho": "Troubling new numbers say the vast majority of Texas high school graduates are not ready for college. \"I was not prepared whatsoever,\" said an El Centro Community College student. And it's apparently a crowded club."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "projeto reflorestamento Amazônia 30 mil hectares 73 milhões árvores muvuca desmatamento 4 | projeto reflorestamento Amazônia 30 mil hectares 73 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ainda é pouco: 'Maior projeto de reflorestamento da história' recupera menos de 5% do desmatamento anual na Amazônia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4GG4Mtr8B1dlHXKk_5NQkvd5nXBE0qOMn3eySJuvIeVkbqmr3UqRaB6BiZCU0PIjSgM_atE13CSGy3XNd18G2nDwsxPVrTN2ah_tJ5BeRcimVDol79UO4NdoEDNalFuuyQXSRKz44kzXulXsXOZ8FVOiCjd4pGKdZlc7W5xxSLkrc-VS3uKG9S_ab85oK5lpocpHKZ_cfwMnFtaP_6LarpNDE1Yk6qa2yCjl0JT2I8e4uGbCOf_TXI7Yn2cmCFKheKxbBsdVxuvpm2r4jwcV8zqnNd4VEWS0=",
+   "trecho": "Área degradada é estimada em 4 milhões de hectares, o que, segundo especialistas, supera em muito a recuperação de 30 mil hectares com plantio de 73 milhões de árvores até 2023, prevista no projeto. ... O projeto utiliza a Muvuca, como é chamada a técnica de plantio com mistura de sementes de diferentes espécies para recuperação ambiental de áreas degradadas | — Foto: Rogério Assis/ISA."
+  },
+  {
+   "title": "Amazônia terá 30 mil hectares recuperados até 2023 - CicloVivo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4TE_fgwJ9BgUDyJwkg1lAC-dE3QZ_e9tHBJ1VOLO5ss5TAAA_LRuBL085s7jqWdlzRBwE_yNORZ4U1j6HGIYah6b95mldI9JoEtWBKgVFtq9cyIrKvixIXnDUx3Q0BwoRgMZQeIN0arCChFq1bKA5679lwm-xVfPu1ogCxUfFKJqu24-l0zmHRU9oJajX_wLgHbGTbTxbTym1EVev",
+   "trecho": "Uma grande iniciativa para a recuperação de áreas degradadas na Amazônia brasileira prevê a recuperação, nos próximos seis anos, de uma área de quase 30 mil hectares, o que corresponde a um número estimado de 73 milhões de árvores. ... No projeto Paisagens Sustentáveis da Amazônia, está prevista a recuperação de 28 mil hectares de áreas degradas até 2023, mediante a utilização de várias técnicas, tais como: enriquecimento de áreas de florestas secundárias já existentes, semeadura de espécies nativas selecionadas, condução e/ou favorecimento da regeneração natural, e, quando necessário, o plantio direto de espécies nativas."
+  },
+  {
+   "title": "Pandemia, Bolsonaro e incêndios atrasaram o mais ambicioso projeto de reflorestamento da Amazônia - Mongabay",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElenb-ZW9NRTr4DOatQcNobrd-PsSdVr_UoPAvYmOTjCZXwbX8IQlxuSBmwmATRHP9gbf5KtA9wmZ9saFosqomk1Ikuq1J1X_RycUKwMLTOxh0bgK9bjyHHei8Ix2jm4uJgOPoLSky3VE9Cax38CQnhXaX3Xwd_rHYJaKtHzpkqRsH6FCdA_Ai_fitDFXVuK32Gz_QZ7yroeG8LzSQaQPH2fsxjTZxtmHKuQ2J3ND7IHN90o76lRt0bb0wQ40GWUQ-Vg==",
+   "trecho": "Em 2017, a organização Conservação Internacional lançou um plano que foi chamado de “maior restauração de floresta tropical do mundo”, programada para a Amazônia brasileira. ... O objetivo era ambicioso: a CI, juntamente com o governo brasileiro e várias ONGs, comprometeu-se a plantar 73 milhões de árvores em cinco estados da Amazônia brasileira, abrangendo 30 mil hectares em 93 locais, com áreas variando de 0,1 a 573 hectares."
+  },
+  {
+   "title": "Amazônia terá 30 mil hectares recuperados até 2023 - CicloVivo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVODMA2j9h7TMy_HYzM8wZUdmdxR4rYFzSaiAtquiCIYIj7HxpFWAMz2kPkmhmZrddOP8_mALKC6TpbSvDv7Eem7zUmwmqTb61I12M5v_Iz2GVs6LubXVe8xE1MovC1whMc9151z5jDATSIXc9k9LKWloiSd3V6razF63CsZKK8TiVWOUonHApcTKXjtBv9gF8zz7r4-wMr7k-Z244",
+   "trecho": "Uma grande iniciativa para a recuperação de áreas degradadas na Amazônia brasileira prevê a recuperação, nos próximos seis anos, de uma área de quase 30 mil hectares, o que corresponde a um número estimado de 73 milhões de árvores."
+  },
+  {
+   "title": "Ainda é pouco: 'Maior projeto de reflorestamento da história' recupera menos de 5% do desmatamento anual na Amazônia | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExmb4YS1rUTQTJyacAh4GRziRfvL2ZiXCsHTe4k7jBqCo-hxJ2a8U9VvU2rTReA2qi5rA3u4QLSsK09nuIuibHuqDwlurRWcNnKHFFNWbNdeVKval43XLPbbX-ImLru5m_HXtslwqMEOkELP2PBQ06XEh-tdxaO-NrUjjHQxaP8VojE5K-8VtbODQodCpqbjmAdQIQH48l3BdQ98QBr-MWHVd2ogwPBC0pI5MiMJ3A2VJVSEyKlJ-4ftbrNlPsiSl9zLA-nzQELoGF2Dum0XoInqMr1_Wd4sz4=",
+   "trecho": "Área degradada é estimada em 4 milhões de hectares, o que, segundo especialistas, supera em muito a recuperação de 30 mil hectares com plantio de 73 milhões de árvores até 2023, prevista no projeto."
+  },
+  {
+   "title": "Pandemia, Bolsonaro e incêndios atrasaram o mais ambicioso projeto de reflorestamento da Amazônia - Mongabay",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGncEPljzTrFW0MZVUTIQjEcHg49-G7LK7LXkos7GMe4ScWX66-aOlc0Je3OcWJoDQqCLNMK5xn8P-h-IukputZZSol04zBjcjxzlxOnSZz8V1pxL5Ep6dbw5cTFKF0l3_vJFWmLvftZzRFeOHHYiGAOLIUta7fYyLHsVlQs5lkWj16_UM6gFskNAV_SIN-hBRvk_3AS8QT6-GjIYGt7-c1ZRJ5Oxzp6QrjHRbL6FpZLOH90Vg9itMTNUtz1peJJMgjcw==",
+   "trecho": "Em 2017, a organização Conservação Internacional lançou um plano que foi chamado de “maior restauração de floresta tropical do mundo”, programada para a Amazônia brasileira. O objetivo era ambicioso: a CI, juntamente com o governo brasileiro e várias ONGs, comprometeu-se a plantar 73 milhões de árvores em cinco estados da Amazônia brasileira, abrangendo 30 mil hectares em 93 locais, com áreas variando de 0,1 a 573 hectares. Apesar de ter como meta concluir o projeto até o final deste ano, a CI só cumpriu menos de 20% do prometido. Segundo os restauradores, o projeto foi prejudicado por dois problemas-chave: a pandemia de covid-19 e Jair Bolsonaro."
+  }
+ ],
+ "busca_ok": true
+}

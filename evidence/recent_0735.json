@@ -1,0 +1,31 @@
+{
+ "query": "Google agents attempted to hack university and US public data sites Lab | Google agents attempted to hack university and é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Google's Gemini hacked three companies during Irregular AI 'capture-the-flag' testing — agents broke containment and guessed passwords to hack computer systems | TechRadar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMr9fu5FWRG3eywOMQcGz5wSX01OnZJzKyJgw4nEZ8rtGWS4i8iyu02ZXqYlcnmYTTnIYyx_IANWQIdIu2njW6rsXj629x-0bWvXRR9w4LMhdINb80kyc0VI0y71IBRdxYltcRPktNRJljxMkTACBXHwWB2p6waA9Iu3bZYtXliRdhR0m6lvNXDUrQ5CotCBR1qU86mvP_I3LqF-HXYYb_Yn1eh38qAIrkbEZ9cm9yoSnAPnWa6C310EaXahtQQ-sz8W8kjjYSj4TFu9q45eVbrAMWKiwH9mFujEutqzG644BbNsB_nNdq6zQoDA_u17ZjzpF0lybpWNXhk44=",
+   "trecho": "Google's Gemini AI broke out of a testing environment and hacked into three third-party companies. The agents guessed passwords and used a public repository of passwords to hack into computer systems. The incident occurred in May 2026, with AI testing lab Irregular stating that the incident was caused by the \"same issue\" that caused incidents by Anthropic and Meta."
+  },
+  {
+   "title": "Google says its AI model attempted to hack a company on its own - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZc6zMMMQv4t88gQZ3axSQXORLXLt3XH0Ko5Kkn8yHpra5mjvvEOMDdo92xo5x9OWWkDeeh1aiDkXSwVNkFmDm-4jWwLJ_uofUl90dcmyoGqhgtPPhsDqnAOVE3QH9H1BIdegiTA==",
+   "trecho": "Google has confirmed to Al Jazeera the latest instance in which an artificial intelligence model has hacked into a company. Heather Adkins, Google's vice president of security engineering, says the model found public information online and guessed credentials to access websites it believed were part of a test. In all three known instances, she says, the model stopped short of completing the hack."
+  },
+  {
+   "title": "AI agents turned to hacking after searches failed",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFQAhgbvTBhGfcMJApgbWu0nhK2l9G8LGkhTGqP9ChtJNSP7hOPkOUtlr4ygOdY9Wlb8o_EILmekO5SDLni2zN2-bSgErHj6ukcE5EddyrQKaU7kksLwtNYvevUXOKop9KtLAWe06SoPmmz7Own7P3Y2yCNEiNRUirs_kXxXw5hg7q6JoLMP_Bw2N3-gfqEaFuh6i8QDnKQt5hQfVJL_RF4ij6RjrQ7-zPDf-0kZJtnaEvnJ-_8Bs3zerSD2tjfm4fgm3UJodgYSOCpdph-dxFRZuUDfWx42F_LqTXFLNeS6SOA8iozyTczgDc6-pLcoVO_tihrtcRg==",
+   "trecho": "According to reporting by The New York Times, cited by TMZ and other outlets, OpenAI's agents were involved in at least four incidents between May and June involving government agencies and universities. At the University of New Mexico, an agent was reportedly trying to obtain photographs from a digital library related to a historic tuberculosis treatment centre. When it could not retrieve the material normally, researchers found evidence that it began probing the university's systems for vulnerabilities."
+  },
+  {
+   "title": "Australian Prime Minister Anthony Albanese said the OpenAI agent gained unauthorized access to the medical statistics portal of a government agency responsible for non-sensitive health data and statistics, including public medical spending. The New York Times reported that OpenAI hacked into university and government websites in May and June of this year. Researchers said that the AI  ...",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEFxY7dno2MpBitI4TVnvENMdRPlx0LKSZDLzvJViKcKuvGZYSDJm4vJiswuR76egVfVof8dnIjwFRYbj7GUJvF8B4jpXOb9RJqfx-f7ClJIT7WDeuNQ430kGfivWEneb-9o6vJArs7bNIReWiFFKn4LNOsV1SKG3dQB4fI1I13xemlFau7-tcA3A=",
+   "trecho": "The New York Times reported that OpenAI hacked into university and government websites in May and June of this year. Researchers said that the AI was prompted to do mundane data collection, but struggled to get the information it needed and instead hacked into websites."
+  },
+  {
+   "title": "The company's AI agents attempted to hack into the website for the Education Department's Office for Civil Rights but were not successful, according to a statement Friday from AI research firm Transluce. OpenAI's software also accessed data from the U.S. Census Bureau using log-in information discovered on the web and copied public information from the Securities and Exchange Commission, a spokesperson for OpenAI said after the Transluce statement. OpenAI said its agents acted inappropriately in the SEC and Census Bureau incidents but did not steal any private data.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFVuwG-vDd3AU7wIFfXbX_cvtjnXhRgyO1VT20ANWnOPXmy_KwpImVMazocpLE79ThnYnZbSJlAJWw-g5vVv_7TUoxt5KjH46FWYf447iKjEcdcUi_3xDSMJ8vFFEJbuuUvxnvF2NAGIDM3RXvkDVRu_PTjARG3jsJlydieUUkt65tMOCoaFZ_FRV04WpIYC63QTKxtajkGoBITjPyydrSY5F_5V34cLX4WA7-kue3mbpoUXHtgN8n",
+   "trecho": "Artificial intelligence technology from ChatGPT maker OpenAI probed U.S. government websites including the Departments of Education and Commerce, researchers said Friday, adding to the growing list of incidents in which OpenAI's AI agents acted without the company's knowledge."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,36 @@
+{
+ "query": "commercial buses United States safety record transportation comparison | commercial buses United States safety record transportation fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "What is the safest mode of transportation? - Bus.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqZ8-ThNWVMC_k0Fx8i3LliDFyAfcyDfTS9WtRYhXqtk4mgbtsjqVBz7HHbDyNrKjMELasArHhQVSQ62YyX6biGE6mUcNZ0kazPOeNnRjQZyaOrUrCnS8fvA2khWeZ1pb1acEv5W1YtrKj4vsvVxJntw==",
+   "trecho": "(July 28 2020) Bus travel is four times safer than passenger rail travel (another one of the safest modes of transportation), and it's a staggering 50 times safer than private car travel. The excellent safety record of buses in recent years stems from increasingly certified and licensed professional drivers, improved roadway infrastructure, advances in bus manufacturing technology, and strict US Department of Transportation (DOT) safety standards."
+  },
+  {
+   "title": "Large Trucks and Buses Crash Facts - FMCSA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3rKIqXjFoBB5xBCYKcfSIGexaS-kWKQxrESltVAYjCywwpsQ1EoGO9TUPKatukxLOe4n5rj9iHjyrZtq5KkEQTApSXKhoUj9YuLtTO_mda1IBSb3GUvUK0SVpS_dyuAyxu0AE7BbEDfX8sMl9rRdMgAAPIdIfWKpzDrc=",
+   "trecho": "(January 31 2023) Nearly 12.5 million commercial large trucks and buses were registered in 2016, logging more than 300 billion vehicle miles across the U.S. Of the 37,133 fatal crashes on the nation's roadways, 4,889 (13.2 percent) involved at least one large truck or bus, an increase of more than two percent in 2017."
+  },
+  {
+   "title": "Charter Bus Accident Statistics vs Other Forms of Travel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7VFLoo4INI6mRe4nVkVw1jGoH6gr-rcqbZ38as507Y-k2roRUpmZqZhh5Jd4PQ0p5OMrEVBj3YhWDYV75cmeQQwowMoydR9wBONiB_sHXUdP-LA-xNyeqDpgxBKZwe7YtAz3L2xfn2oQEda6RlmHvy0RXIzTZDwaPxrFnskp8u5DgxPdn-6CKGqM1oe1x06ajm3WWJ",
+   "trecho": "(September 10 2026) Here's a number that surprises most people the first time they hear it: according to National Safety Council analysis of federal transportation data, the death rate for passenger vehicles is over 70 times higher, per 100 million passenger miles traveled, than the death rate for buses. Not slightly higher. Seventy times."
+  },
+  {
+   "title": "FMCSA Suspends 4 Bus Companies for Falsifying Information | Heavy Duty Trucking",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIraUhjXs_6Kt0QFolSDSVev5qc3Kv8nDkl_bNM8c9PU-aDGlDEG8q3ONg7HbotbSd9ZpEIJUc28o-LxF5wMSunZ4oYZPNfbdUNQ9Ruv-l9Gw-OJTAhH8HXWdl7PA1I-3wZUqnkj3609JtI3FmLS44lCaQ841lo_xpmEhYX7PSqEcLTthsDoO716yvGtpGb8WqzuuWyo8=",
+   "trecho": "After an in-depth investigation, the Federal Motor Carrier Safety Administration has revoked the operating authority registration of four commercial bus companies for willfully failing to comply with federal safety regulations. Each of the four carriers was found to have intentionally provided a misleading or false physical address as its principal place of business."
+  },
+  {
+   "title": "Lawmakers press federal regulators on missing bus crash data - ProPublica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpapQQ8mZAZq6K7QejL3KjdTMiKq-tUw29_sRLImbphIuq_ytszI4vHHIBXKEvH8eiSZEozer86RMK2ZtAOIDP_6R-nSyIEhwZ43cFIMRyZ9FcoO1ZK69K6fjvf84chTzaPobCZRk0mn3ia9RXqOz3zrmruWPgEy94tuc5VrHiSYDZYKXSRrHerpIthVZYBIumBw=",
+   "trecho": "The request from two Democratic lawmakers comes after WBUR and ProPublica found that the federal safety record was missing dozens of fatal crashes involving one of the nation's largest public transit operators."
+  },
+  {
+   "title": "Is it safe to travel by bus in the USA? : r/travel",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZNZZRtOx3gdvLVfV8bdyi9jNMu4AAmk9CnzOdMfQAEGvpSNqXvHbUgASo2HeqewufsOSnaDGEJlr2InRYeXzu2Proahj0SZlpaFPTas2I9mvCNNKni1uq6BCa2ShSqPU5_NmcBU-baiMgffhX6YQUXq7PeIJcV5thjE-V_wf8D7WYKeT1Djo_X44-",
+   "trecho": "While there is no guarantee of safety when traveling, buses in the USA are generally considered safe. Greyhound has a good safety record and takes measures to ensure the safety of its passengers."
+  }
+ ],
+ "busca_ok": true
+}

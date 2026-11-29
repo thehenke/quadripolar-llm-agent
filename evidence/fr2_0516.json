@@ -1,0 +1,21 @@
+{
+ "query": "Três dias antes colapso Manaus White Martins pediu apoio logístico Ministério Saúde | Três dias antes colapso Manaus White Martins é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "White Martins pediu ajuda ao MS três dias antes de faltar oxigênio em Manaus",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3XyhKMiQyAkJZe_C6gNJDsLlW9qd_Hw3mlLwZk8JI6G0EsSr2zpTJvRM0CGxO9jkYEnyeumhhuCSjyahiwPABRmjxjO6CowKVFgjhkiAZl0qqdFB1NiNBzfIsnhhfgpcTB0nLshE_AIUZvvuZlCIUUuW1V7l5FquaDfInUWCirHTgMvboqJYyXmxrqmqMSrd2muzA7X-XM5lF7PKqbE-HjTOb-70=",
+   "trecho": "BRASÍLIA – Um email enviado pela White Martins ao Ministério da Saúde, obtido pela Folha de S.Paulo, mostra que a empresa pediu “apoio logístico imediato” para transportar 350 cilindros de oxigênio gasoso, 28 tanques de oxigênio líquido, 7 isotanques e 11 carretas com o insumo a Manaus. O pedido foi direcionado a dois coronéis do ministério e acabou não sendo atendido a tempo. Três dias depois, o oxigênio se esgotou nos hospitais e pacientes morreram asfixiados."
+  },
+  {
+   "title": "Antes do colapso em Manaus, empresa solicitou transporte de oxigênio - Estado de Minas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwlOrFntRIgR2FF8qN4pffqll0RJwC-iEVhwizdQPeM3TzAwKKzmnh-Twr9yra_yZc9n0-bh5Kc77blgGTxehv9vzowsn144J-z8W0_bnE-J9b7bDeQ8K5WZexSxgqufY8XRnWX4_tPo6Oikg7kTlXfoLjYQKJznc9eY_WBNPpBS0Vj3HoF5P2VYfrp-uYZSPSif05CLXuP7yjbDBmtaF3Jb52BuQqg6Wqp_Yw9wsnn_DY51n7BO_nTYEacKd-3IRE9uR8LOeSkgAeLOUg6xarEy4uVA==",
+   "trecho": "Em e-mail enviado ao Ministério da Saúde três dias antes da crise de desabastecimento de oxigênio no Amazonas, White Martins pediu apoio logístico imediato."
+  },
+  {
+   "title": "Empresa pediu apoio ao Ministério da Saúde para envio de oxigênio três dias antes do colapso em Manaus - Bnews",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHinlZAKMhXkbvTlYjzx8y0JpT5ES78b-Z9FKU9xGI9e10M68A4fIPf59kHffAN_xOj8MFPKWs_nupyZiMONFYFvG5iSdaeuQOG77eDY7FWLyhGgzZVz3KiSZj756f5j6Oc0yQ3AROgUzzaZ3gTPT4m6FmTnhn70VrEkDWDNnwC-N7L2n1mEOphoNBHj9x4MLXX3pUXw_uGHqfRR4AIyrrNMvd8haahIloiGWtLfA2NlVoPgJmLlYAZCuoJYtk5nFnUZnFoBM9sBZaKtU6v4jzVEonUNqf2cqRo80bK0hzIaw==",
+   "trecho": "Três dias antes do colapso em Manaus devido à falta de oxigênio para pacientes com o coronavírus, a empresa que fornece o produto, a White Martins, enviou um e-mail solicitando apoio logístico ao Ministério da Saúde para envio do insumo."
+  }
+ ],
+ "busca_ok": true
+}

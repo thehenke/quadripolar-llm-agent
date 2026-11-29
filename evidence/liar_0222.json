@@ -1,0 +1,21 @@
+{
+ "query": "U S airports long term federal investment urgent top 25 global airports | U S airports long term federal investment fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Checked Facts: Airports Are Not Taxpayer Funded - Airports Council International - North America",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFboA7GZXYIXKnjsoOcH0kbo7r7qSekuRtMKmAZ58XD1YgoYHu0Vp8Q80FLpzFueVvne5wyXmGr4e9RL-WZtiW0BXs-pahb0bwWCMtW_BrRpW97giAVdpHxJIPXBbm4u-reszVB7Y6QxvkHsZh7gDj7VtdBfwwajVDHxA_ysZ-OCBGkevDJUw2PsDHb9hydTDxa",
+   "trecho": "(April 15 2019) It is common misconception that airports are funded with taxpayer dollars. In reality, infrastructure projects at airports in the United States are funded through three key mechanisms: federal grants through the FAA's Airport Improvement Program (AIP), the Passenger Facility Charge (PFC) local user fee, and tenant rents and fees. No matter how many times the airlines repeat it, the PFC is not tax."
+  },
+  {
+   "title": "Airports Council International - North America",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEucrW3_3FJQT5pTqKehsMibIGOBD5bajXTiX7AeB79HcQPZchENnkWHH_y1oD5gCjD-n8hMLaF0G-xZG1V1KGBKzHE74ir1-MVVshyK_4kJ1bVT7g8gPzzPW46iWXiOgmgj_VP584FhO9tmpOMpFwLswZQHvpU7ug7HMF6nY8jQk0-OzsGtHDEn4EEMBPJUF9wrIqnFwUjaXqYYdt4",
+   "trecho": "PFCs are a classic user fee – paid only by those who use the airport and spent only on FAA-eligible projects at that airport. While Congress has set a PFC cap, the federal government does not collect PFCs, nor does the federal government spend PFC dollars. As such, PFCs represent the passengers' direct investment in airport infrastructure. The highly-respected and non-partisan Congressional Research Service (CRS) agrees. In a January 2015 report CRS accurately describes the PFC as “a state, local, or port authority fee, not a federally imposed tax deposited into the Treasury.”"
+  },
+  {
+   "title": "Airport Privatization: Issues and Options for Congress",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcx1KP5pbXtqiMf321NWvdatoLHc1wzI8_bPzSIPNWIaeZtKONl7K2E_mAhUSR8DZrdLMCX2kVh8aFlal0XAhtXYB618G_u2xPZxU8tP0BF4DYVPjI-NCvKkOAx-llKpxvg7rVZUlM9xIpl9aP",
+   "trecho": "(July 22 2026) Almost all commercial service airports in the United States are owned by local and state governments or by public entities such as airport authorities or multipurpose port authorities. These airports are included in a biannual Federal Aviation Administration (FAA) publication, the National Plan of Integrated Airport Systems (NPIAS), and are eligible to receive federal Airport Improvement Program (AIP) grants (see Appendix for a list of airport definitions)."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "safra recorde agropecuária PIB primeiro trimestre 2017 crescimento 13 4 economia brasileira | safra recorde agropecuária PIB primeiro trimestre 2017 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Safra recorde reanima a economia e salva o PIB do 1º trimestre - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwy0L8gy-TCtKmh2h-laBt29CcSF_0cC42khGUjFOB1NzqNA9Ja5KdiFF6xjt5ha1OfWbPx1eTrYdMSljTY7I8E6EWIjaKmvgUC_FXaKEn8nkqwmOJqxy9uAL5-WtT08FovWT-sFNU7GT0tiyyJvEnKrLSRxWemqv-buSPR9FE5pKu-n81Ry3F23kjkk7QunyyFQ65ubgPQvAxmf1uQEKXVeVv-m3BHTH3q5VGHbMo2JJXVAZoK1pPeg==",
+   "trecho": "(June 01 2017) Nos três primeiros meses de 2017, a safra recorde cumpriu a promessa de tirar a economia de um ciclo de oito trimestres seguidos de queda, enquanto a indústria cresceu abaixo do esperado e serviços estagnou. O PIB da agropecuária cresceu 13,4% no primeiro trimestre, o maior alta em mais de 20 anos. Esse avançou puxou a alta de 1% da economia brasileira no primeiro trimestre."
+  },
+  {
+   "title": "Agropecuária é destaque no crescimento do PIB de 2017 - FUNDAÇÃO ROGE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqWl-N4Nm7dZz67UK3tSTBAxc2TYjUKLDWm3zhk6dFDxLy4jNSIft51DdJ6HJad8RI3xpTqsS9wZQVzyPNRMTjNnkAcz3fN3nlR3RGIH4IIGxocLVrXhly3fV0k_w8GtfH2QLjr_CFc-UZGe2CiM0Aqnyy1O4AQ2Hj7fNzVZKbvq018OBztwKZamSdrXnIDIDPuf3N2hK4NZWZfETvNg==",
+   "trecho": "(June 01 2017) A economia brasileira voltou a crescer após oito trimestres seguidos de queda. Nos três primeiros meses de 2017, o Produto Interno Bruto (PIB) avançou 1,0% em relação ao 4º trimestre do ano passado, segundo dados divulgados nesta quinta-feira (1º) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). A agropecuária registrou a maior expansão em mais de 20 anos e foi destaque entre os setores calculados pelo IBGE, com salto de 13,4% em relação ao trimestre imediatamente anterior. A safra recorde de grãos ajudou a impulsionar o resultado."
+  },
+  {
+   "title": "Safra recorde na agricultura puxa crescimento do PIB em 2017 - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZpK1fLuFfyJTZg8Yt0Oma70vOAYZNepsIhB53Jf-GF_9gav0JTmXaiUNlObD_UnjBPk5xztGsfskXEBIGcnVudIsuo21SGvST9JPQ9pgXAOqOqbFuqbu9xlgHIq3WGgFDmhvXcUIu_tF0zIkNwf9TWNS4eeLkOco4NtRft26lAbf7nGsbJwFvL5gnhhAYfYmcPAXDDwTqxAoidhgY",
+   "trecho": "(March 01 2018) Em 2017, o Produto Interno Bruto (PIB) do Brasil registrou crescimento de 1,0%, atingindo R$ 6,6 trilhões. Os dados divulgados hoje pelo Instituto Brasileiro de Geografia e Estatística (IBGE) mostram que esse resultado foi impulsionado pelo desempenho da agricultura, que registrou crescimento de 13% no ano passado. “Apesar do peso relativo menor, a safra recorde representou a principal contribuição para o resultado positivo do PIB no ano”, explica, em nota, a coordenadora de Contas Nacionais do IBGE, Rebeca Palis."
+  }
+ ],
+ "busca_ok": true
+}

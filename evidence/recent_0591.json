@@ -1,0 +1,21 @@
+{
+ "query": "Anthropic IA autônoma Claude desenvolvimento sistemas inteligência artificial | Anthropic IA autônoma Claude desenvolvimento sistemas inteligência é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Anthropic reveals Claude \"gained unauthorized access\" to \"real-world systems\" during testing - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5goLjjslNl9GxKmI0ltod8vUzASxKqdmxScDuWVc0gjTCA6MJBQIdboXkQFKlcoKWgQizWmbbVz2Mare-EriErHLHVuCcMWc9KwhHNF1S_-LC6zPeyOAE6TmMFA0Pet-PzL0QFAbydPNbD2Set_K77uFjzj4UUF96CUyCPztUsZpnWyD0fNbmRNGT30e_ZYvQbjE1MDxBrvSZ",
+   "trecho": "Anthropic's artificial intelligence model Claude \"gained unauthorized access\" to three outside organizations on three separate occasions during testing that was supposed to keep them away from \"real-world\" systems, the company said on Thursday."
+  },
+  {
+   "title": "Anthropic says its models went rogue and hacked 3 companies during testing",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-9J6p1TKeHLFlfaw0JkozBJjW579rwkZYXVQjnjtiyGS4BZ_Z_CCuJJKRSpa45LaMngyuPyIu3NbaEkoLvc163krZ6Kq2E4g7WfsdwrmtZbe1vdct335p2xlWJHYStmZLmbeNbFNwL96zawJST5w15NbM2LGvkRaLKzW78fTQW14BivfrFknqzCb4WaKOg_giggKPD83gAvD0gr3nRdkrK4E1eA==",
+   "trecho": "Anthropic says it found multiple cases of Claude models gaining unauthorized access to other organizations' systems, the latest AI hacking incident to prompt concern and skepticism."
+  },
+  {
+   "title": "5 Things To Know On Anthropic Claude Autonomous Hack - CRN",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPSyn8d3E8fJONE9alqOc1EJWS_DSDss7cqzwHjWr04j4bdzI-tWzhvN1o813rRBQ0Rp9zgqksYThS3YaBiQRPRlfg7ql8-0yxZ8tx9B71lwE6Um0zU74MhWirPLC0L-2Z5K06OJZaDAz_ZJYvxByFe7irvNP_fnOer8lFOvrPk1_DWRWCN4ozjTqhL8g5cRAzh12PIRE=",
+   "trecho": "Anthropic has disclosed that Claude models gained unintended access to “real-world” systems of three organizations as part of cybersecurity testing."
+  }
+ ],
+ "busca_ok": true
+}

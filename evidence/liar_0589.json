@@ -1,0 +1,20 @@
+{
+ "query": "gun bill Senate universal registration firearms owners",
+ "sources": [
+  {
+   "title": "Iniquity in the Golden State: Annual Registration of Firearms Proposed in California Senate",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE61mDxoesBjoCA9mEeJQkm3Eda90gB3qmIrTSxoKENf7XJxa7a_Nd416h9FWE1Zh1qJTLfMnfOGnx07TJjzGvuIOsOlcJXdue3lkPMbiUDv0bTBeThSEHAsC31dRiJ0WErWP7IyZuVv9RcRolRB20XnPXXXDZGF6O562RmV77mPoMoTccKAa7cf5jmoc5j9CD4ZLQtI7AhG-y2qH_zqIsucXBDFMtGGqAvHCFARWaksmz34KUCVo10Rr7i7mnD4w==",
+   "trecho": "Earlier this month, California Senator Anthony Portantino filed Senate Bill 1160 – Annual Firearms Registration. SB1160 would require exactly what its title says: registration of every firearm owned by Californians. This misguided and unnecessary legislation would impose additional burdensome requirements and costs on legal gun owners, while doing nothing to enhance public safety."
+  },
+  {
+   "title": "About S 42 and H.R. 8 - NRA-ILA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-_Aq4T0AeCapWYbAcMzZibwS4iCru5V_Jx0np8VtuVBLlPwa6OCe8WBkOXqsMr-jWQG_PzlU9RV7Jt87BEufYT5hwH24kxBhGrWI78pAS_H-BETQS3xXPMd080JDkJm8aR_QPD_n0o2UwrorhfeX_qsfu1a8LWBd1fPiOG2zRHxFeHF120ApR8OkmEpmd8s0muvo5eMtgaq5vyJon25XSvg==",
+   "trecho": "On March 1, two bills were introduced in Congress to impose so-called \"universal\" background checks. The bill, H.R. 8, is being misleadingly described as simply requiring background checks on all sales of firearms, but this is just a small part of what these overbroad pieces of legislation would do. ... The record-keeping burdens on the dealer would be considerable, and the records generated could form the basis for a later registry not just of those who own firearms, but those who merely took possession of one, for any purpose or length of time."
+  },
+  {
+   "title": "Federal Legislators Introduce Measure To Safeguard Against Firearm Registration",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlqS-WDT8hLS4xLNlQhHK1BLvAj1krDAtmz4bp4ro_a0hfdTqirRXC5QPY-3kJh1YTOe2flLk-FlDyJofhKQUD47M2fPa1hbml84koxgTY7JPOpE03a6zyrwRUOiZa7sjvR10u8IWCvDkdr3GJFZanGumD63xvJ5hmRdssgwYejPcjqoYxRZrIW6ub8BgHAJFuYHXE8TgINDXRLL-rt6V1Tyj5ut9dbsE==",
+   "trecho": "On February 25, U.S. Sen. Cindy Hyde-Smith, R-Mississippi, and U.S. Rep. Paul Gosar, R-Arizona, reintroduced S 3916, the Gun-owner Registration Information Protection (GRIP) Act. The measure would clarify existing law prohibiting states or local entities from using federal funds to store or disclose sensitive, personal information related to the legal ownership or possession of firearms."
+  }
+ ]
+}

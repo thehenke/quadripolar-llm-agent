@@ -1,0 +1,36 @@
+{
+ "query": "workplaces allow firearms murder risk likelihood prohibited workplaces | workplaces allow firearms murder risk likelihood prohibited fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Homicides three times as likely in workplaces that permit weapons, study shows",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGYGhlT7tt8gO8N_9kCu6hmtgT7tqhVEyQj7rdvxEQEOuLIkrBS7hO4PQz612JeGmvzb8bk6NoDru2LXasURaO7j9x53VKgo9lEWPjEwNBEmvDp2OohY-yd56fYSc8m0Diu2kBmHL5-Og=",
+   "trecho": "Homicides among workers are three times as likely in workplaces that permit weapons as in those in which all weapons are prohibited, a new University of North Carolina at Chapel Hill study shows. That risk roughly doubles when the weapons allowed are guns, researchers found."
+  },
+  {
+   "title": "Workplace Violence - National Safety Council",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIr_QGDiVhrhnXNvJLC3lXQar3fqFmDrlI3eocgqZ7RiZnC941ZjueWA95JFYubEVz2MLDUk2Qmz0IjdvFw6IxFddRB4LjDZEGWQPpVZ4VSdGHPpc_6gYHZIDRI04KVMRtwCCp3TEalDpx1WvHFsbIp-A9ZC6FN8dpD5AuPrhUflw3zHVif9Z-YFj0a__51zPFRd9pDg=",
+   "trecho": "A study found that the risk of a worker being killed at work was substantially higher in workplaces where employer policy allowed workers to keep firearms. Additionally, a study that analyzed workplace homicides in all 50 states from 1992 to 2017 found that the average effect of having a right-to-carry law was associated with a 29% higher rate of firearm workplace homicide."
+  },
+  {
+   "title": "Policies Allowing Firearms in the Workplace May Increase Risk of Homicide",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEQFRrYtqaJLSGH5-EgThwpPbB9q1CgxwD_7J_XUQeOerbKGSDrtayh3sEbCrkSoJ7F9iR0-S8v4cQZgubpi92V9JTvrRHvUZcHicOafTBijRSRLrHEwKMrx5aXlyaog2fT_KFdaSDcfnL6w=",
+   "trecho": "Workplaces where guns were permitted were about 5 times as likely to experience a homicide as those where all weapons were prohibited (adjusted odds ratio=4.81; 95% confidence interval=1.70, 13.65). The findings suggest that policies allowing guns in the workplace might increase workers' risk of homicide."
+  },
+  {
+   "title": "US workers who carry guns are more likely to be killed on the job - PMC - NIH",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG97-SX8u4jTQYdfHzyURVKR2VcMbkppqjGjprRorSYEfzhOrErYMj3BXSterXmjz7EMFOdQAQ30M3QDsP4R380ppamrwTrA-XIfHY8mCiqR_iDuh_dgPHfl_7-zGNL1ACYpp2-ln11vQLxYA==",
+   "trecho": "Workers in petrol stations, grocery stores, and other locations who take weapons with them to work are three to seven times as likely to be murdered at work than workers in equivalent jobs in which weapons are prohibited, a study has found (American Journal of Public Health 2005;95: 6-815623850). Although some Americans keep guns for protection, having a gun at work may increase the risk of becoming a victim of violence."
+  },
+  {
+   "title": "Employer Policies Toward Guns and the Risk of Homicide in the Workplace - PMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0e7pove1CXJFzufO-Q7YaI3RrVRE8KzR_tCUBP52KbSPRBUEI7IRU0MKZArnotUAqGGCPoCKSF53cfNlqK2rzlze3CkDV7I6FpR3674nxNkhiz3e5wp3blzUbcJJNqDzCzZdLQ6_QHtuGmCU==",
+   "trecho": "Workplace where policies allowed guns were about 5 times as likely to experience a homicide as those where all weapons were prohibited. The findings suggest that policies allowing guns in the workplace might increase workers' risk of homicide."
+  },
+  {
+   "title": "Permitting workers to carry weapons ups the chance that they will be killed - EurekAlert!",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLyeAu5xnIcrDmsiBpLqG-wxLZYcwEDHnXEaCy-uQKEd3dDVih74u_YDvXaUlruCTlHf94A0EXMq14G44lfET0Te7MpzN-Wb2X5A0-fRA4G3x2VExC1GBGJDsXAlUZjMhN8mXPhkwSdu40",
+   "trecho": "Homicides among workers are three times as likely in workplaces that permit weapons as in those in which all weapons are prohibited, a new University of North Carolina at Chapel Hill study shows. That risk roughly doubles when the weapons allowed are guns, researchers found."
+  }
+ ],
+ "busca_ok": true
+}

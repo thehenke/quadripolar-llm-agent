@@ -1,0 +1,21 @@
+{
+ "query": "Suspeito tentar estuprar menino Guarujá SP queimaduras Secretaria Segurança | Suspeito tentar estuprar menino Guarujá SP queimaduras é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "PRESO ABUSO CONTRA MENINO DE 11 ANOS ,MORRE APÓS APRESENTAR QUEIMADURAS E SINAIS DE AGRESSÃO NA PRISÃO - ACG News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK-diApCJg_pZDVo278rZvBDD8JhhfGWejPrMbOiTheFzeOQ8b554a1XT_engTeRH9MHX7poHuUkQ_0b4sK6I8BCqQxT0J_Zie2k63lwsTIClKUcuS-Ag1GGdNvUCNLE_uSZiA8oFUft46_0Ymy-RE_3mPvsp47ATWabuxjyXkBM1DYNGTD0mifOxuUq81qPG903yCN1tPFyy0hPgNGXhBQfRrZ5bvVm2m4Ap0SbB-CRZM0w9fUJ1YkMtArADvi-PIFXX7",
+   "trecho": "Um homem de 53 anos que estava preso sob suspeita de tentar estuprar um menino de 11 anos no Guarujá, no litoral de São Paulo, morreu após apresentar queimaduras, sinais de agressões e graves complicações de saúde. O caso agora também é investigado pelas autoridades para esclarecer o que teria acontecido durante o período em que ele permaneceu sob custódia do sistema prisional."
+  },
+  {
+   "title": "Homem preso por abusar de criança em praia de Guarujá morre com lesões e queimaduras na UTI de hospital",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCp-DkiAubOIT5M3DdKr6SPRP8NB80sD-TizEgttrgVlrakBxFjw8J4G4JxJNPCyUMogf67pthFW5kNFAtzIW2oZO10ELJie_3tbHQhCE_TCW8SlgzmjsBFSneCS8WKA8P5XS5VGn64rlssNHp9L-L8kJNw2ir_1wEjqlHVjSK1SdqLJip6qg7fpVUroet3Kv_IK-9mMFs7RHmZkxslBy_x9txPN3t_zcbWi87t-fyB-7UKFnz0cLlFjHE7QWYZxYT4mCnpYWTu4d2dlVtl1VdGLNumNIWoXlS",
+   "trecho": "Joselito Vitor dos Santos, de 53 anos, passou mal três dias após ser levado ao presídio e morreu no último dia 19, em uma UTI na Capital. A Secretaria de Administração Penitenciária (SAP) informou que o detento já apresentava lesões e queimaduras quando deu entrada no Centro de Detenção Provisória (CDP) I de Pinheiros."
+  },
+  {
+   "title": "Secretaria de Segurança disse que homem estava ferido quando foi preso · Ele passou mal três dias após a detenção e ficou internado em hospital por uma semana.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBWqjbOKlYlAiFPP4q_rYljd9fw3_213LA8dGO5jzxKD1Mg_z3Oy3MzcK2bsFW8nSS7oOMO27gcImPSmN-kaSBsE-uBWaUKTPwDiNMU-_6XZlRwocoIyWK2vkzXnBDWRBkMTRBH1CyEZQAjpTXcBUregAisUdeJDvQjthLSGow33sxL8y3ccMSGzFjzT6kwdBouwCu66Le4oAz1ytOzjqjyTRL-oU6_scur7LixZGKVdifEszvQZlGoXV023YJZwc=",
+   "trecho": "A Secretaria de Segurança disse que o homem estava ferido quando foi preso. Ele passou mal três dias após a detenção e ficou internado em hospital por uma semana."
+  }
+ ],
+ "busca_ok": true
+}

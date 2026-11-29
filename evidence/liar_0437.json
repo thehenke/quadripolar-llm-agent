@@ -1,0 +1,31 @@
+{
+ "query": "Kasichs budget increases Ohio state spending 50 5 billion to 55 6 | Kasichs budget increases Ohio state spending 50 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "State Rep. Armond Budish says Kasich's budget amounts to Ohio's second largest spending increase - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdYfLscOm1rrGEZeAcI8T3Wvex8e6zyfX65pZYYgrjL2UtwCp2E64kvsyrXGr1QnMdR9347ZTIAPxk-MUgWG2QvyUptc2IzKm0UTwUSmgWilWX3ltDQLWQlIwUGGAQ7GuvZwZK4W-VffHEpR6_io5blFMtxBfG3MO_c-Ecr_1mkBKcR8lD0ePPoxA__Z4hdfcijeghge7j8trDD0HV2H1jxNyRGBPnx68tvg==",
+   "trecho": "Kasich's budget increases state spending from $50.5 billion to $55.6 billion. This is the second largest, two-year spending increase in Ohio history."
+  },
+  {
+   "title": "Gov. Kasich Signs Sweeping Ohio Budget Moments Before Deadline | Fox News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtomwwy13Aj8uca5VjSqD6prdpFcY4w25j7Ha3gwdqCSprIhcX9jhLNGzzSSCU_cTp7xdpIiMqzrhsouvUwEaONoess9DDIuHvpQVAWM68iYT5RMTFHCC8R_N1cYeTwWjHxr_fFSuONfWiKLHTZelD_Wvqg1FVbTLLUAaHAhWGHohQtDc7e6CqdYSbKy0vlYnCjEvoMCovSiQ==",
+   "trecho": "COLUMBUS, Ohio -- Just hours before a midnight Thursday deadline, Ohio Gov. John Kasich signed into law a nearly $56 billion state budget that contains broad policy changes for the state, after vetoing a provision that would have given the state first dibs on repurchasing state prisons sold to private developers."
+  },
+  {
+   "title": "Is Kasich 'Worst' on Spending? - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlSrYkvPNJp7_2oTsObgWC2Q_P2XEwbRPOSmtS9WzDbQ9pCBZ1XlO5bi2PJ4PIkIzH8AljTpqxNsr0oHwZy9wc1XcFJIp2Fr50C6AFYAv0vWJJIvSIR8JIzSD46HvQXI-8NiqLw83XKKt5-yEphNUuYI96kKFmLGI=",
+   "trecho": "Pro-Jeb Bush ads rely on skewed data to falsely label Ohio Gov. John Kasich as having the “worst rating on spending of any governor in the country, Republican or Democrat.” The rating is based on data about Ohio's general revenue fund spending, but the nonpartisan group that published the data warned that the figures for Ohio were skewed, for state comparison purposes, due to accounting methods employed by the state for Medicaid expenditures."
+  },
+  {
+   "title": "Kasich's claims about his budget and economic record in Ohio (Fact Checker biography)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrBid4fW58SK3nPESXbiQpp2K9shIqJJujcK2RjGLGQDVwIP97O37CZTOBTX-fQXJUripqJPxTlE7UvPb_eDpF1REyCZdPIaBg4HGFjktJJA6HvnY5XPadviLtUEBnCMJntdLaS5zdbKHMayswWKzP9GJFaOIHgyDPYXK92wzpq1-RUCBu2pfbeAUD2AXXfld2U2rn9vpzCCqQA2cKyPiTsMSTBEfZPNvtU3AOsFmkn4Pb56G9",
+   "trecho": "When Kasich became governor of Ohio in January 2011, his budget officials projected there would be a $7.7 billion shortfall if the state continued with the same level of revenue and spending under the existing levels set by the previous administration. This projection included the federal stimulus and other one-time dollars that no longer would be available after Kasich took office."
+  },
+  {
+   "title": "John Kasich Boasts of Ohio Recovery, but Reality Is More Nuanced",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1HzSrBnEoaiRpA30b3bTpuyxRbkUuEPmpex7Ks2baZybQl6qTh6bZrTbuC5whtpAX__I0yoOWYXjZVy26fLiwdZ9cdmBc9xnENl0pkbjZLX_D54VEXc1uEP1f_PZdTNIro0ZKArsZh5CnDF9_ifjA23_ZHptdCiA3x2Og-8707Ywxgg9q1-7HioCe4h-vtaGKdxmQcHvzuIEu5Ws_JgU5EwJnfpfEGnE=",
+   "trecho": "Mr. Kasich faced a $7.7 billion shortfall for his first two-year budget, though that gap ended up somewhat smaller because of more favorable revenue projections. The eventual spending plan amounted to $120 billion over two years. As he campaigns, he likes to talk about taking an $8 billion shortfall in Ohio and turning it into a $2 billion surplus."
+  }
+ ],
+ "busca_ok": true
+}

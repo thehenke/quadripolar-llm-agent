@@ -1,0 +1,21 @@
+{
+ "query": "Estado Islâmico mata 135 sequestra 400 civis Deir Ezzor Síria Rami Abdel | Estado Islâmico mata 135 sequestra 400 civis é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Estado Islâmico sequestra cerca de 400 pessoas e deixa 135 mortos no leste da Síria",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS6mF5uNu4aiJAYd9nXV2P8o9jOczvpZMLsQ_QOj7P3rN7icmfC7qVJ0Z7_mLNXfR12SFsYkOlzMuwhb_wkb4vY_JgNSl2pDJHSSO_v_7scyBBlfwCjESXxUFrPPSXpgcH8khceu3kLfRg8BCIyjJ5F2Zi-9ngtgshlxlf9cz3mVyo1DjBxciKSSniAz1B4hX_3rI4DQI9MRNLaPTeDQU7tDZ1j9-VXxuL9kPPX1M50BYUBvD3W3wZobNssCw==",
+   "trecho": "(January 17 2016) O grupo jihadista Estado Islâmico (EI) sequestrou cerca de 400 civis, entre os quais mulheres e crianças, depois de um ataque no sábado (16) à cidade de Deir Ezzor, no Leste da Síria. A ofensiva deixou 135 mortos.O diretor do Observatório Sírio dos Direitos Humanos (OSDH), Rami Abdel Rahmane, disse que os cerca de 400 civis foram levados do bairro de Al-Baghaliyeh e de zonas próximas para regiões controladas pelo Estado Islâmico (EI)."
+  },
+  {
+   "title": "Estado Islâmico sequestra 400 civis e mata 135 na Síria",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_awMsxMuYfTWwrAsV7MtJsKjnGpWLdM9z3-PkAjRXY-O7pxH7XcfXVpgCRzVyC9W1Qsh36Lr7J0TW6n1MUIXtm6EuxO7ziwwa7yj3-qFW446308hW1FMuSpf_SNVgrgWvlitL3ukS5M3ErVNgWWxoOwiZkXhCyVymeUcxc3JsyaAVWgHFzxHMSLMPat45DDq_OaITvhxsXNAkwP7Et_QQqbeSM_LTwXVOKG8=",
+   "trecho": "(January 17 2016) Beirute, 17 jan (Lusa) -- O grupo `jihadista` Estado Islâmico sequestrou cerca de 400 civis, entre os quais mulheres e crianças, depois de um ataque no sábado à cidade de Deir Ezzor, na Síria, durante o qual matou 135 pessoas, divulgou hoje uma organização não-governamental."
+  },
+  {
+   "title": "Estado Islâmico sequestra 400 civis e mata mais de 100 na Síria",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFNv5C2a98zePkXfXo0GquAafUZwx_THKwuntKp5m8Jxnc7-At8z2gujvxdf5C5dj5ta-RTXQI2zJARw4x0xUFimJygl-LCWFu3UWUC0ZjSaqcENccGQ1UVMTXT_3u4rR7T_aOZndUcG-Ljd_TFGGVbrVtikWFsnHU0pFUh2oyIvhbuwbVXnnysx-NjlBooZffbVb02Q==",
+   "trecho": "(January 17 2016) A organização Estado Islâmico sequestrou ao menos 400 civis na cidade síria de Deir Ezzor, depois de matar mais de uma centena de pessoas nesta localidade, a mais recente atrocidade do grupo jihadista. “Entre os sequestrados, todos eles sunitas, há mulheres, crianças, famílias e combatentes pró-regime”, disse o Observatório Sírio de Direitos Humanos (OSDH). As vítimas foram sequestradas em Al Bgheliyeh, a periferia noroeste de Deir Ezzor (leste), e em suas imediações, para ser conduzidas a regiões em poder do EI na província de mesmo nome e na vizinha Raqa, segundo o diretor do OSDH, Rami Abdel Rahman."
+  }
+ ],
+ "busca_ok": true
+}

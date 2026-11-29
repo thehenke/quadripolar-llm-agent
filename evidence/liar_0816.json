@@ -1,0 +1,21 @@
+{
+ "query": "Austin housing costs rising city affordability history real estate prices | Austin housing costs rising city affordability history fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Household Affordability | Open Data | City of Austin, Texas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtgs-LYrjepYd95v5-fy5oEJ_9MW3JJ0_pa3Bik0yM1vsglOYIleQ8uMaDFfatLl2bWum0dTTRcJ329bopnf6oe9Ca39wgblTHn2QNow2WNVVkvSigFweyRjC_Up_Z5iX_rmSdNjw9N5HOugGUsKB_gdYWH3kjsMh56Wf-n-LUSsO-Ew==",
+   "trecho": "Median home values have increased over time with a steeper rise starting in 2012. This increase has resulted in Austin becoming less affordable as wages are not increasing as quickly as housing costs. Median gross rents have increased over time with a steeper rise starting in 2012. This increase has resulted in Austin becoming less affordable as wages are not increasing as quickly as housing costs. ... The percentage of cost-burdened households in Austin has remained relatively stable hovering around 28% over the last 5 years; however, this does not account for households who have left Austin for more affordable housing options outside of Austin's city limits."
+  },
+  {
+   "title": "Austin Housing Affordability: Median Sold Price to Income Ratio Trends 2000-2025",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAsGMjLIgRWe3WmEYPQV2h9KDu7_Jj2Z-PQ6FXS0BezYZ53fvL_8BgAP0S4NR7FJRVa8YlCtp0HHdLjdK7qdggdexauQHHbaJcyqoPjBt_77bWbBdw57Rvl3iZIUXGUdX_VoU_pliKOK1f7uMMfDqPRiCBSPQqRLsmbfAD-iCp4XzmzNegiFpSMFom_-erNxGyEnN1y0LplhZlt6lKE3ZpQx7T",
+   "trecho": "Looking at the most recent data from June 2025, the median sold price to income ratio stands at 4.31. This figure comes from a detailed table compiled by the Affordability Team at Price Real Estate, last revised on June 17, 2025. To put this in perspective, the highest ratio recorded was 5.75 in April 2022, showing a time when homes were much less affordable compared to incomes. Since that peak, the ratio has dropped by 1.44 points, which translates to a 25.04% improvement in affordability."
+  },
+  {
+   "title": "Austin's Surge of New Housing Construction Drove Down Rents | The Pew Charitable Trusts",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmn3qgKGYHOlm3W5Ziq5qPuO6z4PaE0PwN2bFo_SUgnWeM8Dkf1RjIUsUntmgL8W9k7DsdN4HBJiQT5Fd5Wys0elT3oIYyPfzFUylPI1ExD1iG19B0M9NCFtOYP6WbfSLnH_PFTBopNwS5r35aQLRhcVW9mkM_StQCPRHE2iL15Jox7JoaWWGypJ_YRCEX0e-nrXUbsUFfrUMjGpH6bVRXW7krWqSQl0H9Vj6I97ebQ0ifWAmw",
+   "trecho": "From 2010 to 2019, rents in Austin increased nearly 93%—more than in any other major American city. And home sale prices increased 82%, more than in any other metro area in Texas. But starting in 2015, Austin instituted an array of policy reforms aimed at encouraging the development of new housing, especially rentals. ... By January 2026, Austin's median rent had fallen to $1,296, 4% lower than that of the U.S. overall ($1,353)."
+  }
+ ],
+ "busca_ok": true
+}

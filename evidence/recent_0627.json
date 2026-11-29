@@ -1,0 +1,36 @@
+{
+ "query": "STF aprova regra anular leis iniciativa própria revisar normas Congresso | STF aprova regra anular leis iniciativa própria é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Como Congresso discute ter poder para anular decisões do STF - ISTOÉ DINHEIRO",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBcfvtsi_xvhVv7hf7H826ZRu4TC6IIf_At7LwaPBFkpLXQghmQQ8GzSWRnkw9eVdjrWq_whcloVyLCMWvogx-t9xa5mq5p6DApywZC697EL3UCJf1_NiOwF7E5pS6inxsYgAUhsV6BlafaDpSDTIEKCL3z688F2vbxjBsaaAdZlU1jhDjth11QGNmSHE5nnC1kTE=",
+   "trecho": "Ministros como Gilmar Mendes e o ex-ministro Celso de Mello consideram a proposta de o Congresso anular decisões do STF como inconstitucional e um retrocesso histórico, subvertendo a separação de poderes."
+  },
+  {
+   "title": "STF: É preciso repensar e diluir competências do Supremo, diz especialista | CNN Agora",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfzjz-EiGDhh_5UFrzN4LfsQJZ4UJ2V09YsEpYOL9wIo4XMb20709xIZ-Vs49tSGN98TBBIjrXrmKK6_574tOXfBvw5y9LDZ3WdEawzz-B2BY5TT7iR7Xv2jWcv9Ei_lmMgAbCDQ==",
+   "trecho": "Um especialista em Direito Constitucional sugere que é necessário repensar e diluir as competências do STF, argumentando que não há outra corte no mundo que funcione simultaneamente como cúpula do Judiciário e instância penal originária."
+  },
+  {
+   "title": "Ministros criticam Congresso por 16 anos sem regulamentar decisão do STF - Migalhas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW3oEcHAGm7Si6CI_3cxPu6u6Xji96lZpbGRmfDKmRnjTB4a9UbM6geYnzUv0jffVt42MQ0309v68l2c6RBA7rB__bw-madiSEMvLcKovD-G-0I0FkxzUreKPx4iRIJeKmZVHWHibzdmPmX-wc9BszYisLCmAN2_kD7ZXuFb5bS9VKUDsK29TzskU6vjWh9qNiQEuvTK_H2bg4iSoo0fkOC06DJbrjG-sTCQ==",
+   "trecho": "Ministros do STF, como Flávio Dino e Cármen Lúcia, criticaram o Congresso por não regulamentar uma decisão do Supremo por 16 anos, o que, segundo eles, esvazia a autoridade da Corte e sobrecarrega a jurisdição constitucional."
+  },
+  {
+   "title": "É falsa informação de que Lei do Impeachment será \"retirada\" — Senado Verifica - Fato ou Fake?",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcEHLPjXNS27vKwno1bQhfbLqFtklKpcs0OjTEPTC8sTZcQjPubJzOZ40BG09aejj7z9RZzNrsmbu3Oz2wmumS_aMQRccr7BntyThZ7FfnnzOj8rG_OfX30DHWAQ8kQvNuysTqY9cbcllZbfDmwC86T_J-qhYqaf_fLwm27MrBFsfnyavU-O5JQcSCfBnqiU79d8jBjOm6TmsEenD6OgDRrTe67joOCvbUp7Q=",
+   "trecho": "É falsa a informação que está circulando em grupos de WhatsApp afirmando que o Senado Federal vai realizar reunião no dia 18 de dezembro para \"retirar a Lei do Impeachment\"."
+  },
+  {
+   "title": "Fake news e ataques ao STF: oito ministros votam pela legalidade da abertura do inquérito",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG390T_BMu-WqiUTy6zZC3SCiENqPrsFdlUTEGJBR3g_M85tjp20QXNF00-OYZRpyZHeTeunDNx7AVNHmEMBvaqXA3Y9MtX8VfizC1sCegcy1IS-8smpSllujCmqKLP7wFyeVe-XjN67PAzqxarGmdzbp-3QbgDUyjqNFMehVwKMvh9gtyr8ihPGwoG",
+   "trecho": "Ela lembrou que, ao exercer a presidência do Tribunal Superior Eleitoral (TSE), já havia registrado a preocupação com os efeitos “nefastos” das notícias falsas sobre o processo democrático no país, ao constatar que a desinformação divulgada em larga escala passou a influenciar diretamente as escolhas da sociedade nos mais variados temas."
+  },
+  {
+   "title": "Crise no STF: Oscar Vilhena analisa o desgaste da colegialidade e os atritos recentes entre ministros",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmIZZj6VpyJ7_qzYQV-6betz1_n1cKnuDTMEjO0GxVIbeDZrpp8ivcIXNwprbl0ZtoMZIe0s7Ljyo2v56yRufJoW6lUWZBeGn5rksWTt8MXMB_amIqTkjnomnZG45-U_qKkLTRaFo=",
+   "trecho": "No Central de Notícias, o professor de Direito Oscar Vilhena analisa a crise no Supremo Tribunal Federal, o desgaste da colegialidade e os atritos recentes entre ministros. O especialista avalia que a condução de investigações por magistrados pode abrir precedentes para suspeição e eventuais anulações processuais."
+  }
+ ],
+ "busca_ok": true
+}

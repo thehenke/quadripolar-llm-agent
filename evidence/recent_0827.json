@@ -1,0 +1,21 @@
+{
+ "query": "fim de semana calor forte São Paulo Centro Oeste temporais Sul IBGE | fim de semana calor forte São Paulo é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fim de semana terá calor forte em São Paulo e no Centro-Oeste | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc_OT7TfyexzB40SIufyRyc5OrY7lG72XmPD9RqgcxmlJGL3S4VDs9HjPHSSN4lcJ4bFYlT70fDWorGrqwXebPqzRyQ7VkLyARgzAdaHi-GyNkYdQspf9mD1sG_HbgJpC15OyBvxVY9RgyalANr1eUQujNl0CT_WpYI0OJONJfcIImDzJsS-pROXbL4-HGNH94r2kb-9YnomA-b4Ye263LLac98haVjG5GqHmgrKbdf_fbrTjvjz26c0qbVas1TexiBcLFleh2PitWrgWIFuSMoJ8nmVI=",
+   "trecho": "(August 29 2026) Temperaturas sobem também em áreas do Norte e do interior do Nordeste, com baixa umidade em parte do país. No Sul, chuva forte, granizo e rajadas de vento marcam o tempo. ... (August 29 2026) Fim de semana terá calor forte em São Paulo e no Centro-Oeste; Sul fica sob risco de temporais."
+  },
+  {
+   "title": "Tempestades e calor atingem o Brasil neste final de semana - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1MIdhQVXKqsSZi1R3uebFUmnr1t6uEfxQ0u4hRiP8ipDk3YfwBLjp_Td0NDjuRxUyskgNSuFVMzfaVmWTtyl-uRU1xVccU_2eOrid4_uOFhxlW73Wfl9SIWhT2Gqv9TTFiuWWh6RkjWtjez71PN3A2om8l8aULbliqzk4aXZ7lK0Kbe5DTDhaWmLFmvFsHXgJpC15OyBvxVY9RgyalANr1eUQujNl0CT_WpYI0OJONJfcIImDzJsS-pROXbL4-HGNH94r2kb-9YnomA-b4Ye263LLac98haVjG5GqHmgrKbdf_fbrTjvjz26c0qbVas1TexiBcLFleh2PitWrgWIFuSMoJ8nmVI=",
+   "trecho": "(September 19 2026) O Inmet (Instituto Nacional de Meteorologia) prevê que o final de semana será de instabilidades em praticamente todo o Brasil. Uma frente fria deve provocar uma nova rodada de tempestades na região Sul, em São Paulo e Mato Grosso do Sul, com a possibilidade de formação de granizo. ... (September 19 2026) Tempestades e calor atingem o Brasil neste final de semana."
+  },
+  {
+   "title": "Calor ganha força em São Paulo e Centro-Oeste; Sul terá temporais - TMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvvT2sTSOdbetckn2_svLU9CkmzOzcC5YV7JYrgEAJc0kVftqR_gBLvnQN5LPS7qRK5isCckuZQEGrCk4szpRc4Os8nWm5BKsHw7mbe0d1bbpYOb2shQtTyjHW41YmxERdIHsW16zCkysLjAhechzJs0bATfOerlcVrfrBvbBIKQfTvTf9AekKY0W6iDxQjCTijrRRPl0=",
+   "trecho": "(August 29 2026) Com baixa umidade no Brasil, temperaturas sobem no final de semana também no Norte e interior de Nordeste da cidade. Confira na íntegra."
+  }
+ ],
+ "busca_ok": true
+}

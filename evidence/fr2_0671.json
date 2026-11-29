@@ -1,0 +1,21 @@
+{
+ "query": "voo suborbital Richard Branson Jeff Bezos Blue Origin cápsula astroturismo pessoa mais | voo suborbital Richard Branson Jeff Bezos Blue é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Was Blue Origin's star-studded space flight a Hollywood hoax? Netizens run wild with CGI conspiracy theories - The Economic Times",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeVAiVnpW8TKxG2Hfe8n6GnX65CTl35gqo4V2O4HKt6plDCuTvLLeQ7p_fEK21xzCJQirGDbIoos7fXmqXsBDa4-DO4i2ZPXHrkUl4SqNWp466CLLK_0YdpLw168HleKOOn-FeNRQJ9p04bW7Zl2Nzw5rLHci5AuB-MQeB0gHcPRfFETWipKzoJYhl9jNzvcDUrbT1-b1kK3ZR6XKnsrqlkehlYWuPTjflrOzL9r_I4doS-Pgbj2rhqomlH-IyO05xKko4ieKPFXsmQlEiNnFSdlvEGwY8vkjKoC_iBMq4TqArRRir5sNXzEyW2t7zbkvgqdH5hI4pBw5EwLXMqnbk8d5LTr5vLtBnoOvD9b-EeUPNw3k09A==",
+   "trecho": "Conspiracy theories quickly spread that the mission wasn't a historic journey into space, but a cleverly staged event designed to deceive the public. However, the article states that Blue Origin's flight was real and an important achievement for private space exploration."
+  },
+  {
+   "title": "'Blue Origin Space Flight Was Faked' According To Conspiracy Theorists - RadarOnline",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXF1TrxEryQG4-C9yfAv1wVqCqphoHE2hCxrBKP0eh3CItv_8i2QfA-5QVUAQiJRwnVTytdQS5lLmnoa4EQ-a4iuDv1NWv1M_UNijwW5cQY8maMmuWhjW24S5L08F_jQjfvIyweE1dCo9TmUg9cuMxemJ2dTmjVFZUi5UPMeTKu-EP0j05qQ==",
+   "trecho": "This article discusses how a 'bizarre gaffe' during a Blue Origin space flight sparked conspiracy theories that the mission was fake, with skeptics pointing to the capsule door being opened from the inside. Despite these theories, the article confirms that the Blue Origin rocket did reach space."
+  },
+  {
+   "title": "Why conspiracy theorists believe all-female Blue Origin space mission was 'fake' - UNILAD",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGTR14PMdYIgh2C73uQAiCCHidkMua14tYkgVZAb9p9WGwBckcBBtAnJhqWGztmnJ4GocLf5xVIEvb9GKEvwEZMH8af19iKDbjpWdESN-6hBgsOMhX3yrGzSAJudQ9rvpG_tiQuMvTGh2gevsrLE4O4XdTFX1qp5tTmG3j5CvpGRNXWAmlH51dXHuGmFZGuLku8HwHl2_MY9RNPkd2SU2p5qkvFgFwthaR-8NQ5T3j4AI7UHEC",
+   "trecho": "This article details how conspiracy theorists claimed Blue Origin's all-female crewed space mission was fake, citing reasons like the absence of flight suits or helmets and a video showing the capsule door opening from the inside."
+  }
+ ],
+ "busca_ok": true
+}

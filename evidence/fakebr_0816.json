@@ -1,0 +1,21 @@
+{
+ "query": "Carlos Araújo ex marido Dilma Rousseff morte suspeita envenenamento Porto Alegre | Carlos Araújo ex marido Dilma Rousseff morte é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ex-marido de Dilma, ex-deputado Carlos Araújo morre em Porto Alegre - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm94QukiNcppVCN40JiyBgnmyFegraMhPc5EBcs7FoCwkfT3-0DkYGa8jeq_4dSrBEJYWWMsAW6QbjgJmom54_76Cb0Ar7ImuYp53igtL8gP84FD6THVi6Ht0eAzouvWcOBxEePl6p4G-turd1stIEwQ0icnmtrUk_q5CCtlx4TVzL5RyJAzpOr0vYubI4JBMa36CmTzDrPd7Oy7LIqn_phXBji0zCKK5uMGQ=",
+   "trecho": "Carlos Araújo, ex-marido de Dilma Rousseff, morreu em Porto Alegre aos 79 anos. Ele conheceu Dilma em 1969 e foi com ela que teve sua única filha, Paula Rousseff Araújo. O casal se separou em 2000."
+  },
+  {
+   "title": "Morre em Porto Alegre Carlos Araújo, ex-marido de Dilma e ex-deputado - DeFato.com - Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_R4xVaTPS43_bfCo_yqUzE3F_gC_nsj1PNPzwhfX_telIW6vywiNfbSONG3i2lUxpia9ozR2uVC5y-SDi7iRKXV-XXvPZWgDqDkD2HdmpyQLwYwgNQHLdXA-zJaz4IOQ24T_PRHI3IRxyV7P0lCKLjPW6p0Rjtjn2gmDj7INMRz7hCVi_-nDK2IEP1-ZCBRAuwV67R3atiFGqEf2gug==",
+   "trecho": "Carlos Franklin Paixão Araújo faleceu na madrugada de 12 de agosto de 2017, na Santa Casa de Misericórdia de Porto Alegre. Ele estava internado desde o dia 25 de julho com problemas pulmonares crônicos e uma infecção das vias aéreas. A causa da morte foi uma infecção generalizada, colapso circulatório e refratariedade às medidas."
+  },
+  {
+   "title": "Ex-marido de Dilma e ex-deputado, Carlos Araújo morre aos 79 - 12/08/2017 - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8uN6CSB4F0ZZ4MnU2huMlRBoJ68QicDiK-wEqa8ubTjQwJ2zNfhSq-94lSRECTMYC9cOU1GOE2XxP65r0hE2RxFiSQwYt1ZyWOlTN4_8D2R-lVQQsuj4SRNM9syFz-FlCYj4jZJ7zR4nVzCuUMm5-7jL6gbXLzpVkZ-rhDrKau9_ETkrcyTFEsld7GxIgtUpIXCmT5WZ9Wf8KcOHsdqDy9cdHFRgkba_IH8JouZWPlA==",
+   "trecho": "O advogado trabalhista Carlos Araújo, ex-marido de Dilma Rousseff, morreu em Porto Alegre aos 79 anos. Ele foi internado em estado grave na UTI da Santa Casa de Porto Alegre em 25 de julho, devido a uma cirrose medicamentosa."
+  }
+ ],
+ "busca_ok": true
+}

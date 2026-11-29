@@ -1,0 +1,21 @@
+{
+ "query": "Presidente Michel Temer assassinato Operação Lava Jato acidente aéreo queima arquivo Teori | Presidente Michel Temer assassinato Operação Lava Jato é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Ex-presidente Michel Temer é preso pela Lava Jato - 21/03/2019 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHewljBLt1MGhAIx9-iXQzmb1dQLTy34dk2RVluTvyFh47l9IBgwVXoKVBh1NrS2ZWJHTCWkYv184206KGgxr-ncwkLVAelp8GNccniZboaUiFyjUl1YvMZK8RIfrRYEDE2e7AmBuws-kd8MoVY6Y1dMrsnsuKYCstl2BIOEXf5mKqDAQbGOVGI31sOdwGtJHa7FStKSOHGvKnPPP8iXjNbQn0AfRQ=",
+   "trecho": "Ex-presidente Michel Temer é preso pela Lava Jato - 21/03/2019 - Poder - Folha. A investigação, que apura os crimes de corrupção, peculato e lavagem de dinheiro, é um desdobramento das operações Radioatividade, Pripyat e Irmandade, que investigaram desvios na estatal Eletronuclear para a construção da usina de Angra 3."
+  },
+  {
+   "title": "O impeachment imunizaria Temer da Lava Jato? - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuLyG2-ZUjNdKaXzhptJmEWLtNxA7u1Kk-ysZXl3BRpeNyQU0as2fSIEjJdMqKS1twcqxGqH5ci99TiDaMsEc_6BN51tKTmhSL9QwZpOAh118K-JJtMky2nZ-4vo1asoHXfy7eZZS0",
+   "trecho": "O vice-presidente Michel Temer exerce hoje a presidência. Seu nome foi mencionado em inquérito da Lava Jato e ele presidiu o PMDB – partido alegadamente envolvido no esquema investigado. Há agora notícias de que Temer poderá aparecer na delação premiada de executivos da Odebrecht. Como equacionar isso com as imunidades constitucionais do presidente da República? O impeachment imunizaria Temer da Lava Jato?"
+  },
+  {
+   "title": "Aliado de Temer na Câmara é réu no STF e investigado por tentativa de homicídio - 18/05/2016 - Poder - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZtkvcxdfJ30CCqm57SExgeTuSOb74WiK3adRwXt2tpFmw6ei2o6kcBwtMEivGTCcZAZHD6gVNT3hJplcqSZDszrgNH6m93E1xdDiA82nlWPWhDCbDBMWX1Mi3S9fZtc1X3IWC0XsVsXRCfZysXuymh4_9CP_oc-BrLGsO7gdx1i47z0NI6vMud1fmXy644V7z6VibRaLSRQrGtsbvF0xzkp0y3DDUK1pUmRNAcYs1ovGnCHHgCcy1Eqw7IByuvcQVQB1uaLiLVdD00VThUELNl5wf3x97wfgrq_ZHdQ==",
+   "trecho": "Escolha de Michel Temer para liderar a base parlamentar na Câmara, o deputado federal André Moura (PSC-SE) é réu em três ações penais no Supremo Tribunal Federal sob a acusação de desviar dinheiro público e é investigado em pelo menos três outros inquéritos, entre eles por suposta participação em tentativa de homicídio e no esquema de corrupção da Petrobras."
+  }
+ ],
+ "busca_ok": true
+}

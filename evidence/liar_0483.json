@@ -1,0 +1,36 @@
+{
+ "query": "state audits cost savings dollar delivered 64 financial efficiency | state audits cost savings dollar delivered 64 fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "CMS Should Improve Its Policies and Procedures for the Oversight of States' Reported Medicaid Expenditures to Better Protect the Financial Integrity of the Medicaid Program - OIG",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMHWaMzqHMcFrDY0Nty0jBIc9ulLDcETc2wjsyLEanq7qTPjYqqdA-pt1lwhbeQQKVfisIz5t09upJ5nYRSeAjlu41thpdnz-jVbvete4jX5ufvzfDS4pULopUbLnizKTZcZPPqzifZoCndT2ZPfNCby_-ltxHGGjL2xKHDfLQsh_Bs8iV3QWS282h6Li_7S73l_s7qsk2HOMWP3BSo3EmQe6luHPCoH22x-bKaMwHGwQDQMP4AFYS1IJUTzSmA9S-Yr2hntVmdf5dDa2F7Zls1yPZZxzo25w8sDW7-aD97fz_1pZABOlS9q9htiy3eanHM1r8ibVhlLphYO4a1D3NVPHnjgdclYnEw9NKfg==",
+   "trecho": "Within 30 days after the end of each quarter, States report to CMS their Medicaid expenditures and the associated Federal share on the Form CMS-64, Quarterly Medicaid Statement of Expenditures for the Medical Assistance Program (CMS-64). CMS is responsible for reviewing the CMS-64 to verify that the expenditures reported are consistent with Medicaid requirements and Federal matching funds are properly allocated. Our audit determined whether CMS followed its policies and procedures related to its oversight of Medicaid State expenditures reported on the CMS-64 and whether the policies and procedures were sufficient to protect the financial integrity of the Medicaid program."
+  },
+  {
+   "title": "Nebraska auditor criticizes Douglas County's 'high' cost to administer program for the poor",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXZ3W7Jzg3E50Pm9GWmmYZW1HKGD_ay9Wlv-4nV3PbneSJYkaikDnO8sNrKfvLMD9AXzte_vS2AUr5c2ZV2OSM2GqAB26NveCsM_Ka6pydLWAAYz5nk-YFm8UCD0fK4ihbSFSlSP7B2XmtIwHpzjLDVvMjJLnPW-QcOmKvPzQ8KVGGZOXQXI8Zq50ACCRbYVFqp3ZrTFM3HxRBCJ8oCq4mDKCxaBOwA-IDCKzEN2GeI44i",
+   "trecho": "Foley contends that for every $100 of financial aid to the poor during that time, the county spent roughly $74 on administrative expenses. “It costs 75 cents to give away a dollar?” Foley said in an interview. “Can't we do better than that?”"
+  },
+  {
+   "title": "State auditor finds issues in Douglas County benefits program | Nebraska Public Media",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHMSFJxhxCB6fFEfTXIXai6yDddvAz9tgXDlsGbGVaJJDvW2h9UuPwAoNOCJxJT61svtHtxjHS4-sj-QOXWBqdma3-2B77WgOu9ixrj3iHev0iVPgxuFNjXzJhwwVxQtsN9MELrLrQ9cgq7GuKRQswoGskgakWoWnplQEjGSn-MKMxesrSnq_bWdvrb8TndHr_EGquJjd_Vy4pWdtpLy3gMHWWbiVxiiUviRxsSbwb",
+   "trecho": "Douglas County provided more than $8.6 million in assistance to low-income residents between 2023 and 2025, spending almost $7 million on administrative costs for the program in the same period. “Such a high administrative burden relative to the benefits disbursed is troubling and raises questions as to whether a more efficient system can be found,” Foley wrote in a Tuesday morning press release."
+  },
+  {
+   "title": "The Cost of Corruption: How Flawed State Accounting Fuels Billions in Fraud",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVVSeN4Y8ilbStrsNdQFUhrcUm8hpOb0TulMIOTqcfDuiTJAFSVZ7QF21TnWjX6WBvYI_x4i2-2mdlbwY5HphszpmVqTOMc51ys3c0BVHXg1fYjmfZj1Og8u0cpEmb-frnxR8TEehJdmnPFNU0mZWTkf8Hvk9GW7CK3DkzcCAxRZot-z2U7JWVKQ386KXjV1975EaUZuy9h9eU8f7iigia4E5HVsgGe9M=",
+   "trecho": "For years, states have been handing out federal funds through programs designed to feed children, support the vulnerable, and aid during crises. But instead of helping those in need, these programs have become playgrounds for fraudsters, with billions vanishing into luxury lifestyles and offshore accounts. The worst part? These scandals aren't surprises. They've been flagged repeatedly in mandatory state Single Audit reports, documents that auditors, lawmakers, and the federal government obviously ignore. Take Minnesota, ground zero for one of the largest fraud rings in recent history. The \"Feeding Our Future\" scam alone siphoned off $250 million from child nutrition programs during the pandemic, using fake invoices and inflated meal counts to fund mansions, luxury cars, and even alleged ties to overseas terrorist groups. Minnesota's Single Audit reports have long highlighted \"disclaimers of opinion\" for massive funds such as unemployment insurance, where auditors couldn't even verify the books due to rampant data issues, fraud risks, and untraceable billions."
+  },
+  {
+   "title": "GAO Report Uncovers Massive Waste, Fraud, and Abuse in Obamacare Marketplace Plans",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLkqiesGuLhfp-6gRWONAfwH2VRJ6svipXE2yecanwei_PkQjQpZRSwfY1YiRtO78sYY80-8VgWhJfCTTuLSL-slb1Vg32LOByJpsd_nJhex3JJdi40DBoOlERoRen0FYaUCe7CYUejyNs3ogELcgoYcJVfhcgsPXAQtQxT1hYy0aV50ICJn7tBiCdTBE-6kZ3OuxRRCotkinuvO1GfcBR-U8XuT9UR13BRnicA5nF3Gf9qfgXwno=",
+   "trecho": "Washington, D.C. – The non-partisan Government Accountability Office (GAO) released a new report uncovering massive waste, fraud, and abuse in the Affordable Care Act marketplace plans. GAO investigators, using fake identities with no valid Social Security numbers or proof of citizenship, were approved for advance premium tax credits (APTC). Monthly subsidies paid to health insurers on behalf of GAO's fake identities exceeded $12,300 per month—revealing how easily the system can be exploited. “This investigation exposed that the scale of fraud in the ACA marketplace is egregious, and it's driving up costs for Americans who properly enroll,” Fedorchak said. “Republicans are leading on commonsense safeguards to protect taxpayers and stop the exploitation that Democrat policies have enabled.”"
+  },
+  {
+   "title": "Medicaid: The Reality | Sen. Ron Johnson Chairs Budget Committee Hearing",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExOTtE9WW_sRMCCP1VDGZdlOY7GiKiQutW-xagSA1Kauns62NCYS7FzZ9HwufMGd50QZtgiNDDvbtlFsu1NYsB8aK2mqrVtsxZga5qIRidgflhVbsUP3tLqR56Fif9zuKDNTveuS8=",
+   "trecho": "The U.S. Senate Committee on the Budget, chaired by Sen. Ron Johnson (R-WI), held a hearing titled 'Medicaid: The Reality,' examining the future of Medicaid, federal spending, program integrity, waste, fraud, and the impact of current funding policies. During the hearing, Brian Blase, President of the Paragon Health Institute, argued that some states and healthcare providers use financing arrangements to artificially increase federal Medicaid matching funds. #Medicaid #MedicaidFraud #MedicaidHearing #RonJohnson #BrianBlase #MedicaidWaste #HealthcareFraud #MedicaidScandal #MedicaidSpending #GovernmentSpending #TaxpayerMoney #SenateHearing #MedicaidReform #ProgramIntegrity #USPolitics"
+  }
+ ],
+ "busca_ok": true
+}

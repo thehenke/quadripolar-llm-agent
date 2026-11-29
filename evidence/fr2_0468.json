@@ -1,0 +1,21 @@
+{
+ "query": "caio coppolla afastado cnn brasil criticar stf decisão moraes | caio coppolla afastado cnn brasil criticar stf é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Caio Coppolla foi afastado da CNN Brasil por criticar STF e decisão de Moraes #boato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMCwpAs0-v74IVbu8XvJgb80M5JUkK3NeAgeNarf3-IaNtN2L_Bj4qgL_ViBoG72VDj6r_DJNYEYzZtHf3GqqnAIGt3DloXlLKl_T3qpVnnboc78CgRMB5ixjKPrI4FCjB5CfWHLaq1LrsKxYy1Qln3ANFkyeG6WfskWTFfTOhtHwePVVp_9Uc2PVfQhSlRGOBNpq-MLUjFucCQSBl",
+   "trecho": "Boato – O repórter da CNN Brasil Caio Coppolla foi afastado da emissora após ter feito críticas ao STF e a decisão de Alexandre de Moraes de impedir posse de Alexandre Ramagem da na Polícia. ... Mas será mesmo que Caio Coppolla foi afastado da CNN Brasil por tecer críticas ao STF e decisões do ministro Alexandre de Moraes? A resposta é não. Calma aí que a gente explica tudo para vocês."
+  },
+  {
+   "title": "Caio Coppolla não foi demitido da CNN Brasil; texto atribuído ao comentarista é de autoria desconhecida - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnwsA5exeUzlRLg5SmKeVI-g5EsmAMkZJ9fAmqsXU54xczZumZZZ14QdJrirEz8iUhuAnpzH7dOa0ogQUXE0ZeANm8NGsqnwMpcuZCx1mHT7r7NvkBH3rualWY6Pm4mMx0dH4F0Qw2ZkI7KkNEsBP3yKDwYnHpQ2i_fjCYoI3aP9ODJFdXxXnDOGaX2dRIiGeRZxeO-IFqJ6sd0ykgqOA8Uvvs6Tveo1Tzj_yjIzdwJ4lhYlOaVntvMwY=",
+   "trecho": "É falso que o comentarista da CNN Brasil Caio Coppolla tenha sido demitido da emissora por críticas ao Supremo Tribunal Federal (STF). Também não é verdade que ele tenha escrito um texto que viralizou no Facebook com defesa do presidente Jair Bolsonaro e críticas à imprensa. Coppolla não foi demitido da CNN Brasil, como mostram vídeos do canal oficial da emissora."
+  },
+  {
+   "title": "Coppolla: Ministro afastado após ser denunciado fragiliza qualquer governo - CNN Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQJvCg4vCHp_qBwRw5Yr3cYR_tsU1cBUspyhl_6p8qmizgWeWIVgpYXmRFfdJ7-mF_qN74tQc79zwAR2XzeCxxbjOtZvwjR66S_Xnqxh6SNOf_lvPew1PA8UOOJ0ZEMu3FX3Hrul92EaKl6mhThqtcdVzq30Vu7aeqBOlvk0MBCNKDrAtML6DQHybQo2jeFYirYXdehQhRE-7VuuOxsKS2BXkkrH0wCjDX6hypGbcOjvNcSn11oCiObvcONB18hNs=",
+   "trecho": "O afastamento de um ministro por envolvimento em um escândalo de corrupção fragiliza qualquer governo, afirmou o comentarista Caio Coppolla no programa O Grande Debate desta terça-feira (8)."
+  }
+ ],
+ "busca_ok": true
+}

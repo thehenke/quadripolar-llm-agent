@@ -1,0 +1,21 @@
+{
+ "query": "África do Sul ômicron coronavírus casos graves hospitalização covid 19 dados saúde | África do Sul ômicron coronavírus casos graves é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "COVID-19 in South Africa: a comparison of the first four waves - The Lancet Global Health",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1NJvDuaGwChhlof_mq16aXDQjpwlH9s6r2G6R2ovymQpjglojAtaVSuSweoChcBNJ1DOMKZWAuxtlT34mWQA6MBonGqdNE5_ZM2rk1Ca02NaEbOAxKd1nNmYmJ_GD9cCQER-C",
+   "trecho": "(May 18 2022) During the omicron wave, 15 421 (33·6%) of 45 927 patients admitted to hospital had severe disease, compared with 36 837 (52·3%) of 70 424 in the Asp614Gly wave, 57 247 (63·4%) of 90 310 in the beta wave, and 81 040 (63·0%) of 128 558 in the delta wave (p<0·0001). The in-hospital case-fatality ratio during the omicron wave was 10·7%, compared with 21·5% during the Asp614Gly wave, 28·8% during the beta wave, and 26·4% during the delta wave (p<0·0001)."
+  },
+  {
+   "title": "Omicron: What we know so far - WHO | Regional Office for Africa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrpFXlVywynhibh3c04cOFoLESTAZF3EHkojD4FjFuPAZq8qarymvczeePIkO1x-k_EmAoyd3pL_3zavY0fuv2qAuKw-lRRx9gM-Fxlwe0hIW930XHpSEIaFMVhBiFAPbw-p4Ol0MzyTKVqeHYVfnEueL3vI2TkkWRTxR6TCiqOWQpE7z3KFgI5_5H7W_rH2PgWrSpmNcoY-SBBRnzR9scqg6lVw==",
+   "trecho": "(December 09 2021) Emerging data from South Africa indicates that Omicron may cause less severe illness. Data which looked at hospitalizations across South Africa between 14 November and 4 December found that ICU occupancy was only 6.3 % — which is very low compared with the same period when the country was facing the peak linked to the Delta variant in July. Data from the same two-week period from one of the health districts most impacted by Omicron found that out of more than 1200 admissions, 98 were receiving supplemental oxygen and only four were on ventilation."
+  },
+  {
+   "title": "Clinical severity of COVID-19 in South Africa's fourth wave: a ... - The Lancet Global Health",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm_0hLrtY0GRYYqLq61rUQFWDV9f4gfbQQZ8mfSjAY15aDipZ3QAiuuboOrp0_ZXyPT12NFMyBqem4EYv1r-oKk6JP5nu3FOYOjaUBdnmQHgHrXSPECYKzMIOy9K7IWIFl092bplZOGdpRTlU=",
+   "trecho": "The reasons for the lower admission rates and less severe infections in patients admitted to hospital during the omicron-dominated fourth wave were likely to be due to both a less virulent virus and high immunity from previous infections or vaccination. This analysis adds to the available evidence of decreased disease severity during the omicron-dominated wave, with use of data from South Africa's large national surveillance system, comparing all admissions reported in each full wave period across all four waves of COVID-19."
+  }
+ ],
+ "busca_ok": true
+}

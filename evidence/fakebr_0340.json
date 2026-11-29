@@ -1,0 +1,21 @@
+{
+ "query": "TRF nega pedido Lula adiar depoimento juiz federal Nivaldo Bonini TRF 4 | TRF nega pedido Lula adiar depoimento juiz é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Juiz nega pedido de adiamento do depoimento de Lula a Moro - InfoMoney",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwexQfeUDeUr8-OUUT6UytRdVlNsPwM5esvcT-8XgHBw3c_DWh5r-VIBnxwoFc5aquOPxelXNcQC9jpquc5qGXVQBtvV_q1HYhTeR1UxyzasQt_Fl08qgFR3T_6ZWB15nosZ68iGzDkb9lk_c0Jt-OpbwV90Zy3PgQ9SfhKI0uU2w6Dhw0kgGfr7EW1D6-3TgXupvBO5GXLhbWMA==",
+   "trecho": "O juiz federal Nivaldo Bonini, do Tribunal Regional Federal da 4ª Região negou o pedido da defesa do ex-presidente feito ontem."
+  },
+  {
+   "title": "TRF4 nega recurso que pedia novo interrogatório de Lula",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER6uJO6-qSkt5-ZqXPvSTLrSqh3EbX-q-AC6v2jLt-9fZTawKj3w-VoNshgsw4MXgOc7LOfi2PIltm59d2qRZVtiRFbuR8_9GNA61Pmab_P_pj3V3uBdLCizrhXlKIvwE-E7WtoBZN3_Y6YCEOqJf2RV5VdXkU6PULBPifxsDR2k-5wDCImsZ7sKHNE723Dm8=",
+   "trecho": "O Tribunal Regional Federal da 4ª Região (TRF4) negou ontem (23/1) seguimento a um Habeas Corpus (HC) impetrado pela defesa de Luiz Inácio Lula da Silva que buscava reverter a decisão do juízo da 13ª Vara Federal de Curitiba de não ouvi-lo novamente na ação penal da Operação Lava Jato referente a um terreno destinado para o Instituto Lula em São Paulo (SP) e um apartamento em São Bernardo do Campo (SP)."
+  },
+  {
+   "title": "Ministro do STJ nega pedidos de Lula sobre depoimento - JOTA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTh1JLPnkJFpOlbAxsInFDR9RWO141_pr6ug3lCgGryxtsVyheWzkrc66SKXTAMkkRXtexaSh8J7VEMQUyCs5xf_KHF7z--m4LGkQ8xtrUTjGxYylo2-Haxint_emdxJ1DfSj11oT1mPtFc7Dl8_FwBRWcPtnUhFS1X1WHzBjMNzs62TQQ_IlXkTZiwvNU",
+   "trecho": "Félix Fisher negou solicitação para gravar e adiar depoimento do ex-presidente em Curitiba ... O ministro também negou o pedido de gravação da audiência em imagem e áudio de forma autônoma. E, por fim, Fischer negou o terceiro HC que pedia o sobrestamento da ação penal, alegando que é preciso uma análise definitiva se o juiz Sérgio Moro é ou não suspeito para julgar o caso do ex-presidente."
+  }
+ ],
+ "busca_ok": true
+}

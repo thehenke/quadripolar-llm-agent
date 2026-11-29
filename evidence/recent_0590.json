@@ -1,0 +1,21 @@
+{
+ "query": "hospitais públicos classificar mortes gripe comum como COVID 19 verbas federais governo | hospitais públicos classificar mortes gripe comum como é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Hospitais não recebem verba para cada óbito por Covid-19 - O Nacional",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhi61aqjCI4F5aBV2Nju7cjTUVGGCdL1NLnMXjz1qmmORfAF5HqbDeQHD6LBCAEl4O6jZ8tPPSEiJFwbz8xiaQQS_9II8rUzrEIef3SnDod4UP-qD0iJarJ7i8TGNJHr-2Y0qRc9olwfOehdm10ZB3tN-3XhUWwt7hB0FH8gsLYlnQJ9_ACtTqzwIudoDeejDnsA==",
+   "trecho": "Os hospitais filantrópicos que precisaram se adaptar para atender a demanda de atendimento clínico intensivo em decorrência da pandemia de coronavírus não recebem verbas públicas por cada óbito atestado causado pela infecção de SARS-Cov-2. A explicação sobre a logística dos repasses parcelados vindos do Ministério da Saúde para enfrentamento do coronavírus nos municípios foi dada pelo administrador do Hospital de Clínicas de Passo Fundo (HC), Luciney Bohrer, em uma entrevista concedida ao jornal O Nacional na quinta-feira (6). Diferente do exposto em alguns vídeos e textos que circulam amplamente pelas redes sociais e aplicativos de mensagens, um deles chegando a alegar que as unidades hospitalares, supostamente, receberiam até R$ 18 mil por laudo de morte por Covid-19, Bohrer afirma que os parâmetros para tal distribuição de verba pública obedecem a critérios, essencialmente, técnicos e de capacidade. “A remuneração é feita pela disponibilização de leitos na UTI [Unidade de Terapia Intensiva], independente se estiver ocupado ou não”, disse. “Não é o paciente que está sendo remunerado, mas os leitos disponíveis”, esclareceu."
+  },
+  {
+   "title": "É #FAKE que Ministério da Saúde repassa R$ 12 mil a hospitais por cada morte por Covid-19 | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFonFU3PQ7WKIu45up7tn0aAsz48LNAlC_eCew2G7adAnnn7UbPr062Nuzn2HO3QE-nhLZw0aRnfLgWBYASyvfVMk0QqJcsImDKivJKB2sIxd-LizUG-dcPJiKWJj9qDqSO0oRaqGcQCiMDjyN5b3xsuobKCtnwGE-zPplSPNy8yZUdlApwExY9OYnuo6aDH3IhTlsdgocPo7U1v3in1pjObARc_mOs_76SrpH-vVUTq_G-sy1HQVrux9pg-9ESFEo4m3xESW7-cYmh0uvUinEV7wB8bVlCBiW8ng==",
+   "trecho": "Circula pelas redes sociais uma mensagem que diz: “Você sabia que a cada atestado de óbito por coronavírus o hospital recebe do governo federal R$ 12 mil? Está explicado”. É #FAKE. O Ministério da Saúde esclarece que não faz “repasse de verba por registro de morte”. “A pasta realiza o repasse de recursos para ações e serviços públicos de saúde. Esta verba é usada por secretarias estaduais e municipais de saúde para custeio dos serviços, aquisição de insumos básicos para o funcionamento dos postos de saúde e de hospitais, por exemplo, além de proporcionar equipamentos e recursos humanos a estados e municípios”, informa, em nota oficial à CBN. Ou seja, os repasses não são impactados pelo número de óbitos em decorrência do coronavírus registrados em unidades de saúde, ao contrário do que afirmam várias mensagens falsas similares, segundo as quais médicos são obrigados a atestarem mortes por Covid-19."
+  },
+  {
+   "title": "Destaque dos recursos públicos federais no combate à pandemia.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQHnQxtiifrzZu88vRqaD5Mx3FZ19s5ix53OR0gSGtR0xk_Xmj3h53CXwD3xk6Xd_HbXREzx8vUg6yp15IxiHeSz24dB7CU818SRpNxiQwO1cOLYzkjGCHKEGoRz7kIzhZlz-qCb79S_1RhQ==",
+   "trecho": "Destaque dos recursos públicos federais no combate à pandemia. 2022. 2021. 2020. Valor total pago. R$ 11,10 bilhões. R$ 11.098.282.965,52. Este valor equivale a. 0,28%. Áreas de atuação(função) do Governo Federal com maior despesa na ação 20YE - AQUISICAO E DISTRIBUICAO DE IMUNOBIOLOGICOS E INSUMOS PARA PREVENCAO E CONTROLE DE DOENCAS. Representação das 5 áreas que recebem mais recursos. Ampliar Incorporar Tabela. Ver mais opções. Saúde100.00% Saúde - 100.00%"
+  }
+ ],
+ "busca_ok": true
+}

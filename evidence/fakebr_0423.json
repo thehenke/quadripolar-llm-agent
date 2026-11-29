@@ -1,0 +1,16 @@
+{
+ "query": "Temer libera R 1 2 bilhão penitenciárias rebeliões Manaus especialistas encarceramento superlotação | Temer libera R 1 2 bilhão penitenciárias é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Temer libera R$ 1,2 bilhão aos estados para investimentos em penitenciárias - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0wmC7F3D11fVuRkfknVzw7EbWTejYvZzuuCVq3nfpzDGgkZbDuQkktdA9H1LyZo8B-4sHci7Amnh2douQjjhZVfCjdFUDoZfnrMACgxXXfrt8tbgC5KVGDkQZijajXr1wQF4X5JuUk4MkekpCMI2a2Zyfn_Dqzq40it33GvjtsodWcyDemS2WkvgYTdK-1FreolfVM2ubM6-OmM3M0428W4O-TTG2FR8qVDHc_w==",
+   "trecho": "O presidente Michel Temer autorizou nesta quarta-feira (28) o repasse de R$ 1,2 bilhão aos estados para a construção de penitenciárias e modernização do sistema penitenciário, informou o porta-voz da Presidência, Alexandre Parola. O dinheiro, ressaltou o Palácio do Planalto, já estará disponível nesta quinta-feira (29)."
+  },
+  {
+   "title": "Para analistas, dinheiro liberado por Temer não previne rebeliões em presídios | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD6USR6zdGGFdUXDwY7pHkY2D0q3kkjW-1MLNONepm3tkmBdGM_804D0-HO7HgT4uAvzA1AbzAe-tTNFerr8WJToOQeAHgGJXs5wUzSdO_Gy9-Fk5U5Rka7j9MKsr9pCnzMdC4lw31NnKbt_l9IgYEp4k9JiiaFYQHb1rWff37yVZDZnb3UTcmoRiVSDu2yN7kt9L9PKmBm_LqHMMI6vG0tRZtUfNW_v5v_HdvS9JyPnoL3gY=",
+   "trecho": "Na semana passada, o presidente Michel Temer liberou R$ 1,2 bilhão para os estados erguerem novas penitenciárias e modernizarem os atuais presídios com equipamentos de segurança. Ao anunciar o repasse, o governo federal afirmou que objetivo era amenizar a superlotação das prisões, que hoje têm capacidade somente para cerca de 360 mil pessoas."
+  }
+ ],
+ "busca_ok": true
+}

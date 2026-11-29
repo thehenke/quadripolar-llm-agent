@@ -1,0 +1,36 @@
+{
+ "query": "7 erros combate covid Brasil fracasso SUS vacinação HIV Aids 550 mil | 7 erros combate covid Brasil fracasso SUS é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Os sete erros de Bolsonaro que permitiram 75% das 690 mil mortes por Covid-19 - CUT - Central Única dos Trabalhadores",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_UOor3j1zQk_RtfXC7F4HshqNoN5UeKAHC_w8hzEb8mKhRYo3vb5a4Zlvc7123p9huNM7mdn-XnrENisw-3XMS8eJcXOczLHN6u-R6Hy_n1WtUjzKwMukWtZcKYhHxvmtCqvx_wvfTjDujMxRTCzoOyYGVVS3QBJE8qo4fOCOUlPgiCzeLDNAqW9pfhpDpD-yUjTRK_FmoBuCwvbGyuJ0TeEpHXJhBw=",
+   "trecho": "O enfrentamento da pandemia pelo governo de Jair Bolsonaro (PL) está entre os piores do mundo e permitiu 75% das quase 690 mil mortes pela Covid-19 no Brasil. Ou seja, 517 mil, segundo especialistas. As conclusões estão no Dossiê Abrasco Pandemia de Covid-19, lançado nesta quinta-feira (24), no encerramento do 13º Congresso que a Associação Brasileiro de Saúde Coletiva (Abrasco) realizou em Salvador."
+  },
+  {
+   "title": "Os erros que tornaram o Brasil um caso único na pandemia - Nexo Jornal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9eeg10ALj2ZM2DzH5HBo1HFt4H3-9D2dfIuM-6HLJ40nL0Quu0yjnQbqSB6agRjst5zzWSspJot3nD1INOLtPMYs888gUQB630fWIbBgKBICEQSjFtVJZP_tgKlKyYjNxmOc0Mrf6LP0PzAchQaVrFGxLIlx99iiDPIotdB_yvIHUkYdwPMfJE0eJP9qrANqlCD8DEeIYP6BhFLL4nxxcWdY1xw=",
+   "trecho": "Um ano depois de confirmar o primeiro caso de infecção pelo novo coronavírus, o Brasil passa em fevereiro de 2021 pela pior fase da doença e caminha em direção contrária ao resto do mundo, onde as curvas de contágio estão em queda . Com 250 mil mortes e mais de 10 milhões de infectados, o país enfrenta um cenário de colapso dos hospitais e executa um plano de imunização que só tinha conseguido vacinar 3% da população até quinta-feira (25)."
+  },
+  {
+   "title": "Falhas na gestão da vacina contra covid-19 ameaçam Brasil com desigualdade e mortes — ANESP",
+   "url": "https://vertexaisearch.cloud.google.google.com/grounding-api-redirect/AUZIYQEzJNWGPVipjkDa_MbJXSuxHUaiWZBNCDIHUy95AeYOI2Oo_LnxmJZdZt5hs4IAj8D2I5O2uY45e_LwD3rUmXgrxxXjFSI-be8Gp0y_TtFNRpfZTgXI4JY-4zwSZKUkVYcSzSuZCf2KmtlXx6EDt-ihEi9UNQ==",
+   "trecho": "O ano que, espera-se, será marcado pelo começo da vacinação contra o novo coronavírus no Brasil inicia com pendências e descompassos que já foram visíveis em 2020. A explícita lacuna na gestão da imunização é grave, amplia a desigualdade no país e resulta em mais mortes por covid-19."
+  },
+  {
+   "title": "7 erros que empurram o Brasil para o colapso na saúde por causa da covid-19 - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtVLRYkzGu-j4Jra6vK-TuLdGkoFr2CGCtAZDWh_3TP1paOWIxioDDLMne7lpZOH6gemTN_v5wmQQIdyVoujYe-VRGZg9BT-0aIxEScI1GsNsXmnBDT9GZQcjq-5Pa1_IPR_bJ9zc=",
+   "trecho": "Regiões brasileiras chegaram a um cenário tão crítico em seus sistemas de saúde por causa da covid-19 que seria necessária uma maior restrição da circulação de pessoas e até \"lockdowns\", de acordo com especialistas. A repórter Juliana Gragnani explica quais são os 7 erros que, segundo eles, estão empurrando o país para esse caminho. Leia a reportagem: https://www.bbc.com/portuguese/brasil-52551974 Curtiu? Inscreva-se no canal da BBC News Brasil! E se quiser ler mais notícias, clique aqui: www.bbc.co.uk/portuguese."
+  },
+  {
+   "title": "Fake News - Prefeitura de São Paulo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGABlKX-rxGG9juZ_zNg-ZLVB-sl2a8KvOOlyIhDQw2kmVlacnuGo2yT05oSMz1bLQX1H8q-LU8i9YCcCGlz_KHA8oCRutE7asUMyQ_S9x4aqdf9iST020Cne2QvD8noe7fMW88TksAmsZyglhaQZ4jioV463n3cIayR3q3ePaVD1prVfLOhH-DZXrlqwMZ1YPUyEJW8j_umJPJRhA=",
+   "trecho": "Essa informação é falsa. Até o momento, não há nenhum remédio, chá, vitamina ou vacina capaz de prevenir ou curar uma pessoa da Covid -19. ... A Secretaria Municipal da Saúde (SMS) de São Paulo esclarece as notícias falsas que circulam nas redes sociais e aplicativos de mensagem sobre o enfrentamento ao novo coronavírus e tratamento da Covid -19. Ainda não há nenhum remédio, chá, vitamina ou vacina capaz de curar a doença."
+  },
+  {
+   "title": "Análise de fake news veiculadas durante a pandemia de COVID-19 no Brasil",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhR73HgJ67HCJRmkgw8MmDvu2xfOQ4ucm19wXXz6_i4T7EfLkjTJ0ZJocHOIDCHiE9f0BysJKEFv043JO9Tv3JyLto7moqwtCc2aF2Hz6nzu3Amo6Rduau_vsWdzlOGVypESlVzlmuxPcXI5o=",
+   "trecho": "As fake news divulgadas durante os primeiros 6 meses da pandemia de COVID-19 no Brasil se caracterizaram por conteúdos de posicionamento político e desinformação sobre número de casos e óbitos e medidas de prevenção e de tratamento. Os principais veículos de divulgação foram o WhatsApp e o Facebook, com utilização de mensagens, imagens e vídeos, tendo maior alcance nas regiões Sudeste e Nordeste do país."
+  }
+ ],
+ "busca_ok": true
+}

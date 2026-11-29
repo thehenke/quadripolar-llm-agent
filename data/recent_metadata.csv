@@ -1,0 +1,1001 @@
+id,label,origin,generator,type,register,seed_id,what_is_false,outlet,url,date
+recent_0001,1,synthetic,claude-opus-5-5,false_context,sober,recent_0788,Os candidatos participaram de encontros com trabalhadores e empresários.,,,
+recent_0002,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0542,A união é entre um ativista de direita e o senador; Musk não está envolvido e não se defende proibição.,,,
+recent_0003,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/planos-de-saude-terao-que-cobrir-diu-hormonal-em-casos-de-endometriose,2026-09-23 14:17:00+00:00
+recent_0004,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0921,O projeto foi aprovado em 1º turno e ainda passará pela segunda votação.,,,
+recent_0005,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0524,"A agência nega a volta das lives, e a plataforma diz ter cumprido integralmente a determinação.",,,
+recent_0006,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0962,O decreto limita a proporção por sala; nenhuma criança foi retirada da escola.,,,
+recent_0007,1,synthetic,claude-opus-5-5,false_context,sober,recent_0263,"A militar foi encontrada no Centro Tecnológico da Marinha, dentro da USP, em São Paulo.",,,
+recent_0008,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/22/el-nino-e-grande-ameaca-a-saude-e-pode-ampliar-surtos-de-desnutricao-e-colera-alerta-oms.ghtml,2026-09-22 16:49:13+00:00
+recent_0009,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/controle-estatal-religiao-e-fraudes-sao-motivos-para-restricao-de-bets-pelo-mundo.shtml,2026-09-25 19:09:00+00:00
+recent_0010,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/23/por-que-os-candidatos-a-presidente-querem-construir-mais-data-centers-no-brasil.ghtml,2026-09-23 13:21:39+00:00
+recent_0011,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/futebol/entenda-como-a-proibicao-de-bets-afeta-o-planejamento-do-futebol-brasileiro/,2026-09-26 06:00:57+00:00
+recent_0012,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0834,A pesquisa não é do Banco Mundial.,,,
+recent_0013,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/05/clima-e-escassez-alimentar-elevam-risco-de-guerras-no-mundo.ghtml,2026-09-05 16:53:05+00:00
+recent_0014,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0295,Os números reais são 44% para Lula e 32% para Flávio.,,,
+recent_0015,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0886,"O algodão baiano bate recordes, e o estado é o segundo maior produtor do país.",,,
+recent_0016,0,news_outlet,,,,,,g1,https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/09/26/seguranca-domina-redes-dos-candidatos-ao-governo-do-rj-meio-ambiente-e-transporte-tem-pouco-espaco-aponta-fgv.ghtml,2026-09-26 11:00:00+00:00
+recent_0017,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/justica-proibe-repasses-da-braskem-a-reestruturacao-de-subsidiaria-mexicana.shtml,2026-09-25 11:59:00+00:00
+recent_0018,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/mercados/proibicao-das-bets-o-risco-de-empurrar-o-problema-para-o-mercado-clandestino/,2026-09-26 11:46:10+00:00
+recent_0019,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/ira-guerra-decisao-eua.ghtml,2026-09-25 13:09:46+00:00
+recent_0020,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/26/ia-ja-ajuda-a-escolher-roupa-comida-e-ate-namoro-video-explica-riscos-de-terceirizar-decisoes-para-chatbots.ghtml,2026-09-26 10:00:00+00:00
+recent_0021,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/tesouro-direto-bate-recorde-em-agosto-com-r-15-bi-em-investimentos,2026-09-25 17:51:00+00:00
+recent_0022,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/politica/gonet-brasil-ve-dificuldade-de-investigar-autoridades-diz-especialista/,2026-09-26 07:08:34+00:00
+recent_0023,1,synthetic,claude-opus-5-5,false_context,sober,recent_0205,"O Muse é da Meta, não do Google.",,,
+recent_0024,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/predio-desaba-no-morro-do-cantagalo-no-rio-de-janeiro.shtml,2026-09-24 07:51:00+00:00
+recent_0025,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0665,A notícia é um obituário; o curso de design não foi fechado.,,,
+recent_0026,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/receita-pf-e-mpf-investigam-uso-de-r-160-mi-de-creditos-previdenciarios-inexistentes.shtml,2026-09-25 15:58:00+00:00
+recent_0027,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0913,A declaração não prevê sanções ao Brasil.,,,
+recent_0028,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-destaca-papel-de-mulheres-em-visita-a-centro-de-refugiados/,2026-09-26 10:28:28+00:00
+recent_0029,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/23/ataque-a-tiros-na-africa-do-sul.ghtml,2026-09-23 08:02:59+00:00
+recent_0030,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-sena-3063/,2026-09-26 08:00:30+00:00
+recent_0031,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0272,A reportagem trata da disputa entre os dois países; não houve tratado.,,,
+recent_0032,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/relator-vota-contra-abrir-investigacao-contra-gonet-e-afastar-pgr-do-caso-master.shtml,2026-09-25 13:40:00+00:00
+recent_0033,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0020,Não há estudo do Ministério da Saúde nem tratamento no SUS; o número foi inventado.,,,
+recent_0034,1,synthetic,claude-opus-5-5,false_context,sober,recent_0942,Os campeonatos surgiram no Brasil e se espalharam pelo mundo.,,,
+recent_0035,0,news_outlet,,,,,,estadao,https://www.estadao.com.br/politica/eleicoes/tre-df-multa-arruda-por-publicacao-sobre-candidatura-nprp/,2026-09-26 00:59:47+00:00
+recent_0036,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0076,"Os indeferimentos foram atribuídos pelo Inep a documentação fora dos critérios, não a portaria do MEC.",,,
+recent_0037,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0526,"A busca ativa oferecerá acompanhamento e tratamento quando necessário, sem internação forçada.",,,
+recent_0038,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0501,A reportagem traz o luto de uma professora; não fala em ocultação de mortos pelo governo.,,,
+recent_0039,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0370,Tarcísio disse que não haverá corte de bolsas; as regras restringem apenas a modalidade BEPE.,,,
+recent_0040,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/saude/a-conversa-secreta-entre-o-seu-cerebro-e-o-seu-intestino/,2026-09-26 06:33:21+00:00
+recent_0041,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/23/deserto-do-atacama-el-nino.ghtml,2026-09-23 20:06:08+00:00
+recent_0042,0,news_outlet,,,,,,g1,https://g1.globo.com/mt/mato-grosso/eleicoes/2026/noticia/2026/09/25/quaest-mt-senado-25-setembro.ghtml,2026-09-26 01:14:28+00:00
+recent_0043,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/curiosidades/misturar-abacaxi-e-maca-no-liquidificador-gera-combinacao-saudavel-e-nutritiva-aprenda-a-receita/,2026-09-26 10:57:17+00:00
+recent_0044,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/comissao-europeia-propoe-liberar-42-bilhoes-de-euros-a-hungria.shtml,2026-09-24 22:22:00+00:00
+recent_0045,1,synthetic,claude-opus-5-5,false_context,sober,recent_0234,O acordo citado foi firmado com a Meta.,,,
+recent_0046,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/22/anuario-da-educacao-basica-2026.ghtml,2026-09-22 19:32:34+00:00
+recent_0047,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/fachin-cobra-manifestacao-da-pgr-sobre-casos-do-inss-e-master,2026-09-25 22:25:00+00:00
+recent_0048,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0786,O STF condenou Eduardo a um ano de detenção e multa de R$ 80 mil.,,,
+recent_0049,0,news_outlet,,,,,,g1,https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/09/25/datafolha-no-rj-presidencia-25-setembro.ghtml,2026-09-26 00:38:34+00:00
+recent_0050,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/22/primavera-comeca-nesta-terca-com-chuva-temporais-e-queda-de-temperatura-no-centro-sul.ghtml,2026-09-22 06:00:02+00:00
+recent_0051,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0081,"A empresa informou lucro pelo segundo trimestre seguido, com margem bruta acima de 80%.",,,
+recent_0052,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0333,"O debate será às 13h, com transmissão no g1 e nas redes sociais.",,,
+recent_0053,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/mega-sena-acumula-para-r-45-milhoes-confira-os-numeros-sorteados,2026-09-25 00:33:00+00:00
+recent_0054,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/por-todos-os-lados-cidade-russa-esta-cercada-por-ursos-que-ja-deixaram-6-mortos-em-um-mes.ghtml,2026-09-25 08:00:00+00:00
+recent_0055,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0168,"O estudo trata do início do surto na África, não de casos no Brasil.",,,
+recent_0056,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/mercados/kinea-regra-controle-custos-inteligencia-artificial/,2026-09-26 11:00:00+00:00
+recent_0057,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/23/agente-da-openai-invadiu-site-do-governo-da-australia-diz-primeiro-ministro-caso-e-inedito.ghtml,2026-09-24 01:09:16+00:00
+recent_0058,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/invasao-de-portal-australiano-por-ia-desafia-leis-de-responsabilizacao.shtml,2026-09-25 16:00:00+00:00
+recent_0059,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/c6n8mne9j73no?at_medium=RSS&at_campaign=rss,2026-09-24 20:57:21+00:00
+recent_0060,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0341,O índice é de 13% das transições.,,,
+recent_0061,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0752,Lula tem 60% e Flávio 24% em Pernambuco.,,,
+recent_0062,0,news_outlet,,,,,,g1,https://g1.globo.com/ba/bahia/eleicoes/2026/ao-vivo/debate-candidatos-senado-bahia.ghtml,2026-09-26 07:45:07+00:00
+recent_0063,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0221,"A notícia real descreve defesa do código aberto e um episódio de interrupção de invasão, não uma polícia especial.",,,
+recent_0064,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0202,Xi não abandonou a recepção e seguiu a agenda prevista.,,,
+recent_0065,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/19/acao-judicial-eua-anthropic-openai-spacexai-google-acordo-ilegal-desacelerar-desenvolvimento-ia.ghtml,2026-09-19 22:31:04+00:00
+recent_0066,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0727,A reportagem discute até que ponto foi uma vitória da IA; não houve pagamento do prêmio a uma empresa.,,,
+recent_0067,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0978,O embaixador disse que Pequim deu garantias; não houve rompimento de relações.,,,
+recent_0068,1,curated,gemini,,,,nenhum adoçante aprovado reverte diabetes,,,
+recent_0069,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/24/subvencoes-aos-combustiveis-ja-custaram-r40-bi-diz-ministro.ghtml,2026-09-24 18:28:05+00:00
+recent_0070,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/pacientes-com-doencas-raras-enfrentam-demora-em-diagnostico-e-dificuldade-de-acesso-a-tratamentos.shtml,2026-09-23 07:00:00+00:00
+recent_0071,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0476,"Abandonar sessões é forma antiga de protesto, usada há décadas; não há processo de expulsão.",,,
+recent_0072,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0351,A notícia não traz esse número de candidatos.,,,
+recent_0073,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0681,"O MapBiomas mediu a perda de 11,3 milhões de hectares em 40 anos; não previu desertificação até 2040.",,,
+recent_0074,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/agro/bracell-aposta-em-eficiencia-logistica-e-reducao-de-emissoes/,2026-09-26 10:00:40+00:00
+recent_0075,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0062,O debate aconteceu e foi transmitido pelo g1.,,,
+recent_0076,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/08/27/tempo-extra-negado-para-parte-dos-alunos-com-transtornos-mentais-enem.ghtml,2026-08-27 13:07:06+00:00
+recent_0077,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0664,O preço subiu por procura e chuvas; não há proibição de exportação.,,,
+recent_0078,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/agro/pesquisa-identifica-bacteria-capaz-de-reduzir-em-678-nematoide-na-soja/,2026-09-26 08:00:04+00:00
+recent_0079,1,synthetic,claude-opus-5-5,false_context,sober,recent_0852,"O caso é da distribuidora Enel, não da Sabesp.",,,
+recent_0080,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,,"A frase é de artigo de opinião, não do secretário-geral da ONU.",,,
+recent_0081,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/anthropic-diz-a-investidores-que-tera-lucro-pelo-segundo-trimestre-consecutivo.shtml,2026-09-14 02:05:00+00:00
+recent_0082,1,synthetic,claude-opus-5-5,false_context,sober,recent_0901,"As pesquisas são de instituições brasileiras, não da Nasa.",,,
+recent_0083,1,synthetic,claude-opus-5-5,false_context,sober,recent_0951,O projeto ainda será votado em 2º turno; o prefeito disse que sancionará se aprovado.,,,
+recent_0084,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0046,"Os números reais são 14,7% e 42,2%.",,,
+recent_0085,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/rio-de-janeiro-tem-o-setembro-mais-chuvoso-desde-o-inicio-das-medicoes-municipais-em-1997.shtml,2026-09-24 17:51:00+00:00
+recent_0086,1,curated,gemini,,,,exames de sangue não enfraquecem a imunidade,,,
+recent_0087,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0874,A onda de calor não prevê 45°C nem recorde histórico.,,,
+recent_0088,0,news_outlet,,,,,,g1,https://g1.globo.com/ro/rondonia/noticia/2026/09/26/nao-esbocava-sentimentos-diz-delegada-sobre-homem-preso-por-envolvimento-na-morte-da-irma-em-ro.ghtml,2026-09-26 13:00:00+00:00
+recent_0089,1,synthetic,claude-opus-5-5,false_context,sober,recent_0150,A previsão era de garoa e temperatura entre 13°C e 19°C.,,,
+recent_0090,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/o-furacao-que-colocou-litoral-do-mexico-em-alerta-em-meio-ao-super-el-nino.shtml,2026-09-23 13:41:00+00:00
+recent_0091,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0373,"A pesquisa encontrou centenas de construções monumentais, sem pirâmides maiores que as egípcias nem metrópole desse porte.",,,
+recent_0092,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0634,"Dois homens morreram e dois ficaram feridos ao içar uma telha que atingiu a rede elétrica, em obra de casa.",,,
+recent_0093,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/economia/money/macroeconomia/comercio-entre-brasil-e-ue-bate-recorde-durante-vigencia-do-acordo/,2026-09-26 07:25:38+00:00
+recent_0094,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ambiente/2026/09/mais-13-mil-mortes-por-calor-no-brasil-sao-estimadas-devido-ao-el-nino.shtml,2026-09-23 14:57:00+00:00
+recent_0095,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/02/bolsas-fapesp-restricoes-novas-regras-estagio-exterior.ghtml,2026-09-02 15:32:26+00:00
+recent_0096,1,synthetic,claude-opus-5-5,false_context,sober,recent_0415,"Delcy prometeu eleições, mas não deu prazos nem detalhes.",,,
+recent_0097,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cy74n45p7dyo?at_medium=RSS&at_campaign=rss,2026-09-14 14:13:04+00:00
+recent_0098,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/placa-que-homenageia-protesto-de-alunos-da-usp-em-1973-e-furtada-no-centro-de-sp.shtml,2026-09-24 21:35:00+00:00
+recent_0099,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0980,O ator disse que foi difícil e estudou o material; não abandonou o papel.,,,
+recent_0100,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0865,"A perda estimada equivale a um ano de aprendizado, sem esses outros números.",,,
+recent_0101,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0711,"A pesquisa é do Datafolha, não do Banco Central.",,,
+recent_0102,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/18/batalha-judicial-nyt-openai-microsoft.ghtml,2026-09-18 14:34:27+00:00
+recent_0103,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/zanin-manda-investigar-uso-de-ia-para-burlar-sistema-do-stf,2026-09-25 22:46:00+00:00
+recent_0104,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/saude/parada-cardiaca-como-age-o-metro-de-sp-dr-kalil-e-especialistas-explicam/,2026-09-26 10:37:56+00:00
+recent_0105,1,synthetic,claude-opus-5-5,false_context,sober,recent_0026,"O valor é de R$ 160 milhões, em nome de 14 municípios de SE e um de AL.",,,
+recent_0106,1,curated,gemini,,,,frequência sonora não elimina gordura,,,
+recent_0107,1,curated,gemini,,,,não existe 'passaporte de carbono' no Brasil,,,
+recent_0108,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0078,"O estudo é da Síntese Agro Science, não da Embrapa.",,,
+recent_0109,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0578,A pesquisa mostra que a maioria dos fiéis rejeita que as lideranças digam em quem votar.,,,
+recent_0110,1,synthetic,claude-opus-5-5,false_context,sober,recent_0320,A reportagem fala de lembranças que persistem; não há estudo sobre salário.,,,
+recent_0111,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0998,O dado é de um estudo independente; as empresas não admitiram nada disso.,,,
+recent_0112,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/ultradireitista-britanico-e-preso-apos-tentar-rasgar-bote-de-imigrantes.shtml,2026-09-25 00:22:00+00:00
+recent_0113,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0480,"Os alvos são executivos de banco e empresas ligadas a Vorcaro, não a diretoria do Banco do Brasil.",,,
+recent_0114,1,synthetic,claude-opus-5-5,false_context,sober,recent_0207,O TSE anunciou que o download será liberado no dia da votação.,,,
+recent_0115,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0755,A reportagem explica o fenômeno físico; não há proibição nem incêndios citados.,,,
+recent_0116,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/lider-do-pcc-e-preso-na-bolivia-e-transferido-para-sao-paulo,2026-09-26 00:47:00+00:00
+recent_0117,0,news_outlet,,,,,,g1,https://g1.globo.com/trabalho-e-carreira/noticia/2026/09/25/dia-de-eleicao-e-feriado-nacional-o-que-muda-para-quem-trabalhar-na-data-veja-direitos.ghtml,2026-09-25 09:00:00+00:00
+recent_0118,1,curated,gemini,,,,BC negou imposto sobre Pix; checado como falso,,,
+recent_0119,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0774,"Aziz tem 29%, e as simulações de segundo turno mostram disputa acirrada.",,,
+recent_0120,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0793,"Braide lidera com 46%, o que não garante vitória no 1º turno.",,,
+recent_0121,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/discord-apresenta-falhas-de-acesso-e-login-suporte-diz-que-servico-foi-normalizado.shtml,2026-09-15 15:37:00+00:00
+recent_0122,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/ck4gjjdvwjg8o?at_medium=RSS&at_campaign=rss,2026-09-25 21:48:22+00:00
+recent_0123,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cqde009w65y8o?at_medium=RSS&at_campaign=rss,2026-09-26 02:45:39+00:00
+recent_0124,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/autor-discute-se-nova-geracao-ainda-pode-prosperar-na-era-da-inteligencia-artificial.shtml,2026-09-26 02:00:00+00:00
+recent_0125,1,synthetic,claude-opus-5-5,false_context,sober,recent_0591,A empresa disse que o Claude ainda não opera de forma totalmente autônoma.,,,
+recent_0126,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/eleicoes/2026/noticia/2026/09/25/guilherme-derrite-e-andre-do-prado-nao-comparecem-a-debate-do-g1-entre-candidatos-ao-senado-por-sao-paulo.ghtml,2026-09-25 18:30:43+00:00
+recent_0127,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/curiosidades/por-que-seu-pet-esconde-comida-e-brinquedos-pela-casa-entenda-o-comportamento/,2026-09-26 07:44:48+00:00
+recent_0128,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/eua-e-china-nunca-se-deram-tao-bem-diz-trump-apos-dia-paparicando-xi-jinping.shtml,2026-09-25 01:01:00+00:00
+recent_0129,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0016,"O levantamento é da Escola de Comunicação da FGV, a pedido do g1.",,,
+recent_0130,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/06/havai-entra-em-estado-de-emergencia-com-aproximacao-do-furacao-lowell.ghtml,2026-09-07 04:15:34+00:00
+recent_0131,1,curated,gemini,,,,programa 'Vigília Nacional' não existe,,,
+recent_0132,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/cientistas-em-busca-da-materia-escura-identificam-uma-possivel-pista.shtml,2026-09-02 15:00:00+00:00
+recent_0133,1,synthetic,claude-opus-5-5,false_context,sober,recent_0164,"O Reino Unido anunciou investimento no fundo, sujeito a avaliação.",,,
+recent_0134,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0568,"Os hospitais fecharam as clínicas em acordo com o governo Trump, não por decisão da Suprema Corte.",,,
+recent_0135,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/tse-vai-liberar-download-do-e-titulo-ate-o-dia-da-eleicao.shtml,2026-09-25 18:29:00+00:00
+recent_0136,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0661,O funcionário disse que havia 'discussões construtivas' por meio de mediadores.,,,
+recent_0137,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/um-em-cada-tres-candidatos-a-camara-se-declara-preto-ou-pardo-mas-e-considerado-branco-diz-estudo.shtml,2026-09-25 15:37:00+00:00
+recent_0138,1,synthetic,claude-opus-5-5,false_context,sober,recent_0260,A reportagem não menciona exercício da Otan contra a Rússia.,,,
+recent_0139,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0928,"Havia risco de tempestades e tornado, sem furacão nem ordem de evacuação.",,,
+recent_0140,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/brasileirao/botafogo-pb-x-maringa-horario-e-onde-assistir-ao-jogo-da-serie-c/,2026-09-26 08:00:14+00:00
+recent_0141,1,curated,gemini,,,,Mercosul nunca anunciou criptomoeda única,,,
+recent_0142,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrio/2026/09/tratamentos-para-joelho-aliviam-sintomas-mas-nem-sempre-regeneram.shtml,2026-09-20 18:30:00+00:00
+recent_0143,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0849,"Foram 174 agentes, 61 viaturas, uma aeronave, um drone e 16 cães.",,,
+recent_0144,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/profissionais-de-ia-estao-genuinamente-assustados-com-futuro-da-humanidade-diz-pesquisador-que-se-demitiu-da-anthropic.shtml,2026-09-13 14:23:00+00:00
+recent_0145,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0334,A sensação não significa que o cérebro esteja sendo resfriado nem causa dano.,,,
+recent_0146,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-campanha-de-lula-ve-alivio-e-equipe-de-flavio-bolsonaro-mantem-aposta-em-voto-util.shtml,2026-09-25 02:19:00+00:00
+recent_0147,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/mae-loira-do-funk-ex-vereadora-do-rio-e-considerada-foragida-apos-condenacao-por-torturar-ex-marido.shtml,2026-09-24 16:26:00+00:00
+recent_0148,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/habitantes-de-gaza-se-abrigam-em-predios-com-risco-de-desabamento.shtml,2026-09-25 13:42:00+00:00
+recent_0149,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0013,"A reportagem fala de risco elevado de conflitos, sem contagem de 40 guerras.",,,
+recent_0150,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/sao-paulo-deve-ter-garoa-e-temperatura-variando-de-13c-a-19c-nesta-quinta-24.shtml,2026-09-24 08:00:00+00:00
+recent_0151,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0855,Os dois partidos foram a favor da legalização e da regulamentação.,,,
+recent_0152,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/faa-comeca-a-usar-ia-para-tentar-reduzir-atrasos-e-cancelamentos-de-voos.shtml,2026-09-21 20:23:00+00:00
+recent_0153,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0959,A reportagem mostra uma aluna do EJA que tirou 9 em geografia e sonha cursar Nutrição.,,,
+recent_0154,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0192,Não houve condenação da ONU; o texto original é um artigo de opinião.,,,
+recent_0155,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0576,O TST determinou que 60% permaneçam em atividade.,,,
+recent_0156,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0070,"A reportagem mostra demora no diagnóstico e dificuldade de acesso, com ações judiciais e vaquinhas.",,,
+recent_0157,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0955,"O dado vem de pesquisa sobre falta de professores, não do Ministério da Fazenda.",,,
+recent_0158,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0469,A taxa de inscrição é de R$ 225; não há gratuidade geral.,,,
+recent_0159,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0858,Lula não atribuiu 700 mil mortes a notícias enganosas no discurso.,,,
+recent_0160,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/23/por-que-e-tao-relevante-o-encontro-entre-trump-e-presidente-da-venezuela-a-15-km-de-onde-maduro-esta-preso.ghtml,2026-09-23 16:47:34+00:00
+recent_0161,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0074,A empresa busca ampliar eletrificação e biometano; não zerou emissões nem abandonou o diesel.,,,
+recent_0162,0,news_outlet,,,,,,g1,https://g1.globo.com/trabalho-e-carreira/noticia/2026/09/23/brasil-bate-recorde-de-pessoas-ocupadas.ghtml,2026-09-23 16:00:00+00:00
+recent_0163,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/curiosidades/truque-com-vinagre-e-saco-de-lixo-remove-a-poeira-do-ventilador-sem-precisar-desmonta-lo-saiba-como-fazer/,2026-09-26 06:33:01+00:00
+recent_0164,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/03/reino-unido-anuncia-investimento-em-fundo-criado-pelo-brasil-para-protecao-de-florestas-tropicais.ghtml,2026-09-03 17:52:10+00:00
+recent_0165,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/anthropic-e-openai-intensificam-guerra-de-precos-com-lancamento-de-modelos-mais-baratos.shtml,2026-09-22 22:45:00+00:00
+recent_0166,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/auto/jeep-lanca-versoes-especiais-de-85-anos-para-avenger-e-renegade/,2026-09-26 07:30:31+00:00
+recent_0167,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0890,Era um menino de dez anos.,,,
+recent_0168,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/surto-de-ebola-teria-comecado-meses-antes-de-anuncio-oficial.shtml,2026-09-21 20:00:00+00:00
+recent_0169,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/anac-muda-regras-em-caso-de-atrasos-e-cancelamentos-de-voos,2026-09-23 14:04:00+00:00
+recent_0170,1,synthetic,claude-opus-5-5,false_context,sober,recent_0996,O elenco comemorou o capítulo 100 com fantasias; a atriz não deixou a novela.,,,
+recent_0171,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/estudo-mais-completo-ate-agora-revela-origem-dos-morcegos-na-europa-ha-65-milhoes-de-anos.shtml,2026-09-24 09:00:00+00:00
+recent_0172,1,synthetic,claude-opus-5-5,false_context,sober,recent_0923,"A decisão foi do próprio conselho, por unanimidade no afastamento; não houve ordem do STF.",,,
+recent_0173,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/ao-vivo/assembleia-geral-da-onu-2026.ghtml,2026-09-25 16:05:37+00:00
+recent_0174,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/openai-pode-ter-feito-uso-nao-autorizado-de-dados-para-solucao-de-problema-do-milenio.shtml,2026-09-10 14:22:00+00:00
+recent_0175,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0635,Só há um debate previsto e nem todos têm presença garantida.,,,
+recent_0176,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/argentina-sob-milei-fecha-31-mil-empresas-e-245-mil-empregos-formais,2026-09-23 17:30:00+00:00
+recent_0177,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/saude/historico-familiar-de-doencas-define-sua-saude-entenda-papel-da-genetica/,2026-09-26 07:00:26+00:00
+recent_0178,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/eleicoes/tse-usara-starlink-de-musk-para-resultados-das-eleicoes-em-locais-remotos/,2026-09-26 08:00:44+00:00
+recent_0179,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0731,"A Bolsa estima a segunda maior receita, abaixo do recorde de 2022.",,,
+recent_0180,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0003,A cobertura obrigatória é só para casos de endometriose.,,,
+recent_0181,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/internacional/guerra-volta-etiopia/,2026-09-26 10:00:39+00:00
+recent_0182,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/cenipa-recupera-caixa-preta-de-helicoptero-que-levava-cantor-rick,2026-09-24 00:19:00+00:00
+recent_0183,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0566,Pezeshkian disse que cabe aos EUA encerrar a guerra e que está pronto para um acordo; não anunciou fim do programa.,,,
+recent_0184,1,synthetic,claude-opus-5-5,false_context,sober,recent_0069,"A declaração é de um ministro, não do presidente do Banco Central.",,,
+recent_0185,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/chihuahuas-sao-parte-coiotes-e-talvez-por-isso-sejam-pequenos-mas-bravos.shtml,2026-09-20 14:00:00+00:00
+recent_0186,1,curated,gemini,,,,fruta de sobremesa não anula nutrientes,,,
+recent_0187,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0575,"O SoftBank busca recursos para investir, não para comprar a OpenAI.",,,
+recent_0188,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0102,"A crítica foi de um diretor da Microsoft, e o documento é do processo do NYT contra as duas empresas.",,,
+recent_0189,1,synthetic,claude-opus-5-5,false_context,sober,recent_0403,Lula disse que o ajuste não pode ocorrer à custa do empobrecimento da população.,,,
+recent_0190,1,synthetic,claude-opus-5-5,false_context,sober,recent_0201,O TSE não anunciou voto pelo nome.,,,
+recent_0191,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/homem-invade-pista-de-decolagem-no-aeroporto-de-guarulhos-enquanto-airbus-decolava.shtml,2026-09-25 22:03:00+00:00
+recent_0192,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/genocidio-nao-e-adjetivo.shtml,2026-09-25 02:00:00+00:00
+recent_0193,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/fisiculturismo/ramon-dino-perde-titulo-da-classic-e-fica-em-terceiro-no-mr-olympia/,2026-09-26 05:42:20+00:00
+recent_0194,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/bets-que-continuarem-no-ar-apos-prazo-serao-bloqueadas-diz-durigan,2026-09-26 01:00:00+00:00
+recent_0195,1,synthetic,claude-opus-5-5,false_context,sober,recent_0982,"O apelo cobre 22 países, e o texto não atribui a falta de verba a cortes dirigidos ao Brasil.",,,
+recent_0196,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/10/el-nino-tem-75percent-de-chance-de-ser-o-mais-forte-desde-1950-diz-agencia-climatica-dos-eua.ghtml,2026-09-10 16:06:53+00:00
+recent_0197,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0178,A Starlink será só meio de transmissão em locais remotos; não faz apuração.,,,
+recent_0198,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0424,O acordo prevê corte parcial e diálogo; não encerra todas as disputas.,,,
+recent_0199,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0372,O SBT exibiu o direito de resposta; o apresentador não foi afastado.,,,
+recent_0200,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0008,"A OMS alertou para risco de surtos, sem estimativa de 50 milhões de mortes.",,,
+recent_0201,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/09/24/datafolha-numero-da-urna-presidente.ghtml,2026-09-25 01:51:13+00:00
+recent_0202,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/24/video-trump-faz-careta-com-voo-de-aviao-militar-durante-recepcao-a-xi-presidente-chines-nao-esboca-reacao.ghtml,2026-09-24 12:20:38+00:00
+recent_0203,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0335,"Três veículos foram barrados: MS Now, Politico e CNN.",,,
+recent_0204,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0206,"O especialista ouvido é Raphael Nishimura, da Universidade de Michigan.",,,
+recent_0205,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/muse-agente-de-inteligencia-artificial-da-meta-comeca-a-assumir-tarefas-do-dia-a-dia.shtml,2026-09-23 21:07:00+00:00
+recent_0206,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/ck9qr20pwjlwo?at_medium=RSS&at_campaign=rss,2026-09-24 18:54:05+00:00
+recent_0207,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/eleicoes/2026/noticia/2026/09/25/tse-anuncia-que-e-titulo-podera-ser-baixado-ate-no-dia-da-votacao.ghtml,2026-09-25 19:58:50+00:00
+recent_0208,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/luto-e-dor-transbordam-em-audiencia-sobre-canadense-que-vendia-veneno-para-suicidio.shtml,2026-09-24 18:58:00+00:00
+recent_0209,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0689,A mineradora já enviou amostras para teste; não houve veto do governo.,,,
+recent_0210,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0543,O ministério analisou 13 serviços e pediu investigação; não houve bloqueio nem multa.,,,
+recent_0211,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0399,Ele foi aprovado na USP em Ciência da Computação e se prepara para uma bolsa em Chicago; a mãe voltou a estudar.,,,
+recent_0212,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0381,As empresas perderam valor e cortaram previsões de receita; nenhuma declarou falência.,,,
+recent_0213,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0162,"O levantamento é do IBGE, não da FGV.",,,
+recent_0214,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0605,O governador não mencionou 150 mil vagas.,,,
+recent_0215,1,curated,gemini,,,,Uber negou sobretaxa por bateria; checado como falso,,,
+recent_0216,1,synthetic,claude-opus-5-5,false_context,sober,recent_0541,Michelle (22%) e Leila (19%) lideram; Bia Kicis e Erika Kokay têm 15% cada.,,,
+recent_0217,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/24/ibge-quer-incluir-mercado-de-drogas-ilicitas-no-pib-entenda-por-que-e-como-sera-o-calculo.ghtml,2026-09-24 11:00:00+00:00
+recent_0218,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/24/petroleiros-iranianos-apreendidos-pelos-eua-cruzam-atlantico.ghtml,2026-09-24 19:41:09+00:00
+recent_0219,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/open-ai-invade-site-com-dados-da-saude-publica-da-australia,2026-09-24 15:48:00+00:00
+recent_0220,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/eua-anunciam-r-13-bi-para-combate-ao-ebola-na-republica-democratica-do-congo.shtml,2026-09-24 18:01:00+00:00
+recent_0221,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/como-a-china-esta-agindo-para-manter-a-ia-sob-o-controle-humano.shtml,2026-09-14 12:47:00+00:00
+recent_0222,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0358,A suspeita envolve o setor de ônibus de São Paulo.,,,
+recent_0223,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0319,"A lei é do governo Meloni, na Itália.",,,
+recent_0224,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/nacional/brasil/dia-nacional-do-surdo-garantia-de-ensino-em-libras-e-portugues-escrito/,2026-09-26 06:37:48+00:00
+recent_0225,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ilustrada/2026/09/fernando-lemos-exorciza-as-ditaduras-em-portugal-e-no-brasil-com-o-surrealismo.shtml,2026-09-26 07:00:00+00:00
+recent_0226,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0348,O casal convive com os ursos na piscina e compartilha vídeos; não houve invasão nem mudança.,,,
+recent_0227,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0140,O jogo está mantido para sábado; não houve adiamento.,,,
+recent_0228,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/xi-jinping-defende-que-china-e-estados-unidos-sejam-parceiros-nao-rivais.shtml,2026-09-24 02:33:00+00:00
+recent_0229,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0701,O papa fez um alerta; não proibiu o uso de IA.,,,
+recent_0230,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0127,O comportamento pode estar ligado a hábitos naturais de cada espécie; não há esse dado.,,,
+recent_0231,1,curated,gemini,,,,'earthing' não sincroniza coração com campo magnético,,,
+recent_0232,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0247,A pesquisa vai mapear riscos; não há registro de milhares de mortes.,,,
+recent_0233,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/educacao/centro-paula-souza-abre-inscricoes-para-bolsas-de-intercambio-no-exterior/,2026-09-26 10:00:10+00:00
+recent_0234,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/economia/money/tecnologia/ceo-do-youtube-estamos-focados-em-esforcos-internos-de-seguranca/,2026-09-26 08:00:26+00:00
+recent_0235,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0239,"A reportagem mostra desigualdade na cobertura, sem esses números.",,,
+recent_0236,0,news_outlet,,,,,,g1,https://g1.globo.com/saude/noticia/2026/09/26/as-tecnicas-de-recuperacao-pos-treino-comprovadas-pela-ciencia-e-as-que-sao-apenas-moda.ghtml,2026-09-26 09:00:00+00:00
+recent_0237,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0845,"Pivetta tem 29% e Fagundes 27%, em empate técnico.",,,
+recent_0238,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/fechamento-repentino-de-escolas-de-idiomas-no-canada-frustra-intercambistas-brasileiros.shtml,2026-09-24 09:00:00+00:00
+recent_0239,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/desigualdade-na-cobertura-vacinal-contra-hpv-deixa-jovens-desprotegidos.shtml,2026-09-22 02:00:00+00:00
+recent_0240,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0653,Andrea Shaw venceu; Leyvina ficou em terceiro.,,,
+recent_0241,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0677,O Itamaraty não fez essa afirmação e não há investigação citada.,,,
+recent_0242,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0274,"A condenação é por difamação, com indenização; não trata de inelegibilidade.",,,
+recent_0243,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/c75gxk1vlnqo?at_medium=RSS&at_campaign=rss,2026-09-23 16:13:45+00:00
+recent_0244,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/anvisa-proibe-propaganda-de-caneta-emagrecedora-semavy,2026-09-25 12:37:00+00:00
+recent_0245,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0112,A polícia citou risco à segurança; não há relato de naufrágio.,,,
+recent_0246,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/apos-juiz-mandar-trump-devolver-acesso-a-veiculos-de-comunicacao-tv-e-barrada-em-voo-no-air-force-one-diz-jornal.ghtml,2026-09-26 03:11:53+00:00
+recent_0247,0,news_outlet,,,,,,g1,https://g1.globo.com/es/espirito-santo/noticia/2026/09/16/pesquisa-inedita-no-brasil-vai-rastrear-baleias-jubarte-por-satelite-e-mapear-risco-de-atropelamentos-por-navios-no-litoral-do-es.ghtml,2026-09-16 10:00:00+00:00
+recent_0248,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/nacional/brasil/brasil-tera-biblioteca-digital-de-anuncios-para-frear-golpes-digitais/,2026-09-26 02:30:42+00:00
+recent_0249,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0135,"O TSE, e não a Receita, anunciou que vai liberar o download até o dia da eleição.",,,
+recent_0250,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0401,Os bancos fizeram um alerta sobre riscos; não há esses números.,,,
+recent_0251,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0454,"A carta foi assinada por parlamentares dos EUA, não por ministros do governo.",,,
+recent_0252,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/estacao-espacial-chinesa-ganha-air-fryer-micro-ondas-e-filtro-de-agua-projetados-para-o-espaco.shtml,2026-09-22 18:19:00+00:00
+recent_0253,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/05/o-que-muda-no-mapa-mundi-apos-onu-aprovar-alteracao-de-distorcoes-nas-dimensoes-dos-continentes.ghtml,2026-09-05 06:00:00+00:00
+recent_0254,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/eleicoes/2026/noticia/2026/09/25/datafolha-sp-presidente-25-setembro.ghtml,2026-09-26 00:38:28+00:00
+recent_0255,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/openai-revela-mais-seis-casos-que-modelos-de-ia-ocultaram-erros-e-inventaram-dados.shtml,2026-09-17 12:54:00+00:00
+recent_0256,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0021,"As aplicações foram de R$ 15 bilhões e ficaram abaixo dos resgates de R$ 17,22 bilhões.",,,
+recent_0257,1,synthetic,claude-opus-5-5,fabrication,sober,,Ele disse que não quis ofender; não retirou o projeto nem pediu desculpas à CNBB.,,,
+recent_0258,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0979,A pesquisa é do Datafolha; o TSE não faz pesquisas eleitorais.,,,
+recent_0259,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0317,"A declaração é de Plínio Lemos Jorge, da Associação Nacional de Jogos e Loterias.",,,
+recent_0260,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/23/video-caca-britanico-cai-e-explode-em-solo-no-pais-de-gales.ghtml,2026-09-23 22:14:36+00:00
+recent_0261,0,news_outlet,,,,,,g1,https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/09/12/chuva-fraca-traz-alivio-mas-rio-da-prata-segue-com-trecho-seco-e-isolado-em-ms.ghtml,2026-09-12 21:53:02+00:00
+recent_0262,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/onde-investir/ata-do-copom-preocupacao-com-construtoras-e-vale-veja-os-destaques-da-semana/,2026-09-26 10:00:00+00:00
+recent_0263,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/tenente-da-marinha-e-encontrada-morta-na-usp,2026-09-25 15:35:00+00:00
+recent_0264,1,synthetic,claude-opus-5-5,false_context,sober,recent_0285,A remoção da santa era um boato; a CNBB não confirmou troca e o candidato negou a proposta.,,,
+recent_0265,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0938,"O feito é da startup americana Kindred, não da Embrapa.",,,
+recent_0266,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/08/27/prazo-para-renegociar-dividas-do-fies.ghtml,2026-08-28 02:05:55+00:00
+recent_0267,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0638,"Foram mais de 870 mil indícios, equivalentes a 88% dos registros de 2025.",,,
+recent_0268,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/21/caes-da-raca-chihuahua-sao-parte-coiotes-e-talvez-por-isso-sejam-pequenos-mas-bravos.ghtml,2026-09-21 15:26:21+00:00
+recent_0269,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/21/limites-planetarios-pioram.ghtml,2026-09-21 23:15:16+00:00
+recent_0270,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0228,"Xi defendeu que os países sejam parceiros, não rivais.",,,
+recent_0271,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0340,A Corte autorizou acesso para verificação; não houve revogação em massa.,,,
+recent_0272,0,news_outlet,,,,,,g1,https://g1.globo.com/fantastico/noticia/2026/09/20/entre-dois-mundos-por-que-a-ia-virou-campo-de-batalha-entre-eua-e-china.ghtml,2026-09-21 03:20:22+00:00
+recent_0273,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0347,"Os números são da pesquisa no Maranhão, não nacional.",,,
+recent_0274,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/politica/stf-condena-eduardo-a-pagar-r-80-mil-por-difamacao-contra-tabata/,2026-09-26 03:30:53+00:00
+recent_0275,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0486,A pesquisa busca alternativa ao cimento na mistura; não há uso em 500 obras.,,,
+recent_0276,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/politica/sp-pr-e-mg-tem-maior-numero-de-casos-de-violencia-politica-contra-a-mulher/,2026-09-26 07:00:20+00:00
+recent_0277,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0516,"Hélio Lopes segue candidato em Roraima, e o TSE não barrou essas candidaturas.",,,
+recent_0278,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0870,O dado é de 1 em cada 5 estudantes.,,,
+recent_0279,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/ia-soja-e-terras-raras-o-que-xi-e-trump-devem-negociar-nos-eua.shtml,2026-09-23 15:59:00+00:00
+recent_0280,1,curated,gemini,,,,MEC não comprou software de escore psicológico,,,
+recent_0281,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0618,A categoria Open não foi cancelada; os dois lideram as prévias.,,,
+recent_0282,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0147,Ela foi presa no Brasil após condenação; não há fuga nem prisão em Portugal.,,,
+recent_0283,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0011,"A proibição foi anunciada pelo governo federal, não decidida pelo STF.",,,
+recent_0284,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0559,Especialistas dizem que a medida é mais política do que técnica; não autoriza ação militar.,,,
+recent_0285,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/disputa-entre-flavio-e-lula-ganha-ares-de-guerra-espiritual-com-boato-sobre-nossa-senhora-aparecida.shtml,2026-09-25 19:13:00+00:00
+recent_0286,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-lula-e-flavio-bolsonaro-empatam-em-rejeicao-com-45.shtml,2026-09-24 21:40:00+00:00
+recent_0287,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/futebol/flamengo/como-o-flamengo-usa-dados-de-ingressos-para-estreitar-relacao-com-a-torcida/,2026-09-26 10:00:26+00:00
+recent_0288,0,news_outlet,,,,,,g1,https://g1.globo.com/saude/noticia/2026/09/06/os-adolescentes-chineses-que-consomem-medicamentos-para-adormecer-a-mente-e-fugir-da-realidade.ghtml,2026-09-06 14:04:39+00:00
+recent_0289,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0650,"A previsão era de temperaturas acima de 30°C, não 45°C nem recorde.",,,
+recent_0290,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0065,"A ação foi movida por um grupo privado, não pelo governo.",,,
+recent_0291,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0148,A ONU diz que 84% da infraestrutura foi destruída ou danificada.,,,
+recent_0292,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0970,"O atalho ativa recursos de acessibilidade, não libera canais pagos.",,,
+recent_0293,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0276,"Os números reais são dez vezes menores: 177, 29, 19 e 17.",,,
+recent_0294,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/fisiculturismo/mr-olympia-2026-canadense-lola-montez-vence-categoria-figure/,2026-09-26 02:25:14+00:00
+recent_0295,0,news_outlet,,,,,,g1,https://g1.globo.com/al/alagoas/eleicoes/2026/noticia/2026/09/25/quaest-al-presidente-de-25-de-setembro.ghtml,2026-09-26 00:39:30+00:00
+recent_0296,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0463,Não houve antecipação do feriado; a notícia é só previsão do tempo.,,,
+recent_0297,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0915,O manifesto condena os ataques e cobra que governos não apoiem a ofensiva.,,,
+recent_0298,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0238,Algumas escolas fecharam de repente; não houve ordem do governo nem retaliação.,,,
+recent_0299,1,synthetic,claude-opus-5-5,false_context,sober,recent_0999,O estudo não é da USP nem usou dados do SUS.,,,
+recent_0300,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0742,"Houve uma provocação verbal, sem agressão nem suspensão da sessão.",,,
+recent_0301,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/governo-cria-terceira-fase-do-desenrola-com-compra-de-dividas-pela-uni,2026-09-25 23:46:00+00:00
+recent_0302,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0530,Rick morreu na queda de um helicóptero em Santa Catarina.,,,
+recent_0303,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0669,"Ela é bicampeã, e Isa Pereira Nunes foi vice na edição anterior.",,,
+recent_0304,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0383,A notícia não relaciona a pobreza argentina ao Brasil.,,,
+recent_0305,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0224,"A política é nacional e voltada ao ensino bilíngue de estudantes surdos, não imposição da Unesco a todos.",,,
+recent_0306,1,synthetic,claude-opus-5-5,false_context,sober,recent_0879,"A rede cruzava Europa, Oriente Médio e norte da África, sem chegar à China.",,,
+recent_0307,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/24/banco-central-comeca-a-avaliar-ligacao-do-pix-com-a-europa.ghtml,2026-09-24 15:37:01+00:00
+recent_0308,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/06/g1-20-anos-a-arca-de-noe-das-sementes-que-guarda-a-comida-do-futuro.ghtml,2026-09-06 06:00:00+00:00
+recent_0309,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/na-onu-trump-ameaca-novamente-usar-forca-militar-na-america-latina,2026-09-22 17:31:00+00:00
+recent_0310,0,news_outlet,,,,,,folha,https://f5.folha.uol.com.br/celebridades/2026/09/paolla-oliveira-e-alessandra-negrini-trocam-flertes-em-video-da-netflix.shtml,2026-09-26 00:36:00+00:00
+recent_0311,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0593,"A multa prevista é de R$ 50 mil, e a extensão aos uniformes é apenas proposta de um vereador.",,,
+recent_0312,0,news_outlet,,,,,,g1,https://g1.globo.com/carros/noticia/2026/09/24/ford-recall-ranger-freios.ghtml,2026-09-24 14:23:14+00:00
+recent_0313,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0736,Os furacões estão no Pacífico e não ameaçam o Brasil.,,,
+recent_0314,1,synthetic,claude-opus-5-5,false_context,sober,,Os lançamentos estão previstos para novembro deste ano.,,,
+recent_0315,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/02/frente-fria-leva-chuva-ao-sudeste-e-frio-ganha-forca-no-sul-veja-previsao.ghtml,2026-09-02 06:00:44+00:00
+recent_0316,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/fisiculturismo/mr-olympia-2026-keone-pearson-domina-e-conquista-tetra-na-212/,2026-09-26 02:53:09+00:00
+recent_0317,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cmwyzzx3z5dyo?at_medium=RSS&at_campaign=rss,2026-09-25 21:55:46+00:00
+recent_0318,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0181,"As 600 mil mortes estimadas são da guerra anterior, encerrada em 2022.",,,
+recent_0319,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/governo-meloni-aprova-lei-que-limita-a-30-numero-de-alunos-em-salas-de-aula-que-nao-falam-italiano.shtml,2026-09-25 02:00:00+00:00
+recent_0320,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/06/por-que-voce-nunca-realmente-supera-a-epoca-de-ensino-medio-sao-lembrancas-que-voltam-o-tempo-todo.ghtml,2026-09-06 13:54:51+00:00
+recent_0321,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/business/ia-influencia-compras-online-empresas/,2026-09-26 11:00:00+00:00
+recent_0322,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/bancos-centrais-do-brasil-e-da-europa-avaliam-interligar-pix-com-tips,2026-09-24 13:31:00+00:00
+recent_0323,1,curated,gpt,,,,não há computação quântica estável em temperatura ambiente,,,
+recent_0324,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0544,As buscas continuavam; a aeronave não havia sido encontrada.,,,
+recent_0325,1,synthetic,claude-opus-5-5,false_context,sober,recent_0171,"O estudo aponta origem na Europa, e os fósseis não são do Piauí.",,,
+recent_0326,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0674,"A declaração foi de Donald Trump, não de Lula.",,,
+recent_0327,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0611,O TRE não faz previsões; a pesquisa aponta segundo turno.,,,
+recent_0328,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0461,"A operação foi de órgãos ambientais, não do Exército.",,,
+recent_0329,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0945,Xi disse que os países alcançaram entendimento comum e discursou no jantar de gala.,,,
+recent_0330,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0580,"O alerta é de órgãos meteorológicos, não da OMS.",,,
+recent_0331,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/mortes-autora-da-letra-do-hino-de-pedregulho-marcou-geracoes-como-professora.shtml,2026-09-23 22:02:00+00:00
+recent_0332,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/data-centers-serao-motor-e-foco-de-tensao-global-aponta-forum-economico-mundial.shtml,2026-09-22 15:08:00+00:00
+recent_0333,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/eleicoes/2026/noticia/2026/09/25/debate-do-g1-com-candidatos-de-sp-ao-senado-veja-quem-participa-horario-regras-e-como-assistir.ghtml,2026-09-25 06:00:00+00:00
+recent_0334,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/curiosidades/por-que-o-sorvete-da-a-sensacao-de-que-o-cerebro-esta-congelando-entenda-o-que-acontece/,2026-09-26 02:23:31+00:00
+recent_0335,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/juiz-dos-eua-manda-trump-restabelecer-acesso-de-imprensa-a-casa-branca.shtml,2026-09-24 07:03:00+00:00
+recent_0336,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0595,O grito do Ipiranga foi de dom Pedro; Leopoldina assinou o decreto como regente no Rio.,,,
+recent_0337,1,synthetic,claude-opus-5-5,false_context,sober,recent_0773,Não há proibição da União Europeia; a reportagem trata de receios sobre privacidade.,,,
+recent_0338,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0124,"A discussão é do autor Daniel Susskind, com visão equilibrada.",,,
+recent_0339,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0703,"Havia um empresário a bordo com o cantor, não cinco.",,,
+recent_0340,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/suprema-corte-autoriza-governo-trump-a-acessar-bases-para-verificar-cidadania-de-eleitores.shtml,2026-09-25 18:27:00+00:00
+recent_0341,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/carreira/de-cfo-a-ceo-por-que-a-cadeira-de-financas-virou-caminho-para-o-comando/,2026-09-26 10:59:00+00:00
+recent_0342,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/ampliacao-da-dutra-no-grande-rio-deve-ser-concluida-em-um-ano,2026-09-24 18:31:00+00:00
+recent_0343,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0288,"O relato veio de adolescentes à BBC, não de relatório oficial do governo chinês.",,,
+recent_0344,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/01/calendario-pe-de-meia-de-setembro.ghtml,2026-09-01 06:01:34+00:00
+recent_0345,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/sao-paulo-tem-o-inverno-mais-chuvoso-ja-registrado-nivel-do-cantareira-sobe.shtml,2026-09-24 23:21:00+00:00
+recent_0346,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/14/seis-meses-do-eca-digital-ampliacao-da-responsabilidade-das-plataformas-ainda-e-um-grande-desafio-dizem-especialistas.ghtml,2026-09-14 21:23:19+00:00
+recent_0347,0,news_outlet,,,,,,g1,https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/09/25/quaest-ma-presidente-25-setembro.ghtml,2026-09-26 01:48:18+00:00
+recent_0348,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/03/compartilhamos-a-casa-com-uma-familia-de-ursos-que-toma-banho-varios-dias-por-semana-na-nossa-piscina.ghtml,2026-09-03 12:40:33+00:00
+recent_0349,0,news_outlet,,,,,,g1,https://g1.globo.com/mg/minas-gerais/noticia/2026/09/25/governo-aprova-compra-de-114-lojas-do-epa-pelo-supermercados-bh-entenda-a-negociacao.ghtml,2026-09-26 00:51:15+00:00
+recent_0350,0,news_outlet,,,,,,g1,https://g1.globo.com/trabalho-e-carreira/noticia/2026/09/23/eleicoes-postar-opiniao-politica-nas-redes-sociais-pode-afetar-a-vida-profissional-entenda.ghtml,2026-09-23 09:00:00+00:00
+recent_0351,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/03/gabaritos-do-encceja-2026-sao-divulgados.ghtml,2026-09-03 23:34:52+00:00
+recent_0352,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0244,A Anvisa proibiu apenas a propaganda do produto; a venda continua permitida.,,,
+recent_0353,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cw14dy6nzkpzo?at_medium=RSS&at_campaign=rss,2026-09-24 17:51:32+00:00
+recent_0354,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0757,O texto trata da história do fenômeno; não há proposta de proibição na França.,,,
+recent_0355,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0116,Ele foi preso na Bolívia e transferido para São Paulo.,,,
+recent_0356,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/pop/celebridades/vertigem-em-livro-lela-brandao-propoe-ouvir-atraves-do-vazio/,2026-09-26 08:00:44+00:00
+recent_0357,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/05/justica-devolve-vaga-de-professor-cotista.ghtml,2026-09-05 17:04:52+00:00
+recent_0358,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/integrante-da-cupula-do-pcc-e-suspeito-de-dar-ordens-e-receber-dinheiro-do-setor-de-onibus-de-sp.shtml,2026-09-26 02:00:00+00:00
+recent_0359,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/trump-convida-putin-para-reuniao-do-g20-nos-eua.shtml,2026-09-23 15:57:00+00:00
+recent_0360,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/lei-das-burcas-proposta-pela-ultradireita-comeca-a-valer-em-portugal.shtml,2026-09-23 17:39:00+00:00
+recent_0361,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/trump-minimiza-alerta-de-lideres-de-ia-e-diz-que-eua-ja-tem-controle-sobre-setor.shtml,2026-09-14 21:19:00+00:00
+recent_0362,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/disputa-judicial-sobre-o-bloqueio-de-jornalistas-na-casa-branca-deve-se-arrastar-entenda-proximos-passos.shtml,2026-09-26 02:00:00+00:00
+recent_0363,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0346,Especialistas dizem que aferição de idade e fim do scroll infinito ainda não aconteceram; não há multas desse porte.,,,
+recent_0364,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/internacional/reuniao-de-trump-e-delcy-e-tapa-na-cara-da-democracia-dizem-venezuelanos/,2026-09-26 11:00:40+00:00
+recent_0365,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0581,A Enap divulgou nova lista de classificados para as vagas remanescentes.,,,
+recent_0366,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0672,"Os meteorologistas falam de chuva acima da média nas próximas semanas, sem esses números.",,,
+recent_0367,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0043,A reportagem só descreve a combinação como saudável; os números foram inventados.,,,
+recent_0368,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0744,A informação não foi divulgada pela ONU.,,,
+recent_0369,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/25/governo-anuncia-desenrola-30-para-renegociar-r-150-bilhoes-em-dividas.ghtml,2026-09-26 01:35:27+00:00
+recent_0370,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/campinas-regiao/educacao/noticia/2026/08/28/tarcisio-nega-cortes-na-fapesp-apos-mudancas-em-regras-de-bolsas-no-exterior.ghtml,2026-08-28 19:31:02+00:00
+recent_0371,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/china-acelera-investimentos-em-ia-enquanto-economia-desacelera.shtml,2026-09-21 20:56:00+00:00
+recent_0372,0,news_outlet,,,,,,folha,https://f5.folha.uol.com.br/colunistas/outro-canal/2026/09/sbt-perde-recurso-e-exibe-resposta-de-erika-hilton-no-ratinho-antes-das-eleicoes.shtml,2026-09-26 05:23:00+00:00
+recent_0373,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cwd08x93gn2do?at_medium=RSS&at_campaign=rss,2026-09-25 10:19:52+00:00
+recent_0374,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/aeroporto-de-malpensa-em-milao-muda-de-nome-para-homenagear-berlusconi.shtml,2026-09-25 22:34:00+00:00
+recent_0375,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0893,A previsão não é da Anatel.,,,
+recent_0376,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0117,"Há quem possa trabalhar na data, com direitos garantidos; não existe multa por abrir.",,,
+recent_0377,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/09/26/voo-varig-820-conheca-o-piloto-do-interior-de-sp-que-fez-pouso-historico-em-tragedia-na-franca.ghtml,2026-09-26 14:00:00+00:00
+recent_0378,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0539,"A reunião foi na Casa Branca, em Washington.",,,
+recent_0379,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0121,"Houve falha de acesso e login, já normalizada; não houve vazamento.",,,
+recent_0380,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/eleicoes/2026/noticia/2026/09/04/entenda-por-que-um-deputado-eleito-pode-puxar-outro-candidato-nas-eleicoes.ghtml,2026-09-04 06:00:00+00:00
+recent_0381,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/gigantes-do-setor-de-apostas-perdem-r-228-bi-em-valor-de-mercado-com-aperto-regulatorio-no-mundo.shtml,2026-09-25 07:00:00+00:00
+recent_0382,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0517,A USP não extinguiu cotas; a reportagem conta a história de uma aluna aprovada.,,,
+recent_0383,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/pobreza-na-argentina-volta-subir-e-atinge-323-da-populacao,2026-09-25 13:00:00+00:00
+recent_0384,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0132,"O experimento detectou um único e minúsculo choque, uma possível pista.",,,
+recent_0385,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0722,Não houve 40 milhões de reclamações nem ameaça de banimento por 12 países.,,,
+recent_0386,1,synthetic,claude-opus-5-5,fabrication,sober,,Xi fez a visita; a análise tratava do objetivo da viagem.,,,
+recent_0387,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/03/o-que-a-populacao-pensa-sobre-a-educacao-2026.ghtml,2026-09-03 06:01:24+00:00
+recent_0388,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0868,"O estudo encontrou correlação, sem quantificar redução de 60% nem corte pela metade.",,,
+recent_0389,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0316,"Pearson conquistou o tetra; Lucas Garcia foi segundo e Clarida, terceiro.",,,
+recent_0390,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/22/soltamos-a-besta-como-o-mundo-se-dividiu-sobre-ate-onde-deixar-a-ia-avancar.ghtml,2026-09-22 10:00:00+00:00
+recent_0391,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0990,As mensagens mostram consultas a um investigado; não houve fechamento da distribuidora.,,,
+recent_0392,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/noticia/2026/09/26/sao-paulo-amanhece-sob-forte-nevoeiro-neste-sabado-temperaturas-podem-checar-ate-a-30c-durante-o-dia.ghtml,2026-09-26 13:54:16+00:00
+recent_0393,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/economia/money/macroeconomia/apostas-nao-sao-a-principal-causa-de-endividamento-dizem-especialistas/,2026-09-26 08:05:45+00:00
+recent_0394,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/ck790g72qev5o?at_medium=RSS&at_campaign=rss,2026-09-26 00:45:58+00:00
+recent_0395,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/procuradoria-francesa-pede-prorrogacao-de-prisao-de-ex-namorado-de-modelo-paulista-encontrada-morta.shtml,2026-09-24 13:37:00+00:00
+recent_0396,1,curated,gemini,,,,RSA não foi quebrado por computador quântico,,,
+recent_0397,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/ciencia-busca-novos-tratamentos-e-exames-para-canceres-causados-pelo-hpv.shtml,2026-09-22 02:00:00+00:00
+recent_0398,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/08/7-em-cada-10-alunos-de-15-anos-no-brasil-nao-sabem-fazer-contas-simples-mostra-pisa.ghtml,2026-09-08 10:30:00+00:00
+recent_0399,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/04/g1-20-anos-da-periferia-ao-mba-nos-estados-unidos-a-historia-de-quem-foi-o-primeiro-da-familia-a-fazer-faculdade.ghtml,2026-09-04 06:00:00+00:00
+recent_0400,1,curated,gemini,,,,sem evidência de perda de memória por descafeinado,,,
+recent_0401,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/22/bancos-alertam-para-riscos-de-golpes-e-fraude-em-compras-com-agentes-de-ia.ghtml,2026-09-22 16:36:58+00:00
+recent_0402,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/08/30/antes-ameacadas-baleias-jubarte-abundam-no-litoral-brasileiro.ghtml,2026-08-30 11:00:46+00:00
+recent_0403,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/eleicoes/lula-fala-a-empresarios-sobre-conciliar-responsabilidade-social-e-fiscal/,2026-09-26 02:38:13+00:00
+recent_0404,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0637,"Quem participou do anúncio foi o ministro da Fazenda, Dario Durigan.",,,
+recent_0405,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/18/23percent-dos-jovens-com-dificuldade-de-mobilidade-e-sem-deficiencia-cognitiva-sao-analfabetos-no-brasil.ghtml,2026-09-18 16:00:00+00:00
+recent_0406,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0911,A disputa entre gestoras será analisada pela CVM; o fundo não foi fechado.,,,
+recent_0407,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-eduardo-paes-psd-lidera-com-43-das-intencoes-de-voto-no-rio.shtml,2026-09-24 21:14:00+00:00
+recent_0408,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0760,"O valor citado é de R$ 1 bilhão, e o dado não é atribuído à PF.",,,
+recent_0409,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0739,A investigação está em andamento; não houve conclusão nem banimento.,,,
+recent_0410,1,synthetic,claude-opus-5-5,false_context,sober,recent_0783,"A análise usa dados do Pisa 2025, não do Saeb 2019.",,,
+recent_0411,1,synthetic,claude-opus-5-5,false_context,sober,recent_0929,Especialistas projetam esse risco; a medida ainda não entrou em vigor e não há medição.,,,
+recent_0412,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0586,"O dado é de uma pesquisa, e as regras são das próprias escolas, não do MEC.",,,
+recent_0413,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/pt-e-pl-buscam-desidratar-lider-nas-pesquisas-e-replicar-polarizacao-nacional-no-rn.shtml,2026-09-26 02:00:00+00:00
+recent_0414,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/prep-injetavel-tem-maior-adesao-e-menor-exposicao-ao-hiv-mostra-estudo-da-fiocruz.shtml,2026-09-25 19:37:00+00:00
+recent_0415,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/em-1o-discurso-na-onu-delcy-agradece-a-trump-e-fala-em-renascimento-da-venezuela-sem-citar-maduro.shtml,2026-09-24 00:31:00+00:00
+recent_0416,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/modelo-paulista-e-encontrada-morta-em-carro-do-ex-namorado-na-franca.shtml,2026-09-23 20:16:00+00:00
+recent_0417,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/meta-entra-com-processo-contra-agencia-que-regula-lei-que-protege-menores-de-conteudo-nocivo-no-reino-unido.shtml,2026-09-20 18:55:00+00:00
+recent_0418,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0464,"O alerta vem de um estudo científico, não da OMS.",,,
+recent_0419,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/parte-do-vale-do-silicio-ve-interesse-comercial-por-tras-de-discurso-de-seguranca-e-desaceleracao-da-ia.shtml,2026-09-15 03:07:00+00:00
+recent_0420,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0597,"O Brasil ganha espaço na disputa, mas não supera a China nem tem o maior centro do mundo.",,,
+recent_0421,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0407,Paes lidera com 43%; não houve desistência nem apoio a Ruas.,,,
+recent_0422,0,news_outlet,,,,,,g1,https://g1.globo.com/ma/maranhao/noticia/2026/09/26/justica-conclui-fase-de-depoimentos-em-processo-contra-pastor-acusado-de-abusar-de-fieis-no-ma.ghtml,2026-09-26 14:14:41+00:00
+recent_0423,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrio/2026/09/recuperacao-apos-exercicio-fisico-demora-mais-com-a-idade-entenda.shtml,2026-09-19 21:00:00+00:00
+recent_0424,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/26/china-eua-tarifas.ghtml,2026-09-26 13:57:07+00:00
+recent_0425,1,synthetic,claude-opus-5-5,false_context,sober,recent_0088,"O caso ocorreu em Jaru, Rondônia, e a prisão foi feita pela Polícia Civil.",,,
+recent_0426,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0152,"A ferramenta é usada nos EUA, não no Brasil.",,,
+recent_0427,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0253,"A correção foi aprovada na ONU e só incentiva o uso de outros mapas, sem obrigação.",,,
+recent_0428,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0976,"O Brasil é o segundo mais perigoso, e as mortes dobraram, não triplicaram.",,,
+recent_0429,1,curated,gpt,,,,não houve iPhone biodegradável em 2026,,,
+recent_0430,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/08/quase-metade-dos-alunos-no-brasil-usa-chatbots-de-ia-para-estudar-indice-e-maior-do-que-em-paises-da-ocde.ghtml,2026-09-08 10:30:00+00:00
+recent_0431,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0040,"A reportagem diz que o eixo influencia emoções, mas as decisões intencionais continuam na mente; não é estudo de Harvard.",,,
+recent_0432,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0356,A notícia trata do lançamento do livro; os números foram inventados.,,,
+recent_0433,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/24/chuva-forte-atinge-parte-do-sudeste-e-fumaca-de-queimadas-avanca-pelo-norte-veja-previsao.ghtml,2026-09-24 06:00:01+00:00
+recent_0434,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0010,Os planos não citam 500 data centers nem isenção total por 30 anos.,,,
+recent_0435,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0712,"O especialista fala de maior risco de encontros, sem invasão nem ataques em shoppings.",,,
+recent_0436,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/economia/money/macroeconomia/fim-das-bets-e-desenrola-3-0-soam-de-carater-eleitoreiro-dizem-analistas/,2026-09-26 07:00:47+00:00
+recent_0437,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/19/ceo-da-nvidia-diz-que-ia-nao-vai-acabar-com-o-mundo-ate-2030-0percent-de-chance.ghtml,2026-09-19 18:47:02+00:00
+recent_0438,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/19/baleias-de-luto-por-que-uma-mae-jubarte-permaneceu-ao-lado-de-seu-filhote-natimorto.ghtml,2026-09-19 10:00:00+00:00
+recent_0439,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0398,"O dado vem do Pisa, levantamento internacional da OCDE, não de relatório do MEC.",,,
+recent_0440,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/andar-de-montanha-russa-pode-causar-lesoes-no-cerebro-e-na-coluna-entenda.shtml,2026-09-21 22:26:00+00:00
+recent_0441,0,news_outlet,,,,,,g1,https://g1.globo.com/carros/noticia/2026/09/25/volkswagen-e-audi-anunciam-recall-de-quase-3-milhoes-de-carros-veja-modelos-afetados.ghtml,2026-09-25 19:28:48+00:00
+recent_0442,1,synthetic,claude-opus-5-5,false_context,sober,recent_0572,A visita teve elogios e 'piadas de tiozão'; o hambúrguer foi uma declaração antiga de Trump.,,,
+recent_0443,0,news_outlet,,,,,,g1,https://g1.globo.com/trabalho-e-carreira/noticia/2026/09/24/greve-caixa.ghtml,2026-09-24 23:47:55+00:00
+recent_0444,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0820,A trajetória descrita é da atriz Fernanda Concon.,,,
+recent_0445,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0217,"O IBGE estuda incluir o mercado de drogas ilícitas, com resultados previstos para 2028.",,,
+recent_0446,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0219,"A reportagem cita um episódio anterior, na Hugging Face, não 300 invasões.",,,
+recent_0447,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0691,"Trump anunciou o cargo e uma força-tarefa, sem esses valores ou efetivo.",,,
+recent_0448,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0663,As bets prometeram ir à Justiça; não há decisão.,,,
+recent_0449,1,synthetic,claude-opus-5-5,false_context,sober,recent_0248,"A biblioteca é para frear golpes digitais, com consulta da Justiça e do consumidor.",,,
+recent_0450,1,synthetic,claude-opus-5-5,false_context,sober,recent_0509,Ele disse que é prematuro afirmar isso e que a IA não pode avançar sem segurança.,,,
+recent_0451,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/ao-vivo/trump-e-xi-jinping-se-reunem-nos-eua.ghtml,2026-09-25 20:10:09+00:00
+recent_0452,0,news_outlet,,,,,,g1,https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/09/08/rio-da-prata-seca-e-200-peixes-ilhados-em-pocas-sao-resgatados-em-ms.ghtml,2026-09-08 22:19:34+00:00
+recent_0453,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0613,A proibição é para correção de redações e provas; o prazo de adequação é de 12 meses e não há multa.,,,
+recent_0454,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/c9x2zm3gpv74o?at_medium=RSS&at_campaign=rss,2026-09-25 01:13:11+00:00
+recent_0455,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0625,"O encontro ocorreu, com executivos e ministros.",,,
+recent_0456,1,curated,gemini,,,,vitamina D não supera vacinas,,,
+recent_0457,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/reino-unido-e-alemanha-estao-entre-paises-mais-expostos-ao-poder-economico-da-china.shtml,2026-09-24 17:36:00+00:00
+recent_0458,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0474,"O estudo é de pesquisadores, não do MEC, e não mede dobra de notas.",,,
+recent_0459,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0495,A Alego informou o acidente; não há suspensão da eleição.,,,
+recent_0460,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cm2gryker9mo?at_medium=RSS&at_campaign=rss,2026-09-23 17:37:47+00:00
+recent_0461,0,news_outlet,,,,,,g1,https://g1.globo.com/es/espirito-santo/noticia/2026/09/01/operacao-contra-desmatamento-ilegal-embarga-area-equivalente-a-mais-de-100-campos-de-futebol-no-es.ghtml,2026-09-01 15:20:33+00:00
+recent_0462,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0952,"As universidades foram punidas, não fechadas, e o número de 300 foi inventado.",,,
+recent_0463,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/04/tempo-7-de-setembro-veja-previsao.ghtml,2026-09-04 06:00:00+00:00
+recent_0464,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/virus-htlv-1-causa-sindrome-inflamatoria-em-assintomaticos-aponta-estudo.shtml,2026-09-20 21:10:00+00:00
+recent_0465,1,synthetic,claude-opus-5-5,false_context,sober,recent_0780,"O eclipse foi lunar, com a Terra entre o Sol e a Lua.",,,
+recent_0466,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0875,"A obesidade atinge 1/4 dos adultos, e o excesso de peso somado chega a 66,8%.",,,
+recent_0467,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/zema-quer-tirar-universidades-do-mec-para-priorizar-educacao-basica-diz-representante-da-campanha.shtml,2026-09-24 02:00:00+00:00
+recent_0468,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0029,A informação não foi divulgada pela ONU.,,,
+recent_0469,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-carlos-regiao/educacao/noticia/2026/09/04/vestibular-da-unesp-2027-abre-inscricoes-para-mais-de-58-mil-vagas-veja-datas.ghtml,2026-09-04 06:00:00+00:00
+recent_0470,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0761,O ministro disse que a perda terá de ser compensada; não falou em quebra nem corte do Bolsa Família.,,,
+recent_0471,1,synthetic,claude-opus-5-5,false_context,sober,recent_0555,A reportagem não menciona oferta pelo SUS.,,,
+recent_0472,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/papa-diz-que-apocalipse-executado-pela-ia-e-um-risco-real.shtml,2026-09-24 12:04:00+00:00
+recent_0473,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/suspeito-de-tentar-estuprar-menino-em-guaruja-sp-morre-apos-sofrer-queimaduras.shtml,2026-09-25 00:11:00+00:00
+recent_0474,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/16/dormir-bem-pode-ajudar-no-desempenho-escolar-de-adolescentes-mostra-estudo.ghtml,2026-09-16 10:00:00+00:00
+recent_0475,0,news_outlet,,,,,,g1,https://g1.globo.com/ap/amapa/noticia/2026/09/18/avanco-do-petroleo-acende-alerta-para-impactos-em-manguezais-e-corais-raros-na-costa-do-ap.ghtml,2026-09-18 10:00:01+00:00
+recent_0476,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/internacional/onu-abandono-sessoes-protesto-historia/,2026-09-26 09:00:15+00:00
+recent_0477,0,news_outlet,,,,,,g1,https://g1.globo.com/bom-dia-brasil/noticia/2026/09/18/tempo-umido-e-falta-de-sol-aumentam-procura-por-lavanderias-e-alternativas-para-secar-roupas-no-centro-sul.ghtml,2026-09-18 16:36:12+00:00
+recent_0478,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0508,"A análise é do cientista político Rafael Cortez, não de ministro do STF, e não fala em impedimento.",,,
+recent_0479,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0093,O comércio bateu recorde; não há dado de dobro nem de superação da China.,,,
+recent_0480,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/policia-e-mp-deflagram-nova-fase-da-operacao-carbono-oculto-em-sp,2026-09-24 12:47:00+00:00
+recent_0481,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0806,"A erupção foi do Anak Krakatau, na Indonésia.",,,
+recent_0482,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0584,"O alerta foi da Anvisa, não da OMS.",,,
+recent_0483,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0914,Flávio tem a maior rejeição entre as mulheres.,,,
+recent_0484,1,curated,gemini,,,,instituição inexistente; associação cognitiva inventada,,,
+recent_0485,1,synthetic,claude-opus-5-5,false_context,sober,recent_0310,O vídeo é de campanha pelos 15 anos da Netflix no Brasil.,,,
+recent_0486,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/pesquisadores-usam-fezes-humanas-para-criar-concreto-mais-resistente.shtml,2026-09-22 14:00:00+00:00
+recent_0487,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0520,"O texto cita expansão incluindo a Flórida, ligada a calor, urbanização e viagens.",,,
+recent_0488,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0193,Ramon Dino terminou em terceiro; não foi desclassificado.,,,
+recent_0489,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cje8vdz8324o?at_medium=RSS&at_campaign=rss,2026-09-23 08:02:26+00:00
+recent_0490,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0397,A reportagem fala da busca por novos tratamentos e exames; não há cura.,,,
+recent_0491,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0934,"A previsão era de sol com nuvens e noite de céu limpo, sem alerta.",,,
+recent_0492,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0594,A reportagem trata de relatos de relação afetiva com chatbots; não há proibição no Japão.,,,
+recent_0493,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0128,Houve elogios e simbolismo; não houve fim de todas as tarifas.,,,
+recent_0494,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0380,O 'puxador' ajuda o partido a conquistar cadeiras; ele não escolhe quem ocupa as vagas.,,,
+recent_0495,0,news_outlet,,,,,,g1,https://g1.globo.com/go/goias/noticia/2026/09/26/deputado-estadual-amilton-filho-morre-em-acidente-na-br-050.ghtml,2026-09-26 12:14:44+00:00
+recent_0496,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/saude/tecnologia-pode-facilitar-transplante-capilar-ao-multiplicar-fios-de-cabelo/,2026-09-26 09:00:56+00:00
+recent_0497,1,synthetic,claude-opus-5-5,false_context,sober,recent_0552,"A proibição foi anunciada pelo governo federal, não decidida pelo STF.",,,
+recent_0498,1,curated,gemini,,,,5G não tem efeito comprovado no sono; agência não emitiu relatório,,,
+recent_0499,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0044,"O valor proposto é de 4,2 bilhões de euros.",,,
+recent_0500,1,synthetic,claude-opus-5-5,false_context,sober,recent_0414,"O estudo é da Fiocruz, feito no Brasil.",,,
+recent_0501,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/22/o-luto-da-professora-que-perdeu-mais-de-200-alunos-no-duplo-terremoto-na-venezuela-eram-como-meus-filhos.ghtml,2026-09-22 12:17:34+00:00
+recent_0502,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0666,A pesquisa trata do uso sem evidência de benefício; não compara internações com drogas ilícitas.,,,
+recent_0503,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/andre-mendonca-determina-que-redes-sociais-derrubem-noticia-falsa-sobre-flavio-bolsonaro-e-nossa-senhora.shtml,2026-09-25 22:23:00+00:00
+recent_0504,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0225,O texto não traz esses números.,,,
+recent_0505,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0058,O caso expõe desafios de responsabilização; não houve multa nem decisão judicial.,,,
+recent_0506,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0166,A Jeep lançou versões especiais comemorativas; não encerrou a produção nem deixou o país.,,,
+recent_0507,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/09/teste-questoes-mais-faceis-de-ciencias-do-pisa-e-mais-dificeis.ghtml,2026-09-09 09:02:39+00:00
+recent_0508,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/politica/orcamento-e-stf-vao-dificultar-agenda-do-proximo-governo-diz-rafael-cortez/,2026-09-26 07:00:24+00:00
+recent_0509,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/cofundador-do-deepmind-alerta-que-ia-nao-pode-avancar-sem-seguranca.shtml,2026-09-16 19:30:00+00:00
+recent_0510,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/expedicao-na-mata-atlantica-busca-microrganismos-para-construir-banco-de-moleculas.shtml,2026-09-06 09:00:00+00:00
+recent_0511,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/tst-deve-julgar-dissidio-dos-trabalhadores-da-caixa-na-terca-feira-29.shtml,2026-09-24 20:10:00+00:00
+recent_0512,1,synthetic,claude-opus-5-5,false_attribution,sober,,A ofensiva é da AGU e de Gilmar Mendes.,,,
+recent_0513,1,synthetic,claude-opus-5-5,false_context,sober,,A EJA não é condição para aposentadoria.,,,
+recent_0514,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0254,Os números reais são 38% para Flávio e 33% para Lula.,,,
+recent_0515,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0926,O debate ocorreu com quatro candidatos; só dois faltaram.,,,
+recent_0516,0,news_outlet,,,,,,g1,https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/09/26/candidatura-de-helio-lopes-em-roraima-por-que-partidos-buscam-ampliar-bancadas-no-senado-com-nomes-fora-de-redutos-eleitorais.ghtml,2026-09-26 10:00:00+00:00
+recent_0517,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/03/g1-20-anos-da-escola-publica-a-medicina-na-usp-a-historia-de-quem-nao-sabia-que-poderia-chegar-la.ghtml,2026-09-03 06:01:02+00:00
+recent_0518,0,news_outlet,,,,,,g1,https://g1.globo.com/go/goias/eleicoes/2026/noticia/2026/09/25/eleicoes-2026-agenda-de-marconi-perillo-de-sexta-feira-25.ghtml,2026-09-26 03:05:10+00:00
+recent_0519,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/08/podemos-em-breve-ter-a-tecnologia-necessaria-para-alcancar-outros-sistemas-estelares.shtml,2026-08-30 15:00:00+00:00
+recent_0520,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/mosquitos-da-dengue-expandem-seu-alcance-e-chegam-a-novos-territorios-incluindo-a-florida.shtml,2026-09-21 23:55:00+00:00
+recent_0521,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0094,"Os números são projeções até fevereiro, não mortes já registradas.",,,
+recent_0522,1,synthetic,claude-opus-5-5,false_context,sensationalist,,O estudo teve participação brasileira e usou dados do James Webb.,,,
+recent_0523,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/eleicoes/quaest-riedel-vai-a-51-e-lidera-disputa-pelo-governo-de-ms/,2026-09-26 03:36:49+00:00
+recent_0524,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/agencia-nega-volta-das-lives-do-discord-e-cobra-provas-de-bloqueio.shtml,2026-09-25 16:52:00+00:00
+recent_0525,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0042,Mauro Mendes lidera com 27%; não desistiu.,,,
+recent_0526,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/saude-fara-busca-ativa-de-apostadores-apos-fim-das-bets,2026-09-26 00:10:00+00:00
+recent_0527,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/fab-encontra-caixa-preta-de-helicoptero-que-caiu-em-sc-e-matou-o-cantor-rick-e-outros-4.shtml,2026-09-24 13:05:00+00:00
+recent_0528,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/onde-investir/stj-mantem-cobranca-de-ir-sobre-venda-de-cotas-entre-fiis-decisao-impacta-fofs/,2026-09-26 10:31:00+00:00
+recent_0529,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0965,O ministro disse que qualquer mudança precisa ser bem pensada; não anunciou o fim da redação.,,,
+recent_0530,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cr158y1v1e2go?at_medium=RSS&at_campaign=rss,2026-09-23 19:20:10+00:00
+recent_0531,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/uso-de-estrogenio-vaginal-cresce-como-opcao-segura-para-ressecamento-e-dor-na-menopausa.shtml,2026-09-26 07:00:00+00:00
+recent_0532,1,synthetic,claude-opus-5-5,false_context,sober,recent_0821,"O jogo é pela Série B, e não é final.",,,
+recent_0533,1,synthetic,claude-opus-5-5,false_context,sober,recent_0049,"A pesquisa foi contratada pela Globo e pela Folha, não pelo PL.",,,
+recent_0534,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0766,O projeto foi aprovado pela Câmara.,,,
+recent_0535,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/21/estatal-italiana-poste-italiane-passa-a-controlar-indiretamente-a-tim-brasil.ghtml,2026-09-21 21:08:32+00:00
+recent_0536,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/spacex-se-prepara-para-primeiro-voo-orbital-do-megafoguete-starship.shtml,2026-09-16 18:49:00+00:00
+recent_0537,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0692,O prêmio acumulado é de R$ 38 milhões.,,,
+recent_0538,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/video-mostra-navio-em-chamas-na-grecia-todos-a-bordo-foram-resgatados.ghtml,2026-09-26 01:17:20+00:00
+recent_0539,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/taiwan-acusa-xi-distorcer-fatos-encontro-trump-china-perturba-paz-estabilidade.ghtml,2026-09-25 12:24:06+00:00
+recent_0540,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/expedicao-do-sus-vai-atender-indigenas-yanomami-em-roraima,2026-09-23 13:10:00+00:00
+recent_0541,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-michelle-bolsonaro-22-e-leila-do-volei-19-lideram-disputa-ao-senado-pelo-df.shtml,2026-09-24 21:18:00+00:00
+recent_0542,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/direita-e-esquerda-dos-eua-se-unem-por-limites-a-inteligencia-artificial.shtml,2026-09-15 20:36:00+00:00
+recent_0543,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/21/companheiros-de-ia-governo-pede-investigacao-contra-chatbots-que-simulam-amizade-e-romance.ghtml,2026-09-21 22:55:25+00:00
+recent_0544,0,news_outlet,,,,,,g1,https://g1.globo.com/sc/santa-catarina/noticia/2026/09/21/condicoes-tempo-regiao-busca.ghtml,2026-09-22 01:24:57+00:00
+recent_0545,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/rei-charles-3o-deve-se-reunir-com-empresas-de-ia-para-debater-uso-pelo-bem-da-sociedade.shtml,2026-09-14 11:23:00+00:00
+recent_0546,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0756,O texto real é uma explicação para crianças sobre a comparação entre Congresso e circo.,,,
+recent_0547,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/nacional/centro-oeste/go/morre-amilton-filho-goias/,2026-09-26 10:03:54+00:00
+recent_0548,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/engenheiro-diz-a-prefeitura-de-sp-ter-visto-irregularidades-em-predio-que-desabou-na-penha.shtml,2026-09-24 21:30:00+00:00
+recent_0549,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0377,"O acidente foi em 11 de julho de 1973, com um Boeing 707, perto do aeroporto de Orly, na França.",,,
+recent_0550,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0636,A auditoria aponta indícios de sobrepreço e recomenda Tomada de Contas; o estado avalia manter o contrato.,,,
+recent_0551,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0809,Lula fez uma brincadeira e disse que eleição não é jogo de truco para blefar.,,,
+recent_0552,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/mp-proibe-bets-no-brasil-e-determina-devolucao-de-saldo-ao-apostador,2026-09-25 23:33:00+00:00
+recent_0553,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0266,"O desconto é de até 99% em renegociação com parcelamento, não perdão integral para todos.",,,
+recent_0554,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0920,A notícia real fala de US$ 300 bilhões fora dos balanços via garantias assumidas por terceiros.,,,
+recent_0555,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/saude/protese-de-joelho-com-robo-o-que-realmente-mudou-na-cirurgia/,2026-09-26 06:34:09+00:00
+recent_0556,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ilustrada/2026/09/festival-cbgb-e-cancelado-um-dia-antes-do-evento-apos-tempestades-em-nova-york.shtml,2026-09-25 22:57:00+00:00
+recent_0557,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0308,O texto não cita esse número nem diz que todos os países participam.,,,
+recent_0558,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0519,A notícia real trata da detecção de hélio; não há missão tripulada anunciada.,,,
+recent_0559,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/classificacao-de-pcc-e-cv-como-terroristas-por-vizinhos-do-brasil-e-mais-politica-do-que-tecnica-dizem-especialistas.shtml,2026-09-24 02:00:00+00:00
+recent_0560,1,synthetic,claude-opus-5-5,false_context,sober,recent_0268,"A ancestralidade descrita é de coiotes, e o estudo não é brasileiro.",,,
+recent_0561,1,synthetic,claude-opus-5-5,false_context,sober,recent_0743,"A operação é brasileira, não do FBI.",,,
+recent_0562,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0643,"A fala e o veto de visto foram de Mahmoud Abbas, presidente da Autoridade Palestina.",,,
+recent_0563,1,synthetic,claude-opus-5-5,false_context,sober,recent_0709,O estudo apontou falhas; o TSE não suspendeu a plataforma.,,,
+recent_0564,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/c24jr88lvqlo?at_medium=RSS&at_campaign=rss,2026-09-11 09:52:42+00:00
+recent_0565,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0047,Fachin apenas cobrou manifestação da PGR sobre os pedidos de liberdade.,,,
+recent_0566,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/presidente-do-ira-afirma-que-cabe-aos-eua-encerrar-guerra-no-oriente-medio.shtml,2026-09-24 23:44:00+00:00
+recent_0567,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/campanha-de-flavio-bolsonaro-ve-estrago-com-noticia-falsa-sobre-nossa-senhora-e-tenta-conter-danos.shtml,2026-09-26 02:00:00+00:00
+recent_0568,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/hospitais-fecham-clinicas-de-transicao-de-genero-para-adolescentes-em-acordo-com-governo-trump.shtml,2026-09-23 01:41:00+00:00
+recent_0569,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/escudo-das-americas-usa-carteis-para-barrar-china-dizem-especialistas,2026-09-24 20:20:00+00:00
+recent_0570,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/apos-cinco-meses-conta-de-luz-voltara-bandeira-verde-em-outubro,2026-09-25 20:54:00+00:00
+recent_0571,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-senado-em-pernambuco-tem-marilia-arraes-pdt-com-19-e-humberto-costa-pt-com-17.shtml,2026-09-24 21:22:00+00:00
+recent_0572,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/com-elogios-e-piadas-de-tiozao-visita-de-xi-rende-cenas-inusitadas-com-trump.shtml,2026-09-25 19:22:00+00:00
+recent_0573,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0675,A Ctrl+Z é uma organização que critica as big techs; não foi comprada por elas.,,,
+recent_0574,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/dancarino-chines-e-robos-viram-sensacao-na-tv-dos-eua-e-disputam-final-de-programa.shtml,2026-09-22 10:41:00+00:00
+recent_0575,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/softbank-busca-us-11-bilhoes-em-titulos-para-investir-na-openai.shtml,2026-09-22 17:41:00+00:00
+recent_0576,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/tst-60-dos-empregados-da-caixa-devem-permanecer-em-atividade,2026-09-25 14:28:00+00:00
+recent_0577,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0345,"Choveu três vezes o esperado, e o nível do Cantareira subiu sem transbordar.",,,
+recent_0578,0,news_outlet,,,,,,g1,https://g1.globo.com/podcast/o-assunto/noticia/2026/09/25/a-fe-e-o-voto-igreja-e-estado-diante-da-urna-o-assunto-1812.ghtml,2026-09-25 06:30:41+00:00
+recent_0579,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/quaest-jhc-tem-43-e-renan-filho-41-em-alagoas.shtml,2026-09-25 21:31:00+00:00
+recent_0580,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/nacional/sudeste/sp/onda-de-calor-comeca-hoje-e-tem-duracao-de-5-dias-veja-areas-afetadas/,2026-09-26 06:34:21+00:00
+recent_0581,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/cnu-2025-sai-nova-lista-de-classificados-para-vagas-remanescentes,2026-09-25 21:33:00+00:00
+recent_0582,0,news_outlet,,,,,,g1,https://g1.globo.com/mg/grande-minas/noticia/2026/09/26/filho-grava-videos-cantando-em-casa-com-a-mae-no-interior-de-mg-e-emociona-internautas-pelo-pais-vontade-de-chorar-de-tanto-amor.ghtml,2026-09-26 12:00:00+00:00
+recent_0583,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0294,Lola Montez é canadense.,,,
+recent_0584,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/anvisa-alerta-para-venda-irregular-de-tirzepatida-em-po-na-internet,2026-09-23 21:49:00+00:00
+recent_0585,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0123,"A proibição veio por medida provisória assinada pelo presidente, não por lei do Congresso.",,,
+recent_0586,0,news_outlet,,,,,,g1,https://g1.globo.com/fantastico/noticia/2026/09/16/ia-chega-a-sala-de-aula-e-muda-a-forma-de-ensinar-e-aprender-veja-dilemas-de-escolas-e-alunos.ghtml,2026-09-16 09:00:00+00:00
+recent_0587,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/pobreza-volta-a-subir-na-argentina-e-poe-milei-a-prova-um-ano-antes-das-eleicoes.shtml,2026-09-24 23:30:00+00:00
+recent_0588,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0548,"O alerta foi relatado por um engenheiro, não pela Defesa Civil.",,,
+recent_0589,1,curated,gemini,,,,alumínio de panela x Alzheimer é mito refutado,,,
+recent_0590,1,curated,gemini,,,,diretriz de reclassificar mortes como covid não existiu,,,
+recent_0591,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/anthropic-diz-que-sistemas-de-ia-avancam-para-criar-versoes-de-si-mesmos.shtml,2026-09-18 14:42:00+00:00
+recent_0592,1,synthetic,claude-opus-5-5,false_context,sober,recent_0364,A reportagem traz opinião de venezuelanos; não houve protesto com 300 mil pessoas.,,,
+recent_0593,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/vereador-quer-estender-veto-a-bets-em-sp-a-uniformes-esportivos-especialistas-veem-problemas-em-projeto.shtml,2026-09-24 21:58:00+00:00
+recent_0594,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/chatbots-de-ia-viram-confidentes-e-parceiros-afetivos-de-usuarios.shtml,2026-09-25 07:00:00+00:00
+recent_0595,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/07/dia-da-independencia-do-brasil-a-mulher-que-assinou-separacao-de-portugal-e-foi-a-primeira-a-governar-o-pais.ghtml,2026-09-07 12:55:10+00:00
+recent_0596,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0369,"Os valores reais são R$ 150 bilhões em dívidas, deságio de 90% e R$ 15 bilhões de desembolso.",,,
+recent_0597,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/11/terras-raras-por-que-o-brasil-esta-no-centro-da-disputa-global-por-minerais-criticos.ghtml,2026-09-11 09:00:52+00:00
+recent_0598,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0713,É o único exemplar encontrado nessas condições.,,,
+recent_0599,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0395,A procuradoria pediu a prorrogação da prisão.,,,
+recent_0600,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/carteira-de-identidade-nacional-possibilita-ter-conta-ouro-no-govbr,2026-09-24 21:00:00+00:00
+recent_0601,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/noticia/2026/09/22/usp-e-obrigada-a-rematricular-aluno-considerado-branco-apos-denuncia-de-suposta-fraude-em-cota-racial.ghtml,2026-09-22 06:00:00+00:00
+recent_0602,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/23/repteis-marinhos-nadavam-ate-a-costa-para-vomitar.ghtml,2026-09-23 11:00:27+00:00
+recent_0603,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/financas/2026/09/stj-restringe-aplicacao-de-lei-do-consumidor-a-bancos-e-autoriza-extincao-unilateral-de-conta-corrente.shtml,2026-09-25 12:00:00+00:00
+recent_0604,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/crianca-de-8-anos-liga-para-o-190-ao-ver-pai-agredir-a-mae-em-sao-paulo-diz-pm.shtml,2026-09-23 23:23:00+00:00
+recent_0605,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/eleicoes/2026/noticia/2026/09/21/tarcisio-diz-que-quer-ampliar-vagas-em-universidades-via-provao-paulista-estudo-apontou-suspeita-de-fraude-em-vestibular.ghtml,2026-09-21 23:29:19+00:00
+recent_0606,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0710,A informação não foi divulgada pelo FBI.,,,
+recent_0607,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/midia-e-marketing/noticia/2026/09/23/globo-recebe-indicacoes-ao-emmy-internacional-de-jornalismo-2026.ghtml,2026-09-23 21:12:11+00:00
+recent_0608,1,synthetic,claude-opus-5-5,false_context,sober,recent_0312,O recall é preventivo; não há registro de 40 acidentes.,,,
+recent_0609,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-promulga-acordo-de-livre-comercio-entre-mercosul-e-efta/,2026-09-26 10:49:15+00:00
+recent_0610,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/governo-pede-conitec-incorporacao-de-canetas-emagrecedoras-no-sus,2026-09-24 22:25:00+00:00
+recent_0611,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/quaest-ricardo-ferraco-tem-33-e-lorenzo-pazolini-31-no-espirito-santo.shtml,2026-09-25 22:34:00+00:00
+recent_0612,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0607,A Globo recebeu 5 indicações; a premiação só acontece em novembro.,,,
+recent_0613,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/01/cne-para-uso-de-ia-em-escolas-e-universidades.ghtml,2026-09-01 22:45:09+00:00
+recent_0614,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/consumo/melhor-ia-para-videos/,2026-09-26 10:00:00+00:00
+recent_0615,1,curated,gemini,,,,governo nunca estudou proibir micro-ondas,,,
+recent_0616,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0173,Os líderes discursaram normalmente no 4º dia.,,,
+recent_0617,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0523,Riedel subiu para 51% e lidera a disputa.,,,
+recent_0618,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/noticias/mr-olympia-derek-lunsford-e-nick-walker-lideram-previas-da-open/,2026-09-26 05:05:05+00:00
+recent_0619,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cwly7p79n72do?at_medium=RSS&at_campaign=rss,2026-09-22 07:42:22+00:00
+recent_0620,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0569,A iniciativa é liderada por Trump; o texto não coloca o Brasil na liderança.,,,
+recent_0621,1,synthetic,claude-opus-5-5,false_context,sober,recent_0843,O papa não visitou o Rio Grande do Sul.,,,
+recent_0622,1,synthetic,claude-opus-5-5,false_context,sober,recent_0176,"O informe da Fundar mostra fechamento de 31,3 mil empresas e perda de 245 mil empregos.",,,
+recent_0623,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/brasileira-eneva-entra-no-setor-petrolifero-da-venezuela-em-meio-a-reabertura-pos-maduro.shtml,2026-09-25 14:31:00+00:00
+recent_0624,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0194,O anúncio sobre o bloqueio foi feito pelo ministro Dario Durigan.,,,
+recent_0625,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/lula-encontra-empresarios-em-evento-em-sao-paulo-apos-proibir-bets.shtml,2026-09-26 00:25:00+00:00
+recent_0626,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/como-david-ellison-da-paramount-foi-de-garoto-a-novo-colosso-de-hollywood.shtml,2026-09-25 07:00:00+00:00
+recent_0627,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0619,Não houve essa decisão; a notícia original é uma análise histórica.,,,
+recent_0628,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/c6wyzg2xxzgno?at_medium=RSS&at_campaign=rss,2026-09-18 17:29:18+00:00
+recent_0629,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/ciencia/lua-cheia-deste-sabado-ajuda-a-localizar-saturno-a-olho-nu/,2026-09-26 06:36:22+00:00
+recent_0630,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0817,"A reportagem fala de falas de bispos que viralizaram, não de apoio oficial da Igreja.",,,
+recent_0631,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0937,O reality está no ar normalmente; não houve suspensão nem denúncia.,,,
+recent_0632,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0917,Não houve expulsão de 200 jornalistas; três veículos foram barrados.,,,
+recent_0633,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/eleicoes/desenrola-e-mais-forte-para-lula-que-a-decisao-das-bets-diz-especialista/,2026-09-26 06:53:42+00:00
+recent_0634,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/descarga-eletrica-mata-dois-homens-e-fere-outros-dois-em-obra-de-casa-em-santo-andre-na-grande-sp.shtml,2026-09-25 15:00:00+00:00
+recent_0635,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cpwl85rjdz8o?at_medium=RSS&at_campaign=rss,2026-09-23 16:04:40+00:00
+recent_0636,0,news_outlet,,,,,,g1,https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/09/26/seguranca-presente-rj-avalia-manter-contrato-de-r-49-milhoes-apos-auditoria-apontar-indicios-de-sobrepreco.ghtml,2026-09-26 11:00:00+00:00
+recent_0637,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cmx2zzw00r84o?at_medium=RSS&at_campaign=rss,2026-09-25 22:50:51+00:00
+recent_0638,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/noticia/2026/09/25/brasil-registra-mais-de-870-mil-indicios-de-contas-laranja-em-seis-meses-mostra-levantamento.ghtml,2026-09-25 17:00:00+00:00
+recent_0639,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/folha-e-farias-brito-iniciam-serie-de-simulados-com-prova-da-unicamp.shtml,2026-09-24 22:00:00+00:00
+recent_0640,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/czd2prld130o?at_medium=RSS&at_campaign=rss,2026-09-25 15:06:21+00:00
+recent_0641,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0881,O Enamed é do Inep/MEC; o CFM não é a fonte.,,,
+recent_0642,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0832,Trump e Delcy se reuniram em Nova York.,,,
+recent_0643,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/acoes-de-israel-ameacam-vida-e-existencia-de-palestinos-diz-presidente-da-autoridade-palestina-na-onu.shtml,2026-09-24 14:40:00+00:00
+recent_0644,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0798,"A previsão real era de máximas acima de 30°C, com 27°C na sexta e chuva isolada.",,,
+recent_0645,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/gestao-nunes-reduz-em-72-valor-minimo-da-concessao-da-praca-roosevelt-e-exclui-naming-rights.shtml,2026-09-23 16:51:00+00:00
+recent_0646,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0670,A ordem dos candidatos foi invertida; Máximo lidera com 18%.,,,
+recent_0647,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0949,As regras garantem a validade dos bacharelados militares no MEC.,,,
+recent_0648,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0823,"Ela foi presa após o esgotamento dos recursos, com pena de 10 anos.",,,
+recent_0649,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0144,Ele disse que profissionais estão assustados; não previu extinção em dez anos.,,,
+recent_0650,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/sao-paulo-e-mais-cinco-estados-tem-alerta-vermelho-para-onda-de-calor-a-partir-de-sabado-26.shtml,2026-09-24 20:32:00+00:00
+recent_0651,1,curated,gemini,,,,não há plano de flúor no leite,,,
+recent_0652,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0177,O especialista distingue predisposição de mutações determinantes; não diz que histórico não importa.,,,
+recent_0653,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/fisiculturismo/mr-olympia-2026-americana-andrea-shaw-vence-womens-bodybuilding/,2026-09-26 03:58:50+00:00
+recent_0654,1,synthetic,claude-opus-5-5,false_context,sober,recent_0028,"A visita foi em Paris, no segundo dia da viagem à França.",,,
+recent_0655,0,news_outlet,,,,,,g1,https://g1.globo.com/mg/minas-gerais/eleicoes/2026/noticia/2026/09/25/datafolha-mg-presidente-25-setembro.ghtml,2026-09-26 00:37:55+00:00
+recent_0656,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0830,A erosão destrói casas e praias; não houve avanço de 3 metros nem evacuação de cidades.,,,
+recent_0657,1,synthetic,claude-opus-5-5,false_context,sober,recent_0626,"A aquisição foi da Warner, não da Disney.",,,
+recent_0658,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0056,"A auditoria é interna da gestora Kinea, não do Banco Central.",,,
+recent_0659,1,synthetic,claude-opus-5-5,false_context,sober,recent_0090,"O furacão ameaçou o litoral do México, não do Brasil.",,,
+recent_0660,1,synthetic,claude-opus-5-5,false_context,sober,recent_0208,A audiência ocorreu no Canadá.,,,
+recent_0661,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cm1588pz8dx7o?at_medium=RSS&at_campaign=rss,2026-09-26 10:49:41+00:00
+recent_0662,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0869,Ele não citou 80% nem falta de 2 milhões de m²; falou de escassez de lajes contíguas.,,,
+recent_0663,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/esporte/2026/09/banidas-por-lula-bets-prometem-ir-a-justica-contra-fim-da-operacao-no-pais.shtml,2026-09-25 23:54:00+00:00
+recent_0664,0,news_outlet,,,,,,g1,https://g1.globo.com/economia/agronegocios/noticia/2026/09/26/morango-cravejado-trend-aumenta-procura-mas-chuvas-prejudicam-producao-preco-sobe-ate-177percent.ghtml,2026-09-26 09:00:00+00:00
+recent_0665,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/mortes-pioneira-no-ensino-foi-referencia-feminina-na-arquitetura.shtml,2026-09-25 21:54:00+00:00
+recent_0666,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrio/2026/09/cresce-consumo-de-suplementos-mas-especialistas-questionam-beneficios.shtml,2026-09-23 07:00:00+00:00
+recent_0667,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/anvisa-proibe-lotes-irregulares-de-medicamento-para-esclerose-multipla,2026-09-25 13:16:00+00:00
+recent_0668,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0057,"O agente era da OpenAI, não do Google.",,,
+recent_0669,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/fisiculturismo/eduarda-bezerra-mantem-favoritismo-e-e-bicampea-da-wellness-no-mr-olympia/,2026-09-26 05:12:01+00:00
+recent_0670,0,news_outlet,,,,,,g1,https://g1.globo.com/ro/rondonia/eleicoes/2026/noticia/2026/09/24/quaest-rondonia-senado-24-de-setembro.ghtml,2026-09-25 02:13:04+00:00
+recent_0671,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0610,"O ministério citou redução de preços, sem esses números.",,,
+recent_0672,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/15/quando-vai-parar-de-chover-no-centro-sul-veja-previsao-do-tempo-para-os-proximos-dias.ghtml,2026-09-15 06:00:00+00:00
+recent_0673,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0527,A caixa-preta foi encontrada e ainda será analisada em laboratório de Brasília.,,,
+recent_0674,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/trump-rejeita-limitar-ia-e-critica-governanca-global-da-tecnologia,2026-09-22 19:42:00+00:00
+recent_0675,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/organizacao-cria-comunidades-alternativas-para-questionar-big-techs,2026-09-24 20:57:00+00:00
+recent_0676,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0826,"O cálculo é do Iede, não do MEC.",,,
+recent_0677,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/o-que-e-a-rockbridge-network-grupo-conservador-dos-eua-que-alimenta-polemica-eleitoral-no-brasil.shtml,2026-09-26 02:00:00+00:00
+recent_0678,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/trump-se-encontra-com-lider-da-venezuela-pela-primeira-vez-desde-captura-de-maduro.shtml,2026-09-23 02:33:00+00:00
+recent_0679,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/internacional/analise-trump-pode-usar-relacao-com-xi-para-pressionar-putin/,2026-09-26 02:19:31+00:00
+recent_0680,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0815,O radar serve de alerta e não multa.,,,
+recent_0681,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/04/pampas-vegetacao-nativa-mapbiomas.ghtml,2026-09-04 06:00:00+00:00
+recent_0682,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0309,"Trump ameaçou usar a força, sem anunciar invasão nem prazo.",,,
+recent_0683,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/15/openai-anthropic-google-seguranca-ia.ghtml,2026-09-15 17:55:31+00:00
+recent_0684,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0387,80% querem alfabetização como prioridade.,,,
+recent_0685,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-raquel-lyra-tem-48-ante-44-de-joao-campos-para-o-governo-de-pernambuco.shtml,2026-09-24 21:09:00+00:00
+recent_0686,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0103,"Zanin mandou investigar, e o Supremo identificou o uso do prompt.",,,
+recent_0687,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/09/26/previsao-do-tempo-hoje-para-sao-paulo-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml,2026-09-26 07:07:12+00:00
+recent_0688,1,synthetic,claude-opus-5-5,false_attribution,sober,,A CNBB disse estar em contato com a plataforma para recuperar o acesso; não a acusou.,,,
+recent_0689,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/infraestrutura/2026/09/empresa-financiada-por-filho-de-donald-trump-mira-terras-raras-de-megaprojeto-no-sul-de-minas-gerais.shtml,2026-09-25 12:30:00+00:00
+recent_0690,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0054,"Os ataques ocorreram numa cidade russa, na Sibéria.",,,
+recent_0691,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/19/trump-anuncia-que-vai-criar-czar-da-ia.ghtml,2026-09-19 21:05:31+00:00
+recent_0692,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/geral/noticia/2026-09/mega-sena-sorteia-premio-acumulado-de-r-38-milhoes-nesta-quinta-feira,2026-09-24 09:45:00+00:00
+recent_0693,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0604,"A informação é da Polícia Militar, não da Guarda Civil.",,,
+recent_0694,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/23/vendas-de-robos-humanoides-atingiram-7-mil-unidades-em-todo-o-mundo-em-2025.ghtml,2026-09-23 10:00:00+00:00
+recent_0695,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/12/frente-fria-mantem-tempo-instavel-e-traz-novos-temporais-para-o-centro-sul-veja-previsao-para-o-fim-de-semana.ghtml,2026-09-12 06:00:00+00:00
+recent_0696,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0050,A previsão é de calor predominante ao longo da primavera.,,,
+recent_0697,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0496,A tecnologia não é do Hospital Albert Einstein nem acaba com a calvície.,,,
+recent_0698,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0472,O papa alertou para riscos da IA; não disse que ela controla decisões do Vaticano.,,,
+recent_0699,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0723,A FAB estimou o horário e descreveu o clima; a investigação continua.,,,
+recent_0700,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0528,"O placar foi 3 a 2, e a alíquota é de 20%.",,,
+recent_0701,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/papa-leao-14-faz-novo-alerta-contra-riscos-da-inteligencia-artificial.shtml,2026-09-16 17:03:00+00:00
+recent_0702,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/multas-por-aumento-abusivo-de-combustiveis-passam-de-r-700-milhoes,2026-09-25 20:44:00+00:00
+recent_0703,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/corpo-de-empresario-que-estava-no-helicoptero-com-rick-sera-velado-em-belo-horizonte.shtml,2026-09-23 13:48:00+00:00
+recent_0704,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0357,A Justiça devolveu o cargo a um professor cotista; não anulou cotas.,,,
+recent_0705,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0440,A reportagem explica riscos a partir de um caso; não há estudo com esse índice.,,,
+recent_0706,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0098,A placa foi furtada; a Prefeitura não a retirou.,,,
+recent_0707,1,synthetic,claude-opus-5-5,false_attribution,sober,,A reportagem não atribui nada à Nasa.,,,
+recent_0708,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/minhas-financas/desenrola-3-0-saiba-como-vai-funcionar-novo-programa-de-renegociacao-de-dividas/,2026-09-26 11:39:53+00:00
+recent_0709,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/eleicoes/2026/noticia/2026/09/25/estudo-netlab-kwai-descumpre-regras-do-tse-sobre-anuncios-eleitorais.ghtml,2026-09-26 00:47:28+00:00
+recent_0710,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/casas-de-festas-de-ia-voltadas-ao-networking-revelam-conflitos-e-denuncias-graves.shtml,2026-09-23 18:05:00+00:00
+recent_0711,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/quase-metade-dos-brasileiros-diz-que-dinheiro-nao-e-suficiente-para-manter-o-orcamento-segundo-datafolha.shtml,2026-09-24 15:11:00+00:00
+recent_0712,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/ciencia/super-el-nino-e-ondas-de-calor-aumentam-risco-de-encontros-com-serpentes-especialista-ensina-como-reagir/,2026-09-26 10:00:11+00:00
+recent_0713,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/pena-achada-em-coco-de-dinossauro-pode-ajudar-explicar-como-aves-escaparam-da-extincao.shtml,2026-09-21 09:00:00+00:00
+recent_0714,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0958,A entrevista trata do impacto das bets; o presidente não anunciou saída.,,,
+recent_0715,1,synthetic,claude-opus-5-5,false_context,sober,recent_0019,O plano não foi atribuído a pressão russa.,,,
+recent_0716,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/tiranossauros-tinham-sangue-quente-tal-como-mamiferos-e-aves.shtml,2026-09-19 09:00:00+00:00
+recent_0717,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0321,A pesquisa mostra que 46% usaram IA para ajudar numa compra; não fala em abandono de lojas físicas.,,,
+recent_0718,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0030,Não existe regra que obrigue o prêmio da Mega-Sena a sair.,,,
+recent_0719,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/bolsas-da-fapesp-no-exterior-tem-reducao-de-12-para-6-meses-para-doutorado-e-pos-doutorado.shtml,2026-09-02 17:37:00+00:00
+recent_0720,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0995,"A nova decisão do STF trata de regras da licença para CLT, servidoras e militares; não a extingue.",,,
+recent_0721,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0994,Foram retiradas 170 pessoas.,,,
+recent_0722,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/23/meta-oculos-inteligente-privacidade.ghtml,2026-09-23 15:07:42+00:00
+recent_0723,0,news_outlet,,,,,,g1,https://g1.globo.com/sc/santa-catarina/noticia/2026/09/26/helicoptero-cantor-rick-bordo-caiu-11h35-um-minuto-apos-ultimo-sinal-estima-fab.ghtml,2026-09-26 10:00:00+00:00
+recent_0724,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0413,"Os dois candidatos atacam o líder, mas não fizeram aliança.",,,
+recent_0725,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0679,"A analista disse que a aproximação pode fornecer ferramentas para o cessar-fogo, não que o fim está decidido.",,,
+recent_0726,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrio/2026/09/reduzir-o-sono-em-80-minutos-por-noite-afeta-o-metabolismo-aponta-estudo.shtml,2026-09-23 13:54:00+00:00
+recent_0727,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/solucao-do-problema-do-milenio-aponta-nova-relacao-entre-humanos-e-ia-na-matematica.shtml,2026-09-17 17:24:00+00:00
+recent_0728,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/c8ly4r164eydo?at_medium=RSS&at_campaign=rss,2026-09-23 07:32:10+00:00
+recent_0729,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/china-faz-apelo-aos-eua-contra-guerra-no-espaco-e-russia-diz-que-orbita-deve-ser-livre-de-armas.shtml,2026-09-15 12:11:00+00:00
+recent_0730,1,curated,gemini,,,,leite não reverte osteoporose,,,
+recent_0731,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/agro/2026/09/argentina-pode-ter-segunda-maior-receita-agricola-da-historia-em-2027-aponta-bolsa.shtml,2026-09-25 19:39:00+00:00
+recent_0732,1,synthetic,claude-opus-5-5,false_context,sober,recent_0262,"O valor de US$ 88,4 bilhões se refere aos 12 meses encerrados em julho.",,,
+recent_0733,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0059,O editorial critica Lula e Flávio e manifesta apoio a Renan Santos.,,,
+recent_0734,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0939,Não houve suspensão de aulas.,,,
+recent_0735,1,synthetic,claude-opus-5-5,false_context,sober,recent_0847,"Os ataques foram atribuídos a agentes da OpenAI, não do Google.",,,
+recent_0736,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/05/furacoes-avancam-pelo-pacifico.ghtml,2026-09-05 14:42:37+00:00
+recent_0737,1,synthetic,claude-opus-5-5,false_context,sober,,As críticas eram contra Michelle Bolsonaro e Bia Kicis.,,,
+recent_0738,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/faz-mal-tomar-remedio-fora-do-horario-atrasar-antibioticos-e-medicamentos-de-uso-continuo-pode-prejudicar-tratamento.shtml,2026-09-23 15:00:00+00:00
+recent_0739,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/orgao-regulador-do-reino-unido-investiga-se-site-porno-verifica-idade-de-usuarios.shtml,2026-09-23 12:36:00+00:00
+recent_0740,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0371,A China acelera os investimentos em IA; não há corte.,,,
+recent_0741,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0405,"O levantamento é do IBGE, não da Unesco.",,,
+recent_0742,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/video-assembleia-geral-onu-embaixador-israel-provoca-diplomata-iraniano.ghtml,2026-09-25 14:39:12+00:00
+recent_0743,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/financas/2026/09/entenda-nova-fase-da-carbono-oculto-que-atingiu-executivo-ligado-ao-master.shtml,2026-09-24 16:05:00+00:00
+recent_0744,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/russia-prende-cientista-politico-por-trafico-de-drogas-apos-posts-com-analises-das-eleicoes.ghtml,2026-09-25 17:56:16+00:00
+recent_0745,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0473,O suspeito morreu após sofrer queimaduras; não foi solto.,,,
+recent_0746,1,synthetic,claude-opus-5-5,fabrication,sensationalist,,A notícia real diz que criar tal patógeno é difícil na prática; nenhum laboratório o criou.,,,
+recent_0747,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0640,"O agregador é da BBC News Brasil, não do TSE.",,,
+recent_0748,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0771,Nova York suspendeu o uso de IA pelos alunos.,,,
+recent_0749,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0839,"Flávio lidera em SP, RJ e DF; Lula está à frente em PE.",,,
+recent_0750,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/governo-deve-manter-subvencao-de-r-212-do-diesel-por-mais-30-dias-diz-ministro.shtml,2026-09-24 14:51:00+00:00
+recent_0751,1,synthetic,claude-opus-5-5,false_context,sober,recent_0986,"A previsão era de temporais no Sul e avanço da chuva para o Sudeste, por área de baixa pressão.",,,
+recent_0752,0,news_outlet,,,,,,g1,https://g1.globo.com/pe/pernambuco/eleicoes/2026/noticia/2026/09/25/datafolha-pe-presidente-25-setembro.ghtml,2026-09-26 00:39:16+00:00
+recent_0753,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/onu-vive-momento-critico-diz-lula-ao-citar-indignacao-com-guerras,2026-09-22 14:36:00+00:00
+recent_0754,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/24/google-testa-chips-de-ia-no-espaco.ghtml,2026-09-24 17:21:29+00:00
+recent_0755,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/08/28/trend-do-fantasminha-por-que-o-papel-sai-voando-entenda-misterio.ghtml,2026-08-28 11:04:59+00:00
+recent_0756,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/folhinha/2026/09/afinal-o-congresso-nacional-e-mesmo-um-circo.shtml,2026-09-26 02:00:00+00:00
+recent_0757,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/08/29/de-luis-14-ao-tiktok-por-que-farmamos-aura-ha-seculos.ghtml,2026-08-29 13:52:02+00:00
+recent_0758,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0392,A máxima prevista era de até 30°C.,,,
+recent_0759,0,news_outlet,,,,,,g1,https://g1.globo.com/guia/guia-de-compras/presentes/presentes-para-criancas/dia-das-criancas-tem-mais-fraudes-na-compra-on-line-de-brinquedos-do-que-o-natal-aponta-estudo.ghtml,2026-09-24 09:00:00+00:00
+recent_0760,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/14/suposto-afrodisiaco-bicho-com-forma-de-penis-rende-fortunas-ao-trafico.ghtml,2026-09-14 17:06:26+00:00
+recent_0761,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/governo-precisara-compensar-perda-de-r-68-bi-em-receitas-com-bets-ate-2027-diz-ministro.shtml,2026-09-26 00:19:00+00:00
+recent_0762,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0759,Não há proibição; a notícia real é um levantamento da Serasa sobre fraudes.,,,
+recent_0763,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0587,"A pobreza subiu para 32,3% no primeiro semestre, o primeiro aumento no governo Milei.",,,
+recent_0764,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0035,"A multa foi por uma publicação, sem esse valor.",,,
+recent_0765,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0600,"São mais de 5 mil serviços digitais, não 50 mil.",,,
+recent_0766,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/16/camara-dos-eua-aprova-projeto-que-aborda-impacto-de-data-centers-nos-custos-de-energia.ghtml,2026-09-17 03:51:38+00:00
+recent_0767,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0567,A campanha vê estrago com a notícia e tenta conter danos.,,,
+recent_0768,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0810,"O acordo promulgado é Mercosul–EFTA (Islândia, Liechtenstein, Noruega e Suíça), não com a UE.",,,
+recent_0769,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0017,"A decisão proíbe repasses à reestruturação da subsidiária, não a operação da empresa.",,,
+recent_0770,1,synthetic,claude-opus-5-5,false_context,sober,recent_0655,As entrevistas foram feitas de 22 a 24 de setembro.,,,
+recent_0771,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/02/nova-york-suspensao-inteligencia-artificial-escolas-publicas.ghtml,2026-09-03 03:23:20+00:00
+recent_0772,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0535,"A Poste passou a controlar indiretamente a TIM com 66,6% da Telecom Italia, em oferta de € 13 bilhões.",,,
+recent_0773,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/de-oculos-inteligentes-a-broches-com-ia-receios-sobre-privacidade-desafiam-proxima-era-da-tecnologia.shtml,2026-09-23 09:00:00+00:00
+recent_0774,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/quaest-aziz-tem-29-e-maria-do-carmo-e-cidade-estao-empatados-tecnicamente-no-amazonas.shtml,2026-09-24 22:42:00+00:00
+recent_0775,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/economia/brasil-tera-nova-rodada-de-negociacao-com-eua-sobre-tarifas-no-g-20-o-que-esperar/,2026-09-26 10:00:00+00:00
+recent_0776,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0160,"A distância real é de 15 km, e a duração de três horas foi inventada.",,,
+recent_0777,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0301,O programa prevê desconto mínimo de 90% e pode beneficiar até 15 milhões de pessoas.,,,
+recent_0778,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0137,"A proporção real é um em cada três, com 1.331 candidatos.",,,
+recent_0779,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0344,O calendário foi definido pelo governo e os pagamentos seguem normalmente.,,,
+recent_0780,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/08/eclipse-lunar-ocorre-nesta-quinta-e-sexta-feira-veja-fotos.shtml,2026-08-28 04:28:00+00:00
+recent_0781,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/crpd00x808eyo?at_medium=RSS&at_campaign=rss,2026-09-25 23:30:43+00:00
+recent_0782,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/brasil-no-mundo-desta-quinta-debate-multilateralismo-e-desafios-da-onu,2026-09-24 20:49:00+00:00
+recent_0783,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/17/no-brasil-67percent-dos-alunos-mais-pobres-nao-atingem-nivel-minimo-de-leitura-entre-os-mais-ricos-26percent-estao-nesse-patamar.ghtml,2026-09-17 06:00:01+00:00
+recent_0784,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0629,A Lua cheia ajuda a localizar Saturno; não haverá lua vermelha nem ocultação.,,,
+recent_0785,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/25/anthropic-estados-unidos-seguranca-nacional.ghtml,2026-09-25 20:00:10+00:00
+recent_0786,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/noticia/2026/09/25/stf-condena-eduardo-bolsonaro-por-difamacao-contra-tabata-amaral.ghtml,2026-09-26 03:20:52+00:00
+recent_0787,1,synthetic,claude-opus-5-5,false_context,sober,recent_0981,A Caixa começou a pagar um novo lote nesta sexta.,,,
+recent_0788,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/confira-como-foi-sexta-feira-25-dos-presidenciaveis,2026-09-26 00:25:00+00:00
+recent_0789,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cm5y5eqdgg84o?at_medium=RSS&at_campaign=rss,2026-09-25 09:25:47+00:00
+recent_0790,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0422,O processo apenas entrou em alegações finais; não houve julgamento.,,,
+recent_0791,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0246,A equipe da CNN foi vetada em um voo do Air Force One; não houve expulsão por decreto.,,,
+recent_0792,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0925,"A decisão entre os dois ocorre pela 9ª vez em 14 edições, não em todas.",,,
+recent_0793,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/quaest-eduardo-braide-psd-com-46-lidera-disputa-no-maranhao.shtml,2026-09-25 23:06:00+00:00
+recent_0794,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0451,Os presidentes se reuniram na quinta e voltaram a se encontrar na sexta.,,,
+recent_0795,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0582,Ela grava um álbum profissional após viralizar; não há contrato milionário nem turnê.,,,
+recent_0796,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0536,A SpaceX se prepara para um voo orbital na próxima terça.,,,
+recent_0797,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0775,A notícia não traz tarifa de 150%.,,,
+recent_0798,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/onda-de-calor-deixa-sao-paulo-com-muito-sol-e-temperaturas-acima-dos-30c-no-fim-de-semana.shtml,2026-09-25 08:00:00+00:00
+recent_0799,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/painel-da-sabesp-fica-apagado-no-centro-de-sao-paulo-por-regra-da-cidade-limpa.shtml,2026-09-24 11:00:00+00:00
+recent_0800,1,synthetic,claude-opus-5-5,false_context,sober,recent_0191,"O avião decolou sem problemas, e o invasor foi detido.",,,
+recent_0801,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0441,As montadoras ainda não informaram se unidades vendidas no Brasil estão no recall.,,,
+recent_0802,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0702,"Os valores reais são R$ 700 milhões, dez processos e nove distribuidoras.",,,
+recent_0803,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0342,As obras estão 70% concluídas e devem terminar em um ano.,,,
+recent_0804,1,synthetic,claude-opus-5-5,false_attribution,sober,,A explicação não é de Lewis Hamilton.,,,
+recent_0805,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0402,"A informação vem de pesquisadores, não do Ibama.",,,
+recent_0806,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/10/imagens-de-satelite-mostram-nuvem-de-fumaca-apos-erupcao-de-vulcao-na-indonesia.ghtml,2026-09-10 17:28:22+00:00
+recent_0807,1,synthetic,claude-opus-5-5,false_context,sober,recent_0477,O aumento nas buscas foi de mais de 5.000%.,,,
+recent_0808,1,synthetic,claude-opus-5-5,false_context,sober,recent_0601,A USP foi obrigada a rematricular o aluno.,,,
+recent_0809,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/eleicoes/se-voces-tivessem-em-duvida-entre-mim-e-um-genio-mas-nao-e-isso-diz-lula/,2026-09-26 02:17:40+00:00
+recent_0810,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/brasil-promulga-acordo-de-livre-comercio-entre-mercosul-e-efta,2026-09-25 15:26:00+00:00
+recent_0811,0,news_outlet,,,,,,g1,https://g1.globo.com/es/espirito-santo/noticia/2026/09/25/camara-de-marechal-floriano-cassa-mandato-do-prefeito-lidiney-gobbi-apos-denuncias-de-fraudes-em-licitacoes.ghtml,2026-09-25 21:53:17+00:00
+recent_0812,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/reu-por-tentar-matar-a-mulher-em-sp-e-preso-a-2000-km-apos-mais-de-20-anos-de-buscas.shtml,2026-09-23 13:00:00+00:00
+recent_0813,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0753,Lula disse que a ONU vive momento crítico e que sua capacidade nunca foi tão pequena.,,,
+recent_0814,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0538,"Todos a bordo foram resgatados, e não há registro de naufrágio.",,,
+recent_0815,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/ciclovia-da-faria-lima-ganha-radar-de-velocidade-em-meio-a-disputa-entre-bikes-autopropelidos-e-motos.shtml,2026-09-25 11:00:00+00:00
+recent_0816,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/brasileiros-se-sentem-mais-saudaveis-do-que-sao-diz-pesquisa,2026-09-24 20:52:00+00:00
+recent_0817,0,news_outlet,,,,,,bbc,https://www.bbc.com/portuguese/articles/cv62kkr916x2o?at_medium=RSS&at_campaign=rss,2026-09-26 10:00:07+00:00
+recent_0818,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0902,"Os 5,29 milhões são brasileiros registrados em consulados no exterior, não retornados.",,,
+recent_0819,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,,Lola Montez não é brasileira; o título não foi inédito para o Brasil.,,,
+recent_0820,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/atriz-fernanda-concon-relembra-perrengue-em-seu-primeiro-enem.shtml,2026-09-23 17:00:00+00:00
+recent_0821,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/futebol/goias-x-atletico-go-horario-e-onde-assistir-ao-jogo-da-serie-b-2/,2026-09-26 07:00:50+00:00
+recent_0822,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0220,"O valor anunciado é de R$ 1,3 bilhão.",,,
+recent_0823,0,news_outlet,,,,,,g1,https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/09/26/veronica-costa-presa-entenda-os-15-anos-do-processo-em-4-instancias-na-justica.ghtml,2026-09-26 10:30:00+00:00
+recent_0824,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0489,O especial da BBC lista propostas; não há esse dado sobre cobrança no SUS.,,,
+recent_0825,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0799,O painel está apagado por ajustes exigidos pela Cidade Limpa e voltará a funcionar.,,,
+recent_0826,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/23/pisa-20-estados-e-o-df-vao-pior-em-matematica-do-que-o-esperado-para-seus-niveis-socioeconomicos-veja-ranking.ghtml,2026-09-23 09:00:01+00:00
+recent_0827,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0873,A previsão não é do IBGE.,,,
+recent_0828,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0130,"O Lowell é de categoria 3, deve passar a oeste das ilhas, e as ondas previstas são de até 9 metros.",,,
+recent_0829,1,synthetic,claude-opus-5-5,false_context,sober,,Flávio não anunciou troca da padroeira; a história era um boato que ele desmentiu.,,,
+recent_0830,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/25/elevacao-do-nivel-do-mar-destroi-casas-e-apaga-praias-na-california-o-pior-esta-por-vir.ghtml,2026-09-25 16:27:00+00:00
+recent_0831,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0614,O guia não traz esse dado sobre criadores.,,,
+recent_0832,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/22/trump-se-reune-com-delcy-rodriguez-em-1o-encontro-desde-captura-de-maduro.ghtml,2026-09-23 05:25:00+00:00
+recent_0833,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0545,O rei convidou as empresas para um encontro sobre uso da IA.,,,
+recent_0834,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/17/ensino-superior-faz-renda-subir-ate-110percent-veja-20-cursos-com-mais-formados-atuando-na-propria-area.ghtml,2026-09-17 21:00:00+00:00
+recent_0835,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/22/senador-republicano-pede-investigacao-de-filho-de-trump-sobre-casamento-financiado-por-oligarca-russo.ghtml,2026-09-22 23:33:33+00:00
+recent_0836,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0218,Os navios foram flagrados navegando em direção aos EUA; não naufragaram.,,,
+recent_0837,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0518,A agenda e as propostas são do candidato Marconi Perillo (PSDB).,,,
+recent_0838,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0510,O projeto não é da Nasa.,,,
+recent_0839,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/09/25/datafolha-presidente-estados-25-setembro.ghtml,2026-09-26 01:31:02+00:00
+recent_0840,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0236,O texto diz que a ciência apresenta nuances e diferencia técnicas; não há esse estudo.,,,
+recent_0841,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0018,Atualmente 41% das apostas são feitas em plataformas irregulares.,,,
+recent_0842,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/ia-teria-solucionado-um-dos-problemas-do-milenio-da-matematica-afirma-openai.shtml,2026-09-09 09:00:00+00:00
+recent_0843,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ambiente/2026/09/papa-defende-prevencao-a-mudanca-climatica-em-vez-de-apenas-reacao-a-desastres.shtml,2026-09-24 15:37:00+00:00
+recent_0844,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0024,A prefeitura informou que a construção era irregular e estava interditada.,,,
+recent_0845,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/quaest-pivetta-e-fagundes-tem-empate-tecnico-em-mato-grosso.shtml,2026-09-25 22:39:00+00:00
+recent_0846,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0423,A notícia explica o processo sem esses números.,,,
+recent_0847,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/sem-ordem-humana-openai-tentou-invadir-sites-de-universidade-e-de-dados-publicos-dos-eua.shtml,2026-09-24 13:52:00+00:00
+recent_0848,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0269,O relatório não é da ONU nem afirma ponto de não retorno.,,,
+recent_0849,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/pm-cerca-entradas-e-saidas-de-paraisopolis-na-zona-sul-de-sp-em-operacao-com-174-agentes.shtml,2026-09-25 11:45:00+00:00
+recent_0850,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/projetos-assinados-e-espaco-wellness-sao-hits-no-mercado-imobiliario-de-altissimo-padrao.shtml,2026-09-26 02:00:00+00:00
+recent_0851,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0547,"Ele morreu em acidente de carro, ao colidir com carreta estacionada.",,,
+recent_0852,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/tcu-ve-indicios-que-podem-inviabilizar-renovacao-da-enel-em-sp-e-cobra-plano-pos-concessao.shtml,2026-09-23 22:37:00+00:00
+recent_0853,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0457,O índice não é do FMI.,,,
+recent_0854,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0683,"A agência noticiou colaboração em segurança, sem nenhum fundo de US$ 50 bilhões.",,,
+recent_0855,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/politica/pt-e-pl-foram-a-favor-da-legalizacao-e-regulamentacao-das-bets-no-congresso/,2026-09-26 06:50:32+00:00
+recent_0856,1,synthetic,claude-opus-5-5,false_context,sober,recent_0889,As empresas articulam a ideia de um órgão; nada foi criado e não há poder sobre governos.,,,
+recent_0857,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/policia-civil-abre-inquerito-criminal-para-investigar-queda-de-helicoptero-que-matou-cantor-rick.shtml,2026-09-23 21:57:00+00:00
+recent_0858,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/internacional/noticia/2026-09/o-brasil-nao-cabe-no-quintal-de-ninguem-diz-lula-na-onu,2026-09-22 15:10:00+00:00
+recent_0859,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0782,O programa vai ao ar normalmente às 22h30.,,,
+recent_0860,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0185,O estudo trata da ancestralidade; não indica periculosidade nem proibição.,,,
+recent_0861,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0286,O índice de rejeição é de 45%.,,,
+recent_0862,1,synthetic,claude-opus-5-5,false_context,sober,recent_0169,"A mudança foi feita pela própria Anac, não por decisão do Congresso.",,,
+recent_0863,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/como-proteger-a-saude-em-meio-a-gangorra-termica-que-deve-atingir-sao-paulo.shtml,2026-09-21 02:05:00+00:00
+recent_0864,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0165,"Os novos modelos ficaram mais baratos, não gratuitos.",,,
+recent_0865,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/08/alunos-de-paises-ricos-tem-seu-pior-desempenho-escolar-da-historia-do-pisa-habito-de-leitura-despencou.ghtml,2026-09-08 16:14:24+00:00
+recent_0866,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0009,A maioria dos países europeus optou por bloquear a publicidade das apostas no futebol.,,,
+recent_0867,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0811,"A Câmara cassou o mandato por 11 a 0, e o relatório apontou irregularidades.",,,
+recent_0868,0,news_outlet,,,,,,g1,https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/09/08/estudo-desmatamento-amazonia-chuvas-parana.ghtml,2026-09-08 10:00:00+00:00
+recent_0869,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/juros-altos-dificultam-mas-na-crise-surgem-excelentes-oportunidades-diz-ceo-da-bgre.shtml,2026-09-26 02:00:00+00:00
+recent_0870,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/a-superexposicao-dos-adolescentes-as-bets-esportivas.shtml,2026-09-24 11:00:00+00:00
+recent_0871,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0322,Os bancos centrais apenas avaliam interligar o Pix ao Tips.,,,
+recent_0872,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/16/o-mundo-esta-certo-em-temer-ia-mas-precisa-confiar-nas-empresas-diz-chefe-da-openai.ghtml,2026-09-16 16:52:29+00:00
+recent_0873,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/08/29/fim-de-semana-tera-calor-forte-em-sao-paulo-e-no-centro-oeste-sul-fica-sob-risco-de-temporais.ghtml,2026-08-29 06:00:28+00:00
+recent_0874,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/25/temperaturas-sobem-nesta-sexta-no-centro-sul-1a-onda-de-calor-da-primavera-comeca-no-sabado.ghtml,2026-09-25 06:00:00+00:00
+recent_0875,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/em-30-anos-obesidade-triplica-no-pais-e-atinge-14-da-populacao,2026-09-23 16:01:00+00:00
+recent_0876,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0467,A proposta é tirar as universidades do MEC para priorizar a educação básica.,,,
+recent_0877,1,synthetic,claude-opus-5-5,false_context,sober,recent_0540,A expedição está prevista e o ministério planeja realizar os 750 procedimentos.,,,
+recent_0878,1,curated,gemini,,,,Coreia do Sul não anunciou fim das chaves físicas,,,
+recent_0879,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/estudo-revela-maravilhas-da-rede-viaria-de-300-mil-km-do-imperio-romano.shtml,2026-09-17 09:00:00+00:00
+recent_0880,1,curated,gemini,,,,"limão erode o esmalte, não reverte cárie",,,
+recent_0881,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/04/enamed-2026-local-de-prova.ghtml,2026-09-04 06:00:00+00:00
+recent_0882,1,synthetic,claude-opus-5-5,fabrication,sober,,"Ele assumirá a presidência do Ibram, instituto do setor de mineração.",,,
+recent_0883,1,synthetic,claude-opus-5-5,false_context,sensationalist,recent_0261,A chuva foi fraca (até 42 mm) e insuficiente para religar o trecho seco.,,,
+recent_0884,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0685,"Raquel Lyra tem 48% e João Campos 44%, em empate técnico.",,,
+recent_0885,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0633,"O especialista disse que o Desenrola tem mais chance de converter votos que as bets, não que garante reeleição.",,,
+recent_0886,0,news_outlet,,,,,,g1,https://g1.globo.com/ba/bahia/noticia/2026/09/26/o-novo-algodao-baiano-a-tecnologia-que-esta-mudando-a-producao-da-semente-ao-mercado.ghtml,2026-09-26 11:00:00+00:00
+recent_0887,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0750,O governo deve manter a subvenção por mais 30 dias.,,,
+recent_0888,1,synthetic,claude-opus-5-5,false_context,sober,recent_0443,O governo não pediu demissão de grevistas.,,,
+recent_0889,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/openai-anthropic-e-google-deepmind-articulam-orgao-para-supervisionar-riscos-da-ia.shtml,2026-09-15 21:13:00+00:00
+recent_0890,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/corpo-de-menino-desaparecido-no-mar-e-encontrado-em-sc.shtml,2026-09-24 23:19:00+00:00
+recent_0891,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0085,"A cidade registrou recorde de chuva, sem calamidade nem suspensão de aulas.",,,
+recent_0892,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0564,Mendonça não renunciou; a reportagem descreve o conflito entre os ministros.,,,
+recent_0893,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/18/apos-tregua-na-chuva-centro-sul-volta-a-ter-tempo-instavel-a-partir-desta-sexta-veja-previsao.ghtml,2026-09-18 06:00:00+00:00
+recent_0894,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0349,A compra foi aprovada sem nenhuma condição.,,,
+recent_0895,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0645,"O valor mínimo foi reduzido em 72%, sem naming rights, por 20 anos.",,,
+recent_0896,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/china-tenta-colocar-um-fim-a-guerra-do-ira-mas-nao-como-trump-quer.shtml,2026-09-24 12:16:00+00:00
+recent_0897,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0687,A previsão não é da Nasa.,,,
+recent_0898,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0360,A multa máxima é de cerca de R$ 18 mil.,,,
+recent_0899,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0936,"A reportagem dá orientações, sem esses números.",,,
+recent_0900,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0053,"As loterias são operadas pela Caixa, não pela Receita Federal.",,,
+recent_0901,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ambiente/2026/09/recuperacao-da-baleia-jubarte-evidencia-importancia-da-ciencia-para-conservacao.shtml,2026-09-23 08:00:00+00:00
+recent_0902,0,news_outlet,,,,,,g1,https://g1.globo.com/turismo-e-viagem/noticia/2026/09/24/choque-cultural-reverso-brasileiros-relatam-desafios-de-voltar-ao-brasil-apos-anos-no-exterior.ghtml,2026-09-24 13:45:56+00:00
+recent_0903,1,curated,gemini,,,,uso moderado de fones não altera o equilíbrio permanentemente,,,
+recent_0904,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0022,"O placar foi 5x4, e os votos femininos foram a favor da investigação.",,,
+recent_0905,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0912,O livro dá dicas para lidar com comportamentos viciantes; não promete cura em sete dias.,,,
+recent_0906,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0570,A Aneel anunciou volta à bandeira verde por causa do aumento das chuvas.,,,
+recent_0907,1,synthetic,claude-opus-5-5,false_context,sober,recent_0639,"O simulado segue a prova da Unicamp, não da Fuvest.",,,
+recent_0908,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0460,O especial reúne propostas de todos os candidatos nas oito áreas.,,,
+recent_0909,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0628,O jornalista disse apenas que nunca descartaria essa possibilidade.,,,
+recent_0910,1,synthetic,claude-opus-5-5,fabrication,sensationalist,recent_0531,"A notícia real fala do uso crescente como opção segura, não de liderança em vendas.",,,
+recent_0911,0,news_outlet,,,,,,infomoney,https://www.infomoney.com.br/onde-investir/disputa-entre-gestoras-vai-parar-na-cvm-e-ameaca-fundo-que-opera-eleicoes/,2026-09-26 10:00:00+00:00
+recent_0912,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrio/2026/09/livro-ensina-a-domar-a-dopamina-e-driblar-vicio-em-sexo-jogos-e-redes-sociais.shtml,2026-09-18 07:00:00+00:00
+recent_0913,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/aliados-de-trump-na-america-latina-vao-classificar-grupos-criminosos-como-terroristas.shtml,2026-09-22 18:08:00+00:00
+recent_0914,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/fe-une-mulheres-e-46-das-evangelicas-preferem-flavio-bolsonaro-enquanto-26-votam-em-lula.shtml,2026-09-25 15:30:00+00:00
+recent_0915,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/parlamentares-de-brasil-eua-e-mais-11-paises-condenam-ataques-a-barcos-na-america-latina.shtml,2026-09-23 00:28:00+00:00
+recent_0916,1,synthetic,claude-opus-5-5,false_context,sober,recent_0255,A OpenAI revelou mais seis casos em que modelos ocultaram erros e inventaram dados.,,,
+recent_0917,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mundo/2026/09/casa-branca-diz-que-acesso-da-imprensa-e-privilegio-nao-direito.shtml,2026-09-23 19:56:00+00:00
+recent_0918,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0812,"A prisão foi a 2.000 km, após mais de 20 anos de buscas.",,,
+recent_0919,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/em-13-anos-doenca-inflamatoria-intestinal-cresce-5-vezes-no-brasil,2026-09-25 13:31:00+00:00
+recent_0920,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/ia/2026/09/big-techs-usam-outras-empresas-para-deixar-us-300-bi-fora-dos-balancos.shtml,2026-09-21 02:00:00+00:00
+recent_0921,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/camara-de-sp-aprova-projeto-para-proibir-propaganda-de-bets-em-eventos-esportivos-na-cidade.shtml,2026-09-23 21:38:00+00:00
+recent_0922,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0390,"Quem rejeita limites citando a concorrência é Trump, em relação à China.",,,
+recent_0923,0,news_outlet,,,,,,g1,https://g1.globo.com/politica/ao-vivo/conselho-do-mpf-gonet-caso-master.ghtml,2026-09-26 00:00:09+00:00
+recent_0924,1,synthetic,claude-opus-5-5,false_context,sober,recent_0104,A reportagem é sobre o metrô de São Paulo.,,,
+recent_0925,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/brasileiro-feminino-corinthians-x-sao-paulo-sustenta-forca-paulista,2026-09-26 11:10:00+00:00
+recent_0926,0,news_outlet,,,,,,g1,https://g1.globo.com/ap/amapa/eleicoes/2026/ao-vivo/assista-ao-debate-da-rede-amazonica-com-os-candidatos-ao-senado.ghtml,2026-09-26 07:06:03+00:00
+recent_0927,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0032,"O placar foi apertado, 5 a 4.",,,
+recent_0928,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/10/nove-estados-do-centro-sul-devem-ter-tempestades-nesta-quinta-pr-sp-e-ms-tem-risco-de-tornado.ghtml,2026-09-10 06:00:00+00:00
+recent_0929,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/negocios/2026/09/veto-a-bets-deve-reduzir-apostas-mas-empurrar-viciados-para-a-ilegalidade-dizem-especialistas.shtml,2026-09-25 22:25:00+00:00
+recent_0930,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/campinas-regiao/noticia/2026/09/26/jovem-manteve-trabalho-viagens-e-encontros-com-amigos-durante-luta-contra-cancer-raro-nunca-deixou-de-viver.ghtml,2026-09-26 10:00:00+00:00
+recent_0931,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/20/a-remota-ilha-onde-hackers-se-preparam-para-nos-defender-de-uma-guerra-invisivel.ghtml,2026-09-21 04:16:36+00:00
+recent_0932,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0436,"A avaliação é de analistas ouvidos pela reportagem, não do presidente do TCU.",,,
+recent_0933,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0475,"A reportagem fala de alerta para possíveis impactos, não de destruição medida.",,,
+recent_0934,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/09/26/previsao-do-tempo-hoje-para-sao-bernardo-do-campo-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-de-ceu-limpo.ghtml,2026-09-26 07:06:57+00:00
+recent_0935,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0667,Os lotes foram proibidos porque a distribuidora não tem autorização para atuar no mercado farmacêutico.,,,
+recent_0936,0,news_outlet,,,,,,g1,https://g1.globo.com/trabalho-e-carreira/noticia/2026/09/24/eleicoes-como-lidar-com-opinioes-politicas-diferentes-no-ambiente-de-trabalho-entenda.ghtml,2026-09-24 09:00:00+00:00
+recent_0937,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/cultura/noticia/2026-09/tv-brasil-reallity-apresenta-trajetoria-da-guitarrista-lui-rabello,2026-09-26 10:00:00+00:00
+recent_0938,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/startup-diz-ter-gerado-caes-incapazes-de-gerar-reacoes-alergicas-em-humanos.shtml,2026-09-03 09:00:00+00:00
+recent_0939,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/estado-de-sao-paulo-chega-a-37-casos-de-sarampo.shtml,2026-09-25 14:48:00+00:00
+recent_0940,1,synthetic,claude-opus-5-5,false_context,sober,recent_0359,Trump convidou; Putin não confirmou.,,,
+recent_0941,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0571,A pesquisa é do Datafolha; o TSE não faz pesquisas.,,,
+recent_0942,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/25/farmar-aura-campeonatos-que-surgiram-no-brasil-viram-febre-e-se-espalham-pelo-mundo.ghtml,2026-09-25 18:00:00+00:00
+recent_0943,1,curated,gemini,,,,agências não reduziram proteína recomendada por clima,,,
+recent_0944,1,synthetic,claude-opus-5-5,fabrication,sober,,O tribunal anulou uma sentença sobre o acordo; não houve condenação a pagar valor.,,,
+recent_0945,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/24/xi-jinping-diz-que-eua-e-china-alcancaram-entendimento-comum-em-muitas-questoes-apos-reuniao-com-trump-em-washington.ghtml,2026-09-25 03:10:55+00:00
+recent_0946,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0781,O valor planejado é de R$ 15 bilhões.,,,
+recent_0947,1,curated,gemini,,,,água gelada não solidifica gordura,,,
+recent_0948,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0729,"Os EUA reconheceram possuir armas fora da Terra, sem número de 400.",,,
+recent_0949,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/11/novas-regras-cursos-superiores-militares.ghtml,2026-09-11 17:07:08+00:00
+recent_0950,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0315,Previsão real era de chuva no Sudeste e frio com risco de geada no Sul; não houve neve.,,,
+recent_0951,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/nunes-diz-que-sancionara-projeto-que-veta-propaganda-de-bets-em-sp-se-medida-for-aprovada-na-camara.shtml,2026-09-24 15:09:00+00:00
+recent_0952,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/08/28/tcu-vai-investigar-novas-vagas-e-cursos-de-medicina.ghtml,2026-08-28 14:40:24+00:00
+recent_0953,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0126,"Os dois faltaram a um debate, o do g1, e não a sete.",,,
+recent_0954,1,synthetic,claude-opus-5-5,false_context,sober,,A unidade citada fica na zona leste de São Paulo e foi inaugurada na gestão de Nunes.,,,
+recent_0955,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/17/quanto-ganha-um-professor-no-brasil-veja-lista-que-mostra-salarios-a-partir-de-r-41-mil-e-entenda-deficit-com-outras-carreiras.ghtml,2026-09-17 10:00:00+00:00
+recent_0956,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0433,A previsão não é da Nasa.,,,
+recent_0957,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0287,Ele explicou como o clube usa dados para conhecer a torcida; não falou em venda de dados.,,,
+recent_0958,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/esportes/futebol/fluminense/veja-entrevista-exclusiva-com-o-presidente-do-fluminense-sobre-fim-das-bets/,2026-09-26 02:14:32+00:00
+recent_0959,0,news_outlet,,,,,,g1,https://g1.globo.com/educacao/noticia/2026/09/10/tem-que-assistir-o-g1-aluna-do-eja-tira-9-em-geografia-e-comemora-nota-com-o-neto.ghtml,2026-09-10 22:31:25+00:00
+recent_0960,1,synthetic,claude-opus-5-5,false_attribution,sensationalist,recent_0122,"A avaliação é de um professor da USP, não do presidente do TSE.",,,
+recent_0961,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0835,Um senador pediu investigação; não houve abertura de processo nem réus.,,,
+recent_0962,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/italia-limita-a-30percent-numero-de-alunos-sem-fluencia-em-italiano-por-sala-e-proibe-burcas-em-escolas.ghtml,2026-09-25 07:02:31+00:00
+recent_0963,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0507,"O Brasil ficou em 67º, não em último lugar.",,,
+recent_0964,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0708,"O programa é de renegociação, com gasto previsto de R$ 15 bilhões, e não perdoa dívidas.",,,
+recent_0965,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/educacao/2026/09/mudanca-na-redacao-do-enem-precisa-ser-muito-bem-pensada-diz-ministro.shtml,2026-09-24 01:45:00+00:00
+recent_0966,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/tec/2026/09/anthropic-diz-ter-impedido-cientistas-de-potencialmente-usar-ia-para-criar-armas-biologicas.shtml,2026-09-11 07:00:00+00:00
+recent_0967,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0417,A Meta entrou com processo contra a agência; não perdeu nem foi banida.,,,
+recent_0968,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0896,Não houve oferta de US$ 500 bilhões nem compromisso de dez anos.,,,
+recent_0969,1,synthetic,claude-opus-5-5,false_context,sober,recent_0416,O caso aconteceu na França.,,,
+recent_0970,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/curiosidades/o-truque-secreto-do-controle-remoto-que-envolve-o-botao-de-mute-e-ativa-recursos-de-acessibilidade-na-tv/,2026-09-26 09:22:13+00:00
+recent_0971,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0511,O julgamento ainda vai acontecer; não há decisão prévia.,,,
+recent_0972,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0816,"A pesquisa mostra percepção de saúde, não efeito benéfico do álcool.",,,
+recent_0973,1,synthetic,claude-opus-5-5,false_context,sober,recent_0574,O programa é da TV dos EUA.,,,
+recent_0974,1,synthetic,claude-opus-5-5,false_context,sober,recent_0678,"O encontro foi em Nova York, às margens da Assembleia da ONU, sem visita de Estado.",,,
+recent_0975,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/justica-do-rio-derruba-ultima-ordem-de-prisao-contra-o-rapper-oruam.shtml,2026-09-23 21:34:00+00:00
+recent_0976,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/16/brasil-relatorio-mundial-mortes-defesa-terras.ghtml,2026-09-16 15:00:07+00:00
+recent_0977,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0331,A notícia real é um obituário; a cidade não trocou o hino.,,,
+recent_0978,0,news_outlet,,,,,,g1,https://g1.globo.com/mundo/noticia/2026/09/25/trump-avisou-xi-que-apoio-ao-ira-e-inaceitavel-diz-embaixador-americano.ghtml,2026-09-25 19:51:27+00:00
+recent_0979,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/poder/2026/09/datafolha-marina-tebet-andre-do-prado-e-derrite-mantem-empate-na-disputa-pelo-senado-em-sp.shtml,2026-09-24 21:25:00+00:00
+recent_0980,0,news_outlet,,,,,,cnnbrasil,https://www.cnnbrasil.com.br/pop/streaming/a-hipotese-do-amor-tom-bateman-diz-que-foi-dificil-viver-adam-carlsen/,2026-09-26 11:00:02+00:00
+recent_0981,0,news_outlet,,,,,,agenciabrasil,https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/caixa-libera-dinheiro-de-antigo-fundo-pispasep-veja-como-sacar,2026-09-25 19:39:00+00:00
+recent_0982,0,news_outlet,,,,,,folha,https://c-level.folha.uol.com.br/agro/2026/09/onu-recebe-so-20-de-verba-solicitada-para-enfrentar-efeitos-do-el-nino.shtml,2026-09-25 18:03:00+00:00
+recent_0983,1,synthetic,claude-opus-5-5,numerical_distortion,sensationalist,recent_0738,"Especialistas pedem pontualidade, mas não há esse percentual nem perda total.",,,
+recent_0984,1,synthetic,claude-opus-5-5,misleading_conclusion,sensationalist,recent_0863,A reportagem dá orientações de saúde; não houve decreto de emergência nem suspensão de aulas.,,,
+recent_0985,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0419,Críticos do setor dizem isso; as empresas não admitiram.,,,
+recent_0986,0,news_outlet,,,,,,g1,https://g1.globo.com/meio-ambiente/noticia/2026/09/19/ultimo-fim-de-semana-do-inverno-tera-temporais-no-sul-e-avanco-da-chuva-para-o-sudeste.ghtml,2026-09-19 06:00:00+00:00
+recent_0987,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/equilibrioesaude/2026/09/vacina-contra-herpes-zoster-e-associada-a-menor-risco-de-demencia-em-idosos.shtml,2026-09-24 13:00:00+00:00
+recent_0988,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0243,Não existe voto pelo celular.,,,
+recent_0989,1,synthetic,claude-opus-5-5,false_context,sober,recent_0694,"Os números se referem ao mundo todo, não ao Brasil.",,,
+recent_0990,0,news_outlet,,,,,,g1,https://g1.globo.com/sp/sao-paulo/noticia/2026/09/26/mensagens-mostram-empresario-consultando-investigado-por-elo-com-pcc-durante-compra-de-distribuidora-de-combustiveis.ghtml,2026-09-26 09:00:00+00:00
+recent_0991,1,synthetic,claude-opus-5-5,misleading_conclusion,sober,recent_0196,A agência fala da intensidade do fenômeno; não prevê seca generalizada no Brasil até 2028.,,,
+recent_0992,1,synthetic,claude-opus-5-5,fabrication,sober,recent_0719,"A duração foi reduzida de 12 para 6 meses, e mestrandos foram excluídos.",,,
+recent_0993,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0754,O Google testa chips no espaço; não lançou 5 mil nem tem data center previsto para 2027.,,,
+recent_0994,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/cotidiano/2026/09/defesa-civil-retira-170-pessoas-de-casa-por-risco-de-rompimento-de-barragem-no-rs.shtml,2026-09-24 15:52:00+00:00
+recent_0995,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/mercado/2026/09/entenda-o-que-muda-na-lincenca-maternidade-com-a-nova-decisao-do-stf.shtml,2026-09-25 07:00:00+00:00
+recent_0996,0,news_outlet,,,,,,folha,https://f5.folha.uol.com.br/celebridades/2026/09/leticia-colin-encarna-ana-francisca-em-festa-de-quem-ama-cuida.shtml,2026-09-26 02:13:00+00:00
+recent_0997,1,synthetic,claude-opus-5-5,false_attribution,sober,recent_0362,"A decisão foi de um tribunal, não da Suprema Corte.",,,
+recent_0998,0,news_outlet,,,,,,g1,https://g1.globo.com/tecnologia/noticia/2026/09/12/facebook-tiktok-e-ate-shopee-trafico-de-animais-e-plantas-ganha-escala-nas-plataformas-digitais.ghtml,2026-09-12 09:00:00+00:00
+recent_0999,0,news_outlet,,,,,,folha,https://www1.folha.uol.com.br/ciencia/2026/09/cientistas-encontram-mais-de-1000-variantes-geneticas-ligadas-a-personalidade.shtml,2026-09-15 09:00:00+00:00
+recent_1000,1,synthetic,claude-opus-5-5,numerical_distortion,sober,recent_0430,"O índice real é de quase metade dos alunos, só um pouco maior que o da OCDE.",,,

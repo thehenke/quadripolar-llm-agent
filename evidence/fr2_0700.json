@@ -1,0 +1,21 @@
+{
+ "query": "Brasil hesita reforma OMS fiscalização pandemias consenso poder agência transparência países | Brasil hesita reforma OMS fiscalização pandemias consenso é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "OMS: negociações sobre anexo de acordo sobre pandemias têm chance de sucesso BR",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKy1loG3vlPAWqwcne7OrpyNuVGHK46YXWmXC6cAgN5Mb2AArCjh3hBfZkNkQ6z3pUx33Fyt_FhSYYjAhVIsDUsA0VtAu5IObYW1her1Oyi6EczJL4kbSHWJNudESDkMdPi3GE-9i9",
+   "trecho": "A Organização Mundial da Saúde, OMS, informou que os Estados-membros avançaram nas negociações sobre o anexo referente ao sistema de Acesso a Patógenos e Repartição de Benefícios, Pabs."
+  },
+  {
+   "title": "CNS recomenda efetivação do Acordo de Pandemias e presença da sociedade civil na reforma da saúde global - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE6xZDxNQ6ULMABCLKZX47xBaqTMkJ-Z5LCzXDpngLGP6DoaQDvN15MBcx0V7XsYcg2XoagJSe4a9H357WNuTPTh5oZ7pE9vW1mMJgQD24adgzkuJ2u41YHl4NCCzIPy14SBz8PCxKLfWMtptmfhhEe8rA1AefvdPw2eG_keuC1wzYOCbOt-yflGH_PoUtBAsFKSiddREEMHRF0iiGe4LmkXytgGhi94z0UU_wpluJGyMSweBuen6AK310ylEqBaBbH-shCeRQXZbEKBTfHGWgdr_QQj0qUBA_Nx1HNfgXcJiPUBQhM0hZqxPRDX10RzuMgLPLF6ew_w",
+   "trecho": "O Conselho Nacional de Saúde (CNS) aprovou duas recomendações voltadas ao fortalecimento da atuação brasileira na governança global da saúde durante a 380ª Reunião Ordinária, realizada nos dias 8 e 9 de julho."
+  },
+  {
+   "title": "Em carta, OMS e Brasil pedem apoio para anexo de acordo sobre pandemias | ONU News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3OmxVtcn1ljfMnr9kZeFd1G201IX5ei1dI1CQLemMJG8w-FAOJCxo4sM9_I3OkAQdznkFbmrbAsqU2kGTDOcOiokbl9-WtpPi4koF2NtOXl_f3zEQ1_iCtm4jQYuIbf8-Z-uxIAr7",
+   "trecho": "Em texto a chefes de Estado e governo das maiores economias do mundo, diretor-geral da OMS, Tedros Ghebreyesus, e presidente Luiz Inácio Lula da Silva defendem “vontade política no mais alto nível” e “senso de urgência” para incluir compartilhamento de benefícios; para ambos, acordo não comprometerá soberania dos países."
+  }
+ ],
+ "busca_ok": true
+}

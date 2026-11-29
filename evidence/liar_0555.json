@@ -1,0 +1,16 @@
+{
+ "query": "U S Rep Nancy Pelosi employers cutting hours good thing pursue dreams | U S Rep Nancy Pelosi employers cutting fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "No evidence Pelosi said employers cutting hours is 'a good thing' - AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaUILVQNL-zgQQvHW4lLc55bVFOOwe1OCws-hwGYUKBg924Lylgnm5Mi0yHtgpcxIPGLM_Mo4IGIvMpG0nOTd9BFlcLv2CwcrOjnSquPPG6cBRDnC4arOc3uXdYJ4b9PFSOS3Nj6wfePR7jpwI",
+   "trecho": "A years-old post claiming to show a quote from Pelosi is circulating widely this week, despite a lack of evidence the House speaker ever said it. “Employers cutting hours is a good thing,” the post reads, attributing the words to Pelosi. “It then gives that person time to pursue their dreams and passions.”"
+  },
+  {
+   "title": "No evidence Pelosi said employers cutting hours is 'a good thing' - AP News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmSWiAV3WP9ZX30rzGj4UpPccOVs4OSlQLz04prK2VRy-ShVE2W1i7-WRDLnWUplsXQCjJemuGHacD6SrKXjtGX7JKXBEnUOOE8wGRL5SCOwMm1Fzg6-8PY2FquWs4mbKSoIeALvdBBV6WZrpIHg==",
+   "trecho": "CLAIM: House Speaker Nancy Pelosi, a Democrat, said employers cutting hours is “a good thing” because it gives employees time to “pursue their dreams and passions.” AP'S ASSESSMENT: False. This fake quote doesn't match public statements from Pelosi, and has been circulating on social media since at least 2016. It appears to misrepresent a response Pelosi gave during a 2013 CNN interview about the Affordable Care Act."
+  }
+ ],
+ "busca_ok": true
+}

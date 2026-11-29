@@ -1,0 +1,21 @@
+{
+ "query": "Democrats Bush tax cuts extension plan economic policy fiscal year | Democrats Bush tax cuts extension plan economic é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Bush tax cuts - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLUBgq2unRGLwve5GQr-_kHP2-es501pfuobxCiZeScJ5yzrj93VD30YQ7KejmFr6y_Qt3hjAhr6706fOvwkOf5yvIJTHXanALvaZTDxUiV6JGqOTSZnBOq2VRuINgGArDTMNPIQ==",
+   "trecho": "Congressional Democrats offered two attempts to extend the sunsetting Bush-era rates for \"middle income\" families but allow their expiration for \"high income\" people. The first proposal had a cutoff at $250,000, while the second raised the dividing line to $1 million. Both proposals were able to pass in the House, but on December 4, 2010, both fell short of the 60 votes required to avoid a filibuster. On December 6, 2010, President Barack Obama announced a compromise tax package proposal had been reached, centered around a temporary, two-year extension of the Bush tax cuts."
+  },
+  {
+   "title": "The Bush tax cuts are here to stay | Economic Policy Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeKV7E9Bt0c6cMnW2Aaf48dXJK-pqZy9H6MiSu1Rl67GXOyD0qk5Z8EfOzdWwyzBsAUegcCt_0falrdeDhDQ0yXS7eEeQYw-nYS0vLJJDLK1W5nF8Ni2_1Meh5hS8uUCYvM48Wivk=",
+   "trecho": "As a result of the American Taxpayer Relief Act of 2012, the Bush-era income tax rate cuts were largely extended permanently for all taxpayers earning less than $400,000 ($450,000 for joint filers), making them a permanent part of the legislative landscape moving forward. This extension was a significant development, as the original Bush tax cuts, passed in 2001 and 2003, were designed to sunset after 2010."
+  },
+  {
+   "title": "A Guide to the Fight Over the \"Bush Tax Cuts\" - Brookings Institution",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNGiCbnvggXhNbEpPLrETw5i8Ob9UjrBONvR-PcrMUf2st5WcshkJZsdziSu2wRebiw5BJNOxPh9eLe2YzwIObpgOSbM5g6VMYwwJ8WTwENZq0MXKLcr4-wRE7gNigxVQedxejUg9ZBSmxLWsLKz6APD8Kvv1_viBWcpthc2z2teSN4k0FuWRa9g==",
+   "trecho": "In 2010, the White House and Congress engaged in a heated debate over the Bush tax cuts, which were set to expire at the end of the year. President Obama advocated for extending the cuts for middle-class and working families while allowing those for high-income earners to expire. This stance led to a political standoff, with Republicans generally opposing any tax increases."
+  }
+ ],
+ "busca_ok": true
+}

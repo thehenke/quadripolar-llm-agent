@@ -1,0 +1,36 @@
+{
+ "query": "jornalistas Casa Branca disputa governo Trump 40 veículos barrados decisão Justiça 300 | jornalistas Casa Branca disputa governo Trump 40 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Governo Trump descumpre decisão judicial e volta a barrar jornalistas na Casa Branca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdd_Jrv6xogCxAto64OLzD4x8SwVGaOc31wSw4CL2DxKxaNt9f9e47fsgg4A46SJqi7ZBVjC3lZw8IGA3NXIjtDAQSAKx4qJ8fcqIprVjHduG9ej3xsdZFsPKFMg1XIYchKlvuGeO1JBA9WVhKI9h5Aa-ve3DTXXU1SCJW3w-eg1P0fnUBEZ_NyT8HepAD8Eu8ufT843QzOiPdvXvBqNs8aFUvKxZ1I_003MiXfxUVCg==",
+   "trecho": "Governo Trump descumpre decisão judicial e volta a barrar jornalistas na Casa Branca. CNN, Politico e MSNOW disseram ter tido acesso negado horas após juiz mandar restabelecer credenciais dos veículos."
+  },
+  {
+   "title": "Justiça dos EUA coloca em dúvida veto de Trump a veículos de imprensa na Casa Branca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEevbZni0cYh4mLZdigWhrC-sF7ywZFU2dqH10-w2MMogTgySVrKPMis9_e0gii4PA--O2abGokf2wVWEZ2lFCFKexPVBerprodQwbnBH-J1ZN8F-sELGREYeCl2OYwCal2O7M_CTWLx-VPDoZXcDJVpVph6mSZTlA81XuOmvDFxsRUtmnzTy40vP-etF-28qC8R5lEcLNVrnukc2L7ejZfRHBU3E-YhjQ7myHk4k5lAl1Zmg==",
+   "trecho": "CNN, MS NOW e Politico acionaram a Justiça após terem suas credenciais revogadas; juiz também criticou a forma como a decisão foi comunicada aos veículos."
+  },
+  {
+   "title": "Veículos barrados por Trump retomam acesso à Casa Branca Emissoras CNN e MS NOW e o site Politico ficaram uma semana impedidos de acessar a sede do Poder Executivo americano. Decisão judicial assegura trabalho de jornalistas e diz que medida violou - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrIsgIq3vocnbvgXvFNnIAzndiackSUVJhU6wNxN0NdEsvui_sPyFLFZY0F4asE5XAsYwrgdSJVzyIbg5SalBst8pM06lxfS8H6ZUpC-s5ju1TA48MUHSWR6QLaD9kMDSekpJzOmvQnjNxAhHIhIBVrZmFoBcZ7uAgaNB7XaU8IzNo37Qc8K1PJgmVuPpnHiXnNBKlgnoH5LFp9CDgC2M0uhD_4XpIpbmOPsQjnmXZfotqaiMwuj2Ib2MdqVh9vDd6-OWAzZc6I-n2mvQdA_Btkw==",
+   "trecho": "Veículos barrados por Trump retomam acesso à Casa Branca Emissoras CNN e MS NOW e o site Politico ficaram uma semana impedidos de acessar a sede do Poder Executivo americano. Decisão judicial assegura trabalho de jornalistas e diz que medida violou liberdade de imprensa."
+  },
+  {
+   "title": "Governo Trump descumpre decisão judicial e volta a barrar jornalistas na Casa Branca",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaLnwpZcLqf9jN4TvN0NM8W4zkjyWGA5nYuvJdpw_Yq1UI3pyL5WqKSTrqdkIoFUtetFtTE802Ni_U9mkrObx6FtTp1D5sP-gx6I4LQ0oNPb_RSNQ_Pb_7HRBwAPTOTjVEUHv6uCgNcg9mf0Mqqnlim_Fm0my6eYkJwbR-HL8DPKKKCoO_And6nieXPnYXyMpMHvoE1og4E8xkztrLz2tDnaQPcmKDsKPytydCIYMFWw==",
+   "trecho": "Governo Trump descumpre decisão judicial e volta a barrar jornalistas na Casa Branca."
+  },
+  {
+   "title": "Órgãos de imprensa vetados processam governo Trump - Gazeta do Povo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSY1FsG4vXLJRAIBMXrGSS9DDG5IPFNH4FQp9USyqxiiRMxXSX7USriVJsssqSzx0BNptC8dzDAfXY11QdPR-lB_0AINPyVXB4-ko0qGbZngGBee_CUcFiUAhSaSM1LVTvY0OXknJSoD_7j_tIUK2IA7EuAQpwOc2QIQbP-g5OguD42XMHXiqsF5IEfGgwd-n9q8YTr6rGd_hb5LWZ",
+   "trecho": "As emissoras CNN e MS NOW e o site Politico, cujos jornalistas foram impedidos de entrar na Casa Branca por ordem do presidente americano, Donald Trump, anunciaram nesta segunda-feira (21) uma ação judicial em um tribunal federal em Washington para tentar restabelecer o acesso dos profissionais destes órgãos de imprensa à sede da presidência dos Estados Unidos."
+  },
+  {
+   "title": "Trump fala em \"notícias falsas\", Media avançam com ação: Toda a polémica",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt4XQE4PfO-cF-56vfc-wPkQJRYaeXHT_bMyh9zzxfs2IXjPzMrlqq7PfrOBDAji_Yf0uFfYdMYuP65MrEs5wCbXYv49N59uUcPYs2rn3ipUg8kUx0t8pAwMTjq513ibVbnNDWGGZLxOuW73Dl_IGphq4tqozyw_iJqBpwtLwGfSLhZOiQ3W4SjmWK-8-WE13_W-ZQpAJzOokzUbeWnoMaBOheTuEZ-TYfWQNTwkg==",
+   "trecho": "O presidente norte-americano, Donald Trump, baniu três meios de comunicação, entre eles a CNN, tendo alegado \"a constante 'reprodução' de notícias falsas\"."
+  }
+ ],
+ "busca_ok": true
+}

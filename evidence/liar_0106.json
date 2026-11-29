@@ -1,0 +1,21 @@
+{
+ "query": "oil spill drilling accident America 1969 major environmental incident last spill | oil spill drilling accident America 1969 major fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "The Santa Barbara oil spill, which occurred in January 1969, was a significant environmental disaster resulting from a blowout at Union Oil Company's drilling platform in the Santa Barbara Channel, just off the California coast.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG36LAJYB4Itd2W7aIM3c2mywPPJJHepeadA_IMVNFJt7AiWy3PCnP5yDySk2ZHsEl53MkPdmf1qJyWxt2HpKFX9Kf_92WHW2WaJDm_PlP-oE9vCx9iDxU69uoqlLBcS8pIu7BsbshmXPIOmpZzDkGMddVYg840ZLvPWZHTz1PNgfgq9696HV5QuD1FUa4bL8A=",
+   "trecho": "The Santa Barbara oil spill, which occurred in January 1969, was a significant environmental disaster resulting from a blowout at Union Oil Company's drilling platform in the Santa Barbara Channel, just off the California coast. Over ten days, more than 11000 tons of oil spilled into the ocean, spreading across approximately 200 square kilometers and eventually reaching the shoreline, where it severely impacted local beaches and marine life."
+  },
+  {
+   "title": "PolitiFact | Johnson says last major drilling spill was in 1969. It was 1969.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzogHFgwoW-roAjgEbYomqvLbx7NEJCWg4yqaeat4xwlKX9E7vmIbvf-1aL1bBjfAdDDp_XaBfJanXgz-5-kN42V-96QphvlrFKJ4juomjnUkisaX670HqY1Kz9-Iku8RaNpmEakkR8WEPakYB4IH_v9T_uz9-L-Ood-vG5vApM2i7jODUbHtjqGqFOF9MoX9HE2Nb5NfG1dIiv2c6Weaa6bW3TwQ=",
+   "trecho": "A gubernatorial candidate's claim that \"The last major oil spill from a drilling accident in America happened over 40 years ago in 1969\" was rated False by PolitiFact. While the 1969 Santa Barbara oil spill was the nation's largest oil well blowout at the time, it was not the last major oil spill from a drilling accident."
+  },
+  {
+   "title": "NEPA Exemptions, Tragic Results",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv53rXKwINDveydbTty2yaQgWVV_Uoh_rw37yJYcZ_MV5uNlUlpS_ZmW3xm4YhJUdXJzSUs2JnodXuncXc8W1MtuXSZpbCwAEmwtyBd0P8SqlpVbEuKb4YYBiRQiewgaPSJ_AoSsOkTZ4jPYiMyNDXQSoM0BW2q23k8FNeyfLu96RG4BVHojqSqgvSiuOE6fD3lTQ=",
+   "trecho": "The devastating 1969 blowout and oil spill at the Union Oil platform Santa Barbara Channel was one of the worst environmental disasters in the nation's history, and is widely regarded as one of the events that impelled the passage of NEPA in 1970."
+  }
+ ],
+ "busca_ok": true
+}

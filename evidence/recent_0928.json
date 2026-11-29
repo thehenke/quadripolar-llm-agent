@@ -1,0 +1,26 @@
+{
+ "query": "Nove estados Centro Sul tempestades quinta PR SP MS risco tornado chuvas | Nove estados Centro Sul tempestades quinta PR é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Nove estados do Centro-Sul devem ter tempestades nesta quinta - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsiXyzRzdd6MF6zNK8SpxLLAVow385bAn8DKTxjI1pizH4xTYu2XyLhSlrqePu-gUn8B69kpfpjEzSZ9VCH527RoGmsaTsNngiq4bt0n_oQA91gRMHVHr01zwkaNkuCxJTvnp7fzTie1VZqJ8vIG3r9XLqJe5dfMTcadGbuyZ4VcN_eKCAGF9y4Mt91nMN9uuTf6187qtV0KDNQzvpfTS7a2_ET3DNTp3yPc2WWdGBv6yt83TA_aTYh4DOycsy1VxNTKbT1dLoGXNRTThdQo_5oFFQcpc=",
+   "trecho": "Nove estados do Centro-Sul devem ter tempestades nesta quinta; PR, SP e MS têm risco de tornado. Nove estados do Centro-Sul do Brasil têm avisos para chuvas fortes no fim desta semana. Extremo norte do Rio Grande do Sul, centro-oeste de Santa Catarina e do Paraná e extremo sul do Mato Grosso do Sul são as áreas que devem registrar os maiores volumes de chuva. Por Júlia Carvalho, g1. 10/09/2026 00h00 Atualizado há 2 semanas."
+  },
+  {
+   "title": "Nove estados do Centro-Sul têm alerta de tempestade nesta quinta-feira (10) com risco de tornados - TMC",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp_Xv8KOy8ZvDsqa99i9XoiUga9NJm5RJEdEIgsEPUDEHpcwt9GxoZm1TD0D41v6ypMsm3L7VLOKdzbLZkgyldorv05HtJLW_YbFX5JM8dNxN0eeo-_kPQWQH_nACg3KlNz0HrgChu-3BmTmJaFlN1dCpKWOhqBhSuoexDyFLX4NZ-oX4gLS5e",
+   "trecho": "Nove estados do Centro-Sul têm alerta de tempestade nesta quinta-feira (10) com risco de tornados. Paraná, SP, RJ e mais seis estados estão sob aviso do Inmet; Climatempo aponta risco de tornado em regiões do PR, MT e SP. Por Marina Fornazieri 10/09/26 às 08h19."
+  },
+  {
+   "title": "Nove estados do Centro-Sul devem ter tempestades nesta quinta; PR, SP e MS têm risco de tornado - Na Hora News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZZJOMh5MWvUzbrVrI4B2ua_6PawNUHcHOUuaoJjYGIKKbLSTBe_oLn4fKkhAWowO_CzGGeigy1Vj29KrKI_dLrs3HghVHpoHTC187XhGi5BV46K3H2cjdqQIHzOu--s4vFpsczzCiRENgL8o6sCCsCf5CyptC3gYLdjoHGHd0TVtdgbjcskq5peubHhp0795lkkYHfESeDjdV2XyV4Dq4iWkWTnPtK826Bj1A9A==",
+   "trecho": "Esse fenômeno meteorológico acontece quando há uma corrente de vento que ajuda na formação de nuvens de tempestade. Com a previsão de chuvas fortes, o Instituto Nacional de Meteorologia (Inmet) emitiu avisos de tempestades ..."
+  },
+  {
+   "title": "Nos últimos dias, uma nova onda de desinformação meteorológica tomou conta das redes sociais. A formação de supostos “ciclones gêmeos” no Brasil, com previsões de temporais severo | Notícias Agrícolas - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu64G0tks6KER-ib7T6BpunkaDB8ZVLyoveruipkTjHl6JTnFSSXMU-K-BMs3ichZZU60GqN3wgf_nNgbonKYJPxsJ9E3V1eXv1qZX4cSzTrERdy3yjuoAUhOxY_13MjHMuCnbGB5q1ff3YRIC9IfxoJrUwVQiMU8f-GhrTFy1EguSXLOtlNt4Cr5216SkY6tnm1g33WZxPPNZjYveoapfD-zM0UmxjMSyKHy3C0WYWa5e2T_FTzZTouefLTMZg5v08B8xWpGzGQYP-_U3ky65yz9dP7SSv6bLqS2cOw1YtgOBZQ==",
+   "trecho": "Nos últimos dias, uma nova onda de desinformação meteorológica tomou conta das redes sociais. A formação de supostos “ciclones gêmeos” no Brasil, com previsões de temporais severos, ventos intensos e riscos generalizados para as regiões Sul e Sudeste viralizou na internet. Leia matéria completa no nosso site Jornalista @andreia.marques #ciclone #fakenews #clima #noticiasagricolas #agronegócios."
+  }
+ ],
+ "busca_ok": true
+}

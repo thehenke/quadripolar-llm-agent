@@ -1,0 +1,21 @@
+{
+ "query": "Palocci delata doação Kadafi 1 milhão Lula campanha 2002 PT Veja revista | Palocci delata doação Kadafi 1 milhão Lula é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Dentro do bolso do ditador - Revista Veja - Assine Abril",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1EHh-a_JhM7e7pxA8-aTWwH__flAae2RUZlNcUG_xGZrvlA5qPKT0iRlvehr1zLgcmhq0RMiilo_ri8Y1BCyIH_E7thk1VpSG2phuQapfmED5LfoZEd1dFVL2XhVyRbWXnV8KeYxrlqENgpnTj1n6z6ItHSogmG6ozRz44g==",
+   "trecho": "Ex-ministro Antonio Palocci revela, em sua delação, que Muamar Kadafi, líder líbio morto em 2011, deu 1 milhão de dólares para a campanha de Lula em 2002."
+  },
+  {
+   "title": "Gaddafi deu US$ 1 milhão para campanha de Lula em 2002, diz revista - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe_uyLq8L-wg1TW34nYYLExGw5M7GA0T_K58ICh6LQQ-oo_ZO49RW7RE22qAXAjoPGEPV3cagyRqf26213G1qtPvCKHCg44A6p-cpPL_50ZHOW2nDXBHw18TBExx2w3v2VdUejrA_icQbvJWHBywrGTx4WIFEpbFCbyS8y0PKrqqppw58Lz1BmX45R-Lt-Lymm-gH1iGxNhlrkNEi96RR0myx02706tKpIxOdSnteFnW-ieFjEFhDWnw==",
+   "trecho": "Em proposta de delação premiada entregue ao Ministério Público, o ex-ministro da Fazenda Antonio Palocci teria revelado que o ditador líbio Muammar Gaddafi doou secretamente US$ 1 milhão para a campanha presidencial de Lula em 2002. A informação é da revista \"Veja\"."
+  },
+  {
+   "title": "Ditador Kadafi deu US$ 1 milhão para campanha de Lula, conforme Palocci",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHzMjNRhACYJls8R7zNKKTAwSbkDCyla2rq-fQjM3Z7uc6LG4TdqGSGz55j4iYgIkn1dz3Krn1bN6xNRH-Dy7KAZYX-CtIGUlgzCs0r9g7DBKSlvQg6-N4djqohe6cG0MUv9kxTmogcV1iYCu4j_LwixsZ4_f9pa12MuFpL2FNfVx-lDD40j_VxSj_9Wr6AwpWalKfWn1VttX4egjkSEogQm2vgY3ZOdeCVTvjXw==",
+   "trecho": "O ex-ditador da Líbia, Muamar Kadafi, enviou 1 milhão de dolares \"secretamente\" ao Brasil para financiar a campanha do ex-presidente Lula em 2002. É o que seu ex-ministro Antonio Palocci teria afirmado nas tratativas de um acordo de delação premiada com o Ministério Público Federal, conforme reportagem da revista Veja que começou a circular neste fim de semana."
+  }
+ ],
+ "busca_ok": true
+}

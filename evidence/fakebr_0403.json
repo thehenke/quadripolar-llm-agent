@@ -1,0 +1,36 @@
+{
+ "query": "campos concentração homossexuais perseguição gays Chechênia prisões secretas Elena Milashina direitos humanos | campos concentração homossexuais perseguição gays Chechênia prisões é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "From Hiding, Journalist Who Exposed Chechnya's Gay Purge Sees 'Culture of Impunity' Ending - VOA",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVKwU8D3bZ0XK8d8eeBVS4povY3t5og9PAHpEbAXzH0WGSSA8eluQ7M0DsZ-maBfN3coECeyjM6NPqFMVjhEG5pwQk1rtvxGr2jt-xy2tqHG6PSkKcAmd1ZBdBCF7hwQ-m-66i9RnPBa-tkUtsPcmvCLHAw5m2FasO3KbfTxyj_Q2xEktUHH5lcA-412EuWTszePBArmyrNmB0XYrvazON_UAli84-7NFrjg==",
+   "trecho": "(May 16 2017) Elena Milashina: After breaking the story about the systemic torture and extrajudicial killings of gay men by Chechen security officials in an unofficial prison outside Grozny, Elena Milashina of the Russian-language Novaya Gazeta newspaper has been forced into hiding. The gruesome details of covert Chechen concentration camps for gays have been corroborated by multiple international news outlets and human rights organizations."
+  },
+  {
+   "title": "Chechnya, Detention Camps in - HELDA - Helsinki.fi",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOGSlupcQl7pOu6eyOtIiCFVA55U7d_vYybLYT2O3EVGP6ZIcEVb4YxlIHYAlrrzIvM4NRjDeHqfyPoDrUrU0PcBux-fRpd5VM-vMb3covsGkUUkiIdi3H15zoooihTFYqXf__cUKmfbo2XpmchwV3qr6LMogBi_hE7XB97Axqux7fYhJevWqWZKMNQg==",
+   "trecho": "(February 21 2019) The existence in the Russian republic of Chechnya of detention camps for men deemed to be homosexual was revealed in April 2017 by Elena Milashina, a journalist with the Moscow newspaper Novaya Gazeta. Further investiga- tions confirmed that more than 100 men had been incarcerated for alleged homosexuality in two unofficial jail facilities in the town of Argun and the village of Tsotsi- Yurt—both situated near Grozny, the capital of Chechnya."
+  },
+  {
+   "title": "Journalist who exposed anti‑LGBT violence and human rights lawyer attacked in Chechnya. What we know about the assault on Elena Milashina and Alexander Nemov - Mediazona",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjQTs9IfJLub_6ppyPeMUMbP3buGdRRVXC7o0XO212Dzbx37hqWKsES4AWvBoiIUbx6ea19P2cjO_tGmqKhHosei9X-kAKSCrBtzvu_Gp6wxnx6B-KWpMtwIDA-GZnuqks8C21HBySfCdJ-QUs",
+   "trecho": "(July 04 2023) Elena Milashina, an investigative reporter with Novaya Gazeta, is one of the most well-known journalists in Russia writing about Chechnya. In 2017, she published a series of reports about the persecution and murder of gay men in the republic. Novaya Gazeta reported about mass raids against the LGBTQ+ community in Chechnya, including the detention of about 100 individuals and the murder of three gay Chechens. The detainees were held in a “secret prison” at an abandoned military base in Argun."
+  },
+  {
+   "title": "Anti-gay purges in Chechnya - Wikipedia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVEuxwaqz0Ey7uyt7jzoW4_qJVxCjKgc30Ih-ADD_dfZUDApCOHOfPKYEja1l3KXVjSnEi3jlRSVNRnRbFrbZ64NTENlVPPfN1Dpn43sZw8jkK-oskTB0eJGX4LnUnVeNVf8SXS8_jvUF2j9D1Bs-5dmSE9w==",
+   "trecho": "Chechen and Russian authorities have denied that the purges and persecutions occurred. Chechen government authorities denied that purges occurred.\n...\nAt least 2 of the 100 people, whom authorities detained on suspicion of being gay or bisexual, have reportedly died after being held in what human rights groups and eyewitnesses have called concentration camps."
+  },
+  {
+   "title": "Manifestação contra campos de concentração para gays na Tchetchénia (Reportagem)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENA7k_3E7RduM8tNTvbxzTQOXAsQs1htHNtfWF2dnAJ0L3mujqWDX9BwZJEywgG5VmMfoi6pZZnmWyQYEkvA3wzC9YuRJ29P7wmttUsYVDoLwdqrbC7WR_wSdiMQ6z1MkLe83f8Lw=",
+   "trecho": "A 1 de Abril de 2017 o jornal russo, Novaya Gazeta, publicou uma reportagem que denunciava a existência de campos de concentração para homossexuais na Tchetchénia, uma das repúblicas da federação Russa. ... O governo regional da Tchetchénia já veio negar a existência destes campos através do porta voz Alvi Karimov afirmando que \"não existem homossexuais na Tchetchénia\"."
+  },
+  {
+   "title": "Repudio ao Campo de Concentração para Homossexuais na República da Chechênia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-oFEIGvUBX60X_O-BcdOGKZqsU4R4tAs7roGbPtgqdU7mwBaTRonxBaXPn9m2BAYhpkF4wAFIyQHZckVbOME9b6XtfJhK0aim5XBS2N2A0PwRwrL1TH7sMmd1ea5wz_FEZrLa9yXUwfLZUZkWUdErZFtjJP3uxCEuq4grGiD0Lca5x3sbHtdXqi212-LtUXuDzezyv24kedEzeXT7oIpRN2R6QxB_jwZZvhkwV5TqI6BAIKUS4A==",
+   "trecho": "É preocupante inclusive que a notícia foi desmentida pelo porta-voz da presidência da Chechênia, afirmando que não há campo de concentração desta natureza na República, porque naquele país não existem homossexuais."
+  }
+ ],
+ "busca_ok": true
+}

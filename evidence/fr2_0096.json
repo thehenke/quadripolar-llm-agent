@@ -1,0 +1,21 @@
+{
+ "query": "falta oxigênio hospitais Manaus pacientes Covid cilindros gás sobrevivência células falência órgãos | falta oxigênio hospitais Manaus pacientes Covid cilindros é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Falta oxigênio: profissionais narram situação dramática em hospitais de Manaus - iG Saúde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4_9b2gBWtnxcObW4yCHgVeW31GmB9ngIb0LtnAp8kcqylxudfO0ZWvgcvWSK1pNT6cllfFlcgsrzFwiw9zf9Hg5R2fdrNxSZ1mPmkfV4I6GQKtkaZRlWoXjAuGXSiyVE69QL-pusByR_Ikk8HWLvhSUeQoNJKr9JlhT-6eoNclGyeaUjU_kf1UP1i_8aAvDBXohYqFttCUzg70xs5BpHngjna9EfV2DznyjHFljYfwceM2TsP3ObGi4n-Rw0=",
+   "trecho": "\"Os hospitais viraram câmaras de asfixia\", disse o pesquisador da Fiocruz Amazônia, Jesem Orellana, sobre hospitais de Manaus que enfrentam a falta de cilindros de oxigênio. \"Há informações de que uma ala inteira de pacientes morreu sem ar\", completou o pesquisador, que alertou ainda para a possibilidade de sequelas cerebrais permanentes em \"pacientes que conseguirem sobreviver\". O aumento do consumo de oxigênio nos hospitais ocorreu devido ao rápido crescimento de casos da Covid-19 no estado. A crise dos cilindros ocorreu após sobrecarga de demanda da empresa White Martins, principal responsável pela produção. Pacientes da rede pública seriam transferidos em aviões para tratamento em outros estados do país."
+  },
+  {
+   "title": "Manaus chega ao pior momento da pandemia: oxigênio acaba nas unidades de saúde",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbtnqL0sHwDlVyq9qa1Mo3KRg3HQQQ_XKxT_vl_KmQnK91RzLqI8EG-KVGRr0Zwa32FDhjFVl2YBjy3PjhwwmmK9CUsscDxTm0EurEF0yu9B-l4g56Eqlz5A80_WwZElFzLqitteXKbRe2468UnFALtpk9NOcumlBCqUpNIB05qwhPN0UlKcZ_FQAEk0GCO6Hsz-psnymj_UTOcmzaABCZs7kLqNNF",
+   "trecho": "Familiares e profissionais de saúde estavam comprando cilindros de oxigênio por conta própria enquanto o estoque nos hospitais da rede pública acabou. O colapso no sistema hospitalar de Manaus chegou em seu ponto mais crítico em 14 de janeiro. O oxigênio acabou em instituições como o Hospital Universitário Getúlio Vargas e serviços de pronto atendimento, como o SPA José de Jesus Lins de Albuquerque. Profissionais da área de saúde afirmaram que a situação era dramática e muitas pessoas ainda morreriam nas próximas horas por falta de assistência. Pelo menos 30 pacientes com Covid-19 internados no Hospital Universitário Getúlio Vargas estavam em situação crítica."
+  },
+  {
+   "title": "Manaus faces a desperate situation. Without oxygen in hospitals, patients are dying of asphyxiation. - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFveu7mwe9Rbc3KIltgwdIRfWRHzNzeuykQcxSKd-iWInbQZ63qgsL8EDx4haJRctTShBS5vkWZu2f-B6nC197kaNyp3oJ1EEc0S3uZ89TO-51GtVFeJOVWnyWaFQ_pYid6G96anwM=",
+   "trecho": "Hospitais da cidade já não tinham mais oxigênio para pacientes em tratamento da COVID-19, e muitos morreram por asfixia. A empresa fornecedora informou que não conseguia mais abastecer a região devido à alta demanda. O governo brasileiro pediu ajuda aos Estados Unidos para conseguir uma aeronave que transportasse cilindros de oxigênio. A empresa White Martins, que fornece oxigênio ao Amazonas, verificou a disponibilidade do produto na Venezuela para importação. O governo do Amazonas anunciou a transferência de pelo menos 235 pacientes em estado moderado de saúde para hospitais de outros estados."
+  }
+ ],
+ "busca_ok": true
+}

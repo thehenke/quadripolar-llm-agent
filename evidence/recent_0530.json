@@ -1,0 +1,21 @@
+{
+ "query": "música sertaneja mais ouvida Brasil Rick dupla Rick e Renner influências estrangeiras | música sertaneja mais ouvida Brasil Rick dupla é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Acharam? Prefeito quebra o sigilo e revela se o helicóptero de Rick foi encontrado",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHZzI5m7WNDInZecCB2PYbdax2vLmBzP3vfk3HryZWjescP5qD4utk7W2Z_Z8z2RRqKLyR4XCheyZ-ixuk8W2fSb-1GfenTkUH3FfB6VhM8JNxAd5GBWBXv-6xM7qyH97yZ6FO4ZUCRLrWdDHU2i1JaiyfmeOYs0aGy-o8zyg-gjjmMqlXbtYy-pRlyDYxppgfXJyhCwBjoSum5jLW8BgNQeFFmdNZGkofXI5aQ-OioUjE4jR2XSHmZtI=",
+   "trecho": "Após veículos de imprensa local e portais catarinenses divulgarem a informação de que o helicóptero havia sido supostamente encontrado em uma área de difícil acesso na região serrana de Santa Catarina, a Prefeitura Municipal de Urubici veio a público para desmentir o achado e esclarecer o real panorama das operações atuais."
+  },
+  {
+   "title": "️ NOTA OFICIAL: Assessoria de Rick & Renner pede respeito e combate a fake news.Na manhã desta terça - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR2GFns_Yy27ikmcDudkl08OP718jOz0Ujqusg9Lxij2l_B8HMgwxXufTOrgjzLtN8m_qh9bzHOwLgIJTjCEQw2RAAjPNPeb9RapulzUy27C-s_J5-6MAqgpL2yY8T9TJNIbcskedSBVdavr8L40EhSrE6IQgSx2oi_ONAFlU3EuIa9FGMUdpIrY4f6N9dVvJD_E-SLVKj6jRgWg0XV-NowgB34Pl00Agc5i51YAN5pPBTTJdmXx18ogZFRGZYWCKgczCW684VHhm6FszmJYl9nZk5Wo9ILg94A=",
+   "trecho": "Na manhã desta terça-feira, a assessoria da dupla Rick & Renner emitiu um comunicado pedindo que a população não compartilhe informações não confirmadas, em respeito aos familiares e envolvidos, combatendo a fake news."
+  },
+  {
+   "title": "#Renner ficou em estado de choque após a confirmação da morte de #Rick, seu parceiro de décadas. O SBT revelou o que aconteceu com o cantor. Saiba mais detalhes no primeiro comentário | Ri Alto - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV6bbz4g-QhMtjNIy_hYiH561q-OPPcxFguz9Q3hWq0sQbJXiN9lKvPnDft-n4QHwIvbGekGGh2FyY4HB1O2dfSwL4N2kCFV2iMAlKsVKPzArMXtYNliIzRZtWoMlLoq1lwYyftE0aVO1CtIpsDwFfnMbMpaqFnFc9SjUxgVNUhmTBZ2RauXjyIGVBPAqiY97XsXdWk0xzW9HqyzGEM78FvVi839VZVU5fU_wUmwel52AzdDuCu1STIS_Iqx-gSKtf7NwNMxNWG_kfLXGYioQDu7pTFA=",
+   "trecho": "Este post apresenta uma notícia falsa, estilizada como um segmento do 'SBT', alegando que uma figura pública chamada 'Renner' confirmou a morte de uma pessoa chamada 'Rick'."
+  }
+ ],
+ "busca_ok": true
+}

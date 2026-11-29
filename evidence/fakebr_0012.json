@@ -1,0 +1,21 @@
+{
+ "query": "Estocolmo calor internet aquecimento casas centro dados energia residual modelo sustentável Suécia",
+ "sources": [
+  {
+   "title": "Na Suécia, calor de data centers passa a aquecer casas — e o “lixo térmico” virou energia útil para a população - Bioterra",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0uev88GYFfasHV0nsF5gUEtNaxAha3W3wv44Uq3kDo55VSBLh-0q0O19vlcsaieftLDcehYrhmkE34g73uExg3W7ZfS3J0qXf0E6DRbxt-E6G94VR86Z3jxPpIpMAh7yRRqZ3QUy-WnmHMrBv1TEoJvKbvx69F-LjBZfCxQt5pB3b_R-bbmfMTSN9",
+   "trecho": "Em Estocolmo, na Suécia, empresas de tecnologia firmaram parceria com a rede pública de aquecimento da cidade para reaproveitar o calor liberado por data centers — aqueles prédios cheios de servidores que armazenam dados da internet. Os computadores funcionam 24 horas por dia e produzem enorme quantidade de calor. Em vez de desperdiçar essa energia, o ar quente é captado, transferido para a rede de aquecimento urbano e enviado para casas, escolas e hospitais."
+  },
+  {
+   "title": "Estocolmo utilizará calor de data centers para aquecer residências - CicloVivo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpoXHu7jlR9LQej2MICPZulfgkmUrM8Y3xl6rFoxbDr-DyMpjG1dlHmmZHYvfGRa1eCKEEsJRhnQTbIM-EJryqgOPukp3i2L9CDi4idZaqlxI15i7EdlDlmRLnCqHnWJWWphEM1ivzQ7DVCDd_P5pu4GTib_aRdJM8HMVtqmISgBFpHE5R4j8dvhJxiaYUhChhclQk0DhrYil8EEIHhoD-MTyIxg1ELF-6sMfUveFw",
+   "trecho": "A cidade de Estocolmo, na Suécia, criou uma iniciativa para aproveitar todo o calor gerado e atualmente desperdiçado nos data centers. ... O objetivo do programa Stockholm Data Parks é reunir grandes data centers que empregam a recuperação de calor. O sistema de aquecimento urbano de Estocolmo já começou a trabalhar com pequenos centros de dados e também se comprometeu a preparar e oferecer todos os elementos de infraestrutura necessários nos locais onde outros centros de dados podem ser implantados."
+  },
+  {
+   "title": "Como os data centers nórdicos transformam consumo de energia em conforto urbano",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1vahN9Ex2ECFWHZ4XT4inKlwrm-Oeza2oTCvcylRti1RYpqaPkaS0KkjrTV1c8faz_mld-BaeVMBR9bGr1quQLDPD0p_ZprQuMZ-ElzHtwSxdLlrvYsaUw7KxqmlaUbYmt2m-zDkXT9LXx9CbHxpD0gXtT2eTBlZ6395qSziMNUZjqe2Huvb0d4ukzQyjojEdanFZohq6Sa_DcqjW9GspcShcr5GP9mNfNvM=",
+   "trecho": "Países nórdicos reaproveitam calor de data centers para aquecer casas, reduzir custos e incentivar soluções urbanas sustentáveis, segundo informações da Bloomberg. Os data centers nórdicos ganharam destaque após a Bloomberg mostrar como países como Finlândia e Suécia transformam calor residual em aquecimento urbano."
+  }
+ ],
+ "busca_ok": true
+}

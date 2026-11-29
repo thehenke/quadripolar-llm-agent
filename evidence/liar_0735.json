@@ -1,0 +1,21 @@
+{
+ "query": "president proposed eliminate charitable deductions higher income taxpayers | president proposed eliminate charitable deductions higher income fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Six Myths: What You Think You Know about President Obama's Plan to Reduce Charitable Deductibility | Nonprofit Quarterly",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbvOXWyYWfFkmbCURqiVO9AWaJqnuq5km2VWflnYoBFh4WAfe_czHNNVUJu6gzLOKDFn6kzB_VHWs1uXgUB6ysfxEl9VJUDUAKs_NP0NozskwE-staOmscxnyUSut-3xgdWfoaktC1qW8DMDEGpxp-_jnMcQNGeE9ZXzCVhHnOK3k_0KCX2gDuEzVoiyDefWOYCkrshUNxEPemQVGWGNY1uUY-Jgy1pYiyPX39UxfzjmHaG7uwGSOpqOkqZg==",
+   "trecho": "Besides revealing that people give expecting some tax benefits from charitable donations, the notion is wrong because the president isn't proposing zero deductibility or a flat tax."
+  },
+  {
+   "title": "The Nonprofit Sector's Embarrassing Defense of a Maximal Charitable Deduction",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES0brLFllKmO7FBBM1SdPol_WWy7BYRUToXZkb5oBVGoMmGKEIZQjw5mIafIT79IMAagUAQicUyas6YOelz0N6lqcjxiD4pJ1Eyp-7bI7Pr4HS-ttlX__pQrqenYYdTkiaMA3gVmRRDcHHim1p0PgkLIU3p2KRGl6Dux6fhVKFh1R5t6gC1tBTRwsKlyJXXYLA76hEj9oYgBQQ8Nrq2AoG0rcPnFF6tg==",
+   "trecho": "It isn't true. What we know about the charitable deduction and the President's proposal is this: While the super-wealthy do not give nearly as much to charity as they could or should, they account for a large amount of tax-deductible charitable giving."
+  },
+  {
+   "title": "The 'Big Beautiful' Tax Bill: What It Means for Your Giving Plans",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzVxklNRyqk0W3rXDRObHBwW99LILjo_Y0STYEAN0asMY_1aeIEHZFwcdPTv_gncC5rvlbKCNaaaUI_sy2H5n1GJ0gw601sm6b2gnv5kArKmTPPKuLYZwB_XgfSUf5r4k=",
+   "trecho": "High-income donors (those in the top tax bracket) will see a slight reduction in the value of their charitable deductions: $0.35 in tax benefit per dollar donated instead of $0.37."
+  }
+ ],
+ "busca_ok": true
+}

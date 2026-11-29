@@ -1,0 +1,20 @@
+{
+ "query": "Oregon budget growth population inflation all funds budget 27 billion 60 billion",
+ "sources": [
+  {
+   "title": "Would Oregon's budget be dramatically smaller if pegged to population growth? - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEseBcUQfH3I0SPfBMSXjpk0Y9sY7HChGKJdnXxswgNqcQ2EjJY9OXCnh8wETw9PTZ9CV0DTMbTgsrRilqAaRwLYXHhUzRZGkT9xubxhR9u_tnm43D-HWXG7TZQuhFJABOPWOPk1txKFdQcR5jTK0NQDCZivNnlaU3ShWkxEOBQKfJX22EAf6BEz5QhSG98DfLT7GnSrtOGxCzSQBTEOqf5swDBD3HebVF0U",
+   "trecho": "Says if Oregon had limited its budget growth to the rate of population growth plus the rate of inflation, the state's all-funds budget would be about $27 billion today, not $60 billion."
+  },
+  {
+   "title": "Oregon | Urban Institute",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM7n4o_93rZix1LquVcLokaQ4bJh0MqvEOaIifI1QPD0S_t5s7OhRfJt3Dh2QFE3VC2VnrKzSbP0pepR2Y7xBX9tThnUPBJ2qGpB3AYHUAEoMozebMlIno91ynAIFr-dbSr39OcqqVRB9A2Gl0OSLPSyUlW9ktr7VKTsLAdS_o0MGzjRDuDaUDioXvo4cmGXo3pnzmr6BY_0dF7DAmWwmDbn4vfObNH4k5WWbk0NsF0RiRF6s4NJaOnHNvuIsp1A==",
+   "trecho": "As of July 2024, Oregon's population was 4,272,371. That was up 11.3 percent from 2010. The state's population growth rate was faster than than the nation's 9.9 percent growth over the same period. Oregon enacted its FY 2024-2025 biennial budget in June 2023. The budget reported $31.9 billion in general fund spending and $121.3 billion in total spending over the two-year period."
+  },
+  {
+   "title": "Oregon government spending growth vs taxpayer concerns - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ZwRLHrlpGd83JfKpqS7h5j_EFaU7-30YE5kzpVNlYks6eCCyjROGV8FUx3tE3ftBVbO9VgLA-TCHQTmf3ZeG6zeWeImSpIhRkvkm2mXhDgyZDhN0ki3LPKvq7d7hVVPgZhFau854_BtRJgZgo5IEHKUjeWxrmw55lAYRCpyTuQ==",
+   "trecho": "Oregon's budget is about to double compared to just 10 years ago. If our state had simply followed inflation and population growth, the budget today should be around $107 billion. But after Governor Kotek's latest bill, it will explode to nearly $140 billion. Oregon's adopted 2015–17 total-funds budget was $69.0 billion. The 2025–27 legislatively adopted budget is $138.9 billion."
+  }
+ ]
+}

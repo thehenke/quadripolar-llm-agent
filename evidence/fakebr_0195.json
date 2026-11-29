@@ -1,0 +1,21 @@
+{
+ "query": "STF lista Janot delações corrupção políticos 1 terabyte Procurador Geral República | STF lista Janot delações corrupção políticos 1 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "'Lista de Janot' contém 107 nomes sob sigilo, aponta levantamento - G1 - Globo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Idtxe9YD9oJ1HKWVsjdx6oNxcuWC_IgTTEzOdLK07Zz7wAlOlHn9YY4RNOjusiESYxZtaOrwjEVGY8XifzLAuevDB32VCHrcpDtZU2PgIaBjDzNXGeyRPw5nJtbU-qfP7DxF0tvwi7RyGc3divbEB1cBgNL3jEpvkX4lXD0MwnWZWzjBurIRml6CD-mwRraFJkMuj5uMN_-6MQ7GTcPZzAjRNqtymdqjaqJgVtcC-RTEwbi6vPcF",
+   "trecho": "Os 83 pedidos de inquérito enviados na última terça-feira ao Supremo Tribunal Federal pelo procurador-geral da República, Rodrigo Janot, contêm 107 nomes sob sigilo, todos com foro privilegiado no STF (prerrogativa de deputados, senadores e ministros, por exemplo), segundo apurou levantamento do G1 e da TV Globo no sistema processual do STF."
+  },
+  {
+   "title": "Confira os últimos desmentidos de notícias falsas feitos pelo STF",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqZ28KylTCZ1gKZdIU7N91HY1KizVBpXOWrsn8VwELy63nZK-pmD6tzeTgC-0nOF0fWfHnmpteuAx09fFpD-x6vEZb4tHBJyAvDXc37iYto22xyR_B_BS7Ez29VksZxMt8bXRqJRB5DjK4eesnbzFYOSnxTnUOBSci1n0tAHnCl9T9pZfLj_cV57nlZIJ_3kVIGvTU62p4h8ofHkjt2aPotJ1Zmr3B_g==",
+   "trecho": "Para alertar sobre a importância da verificação de informações suspeitas, a fim de evitar a propagação de fake news, o Supremo Tribunal Federal (STF) lançou a série “#VerdadesdoSTF”."
+  },
+  {
+   "title": "Janot entrega ao STF lista com 54 suspeitos de envolvimento na Operação Lava-Jato",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk3bunQVmpkDuxgJ3c4vaWXilJ1BKnyzIYeWqtsMp8fz9ok9Vh3YZZr4Mc4QRXGuoTSFCoMrpte97q6DlzoqlhNKuky9ij9W_m65nKCGt5WG98BOxTlZSYhM_npz9R2C29UsgiPCGkeGw2spQ9NgiUbcRyGFwtSCPGLZez5R0D3oJbwODi719Pgn2zWnxWa78SfxecldnfYK0TDng-of3_4SSSkijZ04Y=",
+   "trecho": "O procurador-geral da República, Rodrigo Janot, pediu ao Supremo Tribunal Federal (STF), na noite de ontem, a abertura de 28 inquéritos contra 54 pessoas, inclusive políticos, envolvidas na Operação Lava-Jato, que apura corrupção na Petrobras."
+  }
+ ],
+ "busca_ok": true
+}

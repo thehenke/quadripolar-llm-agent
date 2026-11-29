@@ -1,0 +1,26 @@
+{
+ "query": "homem descobre tumor brinquedo inalado aos 7 anos BMJ Case Reports caso | homem descobre tumor brinquedo inalado aos 7 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Homem com suspeita de câncer descobre que 'tumor' era brinquedo inalado aos 7 anos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdFCYN8dOsizEL2M-nKy9X7eDpnyXhOmh5TetCGa1Z285eloMG_q-oy8dfUULhRmmv7RX1A1YBCdH1jxRoci6ZtMm2EXOo-_MDrUmBVYqTro-ZHuwTmVgn-jRvGRH35kVGwZYu2v26h3iWm5NbHzsbwWfTn2cMuGFVTKNxVPeUXWKhvxs6WtWRihnaYa0M83tNHQ4veteWtUla11Ot-08ewxzEgn-tgijOBMxFtG1i3PKhCbUTcIg=",
+   "trecho": "Estudo publicado no 'BMJ Case Reports' mostra caso de paciente que teve cone de trânsito de brinquedo preso ao pulmão por 40 anos."
+  },
+  {
+   "title": "Man's suspected cancer tumor turns out to be toy he inhaled 40 years ago - CBS News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8xewc4vXQqeCaPQ7YavdYDqrQRwJ-3tN4PUFy15RBCvnHFKXl7svaOU-dbY0WRMnCtZ3Cr03SnJ093cEZJnJTk07VY7GgS-fMJ2eh1eAEC4MHb2-NVVbqy_rHuAyzIr1nC6UoyO-L3nP_88TOXDiBSeksiaE4vts-O9m8A4W7RrOl0yF9oUFkaHPT2hT66tTvn3XpTViiu3TPtQ=",
+   "trecho": "Doctors detail the unique case in the journal BMJ Case Reports. According to the report, the patient remembered regularly playing with — and even swallowing — pieces of Playmobil sets during his childhood. He recalled being given the set on his seventh birthday, 40 years earlier."
+  },
+  {
+   "title": "Suspeita de câncer no pulmão era brinquedo aspirado há 40 anos - Revista Veja",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd4NMkRQDsYj-HXIxbkLlZ9AqQdY4oHZMqz7s0jNJ6wolxCRutozvLFBSbNVpTSm7rkZ8tgISOQTayOSUdeRU8yFSU1XZY0_BOUi5BMBVlL41OCPr41PK9q_R_clWwtsoQT4xMWY8GrjpX9FjhWLCKEb31mpitdnBKqccwZsDBTlsqFt5htcs4P7_dvQ7fp2lcYFaXtkOLwDVn",
+   "trecho": "O caso foi publicado no periódico científico BMJ. Cone de trânsito de brinquedo aparece em raio-x como suspeita de câncer de pulmão (BMJ Case Reports/Divulgação). Brinquedo da infância. Quando o brinquedo foi identificado, o paciente se lembrou que ganhou um Playmobil aos sete anos e que costumava brincar com os bonecos e seus utensílios na infância, quando provavelmente aspirou uma das ..."
+  },
+  {
+   "title": "Homem com suspeita de câncer descobre que 'tumor' era brinquedo inalado aos 7 anos",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0DHnVviPQIdwQyMrNe5atyVIwdkqrbjsbnOMh0hQ9PZTeW-agYOqYshhANLy2VJE3q3AzZwRA-J_Uq9TPW-YF0SzxOeSQWQsiVIFXnatjqdF7rKq-YMeMTEcqnTCeBlHCipJM0Vii03JeHOMeJTBF8JxIBGOw7UZOHAvs0o4mU3YbTZvYzWjii3Chgqj5hg35D_69BBSReW9RdW2hQxBGHpocVXXczhaEyYm8WJQiwzwtOrEFAvQ=",
+   "trecho": "Estudo publicado no 'BMJ Case Reports' mostra caso de paciente que teve cone de trânsito de brinquedo preso ao pulmão por 40 anos. Homem com suspeita de câncer descobre que 'tumor' era brinquedo inalado aos 7 anos | G1. Com o histórico, a suspeita imediata foi de câncer; e, por isso, médicos pediram exame para confirmar o diagnóstico."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Guido Mantega hostilizado ruas corrupção Petrobras Integra Offshore Eike Batista operação Arquivo | Guido Mantega hostilizado ruas corrupção Petrobras Integra é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Eike Batista disse ter pago US$ 2,35 milhões a pedido de Mantega, diz MPF - G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7weAy6uc7QB9w3IB5_2dLac_mODS1lHjLW16cCdgBsKbV_a8TfWMxq4qdCR4Lv928AIIYoaR4qy7CJGYn4FXKpk85Fb2o3wJ6z7YZzqthnFHYTxqWQzoLJbGF8j-ID6SfKef1YyA1ddyu_0aSwLiB0RhZmwZ_WK-Z2uW0ADSbSWxUUiDA39DgXI1sOqZHc9WzLXJGBPep6fLqGUuy4Wgfm-gxHHKcDqZXPT2u3ChpluV340tOxfliTuDH2ig56119Ig==",
+   "trecho": "Eike Batista disse ter pago US$ 2,35 milhões ao PT a pedido do ex-ministro da Fazenda Guido Mantega, de acordo com o Ministério Público Federal (MPF). A atual fase da Lava Jato investiga a contratação, pela Petrobras, de empresas para a construção de duas plataformas de exploraçãode petróleo na camada do pré-sal. O MPF diz que o consórcio Integra Ofsshore, formado pela Mendes Júnior e OSX, firmou contrato com a Petrobras no valor de US$ 922 milhões, para a construção das plataformas P-67 e P-70. A 34ª fase da Operação Lava Jato foi batizada de Arquivo X."
+  },
+  {
+   "title": "Guido Mantega pediu a Eike Batista R$ 5 milhões para o PT - Notícias R7",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGevul2qzkXbztUWaflsKTten3yuQYof48fdTwuZMEkB6_oiorjkNXQxSRbqJKJZXdmQs77jKYoeAjfyAixFlcJCe6FABTW_CPnzepr8dfcoy3rkW1K6JQTa2cbqFXZBN1nHDrloI55au2-kUaNMZqu2vkM1PtLIie0XBw6WSyZtD8FFy31nV7LHYEssrOE26WUOXNrZSFNX7VkM5s=",
+   "trecho": "Preso nesta quinta-feira (22) na Operação Arquivo-X, 34ª etapa da Lava Jato, o ex-ministro da Fazenda Guido Mantega teria feito um pedido de R$ 5 milhões ao empresário Eike Batista, em 2012. Na época, Mantega era presidente do Conselho de Administração da Petrobras. O dinheiro teria como destino o caixa do PT (Partido dos Trabalhadores). A informação foi dada pelo próprio Eike Batista em depoimento ao MPF. O Consórcio Integra Ofsshore, formado pelas empresas Mendes Júnior e OSX, firmou contrato com a Petrobras no valor de US$ 922 milhões, para a construção das plataformas P-67 e P-70."
+  },
+  {
+   "title": "MPF: Mantega pediu R$ 5 mi a Eike para pagar dívidas de campanha do PT | Jornal da Paraíba",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELqJywgLXWqW8O56mkSEOPCsTTyo7W5j1UTbTFGgm8I7IT2Q1W3G3VaStmIl1Kcu5WFupGNT3pQLashI1Cj8kIViYq_Eehk9isqbj1xJec_B1MfgcMlTVLEdRE7KwSR7aYfIJfKoct6hnW-54RXh9YNdyEVJ0zHQh_X0BskikjEsTYTSig0CoWC3iK_EDiUKcY6OpptJlElDhJYqErF7NHg2w1RpbgiuA==",
+   "trecho": "O procurador da República Carlos Fernando dos Santos Lima disse que o ex-ministro da Fazenda Guido Mantega é acusado de ter solicitado ao empresário Eike Batista um montante de R$ 5 milhões para quitação de dívidas de campanha do PT. Mantega foi preso na manhã desta quinta-feira (22), na 34ª fase da Operação Lava Jato, chamada de Arquivo X. A Polícia Federal investiga fatos relacionados à contratação pela Petrobras de empresas ligadas a Eike Batista para a construção de duas plataformas (P-67 e P-70). O empresário afirmou que houve o pedido por parte de Mantega, mas nega o pagamento de propina e que isso tenha beneficiado a contratação do Consórcio Integra Offshore, formado pelas empresas Mendes Júnior e OSX (pertencente a Eike), para as obras das plataformas da Petrobras."
+  }
+ ],
+ "busca_ok": true
+}

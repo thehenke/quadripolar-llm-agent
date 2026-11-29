@@ -1,0 +1,21 @@
+{
+ "query": "Plano governo educação alfabetização valorização professores ensino técnico escola tempo integral qualidade | Plano governo educação alfabetização valorização professores ensino é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fake news se combate com educação, dizem especialistas em audiência na CE",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCBcTq8JMdYc_lmRp-1JSKkEvwkaETJ471mdHCfDEvqsfvNUX3J0mbzIyjdyIhA5YjPTZBUeko-dIKVLKvzCw47y0yLqVrHHioOVSQsYBII7M6OzslmlVaiR9AM_7RKNlx9G7z7uU56phMQ7ZkdoH9k7wKalwUx6wW0rFSPhgoUpfqLkM1Cub-zuZIyRd187aXB5Q97nK8vvEsylZudXtMF8Pp7zRSEp1lqrg8EBYBdp1ASy7Pq0wgXqdlrUA=",
+   "trecho": "A Fake News se combate com educação, dizem especialistas em audiência na CE. A presidente-executiva do Instituto Palavra Aberta, Patrícia Blanco, alertou que proibir a circulação de notícias falsas não resolveria o problema, pois a desinformação é uma questão de compreensão. Ela enfatizou a necessidade de promover uma educação que desenvolva habilidades como duvidar, elaborar hipóteses, investigar e produzir sínteses. A inclusão da educação midiática na Base Nacional Comum Curricular (BNCC) é um primeiro passo para essa solução, permitindo abordar questões do século 21 relacionadas ao conhecimento, habilidades, atitudes e valores essenciais sobre a informação digital."
+  },
+  {
+   "title": "Valorização — Ministério da Educação - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbjmlfJDKDTtNV-YVpZSPJkivTwIFl5lATF4b1tawJdOs0LizUfuMVYnnR482_9_4H2wI1zbzXxN94nG432qkjP8VdWrnNSlii8NOYlB3Bw3z1DwwMsKJDdxCo3dWbLp0E8FaG7DVs7kAiU6GTc8s3KC6BPg==",
+   "trecho": "O Ministério da Educação (MEC) destaca a valorização dos professores como um eixo fundamental do Programa Mais Professores para o Brasil. Este programa visa melhorar as condições de trabalho e remuneração, além de reconhecer a importância social dos docentes. Ele oferece benefícios exclusivos para professores da educação básica pública através de parcerias interministeriais, bancos públicos e empresas parceiras. A iniciativa busca reconhecer, valorizar e cuidar dos profissionais que já estão em sala de aula, impactando positivamente seu cotidiano."
+  },
+  {
+   "title": "Notícias relacionadas — Ministério da Educação - Portal Gov.br",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn3INaOehr2UZy6zt8CygmsaCnUL-pzo0e0uy0FCDL9S1yR7UpVesl7A3kSLNSuaS0w1ADX7ca50wbYTG1tjL0mM5pCG9ijFUB5cdnUkwQa1SGhPsbqrqKt96-4OgbROkOVS3mmyhX6GnhAiwMyLVDHnU3IsCqV7B1sVqilW79pvC-",
+   "trecho": "O Ministério da Educação (MEC) apresenta uma lista de notícias relacionadas a diversos programas e políticas educacionais. Entre eles, destacam-se o Plano de Ações Articuladas (PAR), o Programa Brasil Alfabetizado, o Programa Dinheiro Direto na Escola (PDDE), o Programa Escola em Tempo Integral, o Pacto Nacional pela Superação do Analfabetismo e Qualificação na Educação de Jovens e Adultos, e o Compromisso Nacional pela Alfabetização."
+  }
+ ],
+ "busca_ok": true
+}

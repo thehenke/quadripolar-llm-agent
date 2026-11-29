@@ -1,0 +1,36 @@
+{
+ "query": "Ohio taxpayers spent 67 million food stamps Medicaid Wal Mart workers | Ohio taxpayers spent 67 million food stamps fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Rep. Robert Hagan slams Wal-Mart over workers needing public assistance - PolitiFact",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwbkfRbGwGuzj8XIzE3AqtXcLGEg_X7Or8GclrGObSZH_meRyyDDd9D0OyO7LFYGniABE0MHo2TXWF5OkFRCUZw5GuU9NxZiFLzZEKXZT-aO1RrIG7nbzlGiiXGIR-q1VCUrwYF5-bdnfLpuWN80jUCfZUEsm-HawjKw5EimslJJCosqKzHEMiou5UdHddkBaZIlgBVTpQFkQNMYUYv1lhtzmoX_2IWdcY",
+   "trecho": "(January 12 2011) Ohio taxpayers spent more than $67 million \"for the year\" on food stamps and Medicaid for Wal-Mart workers. ... (January 12 2011) Ohio taxpayers spent more than $67 million “for the year” on food stamps and Medicaid for Wal-Mart workers, Hagan said."
+  },
+  {
+   "title": "Report: Walmart Workers Cost Taxpayers $6.2 Billion In Public Assistance",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUPD30JMYI2Q7PKfPx1wkFrNv2qThiLeWDwFZnsr1qpJ3sBrdi3Znor922T-KWSDkWxyKGlDN_BEFviOvdDEo1mu1dQQiJhb8n9voEDjvVnDs9BMB8RO919fLALkEKE3a1HfbegOvYt6bDMuJ_xSUFDMaYwjzh9N6H3vWNHRBDnDsKwawGtVIt1Wt675-e-7XnyeHFdDSezwqadg==",
+   "trecho": "Walmart's low-wage workers cost U.S. taxpayers an estimated $6.2 billion in public assistance including food stamps, Medicaid and subsidized housing, according to a report published by Americans for Tax Fairness, a coalition of 400 national and state-level progressive groups."
+  },
+  {
+   "title": "Walmart on Tax Day: How Taxpayers Subsidize America's Biggest Employer and Richest Family - Princeton Dataspace",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiv0GeQJMIKX36uOPbWegZAGXMBggiWqMN9kZc2ccBHgFKszKZYk2nrKqmz-vo-F-TwrEhanJYSlWf2DdYEJh9gcDM71gFMJeiE7MAVwMrg4F-gfruv_wumGRdOUgXu8TfUCRltYEP09sSahVRAzcorW3qGRuY",
+   "trecho": "Walmart's low-wage workers cost U.S. taxpayers an estimated $6.2 billion in public assistance including food stamps, Medicaid and subsidized housing, according to this report, published to coincide with Tax Day, April 15."
+  },
+  {
+   "title": "facebook.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSdRmUnAy__u2YX1EUi1BY5FaccYNf7dBV9cHcCvKfnaFUCDE5O58aB3WotHcHvawKUvxPhXVarab6Jd1gd5YAideRh74Fhd0er9zxrCFNmolYuCG1jbX0wdcAX5UGfOFPcibIGIk4uzg0kwISCeVMteBuYN0DLDjPoLfo2twxijLrhPrqyc4e4jo189CIYEhuHH80h7uMg3PRRpm2g82Rt_iutbKdJsh260NahE8b_ocPmejvZp4_2T0vgTzwDFKzQRWpCQ==",
+   "trecho": "Ohio overpaid more than $88 million in tax-funded food-stamp benefits last year as the state's error rate surpassed the national average. In all, Ohio misspent 4.1 percent of the nearly $3 billion it received from the federal government to pay food-stamp benefits last year. In most cases, the state paid more than a recipient was entitled to, and in some instances, too little — nearly $32 million in underpayments."
+  },
+  {
+   "title": "youtube.com",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBT-JTL9kVILCVqQhatT2i-YQT6oXioUk4rJZK9SZZJJ-u_LtJ7wP_fjp7kJVICwSp7ye0Ink8-_Us8zUUi9GxZp7HlaR0tj-Wmyp0rRJthzJEFCiRP_jqz_YCNSbbgKV-svJ6Uw==",
+   "trecho": "A House hearing on SNAP fraud turned explosive after USDA Inspector General Phyllis Fong's office revealed $13.3 million in anomalies identified in Ohio, sparking tough questions over oversight, duplicate enrollments, and improper payments."
+  },
+  {
+   "title": "policymattersohio.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeluHYGY2LvVpulCxvVUp0HOyng6EDoVxGEtutnss3UWRZJBqb5-b7PPDdn9o4Cz5hKL5xihkfZDisYbwiZWOZ4IOrPgUJq2TgmVkzwHzCsdN13iUj1Abm27XEr5I_Yg0STUgQPHeDADCRYNY8nSs2_PvTH8LYvU8iQ-eIAQjlFD4uDIK0YAf5_1En8j2gnaxQggUYJpVCnR_s00ReM46o",
+   "trecho": "To be clear: At a moment when allegations of social service fraud are getting a lot of attention, it needs to be shouted from the rooftops that SNAP error rates do not measure fraud. They measure mistakes that get made when managing a complex program that helps a lot of people."
+  }
+ ],
+ "busca_ok": true
+}

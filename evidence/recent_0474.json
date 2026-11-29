@@ -1,0 +1,21 @@
+{
+ "query": "dormir bem desempenho escolar adolescentes estudo qualidade sono tempo tela atividade física | dormir bem desempenho escolar adolescentes estudo qualidade é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Cambridge study shows the impact of sleep on the lives of teenagers - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe24NBHp46JuSVXla1VN7-F1yh4scmgXKHxxn_86Jvgq0XeNjydYkSfOXOKBGY9mpXEK71MvMEYOyE64XPVDL5am5P7afDCkKiOwKLWoOVB7qV5ffueqvPPtCKirhysGHqMZ6ko4A=",
+   "trecho": "A qualidade do sono tem mais impacto nas notas e na vida social de adolescentes do que a alimentação e a atividade física, segundo um estudo publicado pela Cambridge University Press. A pesquisa analisou dados de mais de 6,7 mil jovens, entre 10 e 13 anos, sobre desempenho escolar, e de outros 7,5 mil sobre problemas sociais. Entre sono, tempo de tela, atividade física e alimentação, o sono foi o fator mais associado à saúde mental e ao desempenho escolar."
+  },
+  {
+   "title": "Ciência UFPR: Estudo relaciona sono de adolescentes e desempenho escolar",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOUf7V4fNY4-fAEB3Jn4gQUVY1BavTsTXADVKEpMlyJM7H1-LsnAPrmW2sIhYu12iaS-Jl9b8GNcFWndX3-WMDSaJB4J92J6gjnAL7XrKnnDAS0v8Up6Jl_H-tR2zt_m5kLQisG6IjQQtm993c58InPZKeEfuH3moLSrylfatjbNZgIZ83nylkhoEJhRTJSnzCQ_763EbkxaOeGHjSoFL8T9_y",
+   "trecho": "Adolescentes precisam dormir entre oito e dez horas por dia. É o que recomenda a Academia Americana de Medicina do Sono (AASM), referência em pesquisa e prática clínica sobre o tema. Segundo projeto de iniciação científica do Departamento de Medicina Integrada da UFPR, que estuda prontuários do CHC da UFPR, sono insuficiente faz cair as notas."
+  },
+  {
+   "title": "Estudo de Cambridge mostra impacto do sono na vida de adolescentes - TV Cultura",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvXADVkv3_mgJnU1ty_YwlanCYrGcRG1pYiDMycy3iWo6QI18MLUb_deSUJnQ8yKQirmEfpPBCXQrPHLy6WFy_jy5qJVGn1L0ICccwWYmjYKB_rg9EdhGHlh421Vik0B3z2rFM7dBNFrK5yZlcv2CgRrNDp7SYpx7fjLsQlnpdkoGaPflxMxCa4lia3VDEJTPpoOHLfxtYtAtIfBSnvzvo35VAerR_GPV1iIT_aXN5_MG4i2wprhftcHtmr1eGelhhEuA=",
+   "trecho": "Entre sono, tempo de tela, atividade física e alimentação, o sono foi o fator mais associado à saúde mental e ao desempenho escolar. Os pesquisadores também identificaram uma relação entre a qualidade do sono e transtornos como ansiedade e depressão, que podem afetar o rendimento na escola e a socialização."
+  }
+ ],
+ "busca_ok": true
+}

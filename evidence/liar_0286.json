@@ -1,0 +1,36 @@
+{
+ "query": "United States E U flight manifests data sharing agreement secretary of state | United States E U flight manifests data fact check false debunked hoax",
+ "sources": [
+  {
+   "title": "Agreement between the United States of America and the European Union on the use and transfer of Passenger Name Records to the United States Department of Homeland Security",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFedNBc9kOLmml0-nfDXw_V-mbuKtt_ipgkY2Pbh8Fgbhfvf0feJwyFoYMeMBw1svrDwOd1IjqNy7W__K4zUJtOoSTAXPgjWNNav3fKlRZZQgZ7QsBPm1vKkr8DGJJ_sfjiUMv8A8d2SjZ5MwtsnykZ0uibrb6t3VMLb4nkARMRKbmZKBH55i4-PhVyqqYLvok=",
+   "trecho": "The purpose of this Agreement is to ensure security and to protect the life and safety of the public. For this purpose, this Agreement sets forth the responsi bilities of the Parties with respect to the conditions under which PNR may be transferred, processed and used, and protected."
+  },
+  {
+   "title": "New EU-US Data Sharing Agreement Expected Soon",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESdMQehKVK-NGxWPlCYuCuwBKxHeIQg6wa8Lg3RmAMUj_BHk_-OulNwU0qDcGqJscKjmkZROdwCMvIsUuI7zgY2sj5ICuNKtU9fBoY8FQN-IqVihpcCph6YLSfETcq6KG67fwXwPAksSxo5azyuaLqCiYckVaZE2P7EKWiV0eQ3WH2EVU_K2YRQcJKeVy4m_4waXJ7W3UHLqABLKf2P2BJBHb1MaHVHlY=",
+   "trecho": "A new agreement between the Homeland Security Department and the European Union, expected to be finalized in the coming weeks, will clarify the manner in which DHS can use personal information about international travelers collected from airline reservation systems."
+  },
+  {
+   "title": "Chertoff urges EU to accept new data deal",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBCjisB38W7rinOOs6LRORpkDHcEO3T1F-7jw52a6ZWaptWMqzXRfLJdtJD7ovC7FJ39sTf8CkfeKHpdzDsLZTP9hDjwYXAsyfJh-5ULvg9xplXQ8jX59Nmp0vAPDpSCD_UEqB2G3TDFS37vZmf_KnxmDbBrpS_JNnoA==",
+   "trecho": "Homeland Security Secretary Michael Chertoff urged EU lawmakers Monday to drop their objections to a new deal with Washington on the transfer of passenger information from trans-Atlantic flights, insisting an agreement was indispensable to fighting terrorism."
+  },
+  {
+   "title": "Debunking Viral Claims Archives - FactCheck.org",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9Fo2OI4usNRXwwtDdilUvFRdVgJG9dR8iO8DIf1fgkulEEqbuJeYrLsZQ34fjFAIcKwzeiRb8OOlCVEdpruekv7a09FD3-iOvOCsnHdi9Hxid6FXHkkCxEa7dIe42DA==",
+   "trecho": "Debunking Viral Claims. These articles debunk misinformation shared on social media. We also provide resources for readers: an article and a video on how to combat misinformation. From late 2016 to early 2025, FactCheck.org was one of several organizations working with Meta to debunk misinformation shared on Meta's social media platforms."
+  },
+  {
+   "title": "North America - AFP Fact Check",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDF9uv_RyHaYcd3FF9YJ3b-KV1aquv85ie-QlLw6y6TqRswgJzuBFqhx3TaTNntINVdrp6PD_3P4fc67XBRolZVnb1QZxz5IKUDPUm3Ma1BTvUmakOW9bkh3ix8LdUjdL6-gb_z_GotfEm6dYQO3A=",
+   "trecho": "North America. Top news; Regions; Topics. Artificial intelligence Climate Vaccines US politics Iran War in Ukraine · Africa Asia-Pacific Europe Latin America Middle East North America · Environment · Health · Politics · Conflicts · Image. US elections 2026. Published on 15/09/2026 at 11:28. No evidence 449,000 noncitizens are registered to vote in California."
+  },
+  {
+   "title": "EUvsDisinfo | Detecting, analysing, and raising awareness about disinformation - EUvsDisinfo",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3x4g37GbS2YFigVhs8VERLm0PeIvWB00g3CD59I3jMaRM6ESjxuZGPBve1uVSgbK6lZ5_dRvNP24kYZf3G_D10PlwWzu8zMtgpRYtgcDwWToL",
+   "trecho": "EUvsDisinfo is a flagship project of the European Union, led by the East Stratcom Task Force. Since 2015, we identify, analyse, and raise awareness of disinformation in its different shapes and forms. 19790. disinformation cases collected and debunked."
+  }
+ ],
+ "busca_ok": true
+}

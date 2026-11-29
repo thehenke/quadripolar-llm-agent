@@ -1,0 +1,11 @@
+{
+ "query": "Dilma processa Gabinete Segurança Institucional Etchegoyen vazamento informações segurança família Rousseff | Dilma processa Gabinete Segurança Institucional Etchegoyen vazamento é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Dilma rebate Heleno e aponta falhas do Gabinete de Segurança Institucional - Poder360",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD0oPLoT9Qrkeg4wMShWUTfQn7c8KGnQdG_bFj3XAurwowBpdXoMhQcSwFVanC2Npl3uRHHFHagTH8BgqnyO0xCJRxn4wodWqeWaxEOvdXOvW6E_FWdePgQmVJq9UVL6idTxEWNfBX5bujRNaC3sCAX8ZG8WRlbfFRzjtdJo0kU17BOiFP-VlGnCYqQYp8mz-U2mf8jCCtvUQKeBZbXWfvzDRM7j8sj30",
+   "trecho": "A ex-presidente Dilma Rousseff (PT) criticou, em nota, neste domingo (6.jan.2019), as declarações feitas pelo chefe do GSI (Gabinete de Segurança Institucional), general Augusto Heleno. Em seu discurso de posse, o militar afirmou que o sistema de inteligência brasileiro foi “derretido” pela petista. Dilma, por sua vez, afirmou que ao longo de seu mandato vivenciou “várias situações de manifesta ineficácia do GSI e do sistema de inteligência a ele articulado“. Entre elas, estão os grampos ilegais feitos em seu gabinete. O general Etchegoyen é mencionado como tendo recuperado o sistema."
+  }
+ ],
+ "busca_ok": true
+}

@@ -1,0 +1,21 @@
+{
+ "query": "Prefeitura Riocentro Drive Thru vacinação idosos gripe sarampo sobrecarga leitos covid 19 | Prefeitura Riocentro Drive Thru vacinação idosos gripe é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Drive thru no Riocentro tem novo horário de vacinação contra a gripe - Covid-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzAmBFqPGuvFmURYJhfkdinoxjtyIt0ZOwcWFL4qnICQ01mo9N7zEGEPMBO1G5Cv_HuwZ2GhbV42utLGIkMJPjvDaKxmFHHGVr1y3FJHMUIwRqgrpm8r-JfrVi61s9xD-MTQMCUrGkwJrBqLHN2FE8mL_kiMVH-1w11n29CQZrXCL1fRM_4pjYWBfc3kKJ05H4Hoc3ssZh0kjL6yacIue5PQ==",
+   "trecho": "A partir desta quarta-feira (01/04), o posto de vacinação drive thru montado pela Prefeitura do Rio no Riocentro passa a funcionar em novo horário, das 10h às 16h, de segunda a sexta-feira. Os cinco postos do Detran continuam vacinando, também das 10 às 16h. A população também tem à disposição as 233 clínicas da família e os centros municipais de saúde. Até o momento, mais de 700 mil pessoas já foram vacinadas no município do Rio. Além dos drive thrus e da vacinação nos postos da rede, idosos acima de 80 anos cadastrados nas clínicas da família estão sendo imunizados em seus domicílios."
+  },
+  {
+   "title": "Rio terá drive-thru da vacinação contra a gripe - Prefeitura da Cidade do Rio de Janeiro",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGel53XPwXGdLxXNjqzauJqyYGn37Xx30qbaoRY8gTX59-M9QKpme8PVesuzTx4T093FLU9nTrEp9R4FMkmZAsMC2-Tj9QecMtMu7V97ycO_euVJBEusn-3-X0csQW89Bb3xg_f_CoyEYY17hA6Y96WZ5mdyKi0BfqvdHuKjQRW_osM8tGG6zdZ",
+   "trecho": "A Secretaria Municipal de Saúde (SMS) do Rio iniciou nesta segunda-feira, dia 23 de março, a Campanha Nacional de Vacinação contra a Influenza para idosos acima de 60 anos e profissionais de saúde. Ao contrário do que havia sido divulgado, não haverá vacinação no Riocentro. O drive-thru da vacinação acontece em postos do Detran localizados em Campo Grande, Barra, Ilha do Governador, Tijuca e Catete, com o suporte de agentes da Guarda Municipal, CET Rio e Comlurb."
+  },
+  {
+   "title": "Vacinação pelo sistema drive thru durante a pandemia COVID-19: revisão integrativa",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLZpCbL3kSAy3dzpBPcFLl2q_iGE8c5p5sMC7X41HsFExtQgBUqzsuO2wRT6myaO110XctXmVRyH37Yt6f4txt3aJA8N-DIN7qFmjrZqG7ZXMDmbs483NVRepjAAvLS8pUlwgIP2eVIDlESHmRS_-1QOHUmgQOdrBH",
+   "trecho": "Objetivo Analisar como ocorreu o processo de vacinação pelo sistema drive-thru durante a pandemia COVID-19 no contexto global. A vacinação por drive-thru foi uma estratégia bem-sucedida durante a pandemia COVID-19 pois possibilitou manter as medidas sanitárias de segurança além de proporcionar vacinação em massa em curto tempo. Porém, é necessário aperfeiçoar tal sistema para uso nas ações de saúde, para melhor entender quais são os melhores esquemas de execução, capacitação profissional e possibilidades de estruturas adequadas para o sucesso dessas ações. De forma geral, a categoria resultado aponta que a vacinação pelo sistema drive-thru é efetiva, embora sobrecarga de trabalho e esgotamento profissional sejam também citados."
+  }
+ ],
+ "busca_ok": true
+}

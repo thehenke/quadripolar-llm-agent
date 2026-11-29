@@ -1,0 +1,21 @@
+{
+ "query": "Operação Lava Jato investiga falsidade recibos aluguel apartamento Hill House São Bernardo | Operação Lava Jato investiga falsidade recibos aluguel é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Moro afirma que recibos de aluguéis de apartamento investigado na Lava Jato 'não são materialmente falsos' | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEODQTdJa_qYq-KWsP9bC0rGaJ7EDMoM7Delhig54_-huZwuZwuSwIgmm-322IR87J1lgeivI3JPTdg3cUBi_BAsgPd1mTn2k5165aZG5Y2BlGIdzMQGioVq3X9JE0Rs3VURsl6_wAaykAqtGo6IuEaeIJ-CCndL2XfZslCCrC9XNPg66YvCsvOasCVU2Uy3o0hg4Em28BkXYn-pxgGGQP7YJd0cwgzEnqL1KPDmyB67Th6L8vQYejWFtbIPP-rnvVdvoFj-LJ7cUKNyXbxsTSF_sjWA==",
+   "trecho": "(February 07 2018) Moro afirma que recibos de aluguéis de apartamento investigado na Lava Jato 'não são materialmente falsos' | G1."
+  },
+  {
+   "title": "Moro: recibos de Lula não são falsos - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3l8OyMiNvTcovADXspKEW5lQljEjYrPd29lqEfq4N8hnSZrYGNS1dWIbFj_RnuCGy9clrHiaMQuWlKPKOcKI2_eqvqzd_JlddTY8zH4IEIv0ofcIONrcawaKGYg9cJ7NM_0P2MdU=",
+   "trecho": "(February 07 2018) Juiz federal, Sérgio Moro, decidiu que os recibos entregues pelo ex-presidente Lula, que comprovam o aluguel do apartamento de São Bernardo do Campo, não são falsos."
+  },
+  {
+   "title": "Advogados de Lula apresentam contrato e 31 recibos originais de imóvel investigado na Lava Jato | G1",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUpfkMyd-G8bOwA7pyaagCLeu7A2UPokNVI9IyUW8f1EcBybHRxwnW9N2DyqZdJY3YMwzEP9MezowVTDkobIvHkSppBcFRoaKBO7F6xvMc8kRthdcFYP3N3mzKkUw2CyeLCLtarX-VXOB_S9xfbdNzfWr8kLzrnf2vSnJYXZeOizFd9S7q4UL_PFKnTc7p3CQQZ2hmrmMjrgwcLhIVWu4GaS6Ri5QV6VLkJ39bfroE0eaLgI4r9AyIvGNxwlzLGPnu-DCJaEQssI5L2Ccz464SdkZnDvKm",
+   "trecho": "(October 24 2017) Advogados de Lula apresentam contrato e 31 recibos originais de imóvel investigado na Lava Jato | G1."
+  }
+ ],
+ "busca_ok": true
+}

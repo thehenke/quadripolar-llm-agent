@@ -1,0 +1,36 @@
+{
+ "query": "um ano pandemia covid 19 OMS declaração países resposta crise saúde global | um ano pandemia covid 19 OMS declaração é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Nações Unidas: um ano do combate à pandemia - Unric",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlc1s7vErr_Vcxedk4xZQPfdQmq-8rYkdHtQnl-gyyW5ibvI9zcCo6eMZ8ArudhQ5_8rFEV2c2zsMDyKgjQnvuwunexI0erMdkAeNWdmoJ32naaRIKKd_8YkNsTihxmhUn8ElrP-QyWt2EW_L_iMTqQjmmBnvZVpp5I-4=",
+   "trecho": "A 11 de março de 2020, a Organização Mundial de Saúde (OMS) declarou o novo coronavírus (covid-19) como pandemia. Passado um ano, a ONU continua a liderar a resposta à crise, ao lado dos líderes mundiais, da ciência e das comunidades. A recuperação sustentável desta crise “sem precedentes” dependerá do compromisso, da cooperação e da solidariedade mundial."
+  },
+  {
+   "title": "OMS declara emergência de saúde pública de importância internacional por surto de novo coronavírus - Pan American Health Organization",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF6kSkV9er4-EchqnapNRYwetnUB3I4KIHK-shWvYbSrJ5Xz1oGGzo-Fh1apdYXKI1Y0UuK22iWn60PG831ZJYie3WZFEHkw3h9lGD2nH1AFWxQpTfWoZGqTqcC4JL3IhYmNo2M-dWB915QQY3F40We5xC8ErR4o9_YcgeBaQyesXO3r4kOHVc2Kdl92rj67bZyW0IVYlEjw=",
+   "trecho": "Por todas essas razões, declaro como emergência de saúde pública de importância internacional o surto global do novo coronavírus. O principal motivo desta declaração não é o que está acontecendo na China, mas o que está acontecendo em outros países. Nossa maior preocupação é o potencial do vírus para se espalhar por países com sistemas de saúde mais fracos e mal preparados para lidar com ele."
+  },
+  {
+   "title": "Organização Mundial da Saúde declara novo coronavírus uma pandemia | ONU News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-ZALAEVVYLAwkGjoCK0ZXedpaJw3H1rpuX_2h-PN_saBCx7I3fQGaK2fH3so9lmVmU34mGRLutzeew84wqI28oh0LsgJcGSOpveZquM_usOUWjw_5OBl7ud57f3_5ZZM6maYReNPB",
+   "trecho": "Decisão foi anunciada pelo diretor-geral da OMS, Tedros Ghebreyesus, em Genebra; mundo já tem mais de 118 mil infecções com 4.291 mortes, a maioria na China, onde a doença surgiu; covid-19 está presente agora em 114 países; é a primeira vez que uma pandemia é decretada devido a um coronavírus."
+  },
+  {
+   "title": "OMS afirma que COVID-19 é agora caracterizada como pandemia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyijMuz8T7eXrSF6D3G0AhIZ1Xn0U3PAzhJjVwVjausLztWnfYh50G8BnWzHcs6bOslegVwTzeq0TU_X7igk6v3JmQVhaIAQ3bt1EdaPf2lmrqGJ5xcSyQCctw3Ly6bb9bDG5NeYdwnm1h9wd5Tom1VmP4w1-i7eGmFpVeZr6mHVEUFs6r",
+   "trecho": "11 de março de 20102 – 2O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus, anunciou nesta quarta-feira (11), em Genebra, na Suíça, que a COVID-19, doença causada pelo novo coronavírus, é agora caracterizada como uma pandemia. “Atualmente, existem mais de 118 mil casos em 114 países e 4,2 mil pessoas perderam a vida. Outras milhares estão lutando por suas vidas em hospitais. Nos próximos dias e semanas, esperamos ver o número de casos, o número de mortes e o número de países afetados aumentar ainda mais”, afirmou Tedros. No dia 30 de janeiro deste ano, a OMS já havia declarado que o surto do novo coronavírus constitui uma Emergência de Saúde Pública de Importância Internacional (ESPII) – o mais alto nível de alerta da Organização, conforme previsto no Regulamento Sanitário Internacional. Descrever a situação como uma pandemia, segundo a OMS, não altera a avaliação sobre a ameaça representada por esse vírus."
+  },
+  {
+   "title": "Organização Mundial da Saúde declara novo coronavírus uma pandemia | ONU News",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOhVbGORZo5T7lwtmLc-95DAUs3n4w4BP1TjHJUH6bbk5MDg7XK3eRtiiiZyaccURPGGHIZ_bGqQyiyqnIEqVDAXhJ1Z_JDV2p4RcP4YXEN2KrD_k-yOYpX2p_Yo8OZxYM3lGbqMP7",
+   "trecho": "Decisão foi anunciada pelo diretor-geral da OMS, Tedros Ghebreyesus, em Genebra; mundo já tem mais de 118 mil infecções com 4.291 mortes, a maioria na China, onde a doença surgiu; covid-19 está presente agora em 114 países; é a primeira vez que uma pandemia é decretada devido a um coronavírus."
+  },
+  {
+   "title": "Senado Verifica: fake news sobre covid voltam com força 5 anos depois do início da pandemia",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYG7idtIoKYD565TUx5JbXae1W0Kk5DyTHFS528YuDPAJCsVDbDJgOQU-kl9ysdCV9D7p67lEMs0v-_fqw7reZp6diE1dh_dM4AIi9Eqp3aeHxfCk42dtrVc1gXvQVymwsUDCxnc-w6n0ULS-LynET18eRCcY_zD8l-8GVZUQbi5ZRveIe4A2jw1hP65D-_9S4iJkTwp_5lnu21hpAPNb7dhYSQbn5CEo5Peo0aMVQFWc3aUcE1dXAVz_Np3TmNIUWSTvFnbBUSWkVdIOFP60qHWt2OA==",
+   "trecho": "A última terça-feira (11) marcou os cinco anos do anúncio feito pela Organização Mundial da Saúde (OMS) de que o mundo estava sob a pandemia de covid-19. A jornalista Ester Monteiro, do serviço Senado Verifica – Fato ou Fake?, alertou nesta quinta-feira (13) que a data tem dado força a fake news sobre o tema."
+  }
+ ],
+ "busca_ok": true
+}

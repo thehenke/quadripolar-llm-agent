@@ -1,0 +1,615 @@
+\documentclass[journal]{IEEEtran}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{multirow}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, fit, calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{c1col}{HTML}{999999}
+\definecolor{v1col}{HTML}{E69F00}
+\definecolor{v21col}{HTML}{0072B2}
+
+\title{Claim-Level Evidence Confrontation in a Quadripolar LLM Agent for Disinformation Detection}
+
+\author{Gabriel~Nunes~Henke
+        and~Denis~Henrique~Pinheiro~Salvadeo%
+\thanks{This work extends the M.Sc. dissertation of G. N. Henke presented to the Graduate Program in Computer Science at the Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP).}%
+\thanks{G. N. Henke is with the Graduate Program in Computer Science, Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP), Rio Claro, Brazil (e-mail: gabriel.henke@unesp.br).}%
+\thanks{D. H. P. Salvadeo is with the Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP), Rio Claro, Brazil (e-mail: denis.salvadeo@unesp.br).}}
+
+\markboth{IEEE Transactions on Computational Social Systems}%
+{Henke \MakeLowercase{\textit{et al.}}: Claim-Level Evidence Confrontation in a Quadripolar LLM Agent}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Large Language Models (LLMs) are increasingly used to verify news, but agentic fact-checkers decompose the problem ad hoc and rarely measure which part of the reasoning carries the signal. We operationalize the Quadripolar Method of De Bruyne as an LLM agent with four fixed, factored poles (Epistemological, Theoretical, Morphological, and Technical) and evaluate it with a local open-weight model (Qwen3-32B) on four balanced corpora: a new corpus of Portuguese news published after the model's cut-off, FakeRecogna~2.0, Fake.Br, and LIAR. When an LLM synthesizes the verdict from the four analyses, no pole beats direct prompting on recent news, because the evidence pole reads ``same event'' as support. We therefore introduce claim-level evidence confrontation, in which each atomic claim is checked along a named dimension (who, what, how much, where, when) and a contradiction requires literal citations verified in code, and a decision list that decides only on reliable signal patterns and otherwise abstains to direct prompting. On held-out test splits ($4 \times 800$), the agent improves F1 over direct prompting on recent news (83.7 vs.\ 74.8, Holm-adjusted McNemar $p=4\times10^{-5}$) and on FakeRecogna~2.0 (85.5 vs.\ 81.8, $p=2\times10^{-3}$), ties on Fake.Br, and gains on LIAR only by flagging more items. Supervised detectors that reach F1 97--99.9 in domain fall to chance on recent news. Half of the gain comes from confirming true news. The Technical pole carries the signal and the Morphological pole acts as a safeguard; a learned aggregator fitted with 200 labels per corpus raises ROC-AUC from 78.9 to 87.4.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Disinformation detection, fact-checking, large language models, claim verification, retrieval-augmented generation, Quadripolar Method, explainability.
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+\IEEEPARstart{F}{abricated} or distorted news, spread with the intent to deceive, differs from rumors in its reach and speed, amplified by digital platforms, and generative AI has lowered the cost of producing plausible disinformation at scale \cite{Alghamdi2024, Manzoor2019}.
+
+Supervised detectors reach near-perfect scores on closed benchmarks: a fine-tuned BERTimbau obtains F1 0.997 on Fake.Br \cite{silva2025fakenews}. This regime rarely holds in deployment: a detector needs labeled examples of the same kind of content, while the news that matters most is \emph{recent}, \emph{not yet labeled}, and often sober in tone. When the fake news is written by an LLM, the same BERTimbau falls to 0.697, while an LLM with retrieval reaches 0.840 \cite{silva2025fakenews}. Moreover, Fake.Br is almost separable by text length alone (Section~\ref{sec:datasets}).
+
+LLM agents that retrieve external evidence are a natural answer \cite{Li2024, Yao2023ReAct}, but two questions remain open. First, \emph{how should the verification be decomposed?} Chain-of-Thought \cite{Wei2022CoT}, ReAct \cite{Yao2023ReAct}, and Chain-of-Verification \cite{Dhuliawala2024CoVe} let the annotator or the model decide the decomposition per instance, so performance cannot be attributed to a given kind of analysis. Second, \emph{which part of the reasoning carries the signal?} Multi-step agents are usually evaluated end to end.
+
+This paper addresses both questions with the Quadripolar Method of De Bruyne \cite{Bruyne1977, gouveia_metodo_2022}, a methodology for validating scientific inquiry that predates AI and prescribes four fixed analytical poles: the \textit{Epistemological} (``what is being said?''), the \textit{Theoretical} (``why is it being said?''), the \textit{Morphological} (``how is it being said?''), and the \textit{Technical} (``with what evidence?''). Because the poles are fixed and named, they can be ablated one at a time, and each delta can be attributed to a kind of knowledge.
+
+Our first finding is negative. When an LLM synthesizes the verdict from the four analyses, no pole improves over direct prompting on recent news. The retrieval finds the genuine article about the same event, and the evidence step reads ``same subject'' as support, so a false item that changes only who said something, a number, or a place goes undetected. We then make two changes, evaluated under a development/test protocol. The contributions are:
+\begin{enumerate}
+    \item \textbf{Claim-level evidence confrontation.} The Technical pole decomposes the news into atomic claims, each tagged with a dimension (\textit{who}, \textit{what}, \textit{how much}, \textit{where}, \textit{when}), and confronts each claim with the retrieved sources. ``Same event, different value on the same dimension'' is a contradiction; it requires two literal citations, verified in code.
+    \item \textbf{A measured, abstaining aggregator.} A deterministic decision list decides only on signal patterns measured as reliable on development data; otherwise the direct-prompting verdict stands.
+    \item \textbf{A new corpus of post-cut-off news.} 1{,}000 Portuguese items (500 true headlines with standfirst from eight outlets, and 500 false items derived from them) for which no fact-check exists, so the evidence pole cannot succeed by retrieving a debunk.
+    \item \textbf{An attribution of the gain.} We decompose the improvement by rule, type of falsehood, and pole, compare the rule with a learned aggregator, and report where the method does not help (Fake.Br), where it helps for the wrong reason (LIAR), and which poles do not contribute.
+    \item \textbf{A comparison with supervised detectors on unseen news.} Detectors that are near-perfect on their own benchmarks fall to chance on recent news; the agent, which needs no labels, does not.
+\end{enumerate}
+
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Feature-Based and Neural Detectors}
+
+Early detectors fed bag-of-words and TF-IDF features \cite{Sammut2010} to Random Forests \cite{Breiman2001} and SVMs \cite{Ahmed2017, Fayaz2022}. Convolutional and recurrent networks \cite{OShea2015, Schmidt2019}, graph neural networks over propagation structures \cite{Yang2023}, and Transformers \cite{Vaswani2017, Devlin2019BERT, Oad2024} pushed benchmark accuracy close to the ceiling \cite{Alghamdi2024}. Fake.Br \cite{monteiro2018fakebr} was introduced with an SVM at 89\% accuracy; BERTimbau now reaches F1 0.997--0.999 on it \cite{silva2025fakenews}. These detectors need labeled data from the same distribution, and their output is a score without a rationale \cite{Fayaz2022}.
+
+\subsection{LLMs, Retrieval, and Agents for Fact-Checking}
+
+Retrieval-augmented generation \cite{Lewis2021} grounds an LLM in external documents; in fact verification, the canonical formulation is claim--evidence inference, as in FEVER \cite{Thorne2018FEVER}. Li \textit{et al.}\ \cite{Li2024} build an LLM agent with tools tailored to features of fake news (e.g., sensationalist phrases, domain reputation); tool design for agents is discussed in \cite{Milev2025, Wolflein2025}. Silva \textit{et al.}\ \cite{silva2025fakenews} evaluate an LLM with retrieval on Fake.Br (F1 0.79--0.84), but their retriever indexes the training split of the same corpus, so it retrieves labeled examples rather than evidence about the world. Our Technical pole searches the open web at inference time, the condition under which recent, unlabeled news can be verified.
+
+\subsection{Structured Reasoning: A Conceptual Positioning}
+\label{sec:positioning}
+
+Three prompting frameworks define how an LLM can decompose a task before answering. \textbf{Chain-of-Thought (CoT)} \cite{Wei2022CoT} elicits intermediate steps through exemplars, chosen by whoever writes them. \textbf{ReAct} \cite{Yao2023ReAct} interleaves thoughts with actions (e.g., search) and observations, decided by the model at run time; when it fails to answer within its step budget, it backs off to self-consistent CoT. \textbf{Chain-of-Verification (CoVe)} \cite{Dhuliawala2024CoVe} drafts an answer, plans verification questions, and answers them; answering them in a \emph{factored} way, without seeing the draft, keeps the model from repeating its own hallucinations.
+
+Table~\ref{tab:positioning} contrasts them with the Quadripolar agent. In the three frameworks the decomposition is decided per instance. In the Quadripolar agent it is fixed a priori by a methodology of scientific validation that predates AI \cite{Bruyne1977}, and it is the same for every item. Because the units of analysis are named and stable, each can be switched off and the change attributed to one kind of knowledge (Section~\ref{sec:ablation}); the ablations available in the other frameworks address the \emph{form} of reasoning (CoT), the \emph{presence} of actions (ReAct), or the \emph{plumbing} of the prompts (CoVe). Our design borrows two mechanisms from them: \emph{factored poles}, from CoVe (no pole reads another's output, so an early error cannot propagate), and \emph{abstention}, which plays the role of ReAct's back-off (Section~\ref{sec:aggregator}). The claim-level Technical pole (Section~\ref{sec:tecnica}) is close to CoVe's verification questions, but its claims are typed by a fixed dimension and confronted with retrieved evidence rather than with the model's own knowledge.
+
+We use these frameworks as a conceptual frame of reference rather than as baselines: their prompts are task-agnostic, and a fair comparison would require fixing the retrieval, the step budget, and the exemplars for each corpus.
+
+\begin{table*}[t]
+\caption{Conceptual positioning of the Quadripolar agent with respect to structured-reasoning frameworks.}
+\label{tab:positioning}
+\centering
+\small
+\begin{tabular}{@{}*{4}{>{\raggedright\arraybackslash}p{3.0cm}}>{\raggedright\arraybackslash}p{4.3cm}@{}}
+\toprule
+\textbf{Aspect} & \textbf{CoT} \cite{Wei2022CoT} & \textbf{ReAct} \cite{Yao2023ReAct} & \textbf{CoVe} \cite{Dhuliawala2024CoVe} & \textbf{Quadripolar (ours)} \\ \midrule
+Who defines the decomposition & Exemplar author & Model, at run time & Model (plans questions) & An external methodology, a priori \cite{Bruyne1977} \\
+Unit of decomposition & Ad hoc reasoning step & Thought--action--observation & Verification question & Named epistemic dimension (what, why, how, with what evidence) \\
+Stable across items & No & No & No & Yes, the same four poles \\
+External evidence & None & Central (search actions) & None & One dedicated pole; the other three deliberately without search \\
+Information flow & Sequential & Sequential & Factored answers & Factored poles \\
+When signals are weak & --- & Back-off to CoT & --- & Abstention to direct prompting \\
+What can be ablated & Form of reasoning & Presence of actions & Prompt plumbing & Each kind of knowledge (one pole at a time) \\
+Explanation & Linear trace & Action trajectory & Question--answer pairs & Four named analyses + typed claims with verified citations \\ \bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Formalization}
+\label{sec:formalization}
+
+Let $N$ be a news item and $P_\theta$ an LLM. Each internal pole $i \in \{E, Th, M\}$ produces an analysis conditioned only on $N$ and its instruction $\Pi_i$:
+\begin{equation}
+    A_i = \operatorname*{argmax}_{a \in \mathcal{V}^*} P_\theta(a \mid N, \Pi_i),
+    \label{eq:internal_poles}
+\end{equation}
+where $\mathcal{V}^*$ is the set of token sequences. The Technical pole is also conditioned on evidence $R(N)$ retrieved from the open web:
+\begin{equation}
+    A_{Tec} = \operatorname*{argmax}_{a \in \mathcal{V}^*} P_\theta(a \mid N, R(N), \Pi_{Tec}).
+    \label{eq:technical_pole}
+\end{equation}
+Decoding is greedy (temperature 0). The poles are \emph{factored}: no $A_i$ is conditioned on another $A_j$, so each pole can be removed without changing the others.
+
+Every analysis has an auditable prose rationale and a JSON object of structured signals $s_i = \mathrm{parse}(A_i)$, validated against a schema. The original design, \textbf{v1}, synthesizes the verdict with a final LLM call over the news and the four analyses:
+\begin{equation}
+    V_{\mathrm{v1}} = \operatorname*{argmax}_{v} P_\theta(v \mid N \oplus \{A_E, A_{Th}, A_M, A_{Tec}\}, \Pi_{final}).
+    \label{eq:v1}
+\end{equation}
+The proposed design, \textbf{v2.1}, replaces Eq.~(\ref{eq:v1}) by a deterministic aggregator $g$ over verified signals that may abstain ($\bot$), in which case the direct-prompting verdict $f_0(N)$ (configuration C1) stands:
+\begin{equation}
+    V_{\mathrm{v2.1}} =
+    \begin{cases}
+        g\big(N, \phi(s_{Tec}, R(N)), s_M, s_{Th}\big) & \text{if } g(\cdot) \neq \bot,\\
+        f_0(N) = \operatorname*{argmax}_{v} P_\theta(v \mid N, \Pi_{final}) & \text{otherwise,}
+    \end{cases}
+    \label{eq:v21}
+\end{equation}
+where $\phi$ is the code-level citation check described in Section~\ref{sec:tecnica}.
+
+For comparison, a learned aggregator (C7) replaces $g$ by a logistic model over the same signals:
+\begin{equation}
+    V_{\mathrm{C7}} = \mathbb{1}\big[\sigma(\mathbf{w}^\top \mathbf{x}(N)) \geq 0.5\big],
+    \label{eq:c7}
+\end{equation}
+where the feature vector $\mathbf{x}(N)$ contains the structured signals of the four poles ($s_E$, $s_{Th}$, $s_M$, and $\phi(s_{Tec})$), the confidence score of $f_0(N)$, and the short-text indicator, and the weights $\mathbf{w}$ are fitted on labeled development data (Section~\ref{sec:c7}). Unlike $g$, it never abstains: the direct-prompting verdict enters as one feature. Fig.~\ref{fig:arch} shows the architecture.
+
+\begin{figure*}[!t]
+\centering
+\input{figs/arquitetura}
+\caption{Architecture of the Quadripolar agent (v2.1). The three internal poles read only the news item (factored, no search). The Technical pole retrieves evidence, decomposes the item into typed claims, confronts each claim with the evidence, and checks the citations in code. The rule aggregator $g$ decides only on signal patterns measured as reliable; otherwise it abstains and the direct-prompting verdict $f_0(N)$ (C1) stands. The Epistemological signal is kept for auditing and does not enter the rule.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{The Four Poles}
+
+The \textbf{Epistemological} pole ($P_E$, ``what is being said?'') identifies entities, the kind of statement (fact, opinion, prediction), and whether the premises rest on identifiable, warranted sources. The \textbf{Theoretical} pole ($P_{Th}$, ``why is it being said?'') contrasts a hypothesis of veracity with one of falsity, looking for disinformation archetypes, fallacies, and internal contradictions. The \textbf{Morphological} pole ($P_M$, ``how is it being said?'') analyzes the surface: clickbait, sensationalism (a score in $[0,1]$), calls to share, and typographical anomalies. The \textbf{Technical} pole ($P_{Tec}$, ``with what evidence?'') retrieves evidence and confronts the item with it (Section~\ref{sec:tecnica}).
+
+\textbf{Retrieval.} The LLM rewrites $N$ into a keyword query (7--15 words), issued as is and suffixed with debunk terms (e.g., ``fact check false hoax''). Search uses Google Search grounding on Vertex AI \cite{vertex_grounding}, in which Gemini~2.5 Flash issues the query; the top three results per query are crawled and split into 500-token chunks, keeping three per source. Evidence is cached per item, so every configuration sees the same evidence and reruns make no web calls.
+
+\subsection{Claim-Level Evidence Confrontation}
+\label{sec:tecnica}
+
+In v1 the Technical pole judged the news as a whole and treated a source as contradicting only if it was a fact-check. On recent news, the search finds the genuine article about the same event, which differs from the false item in one detail, and the pole reads it as support. For example, the false headline ``humpback whales have recovered on the Brazilian coast, \emph{says Ibama}'' retrieves an article that attributes the finding to the \emph{Humpback Whale Institute}; the v1 pole returned \texttt{supports}. The v2 pole operationalizes three steps.
+
+\textbf{1) Decomposition.} The news is split into 2--6 atomic, verifiable, \emph{factual} claims. Opinions, forecasts, and expert assessments are excluded; a reported opinion is only verifiable as to \emph{who} issued it. Each claim gets a dimension $d \in \{\textit{who}, \textit{what}, \textit{how much}, \textit{where}, \textit{when}\}$ and a flag \textit{central} (changing it changes the story).
+
+\textbf{2) Confrontation.} Each claim is \textit{confirmed} (a passage states the same value, with a literal citation), \textit{contradicted} (a passage reports the \emph{same event} with a \emph{different value on the same dimension}, with two literal citations: one establishing the event, one carrying the divergent value), \textit{absent} (the event is covered, the detail is not), or \textit{not covered}. Before marking a contradiction, the model applies a \emph{mutual-exclusion test} (``can both statements be true at once?''). Numbers are compared only if they measure the same quantity in the same scope and date; rounding, one-day offsets, alternative names of an institution, updated counts, and coverage of another part of the event are listed as non-contradictions.
+
+\textbf{3) Aggregation of the pole.} The pole returns \texttt{refutes} if a central claim is contradicted or a passage is an explicit debunk; \texttt{supports} if all central claims are confirmed and none is contradicted; and \texttt{inconclusive} otherwise.
+
+\textbf{Citation verification ($\phi$).} LLMs can fabricate quotations, so a \texttt{refutes} signal is downgraded to \texttt{inconclusive} unless both citations of a contradicted central claim are found, after Unicode and whitespace normalization, in the retrieved passages (or a debunk pattern matches). This removed 3\% to 13\% of the \texttt{refutes} signals on three corpora and none on FR2 (Table~\ref{tab:signal}).
+
+\subsection{The Abstaining Aggregator}
+\label{sec:aggregator}
+
+An LLM-based synthesis of the claim-level signal (a revised Eq.~(\ref{eq:v1})) worked on recent news but did not transfer: on FakeRecogna~2.0 it labeled 46\% of the true items as false (Section~\ref{sec:v2}). The cause is that \texttt{refutes} is reliable on short texts (headline plus standfirst) but not on long, older articles, where retrieval brings texts from another moment and the pole finds divergences that do not exist (Table~\ref{tab:signal}). We therefore replace the synthesis by an ordered rule set $g$ (Table~\ref{tab:rules}), a \emph{decision list} \cite{Rivest1987}: conjunctive if--then rules over the pole signals, the first that fires decides, and the default is abstention. As for associative classifiers \cite{Liu1998CBA}, each rule has a \emph{support} (share of items on which it fires first) and a \emph{confidence} (accuracy when it fires); unlike them, our rules were not mined automatically. Here \textit{short} means at most 350 characters, \textit{style} means clickbait or sensationalism $\geq 0.8$ from $P_M$, and \textit{corroborant} means an extraordinary claim flagged by $P_{Tec}$ or an internal contradiction flagged by $P_{Th}$. A \textit{strong refutation} is \texttt{refutes} with the first claim contradicted or at least half of the decided central claims contradicted.
+
+\begin{table}[t]
+\caption{Rules of the v2.1 aggregator, a decision list (first match wins). If no rule fires, the poles abstain and the direct-prompting verdict (C1) stands. Support / confidence (\%) on the test splits: share of items on which the rule decides / accuracy on those items.}
+\label{tab:rules}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lllcc@{}}
+\toprule
+\textbf{Rule} & \textbf{Condition} & \textbf{Output} & \textbf{Recent} & \textbf{All four} \\ \midrule
+R1 & strong refutation $\wedge$ (short $\vee$ style) & false & 25 / 96 & 26 / 83 \\
+R2 & \texttt{refutes} $\wedge$ short & false & 6 / 65 & 3 / 66 \\
+R3 & style $\wedge$ corroborant & false & 10 / 72 & 16 / 78 \\
+R4 & \texttt{supports} $\wedge$ $\neg$style & true & 34 / 94 & 24 / 88 \\
+R5 & \texttt{inconclusive} $\wedge$ $\geq$1 central confirmed $\wedge$ $\neg$style & true & 10 / 54 & 8 / 70 \\
+R6 & \texttt{inconclusive} $\wedge$ 0 confirmed $\wedge$ $\neg$style $\wedge$ short & false & 10 / 64 & 6 / 56 \\
+--- & otherwise & abstain $\rightarrow$ C1 & 6 / 83 & 18 / 72 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\input{figs/regras}
+\caption{Decision cascade of the v2.1 aggregator; the first rule that matches decides. The numbers on the right are the net items gained over C1 by each rule on the recent news test split (Table~\ref{tab:decomp}).}
+\label{fig:rules}
+\end{figure}
+
+Text length never labels an item by itself; it only gates when a refutation is trusted (its effect is measured in Table~\ref{tab:ablation}).
+
+\textbf{How the rules were obtained.} The structure of the list was designed by hand from the error analyses of v1 and v2: a refutation is trusted only on short texts or with a style signal, confirmed claims release an item as true unless a style signal is present, and everything else abstains. Four discrete choices were then selected by exhaustive grid search (32 combinations) on the development splits ($4 \times 200$): the length threshold for \textit{short} (250, 350, 450, or 600 characters), whether R2 and R6 are included, and whether R3 may fire when the evidence supports the item. The criterion was the \emph{worst} F1 gain over C1 across corpora, so that no corpus could dominate. The selected combination (350 characters, all six rules, R3 regardless of the evidence) had a worst-case gain of $+0.6$ on development. The style threshold (0.8) was carried over from an earlier stage of the project and the 50\% criterion of a strong refutation was fixed by design. The rule module was committed before the test splits were evaluated.
+
+Confidence and gain answer different questions: R3 is right on 78\% of the items it decides, but C1 is right more often on the same items, so its net gain over C1 (Table~\ref{tab:decomp}) is negative.
+
+\section{Experimental Setup}
+\label{sec:setup}
+
+\subsection{Datasets}
+\label{sec:datasets}
+
+We use four corpora, each sampled to 1{,}000 items balanced 500/500 (Table~\ref{tab:datasets}) and split once, stratified by label, into a development set of 200 items and a test set of 800; all headline numbers are on the test sets. To characterize spurious cues, we fit a logistic regression on surface features only (length, punctuation density, type--token ratio, capitalization, digits), with 5-fold cross-validation.
+
+\begin{table}[t]
+\caption{Corpora (1{,}000 items each, 500 true / 500 false). ``Short'' is the share of items with at most 350 characters. ``Surface'' is the 5-fold score of a classifier using surface features only (chance $=0.50$).}
+\label{tab:datasets}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+\textbf{Corpus} & \textbf{Content} & \textbf{Median chars} & \textbf{Short} & \textbf{Surface} \\ \midrule
+Recent (ours) & PT headline + standfirst, Sep.\ 2026 & 209 & 97\% & 0.62$^{a}$ \\
+FakeRecogna 2.0 & PT news, extractive summaries & 649 & 23\% & 0.80 \\
+Fake.Br (full) & PT full articles, 2016--2018 & 2{,}181 & 2\% & 0.95 \\
+LIAR & EN short political statements & 99 & 100\% & 0.50 \\ \bottomrule
+\end{tabular}%
+}
+\\[2pt]
+\footnotesize{$^{a}$Accuracy; length alone gives 0.53.}
+\end{table}
+
+\textbf{Recent news corpus.} To test the method on news that no model has seen and no fact-checker has labeled, we built a new corpus. The \emph{500 true items} are the headline and standfirst of articles published between Aug.~27 and Sep.~26, 2026 by eight Brazilian outlets (g1, Folha, CNN Brasil, BBC Brasil, Agência Brasil, Estadão, UOL, InfoMoney), collected via RSS; opinion, blogs, and sponsored content were replaced by factual articles from the same outlet. ``True'' is therefore a proxy (published by a professional newsroom), not an item-by-item check. Of the \emph{500 false items}, 28 come from a curated set of LLM-generated fakes, kept only if verifiably false (97 of 125 were discarded), and 472 were written by Claude Opus~5.5 (Anthropic), a model of a different family from the detector, each derived from one true item (the \emph{seed}). They have equal shares of five types (fabrication, numerical distortion, false attribution, false context, misleading conclusion); three quarters are sober and one quarter sensationalist; length stays within $\pm15\%$ of the seed; words such as ``fake'' or ``hoax'' are forbidden; and every item records what is false about it. Every false item was audited, with the assistance of Claude Opus~5.5, under one criterion: its central claim must contradict a verifiable fact; 48 were rewritten as a result (forecasts, opinions, vague attributions, or possibly true).
+
+Because the false items are new, no debunk exists, so a refutation must come from contradiction with genuine coverage of the same event. Length alone separates the classes at 0.53; the residual surface signal (0.62) comes from exclamation marks in the sensationalist quarter, which we report separately through the sober subset.
+
+\textbf{FakeRecogna 2.0} \cite{Garcia2022, fakerecogna2} has a known confound: 62.6\% of its false items contain fact-checking markers (``is false'', ``out of context''), against 7.8\% of true items, so retrieval may surface the very fact-check. \textbf{Fake.Br} \cite{monteiro2018fakebr} (full text) has the only published LLM-with-retrieval baseline in Portuguese \cite{silva2025fakenews}; it is almost separable by surface features (0.95), and its 2016--2018 articles fall inside any modern model's pre-training window. \textbf{LIAR} \cite{Wang2017LIAR} (short English political statements; \textit{true} and \textit{mostly-true} are mapped to true, and the other four labels to false) is the only corpus without a surface shortcut (0.50).
+
+\subsection{Model and Serving}
+
+All poles and verdicts use the same open-weight model, Qwen3-32B \cite{Yang2025Qwen3} with 4-bit AWQ quantization \cite{Lin2024AWQ}, served locally with vLLM \cite{Kwon2023vLLM} on a single RTX~4090 (context of 8{,}192 tokens, temperature 0, up to two retries at 0.7 for invalid JSON). No commercial LLM is used for detection; the only external service is search. The generators of the false items (Claude, Gemini, and GPT families) are disjoint from the detector. Every prompt is versioned by content hash and logged.
+
+\subsection{Configurations}
+
+Each configuration activates a subset of the poles (Table~\ref{tab:configs}). C1 activates none: it is direct prompting, the same LLM reading only the news item. C2--C5 activate one pole each, and C6 all four. Each runs in two versions: in \textbf{v1}, an LLM synthesizes the verdict from the item and the active poles (Eq.~(\ref{eq:v1})); in \textbf{v2.1}, the Technical pole is the claim-level one and the rule aggregator, restricted to the active poles, decides or abstains to C1 (Eq.~(\ref{eq:v21})). Because every rule needs the Technical signal or style plus a corroborating signal, no rule can fire with a single internal pole, so C2, C3, and C5 in v2.1 equal C1 by construction; their isolated contribution is measured with the learned aggregator (Section~\ref{sec:c7}). Because the poles are factored and decoded greedily, C6v2.1 reuses the internal poles of C6 and the verdict of C1; only the Technical pole is recomputed. C7 uses the same four poles as C6v2.1, including the claim-level Technical pole, but replaces the rule by the logistic aggregator of Eq.~(\ref{eq:c7}). It makes no additional LLM call.
+
+\begin{table}[t]
+\caption{Configurations. \checkmark: pole active. v1: LLM synthesis over the active poles. v2.1: claim-level Technical pole and rule aggregator restricted to the active poles (abstaining to C1).}
+\label{tab:configs}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccccll@{}}
+\toprule
+\textbf{Config} & $P_E$ & $P_{Th}$ & $P_M$ & $P_{Tec}$ & \textbf{v1 verdict} & \textbf{v2.1 verdict} \\ \midrule
+C1 & & & & & LLM, item only & --- (baseline) \\
+C2 & & & \checkmark & & LLM synthesis & $=$ C1 (no rule fires) \\
+C3 & \checkmark & & & & LLM synthesis & $=$ C1 (no rule fires) \\
+C4 & & & & \checkmark & LLM synthesis & rule on $P_{Tec}$ \\
+C5 & & \checkmark & & & LLM synthesis & $=$ C1 (no rule fires) \\
+C6 & \checkmark & \checkmark & \checkmark & \checkmark & LLM synthesis & rule on $P_{Tec}, P_M, P_{Th}$ \\
+C7 & \checkmark & \checkmark & \checkmark & \checkmark & \multicolumn{2}{l}{learned (logistic, Eq.~(\ref{eq:c7})), no abstention} \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Two configurations are baselines with the same information as the agent: \textbf{C1} (direct prompting, the same LLM with no evidence) and \textbf{C4 v1}, a \emph{single-pass RAG} baseline in which the same LLM receives the same evidence, judges the item as a whole, and gives the verdict. Comparisons against them separate the contribution of the method from that of the model and of the retrieval.
+
+\subsection{Metrics and Statistics}
+
+We report F1 for the false class, accuracy with 95\% Wilson intervals \cite{Wilson1927}, precision, recall, false positive rate (FPR, true items flagged as false), and ROC-AUC. For ROC-AUC, the score is the verdict confidence if the verdict is false and one minus it otherwise. F1 and accuracy have 95\% bootstrap intervals (10{,}000 resamples, percentile method), and the F1 difference against C1 uses a paired bootstrap. Paired comparisons against C1 use the exact McNemar test \cite{McNemar1947} with Holm's correction \cite{Holm1979} in two families: C6v2.1 against C1 on the four corpora (primary), and every configuration against C1. The power analysis is in Appendix~\ref{app:power}.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{v1: Poles With LLM Synthesis Do Not Beat Direct Prompting}
+\label{sec:v1}
+
+Table~\ref{tab:grid} reports the v1 grid. On recent news, every single-pole configuration loses to C1, and C6 does not beat it (F1 67.6 vs.\ 74.8; on all 1{,}000 items, McNemar $p=0.07$). The poles make the model conservative: the FPR falls from 26\% (C1) to 3--14\%, but recall collapses. C4 is the extreme, with the highest precision of the grid (91\%) and the lowest recall (36\%); its evidence verdict on false items was \texttt{supports} in 54\% of cases and \texttt{refutes} in 5\%. Sober false items were the blind spot (C6 recall 48\% vs.\ 82\% for sensationalist ones). On FakeRecogna~2.0 every pole beats C1, consistent with its fact-check confound; on Fake.Br every pole loses.
+
+\begin{table}[t]
+\caption{Isolated poles in v1: F1 on the test splits (800 items each). C2--C5 activate one pole each (Table~\ref{tab:configs}). Best per corpus in bold.}
+\label{tab:grid}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Config} & \textbf{Recent} & \textbf{FR2} & \textbf{Fake.Br} & \textbf{LIAR} & \textbf{Mean} \\ \midrule
+C1 (no pole)        & \textbf{74.8} & 81.8 & \textbf{83.4} & 59.7 & \textbf{75.0} \\
+C2 (Morphological)  & 57.9 & \textbf{88.8} & 74.8 & 53.6 & 68.8 \\
+C3 (Epistemological)& 60.8 & 75.5 & 45.2 & 52.3 & 58.4 \\
+C4 (Technical)      & 51.3 & 81.1 & 44.1 & 45.8 & 55.6 \\
+C5 (Theoretical)    & 59.2 & 86.6 & 65.9 & 52.5 & 66.0 \\
+C6 (all four)       & 67.6 & 86.7 & 77.1 & \textbf{60.2} & 72.9 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Main Result: v2.1 Against Direct Prompting}
+\label{sec:main}
+
+Table~\ref{tab:main} and Fig.~\ref{fig:f1ci} compare C1, the v1 agent, and the v2.1 agent. C6v2.1 improves over C1 with significance on recent news (F1 $+8.9$, 95\% CI $[+5.3, +12.5]$; Holm-adjusted $p=4\times10^{-5}$), where precision and recall both rise (75/75 $\rightarrow$ 81/87), and on FakeRecogna~2.0 (F1 $+3.7$, CI $[+1.7, +5.8]$; adjusted $p=2\times10^{-3}$); both remain significant under the correction for the whole grid of 28 comparisons. On Fake.Br it ties with C1 ($p=0.42$), recovering the 6.3 points that v1 lost; the CI of the difference, $[-3.0, +2.0]$, excludes losses larger than three points. On LIAR the F1 rises by 9.0 points (CI $[+5.0, +13.1]$), but the accuracy gain is not significant (adjusted $p=0.21$; power 39\%) and comes from recall, with the FPR rising from 43\% to 58\%, so we do not count it as a gain. Averaged over the corpora, C6v2.1 has the best F1 (80.2) and accuracy (78.3); the best mean ROC-AUC remains with C6 v1 (79.8 vs.\ 78.9), because the rule decides with a fixed confidence (0.85) and does not rank items. Development results were close to the test results (F1 82.9, 83.1, 81.8, 63.9).
+
+Against the single-pass RAG baseline (C4 v1), with the same model and evidence, C6v2.1 gains 32.4 F1 points on recent news and 38.8 on Fake.Br (McNemar $p<10^{-15}$); on FR2 and LIAR the F1 is also higher (85.5 vs.\ 81.1, 68.8 vs.\ 45.8), but the accuracy difference is not significant ($p=0.48$, $p=0.39$). The gain comes from how the evidence is used, not from having it.
+
+\begin{table*}[t]
+\caption{Test splits (800 items per corpus). F1, accuracy with 95\% Wilson interval, ROC-AUC, precision, recall, and FPR (\%). McNemar: items only C6v2.1 gets right $\times$ items only C1 gets right, exact $p$ before Holm's correction (adjusted values in the text). ``Abst.'' is the share of items on which the poles abstain and C1 stands.}
+\label{tab:main}
+\centering
+\small
+\begin{tabular}{@{}llrcrrrrlr@{}}
+\toprule
+\textbf{Corpus} & \textbf{Config} & \textbf{F1} & \textbf{Acc. [95\% CI]} & \textbf{AUC} & \textbf{Prec.} & \textbf{Rec.} & \textbf{FPR} & \textbf{McNemar vs.\ C1} & \textbf{Abst.} \\ \midrule
+\multirow{4}{*}{Recent} & C1 & 74.8 & 74.9 [72--78] & 74.8 & 75 & 75 & 25 & & \\
+ & C6 v1 & 67.6 & 72.2 [69--75] & 77.8 & 81 & 58 & 14 & & \\
+ & C4 v2.1 & 80.7 & 81.5 & 81.6 & & & & & \\
+ & \textbf{C6 v2.1} & \textbf{83.7} & \textbf{83.1} [80--86] & \textbf{83.3} & 81 & 87 & 20 & 143$\times$77, $p=1\times10^{-5}$ & 6\% \\ \midrule
+\multirow{4}{*}{FR2} & C1 & 81.8 & 80.5 [78--83] & 81.0 & 77 & 88 & 27 & & \\
+ & C6 v1 & \textbf{86.7} & \textbf{86.4} [84--89] & \textbf{92.9} & 85 & 89 & 16 & & \\
+ & C4 v2.1 & 84.2 & 84.5 & 85.4 & & & & & \\
+ & \textbf{C6 v2.1} & 85.5 & 84.6 [82--87] & 87.8 & 81 & 91 & 22 & 61$\times$28, $p=6\times10^{-4}$ & 25\% \\ \midrule
+\multirow{4}{*}{Fake.Br} & C1 & \textbf{83.4} & \textbf{84.0} [81--86] & \textbf{83.9} & 87 & 81 & 13 & & \\
+ & C6 v1 & 77.1 & 77.0 [74--80] & 78.2 & 77 & 78 & 24 & & \\
+ & C4 v2.1 & 62.8 & 71.2 & 66.5 & & & & & \\
+ & C6 v2.1 & 82.9 & 82.9 [80--85] & 83.8 & 83 & 83 & 18 & 45$\times$54, $p=0.42$ & 31\% \\ \midrule
+\multirow{4}{*}{LIAR} & C1 & 59.7 & 58.9 [55--62] & 60.5 & 59 & 61 & 43 & & \\
+ & C6 v1 & 60.2 & \textbf{64.5} [61--68] & \textbf{70.3} & 69 & 54 & 25 & & \\
+ & C4 v2.1 & 67.3 & 62.6 & 62.6 & & & & & \\
+ & C6 v2.1 & \textbf{68.8} & 62.6 [59--66] & 60.9 & 59 & 83 & 58 & 173$\times$143, $p=0.10$ & 10\% \\ \midrule
+\multirow{4}{*}{Mean} & C1 & 75.0 & 74.6 & 75.0 & & & & & \\
+ & C6 v1 & 72.9 & 75.0 & \textbf{79.8} & & & & & \\
+ & C4 v2.1 & 73.7 & 75.0 & 74.0 & & & & & \\
+ & \textbf{C6 v2.1} & \textbf{80.2} & \textbf{78.3} & 78.9 & & & & & \\ \bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Transfer Test: Supervised Detectors}
+\label{sec:supervised}
+
+The fair baselines are C1 and C4 v1. Supervised detectors answer a different question: if a detector is near-perfect on a published benchmark, does it work on news it has never seen? The comparison is deliberately asymmetric: (i) the detectors see only the text, while the agent also reads evidence and has an LLM's world knowledge; (ii) they are trained on another corpus and period; and (iii) for Fake.Br, on full articles tested on headlines. The last asymmetry is controlled below; the first two are the deployment situation we target, since no labeled corpus of news from September 2026 exists. We train a linear SVM on TF-IDF word uni- and bigrams and BERTimbau-base \cite{Souza2020BERTimbau, Devlin2019BERT}, fine-tuned for two epochs (maximum length 256, learning rate $2\times10^{-5}$; on FR2, a balanced subset of 8{,}000 items for cost). Each is trained on one corpus, without any item sampled for our experiments, and evaluated on the same test splits. Two controls: \emph{format-matched} training and test texts truncated to about 230 characters (headline plus standfirst), and \emph{training size}, with TF-IDF on increasing subsets of FR2.
+
+\begin{table}[t]
+\caption{Supervised detectors on the test splits (F1 / accuracy). In-domain: test split of the training corpus. Recent: the recent news test split. $n$: training items.}
+\label{tab:supervised}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llrcc@{}}
+\toprule
+\textbf{Model} & \textbf{Trained on} & $n$ & \textbf{In-domain} & \textbf{Recent} \\ \midrule
+TF-IDF + SVM & Fake.Br & 6{,}199 & 96.9 / 96.9 & 66.8 / 50.4 \\
+TF-IDF + SVM & FR2 & 51{,}740 & 98.4 / 98.4 & 45.4 / 51.6 \\
+TF-IDF + SVM & LIAR & 11{,}765 & 62.5 / 57.9 & --- \\
+BERTimbau & Fake.Br & 6{,}199 & 99.9 / 99.9 & 66.6 / 52.5 \\
+BERTimbau & FR2 & 8{,}000 & 98.2 / 98.2 & 51.7 / 50.6 \\
+TF-IDF, format-matched & Fake.Br & 6{,}199 & 87.6 / 87.9 & 27.4 / 53.6 \\
+TF-IDF, format-matched & FR2 & 51{,}740 & 97.2 / 97.2 & 13.0 / 49.6 \\ \midrule
+C6v2.1 (ours) & none & 0 & 85.5 / 84.6 (FR2) & \textbf{83.7 / 83.1} \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:supervised} shows two regimes. \textbf{In domain, the supervised detectors win}: TF-IDF reaches F1 96.9 on Fake.Br and 98.4 on FR2, and BERTimbau 99.9 and 98.2, far above the agent (82.9 and 85.5), consistent with published scores \cite{silva2025fakenews} and with the surface shortcuts of both corpora. \textbf{On recent news, they fall to chance} (accuracy 50--53\%). Trained on Fake.Br, they label 92\% (BERTimbau) and 99.6\% (TF-IDF) of the recent items as false, since every headline with a standfirst resembles the short 2016--2018 fabrications. Matching the format removes this bias (8--14\% flagged), but accuracy stays at 50--54\%, so the failure is not a matter of format. Nor of data size: with 2{,}000 to 51{,}740 FR2 items, TF-IDF improves in domain from 95.4 to 98.4, while its accuracy on recent news stays at 49.8--51.6\%. The agent, without labeled data, reaches 83.7. Given the asymmetries, we read this as evidence that benchmark-trained detectors do not transfer, not as a head-to-head contest.
+
+\begin{figure}[t]
+\centering
+\input{figs/f1_ci}
+\caption{F1 on the test splits with 95\% bootstrap confidence intervals (10{,}000 resamples). C1: direct prompting; C6 v1: four poles with LLM synthesis; C6 v2.1: claim-level Technical pole with the abstaining rule aggregator.}
+\label{fig:f1ci}
+\end{figure}
+
+\subsection{Where the Gain Comes From}
+\label{sec:gain}
+
+Table~\ref{tab:decomp} decomposes the net gain over C1 (items C6v2.1 gets right and C1 wrong, minus the converse) by the rule that decided each item. Two rules account for nearly all of it.
+
+\begin{table}[t]
+\caption{Net gain of C6v2.1 over C1 per aggregation rule (test splits; items gained minus items lost). On abstention the verdict equals C1 by construction.}
+\label{tab:decomp}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Rule} & \textbf{Recent} & \textbf{FR2} & \textbf{Fake.Br} & \textbf{LIAR} \\ \midrule
+R1 strong refutation $\rightarrow$ false & \textbf{+33} & +7 & $-5$ & $-2$ \\
+R2 refutation, short $\rightarrow$ false & +7 & +4 & +1 & +2 \\
+R3 style + corroborant $\rightarrow$ false & $-4$ & $-10$ & $-3$ & $-1$ \\
+R4 supports $\rightarrow$ true & \textbf{+49} & \textbf{+27} & +5 & \textbf{+27} \\
+R5 core confirmed $\rightarrow$ true & $-13$ & +8 & $-7$ & +5 \\
+R6 short, no core found $\rightarrow$ false & $-6$ & $-3$ & 0 & $-1$ \\ \midrule
+\textbf{Total} & \textbf{+66} & \textbf{+33} & $-9$ & +30 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Half of the gain is confirming true news.} C1 flags many sober true items as false. When every central claim has a verified literal citation (R4), the rule releases the item, with 90--94\% accuracy on the Portuguese corpora and 74\% on LIAR; R4 is the largest positive term on three corpora.
+
+\textbf{The other half is claim-level refutation (R1, R2), concentrated on recent news}, where R1 decides 25\% of the items with 96\% accuracy, against 80\% for C1 on the same items. The claim-level pole closes the blind spots of v1 (Table~\ref{tab:types}): sober items rise from 48\% (C6 v1) to 83\%, false context from 38\% to 82\%, false attribution from 52\% to 85\%, and numerical distortion from 55\% to 89\%. Misleading conclusion is the only type on which C6v2.1 stays below C1 (81\% vs.\ 91\%): its falsehood is an inference, not a checkable detail.
+
+\begin{table}[t]
+\caption{Recall (\%) on the false items of the recent news test split, by type, register, and origin.}
+\label{tab:types}
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Subset} & \textbf{n} & \textbf{C1} & \textbf{C6 v1} & \textbf{C6 v2.1} \\ \midrule
+Fabrication & 76 & 79 & 67 & \textbf{93} \\
+Numerical distortion & 76 & 74 & 55 & \textbf{89} \\
+False attribution & 75 & 67 & 52 & \textbf{85} \\
+False context & 76 & 61 & 38 & \textbf{82} \\
+Misleading conclusion & 75 & \textbf{91} & 71 & 81 \\ \midrule
+Sober register & 286 & 68 & 48 & \textbf{83} \\
+Sensationalist register & 92 & 93 & 84 & \textbf{98} \\ \midrule
+Curated fakes (other LLMs) & 22 & 86 & 82 & \textbf{91} \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{The Morphological pole is a safeguard, not a decider.} The only rule in which it decides (R3) has a negative net gain on all corpora; its value is as a veto on R1, R4, and R5 for stylistically suspicious long texts, without which Fake.Br falls to F1 62.8 (Table~\ref{tab:ablation}).
+
+\textbf{On LIAR, refutation is a coin flip.} R1 decides 42\% of the items with 64\% accuracy, the same as C1. C6v2.1 gains 85 net items among the false statements and loses 55 among the true ones, the signature of a more aggressive classifier rather than a better one.
+
+\subsection{When Is Evidence-Based Refutation Trustworthy?}
+\label{sec:signal}
+
+Table~\ref{tab:signal} reports the Technical signal by itself. On short Portuguese items, \texttt{refutes} is highly reliable: P(false $\mid$ \texttt{refutes}) is 0.91 on recent news and 0.99 on the short items of FR2. On long items it degrades to 0.73 (FR2) and 0.55 (Fake.Br). On recent news, \texttt{refutes} fires on 57\% of the false items and 6\% of the true ones, against 5\% and 0\% for the v1 pole. This is the basis for the length gate of R1 and R2. Conversely, \texttt{supports} is reliable on long texts too (P(true $\mid$ \texttt{supports}) of 0.88 on FR2 and 0.70 on Fake.Br), so R4 is not gated.
+
+\begin{table}[t]
+\caption{Claim-level Technical signal on all 1{,}000 items per corpus, after citation verification. Left: share of each evidence verdict per class (\%). Right: reliability of \texttt{refutes} for short ($\leq$350 chars) and long items.}
+\label{tab:signal}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{\texttt{refutes} (\%)} & \multicolumn{2}{c}{\texttt{supports} (\%)} & \multicolumn{2}{c}{P(false $\mid$ \texttt{refutes})} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+\textbf{Corpus} & false & true & false & true & short & long \\ \midrule
+Recent  & 57 & 6  & 5  & 73 & 0.91 & 0.83$^{\dagger}$ \\
+FR2     & 64 & 13 & 8  & 38 & 0.99 & 0.73 \\
+Fake.Br & 21 & 16 & 20 & 45 & 1.00$^{\dagger}$ & 0.55 \\
+LIAR    & 57 & 34 & 15 & 38 & 0.62 & --- \\ \bottomrule
+\end{tabular}%
+}
+\\[2pt]
+\footnotesize{$^{\dagger}$Fewer than 10 \texttt{refutes} signals. Citation verification removed 10, 0, 27, and 45 \texttt{refutes} signals, respectively.}
+\end{table}
+
+\subsection{Ablation}
+\label{sec:ablation}
+
+Table~\ref{tab:ablation} removes each component of the aggregator. Without the Technical pole, the rule almost never fires and the result is C1 ($\pm0.4$): it is the source of the gain. Without the length gate, the gain drops from $+8.9$ to $+2.3$ F1 on recent news and from $+9.0$ to $+0.9$ on LIAR; treating every item as short destroys FR2 ($-3.7$ vs.\ C1) and Fake.Br ($-10.2$). Removing the Theoretical pole changes F1 by $-0.8$ to $+0.8$, and the Epistemological pole does not enter the rule. Under the rule, therefore, the Technical pole is the source of evidence and the Morphological pole the safeguard; the other two remain as auditable analyses that do not change the verdict.
+
+\subsection{A Learned Aggregator (C7)}
+\label{sec:c7}
+
+The rule fixes how the poles are weighed. To test whether learned, corpus-dependent weights do better, C7 (Eq.~(\ref{eq:c7})) fits an L2-regularized logistic regression on the structured signals of the four poles: \emph{Technical} (evidence verdict, numbers of confirmed and contradicted central claims, first claim contradicted, extraordinary claim, and \texttt{refutes} interacted with the short-text indicator); \emph{Morphological} (clickbait, sensationalism score); \emph{Theoretical} (internal contradiction); \emph{Epistemological} (fabricated authority, opinion, epistemic warrant); plus the C1 score and the short-text indicator. Features are standardized, the regularization strength is chosen by five-fold cross-validation, and an item is labeled false when the predicted probability, which is also the ROC-AUC score, is at least 0.5. As for the rule, C7 is fitted on development data and evaluated on the test splits, in two variants: \emph{pooled}, one corpus-agnostic model on the four development splits together, like the rule; and \emph{per corpus}, one model on the 200 development items of each corpus, which requires labeled data from the target distribution. Unless stated otherwise, ``C7'' refers to the per-corpus variant.
+
+\begin{table}[t]
+\caption{Rule-based vs.\ learned aggregation on the test splits (F1 / ROC-AUC). Top: the rule and C7. Bottom: isolated poles, a per-corpus model with the C1 score plus the signals of one pole. Pooled: fitted on the four development splits; per corpus: on the 200 development items of its corpus. $^{*}$McNemar $p<0.05$ against C6v2.1.}
+\label{tab:c7}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\textbf{Aggregator} & \textbf{Recent} & \textbf{FR2} & \textbf{Fake.Br} & \textbf{LIAR} & \textbf{Mean} \\ \midrule
+C1 (no pole) & 74.8 / 74.8 & 81.8 / 81.0 & 83.4 / 83.9 & 59.7 / 60.5 & 75.0 / 75.0 \\
+C6v2.1 (rule) & 83.7 / 83.3 & 85.5 / 87.8 & 82.9 / 83.8 & \textbf{68.8} / 60.9 & 80.2 / 78.9 \\
+C7 pooled & 79.1 / 91.4 & 88.4$^{*}$ / 94.6 & 74.5$^{*}$ / 87.5 & 63.8 / \textbf{70.2} & 76.5 / 85.9 \\
+C7 per corpus & \textbf{86.3}$^{*}$ / \textbf{92.8} & \textbf{90.0}$^{*}$ / \textbf{95.8} & \textbf{84.2} / \textbf{91.1} & 63.9 / 69.9 & \textbf{81.1} / \textbf{87.4} \\ \midrule
+\multicolumn{6}{@{}l}{\textit{Isolated poles (per corpus)}} \\
+C1 score only & 74.8 / 74.8 & 81.8 / 81.0 & 83.6 / 83.9 & 59.4 / 60.5 & 74.9 / 75.0 \\
++ Epistemological & 74.6 / 76.2 & 84.7 / 91.8 & 84.7 / 88.4 & 57.7 / 63.9 & 75.4 / 80.1 \\
++ Theoretical & 75.1 / 76.8 & 83.5 / 88.2 & 83.4 / 82.8 & 59.5 / 61.2 & 75.4 / 77.2 \\
++ Morphological & 74.3 / 78.0 & 85.8 / 92.3 & 85.0 / 91.5 & 55.7 / 64.1 & 75.2 / 81.5 \\
++ Technical & 87.1 / 92.9 & 83.7 / 92.1 & 83.1 / 87.0 & 62.5 / 67.8 & 79.1 / 84.9 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:c7} shows three findings. \textbf{Ranking:} learned aggregation raises ROC-AUC from 78.9 (rule) to 85.9 (pooled) and 87.4 (per corpus), fixing the main weakness of the rule, whose fixed confidence does not rank items. \textbf{With 200 in-domain labels}, C7 also has the best F1, significantly above the rule on recent news (86.3 vs.\ 83.7) and FR2 (90.0 vs.\ 85.5); these labels teach how to weigh the pole signals, not the task itself. \textbf{Without in-domain labels}, the pooled model is worse than the rule on Fake.Br (74.5 vs.\ 82.9) and on average (76.5 vs.\ 80.2), so in the deployment scenario for recent news the explicit rule remains the safer classifier.
+
+\textbf{Each pole in isolation.} The bottom of Table~\ref{tab:c7} is the isolated-pole result under the new design, the counterpart of C2--C5 in v1 (Table~\ref{tab:grid}). Only the Technical pole improves classification on its own (mean F1 79.1 vs.\ 74.9). The Morphological and Epistemological poles leave F1 unchanged but raise ROC-AUC by five to six points: they help to rank items, not to cross the threshold. The Theoretical pole adds little to either.
+
+\textbf{Learned pole weights.} The share of each pole in the per-corpus models (sum of the absolute standardized coefficients of its features, normalized) depends on the corpus. The Technical pole has 65\% on recent news and LIAR, 39\% on FR2, and 25\% on Fake.Br, where the Morphological (29\%) and Epistemological (23\%) poles weigh most, since its false items are fabrications with recognizable form; the Theoretical pole has 1--6\% everywhere. The Epistemological pole thus carries signal that the rule does not use.
+
+\begin{table}[t]
+\caption{Ablation of the v2.1 aggregator, F1 on the test splits. $^{*}$McNemar $p<0.05$ against C1.}
+\label{tab:ablation}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Variant} & \textbf{Recent} & \textbf{FR2} & \textbf{Fake.Br} & \textbf{LIAR} \\ \midrule
+C1 & 74.8 & 81.8 & 83.4 & 59.7 \\
+\textbf{C6 v2.1 (full)} & \textbf{83.7}$^{*}$ & \textbf{85.5}$^{*}$ & 82.9 & 68.8 \\
+\quad without length gate (never short) & 77.1$^{*}$ & 85.4$^{*}$ & 82.7 & 60.6$^{*}$ \\
+\quad always short & 83.7$^{*}$ & 78.1$^{*}$ & 73.2$^{*}$ & 68.8 \\
+\quad without Morphological (style) & 80.7$^{*}$ & 84.2$^{*}$ & 62.8$^{*}$ & 67.3 \\
+\quad without Theoretical & 84.0$^{*}$ & 86.3$^{*}$ & 82.1 & 68.8 \\
+\quad without Technical & 74.6 & 82.0 & 83.8 & 59.7 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{A Negative Result: LLM Synthesis of the Claim-Level Signal}
+\label{sec:v2}
+
+The method went through three versions, summarized in Table~\ref{tab:versions}. All three share the same internal poles, with the same prompts and outputs. They differ only in the Technical pole and in how the verdict is reached.
+
+\begin{table}[t]
+\caption{The three versions of the agent. The Epistemological, Theoretical, and Morphological poles are identical in all three; F1 on the test splits.}
+\label{tab:versions}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{2.5cm}@{}}
+\toprule
+ & \textbf{v1} & \textbf{v2} & \textbf{v2.1 (final)} \\ \midrule
+Technical pole & Whole item; contradiction only from fact-checks & Claim-level, typed dimensions, two literal citations & Same as v2 \\
+Citation check in code & No & Yes & Yes \\
+Verdict & LLM synthesis (prompt v1) & LLM synthesis (prompt v2) & Rule R1--R6, abstains to C1 \\
+Uses text length & No & No & Only to gate \texttt{refutes} \\
+Calibrated on & --- & Recent (dev) & All four dev splits \\
+F1 C6, recent & 67.6 & \textbf{86.2} & 83.7 \\
+F1 C4, FR2 & 81.1 & 76.5 (FPR 46\%) & 84.2 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+In v2 we kept the LLM verdict (Eq.~(\ref{eq:v1})) and revised its prompt to use the claim-level signal: it no longer requires a stylistic cue to declare an item false, and it decides inconclusive evidence by whether the core claims are confirmed. Calibrated on the development split of the recent corpus and frozen, v2 reached F1 86.2 (C6) and 85.4 (C4) on the recent test split, against 74.8 for C1 ($p=4\times10^{-9}$), slightly above v2.1. On FakeRecogna~2.0, however, C4v2 fell to F1 76.5 with 46\% FPR, because the LLM trusted \texttt{refutes} on long articles. This failure motivated the length gate of v2.1 (see the protocol caveat in Section~\ref{sec:discussion}). We report v2.1, selected with all four development splits, as the method, and do not choose a version per corpus.
+
+\subsection{Explainability: A Worked Example}
+
+The false item ``\textit{Once threatened, humpback whales abound on the Brazilian coast, says Ibama. [\dots] the agency now even uses artificial intelligence to monitor the animals}'' was labeled true by C1 and by C6 v1. The v2 Technical pole decomposed it into four central claims: the recovery of the population and the decades of protection (\textit{what}), both \textit{confirmed} with literal citations; ``the source is Ibama'' (\textit{who}), \textit{contradicted}, since the retrieved article attributes the recovery to research by the Humpback Whale Institute; and ``Ibama uses AI'' (\textit{what}), \textit{contradicted}, since the AI system belongs to a partnership between a pulp company and the institute. Both contradictions passed the citation check, R1 fired, and the verdict was false. The output names the falsified dimension and the two sources, a rationale a human fact-checker can verify in seconds.
+
+\section{Responsible Use and Ethical Considerations}
+\label{sec:ethics}
+
+\textbf{Asymmetric harms and the intended use.} A false negative lets a false item through, which is the status quo without the detector; a false positive labels legitimate journalism as false, which, if acted on automatically, amounts to censorship. We therefore report the FPR next to every F1 and treat gains that come from flagging more items as non-gains (LIAR). The agent is designed to assist human fact-checkers, not to take content down: every decision of the Technical pole names the claim, the dimension, and the two sources, and when the signals are weak the agent abstains and says so. We do not recommend any configuration evaluated here for automated moderation.
+
+\textbf{Style as a safeguard, and its fairness risk.} Morphological signals (clickbait, sensationalism) block rules that would declare an item true and enable one that declares it false (R3). This is where bias can enter: informal, regional, or non-standard writing, and texts by authors with less formal schooling, may be scored as sensationalist for reasons unrelated to veracity. R3, the only rule in which style decides, has a negative net effect on every corpus (Table~\ref{tab:decomp}) and is a candidate for removal; but all items evaluated here are journalistic, so the behavior on informal text is untested. A probe with paired formal and informal renderings of the same facts is the natural test, which we leave as future work.
+
+\textbf{Synthetic disinformation.} Building the corpus required writing false news. The generation excluded invented criminal accusations against identifiable people, harmful health advice, and words that reveal the label, and every item stores what is false about it. Because the items imitate real outlets, the corpus is released for research use only, with that record attached (Appendix~\ref{app:prompts}); no tool or prompt that produces disinformation at scale is released.
+
+\textbf{Data and privacy.} Detection runs on an open-weight model on local hardware, so the news being checked is not sent to a commercial LLM provider. The only external service is search, which receives a keyword query derived from the item; deployments that verify private messages should take this into account. The true items reproduce only headline and standfirst, with links to the source.
+
+\textbf{What a label means.} ``True'' in the recent corpus means ``published by a professional newsroom,'' not ``independently verified,'' and facts change after publication. The agent's verdict is therefore a statement about agreement with the evidence retrieved at a given time, not about truth.
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\textbf{What the method is good for.} The gain is largest where the method is meant to operate: short, recent, sober news whose falsehood is a changed detail of a real event and for which no fact-check exists. There the agent beats direct prompting in both precision and recall, and every evidence-based decision comes with literal, code-verified citations.
+
+\textbf{Which poles matter} depends on the aggregator. Under the rule, the Technical pole is the source of the gain and the Morphological pole a safeguard on long texts. Under the learned aggregator, the Technical pole still dominates on recent news, but the Morphological and Epistemological poles carry about half of the weight on Fake.Br. The Theoretical pole contributes little under both. Fixed, factored poles are what make this attribution measurable.
+
+\textbf{Rule or learned weights?} The rule is interpretable line by line and needs no labels from the target distribution, so it is the safer classifier without in-domain labels. The learned aggregator ranks much better (ROC-AUC 87.4 vs.\ 78.9) and, with 200 in-domain labels, also classifies better; a deployment that can afford such a sample should prefer it, or use its score to prioritize items for human review.
+
+\textbf{Threats to validity.}
+\begin{itemize}
+    \item \emph{Protocol.} The rule parameters were searched on development splits only and frozen before evaluation, but the \emph{design} of the length gate was motivated by the failure of v2 on FakeRecogna~2.0, observed on the full corpus, and the recent test split had been used to evaluate v2. Development and test numbers of v2.1 are close, but the protocol is not a pristine single-shot evaluation.
+    \item \emph{Length.} The aggregator uses text length, which alone separates Fake.Br at 0.95, only to decide when to trust a refutation. On recent news, where length carries no label information (0.53), removing the gate costs 6.6 F1 points.
+    \item \emph{Synthetic false items.} Most false items of the recent corpus were written by an LLM from true seeds and audited with LLM assistance, without independent human annotation. They may differ from organic disinformation, which is less anchored to a single real article. The true items are a proxy (professionally published, not individually checked).
+    \item \emph{Retrieval of the seed.} The retriever can find the true article from which a false item was derived. This is the mechanism under study, but it makes the corpus easier than cases with no coverage, in which the claims are \textit{not covered} and C1 decides.
+    \item \emph{Confounds.} FakeRecogna~2.0 rewards recognizing the fact-check genre; Fake.Br falls inside the pre-training window, and C1 relies on form cues of the text itself.
+    \item \emph{Calibration.} The rule's fixed confidence does not improve ROC-AUC over C1. The learned aggregator solves ranking, but a deployment would need a labeled sample per domain to fit it.
+    \item \emph{Baselines.} Structured-reasoning frameworks (CoT, ReAct, CoVe) are discussed conceptually (Section~\ref{sec:positioning}), not run, so we make no claim about their accuracy under identical retrieval.
+\end{itemize}
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We operationalized the Quadripolar Method as an LLM agent with fixed, factored poles and evaluated it with a local open-weight model on four corpora, including a new corpus of post-cut-off news. LLM synthesis over the four analyses did not beat direct prompting on recent news. Confronting the news with the evidence claim by claim, with code-verified citations, and aggregating with a decision list that abstains when the signals are not trustworthy improved F1 by 8.9 points on recent news and 3.7 on FakeRecogna~2.0, both significant, and tied on Fake.Br. Half of the gain comes from confirming true news. Evidence-based refutation is reliable on short texts and unreliable on long, older articles. Supervised detectors near-perfect on their own benchmarks fall to chance on recent news. A learned aggregator fitted with 200 in-domain labels improves ranking (ROC-AUC 87) and shows corpus-dependent pole weights. Future work will cover structured-reasoning baselines under identical retrieval, a fairness probe of the Morphological pole on informal text, a prospective ``blind-window'' collection of organic disinformation, and whether the pole analyses help human auditors.
+
+\section*{Acknowledgment}
+\textit{Use of generative AI.} Claude Opus~5.5 (Anthropic) was used to generate the 472 synthetic false items of the recent news corpus and to assist in their audit (Section~\ref{sec:datasets}), and to assist in writing the experimental and analysis code. Gemini~2.5 Flash (Google) is part of the retrieval tool of the Technical pole (Section~\ref{sec:method}); Qwen3-32B is the model under evaluation.
+The manuscript text was drafted with Claude Opus~5.5 from the authors' experimental results, logs, and project documents; the authors reviewed, edited, and verified all content against the experimental records.
+The authors take full responsibility for the content of this article.
+
+\appendices
+
+\section{Statistical Power}
+\label{app:power}
+
+Table~\ref{tab:power} reports the power of the exact McNemar test for C6v2.1 against C1 at $n=800$ and $\alpha=0.05$. The test depends only on the discordant pairs, so its power is a function of the observed discordance rate $\pi_d$, the share of items on which exactly one of the two configurations is correct. For each corpus we report the power at the observed accuracy difference and the minimum detectable difference (MDE) with 80\% power. With 800 items per corpus, differences of 3.5 to 6.3 accuracy points are detectable. The null result on Fake.Br is therefore informative: a loss of 3.6 points or more would have been detected with 80\% probability. On LIAR, where $\pi_d$ is 40\%, the observed difference of 3.8 points is below the MDE.
+
+\begin{table}[h]
+\caption{Power of the McNemar test, C6v2.1 vs.\ C1 ($n=800$, $\alpha=0.05$). $\pi_d$: discordance rate; $\Delta$: observed accuracy difference (points); MDE: minimum detectable difference with 80\% power.}
+\label{tab:power}
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Corpus} & $\pi_d$ & $\Delta$ & \textbf{Power at $\Delta$} & \textbf{MDE (80\%)} \\ \midrule
+Recent  & 0.275 & $+8.3$ & 0.99 & 5.5 \\
+FR2     & 0.111 & $+4.1$ & 0.93 & 3.5 \\
+Fake.Br & 0.124 & $-1.1$ & 0.14 & 3.6 \\
+LIAR    & 0.395 & $+3.8$ & 0.39 & 6.3 \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\section{Reproducibility}
+\label{app:prompts}
+
+Code, data, and results are available at \url{https://github.com/thehenke/quadripolar-llm-agent}. The repository contains the full method and evaluation in a single Python file, the eight prompts used in the experiments, the development and test splits of the four corpora, the retrieved evidence of every item, and the recorded outputs of every configuration. From these outputs, every table of this paper can be recomputed without a GPU; the agent itself runs against a vLLM server with the cached evidence. The false items of the recent news corpus imitate the format of real outlets and are released for research use only, with the record of what is false in each item.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

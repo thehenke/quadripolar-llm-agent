@@ -1,0 +1,26 @@
+{
+ "query": "Discord fora ar vazamento senhas Downdetector reclamações acesso móvel | Discord fora ar vazamento senhas Downdetector reclamações é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Discord fora do ar? Usuários no Brasil relatam app travado e lentidão nesta terça (15)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDqujQ04T397NltJU_nYgORyyR0iNdeGNiQgYr1C6H4qrHUh2VE9hLEwQ0KWpUXEcwdnysg4reBx8fwO2cGALj9BqnKyyfFpKVxvUZNvVfWytjmxq1qlGwNO690a7-Wr3f0nxsJ6bBrMHabA4vGTV64DJv9k0CO1UHlbcWMlEZxv8uljajQkymGwmoIaYWQ9J6CL5xsKpjMVMWl7KqMwXze1KJ3lF8kpCWRNyv6ydNl2WSMDe1hGjxJsc3RoAR",
+   "trecho": "Downdetector mostrou várias reclamações de usuários do Discord hoje cedo. Foto: Reprodução DownDetector. O status oficial diz outra coisa. Aqui mora a parte estranha do episódio. Enquanto os relatos se acumulavam, a página oficial de status do Discord continuava marcando tudo como operacional. Às 11h13, todos os componentes monitorados pela empresa apareciam no verde: API, gateway, notificações push, busca, clientes de desktop, iOS, Android e web, além das regiões de voz, incluindo a do Brasil. No campo ... Naquela primeira onda, o recorte das reclamações mostrava 56% relacionadas ao aplicativo em si, 19% a falhas de login e 13% a chamadas de voz, ou seja, o problema afetava o acesso básico ao serviço, e não um recurso específico. Entre usuários, circula a suspeita de que a origem esteja em serviços de infraestrutura de terceiros, como a Cloudflare, que o Discord usa em parte de sua operação. Vale o alerta: isso é especulação da comunidade, não uma explicação confirmada pela empresa. Até ..."
+  },
+  {
+   "title": "Discord fora do ar? Veja o que diz a plataforma sobre erros no login.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpYqadNg2vaGhxcrw1DxDFZ-CnT0WBmVRvebjcHCESDmxECMo-Aa7U5lFM08-Rb_GpuufIg5yw57P9xJIhZ11Hf7R4Qk8ilNR7Jj4W-7WFQAHF3Hkcx5Vw8NWVGEv9yRF1zcLfamPDPqKA-cu_F1EUiP95uQKDckBXQCuXjPE7eY-aW-GXiPmuGpHZdHcIvQzxkO_frxtC2UpZfuvqcOrqk3oY4a-d-OU=",
+   "trecho": "A plataforma Discord enfrenta instabilidade na tarde desta sexta-feira (8/5), e usuários relatam dificuldades para acessar as contas. Segundo o Downdetector, plataforma que monitora falhas em sites e aplicativos, foram registradas 2.929 reclamações durante o período de instabilidade. Desse total, 40% estavam relacionadas ao aplicativo móvel, 27% ao envio de mensagens e 23% ao login."
+  },
+  {
+   "title": "Discord caiu? Aplicativo fica fora do ar nesta terça-feira (09) - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMSrqPGinA6xmzmh1q99ttZhVzSdXn4mXX5hoeVXEKh16LYQYOHLq3Dx36f4dtRHCZCNI4yjUK66OY__mLyQvfu4BhwtQ4ZlgiR_rrTwiiHCF6ZmbVW9SUZpiLXPpXV1PuslSR_meGn-sb-_CImp_pV6Lsl6BO0v9gKBmuCm_t7T_k5w12HapYCWVWoV8vOHdPJ79fy3tDofw5-2MAO19fEgjBSJ1Xf4U6cDlU4Vscdkr",
+   "trecho": "Aplicativo fica fora do ar nesta terça-feira (09). Segundo o DownDetector, 43% dos registros envolvem o aplicativo móvel, 34% a área de login e 15% problemas no serviço de voz."
+  },
+  {
+   "title": "As mensagens não carregam, mas o DownDetector mostra que o Discord está funcionando perfeitamente? Alguém pode ajudar? : r/discordapp - Reddit",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgI53df88SzEa5IuTGV5BW9BBgUANUzWmD7kl1nEW1y-AePvF0zjoHnFcnbZKL19xK4fjtasteEVimZ1LZtHxDcyxqUUJNi-wzoczjj8cD7fGUCftNW0W9PhJ07_SbBXl_iRa-qp6EqmR-3T6vhuL2jpX-MvAJPYk_R0r7n56R0CiTIZ8HumGu9X34Rc9-y3LU6saDX2MYn3mrU46N6wnpcE8-fSjUJg==",
+   "trecho": "(February 08 2022) alguns servidores têm verificação que você precisa fazer antes de poder ver ou falar nos canais."
+  }
+ ],
+ "busca_ok": true
+}

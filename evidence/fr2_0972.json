@@ -1,0 +1,21 @@
+{
+ "query": "OMS crise vacina escândalo distribuição doses países encontro saúde mundial Tedros Ghebreyesus | OMS crise vacina escândalo distribuição doses países é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Chefe da OMS alerta para um “fracasso moral” da vacinação contra COVID-19",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyqIshtmedgc219WOLGt9_tBUqLN27cC6ygLmY9eFQlwWai-WU7vWcNgXRdNjB4x3NnUkDU4ug5CYE5SqJIEbQ3rxlul1Uxwso3p34fXDRTnVHsee9MQbAiieB39A8aImVPiFmRxzYx9bAXhennNctzcKpjAN1CIzlgg1X12azYMm9pwuFbiiNlVIkB_ggIA2F-3pnQ6wKVVUTAcHG6Mo77onDy_6k3rqYpXFOkZs83LNdVMV-Ye7JKQ6gSi3Z69ppUg==",
+   "trecho": "O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Ghebreyesus, alertou nesta segunda-feira (18) para a necessidade de se distribuir a vacina contra a COVID-19 de forma equitativa. O chefe da agência discursou ao Conselho Executivo da OMS dizendo que “o mundo está à beira de um fracasso moral catastrófico e o preço desse fracasso será pago com vidas e meios de subsistência nos países mais pobres do mundo”."
+  },
+  {
+   "title": "OMS alerta para 'falha moral catastrófica' com distribuição desigual de vacinas - YouTube",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCuEEkTs51EyIplIZxsz5ZhgytPmt4lsPj0YmrrymDQvwxcB90S5RC1UPAAjiGAS0OVIJ-gmO7jHb6sbh0EHjkDmlA1SLMagoQLKEvE_nnB5A1HCGdhQpyxTnceIUfdFzEE4SaJrM=",
+   "trecho": "Organização Mundial de Saúde critica concentração de vacinas em países ricos e pede colaboração internacional. Para a entidade, o não compartilhamento de dados dos imunizantes pode deixar metade da população mundial sem proteção contra o vírus."
+  },
+  {
+   "title": "Para atacar vacinas, post mente ao dizer que OMS apontou dano ao sistema imunológico",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExfPivN8TOJvMhIZhSba30EfTU7zAsO1oF_jYG-_cnTArn6tstnMdtyLRuoTsgMIrep417g5FI2ubbP-kU3boZmwxFurQ56fMU0HJTSVXXn0APpzAb0e5wKuyL_0NXw5S75C6Dfhg4xjOyoGgIXa6bldLrjHOU39MlUIHAPg0KnNOGfSFIjTNuOslOBcE7YNOJqTCaKT6I1YT5fw==",
+   "trecho": "É falso o texto apontando que a Organização Mundial da Saúde (OMS) e a Agência Europeia de Medicamentos (EMA) teriam declarado que doses de reforço da vacina contra a covid-19 poderiam 'danificar' o sistema imunológico."
+  }
+ ],
+ "busca_ok": true
+}

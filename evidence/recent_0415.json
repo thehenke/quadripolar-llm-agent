@@ -1,0 +1,36 @@
+{
+ "query": "Delcy 1º discurso ONU agradece Trump Venezuela renascimento eleições transição democrática | Delcy 1º discurso ONU agradece Trump Venezuela é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Em primeiro discurso na ONU, Delcy Rodríguez agradece a Trump - Correio da Manhã",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMmh6nOe_SBjmfgafIMJ1QZz6JtcrAf8CTHFyyMQhhOWbdZY4V8_Uh8sia4AxKtNbyU-JEdC0-ZTGQrm1eg5uRZQIPYX7CukceT-w0YeooF9SJxsC_n0YHxamLrukx7urANIsv2x2Gf4o3VHSDjBRauEH8mPuNa6u8e0yeEeEdrezCsZlNjlo-bt72Um9X6TxTrWuq94AribNONyYZM1hYKnL2KJ06qVWhjSUu6Lz1cRyweA5Yfzshatv_1EjJtqUEZw==",
+   "trecho": "Em primeiro discurso na ONU, Delcy Rodríguez agradeceu ao presidente Donald Trump e não mencionou Nicolás Maduro, deposto pelo americano e preso na mesma Nova York em que sua então vice discursou pela primeira vez como líder interina da Venezuela, na quarta-feira (23), na Assembleia Geral da ONU."
+  },
+  {
+   "title": "Delcy afirma na ONU que haverá eleições na Venezuela - SWI swissinfo.ch",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPyJx_8zZwTagaSHpaj3egE1HiQC-RzfRxt5vpHowewqojFP_xPA3XAE4tvwVBd2H0fufnZwlzw4HO7857hwmf7P1yBz9OmgS5LdKKK4Nia0qAxs1k-PQrXum43QEKbUfRjD3FkXI1uIw4emqrJyz0BRbUTRyv6CTsbRTGO3X_35WfJf2cwyRIjL7jhf1QfdpdKUTP4qzYV5-AaeRzDvp9nuyd7w==",
+   "trecho": "A presidente encarregada da Venezuela, Delcy Rodríguez, afirmou nesta quarta-feira, em discurso na Assembleia Geral da ONU, que haverá eleições em seu país, após agradecer ao presidente dos Estados Unidos, Donald Trump, por “retomar suas relações diplomáticas”."
+  },
+  {
+   "title": "Em discurso na ONU, Delcy agradece Trump por retomar relações diplomáticas",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWr4dAu7Ro4HU6InSIAeELWYyK5ZbyvPZSCyw-bT2-pGYnVHfa6c9GYYegfVIHZU6yiKKg8kvRCNQBrcAcLphA1ICuE8cAa379SS66wNfZe9xh6_qqGs9sN73YNlGXR1Quu1-PhhvIBWWxB80XM_LAl5NCQC3jVo599YmkbUVR_uUJrJvwqbIODo1vcwk-ThVZhmBpqNvyzR7Min8cI_ZLxArNgPmSyvdLH5mTwIfx_A==",
+   "trecho": "A presidente interina da Venezuela, Delcy Rodríguez, agradeceu ao presidente dos EUA, Donald Trump, por \"retomar relações diplomáticas\" com Caracas."
+  },
+  {
+   "title": "Em 1º discurso na ONU, Delcy agradece a Trump e fala em renascimento da Venezuela sem citar Maduro - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU_Psb9o4gmk_Q0VLv9VOh-417XUg80WIc0HKyoTCDY0wSxYQgNm1w9y7jscCu7oalxfXPF90TGRMHIigTLMijizFbRgpPXHydi73CXSAdPHi-u2hE7QgicSBLJ3n6NltvWocwC6cx-rbWeF0tnnADI2yD3OgLfRwA4yTMOzYTYUCg8F8r6tdss6c5agr2PJPm2cDqjpVAXoN-ij26Eipd7Qbw86GamspncUJ6Qyd8iSop_IK1BtTqlLeZLjX6NzNwvLUMt2yeWt2zhEKp3g==",
+   "trecho": "(September 24 2026) A líder venezuela dedicou parte do seu discurso para elogiar o acordo entre Caracas e Washington relativo ao petróleo venezuelano, um pacto que, na prática, entrega aos EUA o controle majoritário, via parceria com empresa privada venezuelana, de cerca de 65 bilhões de barris de petróleo venezuelanos."
+  },
+  {
+   "title": "Em primeiro discurso na ONU, Delcy Rodríguez agradece a Trump - Correio da Manhã",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaJo-Ej6Fz3mTW4bQReRQT9cmaseVvIdY3U_TSjOUN3IqOFoKXZGToKOULUbNYnmSILU4ly27dvUoMUxqKDKPJQ2jkiBHCMCdzHb-JakPQ8WDFIl4L2au3mHicEJhMiiGEigXhZl_RJ_FYAUJGX8vqYIZ2_U9N5_8NsF3h_tErwUeNe-3KCR864DEHAD8jpPtXXVXrnmEbQNCETWf17BK3tVEOEeS6vPATUWKBZnZ5Oq_PWQJtOZdomPRREk_-_27r",
+   "trecho": "(September 25 2026) Delcy Rodríguez agradeceu ao presidente Donald Trump e não mencionou Nicolás Maduro, deposto pelo americano e preso na mesma Nova York em que sua então vice discursou pela primeira vez como líder interina da Venezuela, na quarta-feira (23), na Assembleia Geral da ONU."
+  },
+  {
+   "title": "Em 1º discurso na ONU, Delcy agradece a Trump e fala em renascimento da Venezuela sem citar Maduro - Facebook",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgazfEbap-I_scSeFzB8o6oXSY4tFwCpEyzGK4VQ8-kNLxVDoLpI057SBrH6x_7gLwmvgwLNI54YTAiCMdTv2hEaJDA2fwTJuZTeBQNpuYHzQsJAPbvOPmILghdLPgYIFS2q9MEucITnKKqFT-G_oboc_3XwmFF7YmN81agN-aPOwm7XnKC4zSo252GNaEOfx-AlBBBls9SBmmDPzh8pz0SnvqaxFMPug-MAZMaOxxpnTeXxcFmGi_S0XFOZABo9ETPzzTL-3COVHJYQ==",
+   "trecho": "(September 24 2026) Em 1º discurso na ONU, Delcy agradece a Trump e fala em renascimento da Venezuela sem citar Maduro."
+  }
+ ],
+ "busca_ok": true
+}

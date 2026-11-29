@@ -1,0 +1,21 @@
+{
+ "query": "escolas idiomas Canadá fechamento intercambistas brasileiros frustração estudantes investiram viagem agências assistência | escolas idiomas Canadá fechamento intercambistas brasileiros frustração é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "ILAC e EC fecham no Canadá e afetam estudantes brasileiros - 24/09/2026 - Educação - Folha",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoTUiRzL0Fod64cSX4xywDJvB7iYYTQuO3AsZgeXAIJO5FnKrv8l9ZhX0pYBWJmZalztzKTJ_2bRn3mqanQC3C7BgKaWaT6i2j-T5NqAahf3i5e9b8cpZhh4jZ6A2MKytzbzj0pGM3BsodxweS8b74l-xSGIQVqwzTWd0f88UtPP4x0xFBfRohnml5S8nWKliSGa8-nawQy5VQdvZ7pV2V3Urs_AqsaxEc1vrc_tmlhAt96xdbcMHip7mz3PsLX3SR9BFCFCAh3A==",
+   "trecho": "Estudantes que investiram em viagem relatam incerteza e mudanças de planos; agências dizem dar assistência. A surpresa dos estudantes também está ligada ao motivo que levou os dois a escolherem a Ilac. A ideia era evitar o risco. \"Eu escolhi justamente a Ilac para ter uma certeza de que eu não estava entrando numa cilada\", relata Rafael. Amanda também pesquisou opções e o histórico da escola. \"Eu tinha muitas indicações de brasileiros que fizeram e amaram a experiência. É uma escola que já estava há 30 anos no Canadá.\""
+  },
+  {
+   "title": "Escolas de idiomas fecham no Canadá e afetam brasileiros.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbGfTyr_L1LiRL846DLmDZaHNeTHDJoN0vSU6AHylsDKU2ffl-87VvDNHh9gj71Oxs9jDX8fiEZVGyZZARisdltHdz0s0YM-y8_W-tDSvcVZ6s3nLWDxErQx1bDSjkHw3HGIB5x0Qcqk_BZfYKJ66ZmyMQwiJDaXLTpSjzcctDCBSJQIaTrncnc5s1_bkse0g==",
+   "trecho": "Escolas de idiomas fecham no Canadá e deixam brasileiros sem aulas às vésperas do embarque. Amanda Grecco, de 33 anos, tinha chegado a Toronto no último fim de semana quando se deparou com o fechamento da Ilac. Ilac e EC English anunciaram insolvência e deixaram mais de 1.300 estudantes na corrida por vagas em outras instituições."
+  },
+  {
+   "title": "ILAC – International Language Academy of Canada, uma das maiores escolas de idiomas do Canadá, encerrou suas operações de forma repentina em 18 de setembro de 2026.",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQhVM2iHjw14g0v2Db4mgZSHU5dZn9JYmzz_oadOM4Paj8ovvH5ue-YeJ_6y2xdfO4_jteUYCt_X6sAF_IxBQMXiMV7FNyo3dDzvifzhEUQ1Azz-q21iaX39S9iSyYLtvJ1wkujw==",
+   "trecho": "A ILAC – International Language Academy of Canada, uma das maiores escolas de idiomas do Canadá, encerrou suas operações de forma repentina em 18 de setembro de 2026. Mais de 1.362 estudantes presenciais de programas de idiomas foram afetados. O caso da ILAC acontece poucos dias após o fechamento das unidades da EC English em Dublin e da Student Campus, em Limerick (ambas escolas na Irlanda)."
+  }
+ ],
+ "busca_ok": true
+}

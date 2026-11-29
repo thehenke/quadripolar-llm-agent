@@ -1,0 +1,21 @@
+{
+ "query": "pfizer vacina rastreamento pessoas imunizadas patente 31 agosto 2021 israel bluetooth medidas | pfizer vacina rastreamento pessoas imunizadas patente 31 é falso boato checagem desmentido",
+ "sources": [
+  {
+   "title": "Fake News não Pod #39: A vacina da Pfizer não rastreia os imunizados - Jornal da USP",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENxJRu65vl5Z4pXRPr-OeKuDhM0ngd3bum1JLvAb9CwkqdKwSSI-ds0kA6TGq80FdC0BU6yX2obZT-UoKGyW3tDbIHXXWFqBEZcesI2Br0WWYM0bS7Vm4UopjNCiRX3NITkbRQZILxvTcUQww2wuPBsrXCFmYJHZZ1u-GbFsoRZhNEjPWtk35AW1312kG8cdvOFi5oyruFh0s_A5IWjngWHTc3uVGIS_qmFMbQ9tc-gTe644PhAs-UTMuwklOFGjTCCk0DAYOndw==",
+   "trecho": "(November 10 2021) Mais do que fantasiosa, essa notícia é uma fake news absurda, pois não há óxido de grafeno na composição de nenhuma vacina contra a covid-19. Circula nas redes um sociais um vídeo em que o jornalista Cláudio Lessa afirma que a Pfizer, no dia 31 de agosto, patenteou um sistema que rastreia os vacinados por meio de micro-ondas e do óxido de grafeno, que estaria presente na vacina. A vacina da Pfizer, na realidade, é feita de nanopartículas lipídicas. No dia 31 de agosto, de fato, foi emitida uma patente, contudo ela pertence a dois advogados israelenses sem ligação alguma com a Pfizer, a patente trata do uso de contato digital para aplicação de medidas profiláticas."
+  },
+  {
+   "title": "É falso que pessoas imunizadas com a vacina da Pfizer se tornem rastreáveis - Estadão",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbdDFXP7fQ5rM7CwIFfNMsPQICGPAXCZ7_kEFouPpl7hAvm3SN-K_c2jVNQ08qkt1_lruBvnbAeih0VGb1MyCjtveFGioePDZTyTY6EqHV1v9f0ZGDpkJ0HHISNIvhZrEZJ-wlbHSaaMRxd0e2qASkjJ6LaWRS2qh4hMdx-TEjT_jgRlm1zk1I-Mb3V_63iGg==",
+   "trecho": "(November 05 2021) Diferentemente do que alega vídeo compartilhado no Telegram, a Pfizer não patenteou um sistema de rastreamento de pessoas vacinadas e não há grafeno na formulação dos imunizantes contra a covid-19."
+  },
+  {
+   "title": "É falso que pessoas imunizadas com a vacina da Pfizer se tornem rastreáveis | O Popular",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG88XWNkBjEbSfOed0_UaA3ZZwnKlrxyyYuplatHbtM77H7HpCNsmAZfKfZXsHPE3SOlGphLngTIkxa5cwY-MbwofFuf6SBebueEk4WRrUJFrrJXBKUVs0qaa2qFmd78X-092KSAkeU_aENq8uyo6ckHEmL5BatoDFZNuo9l46-aoVK1vG_mvFldFhk60saabQ7VcGXLarjLvSniIoFwnq5iyR6MVeprjqhvie9JVXx0g==",
+   "trecho": "(November 05 2021) Diferentemente do que afirma um homem em um vídeo compartilhado no Telegram, a Pfizer não patenteou um sistema de rastreamento de pessoas vacinadas; e não há grafeno na formulação das vacinas contra a Covid-19."
+  }
+ ],
+ "busca_ok": true
+}
