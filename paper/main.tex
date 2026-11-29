@@ -23,7 +23,7 @@
 
 \author{Gabriel~Nunes~Henke
         and~Denis~Henrique~Pinheiro~Salvadeo%
-\thanks{This work extends the M.Sc. dissertation of G. N. Henke presented to the Graduate Program in Computer Science at the Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP).}%
+\thanks{This work extends the M.Sc. dissertation of G. N. Henke \cite{Henke2026Dissertation}, defended on Feb.~26, 2026, at the Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP).}%
 \thanks{G. N. Henke is with the Graduate Program in Computer Science, Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP), Rio Claro, Brazil (e-mail: gabriel.henke@unesp.br).}%
 \thanks{D. H. P. Salvadeo is with the Institute of Geosciences and Exact Sciences (IGCE), São Paulo State University (UNESP), Rio Claro, Brazil (e-mail: denis.salvadeo@unesp.br).}}
 
@@ -117,7 +117,7 @@ where $\mathcal{V}^*$ is the set of token sequences. The Technical pole is also 
 \end{equation}
 Decoding is greedy (temperature 0). The poles are \emph{factored}: no $A_i$ is conditioned on another $A_j$, so each pole can be removed without changing the others.
 
-Every analysis has an auditable prose rationale and a JSON object of structured signals $s_i = \mathrm{parse}(A_i)$, validated against a schema. The original design, \textbf{v1}, synthesizes the verdict with a final LLM call over the news and the four analyses:
+Every analysis has an auditable prose rationale and a JSON object of structured signals $s_i = \mathrm{parse}(A_i)$, validated against a schema. The original design \cite{Henke2026Dissertation}, \textbf{v1}, synthesizes the verdict with a final LLM call over the news and the four analyses:
 \begin{equation}
     V_{\mathrm{v1}} = \operatorname*{argmax}_{v} P_\theta(v \mid N \oplus \{A_E, A_{Th}, A_M, A_{Tec}\}, \Pi_{final}).
     \label{eq:v1}
